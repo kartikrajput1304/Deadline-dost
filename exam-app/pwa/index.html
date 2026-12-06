@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
 /* Exam notice board: ice ground, deep ink, one hot-pink accent. System fonts so it works offline. */
-:root{color-scheme:light dark;--bg:#dff1f7;--card:#fff;--ink:#06222e;--mute:#3f5f6c;--line:#b9dbe6;--pink:#ff2e7e;--pinkink:#c4004f;--o:#11703a;--r:#1d5aa8;--e:#5b6b72}
-@media (prefers-color-scheme:dark){:root{--bg:#06222e;--card:#0d3141;--ink:#e3f3f8;--mute:#9cc0cc;--line:#1d4a5c;--pinkink:#ff6fa5;--o:#6fdc98;--r:#8fb9f2;--e:#a9bcc3}}
+:root{color-scheme:light dark;--bg:#dff1f7;--card:#fff;--ink:#06222e;--mute:#3f5f6c;--line:#b9dbe6;--pink:#ff2e7e;--pinkink:#c4004f;--o:#11703a;--r:#1d5aa8;--e:#5b6b72;--act:#e0005f;--ctl:#668f9f;--urg:#b34700;--soon:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--bg:#06222e;--card:#0d3141;--ink:#e3f3f8;--mute:#9cc0cc;--line:#1d4a5c;--pinkink:#ff6fa5;--o:#6fdc98;--r:#8fb9f2;--e:#a9bcc3;--ctl:#5a8a9c;--urg:#ff8a4c;--soon:#f2b84b}}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
 h1{font-size:clamp(26px,4.2vw,42px);line-height:1.08;margin:0;text-wrap:balance}
@@ -36,14 +36,14 @@ header.top .wrap{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:
 .brand img{width:28px;height:28px;border-radius:6px}
 .tab{background:none;border:0;color:inherit;font:600 15px system-ui,sans-serif;padding:10px 11px;min-height:44px;border-radius:8px;cursor:pointer;opacity:.75}
 .tab[aria-current=true]{opacity:1;background:rgba(223,241,247,.16)}
-:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}
 .badge[hidden]{display:none}
-.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:10px;background:var(--pink);color:#fff;font-size:12px;text-align:center}
+.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:10px;background:var(--act);color:#fff;font-size:12px;text-align:center}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(16px,3vw,40px);align-items:center}
 .lede{color:var(--mute);margin:10px 0 0;max-width:60ch}
 .ticket{background:var(--card);border-radius:14px;padding:20px 22px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--pink)}
 .ticket .lbl{font-size:13px;color:var(--mute)}
-.ticket .big{font-size:clamp(44px,7vw,72px);line-height:1;font-weight:800;color:var(--pinkink)}
+.ticket .big{font-size:clamp(44px,7vw,72px);line-height:1;font-weight:800;color:var(--ink)}.ticket .big.u{color:var(--urg)}.ticket .big.s{color:var(--soon)}
 .ticket .what{font-weight:800;font-size:20px;margin-top:6px}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .next3{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1px dashed var(--line)}
@@ -51,10 +51,10 @@ header.top .wrap{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:
 .next3 .d{font-weight:700;white-space:nowrap;min-width:60px}
 .setup{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
-input,select,textarea{font:16px system-ui,sans-serif;padding:10px 12px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+input,select,textarea{font:16px system-ui,sans-serif;padding:10px 12px;min-height:44px;border-radius:10px;border:1.5px solid var(--ctl);background:var(--card);color:var(--ink)}
 input[type=search]{flex:1 1 220px}
 textarea{width:100%;min-height:180px;font-family:ui-monospace,Consolas,monospace;font-size:13px}
-.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:8px 14px;min-height:44px;font:500 14px system-ui,sans-serif;cursor:pointer}
+.chip{border:1.5px solid var(--ctl);background:var(--card);color:var(--ink);border-radius:20px;padding:8px 14px;min-height:44px;font:500 14px system-ui,sans-serif;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
@@ -63,18 +63,34 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,Consolas,monospace
 .dates{font-size:14px;display:grid;gap:3px;margin-top:2px}
 .acts{display:flex;gap:8px;margin-top:auto;padding-top:8px}
 .btn{font:600 14px system-ui,sans-serif;border-radius:10px;padding:9px 14px;min-height:44px;cursor:pointer;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
-.btn.pri{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn.pri{background:var(--act);border-color:var(--act);color:#fff}
 .btn.on{background:var(--ink);color:var(--bg)}
 .btn[hidden]{display:none}
 .st{font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;border:1px solid currentColor;white-space:nowrap;vertical-align:1px}
-.st.o{color:var(--o)}.st.r{color:var(--r)}.st.e{color:var(--e)}
+.st.o{color:var(--card);background:var(--o);border-color:var(--o)}.st.r{color:var(--r)}.st.e{color:var(--e);border-style:dashed}
+/* Countdown chip: colour + icon + words, so it never relies on colour alone */
+.cd{display:inline-flex;align-items:center;gap:5px;font-weight:700;font-size:14px;color:var(--mute)}
+.cd.u{color:var(--urg)}.cd.s{color:var(--soon)}
+.upd{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;background:var(--act);color:#fff;white-space:nowrap;vertical-align:2px}
+.card .ch{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.card .next{font-size:14px}
+.card .more{font-size:13px;color:var(--mute)}
+.mine{margin:0 0 16px}
+.mine .sec{margin-top:0}
+.tiles{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:thin;overscroll-behavior-x:contain}
+.tile{flex:0 0 auto;width:min(240px,70vw);text-align:left;background:var(--card);border:1.5px solid var(--ctl);border-radius:12px;padding:10px 12px;cursor:pointer;color:var(--ink);font:inherit;min-height:44px;display:grid;gap:4px;align-content:start}
+.tile b{font-size:15px;line-height:1.25}
+.tile .upd{justify-self:start}
+.urgent{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 14px;margin:0 0 14px;border-radius:12px;border:2px solid var(--urg);background:var(--card)}
+.urgent .t{flex:1 1 220px}.urgent .t b{color:var(--urg)}
+a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .stars{color:var(--pinkink);white-space:nowrap;letter-spacing:1px}
 .sec{margin:22px 0 10px;font-size:15px;color:var(--mute);font-weight:600}
 .list{display:grid;gap:8px}
 .item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:12px;align-items:center}
 .item .when{font-weight:800;font-size:15px;white-space:nowrap}
 .item .when small{display:block;font-weight:500;font-size:12px;color:var(--mute)}
-.item.unread{border-left:5px solid var(--pink)}
+.item.unread{border-left:5px solid var(--act)}
 .empty{background:var(--card);border:1.5px dashed var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--mute)}
 .note{font-size:13px;color:var(--mute);margin-top:8px}
 .overlay{position:fixed;inset:0;background:rgba(3,20,28,.55);display:none;align-items:flex-start;justify-content:center;padding:4vh 12px;z-index:9;overflow:auto}
@@ -86,9 +102,9 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,Consolas,monospace
 .syl summary{cursor:pointer;font-weight:700;padding:10px 0;min-height:44px;display:flex;align-items:center;gap:8px}
 .syl ul{margin:6px 0 10px;padding-left:18px}.syl li{margin:6px 0;line-height:1.45}
 .syl p{margin:8px 0;line-height:1.45}
-.week{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px;padding:12px;border:1.5px solid var(--pink);border-radius:12px;background:var(--card)}
+.week{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px;padding:12px;border:1.5px solid var(--ctl);border-radius:12px;background:var(--card)}
 .week>b{margin-right:4px}
-.wk{font:500 14px system-ui,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:20px;padding:8px 12px;min-height:44px;cursor:pointer;text-align:left}
+.wk{font:500 14px system-ui,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--ctl);border-radius:20px;padding:8px 12px;min-height:44px;cursor:pointer;text-align:left}
 .wk span{font-weight:700}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -140,6 +156,8 @@ body.lock{overflow:hidden}
   .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;margin-left:calc(-1 * max(5vw,16px));margin-right:calc(-1 * max(5vw,16px));padding:0 max(5vw,16px)}
   .chips::-webkit-scrollbar{display:none}
   .chips .chip{flex:0 0 auto}
+  .tiles{margin-left:calc(-1 * max(5vw,16px));margin-right:calc(-1 * max(5vw,16px));padding-left:max(5vw,16px);padding-right:max(5vw,16px);scrollbar-width:none}
+  .tiles::-webkit-scrollbar{display:none}
   /* Exam details become a bottom sheet. */
   .overlay{align-items:flex-end;padding:0;overflow:hidden}
   .sheet{max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;border-radius:18px 18px 0 0;border-width:2px 0 0;padding:0 18px}
@@ -185,7 +203,7 @@ body.lock{overflow:hidden}
 <main class="band" style="padding-top:0"><div class="wrap" id="view"></div></main>
 
 <footer class="band"><div class="wrap">
-  <p><b>Not an official source.</b> Dates tagged <span class="st o">Official</span> come from official calendars or notices, <span class="st r">Reported</span> from education news sites, and <span class="st e">Expected</span> from past years' patterns. Always confirm on the exam's official website before applying. This app isn't affiliated with NTA, UPSC, SSC, RRB or any government body.</p>
+  <p><b>Not an official source.</b> Dates tagged <span class="st o">✓ Official</span> come from official calendars or notices, <span class="st r">Reported</span> from education news sites, and <span class="st e">~ Expected</span> from past years' patterns. Always confirm on the exam's official website before applying. This app isn't affiliated with NTA, UPSC, SSC, RRB or any government body.</p>
   <p>Date updates on Instagram: <a href="https://www.instagram.com/deadline__dost/" target="_blank" rel="noopener">@deadline__dost</a></p>
 </div></footer>
 
@@ -209,7 +227,7 @@ const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","
 const fmt = s => { const d = parse(s); return `${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`; };
 const short = s => fmt(s).replace(/ \d{4}$/, "");
 const ST = {o:"Official", r:"Reported", e:"Expected"};
-const stTag = s => `<span class="st ${ST[s] ? s : "e"}">${ST[s] || "Expected"}</span>`;
+const stTag = s => { const k = ST[s] ? s : "e"; return `<span class="st ${k}">${k === "o" ? "✓ " : k === "e" ? "~ " : ""}${ST[k]}</span>`; };
 const kindLabel = k => k.startsWith("form") ? "Form" : k.startsWith("exam") ? "Exam" : k.startsWith("admit") ? "Admit card" : k.startsWith("result") ? "Result" : "Notice";
 const stars = r => "★".repeat(Math.floor(r)) + (r % 1 ? "½" : "") + "☆".repeat(5 - Math.ceil(r));
 const DIFF = {1:"Low",1.5:"Low–Moderate",2:"Moderate",3:"High",4:"Very High"};
@@ -314,11 +332,52 @@ function renderTicket() {
   const n = days(open || ongoing ? endOf(e) : e.a);
   const what = open ? "form closes" : ongoing ? `${kindLabel(e.k).toLowerCase()} window ends` : e.k.startsWith("form") ? "form opens" : kindLabel(e.k).toLowerCase();
   const html = `<div class="lbl">${mine ? "Next deadline in your exams" : "Next deadline across all exams"} · ${stTag(e.s)}</div>
-    <div class="big">${n === 0 ? "Today" : n + (n === 1 ? " day" : " days")}</div>
+    <div class="big ${cdOf(e).cls}">${n === 0 ? "Today" : (e.s === "e" ? "~" : "") + n + (n === 1 ? " day" : " days")}</div>
     <div class="what">${esc(x.n)}: ${what}</div><div class="meta">${esc(e.t)}</div>
     <div class="row"><button class="btn pri" data-open="${x.id}">View exam</button>${mine ? "" : `<button class="btn" data-follow="${x.id}">Follow</button>`}</div>
     <ul class="next3">${list.slice(1, 4).map(({x, e}) => `<li><span class="d">${esc(short(sortDay(e)))}</span><span>${esc(x.n)} · ${kindLabel(e.k).toLowerCase()} ${stTag(e.s)}</span></li>`).join("")}</ul>`;
   if (t._html !== html) t.innerHTML = t._html = html; // unchanged: leave it, so it doesn't re-animate or re-announce
+}
+
+
+/* ---------- countdowns (one wording and one urgency scale everywhere) ---------- */
+// Urgency: "u" = 2 days or less, "s" = 3–7 days. Only real deadlines (form closing, exam) can be "u".
+function cdOf(e) {
+  const form = e.k.startsWith("form"), open = form && e.a <= TODAY, ongoing = !form && e.a < TODAY;
+  const n = days(open || ongoing ? endOf(e) : e.a), deadline = open || e.k.startsWith("exam");
+  const verb = open ? "Form closes" : form ? "Form opens" : ongoing ? `${kindLabel(e.k)} window ends` : kindLabel(e.k);
+  const tilde = e.s === "e" ? "~" : "";
+  const when = n === 0 ? `${tilde}today` : n === 1 ? `${tilde}tomorrow` : `in ${tilde}${n} days`;
+  const cls = n <= 2 && deadline ? "u" : n <= 7 ? "s" : "";
+  return { n, verb, when, cls, icon: cls === "u" ? "⚠️" : cls === "s" ? "⏰" : "📅" };
+}
+const cdHtml = e => { const c = cdOf(e); return `<span class="cd ${c.cls}"><span aria-hidden="true">${c.icon}</span>${c.verb} ${c.when}</span>`; };
+const nextOf = x => upcoming(new Set([x.id]))[0] || null;
+// "Updated 2 days ago" for dates announced or changed in the last 7 days (from updates.json).
+function updBadge(x, key) {
+  const at = Math.max(0, ...S.updates.filter(u => u.exam === x.id && u.at && (!key || u.key === key)).map(u => u.at));
+  const d = Math.floor((Date.now() - at) / 864e5);
+  if (!at || d > 7 || d < 0) return "";
+  return `<span class="upd">${d === 0 ? "Updated today" : d === 1 ? "Updated yesterday" : `Updated ${d} days ago`}</span>`;
+}
+// Followed exams whose form closes, or exam is, today or tomorrow. Hidden for the day when dismissed.
+function urgentBanner() {
+  if (!S.follows.size) return "";
+  const hid = LS.get("ea-dismiss", {}), gone = hid.day === TODAY ? new Set(hid.keys || []) : new Set();
+  const list = upcoming(S.follows).filter(({e}) => isDate(e.a) && (e.k.startsWith("form") ? e.a <= TODAY && isDate(e.b) : e.k.startsWith("exam")) && cdOf(e).n <= 1)
+    .filter(({x, e}) => !gone.has(`${x.id}:${e.k}`));
+  return list.map(({x, e}) => {
+    const c = cdOf(e), url = safeUrl(x.u), form = e.k.startsWith("form");
+    return `<div class="urgent" role="region" aria-label="Urgent"><span aria-hidden="true">⚠️</span><span class="t">${esc(x.n)}: <b>${c.verb} ${c.when}</b> · ${esc(e.t)} ${stTag(e.s)}</span>
+      ${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${form ? "Apply on official site" : "Official site"} ↗</a>` : ""}<button class="btn" data-dismiss="${x.id}:${e.k}" aria-label="Hide until tomorrow">✕</button></div>`;
+  }).join("");
+}
+function myExams() {
+  if (!S.follows.size) return "";
+  const t = [...S.follows].map(id => ({ x: byId[id], nx: nextOf(byId[id]) })).filter(t => t.x)
+    .sort((p, q) => (p.nx ? sortDay(p.nx.e) : "9999").localeCompare(q.nx ? sortDay(q.nx.e) : "9999"));
+  return `<section class="mine" aria-label="My exams"><h2 class="sec">★ My exams</h2><div class="tiles">${t.map(({x, nx}) =>
+    `<button class="tile" data-open="${x.id}"><b>${esc(x.n)}</b>${nx ? cdHtml(nx.e) : `<span class="cd"><span aria-hidden="true">📅</span>No dates yet</span>`}${updBadge(x)}</button>`).join("")}</div></section>`;
 }
 
 /* ---------- views ---------- */
@@ -326,10 +385,12 @@ const dateLines = x => events(x).map(e => `<div>${kindLabel(e.k)}: ${esc(e.t || 
 const mineChip = () => `<button class="chip" id="mine" aria-pressed="${S.onlyMine}">★ Only my exams (${S.follows.size})</button>`;
 function card(x) {
   const f = S.follows.has(x.id);
-  return `<article class="card"><h3>${esc(x.n)}</h3>
+  const nx = nextOf(x), more = events(x).length - (nx ? 1 : 0);
+  return `<article class="card"><div class="ch"><h3>${esc(x.n)}</h3>${updBadge(x)}</div>
     <div class="meta">${esc(x.by)} · ${esc(x.st)}${x.ag ? " · Age " + esc(x.ag) : ""}</div>
-    <div><span class="stars" aria-label="Rating ${x.r} of 5">${stars(x.r)}</span> <span class="meta">· ${DIFF[x.d]} difficulty</span></div>
-    <div class="dates">${dateLines(x)}</div>
+    ${nx ? `${cdHtml(nx.e)}<div class="next">${kindLabel(nx.e.k)}: ${esc(nx.e.t || fmt(nx.e.a))} ${stTag(nx.e.s)}</div>`
+         : `<span class="cd"><span aria-hidden="true">📅</span>No upcoming dates yet</span>`}
+    ${more > 0 ? `<div class="more">+${more} more date${more === 1 ? "" : "s"} in Details</div>` : ""}
     <div class="acts"><button class="btn ${f ? "on" : ""}" data-follow="${x.id}" aria-pressed="${f}">${f ? "★ Following" : "☆ Follow"}</button><button class="btn" data-open="${x.id}">Details</button></div></article>`;
 }
 // Quick filters: a form open today, or any date in the next 30 days.
@@ -344,7 +405,7 @@ function viewExams() {
   const chip = (v, l) => `<button class="chip" data-stream="${v}" aria-pressed="${S.stream === v}">${l}</button>`;
   const groups = Object.keys(CATS).filter(c => list.some(x => x.c === c));
   const wchip = (v, l) => `<button class="chip" data-when="${v}" aria-pressed="${S.when === v}">${l}</button>`;
-  return `${weekStrip()}<div class="filters search"><input type="search" enterkeyhint="search" autocomplete="off" id="q" placeholder="Search exams, colleges or posts" value="${esc(S.q)}" aria-label="Search exams">
+  return `${myExams()}${weekStrip()}<div class="filters search"><input type="search" enterkeyhint="search" autocomplete="off" id="q" placeholder="Search exams, colleges or posts" value="${esc(S.q)}" aria-label="Search exams">
     <select id="cat" aria-label="Category"><option value="all">All categories</option><option value="admission">College admission</option><option value="job">Government jobs</option>${Object.entries(CATS).map(([k, v]) => `<option value="${k}">${esc(v[0])}</option>`).join("")}</select></div>
     <div class="filters chips">${wchip("open","🟢 Form open now")}${wchip("soon","⏳ Next 30 days")}${mineChip()}${chip("all","All streams")}${chip("PCM","PCM")}${chip("PCB","PCB")}</div>
     ${groups.length ? groups.map(c => `<h2 class="sec">${esc(CATS[c][0])}</h2><div class="grid">${list.filter(x => x.c === c).map(card).join("")}</div>`).join("")
@@ -403,7 +464,7 @@ function render() {
   document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-current", t.dataset.v === S.view));
   $("#admintab").hidden = !IS_ADMIN;
   if (S.view === "admin" && !ADMIN.started) { ADMIN.list = S.updates.map(u => ({...u})); ADMIN.base = ADMIN.list.length; ADMIN.started = true; }
-  $("#view").innerHTML = S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "admin" && IS_ADMIN ? viewAdmin() : viewExams();
+  $("#view").innerHTML = (S.view === "admin" ? "" : urgentBanner()) + (S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "admin" && IS_ADMIN ? viewAdmin() : viewExams());
   if ($("#cat")) $("#cat").value = S.cat;
   if (S.view === "admin" && IS_ADMIN) fillKeys();
   renderTicket();
@@ -444,7 +505,7 @@ function thisWeek() {
 function weekStrip() {
   const w = thisWeek(); if (!w.length) return "";
   return `<div class="week" role="region" aria-label="This week"><b>⏰ This week</b>${w.map(({x, e, n, what}) =>
-    `<button class="wk" data-open="${x.id}"><span>${esc(x.n)}</span> form ${what} ${n === 0 ? "today" : `in ${n} day${n === 1 ? "" : "s"}`} ${stTag(e.s)}</button>`).join("")}</div>`;
+    `<button class="wk" data-open="${x.id}"><span>${esc(x.n)}</span> ${cdHtml(e)} ${stTag(e.s)}</button>`).join("")}</div>`;
 }
 
 /* ---------- add to calendar (.ics) ---------- */
@@ -517,7 +578,7 @@ function openExam(id, fromRoute) {
     <dl><dt>Conducted by</dt><dd>${esc(x.by)}</dd><dt>${CATS[x.c][1] === "job" ? "Posts / outcome" : "Admission to"}</dt><dd>${esc(x.f)}</dd>
     <dt>Eligibility</dt><dd>${esc(x.el)}</dd>${x.ag ? `<dt>Age</dt><dd>${esc(x.ag)} years (approx.)</dd>` : ""}<dt>Stream</dt><dd>${esc(x.st)}</dd>
     <dt>Official website</dt><dd>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url.replace("https://", ""))}</a>` : "Varies by state / body"}</dd></dl>
-    <h3>Dates</h3><table><tbody>${events(x).map(e => `<tr><td>${kindLabel(e.k)}</td><td>${esc(e.t)}</td><td>${stTag(e.s)}</td></tr>`).join("")}</tbody></table>
+    <h3>Dates</h3><table><tbody>${events(x).map(e => `<tr><td>${kindLabel(e.k)}</td><td>${esc(e.t)} ${updBadge(x, e.k)}</td><td>${stTag(e.s)}</td></tr>`).join("")}</tbody></table>
     ${sylHtml(x)}
     <div class="bar"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" data-share="${x.id}">Share</button><button class="btn" data-ics="${x.id}">📅 Add to calendar</button><button class="btn" id="close">Close</button></div>`;
   // A close animation may still be running: cancel it so the sheet stays open.
@@ -603,6 +664,7 @@ document.addEventListener("click", async ev => {
     return render();
   }
   if (b.dataset.stream) { S.stream = b.dataset.stream; return render(); }
+  if (b.dataset.dismiss) { const h = LS.get("ea-dismiss", {}); LS.set("ea-dismiss", { day: TODAY, keys: [...(h.day === TODAY ? h.keys || [] : []), b.dataset.dismiss] }); return render(); }
   if (b.dataset.when) { S.when = S.when === b.dataset.when ? "all" : b.dataset.when; return render(); }
   if (b.id === "mine") { S.onlyMine = !S.onlyMine; return render(); }
   if (b.id === "close") return closeOv();
