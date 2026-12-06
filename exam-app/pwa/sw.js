@@ -1,5 +1,5 @@
 /* Deadline Dost service worker: offline app shell, fresh date feed, background checks. */
-const VERSION = "ea-v12";
+const VERSION = "ea-v13";
 try { importScripts("data.js"); } catch {} // exam names for background notifications
 const SHELL = ["./", "index.html", "data.js", "syllabus.js", "careers.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png"];
 
@@ -15,7 +15,7 @@ self.addEventListener("activate", e => {
 
 self.addEventListener("fetch", e => {
   const url = new URL(e.request.url);
-  if (e.request.method !== "GET" || url.origin !== location.origin) return;
+  if (e.request.method !== "GET" || url.origin !== location.origin || url.pathname.startsWith("/api/")) return; // live server answers, never cached
   if (url.pathname.endsWith("/updates.json")) {
     // Network first, so new dates show at once; fall back to the last copy offline.
     e.respondWith(fetch(e.request).then(r => {

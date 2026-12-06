@@ -2,6 +2,10 @@
 [build]
   publish = "exam-app/pwa"
   command = ""
+  # Each production deploy costs Netlify credits: skip the deploy when nothing the site serves changed
+  # (exit 0 = skip). Docs, research and plans can be pushed for free.
+  # On a first or "clear cache" build both refs are equal, so always deploy then (exit 1 = build).
+  ignore = "if [ \"$CACHED_COMMIT_REF\" = \"$COMMIT_REF\" ]; then exit 1; fi; git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- exam-app/pwa netlify netlify.toml"
 
 # AI counsellor (Phase 2): netlify/functions/chat.mjs answers POST /api/chat.
 # Keys go in Netlify > Site settings > Environment variables (GROQ_API_KEY, optional GEMINI_API_KEY + GEMINI_MODEL), never in this repo.

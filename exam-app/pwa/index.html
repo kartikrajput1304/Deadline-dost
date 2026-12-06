@@ -198,6 +198,12 @@ kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);bo
 .cform{display:flex;gap:8px}
 .cform input{flex:1;min-width:0}
 .cleft{margin:0;font-size:12px}
+.vbtn{align-self:flex-start}
+.vbox{border:2px solid var(--ink);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;font-size:14.5px;line-height:1.45;max-height:55dvh;overflow-y:auto}
+.vbox p{margin:0}
+.vbox label{display:flex;gap:8px;align-items:flex-start}
+.vbox input[type=checkbox]{width:20px;height:20px;flex:none;margin-top:2px}
+.vrow{display:flex;gap:8px;flex-wrap:wrap}
 @media(max-width:700px){.chat{max-width:none;height:100dvh;border-radius:0;border:0;padding:calc(10px + env(safe-area-inset-top,0px)) 14px calc(10px + env(safe-area-inset-bottom,0px))}}
 
 @media(max-width:700px){
@@ -272,6 +278,8 @@ kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);bo
 <div class="overlay chatov" id="chatov" role="dialog" aria-modal="true" aria-labelledby="chatt"><div class="chat" id="chat">
   <div class="chead"><b id="chatt">🤖 Ask Dost <span class="meta">· AI counsellor</span></b><button class="btn" id="chatclose">Close</button></div>
   <p class="cwarn">AI helper, not a certified counsellor. Don't share your name, phone number or marks. Chats aren't saved.</p>
+  <button class="btn vbtn" id="vopen" hidden></button>
+  <div class="vbox" id="vbox" hidden aria-live="polite"></div>
   <div class="cmsgs" id="cmsgs" aria-live="polite"></div>
   <form class="cform" id="cform"><input id="cin" maxlength="500" enterkeyhint="send" autocomplete="off" placeholder="Ask about exams, colleges, careers…" aria-label="Your question"><button class="btn pri" id="csend">Send</button></form>
   <p class="meta cleft" id="cleft"></p>
@@ -705,7 +713,7 @@ function openChat(exam, fromRoute) {
   if (!fromRoute && location.hash !== "#chat") { history.pushState(null, "", location.pathname + location.search + "#chat"); CHAT.pushed = true; }
   $("#chatov").classList.add("show"); document.body.classList.add("lock");
   if (CHAT.exam && !$("#cin").value) $("#cin").value = `About ${byId[CHAT.exam].n}: `;
-  drawChat();
+  drawChat(); voiceButton();
   if (matchMedia("(pointer:fine)").matches || CHAT.exam) $("#cin").focus({ preventScroll: true });
 }
 function closeChat(fromRoute) {
@@ -720,6 +728,87 @@ function closeChat(fromRoute) {
 addEventListener("online", () => $("#chatov").classList.contains("show") && drawChat());
 addEventListener("offline", () => $("#chatov").classList.contains("show") && drawChat());
 document.addEventListener("submit", ev => { if (ev.target.id === "cform") { ev.preventDefault(); sendChat($("#cin").value); } });
+
+/* ---------- paid voice counsellor (server: netlify/functions/voice.mjs; payment on Razorpay's own page) ----------
+   !! Consent wording below is a placeholder: it needs the lawyer's review before VOICE_ENABLED is turned on. */
+const VOICE = { info: null, loading: null, polling: false }; // info: null = not asked yet, false = off (asked once per page load)
+const voiceSaved = () => { const v = LS.get("ea-voice", null); return v && /^plink_[A-Za-z0-9]{6,40}$/.test(v.link || "") && Date.now() - (v.at || 0) < 3 * 864e5 ? v : null; };
+async function voiceInfo() {
+  if (VOICE.info !== null) return VOICE.info;
+  VOICE.loading = VOICE.loading || fetch("/api/voice/info", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const j = await VOICE.loading; VOICE.loading = null;
+  if (j) VOICE.info = j.enabled ? { price: Math.round(+j.price) || 0, minutes: Math.round(+j.minutes) || 0, free: +j.free || 0 } : false;
+  return VOICE.info || null;
+}
+async function voiceButton() {
+  const i = await voiceInfo(), btn = $("#vopen");
+  if (VOICE.info) VOICE.info = null; // ask again next time: free slots change
+  btn.hidden = !(i && i.price > 0) && !voiceSaved();
+  btn.textContent = voiceSaved() ? "🎙 Your paid voice call" : i ? `🎙 Talk to a counsellor by voice · ₹${i.price} · ${i.minutes} min` : "";
+}
+function voiceShow(html) { const v = $("#vbox"); v.innerHTML = html; v.hidden = !html; }
+function voiceOffer() {
+  const i = VOICE.info; if (!i) return;
+  if (!i.free) return voiceShow(`<p>Someone is talking to the voice counsellor right now. Please try again in a few minutes.</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`);
+  voiceShow(`<p><b>🎙 Voice counsellor: ₹${i.price} for ${i.minutes} minutes</b></p>
+    <p class="meta">You talk to an AI voice in your browser, not a human. Payment is on Razorpay's secure page. We don't keep a recording or transcript of the call. If the call fails in the first 2 minutes because of a problem on our side, you can ask for a refund.</p>
+    <label><input type="checkbox" id="vc1"> <span>I understand this is an AI voice, not a certified counsellor, and I won't share my name, phone number or marks.</span></label>
+    <label><input type="checkbox" id="vc2"> <span>I am 18 or older, or my parent or guardian has agreed to this payment and call.</span></label>
+    <div class="vrow"><button class="btn pri" id="vpay" disabled>Pay ₹${i.price}</button><button class="btn" data-vclose="1">Cancel</button></div>`);
+}
+async function voicePay() {
+  if (!$("#vc1")?.checked || !$("#vc2")?.checked) return;
+  $("#vpay").disabled = true; $("#vpay").textContent = "Opening Razorpay…";
+  try {
+    const r = await fetch("/api/voice/order", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ consent: true, guardian: true }) });
+    const j = await r.json().catch(() => ({}));
+    if (j.pay && /^https:\/\/(rzp\.io|[a-z0-9.-]*razorpay\.com)\//.test(j.pay)) {
+      // Saved before leaving, so a closed tab can still find the call: the 🎙 button then confirms this payment.
+      if (/^plink_[A-Za-z0-9]{6,40}$/.test(j.link || "")) LS.set("ea-voice", { link: j.link, at: Date.now() });
+      return location.assign(j.pay);
+    }
+    voiceShow(`<p>${j.error === "busy" ? "The voice counsellor is busy right now. Please try again in a few minutes." : j.error === "limit" || j.error === "resting" ? "Voice calls are full for today. Please try again tomorrow." : "Couldn't start the payment. Please try again."}</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`);
+  } catch { voiceShow(`<p>Couldn't reach the server. Check your internet and try again.</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`); }
+}
+const VOICE_ERR = {
+  used: "This payment's call has already been used. If it ended early because of a problem, contact us with the time of the call.",
+  expired: "This payment link expired before payment finished. No money was taken for it.",
+  bad: "We couldn't match this payment. If money was taken, contact us with the time of payment.",
+  old: "This payment is more than 3 days old. If you didn't get your call, contact us with the time of payment.",
+};
+async function voiceConfirm() {
+  const v = voiceSaved(); if (!v || VOICE.polling) return;
+  VOICE.polling = true; voiceShow(`<p>Confirming your payment with Razorpay…</p>`);
+  let msg = "";
+  for (let n = 0; n < 12; n++) {
+    try {
+      const r = await fetch("/api/voice/session", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ link: v.link }) });
+      const j = await r.json().catch(() => ({}));
+      if (j.url && /^https:\/\//.test(j.url)) {
+        VOICE.polling = false;
+        return voiceShow(`<p><b>Payment received ✓</b> Your ${Math.round(+j.minutes) || ""} minute call is ready. It opens on a new page and asks for your microphone. If the line is busy, wait a minute and tap the button again.</p>
+          <div class="vrow"><a class="btn pri" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Start your call</a><button class="btn" data-vclose="1">Close</button></div>`);
+      }
+      if (VOICE_ERR[j.error]) { if (j.error !== "bad") LS.set("ea-voice", null); msg = VOICE_ERR[j.error]; break; }
+      if (j.error !== "pending") msg = "The voice counsellor can't be reached right now. Your payment is safe: tap Try again in a minute.";
+      if (j.error !== "pending" && n >= 2) break;
+    } catch { msg = "Couldn't reach the server. Check your internet, then tap Try again."; }
+    await new Promise(ok => setTimeout(ok, 3000));
+  }
+  VOICE.polling = false;
+  voiceShow(`<p>${msg || "Razorpay hasn't confirmed the payment yet. If you paid, tap Try again in a minute."}</p><div class="vrow">${voiceSaved() ? `<button class="btn pri" data-vretry="1">Try again</button>` : ""}<button class="btn" data-vclose="1">Close</button></div>`);
+  voiceButton();
+}
+document.addEventListener("change", ev => { if (ev.target.id === "vc1" || ev.target.id === "vc2") $("#vpay").disabled = !($("#vc1").checked && $("#vc2").checked); });
+// Back from Razorpay: ?voice=back&razorpay_payment_link_id=plink_... (this may open in a new tab; we only trust the server's check)
+{
+  const q = new URLSearchParams(location.search), link = q.get("razorpay_payment_link_id") || "";
+  if (q.get("voice") === "back") {
+    if (/^plink_[A-Za-z0-9]{6,40}$/.test(link)) LS.set("ea-voice", { link, at: Date.now() });
+    history.replaceState(null, "", location.pathname + "#chat");
+    if (voiceSaved()) setTimeout(() => voiceConfirm(), 0);
+  }
+}
 
 /* ---------- syllabus & exam pattern (data in syllabus.js) ---------- */
 function sylHtml(x) {
@@ -931,6 +1020,10 @@ document.addEventListener("click", async ev => {
   }
   if (b.dataset.ask) return sendChat(b.dataset.ask);
   if (b.id === "chatclose") return closeChat();
+  if (b.id === "vopen") { const i = await voiceInfo(); return voiceSaved() ? voiceConfirm() : i && voiceOffer(); }
+  if (b.id === "vpay") return voicePay();
+  if (b.dataset.vclose) return voiceShow("");
+  if (b.dataset.vretry) return voiceConfirm();
   if (b.dataset.carretry) {
     careersFailed = false;
     if (b.closest(".car")) return fillCareers(b.closest(".car"));
