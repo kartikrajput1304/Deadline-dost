@@ -84,6 +84,15 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,Consolas,monospace
 .urgent{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 14px;margin:0 0 14px;border-radius:12px;border:2px solid var(--urg);background:var(--card)}
 .urgent .t{flex:1 1 220px}.urgent .t b{color:var(--urg)}
 a.btn{display:inline-flex;align-items:center;text-decoration:none}
+.steps{margin-top:16px;border:1px solid var(--line);border-radius:10px;padding:4px 14px 8px}
+.steps h3{margin:10px 0 8px;font-size:16px}
+.step{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.step input{width:22px;height:22px;min-height:0;margin:0;accent-color:var(--o)}
+.pbar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-bottom:4px}
+.pbar span{display:block;height:100%;background:var(--o);transition:width .25s ease-out}
+.prog{font-size:12px;font-weight:700;color:var(--o)}
+.confetti{position:fixed;width:8px;height:12px;border-radius:2px;z-index:20;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.pbar span{transition:none}}
 .stars{color:var(--pinkink);white-space:nowrap;letter-spacing:1px}
 .sec{margin:22px 0 10px;font-size:15px;color:var(--mute);font-weight:600}
 .list{display:grid;gap:8px}
@@ -152,6 +161,7 @@ body.lock{overflow:hidden}
   header.top nav .tab .ti{display:block;font-size:20px;line-height:1.1}
   header.top nav .badge{position:absolute;top:4px;left:calc(50% + 6px);margin:0}
   .toast{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+  body.lock .toast{bottom:calc(150px + env(safe-area-inset-bottom,0px))}
   /* Filter chips scroll sideways in one row instead of stacking. */
   .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;margin-left:calc(-1 * max(5vw,16px));margin-right:calc(-1 * max(5vw,16px));padding:0 max(5vw,16px)}
   .chips::-webkit-scrollbar{display:none}
@@ -234,14 +244,14 @@ const DIFF = {1:"Low",1.5:"Low–Moderate",2:"Moderate",3:"High",4:"Very High"};
 const byId = Object.fromEntries(E.map(x => [x.id, x]));
 const isDate = v => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
 
-const S = { follows: new Set(), seen: new Set(), lastRead: 0, updates: [], view: "exams", q: "", cat: "all", stream: "all", when: "all", onlyMine: false, reminded: {}, feedAt: "" };
+const S = { follows: new Set(), seen: new Set(), lastRead: 0, updates: [], view: "exams", q: "", cat: "all", stream: "all", when: "all", onlyMine: false, reminded: {}, feedAt: "", check: {} };
 const IS_ADMIN = new URLSearchParams(location.search).has("admin");
 
 /* ---------- storage (this phone only) ---------- */
 const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
              set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 function save() {
-  const st = { follows: [...S.follows], seen: [...S.seen], lastRead: S.lastRead, reminded: S.reminded };
+  const st = { follows: [...S.follows], seen: [...S.seen], lastRead: S.lastRead, reminded: S.reminded, check: S.check };
   LS.set("ea-state", st);
   // Mirror to the cache so the service worker can check for updates in the background.
   if ("caches" in self) caches.open("ea-state").then(c => c.put("state.json", new Response(JSON.stringify(st), {headers: {"Content-Type": "application/json"}}))).catch(() => {});
@@ -284,20 +294,29 @@ function upcoming(ids) {
   for (const x of E) { if (ids && !ids.has(x.id)) continue; for (const e of events(x)) if (e.a && endOf(e) >= TODAY) out.push({x, e}); }
   return out.sort((p, q) => sortDay(p.e).localeCompare(sortDay(q.e)));
 }
+// Kind, practical tips shown with reminders and notifications.
+const TIPS = {
+  closes: "Keep your photo, signature and ID proof ready, and apply on the official site. You've got this 👍",
+  opens: "Get your documents ready now so you can apply early and calmly.",
+  exam: "All the best! Carry your admit card and a photo ID, and reach the centre early.",
+};
+const submitted = id => !!(S.check[id] && S.check[id].sub);
 function reminders() {
   const out = [];
   for (const {x, e} of upcoming(S.follows)) {
+    if (e.k.startsWith("form") && submitted(x.id)) continue; // form already submitted: no more nagging about it
     let t = "";
     if (e.k.startsWith("form") && e.a <= TODAY && e.b && days(e.b) <= 7) t = days(e.b) === 0 ? "Form closes today" : `Form closes in ${days(e.b)} day${days(e.b) === 1 ? "" : "s"}`;
     else if (e.k.startsWith("form") && e.a > TODAY && days(e.a) <= 3) t = `Form opens in ${days(e.a)} day${days(e.a) === 1 ? "" : "s"}`;
     else if (e.k.startsWith("exam") && e.a >= TODAY && days(e.a) <= 3) t = days(e.a) === 0 ? "Exam today" : `Exam in ${days(e.a)} day${days(e.a) === 1 ? "" : "s"}`;
-    if (t) out.push({x, e, title: t, key: `${x.id}:${e.k}:${TODAY}`});
+    const tip = t.startsWith("Form closes") ? TIPS.closes : t.startsWith("Form opens") ? TIPS.opens : TIPS.exam;
+    if (t) out.push({x, e, title: t, tip, key: `${x.id}:${e.k}:${TODAY}`});
   }
   return out;
 }
 function alerts() {
   const dayStart = parse(TODAY).getTime(); // reminders are per day: "Mark all as read" clears today's
-  const out = reminders().map(r => ({reminder: true, unread: S.lastRead < dayStart, x: r.x, title: r.title, body: r.e.t, s: r.e.s}));
+  const out = reminders().map(r => ({reminder: true, unread: S.lastRead < dayStart, x: r.x, title: r.title, body: `${r.e.t}. ${r.tip}`, s: r.e.s}));
   for (const u of [...S.updates].sort((p, q) => q.at - p.at)) if (S.follows.has(u.exam))
     out.push({at: u.at, unread: u.at > S.lastRead, x: byId[u.exam], title: `${kindLabel(u.key)} date announced`, body: u.text, s: u.status, link: u.link, note: u.note});
   return out;
@@ -318,7 +337,7 @@ function notifyNew(first) {
   if (!first) for (const u of fresh) showNote(`${byId[u.exam].n}: ${kindLabel(u.key).toLowerCase()} date`, u.text, u.id);
   if (!first && fresh.length) toast(`New date for ${byId[fresh[0].exam].n}`);
   for (const u of S.updates) S.seen.add(u.id);
-  for (const r of reminders()) if (!S.reminded[r.key]) { S.reminded[r.key] = 1; showNote(`${r.x.n}: ${r.title.toLowerCase()}`, r.e.t, r.key); }
+  for (const r of reminders()) if (!S.reminded[r.key]) { S.reminded[r.key] = 1; showNote(`${r.x.n}: ${r.title.toLowerCase()}`, `${r.e.t}. ${r.tip}`, r.key); }
   for (const k of Object.keys(S.reminded)) if (!k.endsWith(TODAY)) delete S.reminded[k];
   save();
 }
@@ -365,7 +384,7 @@ function urgentBanner() {
   if (!S.follows.size) return "";
   const hid = LS.get("ea-dismiss", {}), gone = hid.day === TODAY ? new Set(hid.keys || []) : new Set();
   const list = upcoming(S.follows).filter(({e}) => isDate(e.a) && (e.k.startsWith("form") ? e.a <= TODAY && isDate(e.b) : e.k.startsWith("exam")) && cdOf(e).n <= 1)
-    .filter(({x, e}) => !gone.has(`${x.id}:${e.k}`));
+    .filter(({x, e}) => !gone.has(`${x.id}:${e.k}`) && !(e.k.startsWith("form") && submitted(x.id)));
   return list.map(({x, e}) => {
     const c = cdOf(e), url = safeUrl(x.u), form = e.k.startsWith("form");
     return `<div class="urgent" role="region" aria-label="Urgent"><span aria-hidden="true">⚠️</span><span class="t">${esc(x.n)}: <b>${c.verb} ${c.when}</b> · ${esc(e.t)} ${stTag(e.s)}</span>
@@ -377,7 +396,34 @@ function myExams() {
   const t = [...S.follows].map(id => ({ x: byId[id], nx: nextOf(byId[id]) })).filter(t => t.x)
     .sort((p, q) => (p.nx ? sortDay(p.nx.e) : "9999").localeCompare(q.nx ? sortDay(q.nx.e) : "9999"));
   return `<section class="mine" aria-label="My exams"><h2 class="sec">★ My exams</h2><div class="tiles">${t.map(({x, nx}) =>
-    `<button class="tile" data-open="${x.id}"><b>${esc(x.n)}</b>${nx ? cdHtml(nx.e) : `<span class="cd"><span aria-hidden="true">📅</span>No dates yet</span>`}${updBadge(x)}</button>`).join("")}</div></section>`;
+    `<button class="tile" data-open="${x.id}"><b>${esc(x.n)}</b>${nx ? cdHtml(nx.e) : `<span class="cd"><span aria-hidden="true">📅</span>No dates yet</span>`}${progHtml(x.id)}${updBadge(x)}</button>`).join("")}</div></section>`;
+}
+
+
+/* ---------- application checklist (saved on this phone; no streaks, nothing to lose) ---------- */
+const STEPS = [["reg", "Registered on the official portal"], ["fee", "Application fee paid"], ["sub", "Form submitted"], ["adm", "Admit card downloaded"]];
+const doneCount = id => STEPS.filter(([k]) => S.check[id] && S.check[id][k]).length;
+function checklistHtml(x) {
+  if (!S.follows.has(x.id)) return `<div class="steps"><h3>Your application</h3><p class="meta">Follow this exam to keep a checklist of your application steps here.</p></div>`;
+  const c = S.check[x.id] || {}, n = doneCount(x.id);
+  return `<div class="steps"><h3>Your application <span class="meta">· ${n} of ${STEPS.length} done</span></h3>
+    <div class="pbar" role="img" aria-label="${n} of ${STEPS.length} steps done"><span style="width:${n / STEPS.length * 100}%"></span></div>
+    ${STEPS.map(([k, l]) => `<label class="step"><input type="checkbox" data-step="${k}" data-exam="${x.id}" ${c[k] ? "checked" : ""}> ${l}</label>`).join("")}
+    <p class="meta">Saved only on this phone. Ticking “Form submitted” stops form reminders for this exam.</p></div>`;
+}
+const progHtml = id => { const n = doneCount(id); return n ? `<span class="prog">✓ ${n}/${STEPS.length} steps</span>` : ""; };
+// A short, quiet celebration (skipped when the phone asks for reduced motion).
+function celebrate(from) {
+  toast("Nice! Form submitted – one less thing to worry about 🎉");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || !from.animate) return;
+  const r = from.getBoundingClientRect(), cols = ["#e0005f", "#ff8a4c", "#f2b84b", "#56b4e9", "#6fdc98"];
+  for (let i = 0; i < 26; i++) {
+    const p = document.createElement("span"); p.className = "confetti"; p.style.background = cols[i % cols.length];
+    p.style.left = r.left + r.width / 2 + "px"; p.style.top = r.top + r.height / 2 + "px"; document.body.appendChild(p);
+    const a = Math.random() * Math.PI * 2, d = 60 + Math.random() * 90;
+    p.animate([{ transform: "translate(-50%,-50%) rotate(0)", opacity: 1 }, { transform: `translate(${Math.cos(a) * d}px,${Math.sin(a) * d + 40}px) rotate(${Math.random() * 540}deg)`, opacity: 0 }],
+      { duration: 700 + Math.random() * 300, easing: "cubic-bezier(.2,.7,.3,1)" }).onfinish = () => p.remove();
+  }
 }
 
 /* ---------- views ---------- */
@@ -579,6 +625,7 @@ function openExam(id, fromRoute) {
     <dt>Eligibility</dt><dd>${esc(x.el)}</dd>${x.ag ? `<dt>Age</dt><dd>${esc(x.ag)} years (approx.)</dd>` : ""}<dt>Stream</dt><dd>${esc(x.st)}</dd>
     <dt>Official website</dt><dd>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url.replace("https://", ""))}</a>` : "Varies by state / body"}</dd></dl>
     <h3>Dates</h3><table><tbody>${events(x).map(e => `<tr><td>${kindLabel(e.k)}</td><td>${esc(e.t)} ${updBadge(x, e.k)}</td><td>${stTag(e.s)}</td></tr>`).join("")}</tbody></table>
+    ${checklistHtml(x)}
     ${sylHtml(x)}
     <div class="bar"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" data-share="${x.id}">Share</button><button class="btn" data-ics="${x.id}">📅 Add to calendar</button><button class="btn" id="close">Close</button></div>`;
   // A close animation may still be running: cancel it so the sheet stays open.
@@ -659,7 +706,7 @@ document.addEventListener("click", async ev => {
   if (b.dataset.follow) {
     const id = b.dataset.follow, on = !S.follows.has(id);
     on ? S.follows.add(id) : S.follows.delete(id); save();
-    toast(on ? `Following ${byId[id].n}.${self.Notification?.permission === "granted" ? "" : " Turn on notifications to get phone alerts."}` : `Stopped following ${byId[id].n}.`);
+    toast(on ? `Following ${byId[id].n} ⭐ We'll remind you before every deadline.${self.Notification?.permission === "granted" ? "" : " Turn on notifications to get them on your phone."}` : `Stopped following ${byId[id].n}. You can follow it again any time.`);
     if ($("#ov").classList.contains("show")) openExam(id);
     return render();
   }
@@ -684,7 +731,17 @@ document.addEventListener("input", ev => { if (ev.target.id === "q") {
   // If the list was scrolled past, jump back to the first result so the search box stays where it is.
   const v = $("#view"), hh = $("header.top").offsetHeight; if (v.getBoundingClientRect().top < hh) scrollTo(0, v.getBoundingClientRect().top + scrollY - hh - 8);
 } });
-document.addEventListener("change", ev => { if (ev.target.id === "cat") { S.cat = ev.target.value; render(); } if (ev.target.id === "fx") fillKeys(); });
+document.addEventListener("change", ev => {
+  const st = ev.target.dataset && ev.target.dataset.step;
+  if (st && byId[ev.target.dataset.exam]) {
+    const id = ev.target.dataset.exam; S.check[id] = { ...(S.check[id] || {}), [st]: ev.target.checked }; save();
+    const sh = $("#sheet"), n = doneCount(id), h = sh.querySelector(".steps h3 .meta"), bar = sh.querySelector(".pbar");
+    if (h) h.textContent = `· ${n} of ${STEPS.length} done`;
+    if (bar) { bar.setAttribute("aria-label", `${n} of ${STEPS.length} steps done`); bar.firstElementChild.style.width = n / STEPS.length * 100 + "%"; }
+    if (st === "sub" && ev.target.checked) celebrate(ev.target);
+    render(); return;
+  }
+  if (ev.target.id === "cat") { S.cat = ev.target.value; render(); } if (ev.target.id === "fx") fillKeys(); });
 document.addEventListener("keydown", ev => {
   if (!$("#ov").classList.contains("show")) return;
   if (ev.key === "Escape") return closeOv();
@@ -740,7 +797,7 @@ document.addEventListener("visibilitychange", () => { if (document.visibilitySta
 
 /* ---------- start ---------- */
 const st = LS.get("ea-state", null);
-if (st) { S.follows = new Set((st.follows || []).filter(id => byId[id])); S.seen = new Set(st.seen || []); S.lastRead = st.lastRead || 0; S.reminded = st.reminded || {}; }
+if (st) { S.follows = new Set((st.follows || []).filter(id => byId[id])); S.seen = new Set(st.seen || []); S.lastRead = st.lastRead || 0; S.reminded = st.reminded || {}; S.check = st.check && typeof st.check === "object" ? st.check : {}; }
 const firstRun = !st;
 $("#count").textContent = E.length;
 $("#offline").hidden = navigator.onLine !== false;
