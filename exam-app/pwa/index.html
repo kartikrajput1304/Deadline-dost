@@ -101,17 +101,69 @@ th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertic
 .offline[hidden]{display:none}
 footer{font-size:13px;color:var(--mute)}
 @media (prefers-reduced-motion:no-preference){.ticket .big{animation:pop .5s ease-out}@keyframes pop{from{transform:scale(.9);opacity:.3}}}
-@media(max-width:700px){.hero{grid-template-columns:1fr}.item{grid-template-columns:78px minmax(0,1fr)}.item .act{grid-column:1/-1}.form{grid-template-columns:1fr}.sheet dl{grid-template-columns:1fr}.sheet dt{margin-top:6px}.brand span{display:none}}
+
+/* ---------- phone feel ---------- */
+/* No grey tap flash (every control has its own pressed state below); no font inflation in landscape. */
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* Taps fire straight away (no double-tap-zoom wait). */
+button,a,summary,select{touch-action:manipulation}
+/* Holding a finger on a control doesn't select its label; exam text stays copyable. */
+button,summary,.tab{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+/* Pressed state shows the moment a finger lands, not when it lifts. */
+.btn,.chip,.wk,.tab{transition:transform .1s ease-out,background-color .1s,opacity .1s}
+.btn:active,.chip:active,.wk:active{transform:scale(.97)}
+.tab:active{opacity:1;background:rgba(223,241,247,.22)}
+.syl summary:active{opacity:.7}
+/* While exam details are open the list behind stays put. */
+body.lock{overflow:hidden}
+.overlay{overscroll-behavior:contain}
+.sheet{position:relative}
+.grab{display:none}
+.sheet .bar{position:sticky;bottom:0;background:var(--card);margin:16px -22px -22px;padding:12px 22px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);border-radius:0 0 12px 12px;display:flex;gap:8px;flex-wrap:wrap}
+/* Search stays reachable while scrolling the list. */
+.search{position:sticky;top:var(--hh,56px);z-index:4;background:var(--bg);padding:8px 0;margin-top:-8px;flex-wrap:nowrap}
+.search input[type=search]{flex:1 1 auto;min-width:0}
+.search select{flex:0 1 auto;max-width:45%}
+.tab .ti{display:none}
+.tab[hidden]{display:none!important}
+
+@media(max-width:700px){
+  .hero{grid-template-columns:1fr}.item{grid-template-columns:78px minmax(0,1fr)}.item .act{grid-column:1/-1}.form{grid-template-columns:1fr}.sheet dl{grid-template-columns:1fr}.sheet dt{margin-top:6px}
+  /* Tabs move to the bottom, in thumb reach, like an app. */
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+  header.top nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#06222e;border-top:1px solid #1d4a5c;padding:4px 4px env(safe-area-inset-bottom,0px)}
+  header.top nav .tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:12px;padding:6px 4px;min-height:56px;position:relative}
+  header.top nav .tab .ti{display:block;font-size:20px;line-height:1.1}
+  header.top nav .badge{position:absolute;top:4px;left:calc(50% + 6px);margin:0}
+  .toast{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+  /* Filter chips scroll sideways in one row instead of stacking. */
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;margin-left:calc(-1 * max(5vw,16px));margin-right:calc(-1 * max(5vw,16px));padding:0 max(5vw,16px)}
+  .chips::-webkit-scrollbar{display:none}
+  .chips .chip{flex:0 0 auto}
+  /* Exam details become a bottom sheet. */
+  .overlay{align-items:flex-end;padding:0;overflow:hidden}
+  .sheet{max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;border-radius:18px 18px 0 0;border-width:2px 0 0;padding:0 18px}
+  .sheet .bar{margin:16px -18px 0;padding-left:18px;padding-right:18px;border-radius:0}
+  .sheet .bar .btn{flex:1 1 auto}
+  .grab{display:flex;justify-content:center;align-items:center;position:sticky;top:0;z-index:1;height:32px;margin:0 -18px 2px;background:var(--card);touch-action:none;cursor:grab}
+  .grab::before{content:"";width:42px;height:5px;border-radius:3px;background:var(--line)}
+}
+@media(max-width:700px) and (prefers-reduced-motion:no-preference){
+  .overlay.show .sheet{animation:up .28s cubic-bezier(.32,.72,0,1)}
+  @keyframes up{from{transform:translateY(100%)}}
+  .overlay.show{animation:fade .2s ease-out}
+  @keyframes fade{from{background:rgba(3,20,28,0)}}
+}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <span class="brand"><img src="icons/icon-192.png" alt=""><span>Deadline Dost</span></span>
   <nav aria-label="Main">
-    <button class="tab" data-v="exams">Exams</button>
-    <button class="tab" data-v="calendar">Calendar</button>
-    <button class="tab" data-v="alerts">Alerts<span class="badge" id="badge" hidden></span></button>
-    <button class="tab" data-v="admin" id="admintab" hidden>Admin</button>
+    <button class="tab" data-v="exams"><span class="ti" aria-hidden="true">📋</span>Exams</button>
+    <button class="tab" data-v="calendar"><span class="ti" aria-hidden="true">📅</span>Calendar</button>
+    <button class="tab" data-v="alerts"><span class="ti" aria-hidden="true">🔔</span>Alerts<span class="badge" id="badge" hidden></span></button>
+    <button class="tab" data-v="admin" id="admintab" hidden><span class="ti" aria-hidden="true">🛠️</span>Admin</button>
   </nav>
 </div></header>
 <div class="offline" id="offline" hidden>You're offline. Showing the dates saved on this phone.</div>
@@ -164,7 +216,7 @@ const DIFF = {1:"Low",1.5:"Low–Moderate",2:"Moderate",3:"High",4:"Very High"};
 const byId = Object.fromEntries(E.map(x => [x.id, x]));
 const isDate = v => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
 
-const S = { follows: new Set(), seen: new Set(), lastRead: 0, updates: [], view: "exams", q: "", cat: "all", stream: "all", onlyMine: false, reminded: {}, feedAt: "" };
+const S = { follows: new Set(), seen: new Set(), lastRead: 0, updates: [], view: "exams", q: "", cat: "all", stream: "all", when: "all", onlyMine: false, reminded: {}, feedAt: "" };
 const IS_ADMIN = new URLSearchParams(location.search).has("admin");
 
 /* ---------- storage (this phone only) ---------- */
@@ -274,18 +326,23 @@ function card(x) {
     <div class="dates">${dateLines(x)}</div>
     <div class="acts"><button class="btn ${f ? "on" : ""}" data-follow="${x.id}" aria-pressed="${f}">${f ? "★ Following" : "☆ Follow"}</button><button class="btn" data-open="${x.id}">Details</button></div></article>`;
 }
+// Quick filters: a form open today, or any date in the next 30 days.
+const formOpen = x => events(x).some(e => e.k.startsWith("form") && isDate(e.a) && e.a <= TODAY && isDate(e.b) && e.b >= TODAY);
+const soon = x => events(x).some(e => isDate(e.a) && endOf(e) >= TODAY && days(sortDay(e)) <= 30);
+const whenOk = x => S.when === "open" ? formOpen(x) : S.when === "soon" ? soon(x) : true;
 function viewExams() {
   const q = S.q.toLowerCase();
   const list = E.filter(x => (S.cat === "all" || x.c === S.cat || CATS[x.c][1] === S.cat)
     && (S.stream === "all" || x.st.includes(S.stream) || x.st.startsWith("Any"))
-    && (!S.onlyMine || S.follows.has(x.id)) && (!q || (x.n + " " + x.f + " " + x.by).toLowerCase().includes(q)));
+    && (!S.onlyMine || S.follows.has(x.id)) && whenOk(x) && (!q || (x.n + " " + x.f + " " + x.by).toLowerCase().includes(q)));
   const chip = (v, l) => `<button class="chip" data-stream="${v}" aria-pressed="${S.stream === v}">${l}</button>`;
   const groups = Object.keys(CATS).filter(c => list.some(x => x.c === c));
-  return `${weekStrip()}<div class="filters"><input type="search" id="q" placeholder="Search exams, colleges or posts" value="${esc(S.q)}" aria-label="Search exams">
+  const wchip = (v, l) => `<button class="chip" data-when="${v}" aria-pressed="${S.when === v}">${l}</button>`;
+  return `${weekStrip()}<div class="filters search"><input type="search" enterkeyhint="search" autocomplete="off" id="q" placeholder="Search exams, colleges or posts" value="${esc(S.q)}" aria-label="Search exams">
     <select id="cat" aria-label="Category"><option value="all">All categories</option><option value="admission">College admission</option><option value="job">Government jobs</option>${Object.entries(CATS).map(([k, v]) => `<option value="${k}">${esc(v[0])}</option>`).join("")}</select></div>
-    <div class="filters">${chip("all","All streams")}${chip("PCM","PCM")}${chip("PCB","PCB")}${mineChip()}</div>
+    <div class="filters chips">${wchip("open","🟢 Form open now")}${wchip("soon","⏳ Next 30 days")}${mineChip()}${chip("all","All streams")}${chip("PCM","PCM")}${chip("PCB","PCB")}</div>
     ${groups.length ? groups.map(c => `<h2 class="sec">${esc(CATS[c][0])}</h2><div class="grid">${list.filter(x => x.c === c).map(card).join("")}</div>`).join("")
-      : `<div class="empty">No exams match. ${S.onlyMine ? "You haven't followed any exams yet: tap <b>Follow</b> on an exam card." : "Try a different search or filter."}</div>`}`;
+      : `<div class="empty">No exams match. ${S.when !== "all" ? `<button class="btn" data-when="${S.when}">Show all dates</button> ` : ""}${S.onlyMine ? "You haven't followed any exams yet: tap <b>Follow</b> on an exam card." : "Try a different search or filter."}</div>`}`;
 }
 function viewCalendar() {
   const list = upcoming(S.onlyMine && S.follows.size ? S.follows : null);
@@ -431,34 +488,55 @@ async function shareExam(id) {
 }
 
 /* ---------- exam details (each exam has its own link: #exam/<id>) ---------- */
-let pushedExam = false;
+let pushedExam = false, backPending = false, openAfterBack = null;
 function openExam(id, fromRoute) {
   const x = byId[id]; if (!x) return;
+  // Closing just went "back" in history and the browser hasn't finished: open this once it has.
+  if (backPending && !fromRoute) { openAfterBack = id; return; }
   if (!fromRoute && location.hash !== "#exam/" + id) {
     const h = location.pathname + location.search + "#exam/" + id;
     if (location.hash.startsWith("#exam/")) history.replaceState(null, "", h); else { history.pushState(null, "", h); pushedExam = true; }
   }
   const f = S.follows.has(id), url = safeUrl(x.u);
-  $("#sheet").innerHTML = `<h2 id="ovt" style="font-size:26px">${esc(x.n)}</h2>
+  $("#sheet").innerHTML = `<div class="grab" aria-hidden="true"></div><h2 id="ovt" style="font-size:26px">${esc(x.n)}</h2>
     <div><span class="stars">${stars(x.r)}</span> <span class="meta">· ${DIFF[x.d]} difficulty · ${esc(x.w)}</span></div>
     <dl><dt>Conducted by</dt><dd>${esc(x.by)}</dd><dt>${CATS[x.c][1] === "job" ? "Posts / outcome" : "Admission to"}</dt><dd>${esc(x.f)}</dd>
     <dt>Eligibility</dt><dd>${esc(x.el)}</dd>${x.ag ? `<dt>Age</dt><dd>${esc(x.ag)} years (approx.)</dd>` : ""}<dt>Stream</dt><dd>${esc(x.st)}</dd>
     <dt>Official website</dt><dd>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url.replace("https://", ""))}</a>` : "Varies by state / body"}</dd></dl>
     <h3>Dates</h3><table><tbody>${events(x).map(e => `<tr><td>${kindLabel(e.k)}</td><td>${esc(e.t)}</td><td>${stTag(e.s)}</td></tr>`).join("")}</tbody></table>
     ${sylHtml(x)}
-    <div class="row" style="margin-top:16px"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" data-share="${x.id}">Share</button><button class="btn" data-ics="${x.id}">📅 Add to calendar</button><button class="btn" id="close">Close</button></div>`;
-  $("#ov").classList.add("show"); $("#close").focus();
+    <div class="bar"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" data-share="${x.id}">Share</button><button class="btn" data-ics="${x.id}">📅 Add to calendar</button><button class="btn" id="close">Close</button></div>`;
+  // A close animation may still be running: cancel it so the sheet stays open.
+  if (hideT) { clearTimeout(hideT); hideT = 0; const ov = $("#ov"), sh = $("#sheet"); ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }
+  const wasOpen = $("#ov").classList.contains("show");
+  $("#ov").classList.add("show"); document.body.classList.add("lock");
+  if (!wasOpen) { $("#sheet").scrollTop = 0; $("#ov").scrollTop = 0; $("#close").focus({ preventScroll: true }); }
+}
+let hideT = 0;
+const animate = () => matchMedia("(max-width:700px) and (prefers-reduced-motion:no-preference)").matches;
+function hideOv() {
+  const ov = $("#ov"), sh = $("#sheet");
+  document.body.classList.remove("lock"); clearTimeout(hideT); hideT = 0;
+  if (!ov.classList.contains("show") || !animate()) { ov.classList.remove("show"); sh.style.transform = ""; return; }
+  // Slide the sheet down from wherever the finger left it, then hide.
+  sh.style.transition = "transform .22s cubic-bezier(.32,.72,0,1)"; sh.style.transform = "translateY(100%)";
+  ov.style.transition = "background-color .22s"; ov.style.backgroundColor = "rgba(3,20,28,0)";
+  hideT = setTimeout(() => { hideT = 0; ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }, 220);
 }
 function closeOv(fromRoute) {
-  $("#ov").classList.remove("show");
+  hideOv();
   if (fromRoute) { pushedExam = false; return; }
   if (location.hash.startsWith("#exam/")) {
-    if (pushedExam) { pushedExam = false; history.back(); }
+    if (pushedExam) { pushedExam = false; backPending = true; history.back(); }
     else history.replaceState(null, "", location.pathname + location.search + "#" + S.view);
   }
 }
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
+  if (backPending) {
+    backPending = false; const next = openAfterBack; openAfterBack = null;
+    if (!h.startsWith("exam/")) { go(h); if (next) openExam(next); return; }
+  }
   if (h.startsWith("exam/")) {
     const id = h.slice(5);
     if (!byId[id]) return go("exams");
@@ -499,6 +577,7 @@ document.addEventListener("click", async ev => {
     return render();
   }
   if (b.dataset.stream) { S.stream = b.dataset.stream; return render(); }
+  if (b.dataset.when) { S.when = S.when === b.dataset.when ? "all" : b.dataset.when; return render(); }
   if (b.id === "mine") { S.onlyMine = !S.onlyMine; return render(); }
   if (b.id === "close") return closeOv();
   if (b.id === "markread") { S.lastRead = Date.now(); save(); return render(); }
@@ -512,7 +591,11 @@ document.addEventListener("click", async ev => {
   if (b.id === "copy") { try { await navigator.clipboard.writeText($("#json").value); toast("Copied. Paste it into updates.json on your website."); } catch { $("#json").select(); toast("Select all and copy the text."); } return; }
   if (b.id === "undo") { ADMIN.list.pop(); return render(); }
 });
-document.addEventListener("input", ev => { if (ev.target.id === "q") { S.q = ev.target.value; const pos = ev.target.selectionStart; render(); const q = $("#q"); q.focus(); q.setSelectionRange(pos, pos); } });
+document.addEventListener("input", ev => { if (ev.target.id === "q") {
+  S.q = ev.target.value; const pos = ev.target.selectionStart; render(); const q = $("#q"); q.focus({ preventScroll: true }); q.setSelectionRange(pos, pos);
+  // If the list was scrolled past, jump back to the first result so the search box stays where it is.
+  const v = $("#view"), hh = $("header.top").offsetHeight; if (v.getBoundingClientRect().top < hh) scrollTo(0, v.getBoundingClientRect().top + scrollY - hh - 8);
+} });
 document.addEventListener("change", ev => { if (ev.target.id === "cat") { S.cat = ev.target.value; render(); } if (ev.target.id === "fx") fillKeys(); });
 document.addEventListener("keydown", ev => { if (ev.key === "Escape") closeOv(); });
 document.addEventListener("submit", ev => {
@@ -526,6 +609,32 @@ document.addEventListener("submit", ev => {
   render(); toast("Added. Copy the new updates.json and publish it.");
 });
 addEventListener("hashchange", route);
+
+/* ---------- swipe the exam sheet down to close (phone) ---------- */
+{
+  let y0 = null, t0 = 0, dy = 0, id = null;
+  const sh = $("#sheet");
+  sh.addEventListener("pointerdown", ev => {
+    if (!ev.target.closest(".grab") || !matchMedia("(max-width:700px)").matches) return;
+    y0 = ev.clientY; t0 = ev.timeStamp; dy = 0; id = ev.pointerId; try { sh.setPointerCapture(id); } catch {} sh.style.transition = "none";
+  });
+  sh.addEventListener("pointermove", ev => {
+    if (y0 === null || ev.pointerId !== id) return;
+    dy = Math.max(0, ev.clientY - y0); sh.style.transform = `translateY(${dy}px)`;
+  });
+  const end = ev => {
+    if (y0 === null || ev.pointerId !== id) return;
+    const v = dy / Math.max(1, ev.timeStamp - t0); y0 = null;
+    if (ev.type === "pointerup" && (dy > 110 || (dy > 40 && v > 0.6))) return closeOv();
+    sh.style.transition = "transform .25s cubic-bezier(.32,.72,0,1)"; sh.style.transform = "";
+  };
+  sh.addEventListener("pointerup", end); sh.addEventListener("pointercancel", end);
+}
+/* Header height, so the sticky search sits just under it. */
+{
+  const h = $("header.top"), set = () => document.documentElement.style.setProperty("--hh", h.offsetHeight + "px");
+  set(); if ("ResizeObserver" in self) new ResizeObserver(set).observe(h); else addEventListener("resize", set);
+}
 addEventListener("online", () => { $("#offline").hidden = true; loadFeed(false); });
 addEventListener("offline", () => { $("#offline").hidden = false; });
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") loadFeed(false); });
