@@ -1,0 +1,4 @@
+# Netlify settings for Deadline Dost: no build step, serve the PWA folder as-is.
+[build]
+  publish = "exam-app/pwa"
+  command = ""
