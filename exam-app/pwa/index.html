@@ -110,8 +110,8 @@ button,a,summary,select{touch-action:manipulation}
 /* Holding a finger on a control doesn't select its label; exam text stays copyable. */
 button,summary,.tab{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 /* Pressed state shows the moment a finger lands, not when it lifts. */
-.btn,.chip,.wk,.tab{transition:transform .1s ease-out,background-color .1s,opacity .1s}
-.btn:active,.chip:active,.wk:active{transform:scale(.97)}
+@media (prefers-reduced-motion:no-preference){.btn,.chip,.wk,.tab{transition:transform .1s ease-out,background-color .1s,opacity .1s}.btn:active,.chip:active,.wk:active{transform:scale(.97)}}
+@media (prefers-reduced-motion:reduce){.btn:active,.chip:active,.wk:active{opacity:.75}}
 .tab:active{opacity:1;background:rgba(223,241,247,.22)}
 .syl summary:active{opacity:.7}
 /* While exam details are open the list behind stays put. */
@@ -276,7 +276,8 @@ function reminders() {
   return out;
 }
 function alerts() {
-  const out = reminders().map(r => ({reminder: true, unread: true, x: r.x, title: r.title, body: r.e.t, s: r.e.s}));
+  const dayStart = parse(TODAY).getTime(); // reminders are per day: "Mark all as read" clears today's
+  const out = reminders().map(r => ({reminder: true, unread: S.lastRead < dayStart, x: r.x, title: r.title, body: r.e.t, s: r.e.s}));
   for (const u of [...S.updates].sort((p, q) => q.at - p.at)) if (S.follows.has(u.exam))
     out.push({at: u.at, unread: u.at > S.lastRead, x: byId[u.exam], title: `${kindLabel(u.key)} date announced`, body: u.text, s: u.status, link: u.link, note: u.note});
   return out;
@@ -306,8 +307,10 @@ function notifyNew(first) {
 function renderTicket() {
   const mine = S.follows.size ? S.follows : null, list = upcoming(mine), t = $("#ticket");
   if (!list.length) { t.innerHTML = `<div class="lbl">Next deadline</div><div class="what">Nothing upcoming</div>`; return; }
-  const {x, e} = list[0], open = e.k.startsWith("form") && e.a <= TODAY, n = days(open ? endOf(e) : e.a);
-  const what = open ? "form closes" : e.k.startsWith("form") ? "form opens" : kindLabel(e.k).toLowerCase();
+  const {x, e} = list[0], open = e.k.startsWith("form") && e.a <= TODAY;
+  const ongoing = !e.k.startsWith("form") && e.a < TODAY; // e.g. an exam window that has started: count down to its end
+  const n = days(open || ongoing ? endOf(e) : e.a);
+  const what = open ? "form closes" : ongoing ? `${kindLabel(e.k).toLowerCase()} window ends` : e.k.startsWith("form") ? "form opens" : kindLabel(e.k).toLowerCase();
   t.innerHTML = `<div class="lbl">${mine ? "Next deadline in your exams" : "Next deadline across all exams"} · ${stTag(e.s)}</div>
     <div class="big">${n === 0 ? "Today" : n + (n === 1 ? " day" : " days")}</div>
     <div class="what">${esc(x.n)}: ${what}</div><div class="meta">${esc(e.t)}</div>
@@ -342,7 +345,7 @@ function viewExams() {
     <select id="cat" aria-label="Category"><option value="all">All categories</option><option value="admission">College admission</option><option value="job">Government jobs</option>${Object.entries(CATS).map(([k, v]) => `<option value="${k}">${esc(v[0])}</option>`).join("")}</select></div>
     <div class="filters chips">${wchip("open","🟢 Form open now")}${wchip("soon","⏳ Next 30 days")}${mineChip()}${chip("all","All streams")}${chip("PCM","PCM")}${chip("PCB","PCB")}</div>
     ${groups.length ? groups.map(c => `<h2 class="sec">${esc(CATS[c][0])}</h2><div class="grid">${list.filter(x => x.c === c).map(card).join("")}</div>`).join("")
-      : `<div class="empty">No exams match. ${S.when !== "all" ? `<button class="btn" data-when="${S.when}">Show all dates</button> ` : ""}${S.onlyMine ? "You haven't followed any exams yet: tap <b>Follow</b> on an exam card." : "Try a different search or filter."}</div>`}`;
+      : `<div class="empty">No exams match. ${S.when !== "all" ? `<button class="btn" data-when="${S.when}">Show all dates</button> ` : ""}${S.onlyMine && !S.follows.size ? "You haven't followed any exams yet: tap <b>Follow</b> on an exam card." : "Try a different search or filter."}</div>`}`;
 }
 function viewCalendar() {
   const list = upcoming(S.onlyMine && S.follows.size ? S.follows : null);
@@ -510,18 +513,23 @@ function openExam(id, fromRoute) {
   if (hideT) { clearTimeout(hideT); hideT = 0; const ov = $("#ov"), sh = $("#sheet"); ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }
   const wasOpen = $("#ov").classList.contains("show");
   $("#ov").classList.add("show"); document.body.classList.add("lock");
-  if (!wasOpen) { $("#sheet").scrollTop = 0; $("#ov").scrollTop = 0; $("#close").focus({ preventScroll: true }); }
+  if (!wasOpen) { opener = document.activeElement; openerKey = opener?.dataset?.open || ""; $("#sheet").scrollTop = 0; $("#ov").scrollTop = 0; $("#close").focus({ preventScroll: true }); }
 }
-let hideT = 0;
+let hideT = 0, opener = null, openerKey = "";
+// Put keyboard focus back on the button that opened the details (the list may have been redrawn meanwhile).
+const refocus = () => {
+  const el = (opener && opener.isConnected && opener !== document.body && opener) || (openerKey && document.querySelector(`main button[data-open="${CSS.escape(openerKey)}"]`));
+  if (el) el.focus({ preventScroll: true });
+};
 const animate = () => matchMedia("(max-width:700px) and (prefers-reduced-motion:no-preference)").matches;
 function hideOv() {
   const ov = $("#ov"), sh = $("#sheet");
   document.body.classList.remove("lock"); clearTimeout(hideT); hideT = 0;
-  if (!ov.classList.contains("show") || !animate()) { ov.classList.remove("show"); sh.style.transform = ""; return; }
+  if (!ov.classList.contains("show") || !animate()) { const was = ov.classList.contains("show"); ov.classList.remove("show"); sh.style.transform = sh.style.transition = ""; if (was) refocus(); return; }
   // Slide the sheet down from wherever the finger left it, then hide.
   sh.style.transition = "transform .22s cubic-bezier(.32,.72,0,1)"; sh.style.transform = "translateY(100%)";
   ov.style.transition = "background-color .22s"; ov.style.backgroundColor = "rgba(3,20,28,0)";
-  hideT = setTimeout(() => { hideT = 0; ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }, 220);
+  hideT = setTimeout(() => { hideT = 0; refocus(); ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }, 220);
 }
 function closeOv(fromRoute) {
   hideOv();
@@ -532,10 +540,11 @@ function closeOv(fromRoute) {
   }
 }
 function route() {
-  const h = decodeURIComponent(location.hash.slice(1));
+  let h = location.hash.slice(1);
+  try { h = decodeURIComponent(h); } catch {} // a broken link like #% must not stop the app
   if (backPending) {
     backPending = false; const next = openAfterBack; openAfterBack = null;
-    if (!h.startsWith("exam/")) { go(h); if (next) openExam(next); return; }
+    if (!h.startsWith("exam/")) { go(h); if (next) openExam(next); else refocus(); return; }
   }
   if (h.startsWith("exam/")) {
     const id = h.slice(5);
@@ -552,7 +561,7 @@ function go(v) { S.view = ["exams","calendar","alerts","admin"].includes(v) ? v 
 /* ---------- install & notification buttons ---------- */
 let installEvt = null;
 const standalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
-const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); // iPadOS reports a Mac
 function setupButtons() {
   $("#install").hidden = !installEvt || standalone();
   $("#iosHint").hidden = !(isIOS && !standalone());
@@ -582,7 +591,7 @@ document.addEventListener("click", async ev => {
   if (b.id === "close") return closeOv();
   if (b.id === "markread") { S.lastRead = Date.now(); save(); return render(); }
   if (b.id === "refresh") { toast("Checking for new dates…"); return loadFeed(false); }
-  if (b.id === "install" && installEvt) { installEvt.prompt(); const r = await installEvt.userChoice.catch(() => null); if (r?.outcome === "accepted") installEvt = null; return setupButtons(); }
+  if (b.id === "install" && installEvt) { const ev = installEvt; installEvt = null; ev.prompt(); setupButtons(); await ev.userChoice.catch(() => null); return; } // the prompt can be shown only once per event
   if (b.id === "notif") {
     try { const p = await Notification.requestPermission(); toast(p === "granted" ? "Notifications are on." : "Notifications are off. You can still see alerts in the Alerts tab."); if (p === "granted") showNote("Notifications are on", "You'll be alerted when dates are announced for exams you follow.", "welcome"); }
     catch { toast("This browser can't show notifications."); }
@@ -626,7 +635,7 @@ addEventListener("hashchange", route);
     if (y0 === null || ev.pointerId !== id) return;
     const v = dy / Math.max(1, ev.timeStamp - t0); y0 = null;
     if (ev.type === "pointerup" && (dy > 110 || (dy > 40 && v > 0.6))) return closeOv();
-    sh.style.transition = "transform .25s cubic-bezier(.32,.72,0,1)"; sh.style.transform = "";
+    sh.style.transition = matchMedia("(prefers-reduced-motion:reduce)").matches ? "" : "transform .25s cubic-bezier(.32,.72,0,1)"; sh.style.transform = "";
   };
   sh.addEventListener("pointerup", end); sh.addEventListener("pointercancel", end);
 }

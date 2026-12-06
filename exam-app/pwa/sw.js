@@ -1,5 +1,5 @@
 /* Deadline Dost service worker: offline app shell, fresh date feed, background checks. */
-const VERSION = "ea-v5";
+const VERSION = "ea-v6";
 const SHELL = ["./", "index.html", "data.js", "syllabus.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png"];
 
 self.addEventListener("install", e => {
