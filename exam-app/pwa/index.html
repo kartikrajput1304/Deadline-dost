@@ -100,6 +100,7 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .item .when{font-weight:800;font-size:15px;white-space:nowrap}
 .item .when small{display:block;font-weight:500;font-size:12px;color:var(--mute)}
 .item.unread{border-left:5px solid var(--act)}
+.empty p{margin:0 0 10px}.empty p:last-child{margin-bottom:0}
 .empty{background:var(--card);border:1.5px dashed var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--mute)}
 .note{font-size:13px;color:var(--mute);margin-top:8px}
 .overlay{position:fixed;inset:0;background:rgba(3,20,28,.55);display:none;align-items:flex-start;justify-content:center;padding:4vh 12px;z-index:9;overflow:auto}
@@ -150,6 +151,15 @@ body.lock{overflow:hidden}
 .search input[type=search]{flex:1 1 auto;min-width:0}
 .search select{flex:0 1 auto;max-width:45%}
 .tab .ti{display:none}
+/* Text size: reading areas scale; header and bottom tabs stay put */
+:root{--z:1}
+.band,#sheet{zoom:var(--z)}
+.search{top:calc(var(--hh,56px) / var(--z))}
+.tsize{font-weight:800;letter-spacing:-.5px}
+/* Keyboard hint only where there is a keyboard and mouse */
+.kbd-hint{display:none}
+@media (hover:hover) and (pointer:fine){.kbd-hint{display:block}}
+kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--card)}
 .tab[hidden]{display:none!important}
 
 @media(max-width:700px){
@@ -170,7 +180,7 @@ body.lock{overflow:hidden}
   .tiles::-webkit-scrollbar{display:none}
   /* Exam details become a bottom sheet. */
   .overlay{align-items:flex-end;padding:0;overflow:hidden}
-  .sheet{max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;border-radius:18px 18px 0 0;border-width:2px 0 0;padding:0 18px}
+  .sheet{max-height:calc(92dvh / var(--z));overflow-y:auto;overscroll-behavior:contain;border-radius:18px 18px 0 0;border-width:2px 0 0;padding:0 18px}
   .sheet .bar{margin:16px -18px 0;padding-left:18px;padding-right:18px;border-radius:0}
   .sheet .bar .btn{flex:1 1 auto}
   .grab{display:flex;justify-content:center;align-items:center;position:sticky;top:0;z-index:1;height:32px;margin:0 -18px 2px;background:var(--card);touch-action:none;cursor:grab}
@@ -187,6 +197,7 @@ body.lock{overflow:hidden}
 <body>
 <header class="top"><div class="wrap">
   <span class="brand"><img src="icons/icon-192.png" alt=""><span>Deadline Dost</span></span>
+  <button class="tab tsize" id="tsize" aria-label="Text size: Normal" title="Text size">Aa</button>
   <nav aria-label="Main">
     <button class="tab" data-v="exams"><span class="ti" aria-hidden="true">📋</span>Exams</button>
     <button class="tab" data-v="calendar"><span class="ti" aria-hidden="true">📅</span>Calendar</button>
@@ -214,6 +225,7 @@ body.lock{overflow:hidden}
 
 <footer class="band"><div class="wrap">
   <p><b>Not an official source.</b> Dates tagged <span class="st o">✓ Official</span> come from official calendars or notices, <span class="st r">Reported</span> from education news sites, and <span class="st e">~ Expected</span> from past years' patterns. Always confirm on the exam's official website before applying. This app isn't affiliated with NTA, UPSC, SSC, RRB or any government body.</p>
+  <p class="kbd-hint">Keyboard: <kbd>/</kbd> search · <kbd>f</kbd> follow · <kbd>←</kbd> <kbd>→</kbd> previous / next exam · <kbd>Esc</kbd> close · <kbd>?</kbd> this list</p>
   <p>Date updates on Instagram: <a href="https://www.instagram.com/deadline__dost/" target="_blank" rel="noopener">@deadline__dost</a></p>
 </div></footer>
 
@@ -455,13 +467,13 @@ function viewExams() {
     <select id="cat" aria-label="Category"><option value="all">All categories</option><option value="admission">College admission</option><option value="job">Government jobs</option>${Object.entries(CATS).map(([k, v]) => `<option value="${k}">${esc(v[0])}</option>`).join("")}</select></div>
     <div class="filters chips">${wchip("open","🟢 Form open now")}${wchip("soon","⏳ Next 30 days")}${mineChip()}${chip("all","All streams")}${chip("PCM","PCM")}${chip("PCB","PCB")}</div>
     ${groups.length ? groups.map(c => `<h2 class="sec">${esc(CATS[c][0])}</h2><div class="grid">${list.filter(x => x.c === c).map(card).join("")}</div>`).join("")
-      : `<div class="empty">No exams match. ${S.when !== "all" ? `<button class="btn" data-when="${S.when}">Show all dates</button> ` : ""}${S.onlyMine && !S.follows.size ? "You haven't followed any exams yet: tap <b>Follow</b> on an exam card." : "Try a different search or filter."}</div>`}`;
+      : `<div class="empty"><p>${S.onlyMine && !S.follows.size ? "You haven't followed any exams yet. Tap <b>☆ Follow</b> on the exams you're taking and they'll show up here." : "No exams match these filters. Try fewer filters or a shorter search."}</p><button class="btn pri" data-clear="1">Show all exams</button></div>`}`;
 }
 function viewCalendar() {
   const list = upcoming(S.onlyMine && S.follows.size ? S.follows : null);
   let month = "", html = `<div class="filters">${mineChip()}<button class="btn" id="icsmine">📅 Add my exams to calendar</button></div>`;
-  if (S.onlyMine && !S.follows.size) return html + `<div class="empty">You haven't followed any exams yet: tap <b>Follow</b> on an exam card in the <b>Exams</b> tab.</div>`;
-  if (!list.length) return html + `<div class="empty">No upcoming dates.</div>`;
+  if (S.onlyMine && !S.follows.size) return html + `<div class="empty"><p>Follow the exams you're taking and their dates will line up here, month by month.</p><button class="btn pri" data-v="exams">Choose exams</button></div>`;
+  if (!list.length) return html + `<div class="empty"><p>No upcoming dates right now. New dates appear here as soon as they're announced.</p></div>`;
   html += `<div class="list">`;
   for (const {x, e} of list) {
     const d = sortDay(e), m = d.slice(0, 7), open = e.k.startsWith("form") && e.a <= TODAY;
@@ -474,8 +486,8 @@ function viewCalendar() {
 function viewAlerts() {
   const list = alerts();
   const top = `<div class="filters"><button class="btn" id="markread">Mark all as read</button><button class="btn" id="refresh">Check for new dates</button></div>`;
-  if (!S.follows.size) return top + `<div class="empty">Follow exams on the <b>Exams</b> tab. You'll get a notification when their dates are announced, and reminders before forms close.</div>`;
-  if (!list.length) return top + `<div class="empty">No alerts yet for your ${S.follows.size} followed exam${S.follows.size === 1 ? "" : "s"}. You'll get one when a date is announced, and reminders when a form closes within 7 days, or a form opens or an exam is within 3 days.</div>`;
+  if (!S.follows.size) return top + `<div class="empty"><p>Follow your exams and we'll tell you the moment their dates are out, and remind you before forms close.</p><button class="btn pri" data-v="exams">Choose exams</button></div>`;
+  if (!list.length) return top + `<div class="empty"><p>All quiet for your ${S.follows.size} exam${S.follows.size === 1 ? "" : "s"} 🙂</p><p>We'll tell you when a date is announced, and remind you when a form closes within 7 days, or a form opens or an exam is within 3 days.</p></div>`;
   return top + `<div class="list">${list.map(a => `<div class="item ${a.unread ? "unread" : ""}">
     <div class="when">${a.reminder ? "Reminder" : a.at ? esc(short(localDate(new Date(a.at)))) : "Update"}<small>${a.reminder ? "deadline" : "update"}</small></div>
     <div><b>${esc(a.x.n)}: ${esc(a.title)}</b> ${stTag(a.s)}<div class="meta">${esc(a.body)}${a.note ? " · " + esc(a.note) : ""}</div>${a.link ? `<a href="${esc(a.link)}" target="_blank" rel="noopener">Official notice</a>` : ""}</div>
@@ -517,6 +529,7 @@ function render() {
   const n = alerts().filter(a => a.unread).length, b = $("#badge"); b.hidden = !n; b.textContent = n;
   if ("setAppBadge" in navigator) (n ? navigator.setAppBadge(n) : navigator.clearAppBadge()).catch(() => {});
   setupButtons();
+  motion();
 }
 /* ---------- syllabus & exam pattern (data in syllabus.js) ---------- */
 function sylHtml(x) {
@@ -680,7 +693,20 @@ function route() {
   if ($("#ov").classList.contains("show")) closeOv(true);
   go(h);
 }
-function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 3200); }
+function toast(m, ms = 3200) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), ms); }
+// Small, functional motion after a redraw: the star pops when you follow, cards fade in after a filter change.
+function motion() {
+  const pop = S.pop, fade = S.fade; S.pop = null; S.fade = false;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || !document.body.animate) return;
+  if (pop) document.querySelectorAll(`[data-follow="${CSS.escape(pop)}"]`).forEach(b => b.animate([{ transform: "scale(1)" }, { transform: "scale(1.12)" }, { transform: "scale(1)" }], { duration: 260, easing: "cubic-bezier(.3,.7,.4,1)" }));
+  if (fade) document.querySelectorAll("#view .card").forEach((c, i) => i < 24 && c.animate([{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 180, delay: Math.min(i, 8) * 15, easing: "ease-out", fill: "backwards" }));
+}
+/* ---------- text size ---------- */
+const SIZES = [["Normal", 1], ["Large", 1.15], ["Extra large", 1.3]];
+function applySize(i, announce) {
+  const [l, z] = SIZES[i] || SIZES[0]; document.documentElement.style.setProperty("--z", z);
+  $("#tsize").setAttribute("aria-label", `Text size: ${l}`); if (announce) toast(`Text size: ${l}`);
+}
 function go(v) { S.view = ["exams","calendar","alerts"].includes(v) || (v === "admin" && IS_ADMIN) ? v : "exams"; if (location.hash.slice(1) !== S.view) history.replaceState(null, "", location.pathname + location.search + "#" + S.view); render(); }
 
 /* ---------- install & notification buttons ---------- */
@@ -706,15 +732,18 @@ document.addEventListener("click", async ev => {
   if (b.dataset.follow) {
     const id = b.dataset.follow, on = !S.follows.has(id);
     on ? S.follows.add(id) : S.follows.delete(id); save();
+    if (on) { S.pop = id; try { navigator.vibrate && navigator.vibrate(15); } catch {} } // light tap on Android
     toast(on ? `Following ${byId[id].n} ⭐ We'll remind you before every deadline.${self.Notification?.permission === "granted" ? "" : " Turn on notifications to get them on your phone."}` : `Stopped following ${byId[id].n}. You can follow it again any time.`);
     if ($("#ov").classList.contains("show")) openExam(id);
     return render();
   }
-  if (b.dataset.stream) { S.stream = b.dataset.stream; return render(); }
+  if (b.dataset.clear) { S.q = ""; S.cat = "all"; S.stream = "all"; S.when = "all"; S.onlyMine = false; S.fade = true; return render(); }
+  if (b.dataset.stream) { S.stream = b.dataset.stream; S.fade = true; return render(); }
   if (b.dataset.dismiss) { const h = LS.get("ea-dismiss", {}); LS.set("ea-dismiss", { day: TODAY, keys: [...(h.day === TODAY ? h.keys || [] : []), b.dataset.dismiss] }); return render(); }
-  if (b.dataset.when) { S.when = S.when === b.dataset.when ? "all" : b.dataset.when; return render(); }
-  if (b.id === "mine") { S.onlyMine = !S.onlyMine; return render(); }
+  if (b.dataset.when) { S.when = S.when === b.dataset.when ? "all" : b.dataset.when; S.fade = true; return render(); }
+  if (b.id === "mine") { S.onlyMine = !S.onlyMine; S.fade = true; return render(); }
   if (b.id === "close") return closeOv();
+  if (b.id === "tsize") { const i = ((LS.get("ea-size", 0) || 0) + 1) % SIZES.length; LS.set("ea-size", i); return applySize(i, true); }
   if (b.id === "markread") { S.lastRead = Date.now(); save(); return render(); }
   if (b.id === "refresh") { toast("Checking for new dates…"); return loadFeed(false); }
   if (b.id === "install" && installEvt) { const ev = installEvt; installEvt = null; ev.prompt(); setupButtons(); await ev.userChoice.catch(() => null); return; } // the prompt can be shown only once per event
@@ -741,7 +770,7 @@ document.addEventListener("change", ev => {
     if (st === "sub" && ev.target.checked) celebrate(ev.target);
     render(); return;
   }
-  if (ev.target.id === "cat") { S.cat = ev.target.value; render(); } if (ev.target.id === "fx") fillKeys(); });
+  if (ev.target.id === "cat") { S.cat = ev.target.value; S.fade = true; render(); } if (ev.target.id === "fx") fillKeys(); });
 document.addEventListener("keydown", ev => {
   if (!$("#ov").classList.contains("show")) return;
   if (ev.key === "Escape") return closeOv();
@@ -764,6 +793,23 @@ document.addEventListener("submit", ev => {
   render(); toast("Added. Copy the new updates.json and publish it.");
 });
 addEventListener("hashchange", route);
+
+/* ---------- keyboard shortcuts (computer) ---------- */
+document.addEventListener("keydown", ev => {
+  if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.defaultPrevented) return;
+  const t = ev.target;
+  if (t.closest && t.closest("input,textarea,select,[contenteditable]")) { if (ev.key === "Escape" && t.id === "q") t.blur(); return; }
+  const open = $("#ov").classList.contains("show");
+  if (ev.key === "/" && !open) { ev.preventDefault(); if (S.view !== "exams") go("exams"); const q = $("#q"); q.focus(); q.select(); }
+  else if (ev.key === "?") { ev.preventDefault(); toast("Keyboard: / search · f follow · ← → previous / next exam · Esc close · ? this list", 7000); }
+  else if (open && (ev.key === "f" || ev.key === "F")) { ev.preventDefault(); $("#sheet [data-follow]")?.click(); }
+  else if (open && (ev.key === "ArrowRight" || ev.key === "ArrowLeft")) {
+    // Move through the exams in the order they're listed now (falls back to all exams)
+    const ids = [...new Set([...document.querySelectorAll("#view [data-open]")].map(b => b.dataset.open))], list = ids.length ? ids : E.map(x => x.id);
+    const i = list.indexOf(shownExam), next = list[(i + (ev.key === "ArrowRight" ? 1 : -1) + list.length) % list.length];
+    if (next) { ev.preventDefault(); openExam(next); }
+  }
+});
 
 /* ---------- swipe the exam sheet down to close (phone) ---------- */
 {
@@ -799,6 +845,7 @@ document.addEventListener("visibilitychange", () => { if (document.visibilitySta
 const st = LS.get("ea-state", null);
 if (st) { S.follows = new Set((st.follows || []).filter(id => byId[id])); S.seen = new Set(st.seen || []); S.lastRead = st.lastRead || 0; S.reminded = st.reminded || {}; S.check = st.check && typeof st.check === "object" ? st.check : {}; }
 const firstRun = !st;
+applySize(LS.get("ea-size", 0) || 0);
 $("#count").textContent = E.length;
 $("#offline").hidden = navigator.onLine !== false;
 route();
