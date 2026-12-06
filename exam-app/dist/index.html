@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exam Alerts After 12th</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, trustworthy exam notice board for students and parents.
+   IDEA: the college notice board — a strip of pinned deadlines with a live countdown.
+   PICTURE: the countdown ticket for the next deadline, then the working exam list.
+   COLOUR and TYPE: ice ground, deep ink, one hot-pink accent; Space Grotesk + Inter.
+   LAYOUT: sticky tab bar, hero ticket row, filters, card grid; stacks on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--card:light-dark(#ffffff,#0d3141);--ink:light-dark(#06222e,#e3f3f8);--mute:light-dark(#3f5f6c,#9cc0cc);--line:light-dark(#b9dbe6,#1d4a5c);--pink:#ff2e7e;--pinkink:light-dark(#c4004f,#ff6fa5);--o:light-dark(#11703a,#6fdc98);--r:light-dark(#1d5aa8,#8fb9f2);--e:light-dark(#5b6b72,#a9bcc3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Space Grotesk",Inter,sans-serif}
+h1{font-size:clamp(28px,4.2vw,44px);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:22px;margin:0 0 12px}
+a{color:var(--pinkink)}
+.band{padding:clamp(20px,3.4vw,44px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.top{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
+header.top .wrap{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px max(5vw,16px)}
+.brand{font:700 17px "Space Grotesk",sans-serif;margin-right:auto}
+.tab{background:none;border:0;color:inherit;font:600 15px Inter,sans-serif;padding:10px 12px;min-height:44px;border-radius:8px;cursor:pointer;opacity:.75}
+.tab[aria-current=true]{opacity:1;background:color-mix(in srgb,var(--bg) 16%,transparent)}
+.tab:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.badge[hidden]{display:none}
+.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:10px;background:var(--pink);color:#fff;font-size:12px;text-align:center}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(16px,3vw,40px);align-items:center}
+.lede{color:var(--mute);margin:10px 0 0;max-width:60ch}
+.ticket{background:var(--card);border-radius:14px;padding:20px 22px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--pink);position:relative}
+.ticket .lbl{font-size:13px;color:var(--mute)}
+.ticket .big{font-size:clamp(44px,7vw,76px);line-height:1;font-weight:700;color:var(--pinkink)}
+.ticket .what{font:700 20px "Space Grotesk",sans-serif;margin-top:6px}
+.ticket .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.next3{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1px dashed var(--line)}
+.next3 li{display:flex;gap:10px;font-size:14px;padding:3px 0}
+.next3 .d{font-weight:700;white-space:nowrap;min-width:72px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+input[type=search],select,input[type=date],input[type=text],input[type=url],textarea{font:16px Inter,sans-serif;padding:10px 12px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+input[type=search]{flex:1 1 220px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:8px 14px;min-height:44px;font:500 14px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.card h3{font-size:18px;margin:0;line-height:1.2}
+.card .meta{font-size:13px;color:var(--mute)}
+.card .dates{font-size:14px;display:grid;gap:3px;margin-top:2px}
+.card .acts{display:flex;gap:8px;margin-top:auto;padding-top:8px}
+.btn{font:600 14px Inter,sans-serif;border-radius:10px;padding:9px 14px;min-height:44px;cursor:pointer;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.btn.pri{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn.on{background:var(--ink);color:var(--bg)}
+.st{font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;border:1px solid currentColor;white-space:nowrap;vertical-align:1px}
+.st.o{color:var(--o)}.st.r{color:var(--r)}.st.e{color:var(--e)}
+.stars{color:var(--pinkink);white-space:nowrap;letter-spacing:1px}
+.sec{margin:22px 0 10px;font-size:15px;color:var(--mute);font-weight:600}
+.list{display:grid;gap:8px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px;align-items:center}
+.item .when{font:700 15px "Space Grotesk",sans-serif;white-space:nowrap}
+.item .when small{display:block;font:500 12px Inter,sans-serif;color:var(--mute)}
+.item.unread{border-left:5px solid var(--pink)}
+.empty{background:var(--card);border:1.5px dashed var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.overlay{position:fixed;inset:0;background:rgba(3,20,28,.55);display:none;align-items:flex-start;justify-content:center;padding:4vh 12px;z-index:9;overflow:auto}
+.overlay.show{display:flex}
+.sheet{background:var(--card);color:var(--ink);border-radius:14px;max-width:760px;width:100%;padding:22px;border:2px solid var(--ink)}
+.sheet dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 14px;margin:14px 0}
+.sheet dt{color:var(--mute);font-size:14px}.sheet dd{margin:0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:var(--card);padding:16px;border-radius:12px;border:1px solid var(--line)}
+.form label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.form .full{grid-column:1/-1}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;z-index:10;display:none;max-width:92vw}
+.toast.show{display:block}
+footer{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:no-preference){.ticket .big{animation:pop .5s ease-out}@keyframes pop{from{transform:scale(.9);opacity:.3}}}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.item{grid-template-columns:80px minmax(0,1fr)}.item .act{grid-column:1/-1}.form{grid-template-columns:1fr}.sheet dl{grid-template-columns:1fr}.sheet dt{margin-top:6px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <span class="brand">Exam Alerts · Class 12 Science</span>
+  <nav aria-label="Main">
+    <button class="tab" data-v="exams">Exams</button>
+    <button class="tab" data-v="calendar">Calendar</button>
+    <button class="tab" data-v="alerts">Alerts<span class="badge" id="badge" hidden></span></button>
+    <button class="tab" data-v="admin" id="admintab" hidden>Admin</button>
+  </nav>
+</div></header>
+
+<section class="band"><div class="wrap hero">
+  <div>
+    <h1>Every exam after 12th Science, and its next deadline</h1>
+    <p class="lede">Follow the exams you're taking. When a form opens or a date is announced, you get an alert here. Covers 62 college entrance and government job exams for the 2026–27 cycle.</p>
+    <p class="note" id="modeNote">Loading your saved exams…</p>
+  </div>
+  <div class="ticket" id="ticket" aria-live="polite"></div>
+</div></section>
+
+<main class="band" style="padding-top:0"><div class="wrap" id="view"></div></main>
+
+<footer class="band"><div class="wrap">
+  <p><b>Not an official source.</b> Dates tagged <span class="st o">Official</span> come from official calendars, <span class="st r">Reported</span> from education news sites, and <span class="st e">Expected</span> from past years' patterns. Always confirm on the exam's official website before applying. This app isn't affiliated with NTA, UPSC, SSC, RRB or any government body.</p>
+</div></footer>
+
+<div class="overlay" id="ov" role="dialog" aria-modal="true" aria-labelledby="ovt"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* Exam catalogue for Class 12 Science students (2026–27 cycle).
+   Event: [key, start (YYYY-MM-DD), end or "", display text, status]
+   status: o = official, r = reported by news sites, e = expected from past years.
+   key starting "form" = application window; "exam" = exam / selection date. */
+window.EXAMS = [
+// ---------- Engineering & architecture ----------
+{id:"jeeadv",n:"JEE Advanced",c:"eng",st:"PCM",by:"IITs (rotating)",f:"All 23 IITs, IISc BS, IIST",el:"PCM; top ~2.5 lakh in JEE Main; 75% in 12th for IITs",d:4,r:5,w:"India's top engineering seats",u:"https://jeeadv.ac.in",ev:[["form","2027-04-20","2027-05-05","Late Apr – early May 2027","e"],["exam","2027-05-15","2027-05-31","Mid/late May 2027","e"]]},
+{id:"jeemain",n:"JEE Main (B.E./B.Tech)",c:"eng",st:"PCM",by:"NTA",f:"NITs, IIITs, GFTIs, state & private colleges; gateway to JEE Advanced",el:"PCM; 75% for NIT/IIIT (65% SC/ST) or top 20 percentile",d:3,r:5,w:"Widest reach; also used by Navy & Army B.Tech entries",u:"https://jeemain.nta.nic.in",ev:[["form1","2026-10-24","2026-11-22","Session 1: 24 Oct – 22 Nov 2026","r"],["exam1","2027-01-20","2027-01-30","Session 1: ~20–30 Jan 2027 (tentative)","r"],["form2","2027-02-01","2027-02-28","Session 2: Feb 2027","e"],["exam2","2027-04-01","2027-04-15","Session 2: early Apr 2027","e"]]},
+{id:"jeep2",n:"JEE Main Paper 2 (B.Arch/B.Plan)",c:"eng",st:"PCM",by:"NTA",f:"B.Arch / B.Planning at NITs, SPAs",el:"PCM for B.Arch; Maths for B.Plan",d:2,r:4,w:"Top architecture schools (SPA)",u:"https://jeemain.nta.nic.in",ev:[["form1","2026-10-24","2026-11-22","Same as JEE Main Session 1","r"],["exam1","2027-01-20","2027-01-30","With Session 1 (Jan 2027)","r"],["exam2","2027-04-01","2027-04-15","With Session 2 (Apr 2027)","e"]]},
+{id:"bitsat",n:"BITSAT",c:"eng",st:"PCM",by:"BITS Pilani",f:"BITS Pilani, Goa, Hyderabad",el:"PCM, 75% aggregate and 60% in each",d:3,r:4.5,w:"Top private institute; strong placements",u:"https://www.bitsadmission.com",ev:[["form","2027-01-15","2027-04-15","Jan – Apr 2027","e"],["exam1","2027-05-20","2027-05-31","Session 1: late May 2027","e"],["exam2","2027-06-20","2027-06-30","Session 2: late Jun 2027","e"]]},
+{id:"nata",n:"NATA",c:"eng",st:"PCM",by:"Council of Architecture",f:"B.Arch at most architecture colleges",el:"PCM, 50% aggregate",d:1.5,r:4,w:"Required for most B.Arch admissions",u:"https://www.nata.in",ev:[["form","2027-02-01","2027-03-31","Feb – Mar 2027","e"],["exam","2027-04-01","2027-06-30","Apr – Jun 2027 (several test days)","e"]]},
+{id:"mhtcet",n:"MHT CET",c:"eng",st:"PCM / PCB",by:"Maharashtra CET Cell",f:"COEP, VJTI and Maharashtra engineering & pharmacy colleges",el:"PCM (engg) or PCB (pharmacy)",d:2,r:3.5,w:"Good state colleges",u:"https://cetcell.mahacet.org",ev:[["form","2027-01-01","2027-02-28","Jan – Feb 2027","e"],["exam","2027-04-10","2027-05-15","Apr – May 2027","e"]]},
+{id:"wbjee",n:"WBJEE",c:"eng",st:"PCM",by:"WBJEE Board",f:"Jadavpur University and West Bengal colleges",el:"PCM",d:2,r:3.5,w:"Jadavpur is top tier",u:"https://wbjeeb.nic.in",ev:[["form","2026-12-20","2027-01-31","Dec 2026 – Jan 2027","e"],["exam","2027-04-20","2027-04-30","Apr 2027","e"]]},
+{id:"kcet",n:"KCET",c:"eng",st:"PCM / PCB",by:"KEA (Karnataka)",f:"Karnataka govt & private engineering (RVCE etc.)",el:"PCM; Karnataka quota rules",d:2,r:3.5,w:"Low fees, good colleges",u:"https://cetonline.karnataka.gov.in/kea",ev:[["form","2027-01-15","2027-02-28","Jan – Feb 2027","e"],["exam","2027-04-15","2027-04-30","Apr 2027","e"]]},
+{id:"eapcet",n:"AP EAPCET / TS EAPCET",c:"eng",st:"PCM / PCB",by:"AP & Telangana councils",f:"Engineering, agriculture, pharmacy in AP & Telangana",el:"PCM or PCB",d:2,r:3.5,w:"Large seat pool",u:"https://eapcet.tgche.ac.in",ev:[["form","2027-03-01","2027-04-15","Mar – Apr 2027","e"],["exam","2027-05-01","2027-05-31","May 2027","e"]]},
+{id:"statecet",n:"Other state CETs",c:"eng",st:"PCM",by:"State bodies",f:"KEAM, OJEE, GUJCET, TNEA (merit), REAP, UPCET and others",el:"PCM; home-state rules",d:2,r:3,w:"Home-state seats",u:"",ev:[["form","2027-01-15","2027-04-30","Jan – Apr 2027","e"],["exam","2027-04-15","2027-06-30","Apr – Jun 2027","e"]]},
+{id:"comedk",n:"COMEDK UGET",c:"eng",st:"PCM",by:"COMEDK",f:"Karnataka private engineering colleges",el:"PCM, 45%",d:2,r:3,w:"Good private options",u:"https://www.comedk.org",ev:[["form","2027-02-01","2027-04-15","Feb – Apr 2027","e"],["exam","2027-05-01","2027-05-31","May 2027","e"]]},
+{id:"viteee",n:"VITEEE",c:"eng",st:"PCM / PCB",by:"VIT",f:"VIT Vellore, Chennai, AP, Bhopal",el:"PCM / PCB, 60%",d:1.5,r:3.5,w:"Good placements; high fees",u:"https://viteee.vit.ac.in",ev:[["form","2026-11-01","2027-03-31","Nov 2026 – Mar 2027","e"],["exam","2027-04-15","2027-04-30","Apr 2027","e"]]},
+{id:"met",n:"MET (Manipal)",c:"eng",st:"PCM",by:"MAHE Manipal",f:"Manipal Institute of Technology",el:"PCM, 50%",d:1.5,r:3.5,w:"Reputed private",u:"https://manipal.edu",ev:[["form","2026-10-15","2027-03-31","Oct 2026 – Mar 2027","e"],["exam","2027-04-10","2027-05-15","Apr – May 2027","e"]]},
+{id:"srmjeee",n:"SRMJEEE",c:"eng",st:"PCM",by:"SRM IST",f:"SRM campuses",el:"PCM, 50%",d:1,r:3,w:"Easy entry; high fees",u:"https://www.srmist.edu.in",ev:[["form","2026-11-01","2027-04-15","Nov 2026 – Apr 2027","e"],["exam1","2027-04-20","2027-04-30","Phase 1: Apr 2027","e"],["exam2","2027-06-10","2027-06-30","Phase 2: Jun 2027","e"]]},
+{id:"privengg",n:"Other private university exams",c:"eng",st:"PCM",by:"Private universities",f:"KIITEE, Amrita AEEE, LPUNEST and others",el:"PCM",d:1,r:2.5,w:"Backup options",u:"",ev:[["form","2026-11-01","2027-03-31","Nov 2026 – Mar 2027","e"],["exam","2027-01-15","2027-05-31","Jan – May 2027","e"]]},
+{id:"imucet",n:"IMU CET",c:"eng",st:"PCM",by:"Indian Maritime University",f:"B.Sc Nautical Science, B.Tech Marine Engg.",el:"PCM 60%, English 50%",d:2,r:4,w:"High-paying merchant navy careers",u:"https://www.imu.edu.in",ev:[["form","2027-03-01","2027-05-15","Mar – May 2027","e"],["exam","2027-05-25","2027-06-15","Late May – Jun 2027","e"]]},
+// ---------- Medical ----------
+{id:"neet",n:"NEET-UG",c:"med",st:"PCB",by:"NTA",f:"MBBS, BDS, BAMS, BHMS, BUMS, BSMS, BVSc incl. AIIMS, JIPMER, AFMC; many B.Sc Nursing seats",el:"PCB + English; 50% PCB (40% SC/ST/OBC); minimum age 17",d:4,r:5,w:"The only route to MBBS in India",u:"https://neet.nta.nic.in",ev:[["form","2027-02-01","2027-03-10","Feb – Mar 2027","e"],["exam","2027-05-02","2027-05-02","First Sunday of May 2027","e"]]},
+{id:"aiimsnur",n:"AIIMS B.Sc Nursing / Paramedical",c:"med",st:"PCB",by:"AIIMS New Delhi",f:"B.Sc (Hons) Nursing and paramedical courses at AIIMS",el:"PCB, about 55%",d:3,r:4,w:"Top nursing & paramedic training",u:"https://www.aiimsexams.ac.in",ev:[["form","2027-03-01","2027-04-30","Mar – Apr 2027","e"],["exam","2027-06-01","2027-06-30","Jun 2027","e"]]},
+{id:"statenur",n:"State nursing / paramedical tests",c:"med",st:"PCB",by:"State bodies & universities",f:"B.Sc Nursing, BPT, MLT, optometry",el:"PCB",d:1.5,r:3,w:"Good jobs in India & abroad",u:"",ev:[["form","2027-03-01","2027-05-31","Mar – May 2027","e"],["exam","2027-05-15","2027-07-31","May – Jul 2027","e"]]},
+{id:"pharm",n:"Pharmacy (via state CETs)",c:"med",st:"PCM / PCB",by:"MHT CET, EAPCET, WBJEE etc.",f:"B.Pharm, Pharm.D",el:"PCM or PCB",d:2,r:3,w:"Stable pharma careers",u:"",ev:[["form","2027-01-15","2027-04-15","With the state CET form","e"],["exam","2027-04-10","2027-05-31","With the state CET","e"]]},
+// ---------- Science & research ----------
+{id:"iat",n:"IAT (IISER Aptitude Test)",c:"sci",st:"PCM / PCB",by:"IISERs",f:"BS-MS at 7 IISERs; also used by some other institutes",el:"Science stream, 60% (55% reserved)",d:3,r:4.5,w:"Only route to IISERs; top research training",u:"https://www.iiseradmission.in",ev:[["form","2027-03-05","2027-04-15","Mar – Apr 2027 (2026: 5 Mar – 13 Apr)","e"],["exam","2027-06-06","2027-06-06","Early Jun 2027 (2026: 7 Jun)","e"]]},
+{id:"nest",n:"NEST",c:"sci",st:"PCM / PCB",by:"NISER & UM-DAE CEBS",f:"5-year Integrated M.Sc at NISER and CEBS",el:"Science, 60% (55% SC/ST/PwD)",d:3,r:4.5,w:"Scholarship; path to BARC / DAE",u:"https://www.nestexam.in",ev:[["form","2027-01-15","2027-04-10","Jan – Apr 2027","e"],["exam","2027-06-15","2027-06-30","Jun 2027","e"]]},
+{id:"isi",n:"ISI Admission Test",c:"sci",st:"PCM",by:"Indian Statistical Institute",f:"B.Stat (Hons) Kolkata, B.Math (Hons) Bengaluru",el:"Maths & English in 12th",d:4,r:5,w:"Elite; quant & data careers",u:"https://www.isical.ac.in",ev:[["form","2027-02-15","2027-03-31","Feb – Mar 2027","e"],["exam","2027-05-08","2027-05-20","May 2027","e"]]},
+{id:"cmi",n:"CMI Entrance",c:"sci",st:"PCM",by:"Chennai Mathematical Institute",f:"B.Sc (Hons) Maths & CS, Maths & Physics",el:"12th with Maths",d:4,r:5,w:"Elite maths institute",u:"https://www.cmi.ac.in",ev:[["form","2027-02-15","2027-04-15","Feb – Apr 2027","e"],["exam","2027-05-15","2027-05-31","May 2027","e"]]},
+{id:"cuet",n:"CUET-UG",c:"sci",st:"Any",by:"NTA",f:"B.Sc/BA/B.Com/BCA at DU, BHU, JNU, Jamia and 200+ universities; ICAR agriculture seats",el:"12th in the subjects the course needs",d:2,r:4,w:"Huge seat pool; top central universities",u:"https://cuet.nta.nic.in",ev:[["form","2027-01-05","2027-02-10","Jan – Feb 2027","e"],["exam","2027-05-10","2027-05-31","May 2027 (2026: 11–31 May)","e"]]},
+// ---------- Other fields ----------
+{id:"clat",n:"CLAT",c:"oth",st:"Any",by:"Consortium of NLUs",f:"BA LLB etc. at 24+ National Law Universities",el:"Any stream, 45% (40% SC/ST)",d:3,r:5,w:"Top law schools",u:"https://consortiumofnlus.ac.in",ev:[["form","2027-08-01","2027-10-31","Next cycle: Aug – Oct 2027","e"],["exam","2027-12-05","2027-12-12","Next exam: early Dec 2027","e"]]},
+{id:"ailet",n:"AILET",c:"oth",st:"Any",by:"NLU Delhi",f:"BA LLB at NLU Delhi",el:"Any stream, 45%",d:4,r:4.5,w:"Only ~120 seats",u:"https://nationallawuniversitydelhi.in",ev:[["form","2027-08-01","2027-11-15","Next cycle: Aug – Nov 2027","e"],["exam","2027-12-01","2027-12-20","Next exam: Dec 2027","e"]]},
+{id:"ipmat",n:"IPMAT",c:"oth",st:"Any",by:"IIM Indore / IIM Rohtak",f:"5-year Integrated Program in Management (BBA + MBA)",el:"Any stream, 60%; age limit applies",d:3,r:4.5,w:"IIM straight after 12th",u:"https://www.iimidr.ac.in",ev:[["form","2027-02-15","2027-04-15","Feb – Apr 2027","e"],["exam","2027-05-10","2027-05-31","May 2027","e"]]},
+{id:"jipmat",n:"JIPMAT",c:"oth",st:"Any",by:"NTA",f:"IPM at IIM Bodh Gaya, IIM Jammu",el:"Any stream, 60%",d:2,r:3.5,w:"Newer IIMs",u:"https://exams.nta.ac.in/JIPMAT",ev:[["form","2027-03-01","2027-04-30","Mar – Apr 2027","e"],["exam","2027-04-25","2027-06-15","Apr – Jun 2027","e"]]},
+{id:"uceed",n:"UCEED",c:"oth",st:"Any",by:"IIT Bombay",f:"B.Des at IIT Bombay, Delhi, Guwahati, Hyderabad, IIITDM Jabalpur",el:"Any stream",d:3,r:4.5,w:"IIT design degree",u:"https://www.uceed.iitb.ac.in",ev:[["form","2026-10-01","2026-11-15","Oct – Nov 2026 (closed)","e"],["exam","2027-01-17","2027-01-17","Mid-Jan 2027","e"]]},
+{id:"nid",n:"NID DAT",c:"oth",st:"Any",by:"National Institute of Design",f:"B.Des at NID campuses",el:"Any stream",d:3,r:4.5,w:"Top design school",u:"https://admissions.nid.edu",ev:[["form","2026-09-15","2026-12-10","Sep – Dec 2026","e"],["exam","2026-12-20","2027-01-15","Prelims: Dec 2026 – Jan 2027","e"]]},
+{id:"nift",n:"NIFT Entrance",c:"oth",st:"Any",by:"NTA for NIFT",f:"B.Des / B.FTech at NIFT campuses",el:"Any stream (B.FTech needs PCM); under 24",d:2,r:4,w:"Top fashion institute",u:"https://exams.nta.ac.in/NIFT",ev:[["form","2026-12-15","2027-01-15","Dec 2026 – Jan 2027","e"],["exam","2027-02-05","2027-02-15","Feb 2027","e"]]},
+{id:"nchm",n:"NCHM JEE",c:"oth",st:"Any",by:"NTA",f:"B.Sc Hospitality & Hotel Administration at IHMs",el:"Any stream, English as a subject",d:1.5,r:3.5,w:"Govt IHMs; hospitality jobs",u:"https://exams.nta.ac.in/NCHM",ev:[["form","2027-02-01","2027-03-31","Feb – Mar 2027","e"],["exam","2027-04-20","2027-04-30","Apr 2027","e"]]},
+{id:"ncet",n:"NCET (4-year ITEP)",c:"oth",st:"Any",by:"NTA",f:"B.Sc B.Ed / BA B.Ed at IITs, NITs, RIEs, central universities",el:"12th pass",d:2,r:3,w:"Teaching career; saves a year",u:"https://exams.nta.ac.in/NCET",ev:[["form","2027-03-01","2027-04-30","Mar – Apr 2027","e"],["exam","2027-04-25","2027-06-15","Apr – Jun 2027","e"]]},
+{id:"cafnd",n:"ICAI CA Foundation",c:"oth",st:"Any",by:"ICAI",f:"Chartered Accountancy course",el:"12th pass",d:3,r:4,w:"Strong finance career",u:"https://www.icai.org",ev:[["exam1","2027-01-15","2027-01-31","Jan 2027 sitting","e"],["exam2","2027-05-15","2027-05-31","May 2027 sitting","e"],["exam3","2027-09-10","2027-09-30","Sep 2027 sitting","e"]]},
+{id:"igrua",n:"IGRUA / pilot training",c:"oth",st:"PCM",by:"IGRUA and flying schools",f:"Commercial Pilot Licence training",el:"Physics & Maths; Class 1 medical",d:2,r:3.5,w:"High pay, high training cost",u:"https://igrua.gov.in",ev:[["form","2027-02-01","2027-04-30","Feb – Apr 2027","e"],["exam","2027-05-01","2027-06-30","May – Jun 2027 (varies)","e"]]},
+// ---------- Government jobs: defence officers ----------
+{id:"nda",n:"UPSC NDA & NA",c:"off",st:"Any (PCM for Navy/AF)",by:"UPSC + SSB",f:"Officer in Army, Navy, Air Force after NDA training; free degree",el:"12th (Army); Physics & Maths for Navy, AF, Naval Academy; unmarried men & women",ag:"16.5–19.5",d:4,r:5,w:"Top government option after 12th",u:"https://upsc.gov.in",ev:[["form1","2026-12-02","2026-12-22","NDA-I: 2–22 Dec 2026","o"],["exam1","2027-04-11","2027-04-11","NDA-I: 11 Apr 2027","o"],["form2","2027-05-12","2027-06-01","NDA-II: 12 May – 1 Jun 2027","o"],["exam2","2027-09-19","2027-09-19","NDA-II: 19 Sep 2027","o"]]},
+{id:"navybt",n:"Indian Navy 10+2 B.Tech Cadet Entry",c:"off",st:"PCM",by:"Indian Navy (JEE Main rank + SSB)",f:"Permanent commission officer; free B.Tech at Naval Academy",el:"PCM 70%, English 50%; must have taken JEE Main; unmarried",ag:"~16.5–19.5",d:3,r:5,w:"Free B.Tech + officer job",u:"https://www.joinindiannavy.gov.in",ev:[["form1","2027-01-05","2027-01-25","~Jan 2027 window","e"],["form2","2027-06-01","2027-06-20","~Jun 2027 window","e"],["exam","2027-03-01","2027-04-30","No written exam; SSB ~2–3 months after form","e"]]},
+{id:"tes",n:"Army TES (10+2 Technical Entry)",c:"off",st:"PCM",by:"Indian Army (JEE Main + SSB)",f:"Permanent commission officer; free B.Tech",el:"PCM 60%; must have taken JEE Main",ag:"16.5–19.5",d:3,r:5,w:"Free B.Tech + officer job",u:"https://joinindianarmy.nic.in",ev:[["form1","2027-05-15","2027-06-15","~May – Jun 2027","e"],["form2","2027-10-15","2027-11-15","~Oct – Nov 2027","e"]]},
+{id:"afmc",n:"AFMC MBBS",c:"off",st:"PCB",by:"Via NEET-UG",f:"MBBS at AFMC Pune, then Army/Navy/AF doctor",el:"PCB + NEET score",ag:"17–22/24",d:4,r:5,w:"Free MBBS + commission",u:"https://afmc.nic.in",ev:[["form","2027-02-01","2027-03-10","Via NEET form (Feb – Mar 2027)","e"],["exam","2027-07-01","2027-07-31","NEET May 2027, then AFMC screening Jul","e"]]},
+{id:"mns",n:"Military Nursing Service B.Sc Nursing",c:"off",st:"PCB",by:"Via NEET-UG",f:"B.Sc Nursing, then Lieutenant in MNS (women)",el:"PCB 50% + NEET",ag:"17–25",d:3,r:4.5,w:"Free nursing degree + officer rank",u:"https://joinindianarmy.nic.in",ev:[["form","2027-06-15","2027-07-15","Jun – Jul 2027 (after NEET result)","e"],["exam","2027-08-01","2027-09-30","Interviews Aug – Sep 2027","e"]]},
+// ---------- Defence other ranks ----------
+{id:"agvayu",n:"Agniveervayu (Air Force)",c:"agn",st:"PCM (science papers)",by:"IAF (CASB online test)",f:"Agniveervayu technical & non-technical trades",el:"Physics, Maths, English: 50% aggregate & 50% English; other streams for non-science",ag:"17.5–21 (verify)",d:2,r:3.5,w:"Air Force entry; 4-year service",u:"https://agnipathvayu.cdac.in",ev:[["form1","2027-01-10","2027-02-05","Intake 01/2028: ~Jan 2027","e"],["exam1","2027-03-15","2027-03-31","~Mar 2027","e"],["form2","2027-07-05","2027-07-26","Intake 02/2028: ~Jul 2027","e"],["exam2","2027-09-15","2027-09-30","~Sep 2027 (2026: 22–23 Sep)","e"]]},
+{id:"navyssr",n:"Navy Agniveer SSR",c:"agn",st:"PCM",by:"Indian Navy",f:"Sailor (Senior Secondary Recruit)",el:"12th with Maths & Physics + Chem/Bio/CS",ag:"17.5–21",d:2,r:3.5,w:"Navy entry; 4-year service",u:"https://www.joinindiannavy.gov.in",ev:[["form1","2027-03-15","2027-04-15","~Mar – Apr 2027","e"],["exam1","2027-05-15","2027-05-31","~May 2027","e"],["form2","2027-09-01","2027-09-30","~Sep 2027","e"],["exam2","2027-11-10","2027-11-30","~Nov 2027","e"]]},
+{id:"agtech",n:"Army Agniveer (Technical)",c:"agn",st:"PCM",by:"Indian Army (CEE + rally)",f:"Agniveer Technical trades",el:"12th PCM + English, 50% aggregate",ag:"17.5–21",d:2,r:3,w:"Army technical entry",u:"https://joinindianarmy.nic.in",ev:[["form","2027-02-10","2027-04-10","Feb – Apr 2027","e"],["exam","2027-06-01","2027-07-15","CEE: Jun – Jul 2027, then rally","e"]]},
+{id:"agclerk",n:"Army Agniveer (Clerk / Store Keeper)",c:"agn",st:"Any",by:"Indian Army",f:"Clerk / Store Keeper Technical",el:"12th, 60% aggregate, 50% in each subject",ag:"17.5–21",d:2,r:3,w:"Army office role",u:"https://joinindianarmy.nic.in",ev:[["form","2027-02-10","2027-04-10","Feb – Apr 2027","e"],["exam","2027-06-01","2027-07-15","CEE: Jun – Jul 2027","e"]]},
+{id:"aggd",n:"Army Agniveer (General Duty)",c:"agn",st:"Any",by:"Indian Army",f:"Agniveer GD",el:"10th pass (12th students also eligible)",ag:"17.5–21",d:1.5,r:2.5,w:"Easiest Army entry",u:"https://joinindianarmy.nic.in",ev:[["form","2027-02-10","2027-04-10","Feb – Apr 2027","e"],["exam","2027-06-01","2027-07-15","CEE: Jun – Jul 2027","e"]]},
+{id:"icgnav",n:"Coast Guard Navik (GD)",c:"agn",st:"PCM",by:"Indian Coast Guard (CGEPT)",f:"Navik General Duty (sailor)",el:"12th with Maths & Physics",ag:"18–22",d:2,r:3.5,w:"Coast Guard entry",u:"https://joinindiancoastguard.cdac.in",ev:[["form1","2027-01-10","2027-02-10","~Jan 2027","e"],["exam1","2027-02-20","2027-03-31","~Feb – Mar 2027","e"],["form2","2027-06-10","2027-07-10","~Jun 2027","e"],["exam2","2027-09-01","2027-09-30","~Sep 2027","e"]]},
+// ---------- Central government ----------
+{id:"chsl",n:"SSC CHSL (10+2 level)",c:"cen",st:"Any (DEO: Sci+Maths)",by:"Staff Selection Commission",f:"Lower Division Clerk, Junior Secretariat Assistant, Data Entry Operator",el:"12th pass, any stream",ag:"18–27",d:2,r:4,w:"Best 12th-level desk job",u:"https://ssc.gov.in",ev:[["form","2027-06-01","2027-07-05","Jun 2027","e"],["exam","2027-08-01","2027-11-30","Tier 1: Aug – Nov 2027","e"]]},
+{id:"steno",n:"SSC Stenographer Gr. C & D",c:"cen",st:"Any",by:"SSC",f:"Stenographer in central ministries",el:"12th + shorthand skill test",ag:"18–30 (C), 18–27 (D)",d:2,r:3.5,w:"Steady desk job",u:"https://ssc.gov.in",ev:[["form","2027-06-15","2027-08-15","Jun – Aug 2027","e"],["exam","2027-08-20","2027-11-30","Aug – Nov 2027","e"]]},
+{id:"sscgd",n:"SSC GD Constable",c:"cen",st:"Any",by:"SSC",f:"Constable in BSF, CRPF, CISF, ITBP, SSB, Assam Rifles",el:"10th pass (12th students eligible)",ag:"18–23",d:1.5,r:3,w:"Large vacancies",u:"https://ssc.gov.in",ev:[["exam","2027-01-15","2027-03-31","CBT: Jan – Mar 2027","e"],["form","2027-10-01","2027-11-30","Next form: Oct – Nov 2027","e"]]},
+{id:"sscmts",n:"SSC MTS & Havaldar",c:"cen",st:"Any",by:"SSC",f:"Multi-Tasking Staff, Havaldar (CBIC/CBN)",el:"10th pass (12th students eligible)",ag:"18–25/27",d:1.5,r:2.5,w:"Entry-level central job",u:"https://ssc.gov.in",ev:[["form","2027-06-01","2027-07-15","Jun 2027","e"],["exam","2027-09-01","2027-11-30","Sep – Nov 2027","e"]]},
+{id:"sscsel",n:"SSC Selection Post (12th level)",c:"cen",st:"Some posts need Science",by:"SSC",f:"Group C posts (lab attendant, technical assistant and others)",el:"12th; some posts need Science",ag:"Varies by post",d:2,r:3,w:"Varied posts",u:"https://ssc.gov.in",ev:[["form","2027-02-15","2027-06-30","Feb – Jun 2027","e"],["exam","2027-07-01","2027-08-31","Jul – Aug 2027","e"]]},
+{id:"dpcons",n:"Delhi Police Constable (Exe.)",c:"cen",st:"Any",by:"SSC",f:"Constable, Delhi Police",el:"12th pass",ag:"18–25",d:2,r:3,w:"Police job in Delhi",u:"https://ssc.gov.in",ev:[["form","2027-09-01","2027-10-15","Sep 2027","e"],["exam","2027-11-15","2027-12-31","Nov – Dec 2027","e"]]},
+{id:"ntpc",n:"RRB NTPC (Undergraduate)",c:"cen",st:"Any",by:"Railway Recruitment Boards",f:"Commercial cum Ticket Clerk, Accounts Clerk cum Typist, Junior Clerk cum Typist, Trains Clerk",el:"12th pass, 50% (no minimum for SC/ST)",ag:"18–30/33 (verify)",d:2,r:4,w:"Railway desk jobs",u:"https://www.rrbcdg.gov.in",ev:[["form","","","CEN 07/2026 released in 2026 (see rrbcdg.gov.in)","r"],["exam","2027-03-01","2027-06-30","CBT-1: check rrbcdg.gov.in","e"]]},
+{id:"rrbd",n:"RRB Group D (Level 1)",c:"cen",st:"Any",by:"RRBs",f:"Track maintainer, helper, assistant (workshops)",el:"10th / ITI (12th students eligible)",ag:"18–33",d:1.5,r:2.5,w:"Large vacancies",u:"https://www.rrbcdg.gov.in",ev:[["form","2027-01-15","2027-02-28","Jan – Feb 2027","e"],["exam","2027-07-01","2027-12-31","CBT later in 2027","e"]]},
+{id:"rrbalp",n:"RRB ALP / Technician",c:"cen",st:"Diploma/ITI route",by:"RRBs",f:"Assistant Loco Pilot, Technician",el:"10th + ITI, or Diploma / B.Tech; Technician Gr. I may take B.Sc",ag:"18–30/33",d:2,r:3,w:"Technical railway job",u:"https://www.rrbcdg.gov.in",ev:[["form","2027-04-01","2027-05-15","Apr 2027","e"],["exam","2027-08-01","2027-12-31","CBT later in 2027","e"]]},
+// ---------- Paramilitary, police, state ----------
+{id:"cisffire",n:"CISF Constable / Fire",c:"sta",st:"Science",by:"CISF",f:"Constable (Fire)",el:"12th with Science",ag:"18–23",d:2,r:3,w:"Central armed police job",u:"https://cisfrectt.cisf.gov.in",ev:[["form","","","Irregular: when vacancies open","e"]]},
+{id:"capfhc",n:"CAPF Head Constable (Ministerial)",c:"sta",st:"Any",by:"BSF / CRPF / ITBP / CISF / AR",f:"Head Constable (clerical) / ASI (Steno)",el:"12th + typing / shorthand",ag:"18–25",d:2,r:3,w:"Office role in CAPF",u:"",ev:[["form","","","Irregular: when vacancies open","e"]]},
+{id:"bsfro",n:"BSF / ITBP HC Radio Operator & RM",c:"sta",st:"PCM",by:"BSF, ITBP",f:"Head Constable Radio Operator / Radio Mechanic",el:"12th PCM, 60% (or ITI)",ag:"18–25",d:2,r:3,w:"Technical CAPF role",u:"https://rectt.bsf.gov.in",ev:[["form","","","Irregular: when vacancies open","e"]]},
+{id:"statepol",n:"State Police Constable",c:"sta",st:"Any",by:"State police boards (UPPRPB, Bihar CSBC, Rajasthan, MP ESB and others)",f:"Constable, Jail Warder, Fireman",el:"12th pass (some states: 10th)",ag:"18–22/25",d:2,r:3,w:"Home-state job",u:"",ev:[["form","","","Varies by state (every 1–2 years)","e"]]},
+{id:"statessc",n:"State SSC / subordinate exams",c:"sta",st:"Any",by:"UPSSSC (PET), HSSC (CET), BSSC, RSMSSB, MPESB, OSSSC and others",f:"Junior Assistant, Clerk, Lekhpal/Patwari, Forest Guard, Gram Sevak",el:"12th pass (some need CCC or typing)",ag:"18–40 (varies)",d:2,r:3,w:"Home-state job",u:"",ev:[["form","","","Varies by state","e"]]},
+{id:"gds",n:"India Post GDS",c:"sta",st:"Any",by:"India Post",f:"Gramin Dak Sevak / BPM / ABPM",el:"10th pass; merit-based, no exam",ag:"18–40",d:1,r:2,w:"Merit-based; no exam",u:"https://indiapostgdsonline.gov.in",ev:[["form","2027-01-15","2027-03-15","Schedule I: Jan – Mar 2027","e"],["exam","2027-03-15","2027-04-30","No exam: merit list ~1–2 months later","e"]]}
+];
+
+window.CATS = {
+  eng:["Engineering & Architecture","admission"], med:["Medical & Health","admission"],
+  sci:["Science & Research","admission"], oth:["Law, Design, Management & more","admission"],
+  off:["Defence officer entries","job"], agn:["Defence other ranks (Agnipath)","job"],
+  cen:["Central govt (SSC, Railways)","job"], sta:["Police, paramilitary & state","job"]
+};
+
+</script>
+<script>
+{
+const E = window.EXAMS || [], CATS = window.CATS || {};
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => typeof u === "string" && u.startsWith("https://") ? u : "";
+const pad = n => String(n).padStart(2, "0");
+const now = new Date();
+const TODAY = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const days = s => Math.round((parse(s) - parse(TODAY)) / 864e5);
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fmt = s => { const d = parse(s); return `${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`; };
+const ST = {o:"Official", r:"Reported", e:"Expected"};
+const stTag = s => `<span class="st ${ST[s] ? s : "e"}">${ST[s] || "Expected"}</span>`;
+const kindLabel = k => k.startsWith("form") ? "Form" : k.startsWith("exam") ? "Exam" : k.startsWith("admit") ? "Admit card" : k.startsWith("result") ? "Result" : "Notice";
+const stars = r => "★".repeat(Math.floor(r)) + (r % 1 ? "½" : "") + "☆".repeat(5 - Math.ceil(r));
+const DIFF = {1:"Low",1.5:"Low–Moderate",2:"Moderate",3:"High",4:"Very High"};
+const byId = Object.fromEntries(E.map(x => [x.id, x]));
+
+const S = { follows: new Set(), lastSeen: 0, updates: [], view: "exams", q: "", cat: "all", stream: "all", onlyMine: false, db: null, prefsRef: null, admin: false, local: true, notified: 0 };
+
+/* ---------- persistence ---------- */
+const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+             set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+let saveTimer = null, saving = Promise.resolve();
+function savePrefs() {
+  const body = { follows: [...S.follows], lastSeen: S.lastSeen };
+  LS.set("ea-prefs", body);
+  if (!S.prefsRef) return;
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => { saving = saving.then(() => S.prefsRef.set(body)).catch(() => toast("Couldn't save to your account; saved on this device.")); }, 600);
+}
+
+/* ---------- effective dates: base data + admin updates ---------- */
+function events(x) {
+  const map = new Map(x.ev.map(e => [e[0], {k:e[0], a:e[1], b:e[2], t:e[3], s:e[4], upd:null}]));
+  for (const u of S.updates.filter(u => u.exam === x.id).sort((p,q) => p.at - q.at))
+    map.set(u.key, {k:u.key, a:u.a || "", b:u.b || "", t:u.text || "", s:u.status, upd:u});
+  return [...map.values()];
+}
+const endOf = e => e.b || e.a;
+function upcoming(ids) {
+  const out = [];
+  for (const x of E) {
+    if (ids && !ids.has(x.id)) continue;
+    for (const e of events(x)) if (e.a && endOf(e) >= TODAY) out.push({x, e});
+  }
+  return out.sort((p, q) => (p.e.a >= TODAY ? p.e.a : endOf(p.e)).localeCompare(q.e.a >= TODAY ? q.e.a : endOf(q.e)));
+}
+
+/* ---------- alerts ---------- */
+function alerts() {
+  const out = [];
+  for (const u of S.updates) if (S.follows.has(u.exam) && byId[u.exam])
+    out.push({at:u.at, unread:u.at > S.lastSeen, x:byId[u.exam], title:`${kindLabel(u.key)} date announced`, body:u.text || (u.a ? fmt(u.a) : ""), s:u.status, link:safeUrl(u.link), note:u.note});
+  for (const {x, e} of upcoming(S.follows)) {
+    if (e.k.startsWith("form") && e.a <= TODAY && e.b && days(e.b) <= 7)
+      out.push({at:0, unread:true, x, title: days(e.b) === 0 ? "Form closes today" : `Form closes in ${days(e.b)} day${days(e.b)===1?"":"s"}`, body:e.t, s:e.s, reminder:true});
+    else if (e.k.startsWith("form") && e.a > TODAY && days(e.a) <= 3)
+      out.push({at:0, unread:true, x, title:`Form opens in ${days(e.a)} day${days(e.a)===1?"":"s"}`, body:e.t, s:e.s, reminder:true});
+    else if (e.k.startsWith("exam") && e.a >= TODAY && days(e.a) <= 3)
+      out.push({at:0, unread:true, x, title: days(e.a) === 0 ? "Exam today" : `Exam in ${days(e.a)} day${days(e.a)===1?"":"s"}`, body:e.t, s:e.s, reminder:true});
+  }
+  return out.sort((p, q) => (q.reminder - p.reminder) || (q.at - p.at));
+}
+function updateBadge() {
+  const n = alerts().filter(a => a.unread).length, b = $("#badge");
+  b.hidden = !n; b.textContent = n;
+}
+
+/* ---------- hero ticket ---------- */
+function renderTicket() {
+  const mine = S.follows.size ? S.follows : null;
+  const list = upcoming(mine);
+  const t = $("#ticket");
+  if (!list.length) { t.innerHTML = `<div class="lbl">Next deadline</div><div class="what">Nothing upcoming</div>`; return; }
+  const {x, e} = list[0];
+  const open = e.k.startsWith("form") && e.a <= TODAY;
+  const target = open ? endOf(e) : e.a, n = days(target);
+  const what = open ? "Form closes" : e.k.startsWith("form") ? "Form opens" : kindLabel(e.k);
+  t.innerHTML = `<div class="lbl">${mine ? "Next deadline in your exams" : "Next deadline across all exams"} · ${stTag(e.s)}</div>
+    <div class="big num">${n === 0 ? "Today" : n + (n === 1 ? " day" : " days")}</div>
+    <div class="what">${esc(x.n)}: ${what.toLowerCase()}</div>
+    <div class="meta">${esc(e.t)}</div>
+    <div class="row"><button class="btn pri" data-open="${esc(x.id)}">View exam</button>${mine ? "" : `<button class="btn" data-follow="${esc(x.id)}">Follow</button>`}</div>
+    <ul class="next3">${list.slice(1, 4).map(({x, e}) => `<li><span class="d">${esc(fmt(e.a >= TODAY ? e.a : endOf(e)).replace(/ \d{4}$/, ""))}</span><span>${esc(x.n)} · ${kindLabel(e.k).toLowerCase()} ${stTag(e.s)}</span></li>`).join("")}</ul>`;
+}
+
+/* ---------- views ---------- */
+function dateLines(x) {
+  return events(x).map(e => `<div>${kindLabel(e.k)}: ${esc(e.t || (e.a ? fmt(e.a) : "—"))} ${stTag(e.s)}</div>`).join("");
+}
+function viewExams() {
+  const q = S.q.toLowerCase();
+  const list = E.filter(x => (S.cat === "all" || x.c === S.cat || (S.cat === "admission" && CATS[x.c][1] === "admission") || (S.cat === "job" && CATS[x.c][1] === "job"))
+    && (S.stream === "all" || x.st.includes(S.stream) || x.st.startsWith("Any"))
+    && (!S.onlyMine || S.follows.has(x.id))
+    && (!q || (x.n + " " + x.f + " " + x.by).toLowerCase().includes(q)));
+  const chip = (k, v, l) => `<button class="chip" data-${k}="${v}" aria-pressed="${S[k] === v}">${l}</button>`;
+  const groups = Object.keys(CATS).filter(c => list.some(x => x.c === c));
+  return `<div class="filters">
+    <input type="search" id="q" placeholder="Search exams, colleges or posts" value="${esc(S.q)}" aria-label="Search exams">
+    <select id="cat" aria-label="Category"><option value="all">All categories</option><option value="admission">College admission</option><option value="job">Government jobs</option>${Object.entries(CATS).map(([k, v]) => `<option value="${k}">${esc(v[0])}</option>`).join("")}</select>
+  </div>
+  <div class="filters">${chip("stream","all","All streams")}${chip("stream","PCM","PCM")}${chip("stream","PCB","PCB")}
+    <button class="chip" id="mine" aria-pressed="${S.onlyMine}">★ Only my exams (${S.follows.size})</button></div>
+  ${groups.length ? groups.map(c => `<h2 class="sec">${esc(CATS[c][0])}</h2><div class="grid">${list.filter(x => x.c === c).map(card).join("")}</div>`).join("")
+    : `<div class="empty">No exams match. ${S.onlyMine ? "You haven't followed any exams yet: tap <b>Follow</b> on an exam card." : "Try a different search or filter."}</div>`}`;
+}
+function card(x) {
+  const f = S.follows.has(x.id);
+  return `<article class="card"><h3>${esc(x.n)}</h3>
+    <div class="meta">${esc(x.by)} · ${esc(x.st)}${x.ag ? " · Age " + esc(x.ag) : ""}</div>
+    <div><span class="stars" aria-label="Rating ${x.r} of 5">${stars(x.r)}</span> <span class="meta">· ${DIFF[x.d]} difficulty</span></div>
+    <div class="dates">${dateLines(x)}</div>
+    <div class="acts"><button class="btn ${f ? "on" : ""}" data-follow="${x.id}" aria-pressed="${f}">${f ? "★ Following" : "☆ Follow"}</button><button class="btn" data-open="${x.id}">Details</button></div></article>`;
+}
+function viewCalendar() {
+  const mine = S.onlyMine && S.follows.size ? S.follows : null;
+  const list = upcoming(mine);
+  let month = "", html = `<div class="filters"><button class="chip" id="mine" aria-pressed="${S.onlyMine}">★ Only my exams (${S.follows.size})</button></div>`;
+  if (!list.length) return html + `<div class="empty">No upcoming dates.</div>`;
+  html += `<div class="list">`;
+  for (const {x, e} of list) {
+    const d = e.a >= TODAY ? e.a : endOf(e), m = d.slice(0, 7);
+    if (m !== month) { month = m; html += `<h2 class="sec">${MON[+m.slice(5) - 1]} ${m.slice(0, 4)}</h2>`; }
+    const open = e.k.startsWith("form") && e.a <= TODAY;
+    html += `<div class="item"><div class="when">${esc(fmt(d).replace(/ \d{4}$/, ""))}<small>${open ? "form closes" : e.k.startsWith("form") ? "form opens" : kindLabel(e.k).toLowerCase()}</small></div>
+      <div><b>${esc(x.n)}</b> ${stTag(e.s)}<div class="meta">${esc(e.t)}</div></div>
+      <div class="act"><button class="btn" data-open="${x.id}">Details</button></div></div>`;
+  }
+  return html + `</div><p class="note">Expected dates are placed on their likely start date; they move once the official notice is out.</p>`;
+}
+function viewAlerts() {
+  const list = alerts();
+  const perm = typeof Notification === "undefined" ? "unsupported" : Notification.permission;
+  const top = `<div class="filters"><button class="btn" id="markread">Mark all as read</button>
+    ${perm === "default" ? `<button class="btn" id="perm">Turn on browser pop-ups</button>` : ""}
+    <span class="note">${perm === "granted" ? "Browser pop-ups are on while this page is open." : perm === "denied" ? "Browser pop-ups are blocked here, so alerts show in this list." : ""}</span></div>`;
+  if (!S.follows.size) return top + `<div class="empty">Follow exams on the <b>Exams</b> tab to get alerts when their dates are announced, and reminders before forms close.</div>`;
+  if (!list.length) return top + `<div class="empty">No alerts yet for your ${S.follows.size} followed exam${S.follows.size === 1 ? "" : "s"}. You'll see one here when a date is announced, and reminders 7 days before a form closes.</div>`;
+  return top + `<div class="list">${list.map(a => `<div class="item ${a.unread ? "unread" : ""}">
+    <div class="when">${a.reminder ? "Reminder" : esc(fmt(new Date(a.at).toLocaleDateString("en-CA")).replace(/ \d{4}$/, ""))}<small>${a.reminder ? "deadline" : "update"}</small></div>
+    <div><b>${esc(a.x.n)}: ${esc(a.title)}</b> ${stTag(a.s)}<div class="meta">${esc(a.body)}${a.note ? " · " + esc(a.note) : ""}</div>${a.link ? `<a href="${esc(a.link)}" target="_blank" rel="noopener">Official notice</a>` : ""}</div>
+    <div class="act"><button class="btn" data-open="${a.x.id}">Details</button></div></div>`).join("")}</div>`;
+}
+function viewAdmin() {
+  if (!S.admin) return `<div class="empty">Only the app's editors can post date updates.</div>`;
+  const recent = [...S.updates].sort((p, q) => q.at - p.at);
+  return `<h2>Post a date update</h2>
+  <p class="note" style="margin-top:-6px">Everyone following the exam gets an alert. ${S.local ? "<b>Demo mode:</b> updates are saved only in this browser." : "Updates are shared with everyone who uses the app."}</p>
+  <form class="form" id="upd">
+    <label>Exam<select id="fx" required>${E.map(x => `<option value="${x.id}">${esc(x.n)}</option>`).join("")}</select></label>
+    <label>Which date<select id="fk"></select></label>
+    <label>Start date (or the single date)<input type="date" id="fa" required></label>
+    <label>End date (optional)<input type="date" id="fb"></label>
+    <label class="full">Text students see<input type="text" id="ft" maxlength="120" placeholder="e.g. Session 1: 24 Oct – 22 Nov 2026" required></label>
+    <label>How sure is it<select id="fs"><option value="o">Official (from the official notice)</option><option value="r">Reported (news sites)</option><option value="e">Expected</option></select></label>
+    <label>Official notice link (https)<input type="url" id="fl" placeholder="https://…"></label>
+    <label class="full">Note (optional)<input type="text" id="fn" maxlength="140" placeholder="e.g. Registration extended by NTA"></label>
+    <div class="full"><button class="btn pri" type="submit">Publish update and alert followers</button></div>
+  </form>
+  <h2 style="margin-top:24px">Published updates (${recent.length})</h2>
+  ${recent.length ? `<table><thead><tr><th>Exam</th><th>Date</th><th>Text</th><th>Status</th><th></th></tr></thead><tbody>${recent.map(u => `<tr><td>${esc(byId[u.exam]?.n || u.exam)}</td><td>${esc(kindLabel(u.key))}: ${u.a ? esc(fmt(u.a)) : "—"}</td><td>${esc(u.text)}</td><td>${stTag(u.status)}</td><td><button class="btn" data-del="${esc(u.id)}">Delete</button></td></tr>`).join("")}</tbody></table>`
+    : `<div class="empty">No updates yet. The dates shown come from the built-in 2026–27 data.</div>`}`;
+}
+function fillKeys() {
+  const x = byId[$("#fx").value]; if (!x) return;
+  const keys = events(x).map(e => [e.k, `${kindLabel(e.k)} — ${e.t}`]);
+  keys.push(["admit-" + Date.now(), "New: admit card"], ["result-" + Date.now(), "New: result"], ["notice-" + Date.now(), "New: other notice"]);
+  $("#fk").innerHTML = keys.map(([k, l]) => `<option value="${esc(k)}">${esc(l)}</option>`).join("");
+}
+
+function render() {
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-current", t.dataset.v === S.view));
+  $("#admintab").hidden = !S.admin;
+  const v = S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "admin" ? viewAdmin() : viewExams();
+  $("#view").innerHTML = v;
+  if (S.view === "exams") { $("#cat").value = S.cat; }
+  if (S.view === "admin" && S.admin) fillKeys();
+  renderTicket(); updateBadge();
+}
+function openExam(id) {
+  const x = byId[id]; if (!x) return;
+  const f = S.follows.has(id), url = safeUrl(x.u);
+  $("#sheet").innerHTML = `<h2 id="ovt" style="font-size:28px">${esc(x.n)}</h2>
+    <div><span class="stars">${stars(x.r)}</span> <span class="meta">· ${DIFF[x.d]} difficulty · ${esc(x.w)}</span></div>
+    <dl><dt>Conducted by</dt><dd>${esc(x.by)}</dd><dt>${CATS[x.c][1] === "job" ? "Posts / outcome" : "Admission to"}</dt><dd>${esc(x.f)}</dd>
+    <dt>Eligibility</dt><dd>${esc(x.el)}</dd>${x.ag ? `<dt>Age</dt><dd>${esc(x.ag)} years (approx.)</dd>` : ""}<dt>Stream</dt><dd>${esc(x.st)}</dd>
+    <dt>Official website</dt><dd>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url.replace("https://", ""))}</a>` : "Varies by state / body"}</dd></dl>
+    <h3>Dates</h3><table><tbody>${events(x).map(e => `<tr><td>${kindLabel(e.k)}</td><td>${esc(e.t)}</td><td>${stTag(e.s)}</td></tr>`).join("")}</tbody></table>
+    <div class="acts" style="display:flex;gap:8px;margin-top:16px"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" id="close">Close</button></div>`;
+  $("#ov").classList.add("show"); $("#close").focus();
+}
+const closeOv = () => $("#ov").classList.remove("show");
+function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 3200); }
+
+function go(v) { S.view = ["exams","calendar","alerts","admin"].includes(v) ? v : "exams"; if (location.hash.slice(1) !== S.view) history.replaceState(null, "", "#" + S.view); render(); }
+
+/* ---------- events ---------- */
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b) { if (ev.target.id === "ov") closeOv(); return; }
+  if (b.dataset.v) return go(b.dataset.v);
+  if (b.dataset.open) return openExam(b.dataset.open);
+  if (b.dataset.follow) {
+    const id = b.dataset.follow, on = !S.follows.has(id);
+    on ? S.follows.add(id) : S.follows.delete(id); savePrefs();
+    toast(on ? `Following ${byId[id].n}. You'll get alerts for it.` : `Stopped following ${byId[id].n}.`);
+    if ($("#ov").classList.contains("show")) openExam(id);
+    return render();
+  }
+  if (b.dataset.stream) { S.stream = b.dataset.stream; return render(); }
+  if (b.id === "mine") { S.onlyMine = !S.onlyMine; return render(); }
+  if (b.id === "close") return closeOv();
+  if (b.id === "markread") { S.lastSeen = Date.now(); savePrefs(); return render(); }
+  if (b.id === "perm") { try { Notification.requestPermission().then(render, () => toast("Pop-ups aren't available here.")); } catch { toast("Pop-ups aren't available here."); } return; }
+  if (b.dataset.del) return delUpdate(b.dataset.del);
+});
+document.addEventListener("input", ev => { if (ev.target.id === "q") { S.q = ev.target.value; const pos = ev.target.selectionStart; render(); const q = $("#q"); q.focus(); q.setSelectionRange(pos, pos); } });
+document.addEventListener("change", ev => {
+  if (ev.target.id === "cat") { S.cat = ev.target.value; render(); }
+  if (ev.target.id === "fx") fillKeys();
+});
+document.addEventListener("keydown", ev => { if (ev.key === "Escape") closeOv(); });
+document.addEventListener("submit", async ev => {
+  if (ev.target.id !== "upd") return; ev.preventDefault();
+  const link = $("#fl").value.trim();
+  if (link && !link.startsWith("https://")) return toast("The link must start with https://");
+  const a = $("#fa").value, b = $("#fb").value;
+  if (b && b < a) return toast("End date can't be before the start date.");
+  const u = { exam: $("#fx").value, key: $("#fk").value, a, b, text: $("#ft").value.trim().slice(0, 120), status: $("#fs").value, link, note: $("#fn").value.trim().slice(0, 140), at: Date.now() };
+  if (!byId[u.exam] || !u.text) return toast("Pick an exam and add the text students will see.");
+  try {
+    if (S.db) await S.db.collection("updates").add(u);
+    else { u.id = "l" + u.at; S.updates.push(u); LS.set("ea-updates", S.updates); onUpdates(); }
+    toast("Published. Followers will see the alert.");
+    ev.target.reset(); fillKeys();
+  } catch (e) { toast(e && e.code === "quota_exceeded" ? "Storage is full: delete old updates first." : "Couldn't publish. Check you're an editor and try again."); }
+});
+async function delUpdate(id) {
+  try {
+    if (S.db) await S.db.collection("updates").doc(id).delete();
+    else { S.updates = S.updates.filter(u => u.id !== id); LS.set("ea-updates", S.updates); render(); }
+  } catch { toast("Couldn't delete that update."); }
+}
+window.addEventListener("hashchange", () => go(location.hash.slice(1)));
+
+/* new updates: pop-up for followed exams */
+function onUpdates() {
+  const fresh = S.updates.filter(u => u.at > S.notified && S.follows.has(u.exam));
+  if (S.notified && fresh.length) {
+    toast(`New date for ${byId[fresh[0].exam]?.n || "an exam you follow"}`);
+    try { if (Notification.permission === "granted") for (const u of fresh) new Notification(`${byId[u.exam]?.n}: ${kindLabel(u.key)} date`, { body: u.text }); } catch {}
+  }
+  S.notified = Math.max(Date.now(), ...S.updates.map(u => u.at));
+  render();
+}
+
+/* ---------- start: local first, then account data ---------- */
+const p = LS.get("ea-prefs", null);
+if (p) { S.follows = new Set((p.follows || []).filter(id => byId[id])); S.lastSeen = p.lastSeen || 0; }
+S.updates = LS.get("ea-updates", []);
+S.admin = true;
+$("#modeNote").textContent = "Demo mode: your exams and alerts are saved in this browser.";
+S.notified = Date.now();
+go(location.hash.slice(1) || "exams");
+
+(async () => {
+  let db = null, user = null;
+  try { [db, user] = await Promise.all([window.claude?.use?.("db"), window.claude?.use?.("user")]); } catch {}
+  if (!db) return;
+  S.db = db; S.local = false; S.updates = []; S.admin = false;
+  try { S.admin = !!(user && await user.canEdit()); } catch {}
+  const timer = setTimeout(() => { $("#modeNote").textContent = "Can't reach the shared date list yet; showing built-in dates."; }, 10000);
+  db.collection("updates").orderBy("at", "desc").limit(500).onSnapshot(snap => {
+    if (!snap.metadata.fromCache) clearTimeout(timer);
+    S.updates = snap.docs.map(d => { const v = d.data() || {}; return { id: d.id, exam: String(v.exam || ""), key: String(v.key || "notice"), a: /^\d{4}-\d{2}-\d{2}$/.test(v.a) ? v.a : "", b: /^\d{4}-\d{2}-\d{2}$/.test(v.b) ? v.b : "", text: String(v.text || "").slice(0, 160), status: ST[v.status] ? v.status : "e", link: safeUrl(v.link), note: String(v.note || "").slice(0, 160), at: Number(v.at) || 0 }; }).filter(u => byId[u.exam]);
+    onUpdates();
+  }, () => { clearTimeout(timer); $("#modeNote").textContent = "The shared date list isn't available right now; showing built-in dates."; });
+  let uid = null;
+  try { uid = user ? await user.id() : null; } catch {}
+  if (!uid) { $("#modeNote").textContent = "Sign in to keep your followed exams across devices. For now they're saved in this browser."; render(); return; }
+  S.prefsRef = db.collection("data/users/" + uid).doc("prefs");
+  try {
+    const d = await S.prefsRef.get();
+    if (d.exists) { const v = d.data(); S.follows = new Set((v.follows || []).filter(id => byId[id])); S.lastSeen = Number(v.lastSeen) || 0; }
+    else if (S.follows.size) savePrefs();
+    $("#modeNote").textContent = "Your followed exams are saved to your account.";
+  } catch { $("#modeNote").textContent = "Couldn't load your saved exams; using this browser's copy."; }
+  render();
+})();
+}
+</script>
+</body>
+</html>

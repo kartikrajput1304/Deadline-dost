@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deadline Dost</title>
+<meta name="description" content="Dates, eligibility and deadline alerts for every exam after Class 12 Science in India.">
+<meta name="theme-color" content="#06222e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Deadline Dost">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+/* Exam notice board: ice ground, deep ink, one hot-pink accent. System fonts so it works offline. */
+:root{color-scheme:light dark;--bg:#dff1f7;--card:#fff;--ink:#06222e;--mute:#3f5f6c;--line:#b9dbe6;--pink:#ff2e7e;--pinkink:#c4004f;--o:#11703a;--r:#1d5aa8;--e:#5b6b72}
+@media (prefers-color-scheme:dark){:root{--bg:#06222e;--card:#0d3141;--ink:#e3f3f8;--mute:#9cc0cc;--line:#1d4a5c;--pinkink:#ff6fa5;--o:#6fdc98;--r:#8fb9f2;--e:#a9bcc3}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+h1{font-size:clamp(26px,4.2vw,42px);line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:21px;margin:0 0 12px}
+a{color:var(--pinkink)}
+.band{padding:clamp(18px,3.4vw,40px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.top{position:sticky;top:0;z-index:5;background:#06222e;color:#dff1f7;padding-top:env(safe-area-inset-top)}
+header.top .wrap{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:6px max(5vw,12px)}
+.brand{font-weight:800;font-size:17px;margin-right:auto;display:flex;align-items:center;gap:8px}
+.brand img{width:28px;height:28px;border-radius:6px}
+.tab{background:none;border:0;color:inherit;font:600 15px system-ui,sans-serif;padding:10px 11px;min-height:44px;border-radius:8px;cursor:pointer;opacity:.75}
+.tab[aria-current=true]{opacity:1;background:rgba(223,241,247,.16)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.badge[hidden]{display:none}
+.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:10px;background:var(--pink);color:#fff;font-size:12px;text-align:center}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(16px,3vw,40px);align-items:center}
+.lede{color:var(--mute);margin:10px 0 0;max-width:60ch}
+.ticket{background:var(--card);border-radius:14px;padding:20px 22px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--pink)}
+.ticket .lbl{font-size:13px;color:var(--mute)}
+.ticket .big{font-size:clamp(44px,7vw,72px);line-height:1;font-weight:800;color:var(--pinkink)}
+.ticket .what{font-weight:800;font-size:20px;margin-top:6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.next3{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1px dashed var(--line)}
+.next3 li{display:flex;gap:10px;font-size:14px;padding:3px 0}
+.next3 .d{font-weight:700;white-space:nowrap;min-width:60px}
+.setup{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+input,select,textarea{font:16px system-ui,sans-serif;padding:10px 12px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+input[type=search]{flex:1 1 220px}
+textarea{width:100%;min-height:180px;font-family:ui-monospace,Consolas,monospace;font-size:13px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:8px 14px;min-height:44px;font:500 14px system-ui,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.card h3{font-size:18px;margin:0;line-height:1.2}
+.meta{font-size:13px;color:var(--mute)}
+.dates{font-size:14px;display:grid;gap:3px;margin-top:2px}
+.acts{display:flex;gap:8px;margin-top:auto;padding-top:8px}
+.btn{font:600 14px system-ui,sans-serif;border-radius:10px;padding:9px 14px;min-height:44px;cursor:pointer;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.btn.pri{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn.on{background:var(--ink);color:var(--bg)}
+.btn[hidden]{display:none}
+.st{font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;border:1px solid currentColor;white-space:nowrap;vertical-align:1px}
+.st.o{color:var(--o)}.st.r{color:var(--r)}.st.e{color:var(--e)}
+.stars{color:var(--pinkink);white-space:nowrap;letter-spacing:1px}
+.sec{margin:22px 0 10px;font-size:15px;color:var(--mute);font-weight:600}
+.list{display:grid;gap:8px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:12px;align-items:center}
+.item .when{font-weight:800;font-size:15px;white-space:nowrap}
+.item .when small{display:block;font-weight:500;font-size:12px;color:var(--mute)}
+.item.unread{border-left:5px solid var(--pink)}
+.empty{background:var(--card);border:1.5px dashed var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.overlay{position:fixed;inset:0;background:rgba(3,20,28,.55);display:none;align-items:flex-start;justify-content:center;padding:4vh 12px;z-index:9;overflow:auto}
+.overlay.show{display:flex}
+.sheet{background:var(--card);color:var(--ink);border-radius:14px;max-width:760px;width:100%;padding:22px;border:2px solid var(--ink)}
+.sheet dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 14px;margin:14px 0}
+.sheet dt{color:var(--mute);font-size:14px}.sheet dd{margin:0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:var(--card);padding:16px;border-radius:12px;border:1px solid var(--line)}
+.form label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.full{grid-column:1/-1}
+.toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;z-index:10;display:none;max-width:92vw}
+.toast.show{display:block}
+.offline{background:#ffe08a;color:#3a2c00;text-align:center;font-size:14px;padding:6px}
+.offline[hidden]{display:none}
+footer{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:no-preference){.ticket .big{animation:pop .5s ease-out}@keyframes pop{from{transform:scale(.9);opacity:.3}}}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.item{grid-template-columns:78px minmax(0,1fr)}.item .act{grid-column:1/-1}.form{grid-template-columns:1fr}.sheet dl{grid-template-columns:1fr}.sheet dt{margin-top:6px}.brand span{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <span class="brand"><img src="icons/icon-192.png" alt=""><span>Deadline Dost</span></span>
+  <nav aria-label="Main">
+    <button class="tab" data-v="exams">Exams</button>
+    <button class="tab" data-v="calendar">Calendar</button>
+    <button class="tab" data-v="alerts">Alerts<span class="badge" id="badge" hidden></span></button>
+    <button class="tab" data-v="admin" id="admintab" hidden>Admin</button>
+  </nav>
+</div></header>
+<div class="offline" id="offline" hidden>You're offline. Showing the dates saved on this phone.</div>
+
+<section class="band"><div class="wrap hero">
+  <div>
+    <h1>Every exam after 12th Science, and its next deadline</h1>
+    <p class="lede">Follow the exams you're taking. When a form opens or a date is announced, your phone gets a notification. Covers 62 college entrance and government job exams for the 2026–27 cycle.</p>
+    <div class="setup">
+      <button class="btn pri" id="install" hidden>Install app</button>
+      <button class="btn" id="notif" hidden>Turn on notifications</button>
+    </div>
+    <p class="note" id="iosHint" hidden>On iPhone: tap <b>Share</b>, then <b>Add to Home Screen</b>. Open the app from the home screen to turn on notifications.</p>
+    <p class="note" id="status"></p>
+  </div>
+  <div class="ticket" id="ticket" aria-live="polite"></div>
+</div></section>
+
+<main class="band" style="padding-top:0"><div class="wrap" id="view"></div></main>
+
+<footer class="band"><div class="wrap">
+  <p><b>Not an official source.</b> Dates tagged <span class="st o">Official</span> come from official calendars or notices, <span class="st r">Reported</span> from education news sites, and <span class="st e">Expected</span> from past years' patterns. Always confirm on the exam's official website before applying. This app isn't affiliated with NTA, UPSC, SSC, RRB or any government body.</p>
+</div></footer>
+
+<div class="overlay" id="ov" role="dialog" aria-modal="true" aria-labelledby="ovt"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="data.js"></script>
+<script>
+{
+const E = self.EXAMS || [], CATS = self.CATS || {};
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => typeof u === "string" && u.startsWith("https://") ? u : "";
+const pad = n => String(n).padStart(2, "0");
+const localDate = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const TODAY = localDate(new Date());
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const days = s => Math.round((parse(s) - parse(TODAY)) / 864e5);
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fmt = s => { const d = parse(s); return `${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`; };
+const short = s => fmt(s).replace(/ \d{4}$/, "");
+const ST = {o:"Official", r:"Reported", e:"Expected"};
+const stTag = s => `<span class="st ${ST[s] ? s : "e"}">${ST[s] || "Expected"}</span>`;
+const kindLabel = k => k.startsWith("form") ? "Form" : k.startsWith("exam") ? "Exam" : k.startsWith("admit") ? "Admit card" : k.startsWith("result") ? "Result" : "Notice";
+const stars = r => "★".repeat(Math.floor(r)) + (r % 1 ? "½" : "") + "☆".repeat(5 - Math.ceil(r));
+const DIFF = {1:"Low",1.5:"Low–Moderate",2:"Moderate",3:"High",4:"Very High"};
+const byId = Object.fromEntries(E.map(x => [x.id, x]));
+const isDate = v => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
+
+const S = { follows: new Set(), seen: new Set(), lastRead: 0, updates: [], view: "exams", q: "", cat: "all", stream: "all", onlyMine: false, reminded: {}, feedAt: "" };
+const IS_ADMIN = new URLSearchParams(location.search).has("admin");
+
+/* ---------- storage (this phone only) ---------- */
+const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+             set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+function save() {
+  const st = { follows: [...S.follows], seen: [...S.seen], lastRead: S.lastRead, reminded: S.reminded };
+  LS.set("ea-state", st);
+  // Mirror to the cache so the service worker can check for updates in the background.
+  if ("caches" in self) caches.open("ea-state").then(c => c.put("state.json", new Response(JSON.stringify(st), {headers: {"Content-Type": "application/json"}}))).catch(() => {});
+}
+
+/* ---------- update feed (updates.json on the same website) ---------- */
+function clean(u) {
+  return { id: String(u.id || ""), exam: String(u.exam || ""), key: String(u.key || "notice"), a: isDate(u.a) ? u.a : "", b: isDate(u.b) ? u.b : "",
+           text: String(u.text || "").slice(0, 160), status: ST[u.status] ? u.status : "e", link: safeUrl(u.link), note: String(u.note || "").slice(0, 160), at: Number(u.at) || 0 };
+}
+async function loadFeed(first) {
+  try {
+    const r = await fetch("updates.json", { cache: "no-cache" });
+    if (!r.ok) throw new Error(r.status);
+    const j = await r.json();
+    S.updates = (Array.isArray(j.updates) ? j.updates : []).map(clean).filter(u => u.id && byId[u.exam]);
+    S.feedAt = isDate(j.updated) ? j.updated : "";
+    LS.set("ea-feed", { updates: S.updates, updated: S.feedAt });
+    $("#status").textContent = S.feedAt ? `Dates last updated ${fmt(S.feedAt)}.` : "";
+  } catch {
+    const c = LS.get("ea-feed", null);
+    if (c) { S.updates = (c.updates || []).map(clean); S.feedAt = c.updated || ""; }
+    $("#status").textContent = "Couldn't check for new dates; showing the last saved copy.";
+  }
+  notifyNew(first); render();
+}
+
+/* ---------- effective dates ---------- */
+function events(x) {
+  const map = new Map(x.ev.map(e => [e[0], {k:e[0], a:e[1], b:e[2], t:e[3], s:e[4]}]));
+  for (const u of S.updates.filter(u => u.exam === x.id).sort((p,q) => p.at - q.at)) map.set(u.key, {k:u.key, a:u.a, b:u.b, t:u.text, s:u.status});
+  return [...map.values()];
+}
+const endOf = e => e.b || e.a;
+const sortDay = e => e.a >= TODAY ? e.a : endOf(e);
+function upcoming(ids) {
+  const out = [];
+  for (const x of E) { if (ids && !ids.has(x.id)) continue; for (const e of events(x)) if (e.a && endOf(e) >= TODAY) out.push({x, e}); }
+  return out.sort((p, q) => sortDay(p.e).localeCompare(sortDay(q.e)));
+}
+function reminders() {
+  const out = [];
+  for (const {x, e} of upcoming(S.follows)) {
+    let t = "";
+    if (e.k.startsWith("form") && e.a <= TODAY && e.b && days(e.b) <= 7) t = days(e.b) === 0 ? "Form closes today" : `Form closes in ${days(e.b)} day${days(e.b) === 1 ? "" : "s"}`;
+    else if (e.k.startsWith("form") && e.a > TODAY && days(e.a) <= 3) t = `Form opens in ${days(e.a)} day${days(e.a) === 1 ? "" : "s"}`;
+    else if (e.k.startsWith("exam") && e.a >= TODAY && days(e.a) <= 3) t = days(e.a) === 0 ? "Exam today" : `Exam in ${days(e.a)} day${days(e.a) === 1 ? "" : "s"}`;
+    if (t) out.push({x, e, title: t, key: `${x.id}:${e.k}:${TODAY}`});
+  }
+  return out;
+}
+function alerts() {
+  const out = reminders().map(r => ({reminder: true, unread: true, x: r.x, title: r.title, body: r.e.t, s: r.e.s}));
+  for (const u of [...S.updates].sort((p, q) => q.at - p.at)) if (S.follows.has(u.exam))
+    out.push({at: u.at, unread: u.at > S.lastRead, x: byId[u.exam], title: `${kindLabel(u.key)} date announced`, body: u.text, s: u.status, link: u.link, note: u.note});
+  return out;
+}
+
+/* ---------- phone notifications ---------- */
+async function showNote(title, body, tag) {
+  try {
+    if (!("Notification" in self) || Notification.permission !== "granted") return false;
+    const reg = await navigator.serviceWorker?.getRegistration();
+    if (reg) await reg.showNotification(title, { body, tag, icon: "icons/icon-192.png", badge: "icons/icon-192.png", data: { url: "./#alerts" } });
+    else new Notification(title, { body, tag });
+    return true;
+  } catch { return false; }
+}
+function notifyNew(first) {
+  const fresh = S.updates.filter(u => S.follows.has(u.exam) && !S.seen.has(u.id));
+  if (!first) for (const u of fresh) showNote(`${byId[u.exam].n}: ${kindLabel(u.key).toLowerCase()} date`, u.text, u.id);
+  if (!first && fresh.length) toast(`New date for ${byId[fresh[0].exam].n}`);
+  for (const u of S.updates) S.seen.add(u.id);
+  for (const r of reminders()) if (!S.reminded[r.key]) { S.reminded[r.key] = 1; showNote(`${r.x.n}: ${r.title.toLowerCase()}`, r.e.t, r.key); }
+  for (const k of Object.keys(S.reminded)) if (!k.endsWith(TODAY)) delete S.reminded[k];
+  save();
+}
+
+/* ---------- hero ---------- */
+function renderTicket() {
+  const mine = S.follows.size ? S.follows : null, list = upcoming(mine), t = $("#ticket");
+  if (!list.length) { t.innerHTML = `<div class="lbl">Next deadline</div><div class="what">Nothing upcoming</div>`; return; }
+  const {x, e} = list[0], open = e.k.startsWith("form") && e.a <= TODAY, n = days(open ? endOf(e) : e.a);
+  const what = open ? "form closes" : e.k.startsWith("form") ? "form opens" : kindLabel(e.k).toLowerCase();
+  t.innerHTML = `<div class="lbl">${mine ? "Next deadline in your exams" : "Next deadline across all exams"} · ${stTag(e.s)}</div>
+    <div class="big">${n === 0 ? "Today" : n + (n === 1 ? " day" : " days")}</div>
+    <div class="what">${esc(x.n)}: ${what}</div><div class="meta">${esc(e.t)}</div>
+    <div class="row"><button class="btn pri" data-open="${x.id}">View exam</button>${mine ? "" : `<button class="btn" data-follow="${x.id}">Follow</button>`}</div>
+    <ul class="next3">${list.slice(1, 4).map(({x, e}) => `<li><span class="d">${esc(short(sortDay(e)))}</span><span>${esc(x.n)} · ${kindLabel(e.k).toLowerCase()} ${stTag(e.s)}</span></li>`).join("")}</ul>`;
+}
+
+/* ---------- views ---------- */
+const dateLines = x => events(x).map(e => `<div>${kindLabel(e.k)}: ${esc(e.t || (e.a ? fmt(e.a) : "—"))} ${stTag(e.s)}</div>`).join("");
+const mineChip = () => `<button class="chip" id="mine" aria-pressed="${S.onlyMine}">★ Only my exams (${S.follows.size})</button>`;
+function card(x) {
+  const f = S.follows.has(x.id);
+  return `<article class="card"><h3>${esc(x.n)}</h3>
+    <div class="meta">${esc(x.by)} · ${esc(x.st)}${x.ag ? " · Age " + esc(x.ag) : ""}</div>
+    <div><span class="stars" aria-label="Rating ${x.r} of 5">${stars(x.r)}</span> <span class="meta">· ${DIFF[x.d]} difficulty</span></div>
+    <div class="dates">${dateLines(x)}</div>
+    <div class="acts"><button class="btn ${f ? "on" : ""}" data-follow="${x.id}" aria-pressed="${f}">${f ? "★ Following" : "☆ Follow"}</button><button class="btn" data-open="${x.id}">Details</button></div></article>`;
+}
+function viewExams() {
+  const q = S.q.toLowerCase();
+  const list = E.filter(x => (S.cat === "all" || x.c === S.cat || CATS[x.c][1] === S.cat)
+    && (S.stream === "all" || x.st.includes(S.stream) || x.st.startsWith("Any"))
+    && (!S.onlyMine || S.follows.has(x.id)) && (!q || (x.n + " " + x.f + " " + x.by).toLowerCase().includes(q)));
+  const chip = (v, l) => `<button class="chip" data-stream="${v}" aria-pressed="${S.stream === v}">${l}</button>`;
+  const groups = Object.keys(CATS).filter(c => list.some(x => x.c === c));
+  return `<div class="filters"><input type="search" id="q" placeholder="Search exams, colleges or posts" value="${esc(S.q)}" aria-label="Search exams">
+    <select id="cat" aria-label="Category"><option value="all">All categories</option><option value="admission">College admission</option><option value="job">Government jobs</option>${Object.entries(CATS).map(([k, v]) => `<option value="${k}">${esc(v[0])}</option>`).join("")}</select></div>
+    <div class="filters">${chip("all","All streams")}${chip("PCM","PCM")}${chip("PCB","PCB")}${mineChip()}</div>
+    ${groups.length ? groups.map(c => `<h2 class="sec">${esc(CATS[c][0])}</h2><div class="grid">${list.filter(x => x.c === c).map(card).join("")}</div>`).join("")
+      : `<div class="empty">No exams match. ${S.onlyMine ? "You haven't followed any exams yet: tap <b>Follow</b> on an exam card." : "Try a different search or filter."}</div>`}`;
+}
+function viewCalendar() {
+  const list = upcoming(S.onlyMine && S.follows.size ? S.follows : null);
+  let month = "", html = `<div class="filters">${mineChip()}</div>`;
+  if (!list.length) return html + `<div class="empty">No upcoming dates.</div>`;
+  html += `<div class="list">`;
+  for (const {x, e} of list) {
+    const d = sortDay(e), m = d.slice(0, 7), open = e.k.startsWith("form") && e.a <= TODAY;
+    if (m !== month) { month = m; html += `<h2 class="sec">${MON[+m.slice(5) - 1]} ${m.slice(0, 4)}</h2>`; }
+    html += `<div class="item"><div class="when">${esc(short(d))}<small>${open ? "form closes" : e.k.startsWith("form") ? "form opens" : kindLabel(e.k).toLowerCase()}</small></div>
+      <div><b>${esc(x.n)}</b> ${stTag(e.s)}<div class="meta">${esc(e.t)}</div></div><div class="act"><button class="btn" data-open="${x.id}">Details</button></div></div>`;
+  }
+  return html + `</div><p class="note">Expected dates sit on their likely start date and move once the official notice is out.</p>`;
+}
+function viewAlerts() {
+  const list = alerts();
+  const top = `<div class="filters"><button class="btn" id="markread">Mark all as read</button><button class="btn" id="refresh">Check for new dates</button></div>`;
+  if (!S.follows.size) return top + `<div class="empty">Follow exams on the <b>Exams</b> tab. You'll get a notification when their dates are announced, and reminders before forms close.</div>`;
+  if (!list.length) return top + `<div class="empty">No alerts yet for your ${S.follows.size} followed exam${S.follows.size === 1 ? "" : "s"}. You'll get one when a date is announced, and a reminder 7 days before a form closes.</div>`;
+  return top + `<div class="list">${list.map(a => `<div class="item ${a.unread ? "unread" : ""}">
+    <div class="when">${a.reminder ? "Reminder" : esc(short(localDate(new Date(a.at))))}<small>${a.reminder ? "deadline" : "update"}</small></div>
+    <div><b>${esc(a.x.n)}: ${esc(a.title)}</b> ${stTag(a.s)}<div class="meta">${esc(a.body)}${a.note ? " · " + esc(a.note) : ""}</div>${a.link ? `<a href="${esc(a.link)}" target="_blank" rel="noopener">Official notice</a>` : ""}</div>
+    <div class="act"><button class="btn" data-open="${a.x.id}">Details</button></div></div>`).join("")}</div>`;
+}
+function viewAdmin() {
+  return `<h2>Add a date update</h2>
+  <p class="note" style="margin-top:-6px">Fill this in, copy the new <b>updates.json</b> below, replace the file on your website and publish. Every phone following the exam gets a notification the next time the app checks (when it opens, and every few hours in the background on Android).</p>
+  <form class="form" id="upd">
+    <label>Exam<select id="fx">${E.map(x => `<option value="${x.id}">${esc(x.n)}</option>`).join("")}</select></label>
+    <label>Which date<select id="fk"></select></label>
+    <label>Start date (or the single date)<input type="date" id="fa" required></label>
+    <label>End date (optional)<input type="date" id="fb"></label>
+    <label class="full">Text students see<input type="text" id="ft" maxlength="120" placeholder="e.g. Session 1: 24 Oct – 22 Nov 2026" required></label>
+    <label>How sure is it<select id="fs"><option value="o">Official (from the official notice)</option><option value="r">Reported (news sites)</option><option value="e">Expected</option></select></label>
+    <label>Official notice link (https)<input type="url" id="fl" placeholder="https://…"></label>
+    <label class="full">Note (optional)<input type="text" id="fn" maxlength="140" placeholder="e.g. Registration extended by NTA"></label>
+    <div class="full"><button class="btn pri" type="submit">Add to updates.json</button></div>
+  </form>
+  <h2 style="margin-top:24px">New updates.json</h2>
+  <textarea id="json" readonly aria-label="updates.json contents">${esc(JSON.stringify({ updated: TODAY, updates: ADMIN.list }, null, 2))}</textarea>
+  <div class="row"><button class="btn pri" id="copy">Copy updates.json</button><button class="btn" id="undo" ${ADMIN.list.length > S.updates.length ? "" : "disabled"}>Remove last added</button></div>`;
+}
+const ADMIN = { list: [] };
+function fillKeys() {
+  const x = byId[$("#fx").value]; if (!x) return;
+  const t = Date.now();
+  $("#fk").innerHTML = [...events(x).map(e => [e.k, `${kindLabel(e.k)} — ${e.t}`]), ["admit-" + t, "New: admit card"], ["result-" + t, "New: result"], ["notice-" + t, "New: other notice"]]
+    .map(([k, l]) => `<option value="${esc(k)}">${esc(l)}</option>`).join("");
+}
+function render() {
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-current", t.dataset.v === S.view));
+  $("#admintab").hidden = !IS_ADMIN;
+  if (S.view === "admin" && !ADMIN.list.length) ADMIN.list = S.updates.map(u => ({...u}));
+  $("#view").innerHTML = S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "admin" && IS_ADMIN ? viewAdmin() : viewExams();
+  if ($("#cat")) $("#cat").value = S.cat;
+  if (S.view === "admin" && IS_ADMIN) fillKeys();
+  renderTicket();
+  const n = alerts().filter(a => a.unread).length, b = $("#badge"); b.hidden = !n; b.textContent = n;
+  if ("setAppBadge" in navigator) (n ? navigator.setAppBadge(n) : navigator.clearAppBadge()).catch(() => {});
+  setupButtons();
+}
+function openExam(id) {
+  const x = byId[id]; if (!x) return;
+  const f = S.follows.has(id), url = safeUrl(x.u);
+  $("#sheet").innerHTML = `<h2 id="ovt" style="font-size:26px">${esc(x.n)}</h2>
+    <div><span class="stars">${stars(x.r)}</span> <span class="meta">· ${DIFF[x.d]} difficulty · ${esc(x.w)}</span></div>
+    <dl><dt>Conducted by</dt><dd>${esc(x.by)}</dd><dt>${CATS[x.c][1] === "job" ? "Posts / outcome" : "Admission to"}</dt><dd>${esc(x.f)}</dd>
+    <dt>Eligibility</dt><dd>${esc(x.el)}</dd>${x.ag ? `<dt>Age</dt><dd>${esc(x.ag)} years (approx.)</dd>` : ""}<dt>Stream</dt><dd>${esc(x.st)}</dd>
+    <dt>Official website</dt><dd>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url.replace("https://", ""))}</a>` : "Varies by state / body"}</dd></dl>
+    <h3>Dates</h3><table><tbody>${events(x).map(e => `<tr><td>${kindLabel(e.k)}</td><td>${esc(e.t)}</td><td>${stTag(e.s)}</td></tr>`).join("")}</tbody></table>
+    <div class="row" style="margin-top:16px"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" id="close">Close</button></div>`;
+  $("#ov").classList.add("show"); $("#close").focus();
+}
+const closeOv = () => $("#ov").classList.remove("show");
+function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 3200); }
+function go(v) { S.view = ["exams","calendar","alerts","admin"].includes(v) ? v : "exams"; if (location.hash.slice(1) !== S.view) history.replaceState(null, "", location.pathname + location.search + "#" + S.view); render(); }
+
+/* ---------- install & notification buttons ---------- */
+let installEvt = null;
+const standalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+function setupButtons() {
+  $("#install").hidden = !installEvt || standalone();
+  $("#iosHint").hidden = !(isIOS && !standalone());
+  $("#notif").hidden = !("Notification" in self) || Notification.permission !== "default";
+}
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; setupButtons(); });
+addEventListener("appinstalled", () => { installEvt = null; toast("Installed. Open Deadline Dost from your home screen."); setupButtons(); });
+
+/* ---------- events ---------- */
+document.addEventListener("click", async ev => {
+  const b = ev.target.closest("button"); if (!b) { if (ev.target.id === "ov") closeOv(); return; }
+  if (b.dataset.v) return go(b.dataset.v);
+  if (b.dataset.open) return openExam(b.dataset.open);
+  if (b.dataset.follow) {
+    const id = b.dataset.follow, on = !S.follows.has(id);
+    on ? S.follows.add(id) : S.follows.delete(id); save();
+    toast(on ? `Following ${byId[id].n}.${self.Notification?.permission === "granted" ? "" : " Turn on notifications to get phone alerts."}` : `Stopped following ${byId[id].n}.`);
+    if ($("#ov").classList.contains("show")) openExam(id);
+    return render();
+  }
+  if (b.dataset.stream) { S.stream = b.dataset.stream; return render(); }
+  if (b.id === "mine") { S.onlyMine = !S.onlyMine; return render(); }
+  if (b.id === "close") return closeOv();
+  if (b.id === "markread") { S.lastRead = Date.now(); save(); return render(); }
+  if (b.id === "refresh") { toast("Checking for new dates…"); return loadFeed(false); }
+  if (b.id === "install" && installEvt) { installEvt.prompt(); const r = await installEvt.userChoice.catch(() => null); if (r?.outcome === "accepted") installEvt = null; return setupButtons(); }
+  if (b.id === "notif") {
+    try { const p = await Notification.requestPermission(); toast(p === "granted" ? "Notifications are on." : "Notifications are off. You can still see alerts in the Alerts tab."); if (p === "granted") showNote("Notifications are on", "You'll be alerted when dates are announced for exams you follow.", "welcome"); }
+    catch { toast("This browser can't show notifications."); }
+    return setupButtons();
+  }
+  if (b.id === "copy") { try { await navigator.clipboard.writeText($("#json").value); toast("Copied. Paste it into updates.json on your website."); } catch { $("#json").select(); toast("Select all and copy the text."); } return; }
+  if (b.id === "undo") { ADMIN.list.pop(); return render(); }
+});
+document.addEventListener("input", ev => { if (ev.target.id === "q") { S.q = ev.target.value; const pos = ev.target.selectionStart; render(); const q = $("#q"); q.focus(); q.setSelectionRange(pos, pos); } });
+document.addEventListener("change", ev => { if (ev.target.id === "cat") { S.cat = ev.target.value; render(); } if (ev.target.id === "fx") fillKeys(); });
+document.addEventListener("keydown", ev => { if (ev.key === "Escape") closeOv(); });
+document.addEventListener("submit", ev => {
+  if (ev.target.id !== "upd") return; ev.preventDefault();
+  const link = $("#fl").value.trim(), a = $("#fa").value, b = $("#fb").value, text = $("#ft").value.trim();
+  if (link && !link.startsWith("https://")) return toast("The link must start with https://");
+  if (b && b < a) return toast("End date can't be before the start date.");
+  if (!byId[$("#fx").value] || !text || !isDate(a)) return toast("Pick an exam, a date and the text students will see.");
+  const at = Date.now();
+  ADMIN.list.push(clean({ id: "u" + at, exam: $("#fx").value, key: $("#fk").value, a, b, text, status: $("#fs").value, link, note: $("#fn").value.trim(), at }));
+  render(); toast("Added. Copy the new updates.json and publish it.");
+});
+addEventListener("hashchange", () => go(location.hash.slice(1)));
+addEventListener("online", () => { $("#offline").hidden = true; loadFeed(false); });
+addEventListener("offline", () => { $("#offline").hidden = false; });
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") loadFeed(false); });
+
+/* ---------- start ---------- */
+const st = LS.get("ea-state", null);
+if (st) { S.follows = new Set((st.follows || []).filter(id => byId[id])); S.seen = new Set(st.seen || []); S.lastRead = st.lastRead || 0; S.reminded = st.reminded || {}; }
+const firstRun = !st;
+$("#offline").hidden = navigator.onLine !== false;
+go(location.hash.slice(1) || "exams");
+loadFeed(firstRun);
+setInterval(() => loadFeed(false), 30 * 60 * 1000);
+
+if ("serviceWorker" in navigator) {
+  // When a new version of the app takes over, reload once so the student sees it straight away.
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadController && !reloaded) { reloaded = true; location.reload(); } });
+  navigator.serviceWorker.register("sw.js").then(async reg => {
+    try { // Android Chrome, installed app: check the feed in the background a few times a day
+      if ("periodicSync" in reg) {
+        const p = await navigator.permissions.query({ name: "periodic-background-sync" });
+        if (p.state === "granted") await reg.periodicSync.register("check-dates", { minInterval: 6 * 60 * 60 * 1000 });
+      }
+    } catch {}
+  }).catch(() => {});
+}
+}
+</script>
+</body>
+</html>
