@@ -2,3 +2,8 @@
 [build]
   publish = "exam-app/pwa"
   command = ""
+
+# AI counsellor (Phase 2): netlify/functions/chat.mjs answers POST /api/chat.
+# Keys go in Netlify > Site settings > Environment variables (GROQ_API_KEY, optional GEMINI_API_KEY + GEMINI_MODEL), never in this repo.
+[functions]
+  directory = "netlify/functions"

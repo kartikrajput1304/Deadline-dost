@@ -161,6 +161,44 @@ body.lock{overflow:hidden}
 @media (hover:hover) and (pointer:fine){.kbd-hint{display:block}}
 kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--card)}
 .tab[hidden]{display:none!important}
+.car .carbody h4{margin:16px 0 6px;font-size:15px}
+.csum{font-size:16px;margin:6px 0}
+.cpath{list-style:none;margin:8px 0 4px;padding:0}
+.cpath li{position:relative;padding:0 0 14px 24px;display:grid;gap:2px;line-height:1.35}
+.cpath li::before{content:"";position:absolute;left:3px;top:4px;width:11px;height:11px;border-radius:50%;background:var(--card);border:2.5px solid var(--r);box-sizing:border-box}
+.cpath li:not(:last-child)::after{content:"";position:absolute;left:7px;top:17px;bottom:0;width:2.5px;background:var(--line)}
+.cpath li span{color:var(--r);font-weight:700;font-size:14px}
+.inst{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;display:grid;gap:4px}
+.inst .kv{font-size:14px}.inst .kv span{display:block;font-size:12px;color:var(--mute)}
+.st.cf{color:var(--mute)}.st.cf.l{border-style:dashed}
+.bars{list-style:none;padding:0;margin:8px 0 18px;max-width:720px}
+.bars li{margin:12px 0;display:grid;gap:2px}
+.bars .bl{font-weight:600}
+.bars .bt{display:flex;align-items:center;gap:8px}
+.bars .bf{display:block;height:12px;border-radius:0 4px 4px 0;background:var(--r);min-width:4px}
+.bars .bt b{font-size:14px;white-space:nowrap}
+.bars small{color:var(--mute);font-size:13px}
+.cpathcard{background:var(--card);margin-top:10px}
+.cpathcard summary>span{display:block}
+.cpathcard summary small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.chips2{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.cbtns{display:flex;flex-wrap:wrap;gap:8px}
+.askcard{margin-top:14px}
+.chatov{z-index:10}
+.chat{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:14px;width:100%;max-width:640px;height:min(760px,92dvh);display:flex;flex-direction:column;padding:12px 16px;gap:8px}
+.chead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.chead b{font-size:18px}
+.cwarn{margin:0;font-size:12.5px;color:var(--mute);border:1px dashed var(--ctl);border-radius:8px;padding:6px 10px}
+.cmsgs{flex:1;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:8px;padding:4px 2px}
+.cm{max-width:88%;padding:9px 12px;border-radius:14px;line-height:1.45;font-size:15px;overflow-wrap:anywhere}
+.cm.me{align-self:flex-end;background:var(--bg);border:1px solid var(--line);border-bottom-right-radius:4px}
+.cm.ai{align-self:flex-start;border:1px solid var(--line);border-bottom-left-radius:4px}
+.cm.sys{align-self:center;font-size:13px;color:var(--mute);text-align:center}
+.clink{background:none;border:0;padding:0;font:inherit;color:var(--pinkink);text-decoration:underline;cursor:pointer}
+.cform{display:flex;gap:8px}
+.cform input{flex:1;min-width:0}
+.cleft{margin:0;font-size:12px}
+@media(max-width:700px){.chat{max-width:none;height:100dvh;border-radius:0;border:0;padding:calc(10px + env(safe-area-inset-top,0px)) 14px calc(10px + env(safe-area-inset-bottom,0px))}}
 
 @media(max-width:700px){
   .hero{grid-template-columns:1fr}.item{grid-template-columns:78px minmax(0,1fr)}.item .act{grid-column:1/-1}.form{grid-template-columns:1fr}.sheet dl{grid-template-columns:1fr}.sheet dt{margin-top:6px}
@@ -202,6 +240,7 @@ kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);bo
     <button class="tab" data-v="exams"><span class="ti" aria-hidden="true">📋</span>Exams</button>
     <button class="tab" data-v="calendar"><span class="ti" aria-hidden="true">📅</span>Calendar</button>
     <button class="tab" data-v="alerts"><span class="ti" aria-hidden="true">🔔</span>Alerts<span class="badge" id="badge" hidden></span></button>
+    <button class="tab" data-v="careers"><span class="ti" aria-hidden="true">💼</span>Careers</button>
     <button class="tab" data-v="admin" id="admintab" hidden><span class="ti" aria-hidden="true">🛠️</span>Admin</button>
   </nav>
 </div></header>
@@ -230,6 +269,13 @@ kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);bo
 </div></footer>
 
 <div class="overlay" id="ov" role="dialog" aria-modal="true" aria-labelledby="ovt"><div class="sheet" id="sheet"></div></div>
+<div class="overlay chatov" id="chatov" role="dialog" aria-modal="true" aria-labelledby="chatt"><div class="chat" id="chat">
+  <div class="chead"><b id="chatt">🤖 Ask Dost <span class="meta">· AI counsellor</span></b><button class="btn" id="chatclose">Close</button></div>
+  <p class="cwarn">AI helper, not a certified counsellor. Don't share your name, phone number or marks. Chats aren't saved.</p>
+  <div class="cmsgs" id="cmsgs" aria-live="polite"></div>
+  <form class="cform" id="cform"><input id="cin" maxlength="500" enterkeyhint="send" autocomplete="off" placeholder="Ask about exams, colleges, careers…" aria-label="Your question"><button class="btn pri" id="csend">Send</button></form>
+  <p class="meta cleft" id="cleft"></p>
+</div></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script src="data.js"></script>
@@ -459,13 +505,14 @@ function viewExams() {
   const q = S.q.toLowerCase();
   const list = E.filter(x => (S.cat === "all" || x.c === S.cat || CATS[x.c][1] === S.cat)
     && (S.stream === "all" || x.st.includes(S.stream) || x.st.startsWith("Any") || /science/i.test(x.st))
-    && (!S.onlyMine || S.follows.has(x.id)) && whenOk(x) && (!q || (x.n + " " + x.f + " " + x.by).toLowerCase().includes(q)));
+    && (!S.onlyMine || S.follows.has(x.id)) && whenOk(x) && (!q || (x.n + " " + x.f + " " + x.by + " " + (x.kw || "")).toLowerCase().includes(q)));
   const chip = (v, l) => `<button class="chip" data-stream="${v}" aria-pressed="${S.stream === v}">${l}</button>`;
   const groups = Object.keys(CATS).filter(c => list.some(x => x.c === c));
   const wchip = (v, l) => `<button class="chip" data-when="${v}" aria-pressed="${S.when === v}">${l}</button>`;
   return `${myExams()}${weekStrip()}<div class="filters search"><input type="search" enterkeyhint="search" autocomplete="off" id="q" placeholder="Search exams, colleges or posts" value="${esc(S.q)}" aria-label="Search exams">
     <select id="cat" aria-label="Category"><option value="all">All categories</option><option value="admission">College admission</option><option value="job">Government jobs</option>${Object.entries(CATS).map(([k, v]) => `<option value="${k}">${esc(v[0])}</option>`).join("")}</select></div>
     <div class="filters chips">${wchip("open","🟢 Form open now")}${wchip("soon","⏳ Next 30 days")}${mineChip()}${chip("all","All streams")}${chip("PCM","PCM")}${chip("PCB","PCB")}</div>
+    ${/salary|salaries|career|package|pay\b|placement|scope|future/.test(q) ? `<div class="week"><b>💼 Looking for pay and careers?</b><button class="btn" data-v="careers">Open Careers</button></div>` : ""}
     ${groups.length ? groups.map(c => `<h2 class="sec">${esc(CATS[c][0])}</h2><div class="grid">${list.filter(x => x.c === c).map(card).join("")}</div>`).join("")
       : `<div class="empty"><p>${S.onlyMine && !S.follows.size ? "You haven't followed any exams yet. Tap <b>☆ Follow</b> on the exams you're taking and they'll show up here." : "No exams match these filters. Try fewer filters or a shorter search."}</p><button class="btn pri" data-clear="1">Show all exams</button></div>`}`;
 }
@@ -522,7 +569,7 @@ function render() {
   document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-current", t.dataset.v === S.view));
   $("#admintab").hidden = !IS_ADMIN;
   if (S.view === "admin" && !ADMIN.started) { ADMIN.list = S.updates.map(u => ({...u})); ADMIN.base = ADMIN.list.length; ADMIN.started = true; }
-  $("#view").innerHTML = (S.view === "admin" ? "" : urgentBanner()) + (S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "admin" && IS_ADMIN ? viewAdmin() : viewExams());
+  $("#view").innerHTML = (S.view === "admin" ? "" : urgentBanner()) + (S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "careers" ? viewCareers() : S.view === "admin" && IS_ADMIN ? viewAdmin() : viewExams());
   if ($("#cat")) $("#cat").value = S.cat;
   if (S.view === "admin" && IS_ADMIN) fillKeys();
   renderTicket();
@@ -531,6 +578,149 @@ function render() {
   setupButtons();
   motion();
 }
+/* ---------- careers & pay (data in careers.js, loaded only when it's first needed) ---------- */
+let careersP = null, careersFailed = false;
+function loadCareers() {
+  if (self.CAREERS) return Promise.resolve(self.CAREERS);
+  return careersP || (careersP = new Promise((ok, no) => {
+    const sc = document.createElement("script"); sc.src = "careers.js";
+    const fail = () => { careersP = null; careersFailed = true; sc.remove(); no(new Error("careers")); };
+    sc.onload = () => self.CAREERS ? (careersFailed = false, ok(self.CAREERS)) : fail(); // offline fallback may serve another file
+    sc.onerror = fail;
+    document.head.appendChild(sc);
+  }));
+}
+const CONF = { m: "Medium confidence", l: "Low confidence", h: "High confidence" };
+const confTag = c => CONF[c] ? `<span class="st cf ${c}">${CONF[c]}</span>` : "";
+const srcLinks = list => (list || []).map(([t, u]) => { const url = safeUrl(u); return url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(t)} ↗</a>` : ""; }).filter(Boolean).join(" · ");
+const cpath = (steps, job) => `<ol class="cpath">${steps.map(st => `<li><b>${job && st.y != null ? `Year ${esc(st.y)} · ` : ""}${esc(st.t)}</b>${st.show ? `<span>${esc(st.show)}</span>` : ""}</li>`).join("")}</ol>`;
+const carNote = C => `Pay, fees and placements are approximate and change every year. They come from public sources (linked) and were last checked in ${esc(C.checked)}. Always check the official notice and the college's own placement report before deciding.`;
+const carFail = `<p class="meta">Careers info isn't saved on this phone yet. Connect to the internet once to load it.</p><p><button class="btn" data-carretry="1">Try again</button></p>`;
+function careersBody(x) {
+  const C = self.CAREERS, d = C && C.x[x.id];
+  if (!d) return `<p class="meta">We don't have careers info for this exam yet.</p>`;
+  let h = "";
+  if (d.k === "job") {
+    if (d.nofig) h += `<p class="meta">We don't yet have checked pay figures for this exam. Check the official notice.</p>`;
+    else {
+      if (d.start && d.start.show) h += `<p class="csum">Starting pay: <b>${esc(d.start.show)}</b> a month${d.start.lvl ? ` <span class="meta">· ${esc(d.start.lvl)}</span>` : ""}</p>`;
+      if ((d.steps || []).length) h += `<h4>Salary path (approx., per month)</h4>${cpath(d.steps, true)}`;
+      if (d.top && d.top.show) h += `<p class="meta">Top of the ladder: <b>${esc(d.top.role || "")}</b>, ${esc(d.top.show)}. Few people reach it.</p>`;
+    }
+    if (d.life) h += `<h4>How people see this job</h4><p>${esc(d.life)}</p>`;
+    if (d.after) h += `<h4>What people do next</h4><p>${esc(d.after)}</p>`;
+  } else {
+    if ((d.steps || []).length) h += `<h4>Career path and pay (approx.)</h4>${cpath(d.steps, false)}`;
+    if (d.after) h += `<h4>What people do after this college</h4><p>${esc(d.after)}</p>`;
+    if (d.best) h += `<h4>Path with the best results</h4><p>${esc(d.best)}</p>`;
+    if ((d.inst || []).length) h += `<h4>Fees &amp; placements</h4>${d.inst.map(i => `<div class="inst"><div><b>${esc(i.n)}</b>${i.yr ? ` <span class="meta">${esc(i.yr)}</span>` : ""} ${stTag(i.s === "o" ? "o" : "r")}</div>
+      ${[["Course fee", i.fee], ["Median first salary", i.med], ["Average salary", i.avg], ["Placed", i.pl], ["Higher studies", i.hs]].filter(r => r[1]).map(([k, v]) => `<div class="kv"><span>${k}</span>${esc(v)}</div>`).join("")}
+      ${safeUrl(i.src) ? `<a class="meta" href="${esc(safeUrl(i.src))}" target="_blank" rel="noopener">Source ↗</a>` : ""}</div>`).join("")}`;
+  }
+  if (d.odds) h += `<h4>Competition</h4><p>${esc(d.odds)}</p>`;
+  h += `<p class="meta">${confTag(d.conf)}${d.conf === "l" ? " Figures here are rough: treat them as a starting point." : ""}${d.u ? " Some figures aren't yet checked against the official source." : ""}</p>`;
+  const sl = srcLinks(d.src); if (sl) h += `<p class="meta">Sources: ${sl}</p>`;
+  return h + `<p class="meta">${carNote(C)}</p><p class="cbtns"><button class="btn" data-chat="${x.id}">🤖 Ask about this exam</button><button class="btn" data-v="careers">See all career paths</button></p>`;
+}
+const careersHtml = x => `<details class="syl car"><summary>💼 Careers &amp; pay</summary><div class="carbody">${self.CAREERS ? careersBody(x) : `<p class="meta">Loading careers…</p>`}</div></details>`;
+function fillCareers(det) {
+  const body = det && det.querySelector(".carbody"), id = shownExam; if (!body || !byId[id]) return;
+  if (self.CAREERS) { body.innerHTML = careersBody(byId[id]); return; }
+  body.innerHTML = `<p class="meta">Loading careers…</p>`;
+  loadCareers().then(() => { if (shownExam === id && body.isConnected) body.innerHTML = careersBody(byId[id]); })
+    .catch(() => { if (body.isConnected) body.innerHTML = carFail; });
+}
+function viewCareers() {
+  const C = self.CAREERS;
+  if (!C) {
+    if (!careersFailed) loadCareers().then(() => S.view === "careers" && render(), () => S.view === "careers" && render());
+    return careersFailed ? `<div class="empty">${carFail}</div>` : `<div class="empty"><p>Loading careers…</p></div>`;
+  }
+  const mx = Math.max(...C.overview.map(b => b.lpa));
+  return `<div class="week askcard"><b>🤖 Not sure what to choose?</b><span class="meta">Ask Dost, our AI counsellor, about any exam, college or career.</span><button class="btn pri" data-chat="1">Ask the counsellor</button></div>
+    <h2 class="sec">💼 Where each exam leads</h2><p class="meta">${carNote(C)}</p>
+    <h2 class="sec">What do people earn in their first year?</h2>
+    <p class="meta">Approximate pay in lakh per year (LPA). College figures are medians or averages, and half the batch earns less than the median. Government figures are monthly gross pay × 12.</p>
+    <ul class="bars">${C.overview.map(b => `<li><span class="bl">${esc(b.label)}</span><span class="bt"><span class="bf" style="width:${(b.lpa / mx * 100).toFixed(1)}%" aria-hidden="true"></span><b>${esc(b.show)}</b></span><small>${esc(b.note)}</small></li>`).join("")}</ul>
+    <h2 class="sec">From Class 12 to a career: ${C.paths.length} paths</h2>
+    <p class="meta">Tap a path to see each step and its approximate pay.</p>
+    ${C.paths.map(p => { const z = p.steps[p.steps.length - 1]; return `<details class="syl cpathcard"><summary><span>${esc(p.root)} <span class="meta">· ${esc(p.via)}</span><small>${esc(z.t)}: ${esc(z.show)}</small></span></summary>
+      ${cpath(p.steps, false)}<p class="meta">Exams for this path:</p><div class="chips2">${p.ids.filter(id => byId[id]).map(id => `<button class="chip" data-opencar="${id}">${esc(byId[id].n)}</button>`).join("")}</div></details>`; }).join("")}`;
+}
+
+/* ---------- AI counsellor chat (server: netlify/functions/chat.mjs; nothing is saved on the server) ---------- */
+const CHAT = { msgs: [], exam: "", busy: false, pushed: false };
+try { CHAT.msgs = JSON.parse(sessionStorage.getItem("ea-chat") || "[]").filter(m => m && typeof m.content === "string"); } catch {}
+const CHAT_LIMIT = 20;
+const CHAT_CHIPS = ["Which exams can I take after PCB?", "NEET or AIIMS Nursing: which is better for me?", "Government jobs after 12th", "IIT vs NIT: pay after B.Tech", "Agniveer kya hai? Salary kitni?", "कौन सा exam सबसे पहले है?"];
+const CHAT_ERR = {
+  resting: "The counsellor is resting for today (the free limit is used up). Try again tomorrow, or browse the Careers tab.",
+  limit: "You've asked a lot today. Please try again tomorrow.",
+  off: "The counsellor isn't switched on yet. Meanwhile, the Careers tab has pay and paths for every exam.",
+  long: "That message is too long. Please keep it under 500 characters.",
+  busy: "The counsellor is busy right now. Please try again in a minute.",
+};
+const chatLeft = () => { const c = LS.get("ea-chatn", {}); return CHAT_LIMIT - (c.day === TODAY ? c.n || 0 : 0); };
+const chatUse = () => { const c = LS.get("ea-chatn", {}); LS.set("ea-chatn", { day: TODAY, n: (c.day === TODAY ? c.n || 0 : 0) + 1 }); };
+const saveChat = () => { try { sessionStorage.setItem("ea-chat", JSON.stringify(CHAT.msgs.slice(-20))); } catch {} };
+// AI text is shown as text: escape everything, then allow only links to our own exams, bold and bullets.
+function chatText(m) {
+  let t = esc(m.content)
+    .replace(/\[([^\]\n]{1,80})\]\(#exam\/([a-z0-9]+)\)/g, (all, name, id) => byId[id] ? `<button class="clink" data-open="${id}">${name}</button>` : name)
+    .replace(/\*\*([^*\n]{1,120})\*\*/g, "<b>$1</b>")
+    .replace(/^\s*[-*•]\s+/gm, "• ")
+    .replace(/\n/g, "<br>");
+  if (m.safety) t = t.replace("14416", `<a href="tel:14416">14416</a>`).replace(/\b112\b/, `<a href="tel:112">112</a>`);
+  return t;
+}
+function drawChat() {
+  const box = $("#cmsgs");
+  box.innerHTML = (CHAT.msgs.length ? "" : `<p class="meta">Hi! I'm Dost 👋 Ask me about any exam on this site: dates, eligibility, colleges, fees, or the jobs and pay it can lead to.</p>
+      <div class="chips2">${CHAT_CHIPS.map(c => `<button class="chip" data-ask="${esc(c)}">${esc(c)}</button>`).join("")}</div>`)
+    + CHAT.msgs.map(m => `<div class="cm ${m.role === "user" ? "me" : m.sys ? "sys" : "ai"}">${m.role === "user" ? esc(m.content).replace(/\n/g, "<br>") : chatText(m)}</div>`).join("")
+    + (CHAT.busy ? `<div class="cm ai typing" aria-label="Dost is typing">…</div>` : "");
+  box.scrollTop = box.scrollHeight;
+  $("#cleft").textContent = `${Math.max(0, chatLeft())} of ${CHAT_LIMIT} questions left today on this phone. AI answers can be wrong: check the official site before deciding.`;
+  $("#csend").disabled = CHAT.busy || !navigator.onLine;
+}
+function chatSys(text, restore) { CHAT.msgs.push({ role: "assistant", content: text, sys: true }); if (restore) $("#cin").value = restore; }
+async function sendChat(text) {
+  text = String(text || "").trim().slice(0, 500);
+  if (!text || CHAT.busy) return;
+  $("#cin").value = "";
+  if (!navigator.onLine) { chatSys("You're offline. The counsellor needs internet. Exam dates and careers info still work.", text); return drawChat(); }
+  if (chatLeft() <= 0) { chatSys("You've used today's questions on this phone. Come back tomorrow, or browse the Careers tab.", text); return drawChat(); }
+  CHAT.msgs.push({ role: "user", content: text }); CHAT.busy = true; drawChat();
+  try {
+    const history = CHAT.msgs.filter(m => !m.sys).slice(-6).map(({ role, content }) => ({ role, content }));
+    const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: history, exam: CHAT.exam }) });
+    const j = await r.json().catch(() => ({}));
+    if (j.reply) { chatUse(); CHAT.msgs.push({ role: "assistant", content: String(j.reply), safety: !!j.safety }); }
+    else { CHAT.msgs.pop(); chatSys(CHAT_ERR[j.error] || CHAT_ERR.busy, text); }
+  } catch { CHAT.msgs.pop(); chatSys("Couldn't reach the counsellor. Check your internet and try again.", text); }
+  CHAT.busy = false; saveChat(); drawChat();
+}
+function openChat(exam, fromRoute) {
+  CHAT.exam = byId[exam] ? exam : "";
+  if (!fromRoute && location.hash !== "#chat") { history.pushState(null, "", location.pathname + location.search + "#chat"); CHAT.pushed = true; }
+  $("#chatov").classList.add("show"); document.body.classList.add("lock");
+  if (CHAT.exam && !$("#cin").value) $("#cin").value = `About ${byId[CHAT.exam].n}: `;
+  drawChat();
+  if (matchMedia("(pointer:fine)").matches || CHAT.exam) $("#cin").focus({ preventScroll: true });
+}
+function closeChat(fromRoute) {
+  if (!$("#chatov").classList.contains("show")) return;
+  $("#chatov").classList.remove("show"); document.body.classList.remove("lock");
+  if (fromRoute) { CHAT.pushed = false; return; }
+  if (location.hash === "#chat") {
+    if (CHAT.pushed) { CHAT.pushed = false; history.back(); }
+    else history.replaceState(null, "", location.pathname + location.search + "#" + S.view);
+  }
+}
+addEventListener("online", () => $("#chatov").classList.contains("show") && drawChat());
+addEventListener("offline", () => $("#chatov").classList.contains("show") && drawChat());
+document.addEventListener("submit", ev => { if (ev.target.id === "cform") { ev.preventDefault(); sendChat($("#cin").value); } });
+
 /* ---------- syllabus & exam pattern (data in syllabus.js) ---------- */
 function sylHtml(x) {
   const s = (self.SYLLABUS || {})[x.id];
@@ -618,7 +808,7 @@ async function shareExam(id) {
 
 /* ---------- exam details (each exam has its own link: #exam/<id>) ---------- */
 let pushedExam = false, backPending = false, openAfterBack = null;
-function openExam(id, fromRoute) {
+function openExam(id, fromRoute, car) {
   const x = byId[id]; if (!x) return;
   // Closing just went "back" in history and the browser hasn't finished: open this once it has.
   if (backPending && !fromRoute) { openAfterBack = id; return; }
@@ -629,7 +819,7 @@ function openExam(id, fromRoute) {
   const f = S.follows.has(id), url = safeUrl(x.u), sh0 = $("#sheet");
   const same = shownExam === id && $("#ov").classList.contains("show") && !hideT;
   const ae = document.activeElement;
-  const keep = same && { syl: !!sh0.querySelector(".syl")?.open, top: sh0.scrollTop, otop: $("#ov").scrollTop,
+  const keep = same && { syl: !!sh0.querySelector(".syl:not(.car)")?.open, car: !!sh0.querySelector(".car")?.open, top: sh0.scrollTop, otop: $("#ov").scrollTop,
     focus: ae && sh0.contains(ae) ? (ae.id ? "#" + ae.id : ["follow", "share", "ics", "open"].map(k => ae.dataset[k] !== undefined ? `[data-${k}]` : "").find(Boolean)) : "" };
   shownExam = id;
   $("#sheet").innerHTML = `<div class="grab" aria-hidden="true"></div><h2 id="ovt" style="font-size:26px">${esc(x.n)}</h2>
@@ -640,6 +830,7 @@ function openExam(id, fromRoute) {
     <h3>Dates</h3><table><tbody>${events(x).map(e => `<tr><td>${kindLabel(e.k)}</td><td>${esc(e.t)} ${updBadge(x, e.k)}</td><td>${stTag(e.s)}</td></tr>`).join("")}</tbody></table>
     ${checklistHtml(x)}
     ${sylHtml(x)}
+    ${careersHtml(x)}
     <div class="bar"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" data-share="${x.id}">Share</button><button class="btn" data-ics="${x.id}">📅 Add to calendar</button><button class="btn" id="close">Close</button></div>`;
   // A close animation may still be running: cancel it so the sheet stays open.
   if (hideT) { clearTimeout(hideT); hideT = 0; const ov = $("#ov"), sh = $("#sheet"); ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }
@@ -647,10 +838,12 @@ function openExam(id, fromRoute) {
   $("#ov").classList.add("show"); document.body.classList.add("lock");
   if (!wasOpen) { opener = document.activeElement; openerKey = opener?.dataset?.open || ""; $("#close").focus({ preventScroll: true }); }
   if (keep) { // e.g. Follow tapped inside the sheet: the same exam is redrawn
-    const sy = $("#ov .syl"); if (sy && keep.syl) sy.open = true;
+    const sy = $("#ov .syl:not(.car)"); if (sy && keep.syl) sy.open = true;
+    const cr = $("#ov .car"); if (cr && keep.car) cr.open = true;
     $("#sheet").scrollTop = keep.top; $("#ov").scrollTop = keep.otop;
     if (keep.focus) $("#sheet").querySelector(keep.focus)?.focus({ preventScroll: true });
   } else { $("#sheet").scrollTop = 0; $("#ov").scrollTop = 0; }
+  if (car) { const c = $("#ov .car"); c.open = true; fillCareers(c); requestAnimationFrame(() => c.scrollIntoView({ block: "start" })); }
 }
 let shownExam = "";
 let hideT = 0, opener = null, openerKey = "";
@@ -684,11 +877,13 @@ function route() {
     backPending = false; const next = openAfterBack; openAfterBack = null;
     if (!h.startsWith("exam/")) { go(h); if (next) openExam(next); else refocus(); return; }
   }
+  if (h === "chat") { if (!$("#view").innerHTML) render(); if ($("#ov").classList.contains("show")) closeOv(true); return openChat("", true); }
+  if ($("#chatov").classList.contains("show")) closeChat(true);
   if (h.startsWith("exam/")) {
-    const id = h.slice(5);
+    const [id, part] = h.slice(5).split("/"); // #exam/<id> or #exam/<id>/careers
     if (!byId[id]) return go("exams");
     if (!$("#view").innerHTML) render();
-    return openExam(id, true);
+    return openExam(id, true, part === "careers");
   }
   if ($("#ov").classList.contains("show")) closeOv(true);
   go(h);
@@ -707,7 +902,7 @@ function applySize(i, announce) {
   const [l, z] = SIZES[i] || SIZES[0]; document.documentElement.style.setProperty("--z", z);
   $("#tsize").setAttribute("aria-label", `Text size: ${l}`); if (announce) toast(`Text size: ${l}`);
 }
-function go(v) { S.view = ["exams","calendar","alerts"].includes(v) || (v === "admin" && IS_ADMIN) ? v : "exams"; if (location.hash.slice(1) !== S.view) history.replaceState(null, "", location.pathname + location.search + "#" + S.view); render(); }
+function go(v) { S.view = ["exams","calendar","alerts","careers"].includes(v) || (v === "admin" && IS_ADMIN) ? v : "exams"; if (location.hash.slice(1) !== S.view) history.replaceState(null, "", location.pathname + location.search + "#" + S.view); render(); }
 
 /* ---------- install & notification buttons ---------- */
 let installEvt = null;
@@ -723,8 +918,24 @@ addEventListener("appinstalled", () => { installEvt = null; toast("Installed. Op
 
 /* ---------- events ---------- */
 document.addEventListener("click", async ev => {
-  const b = ev.target.closest("button"); if (!b) { if (ev.target.id === "ov") closeOv(); return; }
-  if (b.dataset.v) return go(b.dataset.v);
+  const b = ev.target.closest("button"); if (!b) { if (ev.target.id === "ov") closeOv(); if (ev.target.id === "chatov") closeChat(); return; }
+  if (b.classList.contains("clink") && b.dataset.open) { closeChat(); return setTimeout(() => openExam(b.dataset.open), 60); }
+  if (b.dataset.v) {
+    if ($("#ov").classList.contains("show")) { closeOv(true); history.replaceState(null, "", location.pathname + location.search + "#" + b.dataset.v); }
+    scrollTo(0, 0); return go(b.dataset.v);
+  }
+  if (b.dataset.opencar) return openExam(b.dataset.opencar, false, true);
+  if (b.dataset.chat) {
+    if ($("#ov").classList.contains("show")) { closeOv(true); history.replaceState(null, "", location.pathname + location.search + "#" + S.view); }
+    return openChat(b.dataset.chat);
+  }
+  if (b.dataset.ask) return sendChat(b.dataset.ask);
+  if (b.id === "chatclose") return closeChat();
+  if (b.dataset.carretry) {
+    careersFailed = false;
+    if (b.closest(".car")) return fillCareers(b.closest(".car"));
+    return render();
+  }
   if (b.dataset.open) return openExam(b.dataset.open);
   if (b.dataset.share) return shareExam(b.dataset.share);
   if (b.dataset.ics) return downloadIcs([b.dataset.ics], `deadline-dost-${b.dataset.ics}.ics`);
@@ -772,6 +983,7 @@ document.addEventListener("change", ev => {
   }
   if (ev.target.id === "cat") { S.cat = ev.target.value; S.fade = true; render(); } if (ev.target.id === "fx") fillKeys(); });
 document.addEventListener("keydown", ev => {
+  if ($("#chatov").classList.contains("show")) { if (ev.key === "Escape") closeChat(); return; }
   if (!$("#ov").classList.contains("show")) return;
   if (ev.key === "Escape") return closeOv();
   if (ev.key === "Tab") { // keep keyboard focus inside the open details
@@ -793,10 +1005,12 @@ document.addEventListener("submit", ev => {
   render(); toast("Added. Copy the new updates.json and publish it.");
 });
 addEventListener("hashchange", route);
+// Careers data loads the first time the section is opened.
+document.addEventListener("toggle", ev => { const d = ev.target; if (d.classList && d.classList.contains("car") && d.open && !self.CAREERS) fillCareers(d); }, true);
 
 /* ---------- keyboard shortcuts (computer) ---------- */
 document.addEventListener("keydown", ev => {
-  if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.defaultPrevented) return;
+  if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.defaultPrevented || $("#chatov").classList.contains("show")) return;
   const t = ev.target;
   if (t.closest && t.closest("input,textarea,select,[contenteditable]")) { if (ev.key === "Escape" && t.id === "q") t.blur(); return; }
   const open = $("#ov").classList.contains("show");

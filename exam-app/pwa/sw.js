@@ -1,7 +1,7 @@
 /* Deadline Dost service worker: offline app shell, fresh date feed, background checks. */
-const VERSION = "ea-v10";
+const VERSION = "ea-v12";
 try { importScripts("data.js"); } catch {} // exam names for background notifications
-const SHELL = ["./", "index.html", "data.js", "syllabus.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png"];
+const SHELL = ["./", "index.html", "data.js", "syllabus.js", "careers.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
