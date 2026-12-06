@@ -153,7 +153,7 @@ body.lock{overflow:hidden}
 .tab .ti{display:none}
 /* Text size: reading areas scale; header and bottom tabs stay put */
 :root{--z:1}
-.band,#sheet{zoom:var(--z)}
+.band,#sheet,#chat{zoom:var(--z)}
 .search{top:calc(var(--hh,56px) / var(--z))}
 .tsize{font-weight:800;letter-spacing:-.5px}
 /* Keyboard hint only where there is a keyboard and mouse */
@@ -185,7 +185,7 @@ kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);bo
 .cbtns{display:flex;flex-wrap:wrap;gap:8px}
 .askcard{margin-top:14px}
 .chatov{z-index:10}
-.chat{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:14px;width:100%;max-width:640px;height:min(760px,92dvh);display:flex;flex-direction:column;padding:12px 16px;gap:8px}
+.chat{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:14px;width:100%;max-width:640px;height:calc(min(760px,92dvh) / var(--z));display:flex;flex-direction:column;padding:12px 16px;gap:8px}
 .chead{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .chead b{font-size:18px}
 .cwarn{margin:0;font-size:12.5px;color:var(--mute);border:1px dashed var(--ctl);border-radius:8px;padding:6px 10px}
@@ -199,12 +199,13 @@ kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);bo
 .cform input{flex:1;min-width:0}
 .cleft{margin:0;font-size:12px}
 .vbtn{align-self:flex-start}
-.vbox{border:2px solid var(--ink);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;font-size:14.5px;line-height:1.45;max-height:55dvh;overflow-y:auto}
+.vbox{border:2px solid var(--ink);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;font-size:14.5px;line-height:1.45;max-height:calc(55dvh / var(--z));overflow-y:auto}
 .vbox p{margin:0}
 .vbox label{display:flex;gap:8px;align-items:flex-start}
 .vbox input[type=checkbox]{width:20px;height:20px;flex:none;margin-top:2px}
 .vrow{display:flex;gap:8px;flex-wrap:wrap}
-@media(max-width:700px){.chat{max-width:none;height:100dvh;border-radius:0;border:0;padding:calc(10px + env(safe-area-inset-top,0px)) 14px calc(10px + env(safe-area-inset-bottom,0px))}}
+.vbox[hidden],.vbtn[hidden]{display:none}
+@media(max-width:700px){.chat{max-width:none;height:calc(100dvh / var(--z));border-radius:0;border:0;padding:calc(10px + env(safe-area-inset-top,0px)) 14px calc(10px + env(safe-area-inset-bottom,0px))}}
 
 @media(max-width:700px){
   .hero{grid-template-columns:1fr}.item{grid-template-columns:78px minmax(0,1fr)}.item .act{grid-column:1/-1}.form{grid-template-columns:1fr}.sheet dl{grid-template-columns:1fr}.sheet dt{margin-top:6px}
@@ -277,7 +278,7 @@ kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);bo
 <div class="overlay" id="ov" role="dialog" aria-modal="true" aria-labelledby="ovt"><div class="sheet" id="sheet"></div></div>
 <div class="overlay chatov" id="chatov" role="dialog" aria-modal="true" aria-labelledby="chatt"><div class="chat" id="chat">
   <div class="chead"><b id="chatt">🤖 Ask Dost <span class="meta">· AI counsellor</span></b><button class="btn" id="chatclose">Close</button></div>
-  <p class="cwarn">AI helper, not a certified counsellor. Don't share your name, phone number or marks. Chats aren't saved.</p>
+  <p class="cwarn">AI helper, not a certified counsellor. Don't share your name, phone number or marks. Chats aren't saved on our server; this tab keeps your last messages until you close it.</p>
   <button class="btn vbtn" id="vopen" hidden></button>
   <div class="vbox" id="vbox" hidden aria-live="polite"></div>
   <div class="cmsgs" id="cmsgs" aria-live="polite"></div>
@@ -308,7 +309,8 @@ const kindLabel = k => k.startsWith("form") ? "Form" : k.startsWith("exam") ? "E
 const stars = r => "★".repeat(Math.floor(r)) + (r % 1 ? "½" : "") + "☆".repeat(5 - Math.ceil(r));
 const DIFF = {1:"Low",1.5:"Low–Moderate",2:"Moderate",3:"High",4:"Very High"};
 const byId = Object.fromEntries(E.map(x => [x.id, x]));
-const isDate = v => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
+// A real calendar day: 2026-13-45 would roll over to another date, so it doesn't round-trip and is rejected.
+const isDate = v => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && localDate(parse(v)) === v;
 
 const S = { follows: new Set(), seen: new Set(), lastRead: 0, updates: [], view: "exams", q: "", cat: "all", stream: "all", when: "all", onlyMine: false, reminded: {}, feedAt: "", check: {} };
 const IS_ADMIN = new URLSearchParams(location.search).has("admin");
@@ -334,14 +336,15 @@ async function loadFeed(first) {
     if (!r.ok) throw new Error(r.status);
     const j = await r.json();
     S.updates = (Array.isArray(j.updates) ? j.updates : []).map(clean).filter(u => u.id && byId[u.exam]);
-    S.feedAt = isDate(j.updated) ? j.updated : "";
+    S.feedAt = isDate(j.updated) ? j.updated : ""; ADMIN.fed = true;
     LS.set("ea-feed", { updates: S.updates, updated: S.feedAt });
     $("#status").textContent = S.feedAt ? `Dates last updated ${fmt(S.feedAt)}.` : "";
   } catch {
     const c = LS.get("ea-feed", null);
-    if (c) { S.updates = (c.updates || []).map(clean); S.feedAt = c.updated || ""; }
+    if (c) { S.updates = (c.updates || []).map(clean); S.feedAt = c.updated || ""; ADMIN.fed = true; }
     $("#status").textContent = "Couldn't check for new dates; showing the last saved copy.";
   }
+  adminSync();
   notifyNew(first);
   if (S.view === "admin") { renderTicket(); return; } // don't wipe what is being typed in the Admin form
   render();
@@ -355,6 +358,8 @@ function events(x) {
 }
 const endOf = e => e.b || e.a;
 const sortDay = e => e.a >= TODAY ? e.a : endOf(e);
+// What happens on sortDay(e): a window that started before today is listed under its end date, so say so.
+const rowLabel = e => e.k.startsWith("form") ? (e.a < TODAY ? "form closes" : "form opens") : kindLabel(e.k).toLowerCase() + (e.a < TODAY ? " ends" : "");
 function upcoming(ids) {
   const out = [];
   for (const x of E) { if (ids && !ids.has(x.id)) continue; for (const e of events(x)) if (e.a && endOf(e) >= TODAY) out.push({x, e}); }
@@ -366,15 +371,24 @@ const TIPS = {
   opens: "Get your documents ready now so you can apply early and calmly.",
   exam: "All the best! Carry your admit card and a photo ID, and reach the centre early.",
 };
-const submitted = id => !!(S.check[id] && S.check[id].sub);
+// "Form submitted" is saved for one form window (key like "form1"), so NDA-II still gets reminders after NDA-I is ticked.
+// The window it applies to now: the one that opened most recently (open now, or just closed), else the first to open.
+// Never a window that hasn't opened while an earlier one has: that would silence the next session.
+function formNow(x) {
+  const f = x ? events(x).filter(e => e.k.startsWith("form") && isDate(e.a)).sort((p, q) => p.a.localeCompare(q.a)) : [];
+  return (f.filter(e => e.a <= TODAY).pop() || f[0] || {}).k || "";
+}
+// sub === true is only left for exams with no dated form (it then covers the whole exam, as before).
+const submitted = (id, k) => { const s = S.check[id] && S.check[id].sub; return s === true || (!!s && s === k); };
 function reminders() {
   const out = [];
   for (const {x, e} of upcoming(S.follows)) {
-    if (e.k.startsWith("form") && submitted(x.id)) continue; // form already submitted: no more nagging about it
+    if (e.k.startsWith("form") && submitted(x.id, e.k)) continue; // this form already submitted: no more nagging about it
     let t = "";
-    if (e.k.startsWith("form") && e.a <= TODAY && e.b && days(e.b) <= 7) t = days(e.b) === 0 ? "Form closes today" : `Form closes in ${days(e.b)} day${days(e.b) === 1 ? "" : "s"}`;
-    else if (e.k.startsWith("form") && e.a > TODAY && days(e.a) <= 3) t = `Form opens in ${days(e.a)} day${days(e.a) === 1 ? "" : "s"}`;
-    else if (e.k.startsWith("exam") && e.a >= TODAY && days(e.a) <= 3) t = days(e.a) === 0 ? "Exam today" : `Exam in ${days(e.a)} day${days(e.a) === 1 ? "" : "s"}`;
+    const ti = e.s === "e" ? "~" : "", inN = n => `in ${ti}${n} day${n === 1 ? "" : "s"}`; // "~" marks Expected dates, as on the countdowns
+    if (e.k.startsWith("form") && e.a <= TODAY && e.b && days(e.b) <= 7) t = days(e.b) === 0 ? `Form closes ${ti}today` : `Form closes ${inN(days(e.b))}`;
+    else if (e.k.startsWith("form") && e.a >= TODAY && days(e.a) <= 3) t = days(e.a) === 0 ? `Form opens ${ti}today` : `Form opens ${inN(days(e.a))}`;
+    else if (e.k.startsWith("exam") && e.a >= TODAY && days(e.a) <= 3) t = days(e.a) === 0 ? `Exam ${ti}today` : `Exam ${inN(days(e.a))}`;
     const tip = t.startsWith("Form closes") ? TIPS.closes : t.startsWith("Form opens") ? TIPS.opens : TIPS.exam;
     if (t) out.push({x, e, title: t, tip, key: `${x.id}:${e.k}:${TODAY}`});
   }
@@ -420,7 +434,7 @@ function renderTicket() {
     <div class="big ${cdOf(e).cls}">${n === 0 ? "Today" : (e.s === "e" ? "~" : "") + n + (n === 1 ? " day" : " days")}</div>
     <div class="what">${esc(x.n)}: ${what}</div><div class="meta">${esc(e.t)}</div>
     <div class="row"><button class="btn pri" data-open="${x.id}">View exam</button>${mine ? "" : `<button class="btn" data-follow="${x.id}">Follow</button>`}</div>
-    <ul class="next3">${list.slice(1, 4).map(({x, e}) => `<li><span class="d">${esc(short(sortDay(e)))}</span><span>${esc(x.n)} · ${kindLabel(e.k).toLowerCase()} ${stTag(e.s)}</span></li>`).join("")}</ul>`;
+    <ul class="next3">${list.slice(1, 4).map(({x, e}) => `<li><span class="d">${esc(short(sortDay(e)))}</span><span>${esc(x.n)} · ${rowLabel(e)} ${stTag(e.s)}</span></li>`).join("")}</ul>`;
   if (t._html !== html) t.innerHTML = t._html = html; // unchanged: leave it, so it doesn't re-animate or re-announce
 }
 
@@ -441,7 +455,7 @@ const nextOf = x => upcoming(new Set([x.id]))[0] || null;
 // "Updated 2 days ago" for dates announced or changed in the last 7 days (from updates.json).
 function updBadge(x, key) {
   const at = Math.max(0, ...S.updates.filter(u => u.exam === x.id && u.at && (!key || u.key === key)).map(u => u.at));
-  const d = Math.floor((Date.now() - at) / 864e5);
+  const d = at ? -days(localDate(new Date(at))) : -1; // calendar days on this phone, so 23:00 yesterday is "yesterday"
   if (!at || d > 7 || d < 0) return "";
   return `<span class="upd">${d === 0 ? "Updated today" : d === 1 ? "Updated yesterday" : `Updated ${d} days ago`}</span>`;
 }
@@ -450,7 +464,7 @@ function urgentBanner() {
   if (!S.follows.size) return "";
   const hid = LS.get("ea-dismiss", {}), gone = hid.day === TODAY ? new Set(hid.keys || []) : new Set();
   const list = upcoming(S.follows).filter(({e}) => isDate(e.a) && (e.k.startsWith("form") ? e.a <= TODAY && isDate(e.b) : e.k.startsWith("exam")) && cdOf(e).n <= 1)
-    .filter(({x, e}) => !gone.has(`${x.id}:${e.k}`) && !(e.k.startsWith("form") && submitted(x.id)));
+    .filter(({x, e}) => !gone.has(`${x.id}:${e.k}`) && !(e.k.startsWith("form") && submitted(x.id, e.k)));
   return list.map(({x, e}) => {
     const c = cdOf(e), url = safeUrl(x.u), form = e.k.startsWith("form");
     return `<div class="urgent" role="region" aria-label="Urgent"><span aria-hidden="true">⚠️</span><span class="t">${esc(x.n)}: <b>${c.verb} ${c.when}</b> · ${esc(e.t)} ${stTag(e.s)}</span>
@@ -468,14 +482,15 @@ function myExams() {
 
 /* ---------- application checklist (saved on this phone; no streaks, nothing to lose) ---------- */
 const STEPS = [["reg", "Registered on the official portal"], ["fee", "Application fee paid"], ["sub", "Form submitted"], ["adm", "Admit card downloaded"]];
-const doneCount = id => STEPS.filter(([k]) => S.check[id] && S.check[id][k]).length;
+const stepDone = (id, k) => k === "sub" ? submitted(id, formNow(byId[id])) : !!(S.check[id] && S.check[id][k]);
+const doneCount = id => STEPS.filter(([k]) => stepDone(id, k)).length;
 function checklistHtml(x) {
   if (!S.follows.has(x.id)) return `<div class="steps"><h3>Your application</h3><p class="meta">Follow this exam to keep a checklist of your application steps here.</p></div>`;
-  const c = S.check[x.id] || {}, n = doneCount(x.id);
+  const n = doneCount(x.id);
   return `<div class="steps"><h3>Your application <span class="meta">· ${n} of ${STEPS.length} done</span></h3>
     <div class="pbar" role="img" aria-label="${n} of ${STEPS.length} steps done"><span style="width:${n / STEPS.length * 100}%"></span></div>
-    ${STEPS.map(([k, l]) => `<label class="step"><input type="checkbox" data-step="${k}" data-exam="${x.id}" ${c[k] ? "checked" : ""}> ${l}</label>`).join("")}
-    <p class="meta">Saved only on this phone. Ticking “Form submitted” stops form reminders for this exam.</p></div>`;
+    ${STEPS.map(([k, l]) => `<label class="step"><input type="checkbox" data-step="${k}" data-exam="${x.id}" ${stepDone(x.id, k) ? "checked" : ""}> ${l}</label>`).join("")}
+    <p class="meta">Saved only on this phone. Ticking “Form submitted” stops reminders for this form${formNow(x) && events(x).filter(e => e.k.startsWith("form")).length > 1 ? " window (this exam has more than one)" : ""}.</p></div>`;
 }
 const progHtml = id => { const n = doneCount(id); return n ? `<span class="prog">✓ ${n}/${STEPS.length} steps</span>` : ""; };
 // A short, quiet celebration (skipped when the phone asks for reduced motion).
@@ -497,7 +512,7 @@ const dateLines = x => events(x).map(e => `<div>${kindLabel(e.k)}: ${esc(e.t || 
 const mineChip = () => `<button class="chip" id="mine" aria-pressed="${S.onlyMine}">★ Only my exams (${S.follows.size})</button>`;
 function card(x) {
   const f = S.follows.has(x.id);
-  const nx = nextOf(x), more = events(x).length - (nx ? 1 : 0);
+  const up = upcoming(new Set([x.id])), nx = up[0] || null, more = up.length - 1; // only upcoming dated events count as "more"
   return `<article class="card"><div class="ch"><h3>${esc(x.n)}</h3>${updBadge(x)}</div>
     <div class="meta">${esc(x.by)} · ${esc(x.st)}${x.ag ? " · Age " + esc(x.ag) : ""}</div>
     ${nx ? `${cdHtml(nx.e)}<div class="next">${kindLabel(nx.e.k)}: ${esc(nx.e.t || fmt(nx.e.a))} ${stTag(nx.e.s)}</div>`
@@ -531,9 +546,9 @@ function viewCalendar() {
   if (!list.length) return html + `<div class="empty"><p>No upcoming dates right now. New dates appear here as soon as they're announced.</p></div>`;
   html += `<div class="list">`;
   for (const {x, e} of list) {
-    const d = sortDay(e), m = d.slice(0, 7), open = e.k.startsWith("form") && e.a <= TODAY;
+    const d = sortDay(e), m = d.slice(0, 7);
     if (m !== month) { month = m; html += `<h2 class="sec">${MON[+m.slice(5) - 1]} ${m.slice(0, 4)}</h2>`; }
-    html += `<div class="item"><div class="when">${esc(short(d))}<small>${open ? "form closes" : e.k.startsWith("form") ? "form opens" : kindLabel(e.k).toLowerCase()}</small></div>
+    html += `<div class="item"><div class="when">${esc(short(d))}<small>${rowLabel(e)}</small></div>
       <div><b>${esc(x.n)}</b> ${stTag(e.s)}<div class="meta">${esc(e.t)}</div></div><div class="act"><button class="btn" data-open="${x.id}">Details</button></div></div>`;
   }
   return html + `</div><p class="note">Expected dates sit on their likely start date and move once the official notice is out.</p>`;
@@ -563,10 +578,19 @@ function viewAdmin() {
     <div class="full"><button class="btn pri" type="submit">Add to updates.json</button></div>
   </form>
   <h2 style="margin-top:24px">New updates.json</h2>
-  <textarea id="json" readonly aria-label="updates.json contents">${esc(JSON.stringify({ updated: TODAY, updates: ADMIN.list }, null, 2))}</textarea>
+  <textarea id="json" readonly aria-label="updates.json contents">${esc(adminJson())}</textarea>
   <div class="row"><button class="btn pri" id="copy">Copy updates.json</button><button class="btn" id="undo" ${ADMIN.list.length > ADMIN.base ? "" : "disabled"}>Remove last added</button></div>`;
 }
-const ADMIN = { list: [], base: 0, started: false };
+const ADMIN = { list: [], base: 0, started: false, fed: false }; // fed: the published feed (or its saved copy) has loaded
+const adminJson = () => JSON.stringify({ updated: TODAY, updates: ADMIN.list }, null, 2);
+// The list is always the published feed + what was added here, so a copy never drops published updates
+// (Admin can be opened directly, before the feed has loaded).
+function adminSync() {
+  if (!ADMIN.started) return;
+  const added = ADMIN.list.slice(ADMIN.base).filter(a => !S.updates.some(u => u.id === a.id));
+  ADMIN.list = [...S.updates.map(u => ({...u})), ...added]; ADMIN.base = S.updates.length;
+  if ($("#json")) { $("#json").value = adminJson(); $("#undo").disabled = !added.length; } // Admin isn't redrawn: keep what is being typed
+}
 function fillKeys() {
   const x = byId[$("#fx").value]; if (!x) return;
   const t = Date.now();
@@ -657,9 +681,12 @@ function viewCareers() {
 }
 
 /* ---------- AI counsellor chat (server: netlify/functions/chat.mjs; nothing is saved on the server) ---------- */
-const CHAT = { msgs: [], exam: "", busy: false, pushed: false };
+const CHAT = { msgs: [], exam: "", busy: false, pushed: false, opener: null, openerSel: "", fromSheet: false, refocus: false };
 try { CHAT.msgs = JSON.parse(sessionStorage.getItem("ea-chat") || "[]").filter(m => m && typeof m.content === "string"); } catch {}
 const CHAT_LIMIT = 20;
+// Same check and reply as the server (netlify/functions/chat.mjs): keep the two in step.
+const DISTRESS = /suicid|kill myself|killing myself|end my life|end it all|take my (own )?life|want to die|wanna die|better off dead|(don't|dont|do not) want to (live|be alive)|self[- ]?harm|hurt myself|cut myself|no reason to live|khudkushi|khudkhushi|aatmhatya|atmahatya|mar jaun|mar jaau|mar jana|marna chahta|marna chahti|jeena nahi|jeene ka (mann|man) nahi|jeene ki (ichha|icchha) nahi|zinda nahi rehna|आत्महत्या|ख़ुदकुशी|खुदकुशी|मरना चाहता|मरना चाहती|मर जाना|मर जाऊं|जीना नहीं|जीने का मन नहीं/i;
+const SAFE_REPLY = "I'm really sorry you're feeling this way. You don't have to handle it alone. Please talk to someone right now: call Tele-MANAS on 14416 (free, 24×7, many Indian languages), or 112 if you are in danger. A parent, teacher or friend you trust can help too. Exams matter, but you matter much more. 💙";
 const CHAT_CHIPS = ["Which exams can I take after PCB?", "NEET or AIIMS Nursing: which is better for me?", "Government jobs after 12th", "IIT vs NIT: pay after B.Tech", "Agniveer kya hai? Salary kitni?", "कौन सा exam सबसे पहले है?"];
 const CHAT_ERR = {
   resting: "The counsellor is resting for today (the free limit is used up). Try again tomorrow, or browse the Careers tab.",
@@ -689,13 +716,15 @@ function drawChat() {
     + (CHAT.busy ? `<div class="cm ai typing" aria-label="Dost is typing">…</div>` : "");
   box.scrollTop = box.scrollHeight;
   $("#cleft").textContent = `${Math.max(0, chatLeft())} of ${CHAT_LIMIT} questions left today on this phone. AI answers can be wrong: check the official site before deciding.`;
-  $("#csend").disabled = CHAT.busy || !navigator.onLine;
+  $("#csend").disabled = CHAT.busy; // stays on offline, so sending explains that the counsellor needs internet
 }
 function chatSys(text, restore) { CHAT.msgs.push({ role: "assistant", content: text, sys: true }); if (restore) $("#cin").value = restore; }
 async function sendChat(text) {
   text = String(text || "").trim().slice(0, 500);
   if (!text || CHAT.busy) return;
   $("#cin").value = "";
+  // Distress first, so help numbers show even offline, after the daily limit or with the chat switched off. Not counted.
+  if (DISTRESS.test(text)) { CHAT.msgs.push({ role: "user", content: text }, { role: "assistant", content: SAFE_REPLY, safety: true }); saveChat(); return drawChat(); }
   if (!navigator.onLine) { chatSys("You're offline. The counsellor needs internet. Exam dates and careers info still work.", text); return drawChat(); }
   if (chatLeft() <= 0) { chatSys("You've used today's questions on this phone. Come back tomorrow, or browse the Careers tab.", text); return drawChat(); }
   CHAT.msgs.push({ role: "user", content: text }); CHAT.busy = true; drawChat();
@@ -703,14 +732,18 @@ async function sendChat(text) {
     const history = CHAT.msgs.filter(m => !m.sys).slice(-6).map(({ role, content }) => ({ role, content }));
     const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: history, exam: CHAT.exam }) });
     const j = await r.json().catch(() => ({}));
-    if (j.reply) { chatUse(); CHAT.msgs.push({ role: "assistant", content: String(j.reply), safety: !!j.safety }); }
+    if (j.reply) { if (!j.safety) chatUse(); CHAT.msgs.push({ role: "assistant", content: String(j.reply), safety: !!j.safety }); }
     else { CHAT.msgs.pop(); chatSys(CHAT_ERR[j.error] || CHAT_ERR.busy, text); }
   } catch { CHAT.msgs.pop(); chatSys("Couldn't reach the counsellor. Check your internet and try again.", text); }
   CHAT.busy = false; saveChat(); drawChat();
 }
-function openChat(exam, fromRoute) {
+function openChat(exam, fromRoute, fromSheet) {
   CHAT.exam = byId[exam] ? exam : "";
   if (!fromRoute && location.hash !== "#chat") { history.pushState(null, "", location.pathname + location.search + "#chat"); CHAT.pushed = true; }
+  if (!$("#chatov").classList.contains("show")) { // remember the opener, to put focus back on close
+    const o = document.activeElement;
+    CHAT.opener = o; CHAT.fromSheet = !!fromSheet; CHAT.openerSel = o && o.dataset && o.dataset.chat ? `#view [data-chat="${CSS.escape(o.dataset.chat)}"]` : "";
+  }
   $("#chatov").classList.add("show"); document.body.classList.add("lock");
   if (CHAT.exam && !$("#cin").value) $("#cin").value = `About ${byId[CHAT.exam].n}: `;
   drawChat(); voiceButton();
@@ -719,11 +752,21 @@ function openChat(exam, fromRoute) {
 function closeChat(fromRoute) {
   if (!$("#chatov").classList.contains("show")) return;
   $("#chatov").classList.remove("show"); document.body.classList.remove("lock");
+  CHAT.refocus = true; // done after the route settles (going back redraws the list): see the hashchange listener
   if (fromRoute) { CHAT.pushed = false; return; }
   if (location.hash === "#chat") {
-    if (CHAT.pushed) { CHAT.pushed = false; history.back(); }
-    else history.replaceState(null, "", location.pathname + location.search + "#" + S.view);
+    if (CHAT.pushed) { CHAT.pushed = false; history.back(); return; }
+    history.replaceState(null, "", location.pathname + location.search + "#" + S.view);
   }
+  chatRefocus();
+}
+// Focus back on what opened the chat; if that was inside the exam sheet (now closed), on what opened the sheet.
+function chatRefocus() {
+  if (!CHAT.refocus) return;
+  CHAT.refocus = false;
+  if ($("#ov").classList.contains("show") || $("#chatov").classList.contains("show")) return;
+  const o = CHAT.opener, el = (o && o.isConnected && o.offsetParent !== null && o) || (CHAT.openerSel && document.querySelector(CHAT.openerSel));
+  if (el) el.focus({ preventScroll: true }); else if (CHAT.fromSheet) refocus();
 }
 addEventListener("online", () => $("#chatov").classList.contains("show") && drawChat());
 addEventListener("offline", () => $("#chatov").classList.contains("show") && drawChat());
@@ -737,7 +780,8 @@ async function voiceInfo() {
   if (VOICE.info !== null) return VOICE.info;
   VOICE.loading = VOICE.loading || fetch("/api/voice/info", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
   const j = await VOICE.loading; VOICE.loading = null;
-  if (j) VOICE.info = j.enabled ? { price: Math.round(+j.price) || 0, minutes: Math.round(+j.minutes) || 0, free: +j.free || 0 } : false;
+  // free: null = the voice agent can't be reached (offline), 0 = someone is on a call
+  if (j) VOICE.info = j.enabled ? { price: Math.round(+j.price) || 0, minutes: Math.round(+j.minutes) || 0, free: j.free === null ? null : +j.free || 0 } : false;
   return VOICE.info || null;
 }
 async function voiceButton() {
@@ -749,6 +793,7 @@ async function voiceButton() {
 function voiceShow(html) { const v = $("#vbox"); v.innerHTML = html; v.hidden = !html; }
 function voiceOffer() {
   const i = VOICE.info; if (!i) return;
+  if (i.free === null) return voiceShow(`<p>The voice counsellor is offline right now. Please try again later.</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`);
   if (!i.free) return voiceShow(`<p>Someone is talking to the voice counsellor right now. Please try again in a few minutes.</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`);
   voiceShow(`<p><b>🎙 Voice counsellor: ₹${i.price} for ${i.minutes} minutes</b></p>
     <p class="meta">You talk to an AI voice in your browser, not a human. Payment is on Razorpay's secure page. We don't keep a recording or transcript of the call. If the call fails in the first 2 minutes because of a problem on our side, you can ask for a refund.</p>
@@ -762,7 +807,7 @@ async function voicePay() {
   try {
     const r = await fetch("/api/voice/order", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ consent: true, guardian: true }) });
     const j = await r.json().catch(() => ({}));
-    if (j.pay && /^https:\/\/(rzp\.io|[a-z0-9.-]*razorpay\.com)\//.test(j.pay)) {
+    if (j.pay && /^https:\/\/(rzp\.io|([a-z0-9-]+\.)*razorpay\.com)\//.test(j.pay)) {
       // Saved before leaving, so a closed tab can still find the call: the 🎙 button then confirms this payment.
       if (/^plink_[A-Za-z0-9]{6,40}$/.test(j.link || "")) LS.set("ea-voice", { link: j.link, at: Date.now() });
       return location.assign(j.pay);
@@ -779,7 +824,7 @@ const VOICE_ERR = {
 async function voiceConfirm() {
   const v = voiceSaved(); if (!v || VOICE.polling) return;
   VOICE.polling = true; voiceShow(`<p>Confirming your payment with Razorpay…</p>`);
-  let msg = "";
+  let msg = "", pending = false; // pending: the last answer was "not paid yet"
   for (let n = 0; n < 12; n++) {
     try {
       const r = await fetch("/api/voice/session", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ link: v.link }) });
@@ -789,14 +834,18 @@ async function voiceConfirm() {
         return voiceShow(`<p><b>Payment received ✓</b> Your ${Math.round(+j.minutes) || ""} minute call is ready. It opens on a new page and asks for your microphone. If the line is busy, wait a minute and tap the button again.</p>
           <div class="vrow"><a class="btn pri" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Start your call</a><button class="btn" data-vclose="1">Close</button></div>`);
       }
-      if (VOICE_ERR[j.error]) { if (j.error !== "bad") LS.set("ea-voice", null); msg = VOICE_ERR[j.error]; break; }
-      if (j.error !== "pending") msg = "The voice counsellor can't be reached right now. Your payment is safe: tap Try again in a minute.";
-      if (j.error !== "pending" && n >= 2) break;
-    } catch { msg = "Couldn't reach the server. Check your internet, then tap Try again."; }
+      if (VOICE_ERR[j.error]) { if (j.error !== "bad") LS.set("ea-voice", null); msg = VOICE_ERR[j.error]; pending = false; break; }
+      pending = j.error === "pending";
+      // Payment Links expire after 20 minutes: still unpaid 25 minutes after it was made, it was never paid. Forget it.
+      if (pending && Date.now() - (v.at || 0) > 25 * 60e3) { LS.set("ea-voice", null); msg = "This payment link has expired without a confirmed payment. If money was taken from your account, contact us with the time of payment."; break; }
+      msg = pending ? "" : "The voice counsellor can't be reached right now. Your payment is safe: tap Try again in a minute.";
+      if (!pending && n >= 2) break;
+    } catch { pending = false; msg = "Couldn't reach the server. Check your internet, then tap Try again."; }
     await new Promise(ok => setTimeout(ok, 3000));
   }
   VOICE.polling = false;
-  voiceShow(`<p>${msg || "Razorpay hasn't confirmed the payment yet. If you paid, tap Try again in a minute."}</p><div class="vrow">${voiceSaved() ? `<button class="btn pri" data-vretry="1">Try again</button>` : ""}<button class="btn" data-vclose="1">Close</button></div>`);
+  voiceShow(`<p>${msg || "Razorpay hasn't confirmed the payment yet. If you paid, tap Try again in a minute. If you didn't finish paying, tap Pay again."}</p>
+    <div class="vrow">${voiceSaved() ? `<button class="btn pri" data-vretry="1">Try again</button>` : ""}${pending ? `<button class="btn" data-vnew="1">Pay again</button>` : ""}<button class="btn" data-vclose="1">Close</button></div>`);
   voiceButton();
 }
 document.addEventListener("change", ev => { if (ev.target.id === "vc1" || ev.target.id === "vc2") $("#vpay").disabled = !($("#vc1").checked && $("#vc2").checked); });
@@ -804,7 +853,8 @@ document.addEventListener("change", ev => { if (ev.target.id === "vc1" || ev.tar
 {
   const q = new URLSearchParams(location.search), link = q.get("razorpay_payment_link_id") || "";
   if (q.get("voice") === "back") {
-    if (/^plink_[A-Za-z0-9]{6,40}$/.test(link)) LS.set("ea-voice", { link, at: Date.now() });
+    const old = voiceSaved(); // keep when the link was made: it expires 20 minutes after that, not after this return
+    if (/^plink_[A-Za-z0-9]{6,40}$/.test(link)) LS.set("ea-voice", { link, at: old && old.link === link ? old.at : Date.now() });
     history.replaceState(null, "", location.pathname + "#chat");
     if (voiceSaved()) setTimeout(() => voiceConfirm(), 0);
   }
@@ -836,14 +886,16 @@ function thisWeek() {
   for (const {x, e} of upcoming(null)) {
     if (!e.k.startsWith("form") || !isDate(e.a)) continue;
     if (e.a <= TODAY && e.b && days(e.b) <= 7) out.push({x, e, n: days(e.b), what: "closes"});
-    else if (e.a > TODAY && days(e.a) <= 7) out.push({x, e, n: days(e.a), what: "opens"});
+    else if (e.a >= TODAY && days(e.a) <= 7) out.push({x, e, n: days(e.a), what: "opens"}); // includes a form opening today
   }
   return out.sort((p, q) => p.n - q.n);
 }
 function weekStrip() {
   const w = thisWeek(); if (!w.length) return "";
+  // A form opening today counts as open in cdHtml ("closes in N days"); here say it opens today.
+  const today = e => `<span class="cd s"><span aria-hidden="true">⏰</span>Form opens ${e.s === "e" ? "~" : ""}today</span>`;
   return `<div class="week" role="region" aria-label="This week"><b>⏰ This week</b>${w.map(({x, e, n, what}) =>
-    `<button class="wk" data-open="${x.id}"><span>${esc(x.n)}</span> ${cdHtml(e)} ${stTag(e.s)}</button>`).join("")}</div>`;
+    `<button class="wk" data-open="${x.id}"><span>${esc(x.n)}</span> ${what === "opens" && n === 0 ? today(e) : cdHtml(e)} ${stTag(e.s)}</button>`).join("")}</div>`;
 }
 
 /* ---------- add to calendar (.ics) ---------- */
@@ -942,14 +994,14 @@ const refocus = () => {
   if (el) el.focus({ preventScroll: true });
 };
 const animate = () => matchMedia("(max-width:700px) and (prefers-reduced-motion:no-preference)").matches;
-function hideOv() {
+function hideOv(noFocus) { // noFocus: something else (the chat) takes focus, so don't move it back to the list
   const ov = $("#ov"), sh = $("#sheet");
   document.body.classList.remove("lock"); clearTimeout(hideT); hideT = 0;
-  if (!ov.classList.contains("show") || !animate()) { const was = ov.classList.contains("show"); ov.classList.remove("show"); sh.style.transform = sh.style.transition = ""; if (was) refocus(); return; }
+  if (!ov.classList.contains("show") || !animate()) { const was = ov.classList.contains("show"); ov.classList.remove("show"); sh.style.transform = sh.style.transition = ""; if (was && !noFocus) refocus(); return; }
   // Slide the sheet down from wherever the finger left it, then hide.
   sh.style.transition = "transform .22s cubic-bezier(.32,.72,0,1)"; sh.style.transform = "translateY(100%)";
   ov.style.transition = "background-color .22s"; ov.style.backgroundColor = "rgba(3,20,28,0)";
-  hideT = setTimeout(() => { hideT = 0; refocus(); ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }, 220);
+  hideT = setTimeout(() => { hideT = 0; if (!noFocus) refocus(); ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }, 220);
 }
 function closeOv(fromRoute) {
   hideOv();
@@ -1015,7 +1067,12 @@ document.addEventListener("click", async ev => {
   }
   if (b.dataset.opencar) return openExam(b.dataset.opencar, false, true);
   if (b.dataset.chat) {
-    if ($("#ov").classList.contains("show")) { closeOv(true); history.replaceState(null, "", location.pathname + location.search + "#" + S.view); }
+    if ($("#ov").classList.contains("show")) {
+      // The chat takes the sheet's place in history (one Back returns to the list) and keeps focus (the phone keyboard stays up).
+      const pushed = pushedExam; hideOv(true); pushedExam = false;
+      history.replaceState(null, "", location.pathname + location.search + "#chat"); CHAT.pushed = pushed;
+      return openChat(b.dataset.chat, false, true);
+    }
     return openChat(b.dataset.chat);
   }
   if (b.dataset.ask) return sendChat(b.dataset.ask);
@@ -1024,6 +1081,13 @@ document.addEventListener("click", async ev => {
   if (b.id === "vpay") return voicePay();
   if (b.dataset.vclose) return voiceShow("");
   if (b.dataset.vretry) return voiceConfirm();
+  if (b.dataset.vnew) { // the saved link was never paid: forget it and show the offer again
+    if (VOICE.polling) return;
+    LS.set("ea-voice", null);
+    const i = await voiceInfo();
+    if (i) voiceOffer(); else voiceShow(`<p>Voice calls aren't available right now. Please try again later.</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`);
+    return voiceButton();
+  }
   if (b.dataset.carretry) {
     careersFailed = false;
     if (b.closest(".car")) return fillCareers(b.closest(".car"));
@@ -1056,7 +1120,7 @@ document.addEventListener("click", async ev => {
     catch { toast("This browser can't show notifications."); }
     return setupButtons();
   }
-  if (b.id === "copy") { try { await navigator.clipboard.writeText($("#json").value); toast("Copied. Paste it into updates.json on your website."); } catch { $("#json").select(); toast("Select all and copy the text."); } return; }
+  if (b.id === "copy") { if (!ADMIN.fed) return toast("The published updates haven't loaded yet. Check your internet, then tap Copy again."); try { await navigator.clipboard.writeText($("#json").value); toast("Copied. Paste it into updates.json on your website."); } catch { $("#json").select(); toast("Select all and copy the text."); } return; }
   if (b.id === "undo") { ADMIN.list.pop(); return render(); }
 });
 document.addEventListener("input", ev => { if (ev.target.id === "q") {
@@ -1067,7 +1131,8 @@ document.addEventListener("input", ev => { if (ev.target.id === "q") {
 document.addEventListener("change", ev => {
   const st = ev.target.dataset && ev.target.dataset.step;
   if (st && byId[ev.target.dataset.exam]) {
-    const id = ev.target.dataset.exam; S.check[id] = { ...(S.check[id] || {}), [st]: ev.target.checked }; save();
+    const id = ev.target.dataset.exam, on = ev.target.checked;
+    S.check[id] = { ...(S.check[id] || {}), [st]: st === "sub" && on ? formNow(byId[id]) || true : on }; save(); // "sub" holds the form window's key
     const sh = $("#sheet"), n = doneCount(id), h = sh.querySelector(".steps h3 .meta"), bar = sh.querySelector(".pbar");
     if (h) h.textContent = `· ${n} of ${STEPS.length} done`;
     if (bar) { bar.setAttribute("aria-label", `${n} of ${STEPS.length} steps done`); bar.firstElementChild.style.width = n / STEPS.length * 100 + "%"; }
@@ -1075,17 +1140,19 @@ document.addEventListener("change", ev => {
     render(); return;
   }
   if (ev.target.id === "cat") { S.cat = ev.target.value; S.fade = true; render(); } if (ev.target.id === "fx") fillKeys(); });
+// Keep keyboard focus inside an open dialog (exam details or chat).
+function trapTab(ev, box) {
+  const f = [...box.querySelectorAll("a[href],button,summary,input,select,textarea")].filter(el => !el.disabled && el.offsetParent !== null);
+  if (!f.length) return;
+  const first = f[0], last = f[f.length - 1], inside = box.contains(document.activeElement);
+  if (ev.shiftKey && (document.activeElement === first || !inside)) { ev.preventDefault(); last.focus(); }
+  else if (!ev.shiftKey && (document.activeElement === last || !inside)) { ev.preventDefault(); first.focus(); }
+}
 document.addEventListener("keydown", ev => {
-  if ($("#chatov").classList.contains("show")) { if (ev.key === "Escape") closeChat(); return; }
+  if ($("#chatov").classList.contains("show")) { if (ev.key === "Escape") closeChat(); else if (ev.key === "Tab") trapTab(ev, $("#chat")); return; }
   if (!$("#ov").classList.contains("show")) return;
   if (ev.key === "Escape") return closeOv();
-  if (ev.key === "Tab") { // keep keyboard focus inside the open details
-    const f = [...$("#sheet").querySelectorAll("a[href],button,summary")].filter(el => el.offsetParent !== null);
-    if (!f.length) return;
-    const first = f[0], last = f[f.length - 1], inside = $("#sheet").contains(document.activeElement);
-    if (ev.shiftKey && (document.activeElement === first || !inside)) { ev.preventDefault(); last.focus(); }
-    else if (!ev.shiftKey && (document.activeElement === last || !inside)) { ev.preventDefault(); first.focus(); }
-  }
+  if (ev.key === "Tab") trapTab(ev, $("#sheet"));
 });
 document.addEventListener("submit", ev => {
   if (ev.target.id !== "upd") return; ev.preventDefault();
@@ -1097,7 +1164,7 @@ document.addEventListener("submit", ev => {
   ADMIN.list.push(clean({ id: "u" + at, exam: $("#fx").value, key: $("#fk").value, a, b, text, status: $("#fs").value, link, note: $("#fn").value.trim(), at }));
   render(); toast("Added. Copy the new updates.json and publish it.");
 });
-addEventListener("hashchange", route);
+addEventListener("hashchange", () => { route(); chatRefocus(); });
 // Careers data loads the first time the section is opened.
 document.addEventListener("toggle", ev => { const d = ev.target; if (d.classList && d.classList.contains("car") && d.open && !self.CAREERS) fillCareers(d); }, true);
 
@@ -1113,7 +1180,8 @@ document.addEventListener("keydown", ev => {
   else if (open && (ev.key === "ArrowRight" || ev.key === "ArrowLeft")) {
     // Move through the exams in the order they're listed now (falls back to all exams)
     const ids = [...new Set([...document.querySelectorAll("#view [data-open]")].map(b => b.dataset.open))], list = ids.length ? ids : E.map(x => x.id);
-    const i = list.indexOf(shownExam), next = list[(i + (ev.key === "ArrowRight" ? 1 : -1) + list.length) % list.length];
+    const i = list.indexOf(shownExam), step = ev.key === "ArrowRight" ? 1 : -1;
+    const next = i < 0 ? list[step > 0 ? 0 : list.length - 1] : list[(i + step + list.length) % list.length]; // not in the list: → first, ← last
     if (next) { ev.preventDefault(); openExam(next); }
   }
 });
@@ -1151,6 +1219,16 @@ document.addEventListener("visibilitychange", () => { if (document.visibilitySta
 /* ---------- start ---------- */
 const st = LS.get("ea-state", null);
 if (st) { S.follows = new Set((st.follows || []).filter(id => byId[id])); S.seen = new Set(st.seen || []); S.lastRead = st.lastRead || 0; S.reminded = st.reminded || {}; S.check = st.check && typeof st.check === "object" ? st.check : {}; }
+// Old saves ticked "Form submitted" for the whole exam (sub: true). Once, move it to formNow (the window that
+// opened most recently, else the first one), then save, so it doesn't drift to the next window later.
+{
+  let moved = false;
+  for (const [id, c] of Object.entries(S.check)) if (c && c.sub === true && byId[id]) {
+    const k = formNow(byId[id]);
+    if (k) { c.sub = k; moved = true; }
+  }
+  if (moved) save();
+}
 const firstRun = !st;
 applySize(LS.get("ea-size", 0) || 0);
 $("#count").textContent = E.length;

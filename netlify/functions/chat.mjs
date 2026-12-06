@@ -25,6 +25,8 @@ const env = k => (globalThis.Netlify?.env?.get?.(k) ?? process.env[k] ?? "").tri
 const json = (obj, status = 200) => new Response(JSON.stringify(obj), {
   status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
 
+const KIND = [["form", "form"], ["admit", "admit card"], ["result", "result"], ["notice", "notice"], ["exam", "exam"]];
+
 /* ---------- site data (cached per warm instance) ---------- */
 let DATA = null, dataAt = 0;
 async function loadData(origin) {
@@ -51,7 +53,7 @@ function build(exams, cats, car, updates) {
     for (const u of updates.filter(u => u.exam === x.id).sort((p, q) => (p.at || 0) - (q.at || 0)))
       ev.set(u.key, { k: u.key, a: u.a, b: u.b, t: u.text, s: u.status });
     const st = { o: "official", r: "reported", e: "expected" };
-    const dates = [...ev.values()].filter(e => (e.b || e.a) >= today).map(e => `${e.k.startsWith("form") ? "form" : "exam"}: ${e.t} (${st[e.s] || "?"})`);
+    const dates = [...ev.values()].filter(e => (e.b || e.a) >= today).map(e => `${KIND.find(([p]) => e.k.startsWith(p))?.[1] || "exam"}: ${e.t} (${st[e.s] || "?"})`);
     const c = car && car.x && car.x[x.id];
     const pay = [];
     if (c) {
@@ -86,13 +88,13 @@ function topExams(D, text, n = 5) {
 }
 
 /* ---------- safety: answer distress kindly, with help numbers, and don't call the model ---------- */
-const DISTRESS = /suicid|kill myself|end my life|want to die|self[- ]?harm|hurt myself|no reason to live|khudkushi|aatmhatya|atmahatya|mar jaun|marna chahta|marna chahti|jeena nahi|आत्महत्या|मरना चाहता|मरना चाहती|जीना नहीं/i;
+const DISTRESS = /suicid|kill myself|killing myself|end my life|end it all|take my (own )?life|want to die|wanna die|better off dead|(don't|dont|do not) want to (live|be alive)|self[- ]?harm|hurt myself|cut myself|no reason to live|khudkushi|khudkhushi|aatmhatya|atmahatya|mar jaun|mar jaau|mar jana|marna chahta|marna chahti|jeena nahi|jeene ka (mann|man) nahi|jeene ki (ichha|icchha) nahi|zinda nahi rehna|आत्महत्या|ख़ुदकुशी|खुदकुशी|मरना चाहता|मरना चाहती|मर जाना|मर जाऊं|जीना नहीं|जीने का मन नहीं/i;
 const SAFE_REPLY = "I'm really sorry you're feeling this way. You don't have to handle it alone. Please talk to someone right now: call Tele-MANAS on 14416 (free, 24×7, many Indian languages), or 112 if you are in danger. A parent, teacher or friend you trust can help too. Exams matter, but you matter much more. 💙";
 
 /* ---------- limits ---------- */
 const seen = new Map(); let day = "", total = 0;
 function allow(ip) {
-  const d = new Date().toISOString().slice(0, 10);
+  const d = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10); // India date, same day as the site
   if (d !== day) { day = d; total = 0; seen.clear(); }
   const cap = parseInt(env("CHAT_DAILY_CAP") || "800", 10) || 800;
   if (total >= cap) return "cap";
@@ -130,7 +132,6 @@ Rules:
 
 export default async (req) => {
   if (req.method !== "POST") return json({ error: "method" }, 405);
-  if (env("CHAT_ENABLED") === "0") return json({ error: "off" }, 503);
   const self = new URL(req.url).origin, origin = req.headers.get("origin");
   if (origin && origin !== self) return json({ error: "origin" }, 403); // only this site's pages
 
@@ -143,14 +144,14 @@ export default async (req) => {
   if (!last || last.role !== "user" || !last.content.trim()) return json({ error: "bad" }, 400);
   if (msgs[msgs.length - 1]?.content?.length > MAX_MSG) return json({ error: "long" }, 413);
 
-  if (DISTRESS.test(last.content)) return json({ reply: SAFE_REPLY, safety: true });
+  if (DISTRESS.test(last.content)) return json({ reply: SAFE_REPLY, safety: true }); // always answered, even when the chat is off
+
+  const groqKey = env("GROQ_API_KEY"), gemKey = env("GEMINI_API_KEY"), gemModel = env("GEMINI_MODEL");
+  if (env("CHAT_ENABLED") === "0" || (!groqKey && !(gemKey && gemModel))) return json({ error: "off" }, 503);
 
   const ip = req.headers.get("x-nf-client-connection-ip") || req.headers.get("x-forwarded-for")?.split(",")[0] || "local";
   const lim = allow(ip);
   if (lim) return json({ error: lim === "cap" ? "resting" : "limit" }, 429);
-
-  const groqKey = env("GROQ_API_KEY"), gemKey = env("GEMINI_API_KEY"), gemModel = env("GEMINI_MODEL");
-  if (!groqKey && !(gemKey && gemModel)) return json({ error: "off" }, 503);
 
   let D;
   try { D = await loadData(self); } catch { return json({ error: "data" }, 503); }

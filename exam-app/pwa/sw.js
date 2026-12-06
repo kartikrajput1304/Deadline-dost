@@ -1,5 +1,5 @@
 /* Deadline Dost service worker: offline app shell, fresh date feed, background checks. */
-const VERSION = "ea-v13";
+const VERSION = "ea-v14";
 try { importScripts("data.js"); } catch {} // exam names for background notifications
 const SHELL = ["./", "index.html", "data.js", "syllabus.js", "careers.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png"];
 
@@ -27,7 +27,8 @@ self.addEventListener("fetch", e => {
   // App files: cache first, refresh in the background.
   e.respondWith(caches.match(e.request, { ignoreSearch: true }).then(hit => {
     const net = fetch(e.request).then(r => {
-      if (r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(e.request, copy)); }
+      // Pages opened with a query (e.g. the payment return ?voice=back&razorpay_...) are not stored: no payment ids in the cache.
+      if (r.ok && !url.search) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(e.request, copy)); }
       return r;
     }).catch(() => hit || caches.match("index.html"));
     return hit || net;
