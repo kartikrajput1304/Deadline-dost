@@ -6,6 +6,13 @@
 <title>Deadline Dost</title>
 <meta name="description" content="Dates, eligibility and deadline alerts for every exam after Class 12 Science in India.">
 <meta name="theme-color" content="#06222e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Deadline Dost">
+<meta property="og:title" content="Deadline Dost – every exam after 12th Science, with deadline alerts">
+<meta property="og:description" content="Form dates, exam dates, syllabus and free alerts for 62 exams after Class 12 Science. No login.">
+<meta property="og:url" content="https://deadlinedost.netlify.app/">
+<meta property="og:image" content="https://deadlinedost.netlify.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -75,6 +82,14 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,Consolas,monospace
 .sheet{background:var(--card);color:var(--ink);border-radius:14px;max-width:760px;width:100%;padding:22px;border:2px solid var(--ink)}
 .sheet dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 14px;margin:14px 0}
 .sheet dt{color:var(--mute);font-size:14px}.sheet dd{margin:0}
+.syl{margin-top:16px;border:1px solid var(--line);border-radius:10px;padding:2px 14px}
+.syl summary{cursor:pointer;font-weight:700;padding:10px 0;min-height:44px;display:flex;align-items:center;gap:8px}
+.syl ul{margin:6px 0 10px;padding-left:18px}.syl li{margin:6px 0;line-height:1.45}
+.syl p{margin:8px 0;line-height:1.45}
+.week{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px;padding:12px;border:1.5px solid var(--pink);border-radius:12px;background:var(--card)}
+.week>b{margin-right:4px}
+.wk{font:500 14px system-ui,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:20px;padding:8px 12px;min-height:44px;cursor:pointer;text-align:left}
+.wk span{font-weight:700}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 .form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:var(--card);padding:16px;border-radius:12px;border:1px solid var(--line)}
@@ -119,12 +134,14 @@ footer{font-size:13px;color:var(--mute)}
 
 <footer class="band"><div class="wrap">
   <p><b>Not an official source.</b> Dates tagged <span class="st o">Official</span> come from official calendars or notices, <span class="st r">Reported</span> from education news sites, and <span class="st e">Expected</span> from past years' patterns. Always confirm on the exam's official website before applying. This app isn't affiliated with NTA, UPSC, SSC, RRB or any government body.</p>
+  <p>Date updates on Instagram: <a href="https://www.instagram.com/deadline__dost/" target="_blank" rel="noopener">@deadline__dost</a></p>
 </div></footer>
 
 <div class="overlay" id="ov" role="dialog" aria-modal="true" aria-labelledby="ovt"><div class="sheet" id="sheet"></div></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script src="data.js"></script>
+<script src="syllabus.js"></script>
 <script>
 {
 const E = self.EXAMS || [], CATS = self.CATS || {};
@@ -264,7 +281,7 @@ function viewExams() {
     && (!S.onlyMine || S.follows.has(x.id)) && (!q || (x.n + " " + x.f + " " + x.by).toLowerCase().includes(q)));
   const chip = (v, l) => `<button class="chip" data-stream="${v}" aria-pressed="${S.stream === v}">${l}</button>`;
   const groups = Object.keys(CATS).filter(c => list.some(x => x.c === c));
-  return `<div class="filters"><input type="search" id="q" placeholder="Search exams, colleges or posts" value="${esc(S.q)}" aria-label="Search exams">
+  return `${weekStrip()}<div class="filters"><input type="search" id="q" placeholder="Search exams, colleges or posts" value="${esc(S.q)}" aria-label="Search exams">
     <select id="cat" aria-label="Category"><option value="all">All categories</option><option value="admission">College admission</option><option value="job">Government jobs</option>${Object.entries(CATS).map(([k, v]) => `<option value="${k}">${esc(v[0])}</option>`).join("")}</select></div>
     <div class="filters">${chip("all","All streams")}${chip("PCM","PCM")}${chip("PCB","PCB")}${mineChip()}</div>
     ${groups.length ? groups.map(c => `<h2 class="sec">${esc(CATS[c][0])}</h2><div class="grid">${list.filter(x => x.c === c).map(card).join("")}</div>`).join("")
@@ -272,7 +289,7 @@ function viewExams() {
 }
 function viewCalendar() {
   const list = upcoming(S.onlyMine && S.follows.size ? S.follows : null);
-  let month = "", html = `<div class="filters">${mineChip()}</div>`;
+  let month = "", html = `<div class="filters">${mineChip()}<button class="btn" id="icsmine">📅 Add my exams to calendar</button></div>`;
   if (!list.length) return html + `<div class="empty">No upcoming dates.</div>`;
   html += `<div class="list">`;
   for (const {x, e} of list) {
@@ -330,8 +347,97 @@ function render() {
   if ("setAppBadge" in navigator) (n ? navigator.setAppBadge(n) : navigator.clearAppBadge()).catch(() => {});
   setupButtons();
 }
-function openExam(id) {
+/* ---------- syllabus & exam pattern (data in syllabus.js) ---------- */
+function sylHtml(x) {
+  const s = (self.SYLLABUS || {})[x.id];
+  if (!s) return "";
+  let body;
+  if (s.alias && byId[s.alias]) {
+    body = `<p>${esc(s.note)}</p><p><button class="btn" data-open="${esc(s.alias)}">Open ${esc(byId[s.alias].n)} syllabus</button></p>`;
+  } else if (s.varies) {
+    body = `<p>${esc(s.note)}</p>`;
+  } else {
+    const url = safeUrl(s.url);
+    body = `${s.pattern ? `<p><b>Pattern:</b> ${esc(s.pattern)}</p>` : ""}${s.basis ? `<p><b>Based on:</b> ${esc(s.basis)}</p>` : ""}
+      ${(s.subjects || []).length ? `<ul>${s.subjects.map(t => `<li><b>${esc(t.n)}:</b> ${esc(t.t)}</li>`).join("")}</ul>` : ""}
+      ${s.note ? `<p class="meta">${esc(s.note)}</p>` : ""}
+      ${url ? `<p><a href="${esc(url)}" target="_blank" rel="noopener">${s.doc ? "Official syllabus / bulletin ↗" : "Official website ↗"}</a></p>` : ""}
+      <p class="meta">Summary from the ${esc(s.year || "latest")} cycle ${stTag(s.status)}. Always check the latest official bulletin.</p>`;
+  }
+  return `<details class="syl"><summary>📚 Syllabus &amp; exam pattern</summary>${body}</details>`;
+}
+
+/* ---------- forms opening or closing in the next 7 days ---------- */
+function thisWeek() {
+  const out = [];
+  for (const {x, e} of upcoming(null)) {
+    if (!e.k.startsWith("form") || !isDate(e.a)) continue;
+    if (e.a <= TODAY && e.b && days(e.b) <= 7) out.push({x, e, n: days(e.b), what: "closes"});
+    else if (e.a > TODAY && days(e.a) <= 7) out.push({x, e, n: days(e.a), what: "opens"});
+  }
+  return out.sort((p, q) => p.n - q.n);
+}
+function weekStrip() {
+  const w = thisWeek(); if (!w.length) return "";
+  return `<div class="week" role="region" aria-label="This week"><b>⏰ This week</b>${w.map(({x, e, n, what}) =>
+    `<button class="wk" data-open="${x.id}"><span>${esc(x.n)}</span> form ${what} ${n === 0 ? "today" : `in ${n} day${n === 1 ? "" : "s"}`} ${stTag(e.s)}</button>`).join("")}</div>`;
+}
+
+/* ---------- add to calendar (.ics) ---------- */
+// Only Official and Reported dates are exported: Expected days are estimates and would look like fixed dates in a calendar.
+const icsDay = s => s.replace(/-/g, "");
+const nextDay = s => { const d = parse(s); d.setDate(d.getDate() + 1); return localDate(d); };
+const icsText = s => String(s).replace(/\\/g, "\\\\").replace(/\r?\n/g, "\\n").replace(/([,;])/g, "\\$1");
+const fold = l => { const out = []; while (l.length > 60) { out.push(l.slice(0, 60)); l = " " + l.slice(60); } out.push(l); return out.join("\r\n"); };
+function icsEvents(x) {
+  const out = [], url = safeUrl(x.u);
+  for (const e of events(x)) {
+    if (!isDate(e.a) || (e.s !== "o" && e.s !== "r") || endOf(e) < TODAY) continue;
+    const add = (day, end, what, alarm) => out.push({ uid: `${x.id}-${e.k}-${what.replace(/\W+/g, "")}-${icsDay(day)}@deadlinedost`, day, end, alarm,
+      sum: `${x.n}: ${what} (${ST[e.s]})`, desc: `${e.t}. ${ST[e.s]} date: confirm on the official website.${url ? " " + url : ""} Via Deadline Dost.` });
+    if (e.k.startsWith("form")) { if (e.a >= TODAY) add(e.a, nextDay(e.a), "form opens", false); if (isDate(e.b)) add(e.b, nextDay(e.b), "form closes", true); }
+    else add(e.a, nextDay(endOf(e)), kindLabel(e.k).toLowerCase(), true);
+  }
+  return out;
+}
+function icsFile(list) {
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Deadline Dost//Exam dates//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
+  for (const v of list) {
+    L.push("BEGIN:VEVENT", `UID:${v.uid}`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${icsDay(v.day)}`, `DTEND;VALUE=DATE:${icsDay(v.end)}`, `SUMMARY:${icsText(v.sum)}`, `DESCRIPTION:${icsText(v.desc)}`);
+    if (v.alarm) L.push("BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${icsText(v.sum)}`, "TRIGGER:-P1D", "END:VALARM");
+    L.push("END:VEVENT");
+  }
+  L.push("END:VCALENDAR");
+  return L.map(fold).join("\r\n") + "\r\n";
+}
+function downloadIcs(ids, name) {
+  const list = ids.flatMap(id => icsEvents(byId[id]));
+  if (!list.length) return toast("No confirmed dates yet. Dates are added to calendars once they're Official or Reported.");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([icsFile(list)], { type: "text/calendar" })); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  toast(`Calendar file with ${list.length} date${list.length === 1 ? "" : "s"} downloaded. Open it to add ${list.length === 1 ? "it" : "them"} to your calendar.`);
+}
+
+/* ---------- share an exam ---------- */
+async function shareExam(id) {
+  const x = byId[id], nx = upcoming(new Set([id]))[0];
+  const when = nx ? ` ${nx.e.k.startsWith("form") && nx.e.a <= TODAY ? "Form closes" : kindLabel(nx.e.k)}: ${nx.e.t} (${ST[nx.e.s]}).` : "";
+  const url = location.origin + location.pathname + "#exam/" + id;
+  const text = `${x.n}:${when} Track it free on Deadline Dost`;
+  if (navigator.share) { try { await navigator.share({ title: x.n, text, url }); } catch {} return; }
+  open("https://wa.me/?text=" + encodeURIComponent(text + " " + url), "_blank", "noopener");
+}
+
+/* ---------- exam details (each exam has its own link: #exam/<id>) ---------- */
+let pushedExam = false;
+function openExam(id, fromRoute) {
   const x = byId[id]; if (!x) return;
+  if (!fromRoute && location.hash !== "#exam/" + id) {
+    const h = location.pathname + location.search + "#exam/" + id;
+    if (location.hash.startsWith("#exam/")) history.replaceState(null, "", h); else { history.pushState(null, "", h); pushedExam = true; }
+  }
   const f = S.follows.has(id), url = safeUrl(x.u);
   $("#sheet").innerHTML = `<h2 id="ovt" style="font-size:26px">${esc(x.n)}</h2>
     <div><span class="stars">${stars(x.r)}</span> <span class="meta">· ${DIFF[x.d]} difficulty · ${esc(x.w)}</span></div>
@@ -339,10 +445,29 @@ function openExam(id) {
     <dt>Eligibility</dt><dd>${esc(x.el)}</dd>${x.ag ? `<dt>Age</dt><dd>${esc(x.ag)} years (approx.)</dd>` : ""}<dt>Stream</dt><dd>${esc(x.st)}</dd>
     <dt>Official website</dt><dd>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url.replace("https://", ""))}</a>` : "Varies by state / body"}</dd></dl>
     <h3>Dates</h3><table><tbody>${events(x).map(e => `<tr><td>${kindLabel(e.k)}</td><td>${esc(e.t)}</td><td>${stTag(e.s)}</td></tr>`).join("")}</tbody></table>
-    <div class="row" style="margin-top:16px"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" id="close">Close</button></div>`;
+    ${sylHtml(x)}
+    <div class="row" style="margin-top:16px"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" data-share="${x.id}">Share</button><button class="btn" data-ics="${x.id}">📅 Add to calendar</button><button class="btn" id="close">Close</button></div>`;
   $("#ov").classList.add("show"); $("#close").focus();
 }
-const closeOv = () => $("#ov").classList.remove("show");
+function closeOv(fromRoute) {
+  $("#ov").classList.remove("show");
+  if (fromRoute) { pushedExam = false; return; }
+  if (location.hash.startsWith("#exam/")) {
+    if (pushedExam) { pushedExam = false; history.back(); }
+    else history.replaceState(null, "", location.pathname + location.search + "#" + S.view);
+  }
+}
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h.startsWith("exam/")) {
+    const id = h.slice(5);
+    if (!byId[id]) return go("exams");
+    if (!$("#view").innerHTML) render();
+    return openExam(id, true);
+  }
+  if ($("#ov").classList.contains("show")) closeOv(true);
+  go(h);
+}
 function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 3200); }
 function go(v) { S.view = ["exams","calendar","alerts","admin"].includes(v) ? v : "exams"; if (location.hash.slice(1) !== S.view) history.replaceState(null, "", location.pathname + location.search + "#" + S.view); render(); }
 
@@ -363,6 +488,9 @@ document.addEventListener("click", async ev => {
   const b = ev.target.closest("button"); if (!b) { if (ev.target.id === "ov") closeOv(); return; }
   if (b.dataset.v) return go(b.dataset.v);
   if (b.dataset.open) return openExam(b.dataset.open);
+  if (b.dataset.share) return shareExam(b.dataset.share);
+  if (b.dataset.ics) return downloadIcs([b.dataset.ics], `deadline-dost-${b.dataset.ics}.ics`);
+  if (b.id === "icsmine") return S.follows.size ? downloadIcs([...S.follows], "deadline-dost-my-exams.ics") : toast("Follow some exams first, then add them to your calendar.");
   if (b.dataset.follow) {
     const id = b.dataset.follow, on = !S.follows.has(id);
     on ? S.follows.add(id) : S.follows.delete(id); save();
@@ -397,7 +525,7 @@ document.addEventListener("submit", ev => {
   ADMIN.list.push(clean({ id: "u" + at, exam: $("#fx").value, key: $("#fk").value, a, b, text, status: $("#fs").value, link, note: $("#fn").value.trim(), at }));
   render(); toast("Added. Copy the new updates.json and publish it.");
 });
-addEventListener("hashchange", () => go(location.hash.slice(1)));
+addEventListener("hashchange", route);
 addEventListener("online", () => { $("#offline").hidden = true; loadFeed(false); });
 addEventListener("offline", () => { $("#offline").hidden = false; });
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") loadFeed(false); });
@@ -407,7 +535,7 @@ const st = LS.get("ea-state", null);
 if (st) { S.follows = new Set((st.follows || []).filter(id => byId[id])); S.seen = new Set(st.seen || []); S.lastRead = st.lastRead || 0; S.reminded = st.reminded || {}; }
 const firstRun = !st;
 $("#offline").hidden = navigator.onLine !== false;
-go(location.hash.slice(1) || "exams");
+route();
 loadFeed(firstRun);
 setInterval(() => loadFeed(false), 30 * 60 * 1000);
 
