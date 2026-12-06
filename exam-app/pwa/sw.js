@@ -1,5 +1,6 @@
 /* Deadline Dost service worker: offline app shell, fresh date feed, background checks. */
-const VERSION = "ea-v6";
+const VERSION = "ea-v7";
+try { importScripts("data.js"); } catch {} // exam names for background notifications
 const SHELL = ["./", "index.html", "data.js", "syllabus.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png"];
 
 self.addEventListener("install", e => {
@@ -20,7 +21,7 @@ self.addEventListener("fetch", e => {
     e.respondWith(fetch(e.request).then(r => {
       if (r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put("updates.json", copy)); }
       return r;
-    }).catch(() => caches.match("updates.json").then(r => r || new Response('{"updates":[]}', { headers: { "Content-Type": "application/json" } }))));
+    }).catch(() => caches.match("updates.json").then(r => r || new Response("offline", { status: 503 })))); // no saved copy: the page falls back to its own
     return;
   }
   // App files: cache first, refresh in the background.
@@ -45,7 +46,8 @@ async function checkDates() {
   const feed = await r.json();
   const fresh = (Array.isArray(feed.updates) ? feed.updates : []).filter(u => u && follows.has(u.exam) && !seen.has(u.id));
   for (const u of fresh.slice(0, 5)) {
-    await self.registration.showNotification("New exam date announced", {
+    const ex = (self.EXAMS || []).find(x => x.id === u.exam);
+    await self.registration.showNotification(ex ? `${ex.n}: new date announced` : "New exam date announced", {
       body: String(u.text || "").slice(0, 160), tag: String(u.id), icon: "icons/icon-192.png", data: { url: "./#alerts" }
     });
     seen.add(u.id);

@@ -171,7 +171,7 @@ body.lock{overflow:hidden}
 <section class="band"><div class="wrap hero">
   <div>
     <h1>Every exam after 12th Science, and its next deadline</h1>
-    <p class="lede">Follow the exams you're taking. When a form opens or a date is announced, your phone gets a notification. Covers 62 college entrance and government job exams for the 2026–27 cycle.</p>
+    <p class="lede">Follow the exams you're taking. When a form opens or a date is announced, your phone gets a notification. Covers <span id="count">62</span> college entrance and government job exams for the 2026–27 cycle.</p>
     <div class="setup">
       <button class="btn pri" id="install" hidden>Install app</button>
       <button class="btn" id="notif" hidden>Turn on notifications</button>
@@ -248,7 +248,9 @@ async function loadFeed(first) {
     if (c) { S.updates = (c.updates || []).map(clean); S.feedAt = c.updated || ""; }
     $("#status").textContent = "Couldn't check for new dates; showing the last saved copy.";
   }
-  notifyNew(first); render();
+  notifyNew(first);
+  if (S.view === "admin") { renderTicket(); return; } // don't wipe what is being typed in the Admin form
+  render();
 }
 
 /* ---------- effective dates ---------- */
@@ -306,16 +308,17 @@ function notifyNew(first) {
 /* ---------- hero ---------- */
 function renderTicket() {
   const mine = S.follows.size ? S.follows : null, list = upcoming(mine), t = $("#ticket");
-  if (!list.length) { t.innerHTML = `<div class="lbl">Next deadline</div><div class="what">Nothing upcoming</div>`; return; }
+  if (!list.length) { const h0 = `<div class="lbl">Next deadline</div><div class="what">Nothing upcoming</div>`; if (t._html !== h0) t.innerHTML = t._html = h0; return; }
   const {x, e} = list[0], open = e.k.startsWith("form") && e.a <= TODAY;
   const ongoing = !e.k.startsWith("form") && e.a < TODAY; // e.g. an exam window that has started: count down to its end
   const n = days(open || ongoing ? endOf(e) : e.a);
   const what = open ? "form closes" : ongoing ? `${kindLabel(e.k).toLowerCase()} window ends` : e.k.startsWith("form") ? "form opens" : kindLabel(e.k).toLowerCase();
-  t.innerHTML = `<div class="lbl">${mine ? "Next deadline in your exams" : "Next deadline across all exams"} · ${stTag(e.s)}</div>
+  const html = `<div class="lbl">${mine ? "Next deadline in your exams" : "Next deadline across all exams"} · ${stTag(e.s)}</div>
     <div class="big">${n === 0 ? "Today" : n + (n === 1 ? " day" : " days")}</div>
     <div class="what">${esc(x.n)}: ${what}</div><div class="meta">${esc(e.t)}</div>
     <div class="row"><button class="btn pri" data-open="${x.id}">View exam</button>${mine ? "" : `<button class="btn" data-follow="${x.id}">Follow</button>`}</div>
     <ul class="next3">${list.slice(1, 4).map(({x, e}) => `<li><span class="d">${esc(short(sortDay(e)))}</span><span>${esc(x.n)} · ${kindLabel(e.k).toLowerCase()} ${stTag(e.s)}</span></li>`).join("")}</ul>`;
+  if (t._html !== html) t.innerHTML = t._html = html; // unchanged: leave it, so it doesn't re-animate or re-announce
 }
 
 /* ---------- views ---------- */
@@ -336,7 +339,7 @@ const whenOk = x => S.when === "open" ? formOpen(x) : S.when === "soon" ? soon(x
 function viewExams() {
   const q = S.q.toLowerCase();
   const list = E.filter(x => (S.cat === "all" || x.c === S.cat || CATS[x.c][1] === S.cat)
-    && (S.stream === "all" || x.st.includes(S.stream) || x.st.startsWith("Any"))
+    && (S.stream === "all" || x.st.includes(S.stream) || x.st.startsWith("Any") || /science/i.test(x.st))
     && (!S.onlyMine || S.follows.has(x.id)) && whenOk(x) && (!q || (x.n + " " + x.f + " " + x.by).toLowerCase().includes(q)));
   const chip = (v, l) => `<button class="chip" data-stream="${v}" aria-pressed="${S.stream === v}">${l}</button>`;
   const groups = Object.keys(CATS).filter(c => list.some(x => x.c === c));
@@ -350,6 +353,7 @@ function viewExams() {
 function viewCalendar() {
   const list = upcoming(S.onlyMine && S.follows.size ? S.follows : null);
   let month = "", html = `<div class="filters">${mineChip()}<button class="btn" id="icsmine">📅 Add my exams to calendar</button></div>`;
+  if (S.onlyMine && !S.follows.size) return html + `<div class="empty">You haven't followed any exams yet: tap <b>Follow</b> on an exam card in the <b>Exams</b> tab.</div>`;
   if (!list.length) return html + `<div class="empty">No upcoming dates.</div>`;
   html += `<div class="list">`;
   for (const {x, e} of list) {
@@ -364,9 +368,9 @@ function viewAlerts() {
   const list = alerts();
   const top = `<div class="filters"><button class="btn" id="markread">Mark all as read</button><button class="btn" id="refresh">Check for new dates</button></div>`;
   if (!S.follows.size) return top + `<div class="empty">Follow exams on the <b>Exams</b> tab. You'll get a notification when their dates are announced, and reminders before forms close.</div>`;
-  if (!list.length) return top + `<div class="empty">No alerts yet for your ${S.follows.size} followed exam${S.follows.size === 1 ? "" : "s"}. You'll get one when a date is announced, and a reminder 7 days before a form closes.</div>`;
+  if (!list.length) return top + `<div class="empty">No alerts yet for your ${S.follows.size} followed exam${S.follows.size === 1 ? "" : "s"}. You'll get one when a date is announced, and reminders when a form closes within 7 days, or a form opens or an exam is within 3 days.</div>`;
   return top + `<div class="list">${list.map(a => `<div class="item ${a.unread ? "unread" : ""}">
-    <div class="when">${a.reminder ? "Reminder" : esc(short(localDate(new Date(a.at))))}<small>${a.reminder ? "deadline" : "update"}</small></div>
+    <div class="when">${a.reminder ? "Reminder" : a.at ? esc(short(localDate(new Date(a.at)))) : "Update"}<small>${a.reminder ? "deadline" : "update"}</small></div>
     <div><b>${esc(a.x.n)}: ${esc(a.title)}</b> ${stTag(a.s)}<div class="meta">${esc(a.body)}${a.note ? " · " + esc(a.note) : ""}</div>${a.link ? `<a href="${esc(a.link)}" target="_blank" rel="noopener">Official notice</a>` : ""}</div>
     <div class="act"><button class="btn" data-open="${a.x.id}">Details</button></div></div>`).join("")}</div>`;
 }
@@ -386,9 +390,9 @@ function viewAdmin() {
   </form>
   <h2 style="margin-top:24px">New updates.json</h2>
   <textarea id="json" readonly aria-label="updates.json contents">${esc(JSON.stringify({ updated: TODAY, updates: ADMIN.list }, null, 2))}</textarea>
-  <div class="row"><button class="btn pri" id="copy">Copy updates.json</button><button class="btn" id="undo" ${ADMIN.list.length > S.updates.length ? "" : "disabled"}>Remove last added</button></div>`;
+  <div class="row"><button class="btn pri" id="copy">Copy updates.json</button><button class="btn" id="undo" ${ADMIN.list.length > ADMIN.base ? "" : "disabled"}>Remove last added</button></div>`;
 }
-const ADMIN = { list: [] };
+const ADMIN = { list: [], base: 0, started: false };
 function fillKeys() {
   const x = byId[$("#fx").value]; if (!x) return;
   const t = Date.now();
@@ -398,7 +402,7 @@ function fillKeys() {
 function render() {
   document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-current", t.dataset.v === S.view));
   $("#admintab").hidden = !IS_ADMIN;
-  if (S.view === "admin" && !ADMIN.list.length) ADMIN.list = S.updates.map(u => ({...u}));
+  if (S.view === "admin" && !ADMIN.started) { ADMIN.list = S.updates.map(u => ({...u})); ADMIN.base = ADMIN.list.length; ADMIN.started = true; }
   $("#view").innerHTML = S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "admin" && IS_ADMIN ? viewAdmin() : viewExams();
   if ($("#cat")) $("#cat").value = S.cat;
   if (S.view === "admin" && IS_ADMIN) fillKeys();
@@ -448,7 +452,9 @@ function weekStrip() {
 const icsDay = s => s.replace(/-/g, "");
 const nextDay = s => { const d = parse(s); d.setDate(d.getDate() + 1); return localDate(d); };
 const icsText = s => String(s).replace(/\\/g, "\\\\").replace(/\r?\n/g, "\\n").replace(/([,;])/g, "\\$1");
-const fold = l => { const out = []; while (l.length > 60) { out.push(l.slice(0, 60)); l = " " + l.slice(60); } out.push(l); return out.join("\r\n"); };
+// Fold calendar lines at 75 bytes (not characters), never splitting a character.
+const enc = new TextEncoder();
+const fold = l => { const out = []; let cur = "", n = 0; for (const ch of l) { const b = enc.encode(ch).length; if (n + b > 74) { out.push(cur); cur = " "; n = 1; } cur += ch; n += b; } out.push(cur); return out.join("\r\n"); };
 function icsEvents(x) {
   const out = [], url = safeUrl(x.u);
   for (const e of events(x)) {
@@ -500,7 +506,12 @@ function openExam(id, fromRoute) {
     const h = location.pathname + location.search + "#exam/" + id;
     if (location.hash.startsWith("#exam/")) history.replaceState(null, "", h); else { history.pushState(null, "", h); pushedExam = true; }
   }
-  const f = S.follows.has(id), url = safeUrl(x.u);
+  const f = S.follows.has(id), url = safeUrl(x.u), sh0 = $("#sheet");
+  const same = shownExam === id && $("#ov").classList.contains("show") && !hideT;
+  const ae = document.activeElement;
+  const keep = same && { syl: !!sh0.querySelector(".syl")?.open, top: sh0.scrollTop, otop: $("#ov").scrollTop,
+    focus: ae && sh0.contains(ae) ? (ae.id ? "#" + ae.id : ["follow", "share", "ics", "open"].map(k => ae.dataset[k] !== undefined ? `[data-${k}]` : "").find(Boolean)) : "" };
+  shownExam = id;
   $("#sheet").innerHTML = `<div class="grab" aria-hidden="true"></div><h2 id="ovt" style="font-size:26px">${esc(x.n)}</h2>
     <div><span class="stars">${stars(x.r)}</span> <span class="meta">· ${DIFF[x.d]} difficulty · ${esc(x.w)}</span></div>
     <dl><dt>Conducted by</dt><dd>${esc(x.by)}</dd><dt>${CATS[x.c][1] === "job" ? "Posts / outcome" : "Admission to"}</dt><dd>${esc(x.f)}</dd>
@@ -513,8 +524,14 @@ function openExam(id, fromRoute) {
   if (hideT) { clearTimeout(hideT); hideT = 0; const ov = $("#ov"), sh = $("#sheet"); ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }
   const wasOpen = $("#ov").classList.contains("show");
   $("#ov").classList.add("show"); document.body.classList.add("lock");
-  if (!wasOpen) { opener = document.activeElement; openerKey = opener?.dataset?.open || ""; $("#sheet").scrollTop = 0; $("#ov").scrollTop = 0; $("#close").focus({ preventScroll: true }); }
+  if (!wasOpen) { opener = document.activeElement; openerKey = opener?.dataset?.open || ""; $("#close").focus({ preventScroll: true }); }
+  if (keep) { // e.g. Follow tapped inside the sheet: the same exam is redrawn
+    const sy = $("#ov .syl"); if (sy && keep.syl) sy.open = true;
+    $("#sheet").scrollTop = keep.top; $("#ov").scrollTop = keep.otop;
+    if (keep.focus) $("#sheet").querySelector(keep.focus)?.focus({ preventScroll: true });
+  } else { $("#sheet").scrollTop = 0; $("#ov").scrollTop = 0; }
 }
+let shownExam = "";
 let hideT = 0, opener = null, openerKey = "";
 // Put keyboard focus back on the button that opened the details (the list may have been redrawn meanwhile).
 const refocus = () => {
@@ -556,7 +573,7 @@ function route() {
   go(h);
 }
 function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 3200); }
-function go(v) { S.view = ["exams","calendar","alerts","admin"].includes(v) ? v : "exams"; if (location.hash.slice(1) !== S.view) history.replaceState(null, "", location.pathname + location.search + "#" + S.view); render(); }
+function go(v) { S.view = ["exams","calendar","alerts"].includes(v) || (v === "admin" && IS_ADMIN) ? v : "exams"; if (location.hash.slice(1) !== S.view) history.replaceState(null, "", location.pathname + location.search + "#" + S.view); render(); }
 
 /* ---------- install & notification buttons ---------- */
 let installEvt = null;
@@ -606,7 +623,17 @@ document.addEventListener("input", ev => { if (ev.target.id === "q") {
   const v = $("#view"), hh = $("header.top").offsetHeight; if (v.getBoundingClientRect().top < hh) scrollTo(0, v.getBoundingClientRect().top + scrollY - hh - 8);
 } });
 document.addEventListener("change", ev => { if (ev.target.id === "cat") { S.cat = ev.target.value; render(); } if (ev.target.id === "fx") fillKeys(); });
-document.addEventListener("keydown", ev => { if (ev.key === "Escape") closeOv(); });
+document.addEventListener("keydown", ev => {
+  if (!$("#ov").classList.contains("show")) return;
+  if (ev.key === "Escape") return closeOv();
+  if (ev.key === "Tab") { // keep keyboard focus inside the open details
+    const f = [...$("#sheet").querySelectorAll("a[href],button,summary")].filter(el => el.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1], inside = $("#sheet").contains(document.activeElement);
+    if (ev.shiftKey && (document.activeElement === first || !inside)) { ev.preventDefault(); last.focus(); }
+    else if (!ev.shiftKey && (document.activeElement === last || !inside)) { ev.preventDefault(); first.focus(); }
+  }
+});
 document.addEventListener("submit", ev => {
   if (ev.target.id !== "upd") return; ev.preventDefault();
   const link = $("#fl").value.trim(), a = $("#fa").value, b = $("#fb").value, text = $("#ft").value.trim();
@@ -646,16 +673,22 @@ addEventListener("hashchange", route);
 }
 addEventListener("online", () => { $("#offline").hidden = true; loadFeed(false); });
 addEventListener("offline", () => { $("#offline").hidden = false; });
-document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") loadFeed(false); });
+const newDay = () => localDate(new Date()) !== TODAY; // countdowns are worked out for one day: reload after midnight
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") newDay() ? location.reload() : loadFeed(false); });
 
 /* ---------- start ---------- */
 const st = LS.get("ea-state", null);
 if (st) { S.follows = new Set((st.follows || []).filter(id => byId[id])); S.seen = new Set(st.seen || []); S.lastRead = st.lastRead || 0; S.reminded = st.reminded || {}; }
 const firstRun = !st;
+$("#count").textContent = E.length;
 $("#offline").hidden = navigator.onLine !== false;
 route();
-loadFeed(firstRun);
-setInterval(() => loadFeed(false), 30 * 60 * 1000);
+(async () => {
+  // Dates the background check already notified about count as seen, so they don't pop up again here.
+  try { const r = await caches.open("ea-state").then(c => c.match("state.json")); if (r) { const c = await r.json(); for (const id of c.seen || []) S.seen.add(String(id)); } } catch {}
+  loadFeed(firstRun);
+})();
+setInterval(() => newDay() ? location.reload() : loadFeed(false), 30 * 60 * 1000);
 
 if ("serviceWorker" in navigator) {
   // When a new version of the app takes over, reload once so the student sees it straight away.
