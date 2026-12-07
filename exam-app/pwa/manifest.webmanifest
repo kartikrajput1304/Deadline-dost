@@ -1,14 +1,14 @@
 {
   "name": "Deadline Dost – Exam Dates After 12th",
   "short_name": "Deadline Dost",
-  "description": "Dates, eligibility and deadline alerts for every exam after Class 12 Science in India.",
+  "description": "Dates, eligibility and deadline alerts for every exam after Class 12 (Science, Commerce, Arts) in India.",
   "id": "./",
   "start_url": "./#exams",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#06222e",
-  "theme_color": "#06222e",
+  "background_color": "#f7f4ec",
+  "theme_color": "#f7f4ec",
   "lang": "en-IN",
   "categories": ["education"],
   "icons": [

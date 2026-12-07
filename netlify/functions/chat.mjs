@@ -72,17 +72,19 @@ function build(exams, cats, car, updates) {
     const fact = [`[${x.n}](#exam/${x.id})`, (cats[x.c] || [])[0], `stream ${x.st}`, `by ${x.by}`, `leads to: ${x.f}`,
       `eligibility: ${x.el}`, x.ag ? `age ${x.ag}` : "", dates.length ? "upcoming " + dates.join("; ") : "no upcoming dates listed",
       ...pay, x.u ? `official site ${x.u}` : ""].filter(Boolean).join(" | ");
-    const words = `${x.id} ${x.n} ${x.f} ${x.kw || ""} ${(cats[x.c] || [])[0] || ""} ${x.st}`.toLowerCase();
+    const words = `${x.id} ${x.n} ${x.f} ${x.kw || ""} ${(cats[x.c] || [])[0] || ""} ${x.st}`.toLowerCase().split(/[^a-z0-9ऀ-ॿ]+/).filter(Boolean);
     return { id: x.id, n: x.n, fact, words };
   });
   return { list, ids: new Set(list.map(x => x.id)), index: list.map(x => `${x.n} (#exam/${x.id})`).join(", ") };
 }
 
 /* ---------- pick the exams that matter for this question ---------- */
-const STOP = new Set("the a an is are am of to for in on and or what which how can i me my after do does should after kya hai ke ki ka ko se me mein bhi aur best about tell".split(" "));
+const STOP = new Set("the a an is are am of to for in on and or what which how can i me my after do does should after kya hai ke ki ka ko se me mein bhi aur best about tell exam exams date dates when last kab".split(" "));
+// Whole words only, so "ca" no longer matches "medical"; 4+ letters may match a longer word ("pilot" → "pilots").
+const hit = (words, t) => words.some(w => w === t || (t.length >= 4 && w.startsWith(t)));
 function topExams(D, text, n = 5) {
   const toks = text.toLowerCase().split(/[^a-z0-9ऀ-ॿ]+/).filter(t => t.length > 1 && !STOP.has(t));
-  const scored = D.list.map(x => ({ x, s: toks.reduce((a, t) => a + (x.words.includes(t) ? (x.id === t ? 5 : 1) : 0), 0) }))
+  const scored = D.list.map(x => ({ x, s: toks.reduce((a, t) => a + (hit(x.words, t) ? (x.id === t ? 5 : 1) : 0), 0) }))
     .filter(v => v.s > 0).sort((p, q) => q.s - p.s);
   return scored.slice(0, n).map(v => v.x);
 }

@@ -1,7 +1,7 @@
 /* Deadline Dost service worker: offline app shell, fresh date feed, background checks. */
-const VERSION = "ea-v14";
+const VERSION = "ea-v20";
 try { importScripts("data.js"); } catch {} // exam names for background notifications
-const SHELL = ["./", "index.html", "data.js", "syllabus.js", "careers.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png"];
+const SHELL = ["./", "index.html", "data.js", "syllabus.js", "careers.js", "cutoffs.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png", "icons/upi-qr.jpg"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -16,6 +16,9 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin || url.pathname.startsWith("/api/")) return; // live server answers, never cached
+  // The static exam pages, About page, sitemap and robots.txt are for search and sharing: always fetched fresh,
+  // so an old copy can never show an out-of-date exam date.
+  if (/^\/(exam|about)\//.test(url.pathname) || /^\/(sitemap\.xml|robots\.txt)$/.test(url.pathname)) return;
   if (url.pathname.endsWith("/updates.json")) {
     // Network first, so new dates show at once; fall back to the last copy offline.
     e.respondWith(fetch(e.request).then(r => {
