@@ -404,6 +404,9 @@ input,select,textarea,.chip{border-color:#6b7f86;border-color:color-mix(in srgb,
 .sheet{overflow-wrap:anywhere}
 .cform .mic.on{background:#ffd36e;color:#06222e;border-color:#06222e;box-shadow:0 0 0 3px rgba(255,46,126,.45)}
 @media (prefers-reduced-motion:no-preference){.cform .mic.on{animation:micp 1.2s ease-in-out infinite}@keyframes micp{50%{box-shadow:0 0 0 6px rgba(255,46,126,.18)}}}
+.cm .csrc{display:flex;flex-direction:column;gap:4px;margin-top:8px;padding-top:6px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--mute)}
+.cm .csrc b{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.cm .csrc a{color:inherit;text-decoration:underline}
 .cm .say{margin-top:6px;min-height:36px;padding:2px 10px;font-size:13px;touch-action:manipulation;user-select:none;-webkit-user-select:none}
 .cm .say[aria-pressed=true]{background:#ffd36e;color:#06222e}
 .vstat{margin:-2px 0 0}
@@ -994,11 +997,18 @@ function chatText(m) {
   if (m.safety) t = t.replace("14416", `<a href="tel:14416">14416</a>`).replace(/\b112\b/, `<a href="tel:112">112</a>`);
   return t;
 }
+// Under each answer: the official site and next-date status of the exams it linked (from our data, never from the AI).
+function chatSrc(m) {
+  const ids = [...new Set([...String(m.content).matchAll(/\(#exam\/([a-z0-9]+)\)/g)].map(r => r[1]))].filter(id => byId[id]).slice(0, 3);
+  if (!ids.length) return "";
+  return `<div class="csrc"><b>Sources</b>${ids.map(id => { const x = byId[id], u = safeUrl(x.u), nx = nextOf(x);
+    return `<span>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.n)}: official site ↗</a>` : esc(x.n)}${nx ? ` · next ${esc(kindLabel(nx.e.k).toLowerCase())}: ${esc(nx.e.t)} ${stTag(nx.e.s)}` : ""}</span>`; }).join("")}</div>`;
+}
 function drawChat() {
   const box = $("#cmsgs");
   box.innerHTML = (CHAT.msgs.length ? "" : `<p class="meta">Hi! I'm Dost 👋 Ask me about any exam on this site: dates, eligibility, colleges, fees, or the jobs and pay it can lead to.</p>
       <div class="chips2">${CHAT_CHIPS.map(c => `<button class="chip" data-ask="${esc(c)}">${esc(c)}</button>`).join("")}</div>`)
-    + CHAT.msgs.map((m, i) => `<div class="cm ${m.role === "user" ? "me" : m.sys ? "sys" : "ai"}">${m.role === "user" ? esc(m.content).replace(/\n/g, "<br>") : chatText(m)}${TTS && m.role !== "user" && !m.sys ? `<br><button type="button" class="btn say" data-say="${i}" aria-pressed="${SPK.say === i}">${SPK.say === i ? "⏹ Stop" : "🔊 Read aloud"}</button>` : ""}</div>`).join("")
+    + CHAT.msgs.map((m, i) => `<div class="cm ${m.role === "user" ? "me" : m.sys ? "sys" : "ai"}">${m.role === "user" ? esc(m.content).replace(/\n/g, "<br>") : chatText(m) + (m.sys || m.safety ? "" : chatSrc(m))}${TTS && m.role !== "user" && !m.sys ? `<br><button type="button" class="btn say" data-say="${i}" aria-pressed="${SPK.say === i}">${SPK.say === i ? "⏹ Stop" : "🔊 Read aloud"}</button>` : ""}</div>`).join("")
     + (CHAT.busy ? `<div class="cm ai typing" aria-label="Dost is typing">…</div>` : "");
   box.scrollTop = box.scrollHeight;
   $("#cleft").textContent = `${Math.max(0, chatLeft())} of ${CHAT_LIMIT} questions left today on this phone. AI answers can be wrong: check the official site before deciding.`;

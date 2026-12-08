@@ -3,7 +3,8 @@
 
   !! NEEDS HUMAN SECURITY REVIEW before going live (public endpoint that spends AI quota).
 
-  - Answers ONLY from the site's own data (data.js, careers.js, updates.json), fetched from this
+  - Answers ONLY from the site's own data (data.js, careers.js, updates.json, cutoffs.js, syllabus.js,
+    boards/<subject>.js), fetched from this
     site and kept in memory. Those are our own files, run in an empty sandbox, never user input.
   - API keys live only in Netlify environment variables:
       GROQ_API_KEY   (required)   GROQ_MODEL   (optional, default below; check your Groq console)
@@ -25,6 +26,7 @@ const env = k => (globalThis.Netlify?.env?.get?.(k) ?? process.env[k] ?? "").tri
 const json = (obj, status = 200) => new Response(JSON.stringify(obj), {
   status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
 
+const BOARD_SUBJECTS = ["physics"]; // boards/<id>.js files the counsellor may quote (add as subjects go live)
 const KIND = [["form", "form"], ["admit", "admit card"], ["result", "result"], ["notice", "notice"], ["exam", "exam"]];
 
 /* ---------- site data (cached per warm instance) ---------- */
@@ -36,17 +38,49 @@ async function loadData(origin) {
     if (!r.ok) { if (required) throw new Error("data " + f); return ""; }
     return r.text();
   };
-  const [d, c, u] = await Promise.all([get("/data.js", true), get("/careers.js", false), get("/updates.json", false)]);
+  const [d, c, u, cu, sy, ...bs] = await Promise.all([get("/data.js", true), get("/careers.js", false), get("/updates.json", false),
+    get("/cutoffs.js", false), get("/syllabus.js", false), ...BOARD_SUBJECTS.map(b => get(`/boards/${b}.js`, false))]);
   const box = { self: {} };
-  vm.runInNewContext(d + "\n" + c, box, { timeout: 1000 }); // our own data files only
+  vm.runInNewContext([d, c, cu, sy, ...bs].join("\n;\n"), box, { timeout: 1500 }); // our own data files only
   let updates = [];
   try { updates = (JSON.parse(u || "{}").updates || []).filter(x => x && typeof x.exam === "string"); } catch {}
-  DATA = build(box.self.EXAMS || [], box.self.CATS || {}, box.self.CAREERS || null, updates);
+  DATA = build(box.self.EXAMS || [], box.self.CATS || {}, box.self.CAREERS || null, updates, box.self.CUTOFFS || {}, box.self.SYLLABUS || {});
+  DATA.boards = boardFacts(box.self.BOARDS || {});
   dataAt = Date.now();
   return DATA;
 }
 
-function build(exams, cats, car, updates) {
+// Past cut-offs: newest 2 years, at most 6 figures each, with the kind of source. Kept short for the prompt.
+function cutFact(c) {
+  if (!c) return "";
+  if (c.none) return "past cut-offs: none checked yet";
+  const src = { o: "official", r: "news report" };
+  const ys = (c.years || []).slice(0, 2).map(y => `${y.label ? y.label + " " : ""}${y.year}: ${Object.entries(y.values || {}).slice(0, 6).map(([k, v]) => `${k} ${v}`).join(", ")} (${src[y.s] || "news report"}${y.c ? ", unverified" : ""})`);
+  return ys.length ? `past cut-offs (${c.unit || c.what || ""}): ${ys.join("; ")}`.slice(0, 700) : "";
+}
+function sylFact(sy) {
+  if (!sy) return "";
+  if (sy.alias) return `syllabus: same as ${sy.alias}${sy.note ? " (" + sy.note + ")" : ""}`.slice(0, 300);
+  if (sy.varies) return `syllabus: ${sy.note || "varies, see official notice"}`.slice(0, 300);
+  return [sy.pattern && `exam pattern: ${sy.pattern}`, sy.basis && `syllabus basis: ${sy.basis}`,
+    sy.subjects?.length && `subjects: ${sy.subjects.map(x => x.n).join(", ")}`].filter(Boolean).join(" | ").slice(0, 500);
+}
+// Board-paper analysis (the site's Boards tab), one short line per subject.
+function boardFacts(B) {
+  return Object.values(B).map(b => {
+    const ys = Object.keys(b.years || {}).map(Number).filter(y => y >= b.rankFrom).sort();
+    const all = Object.keys(b.years || {}).map(Number).sort();
+    const avg = o => Math.round(ys.reduce((a, y) => a + (o[y] || 0), 0) / (ys.length || 1) * 10) / 10;
+    const chs = Object.entries(b.chAvg || {}).filter(([ch]) => +ch).map(([ch, o]) => [b.chapters[ch], avg(o)]).sort((p, q) => q[1] - p[1]).slice(0, 8);
+    const tops = (b.topics || []).filter(t => t.recent).sort((p, q) => q.recent - p.recent || q.avg - p.avg).slice(0, 6);
+    return { words: ["board", "boards", "cbse", "chapter", "chapters", "weightage", "topic", "topics", "important", String(b.name || "").toLowerCase(), String(b.id || "")],
+      fact: `${b.board} Class ${b.cls} ${b.name} past papers ${all[0]}–${all[all.length - 1]} (site's 📚 Boards tab; past papers only, not a prediction): ` +
+        `average marks per ${b.max}-mark paper ${ys[0]}–${ys[ys.length - 1]} by chapter: ${chs.map(([n, v]) => `${n} ~${v}`).join(", ")}; ` +
+        `most repeated topics (main papers that asked it, of ${b.rankPapers}): ${tops.map(t => `${t.name} ${t.recent}/${b.rankPapers}`).join(", ")}` };
+  });
+}
+
+function build(exams, cats, car, updates, cuts = {}, syl = {}) {
   const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10); // India date
   const list = exams.map(x => {
     const ev = new Map(x.ev.map(e => [e[0], { k: e[0], a: e[1], b: e[2], t: e[3], s: e[4] }]));
@@ -72,8 +106,9 @@ function build(exams, cats, car, updates) {
     const fact = [`[${x.n}](#exam/${x.id})`, (cats[x.c] || [])[0], `stream ${x.st}`, `by ${x.by}`, `leads to: ${x.f}`,
       `eligibility: ${x.el}`, x.ag ? `age ${x.ag}` : "", dates.length ? "upcoming " + dates.join("; ") : "no upcoming dates listed",
       ...pay, x.u ? `official site ${x.u}` : ""].filter(Boolean).join(" | ");
+    const extra = [cutFact(cuts[x.id]), sylFact(syl[x.id])].filter(Boolean).join(" | "); // added only when useful (prompt size)
     const words = `${x.id} ${x.n} ${x.f} ${x.kw || ""} ${(cats[x.c] || [])[0] || ""} ${x.st}`.toLowerCase().split(/[^a-z0-9ऀ-ॿ]+/).filter(Boolean);
-    return { id: x.id, n: x.n, fact, words };
+    return { id: x.id, n: x.n, fact, extra, words };
   });
   return { list, ids: new Set(list.map(x => x.id)), index: list.map(x => `${x.n} (#exam/${x.id})`).join(", ") };
 }
@@ -124,6 +159,10 @@ const RULES = `You are "Dost", the AI counsellor of Deadline Dost, a free websit
 Rules:
 - Answer ONLY from FACTS below. If FACTS don't cover it, say you don't know and suggest the exam's official website. Never invent dates, fees, cut-offs, seats or salaries.
 - Pay and fee figures are approximate: write "~" or "approx." and never present them as guaranteed.
+- Past cut-offs are earlier years' figures: give the year, say if the source is official or a news report, and say this year's cut-off can differ.
+- For a date, say whether it is official, reported or expected (as given in FACTS).
+- Board-paper figures are averages from past papers, not a prediction: say so, and tell the student to study the full syllabus.
+- Don't write web addresses; the app shows the official links under your answer.
 - When you mention an exam from FACTS, link it exactly as [Exam name](#exam/<id>) using the id from FACTS.
 - Be warm, practical and short: at most about 120 words, simple words, short lines. Use bullet points for options.
 - Reply in the student's language and script (English, Hindi or Hinglish).
@@ -161,7 +200,12 @@ export default async (req) => {
   const recent = clean.filter(m => m.role === "user").slice(-3).map(m => m.content).join(" ");
   const picked = topExams(D, recent + " " + focus);
   if (focus && !picked.some(x => x.id === focus)) picked.unshift(D.list.find(x => x.id === focus));
-  const facts = picked.slice(0, 5).map(x => "- " + x.fact).join("\n") || "- (no specific exam matched; use the exam list)";
+  const qt = recent.toLowerCase().split(/[^a-z0-9ऀ-ॿ]+/);
+  const brd = (D.boards || []).filter(b => picked.some(x => x.id === "cbse12") || qt.some(t => b.words.includes(t)));
+  // Cut-offs and syllabus: for the top 2 matches, or for all 5 when the question asks about them.
+  const wantAll = /cut ?-?off|cutoff|rank|percentile|score|marks|syllabus|pattern|paper|topics?|chapters?|सिलेबस|कटऑफ/i.test(recent);
+  const facts = [...picked.slice(0, 5).map((x, i) => "- " + x.fact + (x.extra && (i < 2 || wantAll) ? " | " + x.extra : "")),
+    ...brd.map(b => "- " + b.fact)].join("\n") || "- (no specific exam matched; use the exam list)";
   const system = `${RULES}\n\nToday (India): ${new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10)}.\nFACTS about the most relevant exams:\n${facts}\n\nAll exams on the site (name and link): ${D.index}`;
   const messages = [{ role: "system", content: system }, ...clean];
 

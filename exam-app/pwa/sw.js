@@ -1,5 +1,5 @@
 /* Deadline Dost service worker: offline app shell, fresh date feed, background checks. */
-const VERSION = "ea-v20";
+const VERSION = "ea-v21";
 try { importScripts("data.js"); } catch {} // exam names for background notifications
 const SHELL = ["./", "index.html", "data.js", "syllabus.js", "careers.js", "cutoffs.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png", "icons/upi-qr.jpg"];
 
