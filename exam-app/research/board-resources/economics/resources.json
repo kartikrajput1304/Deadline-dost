@@ -1,0 +1,2005 @@
+{
+ "subject": "economics",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE Economics syllabus 2025-26",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Economics_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "en",
+   "why": "Official unit list and marking scheme.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class XII sample question paper 2026-27: Economics",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Economics-SQP.pdf",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "Practise on the latest board pattern.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class XII marking scheme 2026-27: Economics",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Economics-MS.pdf",
+   "source": "CBSE",
+   "type": "marking-scheme",
+   "lang": "en",
+   "why": "See how answers are marked step by step.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE sample papers and marking schemes page (Class XII 2026-27)",
+   "url": "https://cbseacademic.nic.in/sqp_classxii_2026-27.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "All subjects' sample papers in one place.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT book page: Introductory Macroeconomics (English)",
+   "url": "https://ncert.nic.in/textbook.php?leec1=0-6",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "All six macro chapters and the prelims.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT book page: Indian Economic Development (English)",
+   "url": "https://ncert.nic.in/textbook.php?keec1=0-8",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Chapters for the development and challenges units.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT book page: Samashti Arthshastra (Hindi medium)",
+   "url": "https://ncert.nic.in/textbook.php?lhec1=0-6",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi medium macroeconomics book.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT book page: Indian Economic Development (Hindi medium)",
+   "url": "https://ncert.nic.in/textbook.php?khec1=0-8",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi medium IED book.",
+   "pick": "official"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 2 National Income Accounting (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 2 National Income Accounting (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NIOS Economics (318) Lesson 25: National Income and Its Measurement",
+     "url": "https://nios.ac.in/media/documents/SrSec318NEW/318_Learner_guide_eng/318_LG_E_L25.pdf",
+     "source": "NIOS",
+     "type": "notes",
+     "lang": "en",
+     "why": "Short government-made lesson on the three methods.",
+     "pick": "official"
+    },
+    {
+     "title": "Measurement of National Income | Chapter 4 | National Income | Class 12 | Part 1",
+     "url": "https://www.youtube.com/watch?v=SKCqVFab_TU",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched full-chapter lessons for this chapter.",
+     "pick": "popular",
+     "popular": "7,92,252 views"
+    },
+    {
+     "title": "National Income Accounting notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-2",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes to revise after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 3 Money and Banking (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 3 Money and Banking (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "Money And Banking Class 12🔥 | Class 12th Economics One Shot | PW Commerce Wallah",
+     "url": "https://www.youtube.com/watch?v=RLIh7k_dVNE",
+     "source": "YouTube - PW Commerce Wallah Class 12",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched full-chapter lessons for this chapter.",
+     "pick": "popular",
+     "popular": "5,79,850 views"
+    },
+    {
+     "title": "Money and Banking notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-3",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes to revise after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 4 Determination of Income and Employment (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 4 Determination of Income and Employment (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "Determination Of Income And Employment Class 12 | Class 12 Macro Economics One Shot🎯| Vishwaas Batch",
+     "url": "https://www.youtube.com/watch?v=UsvjLGaMSTQ",
+     "source": "YouTube - PW Commerce Wallah Class 12",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched full-chapter lessons for this chapter.",
+     "pick": "popular",
+     "popular": "5,28,365 views"
+    },
+    {
+     "title": "Determination of Income and Employment notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes to revise after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 5 Government Budget and the Economy (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 5 Government Budget and the Economy (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "Government Budget & The Economy Complete Chapter One Shot | Class 12 Economics",
+     "url": "https://www.youtube.com/watch?v=DmFGE-DBQvY",
+     "source": "YouTube - Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched full-chapter lessons for this chapter.",
+     "pick": "popular",
+     "popular": "4,02,845 views"
+    },
+    {
+     "title": "Government Budget and the Economy notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-5",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes to revise after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 6 Open Economy Macroeconomics (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 6 Open Economy Macroeconomics (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhec106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "Balance of Payments | One Shot | Chapter 12 | Macro Economics | Class 12",
+     "url": "https://www.youtube.com/watch?v=Os1zEERvjU0",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched full-chapter lessons for this chapter.",
+     "pick": "popular",
+     "popular": "6,50,210 views"
+    },
+    {
+     "title": "Open Economy Macroeconomics notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-6",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes to revise after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 1 Indian Economy on the Eve of Independence (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 1 Indian Economy on the Eve of Independence (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/khec101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 2 Indian Economy 1950-1990 (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 2 Indian Economy 1950-1990 (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/khec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 3 Liberalisation, Privatisation and Globalisation (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 3 Liberalisation, Privatisation and Globalisation (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/khec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NEP - 1991 | LiberaliSation, privatisation and globalisation | One shot | Chapter 3",
+     "url": "https://www.youtube.com/watch?v=n3lIaQzlbWo",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched full-chapter lessons for this chapter.",
+     "pick": "popular"
+    },
+    {
+     "title": "INDIAN ECONOMY on the eve of INDEPENDENCE class 12 ONE SHOT | GAURAV JAIN",
+     "url": "https://www.youtube.com/watch?v=pDsa6SSmS4k",
+     "source": "YouTube - THE GAURAV JAIN",
+     "type": "video",
+     "lang": "both",
+     "why": "Most-watched lesson for the 1947 starting point.",
+     "pick": "popular",
+     "popular": "7,09,954 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes to revise after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 4 Human Capital Formation in India (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 4 Human Capital Formation in India (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/khec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 5 Rural Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 5 Rural Development (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/khec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 6 Employment: Growth, Informalisation and Other Issues (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 6 Employment: Growth, Informalisation and Other Issues (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/khec106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 7 Environment and Sustainable Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 7 Environment and Sustainable Development (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/khec107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge | Indian Economic Development | Class 12 | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=hZit1cjF0Fc",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched full-chapter lessons for this chapter.",
+     "pick": "popular",
+     "popular": "8,67,187 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes to revise after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 8 Comparative Development Experiences of India and its Neighbours (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Indian Economic Development: Ch 8 Comparative Development Experiences of India and its Neighbours (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/khec108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "Comparative experience of India and Its neighbours | India China and Pakistan | Class 12 | One shot",
+     "url": "https://www.youtube.com/watch?v=Yt2CYgsW4yA",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched full-chapter lessons for this chapter.",
+     "pick": "popular",
+     "popular": "6,88,497 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes to revise after the video.",
+     "pick": "popular"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "Methods of measuring national income and precautions",
+   "ch": 1,
+   "tip": "Learn the three methods with one example each; remember what is excluded (second-hand goods, transfers, shares) and why.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 2 National Income Accounting (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Measurement of National Income | Chapter 4 | National Income | Class 12 | Part 1",
+     "url": "https://www.youtube.com/watch?v=SKCqVFab_TU",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "7,92,252 views"
+    },
+    {
+     "title": "National Income Accounting notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-2",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Employment: workforce, formal/informal, jobless growth",
+   "ch": 7,
+   "tip": "Know definitions of worker, workforce, formal and informal sector; be ready to explain jobless growth with data points.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 6 Employment: Growth, Informalisation and Other Issues (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "EMPLOYMENT in 1 Shot - Everything Covered | Class 12th Indian Economy",
+     "url": "https://www.youtube.com/watch?v=nRVTdOffvr0",
+     "source": "YouTube - Commerce Wallah by PW",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "4,03,826 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Organic farming",
+   "ch": 7,
+   "tip": "Write two benefits and two limits of organic farming in your own words; examples like Sikkim help in long answers.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 5 Rural Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Sustainable Development & Organic Farming - Rural Development | Class 12 Economics (2025-26)",
+     "url": "https://www.youtube.com/watch?v=lht3IKRtMHc",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "31,460 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Full employment and voluntary/involuntary unemployment",
+   "ch": 3,
+   "tip": "Do not mix the two: voluntary means willing not to work at the wage, involuntary means jobs are missing.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 4 Determination of Income and Employment (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Class12 Macroeconomics Chapter 4| Full Employment & Involuntary & Voluntary Unemployment 2022-23",
+     "url": "https://www.youtube.com/watch?v=Z8Q0r2zssNc",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "61,208 views"
+    },
+    {
+     "title": "Determination of Income and Employment notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Equilibrium income: AD-AS and saving-investment approach",
+   "ch": 3,
+   "tip": "Draw both graphs and mark the equilibrium; practise numericals where AD equals AS and where S equals I.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 4 Determination of Income and Employment (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "EQUILIBRIUM LEVEL OF OUTPUT | AD-AS & S-I APPROACH. AD-AS Part 3 | Class 12 Macro economics | Graphs",
+     "url": "https://www.youtube.com/watch?v=r8NIewOekuw",
+     "source": "YouTube - Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "1,20,049 views"
+    },
+    {
+     "title": "Determination of Income and Employment notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Comparative growth: India, China and Pakistan",
+   "ch": 8,
+   "tip": "Make a three-country table of growth, sector shares and human development; examiners ask for comparisons.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 8 Comparative Development Experiences of India and its Neighbours (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Comparative experience of India and Its neighbours | India China and Pakistan | Class 12 | One shot",
+     "url": "https://www.youtube.com/watch?v=Yt2CYgsW4yA",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "6,88,497 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Real vs nominal GDP, GDP deflator, GDP and welfare",
+   "ch": 1,
+   "tip": "Practise the deflator formula and remember why GDP is not a perfect measure of welfare.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 2 National Income Accounting (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "National income | Real and Nominal GDP | Class 12 |",
+     "url": "https://www.youtube.com/watch?v=nI7q1qBdZR4",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "3,46,731 views"
+    },
+    {
+     "title": "National Income Accounting notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-2",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Excess and deficient demand: inflationary and deflationary gaps",
+   "ch": 3,
+   "tip": "Be clear about the cause, effect and the fiscal and monetary measures for each gap; draw the diagram.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 4 Determination of Income and Employment (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Excess Demand and Deficient Demand | Chapter 9 | Class 12 | One Shot",
+     "url": "https://www.youtube.com/watch?v=b3I1FPLlWlU",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "2,67,610 views"
+    },
+    {
+     "title": "Determination of Income and Employment notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Pakistan: strategies and performance",
+   "ch": 8,
+   "tip": "Remember Pakistan's early import substitution, Green Revolution, and low human development; link each to results.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 8 Comparative Development Experiences of India and its Neighbours (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Comparative experience of India and Its neighbours | India China and Pakistan | Class 12 | One shot",
+     "url": "https://www.youtube.com/watch?v=Yt2CYgsW4yA",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "6,88,497 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "National income aggregates: calculation (GDP, NNP, NVA, NFIA)",
+   "ch": 1,
+   "tip": "Write the steps from GDP at MP to NNP at FC every time; many marks are lost by missing depreciation or NFIA.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 2 National Income Accounting (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "National Income numericals | Complete Basics | Class 12 | Macro eco",
+     "url": "https://www.youtube.com/watch?v=7brD-45tQ2Q",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "8,36,447 views"
+    },
+    {
+     "title": "National Income Accounting notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-2",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Human capital formation: education and health",
+   "ch": 7,
+   "tip": "Distinguish human capital from physical capital and know the sources of human capital formation.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 4 Human Capital Formation in India (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 4 | Human capital Formation | Indian Eco | Class 12 | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=HiXRg-UnisY",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "4,67,610 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Basic concepts: stocks and flows, circular flow, final goods",
+   "ch": 1,
+   "tip": "Classify items as stock or flow and as final or intermediate; the circular flow diagram is a favourite.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 2 National Income Accounting (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Basic Concepts of Macroeconomics Class 12 One Shot | 12th Economics Full Chapter-2 Revision",
+     "url": "https://www.youtube.com/watch?v=ClZ1ZU9Et-k",
+     "source": "YouTube - Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "7,75,753 views"
+    },
+    {
+     "title": "National Income Accounting notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-2",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Consumption and saving functions (APC, MPC, break-even)",
+   "ch": 3,
+   "tip": "Memorise APC+APS=1 and MPC+MPS=1; solve a break-even income numerical step by step.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 4 Determination of Income and Employment (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Value of APC, APS, MPC, MPS & K and Their Relationship. Don't Skip this Easy and Most Important",
+     "url": "https://www.youtube.com/watch?v=d_C4sBjunyg",
+     "source": "YouTube - Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "1,94,551 views"
+    },
+    {
+     "title": "Determination of Income and Employment notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Environment and sustainable development",
+   "ch": 7,
+   "tip": "Learn the three functions of environment and the definition of sustainable development with one Indian example.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 7 Environment and Sustainable Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Environment and Sustainable Development | One Shot | Chapter 7 | Class 12",
+     "url": "https://www.youtube.com/watch?v=79B2_A4LMGk",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "2,52,921 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "China: Great Leap Forward, Cultural Revolution and reforms",
+   "ch": 8,
+   "tip": "Remember the dates and one result of each event; compare China's reforms with India's 1991 reforms.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 8 Comparative Development Experiences of India and its Neighbours (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Comparative Development Experiences of India & Its Neighbours in One Shot | Economics Class 12th",
+     "url": "https://www.youtube.com/watch?v=FCRi2V0awTA",
+     "source": "YouTube - Commerce Wallah by PW",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "3,07,287 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Investment multiplier",
+   "ch": 3,
+   "tip": "Know K = 1/(1-MPC) and derive it with a small table; solve questions where investment changes.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 4 Determination of Income and Employment (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Income Determination and Multiplier | Chapter 8 | Class 12 | One Shot",
+     "url": "https://www.youtube.com/watch?v=Fvp2QwrtDpQ",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "4,15,503 views"
+    },
+    {
+     "title": "Determination of Income and Employment notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Current challenges: other items",
+   "ch": 7,
+   "tip": "Revise infrastructure, employment, rural development and environment together; they are tested through short definitions.",
+   "resources": [
+    {
+     "title": "Recharge | Indian Economic Development | Class 12 | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=hZit1cjF0Fc",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "8,67,187 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Income determination: other items",
+   "ch": 3,
+   "tip": "Revise ex-ante and ex-post meanings, and what shifts the equilibrium level of income.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 4 Determination of Income and Employment (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Determination Of Income And Employment Class 12 | Class 12 Macro Economics One Shot🎯| Vishwaas Batch",
+     "url": "https://www.youtube.com/watch?v=UsvjLGaMSTQ",
+     "source": "YouTube - PW Commerce Wallah Class 12",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "5,28,365 views"
+    },
+    {
+     "title": "Determination of Income and Employment notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Human development and liberty indicators",
+   "ch": 8,
+   "tip": "Memorise the HDI components and one or two liberty indicators; compare India, China and Pakistan.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 8 Comparative Development Experiences of India and its Neighbours (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Comparative Development Experience of India & It's Neighbours | Economics Class12 NCERT | Animation",
+     "url": "https://www.youtube.com/watch?v=CUBPYT0lox0",
+     "source": "YouTube - SpeltOut",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "1,80,005 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Monetary policy tools (repo, CRR, OMO, bank rate)",
+   "ch": 2,
+   "tip": "Know which tool raises or lowers money supply; a small table of tool, action and effect scores well.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 3 Money and Banking (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Banking | Chapter 6 | Class 12 | One Shot",
+     "url": "https://www.youtube.com/watch?v=HkSQf7_tKV4",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "5,80,906 views"
+    },
+    {
+     "title": "Money and Banking notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-3",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Credit creation by commercial banks",
+   "ch": 2,
+   "tip": "Learn the money multiplier 1/LRR and work a numerical with deposits, reserves and loans.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 3 Money and Banking (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Credit Creation by Commercial Banks - Money and Banking | Class 12 Macroeconomics 2022-23",
+     "url": "https://www.youtube.com/watch?v=Q3Dluf7oqj4",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "3,04,532 views"
+    },
+    {
+     "title": "Money and Banking notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-3",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "BoP: autonomous and accommodating transactions, deficit and surplus",
+   "ch": 5,
+   "tip": "Test each item: was it done for profit (autonomous) or to settle the gap (accommodating)? That decides the answer.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 6 Open Economy Macroeconomics (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Balance of Payments | One Shot | Chapter 12 | Macro Economics | Class 12",
+     "url": "https://www.youtube.com/watch?v=Os1zEERvjU0",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "6,50,210 views"
+    },
+    {
+     "title": "Open Economy Macroeconomics notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-6",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Functions of the central bank (RBI)",
+   "ch": 2,
+   "tip": "List RBI's functions with one line each; link credit control to the monetary tools.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 3 Money and Banking (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Banking: Commercial Banks and the Central Banks | Class 12 Economics |  CBSE Board Exam 2026-27",
+     "url": "https://www.youtube.com/watch?v=55Mz8BFPEHE",
+     "source": "YouTube - Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "2,15,850 views"
+    },
+    {
+     "title": "Money and Banking notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-3",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Balance of trade and current account",
+   "ch": 5,
+   "tip": "Keep visible trade (goods) and invisible trade (services) separate; current account also has transfers and income.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 6 Open Economy Macroeconomics (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Balance of Payments | One Shot | Chapter 12 | Macro Economics | Class 12",
+     "url": "https://www.youtube.com/watch?v=Os1zEERvjU0",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "6,50,210 views"
+    },
+    {
+     "title": "Open Economy Macroeconomics notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-6",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Foreign exchange rate: systems, demand and supply",
+   "ch": 5,
+   "tip": "Draw the demand and supply of foreign exchange and show what a rupee depreciation does.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 6 Open Economy Macroeconomics (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Foreign Exchange Rate | One Shot | Easiest Explanation | Chapter 11 | Class 12 | Macro Economics",
+     "url": "https://www.youtube.com/watch?v=YbA7-dpk5jc",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "3,89,945 views"
+    },
+    {
+     "title": "Open Economy Macroeconomics notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-6",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Revenue and capital receipts; direct and indirect taxes",
+   "ch": 4,
+   "tip": "Test whether an item creates a liability or reduces an asset to classify it as revenue or capital.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 5 Government Budget and the Economy (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Government Budget & The Economy Complete Chapter One Shot | Class 12 Economics",
+     "url": "https://www.youtube.com/watch?v=DmFGE-DBQvY",
+     "source": "YouTube - Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "4,02,845 views"
+    },
+    {
+     "title": "Government Budget and the Economy notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-5",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Budget deficits: revenue, fiscal and primary",
+   "ch": 4,
+   "tip": "Write the three formulas from memory and practise numericals; know what each deficit signals.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 5 Government Budget and the Economy (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Revenue, Fiscal & Primary deficit | Government Budget class 12 Macro economics Part 4 | Economics",
+     "url": "https://www.youtube.com/watch?v=eSMbtcJFVl4",
+     "source": "YouTube - Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "69,506 views"
+    },
+    {
+     "title": "Government Budget and the Economy notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-5",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Indian economy on the eve of independence (colonial era)",
+   "ch": 6,
+   "tip": "Learn the colonial policies and their effects on agriculture, industry and trade; keep a few key numbers.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 1 Indian Economy on the Eve of Independence (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "INDIAN ECONOMY on the eve of INDEPENDENCE class 12 ONE SHOT | GAURAV JAIN",
+     "url": "https://www.youtube.com/watch?v=pDsa6SSmS4k",
+     "source": "YouTube - THE GAURAV JAIN",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "7,09,954 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Industrial policy, licensing and import substitution",
+   "ch": 6,
+   "tip": "Explain the aims of the 1956 policy and both pros and cons of licensing and import substitution.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 2 Indian Economy 1950-1990 (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Indian Economy 1950-1990 | One Shot | Chapter 2 | Best Explanation | Class 12",
+     "url": "https://www.youtube.com/watch?v=ReZ6bSBOYoE",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "5,09,887 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Regional and global economic groupings",
+   "ch": 8,
+   "tip": "Remember which bloc is which (SAARC, BRICS, ASEAN, WTO) and one purpose each; short notes are common.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 8 Comparative Development Experiences of India and its Neighbours (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th Economics - Important International Organisations | CBSE Board Exam 2026",
+     "url": "https://www.youtube.com/watch?v=J78I9_8AuXQ",
+     "source": "YouTube - Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "22,544 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Rural development: credit, marketing and diversification",
+   "ch": 7,
+   "tip": "Cover credit sources, marketing improvements, diversification and organic farming in short points.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 5 Rural Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "RURAL DEVELOPMENT in 1 Shot - Everything Covered | Class 12th Economics",
+     "url": "https://www.youtube.com/watch?v=_G98aL5F4l4",
+     "source": "YouTube - Commerce Wallah by PW",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "4,37,492 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Money: functions and other banking items",
+   "ch": 2,
+   "tip": "Learn the four functions of money and how money overcame barter; answer with one example each.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 3 Money and Banking (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Money | Chapter 5 | Class 12 | One Shot",
+     "url": "https://www.youtube.com/watch?v=KzQ-HYGL_YU",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "5,66,701 views"
+    },
+    {
+     "title": "Money and Banking notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-3",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Infrastructure",
+   "ch": 7,
+   "tip": "Cover energy and health infrastructure with the main data points and the policy remedies.",
+   "resources": [
+    {
+     "title": "Infrastructure | Complete chapter | Indian economic development",
+     "url": "https://www.youtube.com/watch?v=pKKTm3d6usY",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "5,46,840 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Money supply and its measures",
+   "ch": 2,
+   "tip": "Remember M1 to M4 as a ladder of liquidity; know what each includes and the RBI sources.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 3 Money and Banking (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Money - Complete Chapter One Shot | Class 12 Economics | CBSE 2025-26",
+     "url": "https://www.youtube.com/watch?v=qTd9AfYeHUs",
+     "source": "YouTube - Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "4,53,519 views"
+    },
+    {
+     "title": "Money and Banking notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-3",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Balance of Payments: structure and capital account",
+   "ch": 5,
+   "tip": "Draw the structure (current, capital) and list the capital account items such as FDI and ECB.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 6 Open Economy Macroeconomics (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Balance of Payments | One Shot | Easiest Explanation | Chapter 12 | Class 12 | Macro Economics",
+     "url": "https://www.youtube.com/watch?v=t9RJWF34ebw",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "3,93,510 views"
+    },
+    {
+     "title": "Open Economy Macroeconomics notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-6",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Objectives of the government budget and fiscal policy",
+   "ch": 4,
+   "tip": "Remember the three objectives (allocation, distribution, stabilisation) and give a policy example for each.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 5 Government Budget and the Economy (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Class 12 | Government Budget - L2 | Objectives of Government Budget | Economics | Macro| Padhle",
+     "url": "https://www.youtube.com/watch?v=Hurp-xw8w6E",
+     "source": "YouTube - Padhle Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "62,384 views"
+    },
+    {
+     "title": "Government Budget and the Economy notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-5",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Agriculture 1947-90: land reforms, Green Revolution, subsidies",
+   "ch": 6,
+   "tip": "Know the land reform steps and the pros and cons of the Green Revolution and subsidies.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 2 Indian Economy 1950-1990 (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "INDIAN ECONOMY 1950 to 1990 class 12 ONE SHOT | GAURAV JAIN",
+     "url": "https://www.youtube.com/watch?v=-dWpqlDf6RE",
+     "source": "YouTube - THE GAURAV JAIN",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "5,13,728 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Economic reforms since 1991 (LPG)",
+   "ch": 6,
+   "tip": "Write the cause of the 1991 crisis, then three reform measures each for liberalisation, privatisation and globalisation.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 3 Liberalisation, Privatisation and Globalisation (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "NEP - 1991 | LiberaliSation, privatisation and globalisation | One shot | Chapter 3",
+     "url": "https://www.youtube.com/watch?v=n3lIaQzlbWo",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Revenue and capital expenditure",
+   "ch": 4,
+   "tip": "Use the asset test: if spending creates an asset or reduces a liability it is capital expenditure.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 5 Government Budget and the Economy (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 10 | Government Budget | Class 12 | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=WB1xlnhGxTw",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "4,23,122 views"
+    },
+    {
+     "title": "Government Budget and the Economy notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-5",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Five Year Plans: goals and planning",
+   "ch": 6,
+   "tip": "Learn the four goals of planning with one achievement and one failure each.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 2 Indian Economy 1950-1990 (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Indian Economy 1950-1990 | Economics Class12 NCERT| Animation",
+     "url": "https://www.youtube.com/watch?v=pEHTuyGxAfY",
+     "source": "YouTube - SpeltOut",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "5,41,378 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Globalisation: WTO, outsourcing, regional groupings",
+   "ch": 6,
+   "tip": "Know the merits and demerits of globalisation and the role of WTO; outsourcing needs one Indian example.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 3 Liberalisation, Privatisation and Globalisation (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Liberalisation, Privatisation & Globalisation | Economics Class12 NCERT | Animation",
+     "url": "https://www.youtube.com/watch?v=nnwNdm2Ig-w",
+     "source": "YouTube - SpeltOut",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "5,93,616 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Development experience: other items",
+   "ch": 6,
+   "tip": "Revise the 1950-90 chapter as a whole: key plans, public sector and the reasons behind 1991.",
+   "resources": [
+    {
+     "title": "NCERT Indian Economic Development: Ch 2 Indian Economy 1950-1990 (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 2 | Indian eco | Class 12 | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=z5zjbiat-lk",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "5,64,609 views"
+    },
+    {
+     "title": "Indian Economic Development notes (GeeksforGeeks)",
+     "url": "https://www.geeksforgeeks.org/cbse-class-12-indian-economic-development-notes/",
+     "source": "geeksforgeeks.org",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Public goods",
+   "ch": 4,
+   "tip": "Differentiate public and private goods by non-rivalry and non-excludability; remember the free rider problem.",
+   "resources": [
+    {
+     "title": "NCERT Introductory Macroeconomics: Ch 5 Government Budget and the Economy (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leec105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Public Goods and Private Goods, public goods and private goods in Public Finance, economics",
+     "url": "https://www.youtube.com/watch?v=fmfDTm3tOUQ",
+     "source": "YouTube - DWIVEDI GUIDANCE",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched Class 12 lesson that covers this topic.",
+     "pick": "popular",
+     "popular": "1,03,934 views"
+    },
+    {
+     "title": "Government Budget and the Economy notes (Vedantu)",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-5",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free written notes for quick revision.",
+     "pick": "popular"
+    }
+   ]
+  }
+ ],
+ "notes": "NCERT IED book used is keec1 (reprint 2026-27, 8 chapters); the old Class XII IED code (leed1) is not served. It has no stand-alone Infrastructure chapter, so Infrastructure and 'Current challenges: other items' link to the Human Capital chapter PDF, which starts that unit; the video carries the real content. NCERT publishes no Exemplar for Economics. Popular videos are mainly by Rajat Arora, Next Toppers, Commerce Wallah by PW, Gaurav Jain, Sunil Panda, SpeltOut, Magnet Brains; view counts are as shown in YouTube search results on 9 Dec 2026 and will change. Videos with no 'popular' field had no count captured. Vedantu and GeeksforGeeks notes are third-party commercial pages (page text is free to read; Vedantu's downloadable PDFs may need login so they are not linked). Topics without a dedicated Class 12 video: Public goods (generic public-finance video), Pakistan and China (shared comparison/one-shot videos), Monetary policy tools and Money supply (chapter-level lesson). Hindi: every NCERT chapter exists in Hindi (lhec1 and khec1); most popular videos are Hinglish. NIOS Economics lesson 25 linked for chapter 1 only; the NIOS site index page returned 404 so no other NIOS lessons were linked."
+}

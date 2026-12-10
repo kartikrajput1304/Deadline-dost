@@ -1,0 +1,323 @@
+year	paper	source	q_no	subject	section	marks	neg	type	chapter	concept	gist	nature	flag
+2024	Jun P1	image	1(a)	Accounting	Compulsory	12	0	DESC	CA-A1	True/false: basic accounting statements	Six true-or-false items with reasons on closing stock, error of principle, standards versus law, promissory note, rectification, revaluation account	recall	mixed topics; 6 parts x2 marks in one row
+2024	Jun P1	image	1(b)(i)	Accounting	Compulsory	2	0	DESC	CA-A1	Accounting policy	Define accounting policy and state when a company may change it	recall	
+2024	Jun P1	image	1(b)(ii)	Accounting	Compulsory	2	0	DESC	CA-A1	Basis of accounting and concepts	Explain cash basis of accounting and the going concern concept	recall	
+2024	Jun P1	image	1(c)	Accounting	Compulsory	4	0	DESC	CA-A2	GST journal entries	Journalise four transactions with trade discount and CGST/SGST: credit purchase, part-paid sale, drawings of goods, machinery purchase	numerical	
+2024	Jun P1	image	2(a)	Accounting	Choice	12	0	DESC	CA-A2	Rectification of errors	Pass rectifying journal entries for ten errors found after a trial balance difference went to suspense	numerical	
+2024	Jun P1	image	2(b)	Accounting	Choice	8	0	DESC	CA-A5	Depreciation method change, machinery account	Machinery account with a part sale, new purchase and a switch from reducing balance to straight line; find depreciation charge	numerical	
+2024	Jun P1	image	3(a)	Accounting	Choice	12	0	DESC	CA-A8	Income and expenditure account and balance sheet	Prepare I&E account and balance sheet of a sports club from receipts and payments and adjustments	numerical	
+2024	Jun P1	image	3(b)	Accounting	Choice	8	0	DESC	CA-A10	Dissolution of partnership firm	Realisation, cash/bank and partners' capital accounts on dissolution with asset takeover and creditor settlement	numerical	
+2024	Jun P1	image	4(a)	Accounting	Choice	12	0	DESC	CA-A10	Admission of a partner	Revaluation account, capital accounts and new balance sheet on admission with goodwill from past profits	numerical	
+2024	Jun P1	image	4(b)	Accounting	Choice	8	0	DESC	CA-A9	Single entry: final accounts	Trading and P&L account and balance sheet from a cash summary and opening balance sheet under single entry	numerical	
+2024	Jun P1	image	5(a)	Accounting	Choice	5	0	DESC	CA-A4	Inventory valuation at balance sheet date	Value stock at year end from stock count made later, adjusting for sales, purchases, consignment goods and slow-moving items	numerical	
+2024	Jun P1	image	5(b)(i)	Accounting	Choice	5	0	DESC	CA-A7	Manufacturing account	Prepare manufacturing account for a cooker factory from given cost data; alternative to 5(b)(ii)	numerical	either/or with 5(b)(ii)
+2024	Jun P1	image	5(b)(ii)	Accounting	Choice	5	0	DESC	CA-A3	Bank reconciliation statement	Reconcile an overdraft balance with the bank statement using listed differences; alternative to 5(b)(i)	numerical	either/or with 5(b)(i)
+2024	Jun P1	image	5(c)	Accounting	Choice	10	0	DESC	CA-A11	Call, forfeiture, re-issue and bonus shares	Journal entries for final call, forfeiture of defaulted shares, re-issue, and bonus issue using minimum profit balance	numerical	
+2024	Jun P1	image	6(a)	Accounting	Choice	15	0	DESC	CA-A11	Redemption of preference shares	Journal entries for redemption at premium financed by a rights issue, plus notes on share capital and reserves	numerical	
+2024	Jun P1	image	6(b)	Accounting	Choice	5	0	DESC	CA-A2	Subsidiary books	State the advantages of keeping subsidiary books	recall	
+2024	Sep P1	image	1(a)	Accounting	Compulsory	12	0	DESC	CA-A1	True/false: basic accounting statements	Six true-or-false items on nominal accounts, overhaul cost, inventory valuation principle, promissory note, receipts account, heirs' claim	recall	mixed topics; 6 parts x2 marks in one row
+2024	Sep P1	image	1(b)	Accounting	Compulsory	4	0	DESC	CA-A1	Bookkeeping versus accounting	Differentiate between book-keeping and accounting	recall	
+2024	Sep P1	image	1(c)	Accounting	Compulsory	4	0	DESC	CA-A2	Rectification of errors	Rectifying entries via suspense account for four posting and totalling errors	numerical	
+2024	Sep P1	image	2(a)	Accounting	Choice	10	0	DESC	CA-A3	Bank reconciliation statement	Reconcile cash book and pass book with eight differences and find the pass book balance	numerical	
+2024	Sep P1	image	2(b)	Accounting	Choice	10	0	DESC	CA-A6	Bills of exchange: discounting, renewal, insolvency	Journal entries and drawer's ledger account for a discounted bill, its renewal and the drawer's insolvency	numerical	
+2024	Sep P1	image	3(a)	Accounting	Choice	10	0	DESC	CA-A7	Final accounts from trial balance	Trading and P&L account and balance sheet of a proprietor with adjustments including a machine debited to purchases	numerical	
+2024	Sep P1	image	3(b)	Accounting	Choice	10	0	DESC	CA-A10	Admission of a partner	Revaluation account, capital accounts and balance sheet on admission with goodwill and reserve adjustments	numerical	
+2024	Sep P1	image	4(a)	Accounting	Choice	10	0	DESC	CA-A10	Retirement of a partner	Goodwill entries, revaluation, capital account and balance sheet when a partner retires with staged settlement	numerical	
+2024	Sep P1	image	4(b)	Accounting	Choice	10	0	DESC	CA-A8	Income and expenditure account	I&E account and balance sheet of a club from receipts and payments with arrears, advance and capitalisation items	numerical	
+2024	Sep P1	image	5(a)	Accounting	Choice	5	0	DESC	CA-A4	Inventory valuation at balance sheet date	Find stock at an earlier date from a physical count, adjusting for consignment, approval sales and below-cost sales	numerical	
+2024	Sep P1	image	5(b)(i)	Accounting	Choice	5	0	DESC	CA-A5	Depreciation method change, computers	Computers account for the year after switching from reducing balance to straight line with additions; alternative to 5(b)(ii)	numerical	either/or with 5(b)(ii)
+2024	Sep P1	image	5(b)(ii)	Accounting	Choice	5	0	DESC	CA-A9	Single entry: bad debts	Find bad debts from debtors, credit sales, receipts, dishonoured cheques and bills; alternative to 5(b)(i)	numerical	either/or with 5(b)(i)
+2024	Sep P1	image	5(c)	Accounting	Choice	10	0	DESC	CA-A11	Redemption of debentures	Journal entries over three years for debentures issued at a discount and redeemable at a premium in instalments	numerical	
+2024	Sep P1	image	6(a)	Accounting	Choice	15	0	DESC	CA-A11	Share issue, pro-rata allotment, forfeiture	Journal entries and bank account for a share issue in instalments with pro-rata allotment and forfeiture	numerical	
+2024	Sep P1	image	6(b)	Accounting	Choice	5	0	DESC	CA-A4	Periodic and perpetual inventory systems	Differentiate periodic inventory system from perpetual inventory system	recall	
+2025	Jan P1	image	1(a)	Accounting	Compulsory	12	0	DESC	CA-A1	True/false: basic accounting statements	Six true-or-false items on matching concept, users of accounts, FIFO, preference redemption funding, bookkeeping, ledger	recall	mixed topics; 6 parts x2 marks in one row
+2025	Jan P1	image	1(b)	Accounting	Compulsory	4	0	DESC	CA-A1	Functions of accounting	Explain four main functions of accounting	recall	
+2025	Jan P1	image	1(c)	Accounting	Compulsory	4	0	DESC	CA-A2	Sales return book	Write up a sales return book from three days of returns with trade discount	numerical	
+2025	Jan P1	image	2(a)	Accounting	Choice	10	0	DESC	CA-A5	Machinery account with method change	Machinery account for the year with second-hand purchase, shifting, change to straight line, sale and new purchase	numerical	marks inferred so Q2 totals 20
+2025	Jan P1	image	2(b)	Accounting	Choice	10	0	DESC	CA-A3	Bank reconciliation statement	Reconcile an overdrawn cash book balance with the bank using ten differences	numerical	
+2025	Jan P1	image	3(a)	Accounting	Choice	15	0	DESC	CA-A7	Final accounts from schedule of balances	Trading and P&L account and balance sheet with stock, rent, salary, interest, depreciation and provision adjustments	numerical	
+2025	Jan P1	image	3(b)	Accounting	Choice	5	0	DESC	CA-A10	Partners' profit ratio, interest on capital and drawings	Compute capital-based profit ratio, interest on capital and interest on drawings with capital changes	numerical	
+2025	Jan P1	image	4(a)	Accounting	Choice	15	0	DESC	CA-A10	Death of a partner	Revaluation, capital accounts and balance sheet on a partner's death with goodwill, policy proceeds and profit till death	numerical	
+2025	Jan P1	image	4(b)	Accounting	Choice	5	0	DESC	CA-A9	Statement of affairs and profit	Statements of affairs at two dates and profit for the year from opening/closing positions, drawings and fresh capital	numerical	
+2025	Jan P1	image	5(a)	Accounting	Choice	10	0	DESC	CA-A8	Receipts and payments from income and expenditure	Derive receipts and payments account and opening balance sheet of a club from its I&E account and adjustments	numerical	
+2025	Jan P1	image	5(b)(i)	Accounting	Choice	5	0	DESC	CA-A6	Bills of exchange: cancellation, renewal, insolvency	Journal entries for two bills, one discounted, replaced by a new bill with interest and the acceptor's insolvency; alternative to 5(b)(ii)	numerical	either/or with 5(b)(ii)
+2025	Jan P1	image	5(b)(ii)	Accounting	Choice	5	0	DESC	CA-A4	Inventory valuation: FIFO and weighted average	Value raw material at month end under weighted average and FIFO including freight and unloading; alternative to 5(b)(i)	numerical	either/or with 5(b)(i)
+2025	Jan P1	image	5(c)	Accounting	Choice	5	0	DESC	CA-A11	Debenture conversion and redemption	Equity shares to allot on conversion and journal entries for conversion and redemption with DRR and investments	numerical	
+2025	Jan P1	image	6(a)	Accounting	Choice	15	0	DESC	CA-A11	Share issue with calls in arrears and advance	Journal entries for a multi-call issue with advance payer, late final call with interest and interest on advances	numerical	
+2025	Jan P1	image	6(b)	Accounting	Choice	5	0	DESC	CA-A2	Double entry system	State the advantages of the double entry system	recall	
+2025	May P1	image	1(a)	Accounting	Compulsory	12	0	DESC	CA-A1	True/false: basic accounting statements	Six true-or-false items on trade discount, money measurement, NPO trading, partners' profit sharing, LLP partners, Section 8 company	recall	mixed topics; 6 parts x2 marks in one row
+2025	May P1	image	1(b)(i)	Accounting	Compulsory	2	0	DESC	CA-A1	Accounting standards objectives	State the objectives of accounting standards	recall	
+2025	May P1	image	1(b)(ii)	Accounting	Compulsory	2	0	DESC	CA-A1	Liability versus contingent liability	Difference between a liability and a contingent liability	recall	
+2025	May P1	image	1(c)	Accounting	Compulsory	4	0	DESC	CA-A4	Inventory valuation at balance sheet date	Value stock at year end from a later count, adjusting for sales, purchases, approval goods and consignment goods at a given margin	numerical	
+2025	May P1	image	2(a)	Accounting	Choice	10	0	DESC	CA-A2	Rectification of errors	Rectifying entries for ten errors covering misposted purchases, capital items, personal expenses, free samples and bills	numerical	
+2025	May P1	image	2(b)	Accounting	Choice	10	0	DESC	CA-A3	Bank reconciliation statement	Reconcile a debit pass book balance with the cash book using many differences incl. dishonour, charges and undercast	numerical	
+2025	May P1	image	3(a)	Accounting	Choice	12	0	DESC	CA-A8	Income and expenditure account and balance sheet	I&E account and balance sheet of a club from receipts and payments with subscription, machinery and bonus adjustments	numerical	
+2025	May P1	image	3(b)	Accounting	Choice	8	0	DESC	CA-A10	Admission of a partner	Revaluation, capital accounts and balance sheet on admission with goodwill, reserve transfer and an unrecorded payment	numerical	
+2025	May P1	image	4(a)	Accounting	Choice	10	0	DESC	CA-A10	Retirement of a partner	Reopen profit, goodwill via past profits, revalue assets, revise ratio and prepare revaluation and capital accounts	numerical	
+2025	May P1	image	4(b)	Accounting	Choice	10	0	DESC	CA-A9	Balance sheet from incomplete records	Build closing balance sheet from opening position, profit after given items and corrections for omitted prepaid and outstanding items	numerical	
+2025	May P1	image	5(a)	Accounting	Choice	5	0	DESC	CA-A5	Machinery account over multiple years	Machinery account over about three years with reconditioning, purchase, sale and replacement at a fixed rate on cost	numerical	
+2025	May P1	image	5(b)(i)	Accounting	Choice	5	0	DESC	CA-A6	Accommodation bill	Journal entries in both parties' books for a mutually accommodated, discounted bill with proceeds shared; alternative to 5(b)(ii)	numerical	either/or with 5(b)(ii)
+2025	May P1	image	5(b)(ii)	Accounting	Choice	5	0	DESC	CA-A2	Sales book	Write up the sales book of a store from rough-book transactions with trade discounts; alternative to 5(b)(i)	numerical	either/or with 5(b)(i)
+2025	May P1	image	5(c)	Accounting	Choice	10	0	DESC	CA-A11	Bonus and rights issue	Journal entries for bonus and rights issue and notes on share capital and reserves after both	numerical	
+2025	May P1	image	6(a)	Accounting	Choice	15	0	DESC	CA-A11	Share issue, pro-rata allotment, forfeiture, re-issue	Journal entries for a combined application-allotment issue with rejection, pro-rata allotment, forfeiture and re-issue	numerical	
+2025	May P1	image	6(b)	Accounting	Choice	5	0	DESC	CA-A1	Measurement and valuation principles	Define measurement and valuation principles in brief	recall	
+2025	Sep P1	image	1(a)	Accounting	Compulsory	12	0	DESC	CA-A1	True/false: basic accounting statements	Six true-or-false items on materiality, accrual in I&E, profit ratio, depreciation in loss year, entity concept, shares at discount	recall	mixed topics; 6 parts x2 marks in one row
+2025	Sep P1	image	1(b)	Accounting	Compulsory	4	0	DESC	CA-A1	Valuation principles	Explain the generally accepted valuation principles	recall	
+2025	Sep P1	image	1(c)	Accounting	Compulsory	4	0	DESC	CA-A2	Purchase book	Record credit purchases in a purchase book, separating items that do not belong there	numerical	
+2025	Sep P1	image	2(a)	Accounting	Choice	8	0	DESC	CA-A5	Sum-of-years-digits depreciation, machinery account	Machinery, provision for depreciation and disposal accounts for two years with obsolete sale and life reassessment	numerical	
+2025	Sep P1	image	2(b)	Accounting	Choice	12	0	DESC	CA-A2	Journal entries and rectification	Ten journal/rectification entries with GST, rebates, overhaul charges, misposting and omitted accruals	numerical	
+2025	Sep P1	image	3(a)	Accounting	Choice	12	0	DESC	CA-A9	Final accounts from incomplete data	Trading and P&L account and balance sheet from opening/closing balances and a list of cash and bank transactions	numerical	
+2025	Sep P1	image	3(b)	Accounting	Choice	8	0	DESC	CA-A10	Goodwill across successive partner changes	Work out goodwill and pass the entry for several admissions and a retirement, goodwill account not kept	numerical	
+2025	Sep P1	image	4(a)	Accounting	Choice	12	0	DESC	CA-A10	Admission of a partner	Revaluation, capital accounts and balance sheet when the newcomer cannot bring goodwill in cash and values stay unchanged	numerical	
+2025	Sep P1	image	4(b)	Accounting	Choice	8	0	DESC	CA-A8	Income and expenditure account	I&E account and balance sheet of a club with prior-period subscriptions, match fund, outstanding salary and depreciation	numerical	
+2025	Sep P1	image	5(a)(i)	Accounting	Choice	5	0	DESC	CA-A3	Bank reconciliation statement	Amend cash book and reconcile an overdraft balance with the bank statement using nine items; alternative to 5(a)(ii)	numerical	either/or with 5(a)(ii)
+2025	Sep P1	image	5(a)(ii)	Accounting	Choice	5	0	DESC	CA-A6	Bill renewal and insolvency	Journal entries for a discounted bill renewed with interest and a new bill, then the acceptor's insolvency; alternative to 5(a)(i)	numerical	either/or with 5(a)(i)
+2025	Sep P1	image	5(b)	Accounting	Choice	5	0	DESC	CA-A7	Manufacturing account	Prepare manufacturing account of a sugar producer from raw material, wages, WIP and per-ton cost data	numerical	print overlaps on page 12; part label and marks read from partly overlaid page
+2025	Sep P1	image	5(c)	Accounting	Choice	10	0	DESC	CA-A11	Redemption of preference shares	Journal entries for redemption at premium with fresh equity issue, investments sale and two holders unpaid	numerical	
+2025	Sep P1	image	6(a)	Accounting	Choice	15	0	DESC	CA-A11	Share issue with two forfeitures and re-issue	Journal entries and cash book for a four-instalment issue with pro-rata allotment, two forfeitures and combined re-issue	numerical	
+2025	Sep P1	image	6(b)	Accounting	Choice	5	0	DESC	CA-A4	Inventory valuation from trading figures	Value closing stock from given trading data, a written-down item and goods sent on sale or return	numerical	
+2026	Jan P1	image	1(a)	Accounting	Compulsory	12	0	DESC	CA-A1	True/false: basic accounting statements	Six true-or-false items on revenue expenditure, purchase book, liability, nominal accounts in single entry, LLP winding up, securities premium use	recall	mixed topics; 6 parts x2 marks in one row
+2026	Jan P1	image	1(b)	Accounting	Compulsory	4	0	DESC	CA-A1	Accounting standards	What accounting standards are, their advantages and limitations	recall	
+2026	Jan P1	image	1(c)	Accounting	Compulsory	4	0	DESC	CA-A2	GST journal entries	Journalise four transactions: credit purchase with discount, drawings, machinery with IGST, purchase return	numerical	
+2026	Jan P1	image	2(a)	Accounting	Choice	12	0	DESC	CA-A2	Rectification of errors	Rectifying entries for eight prior-year errors after the difference was written off to profit and loss	numerical	
+2026	Jan P1	image	2(b)	Accounting	Choice	8	0	DESC	CA-A5	Plant and machinery account	Machinery account with a new machine, an auctioned machine and a scrapped one at reducing balance	numerical	
+2026	Jan P1	image	3(a)	Accounting	Choice	10	0	DESC	CA-A8	Receipts and payments from income and expenditure	Derive receipts and payments account and balance sheet of a sports club from I&E account and adjustments	numerical	marks inferred so Q3 totals 20
+2026	Jan P1	image	3(b)	Accounting	Choice	10	0	DESC	CA-A10	Admission of a partner	Revaluation, capital accounts and balance sheet on admission with goodwill from normalised average profit	numerical	
+2026	Jan P1	image	4(a)	Accounting	Choice	10	0	DESC	CA-A10	Retirement from an LLP	Revaluation, capital and bank accounts when a partner retires with goodwill, written-back payables and policy surrender	numerical	
+2026	Jan P1	image	4(b)	Accounting	Choice	10	0	DESC	CA-A7	Final accounts from schedule of balances	Trading and P&L account and balance sheet with free samples, fire loss, provisions, depreciation and overdraft limit	numerical	
+2026	Jan P1	image	5(a)(i)	Accounting	Choice	5	0	DESC	CA-A3	Bank reconciliation: find cash book balance	Find the cash book balance from a debit bank statement balance and nine differences; alternative to 5(a)(ii)	numerical	either/or with 5(a)(ii)
+2026	Jan P1	image	5(a)(ii)	Accounting	Choice	5	0	DESC	CA-A6	Bill discounting, renewal, insolvency	Journal entries in drawer's books for a discounted bill, renewal and the drawer's bankruptcy; alternative to 5(a)(i)	numerical	either/or with 5(a)(i)
+2026	Jan P1	image	5(b)	Accounting	Choice	5	0	DESC	CA-A9	Total purchases and sales from incomplete records	Compute total purchases and sales from opening and closing balances, cash flows and discounts	numerical	
+2026	Jan P1	image	5(c)	Accounting	Choice	10	0	DESC	CA-A11	Forfeiture and re-issue of shares	Journal entries for forfeiture and re-issue at a discount, with balance sheet extracts and notes	numerical	
+2026	Jan P1	image	6(a)	Accounting	Choice	15	0	DESC	CA-A11	Redemption of preference shares with forfeiture	Journal entries for redemption funded by rights issue where some preference holders default and are forfeited	numerical	
+2026	Jan P1	image	6(b)	Accounting	Choice	5	0	DESC	CA-A2	Principal books and ledger posting rules	Explain principal books of account and the rules for posting journal entries to the ledger	recall	
+2026	May P1	image	1(a)	Accounting	Compulsory	12	0	DESC	CA-A1	True/false: basic accounting statements	Six true-or-false items on inventory cost, Garner v Murray, capital expenditure, application money, NPO adjustments, cash book	recall	mixed topics; 6 parts x2 marks in one row
+2026	May P1	image	1(b)	Accounting	Compulsory	4	0	DESC	CA-A1	Accounting policies	Define accounting policies, selection characteristics and conditions for change	recall	
+2026	May P1	image	1(c)	Accounting	Compulsory	4	0	DESC	CA-A2	Returns outward book	Make out the returns outward book from waste-book items with trade discount, excluding non-qualifying returns	numerical	
+2026	May P1	image	2(a)	Accounting	Choice	10	0	DESC	CA-A5	Machinery, provision and disposal accounts	Three accounts over three years with part auction, new machine with installation and reducing-balance depreciation	numerical	
+2026	May P1	image	2(b)	Accounting	Choice	10	0	DESC	CA-A2	Rectification of errors	Rectifying entries for ten errors including motor car debited to maintenance, bad debt recovery and mediclaim	numerical	
+2026	May P1	image	3(a)	Accounting	Choice	10	0	DESC	CA-A10	Admission to an LLP	Revaluation, capital accounts and balance sheet on admission with goodwill, ratio change and capital readjustment	numerical	
+2026	May P1	image	3(b)	Accounting	Choice	10	0	DESC	CA-A9	Final accounts from bank records only	Trading and P&L account and balance sheet from asset/liability data and bank transactions, cost via margin	numerical	
+2026	May P1	image	4(a)	Accounting	Choice	10	0	DESC	CA-A10	Death of a partner	Revaluation and capital accounts on death with goodwill net of interest on capital, profit till death and policy proceeds	numerical	
+2026	May P1	image	4(b)	Accounting	Choice	10	0	DESC	CA-A7	Final accounts from trial balance	Trading and P&L account and balance sheet of a book retailer with loan interest, audit fee, depreciation and fire loss	numerical	
+2026	May P1	image	5(a)(i)	Accounting	Choice	5	0	DESC	CA-A4	Corrected inventory and net profit	Restate closing inventory and net profit after five errors including free samples, goods in transit and approval sales; alternative to 5(a)(ii)	numerical	either/or with 5(a)(ii)
+2026	May P1	image	5(a)(ii)	Accounting	Choice	5	0	DESC	CA-A3	Bank reconciliation statement	Adjust cash book and reconcile with the bank statement for term deposit, charges, wrong entry, mandate and bills; alternative to 5(a)(i)	numerical	either/or with 5(a)(i)
+2026	May P1	image	5(b)	Accounting	Choice	5	0	DESC	CA-A8	Income and expenditure account	I&E account of a health society from a summary of receipts, payments and opening/closing balances	numerical	
+2026	May P1	image	5(c)	Accounting	Choice	10	0	DESC	CA-A11	Bonus, rights issue and debenture repayment	Journal entries for rights, bonus and debenture repayment at a premium using DRR investment	numerical	
+2026	May P1	image	6(a)	Accounting	Choice	15	0	DESC	CA-A11	Share issue with category allotment and forfeiture	Journal entries and workings for an issue with regret letters, pro-rata category allotment, excess adjustment, forfeiture and re-issue	numerical	
+2026	May P1	image	6(b)	Accounting	Choice	5	0	DESC	CA-A2	Trial balance and hidden errors	What a trial balance is and whether some errors can remain even when it agrees	conceptual	
+2026	Sep P1	image	1(a)	Accounting	Compulsory	12	0	DESC	CA-A1	True/false: basic accounting statements	Six true-or-false items on FIFO as policy, error of principle, discount column, DRR adequacy, life membership fees, bonus shares	recall	mixed topics; 6 parts x2 marks in one row
+2026	Sep P1	image	1(b)	Accounting	Compulsory	4	0	DESC	CA-A1	Fundamental accounting assumptions	Discuss the fundamental accounting assumptions presumed followed unless stated	recall	
+2026	Sep P1	image	1(c)	Accounting	Compulsory	4	0	DESC	CA-A2	GST journal entries	Journalise sales with CGST/SGST and IGST, part receipt by cheque and a rebate for defective goods	numerical	
+2026	Sep P1	image	2(a)	Accounting	Choice	10	0	DESC	CA-A5	Machinery with grant, revaluation and fire loss	Machinery account with government grant, upward revaluation, revised life, destruction by fire and insurance claim	numerical	
+2026	Sep P1	image	2(b)	Accounting	Choice	10	0	DESC	CA-A2	Rectification and suspense account	Rectifying entries for eight errors and the suspense account closing the difference	numerical	
+2026	Sep P1	image	3(a)	Accounting	Choice	10	0	DESC	CA-A9	Final accounts from incomplete records	Trading and P&L account and balance sheet from opening/closing balances and listed receipts, payments and personal transactions	numerical	
+2026	Sep P1	image	3(b)	Accounting	Choice	10	0	DESC	CA-A10	Change in profit sharing ratio	Single adjusting entry, memorandum revaluation account and appropriation account after the ratio changes	numerical	
+2026	Sep P1	image	4(a)	Accounting	Choice	10	0	DESC	CA-A10	Dissolution of a partnership	Realisation, capital and bank accounts on dissolution with takeovers, bad debts, bank loan settled by building	numerical	
+2026	Sep P1	image	4(b)	Accounting	Choice	10	0	DESC	CA-A7	Final accounts from trial balance	Trading and P&L account and balance sheet with stock at lower of cost/market, interest, fire loss, approval sales and manager commission	numerical	
+2026	Sep P1	image	5(a)(i)	Accounting	Choice	5	0	DESC	CA-A3	Bank reconciliation statement	Reconcile pass book and cash book for a grocer with card commission, fake UPI payments and interest; alternative to 5(a)(ii)	numerical	either/or with 5(a)(ii)
+2026	Sep P1	image	5(a)(ii)	Accounting	Choice	5	0	DESC	CA-A4	Inventory valuation at balance sheet date	Value stock at year end from a later count with sales, purchases, returns, approval and consignment goods; alternative to 5(a)(i)	numerical	either/or with 5(a)(i)
+2026	Sep P1	image	5(b)	Accounting	Choice	5	0	DESC	CA-A8	Subscriptions in income and expenditure	Find the subscription credit in I&E account and show arrears and advance in two balance sheets	numerical	
+2026	Sep P1	image	5(c)	Accounting	Choice	10	0	DESC	CA-A11	Share issue with calls in arrears and advance	Cash book and journal entries for an issue with regret, advance payer, forfeiture and interest on calls	numerical	
+2026	Sep P1	image	6(a)	Accounting	Choice	15	0	DESC	CA-A11	Redemption of preference shares	Journal entries for redemption at premium via rights issue and investment sale, plus notes on share capital and reserves	numerical	
+2026	Sep P1	image	6(b)	Accounting	Choice	5	0	DESC	CA-A2	Double entry system	Briefly explain the advantages of double entry system	recall	
+2026	Sep P3	image	1	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q2	Number from two remainders	Find the least number that leaves given remainders on division by two different numbers	numerical	chapter unsure (number problem)
+2026	Sep P3	image	2	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q2	Simultaneous equations (reciprocal form)	Solve for three unknowns given three pairwise product-over-sum relations	numerical	
+2026	Sep P3	image	3	Business Mathematics	Q1-20	1	0.25	MATCH	CA-Q2	Solving linear systems	Match four three-variable linear systems to their solution triples	numerical	
+2026	Sep P3	image	4	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q4	Compound vs simple interest difference	Find the principal when the difference between CI and SI over two years is given	numerical	
+2026	Sep P3	image	5	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q4	Future value of annuity	Future value of equal yearly deposits at a given rate over four years	numerical	
+2026	Sep P3	image	6	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q4	Compound interest: time to grow	Number of years for a sum at yearly compounding to reach a target value	numerical	
+2026	Sep P3	image	7	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q4	Compound vs simple interest	Given compound interest for two years, find the simple interest at the same rate	numerical	
+2026	Sep P3	image	8	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q4	Effective rate of interest	Effective annual rate for a nominal rate compounded quarterly	numerical	
+2026	Sep P3	image	9	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q4	Depreciation at reducing rate	Original cost of an asset losing a fixed percent yearly, from its value after five years	numerical	
+2026	Sep P3	image	10	Business Mathematics	Q1-20	1	0.25	MATCH	CA-Q4	Net present value of projects	Match four projects' cash-flow streams with their NPVs at a given cost of capital	numerical	
+2026	Sep P3	image	11	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q4	Sinking fund	Yearly deposit needed to accumulate a target sum in five years at a given rate	numerical	
+2026	Sep P3	image	12	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q5	Arrangements with restriction	Seat five people in a row so that two named people are never adjacent	numerical	
+2026	Sep P3	image	13	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q5	Arrangements with grouping	Seat men and women in a row with all women together	numerical	
+2026	Sep P3	image	14	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q5	Permutations of letters	Number of ordered selections of four from the distinct letters of a word	numerical	
+2026	Sep P3	image	15	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q5	Numbers formed from digits	Count numbers in a range formed from given digits without repetition	numerical	
+2026	Sep P3	image	16	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q6	Arithmetic progression sum	Least number of terms of an AP for which the sum passes a limit	numerical	
+2026	Sep P3	image	17	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q7	Limit at infinity	Evaluate limit of a ratio of quadratics as x tends to infinity	numerical	
+2026	Sep P3	image	18	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q8	Derivative of parametric functions	Find dy/dx at a point when x and y are given in terms of a parameter	numerical	
+2026	Sep P3	image	19	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q7	Composite function	Evaluate f of f of a reciprocal for a given rational function	numerical	
+2026	Sep P3	image	20	Business Mathematics	Q1-20	1	0.25	MCQ1	CA-Q8	Implicit differentiation	Find dy/dx from an implicit relation between x and y	numerical	
+2026	Sep P3	image	21	Logical Reasoning	Q21-30	1	0.25	MCQ1	CA-Q9	Letter-number coding	Decode a word-to-number code from two examples and code a new word	reasoning	
+2026	Sep P3	image	22	Logical Reasoning	Q21-30	1	0.25	MCQ1	CA-Q10	Direction: final distance	Distance from the start after a walk with left and right turns south	numerical	
+2026	Sep P3	image	23	Logical Reasoning	Q21-30	1	0.25	MCQ1	CA-Q9	Letter coding pattern	Apply a character-shift code to encode a given string	reasoning	
+2026	Sep P3	image	24	Logical Reasoning	Q21-30	1	0.25	MCQ1	CA-Q10	Direction: final distance	Distance from start after a walk east, south, east, north	numerical	
+2026	Sep P3	image	25	Logical Reasoning	Q21-30	1	0.25	MCQ1	CA-Q11	Circular seating, five persons	Neighbour and gap between two persons around a table facing outward	reasoning	
+2026	Sep P3	image	26	Logical Reasoning	Q21-30	1	0.25	MCQ1	CA-Q11	Rectangular table seating	Find who sits between two persons in a six-person arrangement at a rectangular table	reasoning	
+2026	Sep P3	image	27	Logical Reasoning	Q21-30	1	0.25	MCQ1	CA-Q11	Row arrangement	Find the middle person of five standing in a row from positional clues	reasoning	
+2026	Sep P3	image	28	Logical Reasoning	Q21-30	1	0.25	MCQ1	CA-Q12	Blood relations	Relation between two persons from a chain of sibling and parent links	reasoning	
+2026	Sep P3	image	29	Logical Reasoning	Q21-30	1	0.25	MCQ1	CA-Q12	Blood relations	Relation of a person to another through brother, son, daughter and wife links	reasoning	
+2026	Sep P3	image	30	Logical Reasoning	Q21-30	1	0.25	MCQ1	CA-Q12	Blood relations	Pick the true statement from relations among sisters, a mother and their children	reasoning	
+2026	Sep P3	image	31	Statistics	Q31-50	1	0.25	MCQ1	CA-Q13	Class boundaries	Meaning of class boundaries in a frequency distribution	recall	
+2026	Sep P3	image	32	Statistics	Q31-50	1	0.25	MCQ1	CA-Q13	Pie chart reading	Difference in student numbers between two subjects across two universities from pie charts	diagram/graph	
+2026	Sep P3	image	33	Statistics	Q31-50	1	0.25	MCQ1	CA-Q14	Combined standard deviation	Standard deviation of two groups' salaries taken together from means and SDs	numerical	
+2026	Sep P3	image	34	Statistics	Q31-50	1	0.25	MCQ1	CA-Q14	Mean-median-mode relation	Median of a moderately skewed distribution from mean and mode	numerical	
+2026	Sep P3	image	35	Statistics	Q31-50	1	0.25	MCQ1	CA-Q14	Mean deviation under linear change	Mean deviation of Y when Y is a linear function of X and MD of X is known	numerical	
+2026	Sep P3	image	36	Statistics	Q31-50	1	0.25	MCQ1	CA-Q14	AM, GM, HM relation	Geometric mean of two numbers from their arithmetic and harmonic means	numerical	
+2026	Sep P3	image	37	Statistics	Q31-50	1	0.25	MCQ1	CA-Q14	Effect of shift on standard deviation	New standard deviation when every observation is increased by a constant	conceptual	
+2026	Sep P3	image	38	Statistics	Q31-50	1	0.25	MCQ1	CA-Q13	Stratified sampling	When stratified sampling is advisable	recall	
+2026	Sep P3	image	39	Statistics	Q31-50	1	0.25	MCQ1	CA-Q14	Range under linear relation	Range of Y from range of X when the two are linearly related	numerical	
+2026	Sep P3	image	40	Statistics	Q31-50	1	0.25	MCQ1	CA-Q15	Probability with cards	Probability that four cards drawn from a pack are all kings	numerical	
+2026	Sep P3	image	41	Statistics	Q31-50	1	0.25	MCQ1	CA-Q15	Properties of expectation	Identify the incorrect statement about expected value	conceptual	
+2026	Sep P3	image	42	Statistics	Q31-50	1	0.25	MCQ1	CA-Q15	Probability of at least one good item	Probability that at least one of three drawn mangoes is good from a dozen with some spoilt	numerical	
+2026	Sep P3	image	43	Statistics	Q31-50	1	0.25	MCQ1	CA-Q15	Probability distribution constant	Find the constant making a discrete probability distribution valid	numerical	
+2026	Sep P3	image	44	Statistics	Q31-50	1	0.25	MCQ1	CA-Q17	Regression lines: means	Find the means of X and Y from the two regression equations	numerical	
+2026	Sep P3	image	45	Statistics	Q31-50	1	0.25	MCQ1	CA-Q17	Spearman rank correlation	Find sum of squared rank differences from the rank correlation for ten students	numerical	
+2026	Sep P3	image	46	Statistics	Q31-50	1	0.25	AR	CA-Q17	Correlation and regression statements	Judge two statements on correlation versus causation and regression coefficients	conceptual	
+2026	Sep P3	image	47	Statistics	Q31-50	1	0.25	MCQ1	CA-Q17	Correlation from regression coefficients	Correlation coefficient from two regression coefficients	numerical	
+2026	Sep P3	image	48	Statistics	Q31-50	1	0.25	MCQ1	CA-Q18	Chain index from link relatives	Chain index for the last year from three yearly link relatives	numerical	
+2026	Sep P3	image	49	Statistics	Q31-50	1	0.25	MCQ1	CA-Q18	Index number statements	Identify the false statement about index numbers	conceptual	
+2026	Sep P3	image	50	Statistics	Q31-50	1	0.25	MCQ1	CA-Q18	Fisher index tests	Which test Fisher's ideal index fails to satisfy	recall	
+2026	Sep P3	image	51	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q1	Continued proportion	Choose the valid proportion derived from three equal ratios	numerical	
+2026	Sep P3	image	52	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q1	Indices relation	Find the relation among reciprocals of exponents when three exponential expressions are equal	numerical	
+2026	Sep P3	image	53	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q1	Ratio: income and savings	Incomes from income ratio, equal savings and expenditure ratio	numerical	
+2026	Sep P3	image	54	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q1	Logarithm equation	Solve a sum-of-logs equation for x	numerical	
+2026	Sep P3	image	55	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q2	Linear equations: ages	Father's present age from sum of ages and an earlier age relation	numerical	
+2026	Sep P3	image	56	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q3	Linear inequalities: feasible region	Identify the nature of the feasible region defined by non-negativity and one sum constraint	conceptual	
+2026	Sep P3	image	57	Business Mathematics	Q51-70	1	0.25	MATCH	CA-Q2	Break-even and profit with linear functions	Match output levels to profit, loss or break-even for linear cost and revenue	numerical	
+2026	Sep P3	image	58	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q4	Growing perpetuity	Present value of a perpetuity growing at a constant rate at a given discount rate	numerical	
+2026	Sep P3	image	59	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q4	Perpetuity: implied rate	Annual rate implied by the price of a level perpetuity	numerical	
+2026	Sep P3	image	60	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q4	CAGR comparison	Compare compound growth rates of male and female enrolments from a five-year table	numerical	
+2026	Sep P3	image	61	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q4	CAGR projection	Projected users after five years at a given compound growth rate	numerical	
+2026	Sep P3	image	62	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q4	NPV decision	NPV and accept/reject for an annuity of inflows against initial outlay	numerical	
+2026	Sep P3	image	63	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q4	Lease evaluation	Present value of lease rentals and whether the lease is favourable to the lessor	numerical	
+2026	Sep P3	image	64	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q6	Infinite G.P. sum	Sum to infinity of a given geometric series	numerical	
+2026	Sep P3	image	65	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q6	G.P. term from pair sums	Sixth term of a G.P. given sums of first two and next two terms	numerical	
+2026	Sep P3	image	66	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q7	Relation properties	Classify the congruence-mod-3 relation on integers	conceptual	
+2026	Sep P3	image	67	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q6	Three numbers in G.P.	Find three numbers in G.P. from their sum and product	numerical	
+2026	Sep P3	image	68	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q7	Sets: survey counting	Number liking none of three brands using inclusion-exclusion	numerical	
+2026	Sep P3	image	69	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q8	Integration: cost from marginal cost	Total cost function from a marginal cost function and fixed cost	numerical	
+2026	Sep P3	image	70	Business Mathematics	Q51-70	1	0.25	MCQ1	CA-Q8	Integration of exponential	Evaluate the integral of an exponential function	numerical	
+2026	Sep P3	image	71	Logical Reasoning	Q71-80	1	0.25	MCQ1	CA-Q9	Odd one out in number series	Find the term that does not fit a number series	reasoning	
+2026	Sep P3	image	72	Logical Reasoning	Q71-80	1	0.25	MCQ1	CA-Q9	Missing number in series	Find the next term of a number series	reasoning	
+2026	Sep P3	image	73	Logical Reasoning	Q71-80	1	0.25	MCQ1	CA-Q9	Word coding by reversal pattern	Apply a letter-rearrangement code to another word	reasoning	
+2026	Sep P3	image	74	Logical Reasoning	Q71-80	1	0.25	MCQ1	CA-Q10	Direction: final distance	Distance of a son from his start after a multi-turn walk with north leg	numerical	
+2026	Sep P3	image	75	Logical Reasoning	Q71-80	1	0.25	MCQ1	CA-Q10	Direction of houses	Direction of one house relative to another from relative positions of four houses	reasoning	
+2026	Sep P3	image	76	Logical Reasoning	Q71-80	1	0.25	MCQ1	CA-Q10	Direction after rotations	Final facing direction after successive turns	reasoning	
+2026	Sep P3	image	77	Logical Reasoning	Q71-80	1	0.25	MCQ1	CA-Q11	Circular seating, six girls	Pair sitting together after two persons interchange places	reasoning	
+2026	Sep P3	image	78	Logical Reasoning	Q71-80	1	0.25	MCQ1	CA-Q12	Coded relations	Relation between two persons using symbols defined for mother, father, brother	reasoning	
+2026	Sep P3	image	79	Logical Reasoning	Q71-80	1	0.25	MCQ1	CA-Q11	Circular seating, eight persons	Identify the pair that are not neighbours from seating clues	reasoning	
+2026	Sep P3	image	80	Logical Reasoning	Q71-80	1	0.25	MCQ1	CA-Q12	Blood relation from statement	Woman's relation to a man described as only son of her mother's mother	reasoning	
+2026	Sep P3	image	81	Statistics	Q81-100	1	0.25	MCQ1	CA-Q13	Statistical table parts	Which part of a table describes the row headings	recall	
+2026	Sep P3	image	82	Statistics	Q81-100	1	0.25	MCQ1	CA-Q13	Frequency from less-than cumulative table	Frequency of a class interval from a less-than cumulative frequency distribution	numerical	
+2026	Sep P3	image	83	Statistics	Q81-100	1	0.25	MCQ1	CA-Q13	Frequency curve types	Name the curve starting at minimum frequency and rising to its maximum at the other end	recall	
+2026	Sep P3	image	84	Statistics	Q81-100	1	0.25	MCQ1	CA-Q13	Standard error of proportion	Standard error (in percent) of a sample proportion from a given population share	numerical	
+2026	Sep P3	image	85	Statistics	Q81-100	1	0.25	MCQ1	CA-Q14	AM-GM-HM inequality	Which ordering of the three averages always holds for positive data	conceptual	
+2026	Sep P3	image	86	Statistics	Q81-100	1	0.25	MCQ1	CA-Q13	Standard error and sample size	How the standard error of the mean changes as sample size increases	conceptual	
+2026	Sep P3	image	87	Statistics	Q81-100	1	0.25	MCQ1	CA-Q13	Systematic sampling	Position of a later unit in a systematic sample from the first selected position	numerical	
+2026	Sep P3	image	88	Statistics	Q81-100	1	0.25	MCQ1	CA-Q14	Missing observations from mean and variance	Find the two unknown observations given mean, variance and six values	numerical	
+2026	Sep P3	image	89	Statistics	Q81-100	1	0.25	MCQ1	CA-Q14	Mode of grouped data	Mode of marks from a grouped frequency distribution	numerical	
+2026	Sep P3	image	90	Statistics	Q81-100	1	0.25	MCQ1	CA-Q14	Quartile deviation	Quartile deviation of eleven students' marks	numerical	
+2026	Sep P3	image	91	Statistics	Q81-100	1	0.25	MCQ1	CA-Q14	Missing frequency from mean	Find the missing frequency given the mean of a distribution	numerical	
+2026	Sep P3	image	92	Statistics	Q81-100	1	0.25	MCQ1	CA-Q15	Probability without replacement	Probability green then yellow when two balls are drawn in sequence	numerical	
+2026	Sep P3	image	93	Statistics	Q81-100	1	0.25	MCQ1	CA-Q15	Bayes theorem: test accuracy	Probability of disease given a positive result for a test with stated accuracy	numerical	
+2026	Sep P3	image	94	Statistics	Q81-100	1	0.25	MCQ1	CA-Q15	Conditional probability by groups	Probability of green eyes given a student was not selected, from group selection rates	numerical	
+2026	Sep P3	image	95	Statistics	Q81-100	1	0.25	MCQ1	CA-Q16	Binomial: sum of two variates	Probability that the sum of two independent binomial variables is at least one	numerical	
+2026	Sep P3	image	96	Statistics	Q81-100	1	0.25	MCQ1	CA-Q16	Normal distribution probability	Probability that battery life lies between the mean and a higher value	numerical	
+2026	Sep P3	image	97	Statistics	Q81-100	1	0.25	MCQ1	CA-Q16	Poisson probability	Probability of exactly two calls in an hour for a given average rate	numerical	
+2026	Sep P3	image	98	Statistics	Q81-100	1	0.25	MCQ1	CA-Q18	Splicing of index numbers	Index for an earlier year after shifting the base to the last year	numerical	
+2026	Sep P3	image	99	Statistics	Q81-100	1	0.25	MCQ1	CA-Q17	Correlation from two regression lines	Correlation coefficient from two given regression equations	numerical	
+2026	Sep P3	image	100	Statistics	Q81-100	1	0.25	MCQ1	CA-Q18	Fisher ideal index	Compute Fisher's ideal price index from prices and quantities in two years	numerical	
+2026	Sep P4	image	1	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Elasticity of demand (graph)	Identify the elasticity value shown by a given demand curve diagram	diagram/graph	
+2026	Sep P4	image	2	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Price elasticity: quantity change	Units bought after a price rise given elasticity and starting quantity	numerical	
+2026	Sep P4	image	3	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Bandwagon effect	Name the effect when people copy others' share-market investing	recall	
+2026	Sep P4	image	4	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Elasticity and total revenue	Effect of a price rise on total revenue when demand is inelastic	conceptual	
+2026	Sep P4	image	5	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Elasticity of supply	Value of supply elasticity when the supply curve is horizontal	recall	
+2026	Sep P4	image	6	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Characteristics of labour	Which statement is not a characteristic of labour as a factor of production	recall	
+2026	Sep P4	image	7	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Consumer surplus	Shape of the area representing consumer surplus under the demand curve	recall	
+2026	Sep P4	image	8	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Characteristics of land	Which statement is not a characteristic of land as a factor of production	recall	
+2026	Sep P4	image	9	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Social capital	Category for capital in the form of roads and bridges	recall	
+2026	Sep P4	image	10	Business Economics	Q1-100	1	0.25	PARA	CA-E3	Average fixed cost	Average fixed cost at the fifth unit from a cost table	numerical	
+2026	Sep P4	image	11	Business Economics	Q1-100	1	0.25	PARA	CA-E3	Marginal cost	Marginal cost of the third unit from the same cost table	numerical	
+2026	Sep P4	image	12	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Revenue relationships	Which relation between TR, AR and MR holds at a given output	conceptual	
+2026	Sep P4	image	13	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Shift of supply curve	Meaning of a leftward shift of the supply curve	conceptual	
+2026	Sep P4	image	14	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Market classification by area	Market type linked to government trade policies limiting trade within the country	recall	
+2026	Sep P4	image	15	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Short-run equilibrium of firm	Possible outcome for a competitive firm when AR equals ATC	conceptual	
+2026	Sep P4	image	16	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	MR, AR and elasticity	Expression linking marginal revenue, average revenue and elasticity	recall	
+2026	Sep P4	image	17	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Total revenue maximum	Elasticity at which total revenue is maximised	recall	
+2026	Sep P4	image	18	Business Economics	Q1-100	1	0.25	MCQ1	CA-E6	Peak phase of business cycle	Identify the phase where demand stagnates at the end of expansion	recall	
+2026	Sep P4	image	19	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Bilateral monopoly	Which two market forms combine in a bilateral monopoly	recall	
+2026	Sep P4	image	20	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Oligopoly in telecom	Market type for mobile and internet service providers in India	recall	
+2026	Sep P4	image	21	Business Economics	Q1-100	1	0.25	MCQ1	CA-E6	Features of business cycles	Which statement is not a feature of business cycles	conceptual	
+2026	Sep P4	image	22	Business Economics	Q1-100	1	0.25	MATCH	CA-E6	Economic indicators	Match leading, lagging and coincident indicators with examples	recall	
+2026	Sep P4	image	23	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	National accounts compilation	Institution responsible for compiling national accounts statistics in India	recall	
+2026	Sep P4	image	24	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	NNP at factor cost	Correct expression for national income at factor cost	conceptual	
+2026	Sep P4	image	25	Business Economics	Q1-100	1	0.25	MATCH	CA-E5	National income methods	Match value added, income and income disposal methods with what each measures	recall	
+2026	Sep P4	image	26	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	Average propensity to consume	Definition of APC	recall	
+2026	Sep P4	image	27	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	Deflationary gap	When a deflationary or recessionary gap arises	conceptual	
+2026	Sep P4	image	28	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	Multiplier and MPC	Find MPC from an investment increase and the resulting income rise	numerical	
+2026	Sep P4	image	29	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	Keynesian consumption	What determines consumption expenditure in Keynes' theory	recall	
+2026	Sep P4	image	30	Business Economics	Q1-100	1	0.25	MATCH	CA-E7	Constitutional provisions on finance	Match articles on Union-State powers and revenue sharing with their descriptions	recall	
+2026	Sep P4	image	31	Business Economics	Q1-100	1	0.25	AR	CA-E7	Redistribution function	Judge three statements on the government's redistribution function	conceptual	
+2026	Sep P4	image	32	Business Economics	Q1-100	1	0.25	MCQ1	CA-E7	FRBM Act objectives	Which is not an objective of the FRBM Act	recall	
+2026	Sep P4	image	33	Business Economics	Q1-100	1	0.25	MCQ1	CA-E7	Musgrave functions	Functions of government covered by Musgrave's theory of public finance	recall	
+2026	Sep P4	image	34	Business Economics	Q1-100	1	0.25	MCQ1	CA-E7	Purpose of the government budget	Primary purpose of a government budget	conceptual	
+2026	Sep P4	image	35	Business Economics	Q1-100	1	0.25	MCQ1	CA-E8	Fisher equation: velocity	Transaction velocity of money from transactions, price level and money supply	numerical	
+2026	Sep P4	image	36	Business Economics	Q1-100	1	0.25	MCQ1	CA-E8	Tobin's portfolio theory	Risk-return outcome of holding more bonds and shares	conceptual	
+2026	Sep P4	image	37	Business Economics	Q1-100	1	0.25	MCQ1	CA-E8	Effect of lower interest rates	Which household behaviour is discouraged when interest rates fall	conceptual	
+2026	Sep P4	image	38	Business Economics	Q1-100	1	0.25	MCQ1	CA-E8	Baumol's inventory approach	Theory explaining holding savings deposits and withdrawing small cash amounts	conceptual	
+2026	Sep P4	image	39	Business Economics	Q1-100	1	0.25	MCQ1	CA-E8	Money multiplier	What the equation of money stock as multiplier times reserve money relates	recall	
+2026	Sep P4	image	40	Business Economics	Q1-100	1	0.25	MCQ1	CA-E9	Doha agenda	Most controversial topic in the Doha agenda	recall	
+2026	Sep P4	image	41	Business Economics	Q1-100	1	0.25	MCQ1	CA-E9	Currency appreciation and exports	Why appreciation of currency raises export prices	conceptual	
+2026	Sep P4	image	42	Business Economics	Q1-100	1	0.25	MCQ1	CA-E9	WTO principles	Which is not a guiding principle of the WTO	recall	
+2026	Sep P4	image	43	Business Economics	Q1-100	1	0.25	MCQ1	CA-E9	Real exchange rate	Exchange rate type describing units of goods traded between countries	recall	
+2026	Sep P4	image	44	Business Economics	Q1-100	1	0.25	MCQ1	CA-E9	Types of FDI	Classify a restaurant chain opening identical outlets abroad	conceptual	
+2026	Sep P4	image	45	Business Economics	Q1-100	1	0.25	AR	CA-E10	Russia-Ukraine war impact on India	Choose the correct combination of external-environment factors facing India	conceptual	
+2026	Sep P4	image	46	Business Economics	Q1-100	1	0.25	MCQ1	CA-E10	NITI Aayog initiatives	Which is not a key NITI Aayog initiative	recall	
+2026	Sep P4	image	47	Business Economics	Q1-100	1	0.25	MCQ1	CA-E10	Multimodal logistics policy	Policy meant for data-based integrated infrastructure planning to cut logistics cost	recall	
+2026	Sep P4	image	48	Business Economics	Q1-100	1	0.25	MCQ1	CA-E9	Ad valorem tariff	Increase in tariff amount when the price of imported cars rises	numerical	
+2026	Sep P4	image	49	Business Economics	Q1-100	1	0.25	PARA	CA-E8	Money supply M3	Compute M3 from currency, deposits and other monetary data	numerical	
+2026	Sep P4	image	50	Business Economics	Q1-100	1	0.25	PARA	CA-E8	Money supply M1	Compute M1 from the same data set	numerical	
+2026	Sep P4	image	51	Business Economics	Q1-100	1	0.25	PARA	CA-E8	Money supply M4	Compute M4 from the same data set	numerical	
+2026	Sep P4	image	52	Business Economics	Q1-100	1	0.25	MCQ1	CA-E8	CRR change	Extra reserve a bank must hold after a CRR increase on given NDTL	numerical	
+2026	Sep P4	image	53	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Central economic problems	Which central problem concerns provision for growth through savings and investment	conceptual	
+2026	Sep P4	image	54	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Macroeconomic factors	Which item is not a major macroeconomic factor in business	conceptual	
+2026	Sep P4	image	55	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Capitalist economy	Economy type marked by absence of government interference	recall	
+2026	Sep P4	image	56	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Microeconomics and business issues	Category of business issues solvable with microeconomic theory	recall	
+2026	Sep P4	image	57	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Socialist economy	Which is not a characteristic of a socialist economy	recall	
+2026	Sep P4	image	58	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Total and marginal utility	Unit at which total utility equals marginal utility from a table	numerical	
+2026	Sep P4	image	59	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Indifference curve properties	Which statement is not a property of indifference curves	recall	
+2026	Sep P4	image	60	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Cross elasticity	Change in demand for one good from cross elasticity and a price rise of the other	numerical	
+2026	Sep P4	image	61	Business Economics	Q1-100	1	0.25	MCQ1	CA-E2	Price elasticity of demand	Compute price elasticity from price and quantity changes	numerical	
+2026	Sep P4	image	62	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Entrepreneur as factor	Factor of production that initiates business and coordinates resources	recall	
+2026	Sep P4	image	63	Business Economics	Q1-100	1	0.25	MCQ1	CA-E3	Outlay costs	Cost type involving actual expenditure recorded in books	recall	
+2026	Sep P4	image	64	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Enterprise objectives: human	Objective linked to training apprentices for skill creation	conceptual	
+2026	Sep P4	image	65	Business Economics	Q1-100	1	0.25	MCQ1	CA-E1	Enterprise objectives: economic	Objective linked to covering costs through pricing	conceptual	
+2026	Sep P4	image	66	Business Economics	Q1-100	1	0.25	MCQ1	CA-E3	Law of variable proportions	What the third stage of variable proportions refers to	recall	
+2026	Sep P4	image	67	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Market classification	Market form called a free market with no restrictions on transactions	recall	
+2026	Sep P4	image	68	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Price as exchange value	Kind of value that prices of goods express	recall	chapter unsure
+2026	Sep P4	image	69	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Regional markets	Basis of classification that yields regional markets	recall	
+2026	Sep P4	image	70	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Monopolistic competition	Market structure with many sellers of differentiated products	recall	
+2026	Sep P4	image	71	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Elasticity under perfect competition	Market type in which a firm's demand elasticity is infinite	recall	
+2026	Sep P4	image	72	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Kinked demand curve	Assumption behind the kinked demand curve hypothesis	conceptual	
+2026	Sep P4	image	73	Business Economics	Q1-100	1	0.25	MCQ1	CA-E4	Efficiency of perfect competition	Market in which there is no wastage of resources	recall	
+2026	Sep P4	image	74	Business Economics	Q1-100	1	0.25	MCQ1	CA-E6	Internal causes of business cycles	Which factor is an internal cause of business cycles	conceptual	
+2026	Sep P4	image	75	Business Economics	Q1-100	1	0.25	MATCH	CA-E6	Phases of business cycle	Match expansion, contraction, depression and recovery with their characteristics	recall	
+2026	Sep P4	image	76	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	GDP deflator	What nominal GDP above real GDP implies about the deflator	conceptual	
+2026	Sep P4	image	77	Business Economics	Q1-100	1	0.25	PARA	CA-E5	Net domestic product at market price	Compute NDP at market price from inventory, sales, value added and other items	numerical	
+2026	Sep P4	image	78	Business Economics	Q1-100	1	0.25	PARA	CA-E5	Intermediate consumption	Compute intermediate consumption from the same national income data	numerical	
+2026	Sep P4	image	79	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	Equilibrium output in Keynesian model	Condition for equilibrium output in Keynesian income determination	conceptual	
+2026	Sep P4	image	80	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	Two-sector circular flow	Correct statement about flows in a two-sector economy	conceptual	
+2026	Sep P4	image	81	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	Average propensity to save	APS from given consumption and income	numerical	
+2026	Sep P4	image	82	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	Investment multiplier	Correct statement about the value of the investment multiplier	conceptual	
+2026	Sep P4	image	83	Business Economics	Q1-100	1	0.25	MCQ1	CA-E7	Fiscal policy instruments	Instruments used under fiscal policy	recall	
+2026	Sep P4	image	84	Business Economics	Q1-100	1	0.25	MCQ1	CA-E5	Equilibrium income	Equilibrium income from a consumption function and given investment	numerical	
+2026	Sep P4	image	85	Business Economics	Q1-100	1	0.25	PARA	CA-E7	Primary deficit	Compute primary deficit from government receipts, expenditure and interest	numerical	
+2026	Sep P4	image	86	Business Economics	Q1-100	1	0.25	PARA	CA-E7	Revenue deficit	Compute revenue deficit from the same data	numerical	
+2026	Sep P4	image	87	Business Economics	Q1-100	1	0.25	MATCH	CA-E7	Classification of receipts	Match receipt items with debt/non-debt capital, tax and non-tax revenue	recall	
+2026	Sep P4	image	88	Business Economics	Q1-100	1	0.25	MCQ1	CA-E7	Fiscal deficit	Compute fiscal deficit from expenditure, revenue receipts and capital receipts	numerical	
+2026	Sep P4	image	89	Business Economics	Q1-100	1	0.25	MCQ1	CA-E9	Countervailing duty	Tariff offsetting artificially low prices due to export subsidies	recall	
+2026	Sep P4	image	90	Business Economics	Q1-100	1	0.25	AR	CA-E9	Voluntary export restraints	Assess assertion and reason about who imposes VERs and their legal status	conceptual	
+2026	Sep P4	image	91	Business Economics	Q1-100	1	0.25	MCQ1	CA-E8	Monetary policy framework agreement	Parties to the Monetary Policy Framework Agreement	recall	
+2026	Sep P4	image	92	Business Economics	Q1-100	1	0.25	AR	CA-E9	Non-technical trade measures	Select the correct set of non-technical measures from four statements	conceptual	
+2026	Sep P4	image	93	Business Economics	Q1-100	1	0.25	MCQ1	CA-E9	FDI and dual economy	Likely outcome of heavy FDI alongside a developed domestic sector	conceptual	chapter unsure
+2026	Sep P4	image	94	Business Economics	Q1-100	1	0.25	MCQ1	CA-E10	Broad-banding reform	Reform allowing a firm to switch product lines within existing capacity without a licence	recall	
+2026	Sep P4	image	95	Business Economics	Q1-100	1	0.25	MCQ1	CA-E10	Pre-1991 crisis	What political fragility plus economic crises led to before 1991	recall	
+2026	Sep P4	image	96	Business Economics	Q1-100	1	0.25	MCQ1	CA-E10	Pre-independence economy	Status of the Indian economy in the pre-independence period	recall	
+2026	Sep P4	image	97	Business Economics	Q1-100	1	0.25	MCQ1	CA-E10	1991 reforms	Prime Minister whose government introduced the 1991 reforms	recall	
+2026	Sep P4	image	98	Business Economics	Q1-100	1	0.25	MCQ1	CA-E10	Textile infrastructure scheme	Programme creating world-class textile industrial infrastructure	recall	
+2026	Sep P4	image	99	Business Economics	Q1-100	1	0.25	MCQ1	CA-E10	Production linked incentive	Scheme rewarding manufacturers to raise capability and export competitiveness	recall	
+2026	Sep P4	image	100	Business Economics	Q1-100	1	0.25	MCQ1	CA-E10	Start-up India	Programme facilitating ideas and innovation	recall	

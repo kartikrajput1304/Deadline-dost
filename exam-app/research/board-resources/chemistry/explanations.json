@@ -1,0 +1,3079 @@
+{
+ "subject": "chemistry",
+ "written": "9 Dec 2026",
+ "topics": [
+  {
+   "name": "Organic conversions and reaction sequences",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Conversion",
+     "meaning": "A planned set of reactions that turns one compound into another."
+    },
+    {
+     "term": "Reagent",
+     "meaning": "The chemical used in each step of a conversion."
+    }
+   ],
+   "explain": "A conversion question asks you to turn compound A into compound B in a few steps. Plan backwards. Look at the functional group of B and ask which reaction makes it. Then find a way to make that starting material from A. Useful steps are: oxidation (alcohol to aldehyde, ketone or acid); reduction (acid or carbonyl to alcohol); Grignard addition (to extend the carbon chain); aldol condensation; HVZ halogenation; esterification; decarboxylation (one carbon fewer); and making an amide by reacting an acid with ammonia and then strongly heating the ammonium salt formed. Write the reagent and condition above each arrow. Keep the number of steps small, and use only reactions in the syllabus. Check that every arrow is a real named step or a standard reaction. Mark the carbon count at each stage so chain length is right.",
+   "remember": [
+    "Work backwards from the target; list reagents above each arrow.",
+    "To add one carbon: Grignard with HCHO or CO₂; to remove one: decarboxylation (soda lime).",
+    "Check each step is in the syllabus and the conditions are correct."
+   ],
+   "example": "Ethanol → propanoic acid: ethanol + PCl₅ → C₂H₅Cl; + Mg (dry ether), then CO₂, then H₃O⁺ → CH₃CH₂COOH.",
+   "video": {
+    "title": "Conversion Reactions in Organic Chemistry | Important Conversions | Class 12",
+    "url": "https://www.youtube.com/watch?v=fdru14c5doc",
+    "source": "YouTube: Najam Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Rate of reaction and rate constant",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Reactant",
+     "meaning": "A substance that is used up in a chemical reaction."
+    },
+    {
+     "term": "Product",
+     "meaning": "A new substance formed in a chemical reaction."
+    },
+    {
+     "term": "Concentration",
+     "meaning": "The amount of a substance per unit volume, usually in mol L⁻¹."
+    }
+   ],
+   "explain": "Some reactions, like rusting, are slow. Others, like burning a match, are fast. Chemical kinetics studies how fast reactions go. The rate of reaction is how much the concentration of a reactant or product changes in each unit of time. For R → P, rate = −Δ[R]/Δt = +Δ[P]/Δt. The minus sign makes the rate positive because reactant concentration falls. The unit is mol L⁻¹ s⁻¹. This gives an average rate over a time interval. The instantaneous rate is the rate at one moment. It is the slope of the tangent to the concentration–time curve. For reactions with different coefficients, we divide by the coefficient, so rate is the same for every species. Rate also changes as concentrations fall, so reactions slow down with time.",
+   "remember": [
+    "Rate = −Δ[R]/Δt = +Δ[P]/Δt; unit mol L⁻¹ s⁻¹.",
+    "Instantaneous rate is the slope of the tangent on a concentration–time graph.",
+    "For aA + bB → products, rate = −(1/a)d[A]/dt = −(1/b)d[B]/dt."
+   ],
+   "example": "For 2N₂O₅ → 4NO₂ + O₂, rate = −½ d[N₂O₅]/dt = ¼ d[NO₂]/dt.",
+   "video": {
+    "title": "Rate of Reactions | How to calculate rate of a reaction | Chemical Kinetics",
+    "url": "https://www.youtube.com/watch?v=4QL9ZJSnw7k",
+    "source": "YouTube: Najam Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Kohlrausch's law and limiting molar conductivity",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Limiting molar conductivity (Λm°)",
+     "meaning": "The molar conductivity of an electrolyte as its concentration approaches zero."
+    },
+    {
+     "term": "Degree of dissociation (α)",
+     "meaning": "The fraction of the dissolved molecules that have split into ions."
+    }
+   ],
+   "explain": "At infinite dilution, ions are so far apart that each moves independently of the others. Kohlrausch's law says an electrolyte's Λm° is the total of the separate contributions from its cation and its anion. For an electrolyte giving ν₊ cations and ν₋ anions, Λm° = ν₊λ₊° + ν₋λ₋°. For weak electrolytes we cannot get Λm° by extrapolating a graph, because the line rises steeply. We instead combine strong-electrolyte values. For ethanoic acid, Λm°(CH₃COOH) = Λm°(CH₃COONa) + Λm°(HCl) − Λm°(NaCl). Also, for a weak electrolyte, the degree of dissociation is α = Λm/Λm°, and the dissociation constant is K = Cα²/(1 − α).",
+   "remember": [
+    "Λm° = ν₊λ₊° + ν₋λ₋° (law of independent migration of ions).",
+    "Weak electrolyte: α = Λm/Λm°; K = Cα²/(1 − α).",
+    "Λm°(CH₃COOH) = Λm°(CH₃COONa) + Λm°(HCl) − Λm°(NaCl)."
+   ],
+   "example": "For Al₂(SO₄)₃: Λm° = 2λ°(Al³⁺) + 3λ°(SO₄²⁻).",
+   "video": {
+    "title": "ElectroChemistry 09 : Variation of Molar Conductivity with Concentration -KOHLRAUSCH'S LAW JEE /NEET",
+    "url": "https://www.youtube.com/watch?v=uY24hg3SjX4",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Valence bond theory: hybridisation and magnetism",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Hybridisation",
+     "meaning": "Mixing of atomic orbitals on one atom to make new equal orbitals that point in set directions."
+    },
+    {
+     "term": "Diamagnetic",
+     "meaning": "Repelled by a magnetic field because all electrons in the substance are paired."
+    }
+   ],
+   "explain": "Valence bond theory says that the metal gives empty orbitals and each ligand gives a lone pair. The metal orbitals mix (hybridise), and the overlap forms coordinate bonds. The shape depends on the hybridisation. Four ligands: sp³ gives tetrahedral and dsp² gives square planar. Six ligands: d²sp³ or sp³d² gives octahedral. In d²sp³, the inner d orbitals are used. This is an inner orbital or low spin complex, such as [Co(NH₃)₆]³⁺, with paired electrons. In sp³d², outer d orbitals are used. This is an outer orbital or high spin complex, such as [CoF₆]³⁻, with more unpaired electrons. Count the unpaired electrons n to predict magnetism: μ = √[n(n+2)] BM. Zero unpaired electrons means diamagnetic.",
+   "remember": [
+    "Tetrahedral sp³; square planar dsp²; octahedral d²sp³ (inner) or sp³d² (outer).",
+    "Magnetic moment μ = √[n(n+2)] BM; n = number of unpaired electrons.",
+    "Strong field ligands (CN⁻, CO) pair electrons; weak field ligands (F⁻, H₂O) generally do not."
+   ],
+   "example": "[Fe(CN)₆]³⁻: Fe³⁺ is d⁵; CN⁻ pairs electrons to leave 1 unpaired, so d²sp³ and μ = √3 ≈ 1.73 BM.",
+   "video": {
+    "title": "Trick for the VBT | Valence Bond Theory | Coordination Compounds.",
+    "url": "https://www.youtube.com/watch?v=86rNPVAtj0Y",
+    "source": "YouTube: Komali Mam"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "IUPAC nomenclature of complexes",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Anionic ligand",
+     "meaning": "A ligand that carries a negative charge; its name ends in 'o', for example chlorido."
+    },
+    {
+     "term": "Homoleptic",
+     "meaning": "A complex in which the metal is bound to only one kind of ligand."
+    }
+   ],
+   "explain": "Naming a complex follows set rules. First, the cation is named before the anion. Inside the complex, ligands come first, in alphabetical order, then the metal. Prefixes such as di, tri and tetra do not count in alphabetising. Ligand names: NH₃ is ammine, H₂O is aqua, CO is carbonyl, Cl⁻ is chlorido and CN⁻ is cyanido. If the complex is an anion, the metal name ends in -ate, for example ferrate or cuprate. The oxidation state of the metal follows in Roman numerals in brackets. If the ligand name is complicated or already holds a number, use bis, tris and tetrakis. Example: [Co(NH₃)₅Cl]Cl₂ is pentaamminechloridocobalt(III) chloride. K₄[Fe(CN)₆] is potassium hexacyanidoferrate(II).",
+   "remember": [
+    "Order: ligands alphabetically, then metal with Roman oxidation state; no space inside the complex name.",
+    "Anionic complex: metal name ends in -ate (ferrate, cuprate, argentate).",
+    "Use bis, tris for ligands with prefixes already, such as ethane-1,2-diamine."
+   ],
+   "example": "[Pt(NH₃)₂Cl₂] is diamminedichloridoplatinum(II).",
+   "video": {
+    "title": "IUPAC Nomenclature of Coordination Compounds Class 12 | Narendra Sir (IITB 2003, Purdue Univ USA)",
+    "url": "https://www.youtube.com/watch?v=LKM_p1w_--s",
+    "source": "YouTube: fundamenthol"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Nernst equation and cell potential",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Reaction quotient (Q)",
+     "meaning": "The ratio of product concentrations to reactant concentrations, each raised to its coefficient, at any moment."
+    },
+    {
+     "term": "Standard conditions",
+     "meaning": "1 molar solutions, 1 bar pressure for gases, and usually 298 K."
+    }
+   ],
+   "explain": "Standard potentials apply only at 1 M concentrations. In real cells, concentrations differ and change as the cell works. The Nernst equation gives the potential under any conditions. For a cell reaction involving n electrons, E = E° − (RT/nF) ln Q. At 298 K, after converting ln to log and putting in the constants, this becomes E = E° − (0.059/n) log Q. For example, for Zn + Cu²⁺ → Zn²⁺ + Cu, Q = [Zn²⁺]/[Cu²⁺]. As the cell runs, Zn²⁺ builds up and Cu²⁺ falls, so Q grows and E drops. When E reaches zero, the cell is dead, which means equilibrium has been reached. The same equation applies to a single electrode, where Q uses the ion concentration.",
+   "remember": [
+    "At 298 K: E = E° − (0.059/n) log Q.",
+    "Pure solids and liquids are left out of Q.",
+    "When E = 0, the cell is at equilibrium and Q = K."
+   ],
+   "example": "Cu²⁺/Cu electrode at [Cu²⁺] = 0.01 M: E = 0.34 − (0.059/2) log(1/0.01) = 0.34 − 0.059 = 0.281 V.",
+   "video": {
+    "title": "ElectroChemistry 03 : NERNST EQUATION for Electrode Potential and EMF of Cell JEE MAINS/NEET",
+    "url": "https://www.youtube.com/watch?v=UlwKBzIiIVo",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Other aldehyde, ketone and carboxylic acid items",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Aldehyde",
+     "meaning": "A compound with a –CHO group, where the carbonyl carbon is bonded to at least one hydrogen."
+    },
+    {
+     "term": "Ketone",
+     "meaning": "A compound with a carbonyl group between two carbon groups, R–CO–R′."
+    }
+   ],
+   "explain": "This group collects mixed questions from the chapter that do not fit one topic. Common items include naming. For aldehydes, the –e of the alkane name is replaced by -al, as in ethanal. For ketones, it is replaced by -one, with the position number, as in butan-2-one. Carboxylic acids use -oic acid, as in propanoic acid. Another group is preparation. Aldehydes and ketones come from oxidation or dehydrogenation of alcohols, from hydration of alkynes, and from acyl chlorides and nitriles. Acids come from oxidation of alcohols and aldehydes, from nitriles by hydrolysis, and from Grignard reagents with CO₂. Uses are also asked. For example, methanal solution (formalin) preserves biological specimens, and ethanoic acid is used as vinegar in food.",
+   "remember": [
+    "Names: aldehyde -al, ketone -one, acid -oic acid; number the carbonyl carbon of ketones.",
+    "Nitrile hydrolysis gives acid; acyl chloride reduction gives aldehyde.",
+    "Formalin is a 40% methanal solution that preserves biological specimens."
+   ],
+   "example": "",
+   "video": {
+    "title": "Aldehyde, Ketone and Carboxylic Acid Class 12 RAPID REVISION 12th Chemistry Ch 8 One Shot CBSE 2026",
+    "url": "https://www.youtube.com/watch?v=ivf9km8xnAY",
+    "source": "YouTube: Next Toppers - 12th Science"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": true,
+   "check_why": "Catch-all bucket of mixed questions; scope should be confirmed by the editor."
+  },
+  {
+   "name": "Chemical tests to distinguish carbonyl compounds",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Reducing agent",
+     "meaning": "A substance that gives electrons to another and is itself oxidised."
+    },
+    {
+     "term": "Ammoniacal silver nitrate",
+     "meaning": "Silver nitrate dissolved in ammonia solution; this is Tollens' reagent."
+    }
+   ],
+   "explain": "Chemical tests tell aldehydes and ketones apart. Aldehydes are easily oxidised, but ketones are not. Tollens' test: warm the compound with Tollens' reagent. An aldehyde gives a bright silver mirror on the tube. A ketone gives no mirror. Fehling's test: heat with Fehling's solution, a blue copper complex in alkaline tartrate. An aliphatic aldehyde gives a reddish-brown precipitate. Aromatic aldehydes do not respond to Fehling's test. Ketones do not. Other tests: the 2,4-DNP test gives a yellow, orange or red precipitate with both aldehydes and ketones, so it shows a carbonyl group is present. The iodoform test is given by methyl ketones and ethanal, and by alcohols with CH₃CH(OH)– group: warm with I₂ and NaOH to get yellow iodoform.",
+   "remember": [
+    "Tollens (silver mirror) and Fehling (red-brown ppt): positive for aldehydes only; benzaldehyde fails Fehling.",
+    "2,4-DNP: positive for both aldehydes and ketones.",
+    "Iodoform (yellow ppt): CH₃CO– compounds and CH₃CH(OH)– compounds."
+   ],
+   "example": "Propanal gives a silver mirror; propanone does not. Propanone gives iodoform; propanal does not.",
+   "video": {
+    "title": "All Distinguish test | Organic chemistry | Class 12 Chemistry | CBSE Board",
+    "url": "https://www.youtube.com/watch?v=Q7y7f-N6fiA",
+    "source": "YouTube: Sourabh Raina"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "First order reactions: rate constant, half-life, integrated rate law",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Half-life (t½)",
+     "meaning": "The time taken for the concentration of a reactant to fall to half its starting value."
+    },
+    {
+     "term": "Logarithm",
+     "meaning": "The power to which 10 (or e) must be raised to give a number; used to handle exponential changes."
+    }
+   ],
+   "explain": "In a first order reaction, rate = k[R]. This gives the integrated equation ln([R]₀/[R]) = kt. In base-10 form, k = (2.303/t) log([R]₀/[R]). Here [R]₀ is the starting concentration and [R] is the concentration after time t. A plot of ln[R] against t is a straight line with slope −k. Half-life is found by putting [R] = [R]₀/2. This gives t½ = 0.693/k. Notice that half-life does not depend on initial concentration. Whether you start with 1 M or 0.1 M, the time to halve is the same. The unit of k is s⁻¹. Radioactive decay is a good example. Decomposition of N₂O₅ is another.",
+   "remember": [
+    "k = (2.303/t) log([R]₀/[R]); unit s⁻¹.",
+    "t½ = 0.693/k, independent of initial concentration.",
+    "Time for 99.9% completion is about 10 half-lives (t₉₉.₉ = 6.909/k)."
+   ],
+   "example": "k = 0.0693 min⁻¹ gives t½ = 0.693 ÷ 0.0693 = 10 min. After 30 min, 1/8 of the reactant is left.",
+   "video": {
+    "title": "Chemical Kinetics 06 : FIRST Order Kinetics IComplete First Order Reaction with Best Tricks -JEE/NEE",
+    "url": "https://www.youtube.com/watch?v=djvupjkQJ1U",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Surface chemistry: adsorption and colloids (not in 2025-26 syllabus)",
+   "ch": 0,
+   "terms": [],
+   "explain": "Surface chemistry (adsorption and colloids) is not in the current 2025-26 Class 12 chemistry chapter list, so check the CBSE syllabus before studying it.",
+   "remember": [],
+   "example": "",
+   "video": {
+    "title": "Surface Chemistry class 12 | Chapter 5 | One Shot | CBSE NEET JEE",
+    "url": "https://www.youtube.com/watch?v=jWj-tVp7J9o",
+    "source": "YouTube: LearnoHub - Class 11, 12"
+   },
+   "based_on": [],
+   "check": true,
+   "check_why": "Outside the current chapter list or unreadable; no explanation written."
+  },
+  {
+   "name": "Electrode potentials, enthalpies and atomic radii",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Enthalpy of atomisation",
+     "meaning": "The energy needed to turn one mole of a solid metal into separate gaseous atoms."
+    },
+    {
+     "term": "Ionisation enthalpy",
+     "meaning": "The energy needed to remove an electron from a gaseous atom or ion."
+    }
+   ],
+   "explain": "Across the 3d series, atomic radii first fall, then stay almost constant, then rise slightly at the end. The reason is that extra electrons enter an inner d subshell and screen the nucleus. This offsets the growing nuclear charge. Enthalpies of atomisation are high, which reflects strong metallic bonding. They are lowest for zinc, which has no unpaired d electrons for bonding. Ionisation enthalpies generally increase along the series but not smoothly. Standard electrode potentials, E°(M²⁺/M), are mostly negative, so the metals dissolve in acids. Copper is an exception at +0.34 V. Mn and Zn have more negative values than the trend suggests, linked to the stability of d⁵ in Mn²⁺ and d¹⁰ in Zn²⁺.",
+   "remember": [
+    "Radii of 3d metals fall, level off, then slightly rise; not a steady decrease.",
+    "E°(Cu²⁺/Cu) = +0.34 V, positive, so Cu does not liberate H₂ from acids.",
+    "Zn has the lowest enthalpy of atomisation in the first series."
+   ],
+   "example": "",
+   "video": {
+    "title": "Ionisation Enthalpies & Oxidation States - The d and f Block Elements | Class 12 Chemistry Chapter 4",
+    "url": "https://www.youtube.com/watch?v=5b719QhjBio",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Named reactions of carbonyl compounds",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Named reaction",
+     "meaning": "A reaction known by the name of the chemist or chemists who first described it."
+    }
+   ],
+   "explain": "Several named reactions occur in this unit. Rosenmund reduction changes acyl chloride into aldehyde with H₂ over Pd–BaSO₄. Stephen reaction reduces a nitrile with stannous chloride and HCl, then hydrolyses it, to give an aldehyde. Etard reaction oxidises toluene with chromyl chloride (CrO₂Cl₂) to give benzaldehyde. Gattermann–Koch reaction treats benzene with CO and HCl, using anhydrous AlCl₃ and CuCl, to give benzaldehyde. Clemmensen and Wolff–Kishner reductions convert C=O to CH₂. Aldol condensation joins two carbonyl molecules with α-hydrogen. Cannizzaro reaction is for aldehydes lacking α-hydrogen. Hell–Volhard–Zelinsky reaction puts a halogen on the α-carbon of an acid. Kolbe electrolysis of sodium salts gives alkanes. Learn each by its reagent and product.",
+   "remember": [
+    "Stephen: RCN + SnCl₂/HCl, then H₃O⁺ → RCHO. Etard: toluene + CrO₂Cl₂ → benzaldehyde.",
+    "Gattermann–Koch: benzene + CO/HCl (AlCl₃, CuCl) → benzaldehyde.",
+    "Match every name with reagent and product; board questions give the reagent and ask the name."
+   ],
+   "example": "",
+   "video": {
+    "title": "All name reactions of Aldehyde, Ketone and Carboxylic Acid | Amazing tricks | By TUC | By Nikhil sir",
+    "url": "https://www.youtube.com/watch?v=dJcmqmycKe8",
+    "source": "YouTube: TUC- The Unforgotten Chemistry"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Acidity of carboxylic acids",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "pKa",
+     "meaning": "A number telling acid strength; smaller pKa means a stronger acid. pKa = −log Ka."
+    },
+    {
+     "term": "Carboxylate ion",
+     "meaning": "The ion left after a carboxylic acid loses H⁺."
+    },
+    {
+     "term": "Inductive effect",
+     "meaning": "Pushing or pulling of electrons along a chain of bonds by an atom or group."
+    }
+   ],
+   "explain": "Carboxylic acids are weak acids but stronger than phenols and alcohols. When the acid loses H⁺, it forms a carboxylate ion. In this ion, the negative charge is shared equally between two oxygen atoms by resonance. This makes the ion stable, so the acid loses H⁺ readily. In phenoxide the charge goes partly to less electronegative carbon, so it is less stable. Substituents change acid strength. Electron withdrawing groups, such as –Cl, –F or –NO₂, stabilise the carboxylate and raise acidity. Electron donating groups, such as alkyl groups, lower it. So CF₃COOH is much stronger than CH₃COOH. More halogens and nearer halogens add more strength. Methanoic acid is stronger than ethanoic acid. In benzoic acids, groups like –NO₂ increase acidity and –OCH₃ decreases it.",
+   "remember": [
+    "Carboxylate ion is stabilised by resonance over two O atoms; so RCOOH > phenol > alcohol in acidity.",
+    "Electron withdrawing groups raise acidity; donating groups lower it.",
+    "Acid strength: CF₃COOH > CCl₃COOH > ClCH₂COOH > HCOOH > CH₃COOH."
+   ],
+   "example": "",
+   "video": {
+    "title": "(L-11) Why Carboxylic acid is More Acidic than Phenol || Explanation with Resonance || NEET JEE",
+    "url": "https://www.youtube.com/watch?v=YUOHEGVagXY",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "General properties of d-block and transition elements",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Paramagnetic",
+     "meaning": "Attracted by a magnetic field because the substance has unpaired electrons."
+    },
+    {
+     "term": "Alloy",
+     "meaning": "A mixture of metals, or of a metal with another element, that is blended into one solid."
+    },
+    {
+     "term": "Interstitial compound",
+     "meaning": "A compound formed when small atoms such as H, C or N sit in the gaps of a metal crystal lattice."
+    }
+   ],
+   "explain": "Transition metals are hard, dense, shiny and good conductors of heat and electricity. They have high melting points, except zinc, cadmium and mercury, which melt low. Strong bonding comes from (n−1)d electrons joining the ns electrons in metallic bonding; more unpaired d electrons usually means stronger bonding. They show a variety of oxidation states, form coloured compounds and many are paramagnetic. They make good catalysts. They also form complexes, interstitial compounds and alloys. Interstitial compounds are very hard, have high melting points, keep metallic conduction and are chemically inert. The metals themselves vary a lot in reactivity. Many are reactive enough to dissolve in mineral acids (common inorganic acids such as hydrochloric acid), but a few are noble, meaning single acids do not attack them. In the first series, every metal except copper is fairly reactive.",
+   "remember": [
+    "High melting points arise from strong metallic bonding by (n−1)d and ns electrons.",
+    "Special features: variable oxidation states, coloured ions, catalysis, complex formation, paramagnetism, interstitial compounds.",
+    "Zn, Cd and Hg have low melting points."
+   ],
+   "example": "",
+   "video": {
+    "title": "Physical Properties of d-Block - The d and f Block Elements | Class 12 Chemistry Chapter 4 | 2025-26",
+    "url": "https://www.youtube.com/watch?v=dpXDpLpbkS0",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Amine conversions and reaction sequences",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Conversion",
+     "meaning": "A planned series of reactions that changes one compound into another."
+    },
+    {
+     "term": "Step-up and step-down",
+     "meaning": "Increasing or decreasing the number of carbon atoms in the chain."
+    }
+   ],
+   "explain": "Conversion questions on amines mix a few key reactions. To change the number of carbons, remember these. Step-up: an alkyl halide with KCN gives a nitrile, and reduction gives an amine with one more carbon. Step-down: an amide with Br₂/NaOH (Hofmann) gives an amine with one carbon fewer. To make aniline: nitrobenzene is reduced with Sn/HCl. Aniline can go to benzenediazonium chloride, and from there to many products such as chlorobenzene, phenol, benzene or an azo dye. Aniline can also be acetylated, brominated and hydrolysed to give a single bromo product. For aliphatic chains: R–X goes to R–NH₂ (Gabriel or ammonolysis), and the amine can be converted to alcohol with nitrous acid. Write the reagent above each arrow and keep the carbon count in view.",
+   "remember": [
+    "Step-up: R–X → R–CN → R–CH₂NH₂; step-down: R–CONH₂ → R–NH₂ (Hofmann).",
+    "Nitrobenzene → aniline → diazonium salt → many products.",
+    "Aniline does not undergo Friedel–Crafts. For a single substitution product, protect –NH₂ by acetylation first."
+   ],
+   "example": "Benzene → nitrobenzene (HNO₃/H₂SO₄) → aniline (Sn/HCl) → benzenediazonium chloride (NaNO₂/HCl, 273 K) → phenol (warm water).",
+   "video": {
+    "title": "Conversion Of Amines | Chemistry | Class 12th Boards",
+    "url": "https://www.youtube.com/watch?v=EYwcWFOAn9M",
+    "source": "YouTube: NCERT Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Reactivity and physical properties of carbonyls",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Carbonyl group",
+     "meaning": "A carbon doubly bonded to oxygen, C=O, found in aldehydes and ketones."
+    },
+    {
+     "term": "Polar bond",
+     "meaning": "A bond where electrons are shared unequally, so one end is slightly positive and the other slightly negative."
+    }
+   ],
+   "explain": "In the carbonyl group, oxygen is more electronegative than carbon. So the C=O bond is polar. Carbon is slightly positive and oxygen slightly negative. This gives carbonyl compounds dipole–dipole attractions. Their boiling points are higher than hydrocarbons or ethers of similar mass, but lower than alcohols, because they cannot form hydrogen bonds with each other. They can accept hydrogen bonds from water, so the lower members, such as methanal, ethanal and propanone, mix freely with water. Solubility falls as the alkyl chain grows. Aldehydes are more reactive than ketones in nucleophilic addition, for two reasons. First, an aldehyde has only one alkyl group and so less crowding at the carbon. Second, two alkyl groups in a ketone push electrons toward carbon, reducing its positive charge.",
+   "remember": [
+    "Boiling point order: alkane < ether < aldehyde/ketone < alcohol.",
+    "Aldehydes are more reactive than ketones in nucleophilic addition (less steric hindrance, more positive carbon).",
+    "Lower aldehydes and ketones dissolve in water by hydrogen bonding."
+   ],
+   "example": "",
+   "video": {
+    "title": "(L-15) Physical Properties of Aldehyde & Ketones || 12th Organic || NEET JEE || By Arvind Arora",
+    "url": "https://www.youtube.com/watch?v=EUbTtGvZHVs",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Carboxylic acids: reactions and reactivity",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Esterification",
+     "meaning": "Reaction of a carboxylic acid with an alcohol, usually with an acid catalyst, to give an ester and water."
+    },
+    {
+     "term": "Decarboxylation",
+     "meaning": "Removal of CO₂ from a carboxylic acid."
+    }
+   ],
+   "explain": "Carboxylic acids react mainly through the O–H and the C–OH bonds. O–H cleavage: they react with metals and with alkalis. Unlike phenols, they also react with weak bases such as sodium hydrogencarbonate, giving effervescence of CO₂, so this is a test for –COOH. C–OH cleavage: heating with P₂O₅, or with a mineral acid such as H₂SO₄, gives an anhydride. With an alcohol and a little concentrated H₂SO₄, they give esters. With PCl₅, PCl₃ or SOCl₂, they give acid chlorides. Thionyl chloride is preferred since its by-products are gases. Reduction by LiAlH₄ or diborane gives primary alcohols. Decarboxylation: heating the sodium salt with soda lime (NaOH and CaO) gives an alkane with one carbon fewer. In the aromatic ring, –COOH is a deactivating, meta-directing group. HVZ halogenation takes place at the α-carbon.",
+   "remember": [
+    "RCOOH + NaHCO₃ → CO₂ effervescence; phenol does not respond.",
+    "RCOONa + soda lime → R–H (one carbon fewer).",
+    "SOCl₂ converts RCOOH to RCOCl with gaseous by-products SO₂ and HCl."
+   ],
+   "example": "",
+   "video": {
+    "title": "Aldehydes,Ketones & Carboxylic Acids One Shot class 12th organic chemistry Chapter 9 for Boards 2026",
+    "url": "https://www.youtube.com/watch?v=PGa7MTpaIYA",
+    "source": "YouTube: Munil Sir"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Other amine items",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Ammonium salt",
+     "meaning": "An ionic compound formed when an amine takes up a proton, such as R–NH₃⁺Cl⁻."
+    },
+    {
+     "term": "Alkylation",
+     "meaning": "Adding an alkyl group to a molecule."
+    }
+   ],
+   "explain": "This group has mixed items from the amines chapter. Amines react with acids to give salts, which are soluble in water. Adding alkali frees the amine again. Alkylation of amines with alkyl halides gives secondary, tertiary amines and finally quaternary ammonium salts. Acylation of primary and secondary amines with acid chlorides or anhydrides gives amides, for example with ethanoyl chloride in the presence of pyridine, which takes up the HCl formed. Tertiary amines do not acylate, as they have no N–H. Amines have important uses. Diazonium salts are used to make dyes, and some amines are used in making drugs and polymers. Many questions ask for the structure and IUPAC name of a given amine or compare basic strength, so revise those topics too.",
+   "remember": [
+    "Amine + HCl → ammonium salt (soluble); NaOH regenerates the amine.",
+    "Acylation works for 1° and 2° amines; 3° amines have no N–H.",
+    "Quaternary ammonium salts form on full alkylation."
+   ],
+   "example": "",
+   "video": {
+    "title": "Amines Class 12 RAPID REVISION 12th Chemistry Chapter 9 One Shot CBSE 2026",
+    "url": "https://www.youtube.com/watch?v=SB__pn3_Jz4",
+    "source": "YouTube: Next Toppers - 12th Science"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": true,
+   "check_why": "Catch-all bucket of mixed questions; scope should be confirmed by the editor. Statement on uses (dyes, drugs, polymers) is general."
+  },
+  {
+   "name": "Crystal field theory, splitting and colour",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "d orbitals",
+     "meaning": "Five orbitals on a metal ion; in a complex they split into two groups of different energy."
+    },
+    {
+     "term": "Crystal field splitting (Δ)",
+     "meaning": "The energy gap between the two sets of d orbitals caused by the surrounding ligands."
+    },
+    {
+     "term": "Spectrochemical series",
+     "meaning": "A list of ligands arranged by how strongly they split the d orbitals."
+    }
+   ],
+   "explain": "Crystal field theory treats ligands as negative point charges around the metal ion. Ligand charge repels the metal's d electrons. In an octahedral complex, the five d orbitals split into two sets: three lower t₂g and two higher e_g. The energy gap is Δ₀. In a tetrahedral complex, the splitting is reversed and smaller, Δt = (4/9)Δ₀. If Δ₀ is small, electrons spread out following Hund's rule, giving a high spin complex with weak field ligands. If Δ₀ is large, electrons pair up in t₂g first, giving a low spin complex with strong field ligands. Colour arises when an electron jumps from t₂g to e_g by absorbing visible light. We see the complementary colour. The spectrochemical series runs from weak to strong: I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CN⁻ < CO.",
+   "remember": [
+    "Octahedral: t₂g (lower, 3 orbitals) and e_g (higher, 2 orbitals); Δt = (4/9)Δ₀.",
+    "Weak field gives high spin; strong field gives low spin (relevant for d⁴ to d⁷).",
+    "Colour comes from d–d transitions; no d electrons or full d¹⁰ means colourless."
+   ],
+   "example": "",
+   "video": {
+    "title": "Crystal Field Theory | Easy Trick",
+    "url": "https://www.youtube.com/watch?v=rNQUmESlb_A",
+    "source": "YouTube: Najam Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Identification of unknown carbonyl compounds",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Methyl ketone",
+     "meaning": "A ketone containing a CH₃–C=O unit."
+    },
+    {
+     "term": "Deduction",
+     "meaning": "Reaching a conclusion by combining the facts given."
+    }
+   ],
+   "explain": "Board questions give a compound with its test results and ask you to name it. Work step by step. First, see if it gives a yellow, orange or red precipitate with 2,4-DNP. If yes, it is an aldehyde or ketone. Second, see if it reduces Tollens' or Fehling's reagent. If yes, it is an aldehyde. If not, it is a ketone. Third, check the iodoform test. A positive result shows a CH₃CO– unit, so it is a methyl ketone (or ethanal). Fourth, check whether it undergoes the Cannizzaro reaction, which shows an aldehyde without α-hydrogen. Fifth, use the products of oxidation. Vigorous oxidation of a ketone breaks C–C bonds and gives a mixture of carboxylic acids, each with fewer carbons than the ketone. Use the molecular formula, and any clue about branching, to fix the structure.",
+   "remember": [
+    "2,4-DNP positive = carbonyl; Tollens positive = aldehyde; iodoform positive = methyl ketone (or ethanal).",
+    "Cannizzaro positive = aldehyde without α-H, such as HCHO or C₆H₅CHO.",
+    "Strong oxidation of a ketone gives a mixture of carboxylic acids with fewer carbons."
+   ],
+   "example": "An unbranched C₅H₁₀O gives a 2,4-DNP precipitate, no Tollens' mirror and a positive iodoform test, so it is pentan-2-one, CH₃COCH₂CH₂CH₃. (Without the 'unbranched' clue, 3-methylbutan-2-one would also fit.)",
+   "video": {
+    "title": "All Distinguish Test in Organic Compounds Class12 | Class 12 Organic Chemistry | CBSE 2026",
+    "url": "https://www.youtube.com/watch?v=JOi36s4CLhg",
+    "source": "YouTube: NCERT Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Classification and naming of amines",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Amine",
+     "meaning": "An organic compound derived from ammonia by replacing one or more hydrogens with alkyl or aryl groups."
+    },
+    {
+     "term": "Aryl group",
+     "meaning": "A group derived from an aromatic ring, such as phenyl, C₆H₅–."
+    }
+   ],
+   "explain": "Amines are ammonia with one, two or three hydrogens replaced by alkyl or aryl groups. By the number replaced, they are primary (1°, R–NH₂), secondary (2°, R₂NH) or tertiary (3°, R₃N). This is different from the way we classify alcohols, where it depends on the carbon. If all four hydrogens of NH₄⁺ are replaced, we get a quaternary ammonium salt. Amines can be aliphatic or aromatic. In common names, the alkyl group is named followed by amine, such as ethylamine. In IUPAC names, the –e of the alkane is replaced by -amine, such as ethanamine. For secondary and tertiary amines, the larger group is the parent, and other groups are shown with the locant N, as in N-methylethanamine. Aromatic amine C₆H₅NH₂ is aniline, IUPAC name benzenamine.",
+   "remember": [
+    "1°, 2°, 3° amines depend on number of groups on nitrogen, not carbon type.",
+    "IUPAC: alkane's -e becomes -amine; substituents on N use the locant N.",
+    "C₆H₅NH₂ is aniline (benzenamine)."
+   ],
+   "example": "CH₃NHCH₂CH₃ is N-methylethanamine, a secondary amine.",
+   "video": {
+    "title": "Nomenclature - Amines | Class 12 Chemistry Chapter 9 | CBSE 2025-26",
+    "url": "https://www.youtube.com/watch?v=coV6sjmvJEs",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Conductivity and molar conductivity",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Electrolyte",
+     "meaning": "A substance whose solution or melt conducts electricity because it contains ions."
+    },
+    {
+     "term": "Resistance (R)",
+     "meaning": "The opposition to flow of current, measured in ohms."
+    },
+    {
+     "term": "Cell constant",
+     "meaning": "Distance between electrodes divided by their area (l/A) for a conductivity cell."
+    }
+   ],
+   "explain": "Metals conduct by moving electrons. Electrolytic solutions conduct by moving ions, and their resistance follows R = ρ(l/A). Conductivity (κ) is the inverse of resistivity, so κ = 1/ρ, measured in S m⁻¹. It depends on the number of ions per unit volume, so diluting a solution lowers κ. To compare solutions fairly, we use molar conductivity, Λm = κ/C, which is the conductance of all the ions from one mole of electrolyte. On dilution, Λm rises. The volume that holds one mole grows faster than κ falls, so their product (Λm = κV) increases. For weak electrolytes, dilution also makes more molecules ionise. For strong electrolytes Λm is nearly linear with √C: Λm = Λm° − A√C. Weak electrolytes rise sharply at very low concentration.",
+   "remember": [
+    "κ = G × (l/A) = G × cell constant; unit S m⁻¹.",
+    "Λm = κ/C; with κ in S cm⁻¹, Λm = 1000κ/M in S cm² mol⁻¹.",
+    "Λm increases on dilution; κ decreases on dilution."
+   ],
+   "example": "",
+   "video": {
+    "title": "ElectroChemistry 08 : Electrolytic Conductance - Conductivity - Molar and Equivalent Conductivity",
+    "url": "https://www.youtube.com/watch?v=e2FexAPcwvw",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Finding order from rate data and graphs",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Initial rate",
+     "meaning": "The rate measured at the very start of a reaction, before concentrations change much."
+    },
+    {
+     "term": "Integrated rate equation",
+     "meaning": "An equation that connects concentration directly to time, got by adding up the rate law."
+    }
+   ],
+   "explain": "There are two common ways to find the order. First, the initial rates method. Run the reaction with different starting concentrations. Compare experiments where only one concentration changes. If doubling [A] doubles the rate, the order in A is 1. If it quadruples the rate, the order is 2. If the rate does not change, the order is 0. Second, the graphical method. Plot concentration against time and see which graph is a straight line. A zero order reaction gives a straight line when [R] is plotted against t. A first order reaction gives a straight line when ln[R] or log[R] is plotted against t. The slope of the line gives k. For first order, slope = −k/2.303 on a log plot.",
+   "remember": [
+    "Doubling concentration: rate doubles → order 1; rate ×4 → order 2; no change → order 0.",
+    "Zero order: [R] vs t is linear; first order: log[R] vs t is linear.",
+    "Compare two experiments where only one concentration changes."
+   ],
+   "example": "Rate goes from 0.2 to 0.8 when [A] doubles, [B] fixed: 4 = 2ˣ, so order in A is 2.",
+   "video": {
+    "title": "Chemical Kinetics 08 : How to Determine Order of Reaction? Half Life Method & other methods JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=rGZfrCEC6NM",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Lanthanoids and actinoids (f-block)",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Inner transition elements",
+     "meaning": "Elements in which the last electron goes into an f orbital: the lanthanoids (4f) and actinoids (5f)."
+    },
+    {
+     "term": "Radioactive",
+     "meaning": "Giving off radiation as the atomic nucleus breaks down."
+    }
+   ],
+   "explain": "The f-block holds two series of 14 elements. The lanthanoids (cerium to lutetium, after lanthanum) fill the 4f orbitals. The actinoids (thorium to lawrencium, after actinium) fill the 5f orbitals. Lanthanoids have the common oxidation state +3. A few show +2 or +4, such as Eu²⁺ and Ce⁴⁺, which form to reach f⁷, f⁰ or f¹⁴ arrangements. Actinoids show a wider range of oxidation states, since the 5f, 6d and 7s energies are close, with +3 the most common. All actinoids are radioactive. Lanthanoid metals are used in alloys. Mischmetall is about 95% lanthanoid metal and 5% iron. It goes into Mg-based alloys used for bullets, shells and lighter flints.",
+   "remember": [
+    "Ln: 4f filling; common state +3. Ac: 5f filling; +3 most common but many states.",
+    "All actinoids are radioactive; actinoids show wider range of oxidation states.",
+    "Mischmetall (about 95% lanthanoid metal, 5% iron) is used in Mg-based alloys for bullets, shells and lighter flints."
+   ],
+   "example": "",
+   "video": {
+    "title": "The d and f Block Elements 07 | Lanthanoids & Actinoids | Class 12th/NEET",
+    "url": "https://www.youtube.com/watch?v=MLOAmSprzrQ",
+    "source": "YouTube: Competition Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Other coordination compound items",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Metal carbonyl",
+     "meaning": "A complex in which carbon monoxide is bound to a metal, such as Ni(CO)₄."
+    },
+    {
+     "term": "Bonding in complexes",
+     "meaning": "The way electron pairs are shared between a metal and its ligands."
+    }
+   ],
+   "explain": "This group collects mixed questions from the chapter. Coordination compounds matter in daily life. Chlorophyll is a magnesium complex. Haemoglobin is an iron complex that carries oxygen in blood. In analysis, reagents like DMG form coloured complexes with metal ions to detect them. EDTA estimates hardness of water. In metallurgy, impure nickel is converted into volatile Ni(CO)₄, which breaks down on heating to give pure nickel. The Wilkinson catalyst is used for hydrogenation of alkenes. Some anti-cancer drugs, like cisplatin, are platinum complexes. In metal carbonyls the metal–carbon bond has both σ and π character, a synergic bonding. You may also be asked to find oxidation state, name complexes or predict shape and magnetism.",
+   "remember": [
+    "Chlorophyll is a Mg complex; haemoglobin is an Fe complex.",
+    "Impure nickel forms Ni(CO)₄, which decomposes on heating to pure nickel.",
+    "Metal–carbon bond in carbonyls has both σ and π character."
+   ],
+   "example": "",
+   "video": {
+    "title": "Coordination Compounds Class 12 RAPID REVISION | 12th Chemistry Ch-5 One Shot | CBSE 2026",
+    "url": "https://www.youtube.com/watch?v=F7GkhROlZsw",
+    "source": "YouTube: Next Toppers - 12th Science"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech105.pdf"
+   ],
+   "check": true,
+   "check_why": "Catch-all bucket of mixed questions; scope should be confirmed by the editor."
+  },
+  {
+   "name": "Lanthanoid contraction",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Shielding",
+     "meaning": "The screening of outer electrons from the nuclear charge by inner electrons."
+    },
+    {
+     "term": "Ionic radius",
+     "meaning": "The size of an ion, measured from its nucleus to its outer electrons."
+    }
+   ],
+   "explain": "Going from lanthanum to lutetium, atomic and ionic radii decrease overall. This shrinkage is the lanthanoid contraction. For M³⁺ ions the decrease is regular; for the metal atoms it is less regular. It happens because electrons are added to the inner 4f subshell. One 4f electron shields another 4f electron very poorly, even less well than d electrons shield each other. As the nuclear charge grows by one at each step, the 4f electrons are pulled in more, so the whole 4f shell shrinks a little each time. The change per element is small, but it adds up across 14 elements. A big consequence is that the second and third transition series have almost equal radii, for example Zr (160 pm) and Hf (159 pm). So their chemistry is very similar, they occur together in nature and they are hard to separate.",
+   "remember": [
+    "Cause: imperfect shielding of one 4f electron by another.",
+    "Effect: Zr and Hf have nearly the same size and similar properties.",
+    "Lanthanoid contraction: overall decrease in radii from La to Lu; regular for M³⁺ ions."
+   ],
+   "example": "",
+   "video": {
+    "title": "Lanthanoid Contraction | Causes of Lanthanide Contraction | Class 12",
+    "url": "https://www.youtube.com/watch?v=Noh6m5A92wg",
+    "source": "YouTube: Najam Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Basicity of amines",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Base",
+     "meaning": "A substance that accepts H⁺, or donates a lone pair."
+    },
+    {
+     "term": "Kb and pKb",
+     "meaning": "Kb measures base strength; pKb = −log Kb, so a smaller pKb means a stronger base."
+    },
+    {
+     "term": "Solvation",
+     "meaning": "Stabilisation of an ion by water molecules clustering around it."
+    }
+   ],
+   "explain": "Amines are basic because the nitrogen has a lone pair that can take up H⁺. Alkyl groups push electrons toward nitrogen (+I effect), making the lone pair more available. So aliphatic amines are stronger bases than ammonia. But in water, more alkyl groups also reduce solvation of the ammonium ion and add crowding. So the order is not simply 3° > 2° > 1°. In water, for the ethyl series, the order is (C₂H₅)₂NH > (C₂H₅)₃N > C₂H₅NH₂ > NH₃. For the methyl series, it is (CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃. Aromatic amines are weaker bases than ammonia. In aniline, the lone pair is spread into the benzene ring by resonance and is less available. Electron donating groups on the ring raise basicity, and electron withdrawing groups lower it.",
+   "remember": [
+    "Aqueous order: (C₂H₅)₂NH > (C₂H₅)₃N > C₂H₅NH₂; (CH₃)₂NH > CH₃NH₂ > (CH₃)₃N.",
+    "Aniline is a weaker base than NH₃ and aliphatic amines (lone pair in resonance).",
+    "Aliphatic amines are stronger bases than ammonia because of +I effect."
+   ],
+   "example": "",
+   "video": {
+    "title": "Basic strength of Amines | Organic Chemistry | IIT JEE & NEET | Vineet Khatri | ATP STAR Kota",
+    "url": "https://www.youtube.com/watch?v=OILYzsGkauA",
+    "source": "YouTube: IIT JEE Prep by iQuanta"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Hell-Volhard-Zelinsky halogenation",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "α-carbon",
+     "meaning": "The carbon next to the carboxyl group in a carboxylic acid."
+    },
+    {
+     "term": "Halogenation",
+     "meaning": "Putting a halogen atom into a molecule."
+    }
+   ],
+   "explain": "Carboxylic acids that have an α-hydrogen can be halogenated at the α-carbon. The acid is treated with Cl₂ or Br₂ along with a little red phosphorus. The product is an α-halocarboxylic acid. This is the Hell–Volhard–Zelinsky (HVZ) reaction. For example, ethanoic acid gives chloroethanoic acid: CH₃COOH + Cl₂ → ClCH₂COOH + HCl, with red P as the catalyst. Only the carbon next to the –COOH is halogenated. The halogen does not go onto the carboxyl group or onto carbons further down the chain. Only acids with an α-hydrogen can do this, so the acid must have at least one hydrogen on that carbon. In an exam, you may be asked to name the product or to spot the reagent from the product.",
+   "remember": [
+    "HVZ: RCH₂COOH + X₂ (red P) → RCHXCOOH; halogen goes on the α-carbon.",
+    "Needs an α-hydrogen on the acid.",
+    "Product is an α-halocarboxylic acid, e.g. ClCH₂COOH from CH₃COOH."
+   ],
+   "example": "",
+   "video": {
+    "title": "(L-19) HVZ (Hell-Volhard-Zelinsky) Chemical Rxn. of R-COOH || Halogenation of R-COOH || NEET JEE",
+    "url": "https://www.youtube.com/watch?v=iYzfAQM8xPQ",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Colligative properties (general)",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Non-volatile solute",
+     "meaning": "A dissolved substance that does not evaporate at the temperature used, such as sugar or salt."
+    },
+    {
+     "term": "Colligative property",
+     "meaning": "A property that depends on the number of solute particles, not on what they are."
+    }
+   ],
+   "explain": "Some properties of a solution depend only on how many solute particles are present, not on their identity. These are colligative properties. There are four. First, relative lowering of vapour pressure. Second, elevation of boiling point. Third, depression of freezing point. Fourth, osmotic pressure. They arise because dissolved particles occupy part of the surface and lower the tendency of the solvent to escape. We consider dilute solutions of non-volatile solutes. A solution of 0.1 mol of glucose and one of 0.1 mol of urea in the same amount of water show nearly the same effect, because the number of particles is the same. If the solute splits into ions, the particle count rises, and the effect becomes larger.",
+   "remember": [
+    "Four colligative properties: vapour pressure lowering, boiling point elevation, freezing point depression, osmotic pressure.",
+    "They depend on number of solute particles, not on their nature.",
+    "Their measurement can give the molar mass of an unknown solute."
+   ],
+   "example": "",
+   "video": {
+    "title": "Solutions | Class 12 (L3) | Colligative properties | RLVP | EBP | DFP | OP",
+    "url": "https://www.youtube.com/watch?v=wpSnnvtRel0",
+    "source": "YouTube: Pankaj Sir Chemistry"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Henry's law and solubility of gases",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Partial pressure",
+     "meaning": "The pressure a single gas in a mixture would exert if it were alone in the container."
+    },
+    {
+     "term": "Mole fraction",
+     "meaning": "Moles of one component divided by the total moles of all components in the mixture."
+    }
+   ],
+   "explain": "Soda bottles fizz when opened because a gas was forced into the liquid under pressure. Henry's law explains this. It says that the partial pressure of a gas above a solution is proportional to the mole fraction of that gas dissolved in it. We write p = K_H x. Here K_H is the Henry's law constant, and it depends on the gas, the solvent and the temperature. A larger K_H means the gas is less soluble at a given pressure. When temperature rises, solubility of gases in liquids falls, so K_H increases. That is why warm water holds less dissolved oxygen, which troubles aquatic life. Divers breathe gas under high pressure, so more nitrogen dissolves in their blood. If they rise too fast, bubbles form, causing a painful condition called bends.",
+   "remember": [
+    "Henry's law: p = K_H x; higher K_H means lower solubility.",
+    "Solubility of a gas in a liquid decreases as temperature increases.",
+    "Applications: soft drinks sealed under pressure, scuba divers' bends, low oxygen at high altitude (anoxia)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Solutions 10 I Solubility and Henry's Law - Complete Concept with IIT 2009 Numerical",
+    "url": "https://www.youtube.com/watch?v=JCmK2OJGwyY",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Galvanic cells, electrode potentials and EMF",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Redox reaction",
+     "meaning": "A reaction where one substance loses electrons (oxidation) and another gains them (reduction)."
+    },
+    {
+     "term": "Electrode",
+     "meaning": "A metal or conducting rod dipped in a solution where electrons enter or leave."
+    },
+    {
+     "term": "Salt bridge",
+     "meaning": "A tube of inert electrolyte that joins two half-cells and keeps their charges balanced."
+    }
+   ],
+   "explain": "A galvanic cell turns the energy of a spontaneous redox reaction into electricity. The Daniell cell is the standard example. A zinc rod sits in zinc sulphate solution and a copper rod sits in copper sulphate solution. Zinc loses electrons (oxidation) at the anode. Electrons travel through the outer wire to copper. Copper ions gain them (reduction) at the cathode. The salt bridge lets ions move so neither beaker builds up charge. Each half-cell has an electrode potential. We measure it against the standard hydrogen electrode, which is given zero volts. The cell EMF is E°(cathode) − E°(anode), using reduction potentials. For the Daniell cell this is 1.1 V. A more positive E° means a stronger oxidising agent.",
+   "remember": [
+    "E°cell = E°cathode − E°anode (both as reduction potentials).",
+    "Anode: oxidation, negative; cathode: reduction, positive in a galvanic cell.",
+    "Standard hydrogen electrode has E° = 0 V by convention."
+   ],
+   "example": "Daniell cell: Zn | Zn²⁺ ‖ Cu²⁺ | Cu has E°cell = 0.34 − (−0.76) = 1.10 V.",
+   "video": {
+    "title": "ElectroChemistry 02 : Electrode Potential and EMF Of Cell - Basics JEE MAINS/NEET",
+    "url": "https://www.youtube.com/watch?v=xj8HNg_zWIw",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Gibbs energy, cell EMF and equilibrium constant",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Gibbs energy change (ΔG)",
+     "meaning": "Gibbs energy change of a reaction; its decrease (−ΔG) is the maximum useful work. Negative ΔG means spontaneous: the reaction can happen on its own."
+    },
+    {
+     "term": "Equilibrium constant (K)",
+     "meaning": "The ratio of product to reactant concentrations, each raised to the power of its coefficient, once concentrations stop changing."
+    }
+   ],
+   "explain": "Electrical work from a cell comes from the Gibbs energy of its reaction. The maximum work equals the charge moved times the potential. Charge for n moles of electrons is nF, where F is the Faraday constant. So ΔG = −nFE. Under standard conditions ΔG° = −nFE°. A positive E° gives a negative ΔG°, so the reaction is spontaneous. Chemists also link ΔG° to the equilibrium constant by ΔG° = −RT ln K. Combining the two equations gives E° = (RT/nF) ln K. At 298 K this becomes E° = (0.059/n) log K. Thus, a large positive E° means a very large K. Products are strongly favoured at equilibrium.",
+   "remember": [
+    "ΔG° = −nFE°; F = 96487 C mol⁻¹ (about 96500).",
+    "ΔG° = −RT ln K = −2.303 RT log K.",
+    "At 298 K: E° = (0.059/n) log K."
+   ],
+   "example": "Daniell cell: n = 2, E° = 1.1 V, so ΔG° = −2 × 96487 × 1.1 ≈ −212 kJ mol⁻¹.",
+   "video": {
+    "title": "Cell Potential & Gibbs Free Energy, Standard Reduction Potentials, Electrochemistry Problems",
+    "url": "https://www.youtube.com/watch?v=LqAfREfwt1Y",
+    "source": "YouTube: The Organic Chemistry Tutor"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Catalyst and factors affecting rate",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Catalyst",
+     "meaning": "A substance that speeds up a reaction and is found unchanged at the end."
+    },
+    {
+     "term": "Activated complex",
+     "meaning": "The unstable high-energy arrangement of atoms formed at the peak of the energy barrier."
+    },
+    {
+     "term": "Spontaneous reaction",
+     "meaning": "A reaction that can go forward on its own under the given conditions; its ΔG is negative."
+    }
+   ],
+   "explain": "Many things affect rate, including concentration, temperature and a catalyst. Higher concentration means more collisions. Higher temperature increases the fraction of molecules with enough energy. A catalyst speeds up a reaction by giving it a different path, one with a lower activation energy. More molecules can then cross the energy barrier, so the reaction goes faster. A small amount of catalyst can act on a large amount of reactant, and the catalyst is not permanently changed. It does not change the Gibbs energy, ΔG, or the equilibrium constant. It speeds up the forward and backward reactions equally, so equilibrium is just reached sooner. It can speed up a spontaneous reaction, but it cannot make a non-spontaneous one happen. It also leaves the overall heat of reaction unchanged. A substance that slows a reaction is called an inhibitor, not a catalyst.",
+   "remember": [
+    "Catalyst lowers Ea; it does not change ΔG, ΔH or K.",
+    "Catalysts speed up forward and backward reactions equally.",
+    "Rate depends on concentration, temperature and catalyst."
+   ],
+   "example": "",
+   "video": {
+    "title": "CHEMICAL KINETICS ONE SHOT COMPLETE CHAPTER 🔥 IN 30 MIN || CHEMICAL KINETICS ONE SHOT FOR 2025-2026",
+    "url": "https://www.youtube.com/watch?v=ysNWETiaRBc",
+    "source": "YouTube: Munil Sir"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Rate law, order of reaction and units of k",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Rate constant (k)",
+     "meaning": "The proportionality constant in the rate law; it equals the rate when every concentration is 1."
+    },
+    {
+     "term": "Order",
+     "meaning": "The sum of the powers to which concentrations are raised in the rate law."
+    }
+   ],
+   "explain": "The rate law links rate to concentrations. For a reaction aA + bB → products, rate = k[A]ˣ[B]ʸ. The powers x and y are found only by experiment, and they need not equal the coefficients a and b. The overall order is x + y. Order can be zero, a whole number or a fraction. The rate constant k depends on temperature but not on concentration. Its unit depends on the order. For order n, the unit is (mol L⁻¹)¹⁻ⁿ s⁻¹. So a zero order reaction has k in mol L⁻¹ s⁻¹. A first order reaction has k in s⁻¹. A second order reaction has k in L mol⁻¹ s⁻¹.",
+   "remember": [
+    "Order must be found by experiment, not from the balanced equation.",
+    "Units of k: zero mol L⁻¹ s⁻¹; first s⁻¹; second L mol⁻¹ s⁻¹.",
+    "k depends on temperature and catalyst, not on concentration."
+   ],
+   "example": "If rate = k[A][B]², the order is 3 and k has the unit L² mol⁻² s⁻¹.",
+   "video": {
+    "title": "Chemical Kinetics 03 : Rate Law and Order Of Reaction JEE MAINS/NEET",
+    "url": "https://www.youtube.com/watch?v=4YLbhZtia1Q",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Isomerism in coordination compounds",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Isomers",
+     "meaning": "Compounds with the same molecular formula but different arrangements of atoms, so different properties."
+    },
+    {
+     "term": "Optical isomers",
+     "meaning": "Isomers that are mirror images of each other and cannot be placed exactly on top of one another."
+    }
+   ],
+   "explain": "Isomerism in complexes is of two broad kinds. Stereoisomerism has the same bonds but different arrangement in space. Geometrical isomers (cis and trans) occur in square planar [MX₂L₂] and octahedral [MX₂L₄] complexes. In cis, like ligands are next to each other, and in trans, opposite. Tetrahedral complexes do not show this. Optical isomers occur, for example, in octahedral [M(en)₃]. Structural isomerism has different bonds. Linkage isomers differ in the donor atom of an ambidentate ligand, like –NO₂ and –ONO. Coordination isomers swap ligands between cation and anion complexes. Ionisation isomers swap a ligand and a counter ion, like [Co(NH₃)₅Br]SO₄ and [Co(NH₃)₅SO₄]Br. Solvate (hydrate) isomers differ in the number of water molecules directly bound to the metal.",
+   "remember": [
+    "Stereo: geometrical (cis/trans) and optical. Structural: linkage, coordination, ionisation, solvate.",
+    "Tetrahedral complexes do not show geometrical isomerism.",
+    "Ionisation isomers give different ions in solution; test with AgNO₃ or BaCl₂."
+   ],
+   "example": "",
+   "video": {
+    "title": "Isomerism in Coordination Compounds",
+    "url": "https://www.youtube.com/watch?v=KoavESyfFGI",
+    "source": "YouTube: Najam Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Named reactions of haloalkanes (Finkelstein, Swarts, Wurtz, Grignard)",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Halogen exchange",
+     "meaning": "A reaction that swaps one halogen atom in a compound for another."
+    },
+    {
+     "term": "Organometallic compound",
+     "meaning": "A compound with a bond between carbon and a metal."
+    }
+   ],
+   "explain": "Finkelstein reaction: an alkyl chloride or bromide is heated with NaI in dry acetone to give an alkyl iodide. NaCl or NaBr is not soluble in acetone, so it separates and drives the reaction forward. Swarts reaction: an alkyl chloride or bromide is heated with a metal fluoride such as AgF, Hg₂F₂, CoF₂ or SbF₃ to give an alkyl fluoride. Wurtz reaction: alkyl halide and sodium metal in dry ether give a higher alkane with double the carbon chain, 2R–X + 2Na → R–R + 2NaX. Wurtz–Fittig reaction uses an aryl halide with an alkyl halide to give an alkylbenzene. Grignard reagent: an alkyl or aryl halide reacts with magnesium in dry ether to form R–MgX.",
+   "remember": [
+    "Finkelstein: R–Cl/Br + NaI (dry acetone) → R–I + NaCl/NaBr.",
+    "Swarts: R–Cl + AgF (or Hg₂F₂, CoF₂, SbF₃) → R–F.",
+    "Wurtz: 2R–X + 2Na (dry ether) → R–R + 2NaX."
+   ],
+   "example": "CH₃CH₂Br + NaI (dry acetone) → CH₃CH₂I + NaBr.",
+   "video": {
+    "title": "Best Trick for Named Reactions - Haloalkanes and Haloarenes | Class 12th Organic Chemistry",
+    "url": "https://www.youtube.com/watch?v=IbUVBrIOTnk",
+    "source": "YouTube: Next Toppers - 12th Science"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Lucas test and oxidation of alcohols",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Lucas reagent",
+     "meaning": "A mixture of concentrated HCl and anhydrous ZnCl₂ used to tell types of alcohol apart."
+    },
+    {
+     "term": "Oxidation",
+     "meaning": "Increase in oxygen content or loss of hydrogen from a compound."
+    }
+   ],
+   "explain": "Lucas test: Shake the alcohol with Lucas reagent at room temperature. The alcohol is converted to a chloroalkane, which does not mix with the reagent, so the solution turns cloudy. Tertiary alcohols turn cloudy immediately. Secondary alcohols react more slowly, so cloudiness appears only after some time. Primary alcohols give no cloudiness at room temperature. This follows the order of carbocation stability. Oxidation: a primary alcohol is oxidised first to an aldehyde and then to a carboxylic acid. Strong agents like acidified KMnO₄ take it all the way to the acid. PCC (pyridinium chlorochromate) stops at the aldehyde. A secondary alcohol gives a ketone. A tertiary alcohol resists oxidation, but under severe conditions it breaks into smaller acids. When vapours of primary or secondary alcohols pass over copper at 573 K, they lose hydrogen; tertiary alcohols lose water instead.",
+   "remember": [
+    "Lucas: 3° turbid at once, 2° turbid after some time, 1° none at room temperature.",
+    "1° alcohol → aldehyde (PCC) → acid (KMnO₄); 2° → ketone; 3° resists.",
+    "Cu at 573 K: 1° gives aldehyde, 2° gives ketone, 3° gives alkene."
+   ],
+   "example": "",
+   "video": {
+    "title": "Alcohols, Phenols n Ethers 06 : Properties of Alcohols 2 : Lucas Test JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=omkLiGrJ7lc",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech202.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Hofmann bromamide degradation",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Amide",
+     "meaning": "A compound with the –CONH₂ group."
+    },
+    {
+     "term": "Degradation",
+     "meaning": "A reaction that makes a molecule smaller, here by removing one carbon."
+    }
+   ],
+   "explain": "Hofmann bromamide reaction makes a primary amine from an amide. The amide is treated with bromine in aqueous or ethanolic sodium hydroxide. In the reaction, the alkyl or aryl group migrates from the carbonyl carbon to nitrogen. The carbonyl carbon is lost as carbonate. So the amine has one carbon fewer than the amide. R–CONH₂ + Br₂ + 4NaOH → R–NH₂ + Na₂CO₃ + 2NaBr + 2H₂O. This is useful for stepping down a series. For example, ethanamide gives methanamine, and benzamide gives aniline. The amine formed is always primary. Exam questions often ask for the amide that gives a given amine. Work backwards: add one carbon as –CONH₂ to the amine's group. For propanamine, the amide is butanamide.",
+   "remember": [
+    "R–CONH₂ + Br₂ + 4NaOH → R–NH₂ + Na₂CO₃ + 2NaBr + 2H₂O.",
+    "Amine has one carbon fewer than the amide; it is always primary.",
+    "Benzamide gives aniline."
+   ],
+   "example": "Which amide gives propanamine? Add one carbon: butanamide, CH₃CH₂CH₂CONH₂.",
+   "video": {
+    "title": "(L-11) Hoff-Mann-Bromamide-degradation || Amine preparation || with Mechanism || NEET JEE",
+    "url": "https://www.youtube.com/watch?v=9A4q2hJ_R50",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Classification of carbohydrates; di- and polysaccharides",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Carbohydrate",
+     "meaning": "A polyhydroxy aldehyde or ketone, or a compound that gives one on hydrolysis; for example sugar, starch."
+    },
+    {
+     "term": "Hydrolysis",
+     "meaning": "Breaking a compound into smaller parts by reaction with water."
+    },
+    {
+     "term": "Glycosidic linkage",
+     "meaning": "The C–O–C link joining two monosaccharide units through an oxygen atom."
+    }
+   ],
+   "explain": "Carbohydrates are grouped by what they give on hydrolysis. Monosaccharides, such as glucose, fructose and ribose, cannot be broken into simpler sugars. Oligosaccharides give two to ten monosaccharide units. Disaccharides are the commonest, giving two. Polysaccharides, like starch, cellulose and glycogen, give many units. Sucrose is a disaccharide of α-D-glucose and β-D-fructose, joined through C1 of glucose and C2 of fructose. Both reducing groups are tied up in the link, so sucrose is non-reducing. Its hydrolysis gives invert sugar, a mixture that turns light the opposite way. Maltose consists of two α-D-glucose units, linked C1 to C4, and it is reducing. Starch has amylose (15–20%, straight chain, water soluble) and amylopectin (80–85%, branched, insoluble). Glycogen is stored in animals. Cellulose forms plant cell walls.",
+   "remember": [
+    "Sucrose = α-D-glucose + β-D-fructose (C1–C2 link); non-reducing; hydrolysis gives invert sugar.",
+    "Starch = amylose (15–20%, linear) + amylopectin (80–85%, branched).",
+    "Maltose has two glucose units and is reducing; glycogen is the animal storage form."
+   ],
+   "example": "",
+   "video": {
+    "title": "Carbohydrates - Biomolecules | Class 12 Chemistry Chapter 10 | CBSE 2025-26",
+    "url": "https://www.youtube.com/watch?v=K0mxoFS9Xf4",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Proteins: peptide bond, structure and denaturation",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Peptide bond",
+     "meaning": "The –CO–NH– link formed when the –COOH of one amino acid joins the –NH₂ of another."
+    },
+    {
+     "term": "Polypeptide",
+     "meaning": "A long chain of many amino acids joined by peptide bonds."
+    },
+    {
+     "term": "Enzyme",
+     "meaning": "A biological catalyst, almost always a protein, that speeds up a specific reaction in living things."
+    }
+   ],
+   "explain": "Proteins are polymers of about twenty α-amino acids, joined by peptide bonds. Proteins are described at four levels. The primary structure is the sequence of amino acids. Changing even one amino acid can change the protein's behaviour. The secondary structure is the local folding, held by hydrogen bonds between N–H and C=O groups. It has two forms: the α-helix and the β-pleated sheet. The tertiary structure is the overall 3-D folding of the whole chain. The quaternary structure is the arrangement of several chains together. Fibrous proteins, such as keratin, are thread-like and insoluble. Globular proteins, such as insulin and albumin, are spherical and usually water soluble. Denaturation is the loss of the secondary and tertiary structure through heat, acid or other changes. The primary structure stays intact. Boiling an egg is an example.",
+   "remember": [
+    "Peptide bond: –CO–NH–; formed between –COOH and –NH₂ of two amino acids.",
+    "Primary = sequence; secondary = α-helix/β-sheet; tertiary = 3-D fold; quaternary = several chains.",
+    "Denaturation destroys secondary and tertiary structure, not primary; e.g. boiling an egg."
+   ],
+   "example": "",
+   "video": {
+    "title": "Protein - Biomolecules | Class 12 Chemistry Chapter 10 | CBSE 2025-26",
+    "url": "https://www.youtube.com/watch?v=6J6gS8Z4uaE",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Reactions of aniline",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Acylation",
+     "meaning": "Replacing an N–H hydrogen of an amine with an acyl group, such as CH₃CO–."
+    },
+    {
+     "term": "Anilinium ion",
+     "meaning": "C₆H₅NH₃⁺, formed when aniline takes up a proton in strong acid."
+    }
+   ],
+   "explain": "Aniline's –NH₂ group pushes electrons into the ring, so it is strongly activating and directs to ortho and para positions. Bromine water at room temperature gives a white precipitate of 2,4,6-tribromoaniline. It does not stop at one bromine. To get a single product, protect the –NH₂ by acetylation, which gives acetanilide. Acetanilide's lone pair is partly drawn toward the C=O, so the ring is less activated. Do the substitution, then hydrolyse to recover the amine. Direct nitration with acids gives a mixture that includes the meta product, because in acid, aniline forms the anilinium ion, which is meta directing. Protection avoids this. Sulphonation gives sulphanilic acid. Aniline does not undergo Friedel–Crafts reaction, as it forms a salt with AlCl₃.",
+   "remember": [
+    "Aniline + Br₂ water → white ppt of 2,4,6-tribromoaniline.",
+    "Protect –NH₂ by acetylation to control nitration and bromination.",
+    "Aniline fails Friedel–Crafts; it forms a salt with AlCl₃."
+   ],
+   "example": "",
+   "video": {
+    "title": "Amines one shot class 12th organic chemistry, amines one shot class 12th organic for boards 2024",
+    "url": "https://www.youtube.com/watch?v=hY4A32slNwk",
+    "source": "YouTube: Munil Sir"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Molecularity, elementary steps and mechanism",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Elementary reaction",
+     "meaning": "A single-step reaction in which molecules collide and change directly into products."
+    },
+    {
+     "term": "Intermediate",
+     "meaning": "A species formed in one step of a mechanism and used up in a later step."
+    }
+   ],
+   "explain": "Many reactions occur in several small steps rather than one. The sequence is the reaction mechanism. Each step is an elementary reaction. Molecularity is the number of species colliding in an elementary step. It is a whole number: 1 (unimolecular), 2 (bimolecular) or rarely 3 (termolecular). Molecularity applies only to an elementary step, never to a complex reaction. Order is found by experiment and can be zero or fractional. For a complex reaction, the slowest step is the rate-determining step. It controls the overall rate. So the rate law contains only the species in that step, plus any that form its reactants.",
+   "remember": [
+    "Molecularity is never zero or fractional; order can be.",
+    "Molecularity is for elementary steps; order is for the overall reaction.",
+    "Slowest step is the rate-determining step."
+   ],
+   "example": "",
+   "video": {
+    "title": "Chemical Kinetics 09 : Molecularity of Reaction I Pseudo Order Reaction I Molecularity JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=GmFnROiHYE4",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "KMnO4, K2Cr2O7 and Mn/Cr chemistry",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Oxidising agent",
+     "meaning": "A substance that takes electrons from another and is itself reduced."
+    },
+    {
+     "term": "Chromite ore",
+     "meaning": "The mineral FeCr₂O₄, the main source of chromium compounds."
+    }
+   ],
+   "explain": "Potassium dichromate is made from chromite ore. The ore is fused with sodium carbonate in air to give sodium chromate. Acidifying turns yellow chromate into orange dichromate. Adding KCl gives orange crystals of K₂Cr₂O₇. In solution, chromate and dichromate change into each other with pH: acid gives dichromate (orange), alkali gives chromate (yellow). Potassium permanganate is made by fusing MnO₂ with KOH and an oxidising agent to give dark green K₂MnO₄. This disproportionates in acid or neutral solution into purple MnO₄⁻ and MnO₂. Both are strong oxidisers in acid. Dichromate: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O. Permanganate: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O.",
+   "remember": [
+    "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O; Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O.",
+    "Cr₂O₇²⁻ (orange) ⇌ CrO₄²⁻ (yellow): acid gives dichromate, base gives chromate.",
+    "K₂MnO₄ is green; MnO₄⁻ is purple."
+   ],
+   "example": "Fe²⁺ is oxidised to Fe³⁺ by MnO₄⁻: 5 Fe²⁺ react per MnO₄⁻, since MnO₄⁻ takes 5 electrons.",
+   "video": {
+    "title": "All Reactions of d and f Block Elements | Potassium Permanganate and Potassium Dichromate | Class 12",
+    "url": "https://www.youtube.com/watch?v=IZMyZ1n6pow",
+    "source": "YouTube: Bharat Panchal - Chemistry Guruji 2.0"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Other haloalkane preparation and reaction items",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Halogenation",
+     "meaning": "A reaction that adds a halogen atom to a molecule."
+    },
+    {
+     "term": "Markovnikov's rule",
+     "meaning": "When HX adds to an unsymmetrical alkene, the halogen goes to the carbon holding fewer hydrogens."
+    }
+   ],
+   "explain": "This group covers the preparation and reactions of haloalkanes not placed under another heading. To prepare haloalkanes from alcohols, use HCl with ZnCl₂ (Lucas reagent), PCl₅, PCl₃ or SOCl₂. Thionyl chloride is preferred because the by-products SO₂ and HCl are gases, which escape and leave a pure product. Alkenes add HX following Markovnikov's rule, to give the haloalkane. Free-radical halogenation of alkanes gives mixtures, so it is not a good preparation. Halogen exchange gives iodides and fluorides. Haloalkanes react with aqueous KOH to give alcohols, with alcoholic KOH to give alkenes, with KCN to give nitriles, with NH₃ to give amines, and with Na to give alkanes. With Mg, they give Grignard reagents.",
+   "remember": [
+    "Best preparation of R–Cl from R–OH: SOCl₂, since by-products are gases.",
+    "Reactivity of alcohols with a given halogen acid: 3° > 2° > 1°.",
+    "Alkene + HX follows Markovnikov's rule."
+   ],
+   "example": "",
+   "video": {
+    "title": "Haloalkanes and Haloarenes Class 12 One Shot | CBSE 12th Chapter-6 Rapid Revision | Board Exam 2026",
+    "url": "https://www.youtube.com/watch?v=SUOBNBE-wBI",
+    "source": "YouTube: Next Toppers - 12th Science"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Acidity of alcohols and phenols",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Phenol",
+     "meaning": "A compound with an –OH group attached directly to a benzene ring."
+    },
+    {
+     "term": "Alkoxide / phenoxide",
+     "meaning": "The negative ion formed when an alcohol or phenol gives away its hydrogen as H⁺."
+    },
+    {
+     "term": "Resonance",
+     "meaning": "Spreading of charge over several atoms, which stabilises an ion."
+    }
+   ],
+   "explain": "Alcohols and phenols are weak acids. They react with sodium metal to give hydrogen and the alkoxide or phenoxide. Phenols are more acidic than alcohols. The reason lies in the ions they form. In a phenoxide ion, the negative charge on oxygen spreads into the benzene ring by resonance. This stabilises the ion, so phenol loses H⁺ more easily. In an alkoxide, charge is stuck on oxygen. Alkyl groups push electrons towards oxygen, making it even less able to hold a negative charge. So acidity of alcohols falls: primary > secondary > tertiary. Alcohols are weaker acids than water. Electron withdrawing groups such as –NO₂ on the ring increase the acidity of phenol, particularly at ortho and para positions. Electron donating groups, like –CH₃, decrease it.",
+   "remember": [
+    "Acidity order: phenol > water > primary > secondary > tertiary alcohol.",
+    "Phenol reacts with NaOH; alcohols do not.",
+    "–NO₂ at o- or p-position strengthens phenol as an acid; –CH₃ weakens it."
+   ],
+   "example": "",
+   "video": {
+    "title": "Alcohols , Phenols n Ethers 10 II Properties Of Phenols 1 : Acidic Nature Of Phenols JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=Q9bwDMbno3w",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech202.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Dehydration, hydration and mechanisms of alcohol reactions",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Dehydration",
+     "meaning": "Removing a water molecule from a compound."
+    },
+    {
+     "term": "Hydration",
+     "meaning": "Adding a water molecule across a double bond."
+    },
+    {
+     "term": "Protonation",
+     "meaning": "Attachment of H⁺ to a molecule."
+    }
+   ],
+   "explain": "Dehydration of alcohols with concentrated H₂SO₄ or H₃PO₄ gives alkenes. Ethanol heated at 443 K gives ethene. The mechanism has three steps. First, the –OH oxygen takes up H⁺ to form a protonated alcohol. Second, water leaves, forming a carbocation. This is the slow step. Third, a proton is lost from a neighbouring carbon, forming the alkene. Ease of dehydration is 3° > 2° > 1°, following carbocation stability. At a lower temperature of 413 K, ethanol forms ethoxyethane instead. Hydration is the reverse: an alkene adds water in acid. The proton adds first to give the more stable carbocation, then water attacks, following Markovnikov's rule. Hydroboration–oxidation gives alcohols by the opposite, anti-Markovnikov orientation.",
+   "remember": [
+    "Ethanol + conc. H₂SO₄: 443 K gives ethene; 413 K gives ethoxyethane.",
+    "Ease of dehydration: 3° > 2° > 1°.",
+    "Acid hydration of alkene follows Markovnikov's rule."
+   ],
+   "example": "",
+   "video": {
+    "title": "Alcohols ,Phenolsn Ethers 07 II Properties Of Alcohols 3 : Dehydration Of Alcohols JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=85mR5D9FdDk",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech202.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Gabriel synthesis and ammonolysis of alkyl halides",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Ammonolysis",
+     "meaning": "Reaction of a compound, here an alkyl halide, with ammonia."
+    },
+    {
+     "term": "Phthalimide",
+     "meaning": "A cyclic imide that has an acidic N–H and is used as a protected form of ammonia."
+    }
+   ],
+   "explain": "Ammonolysis: an alkyl halide is heated with an alcoholic solution of ammonia in a sealed tube. Ammonia replaces the halogen. The primary amine formed is also a nucleophile, so it reacts further. The result is a mixture of primary, secondary and tertiary amines, plus a quaternary ammonium salt. Using a large excess of ammonia favours the primary amine. Gabriel phthalimide synthesis gives a pure primary amine. Phthalimide is treated with ethanolic KOH to make potassium phthalimide. This is heated with an alkyl halide, and then alkaline hydrolysis releases the primary amine. Because only one alkyl group can attach, no mixtures form. The limit is that aromatic primary amines cannot be made, because aryl halides resist nucleophilic attack by the phthalimide anion.",
+   "remember": [
+    "Ammonolysis gives a mixture of 1°, 2°, 3° amines and quaternary salt.",
+    "Gabriel gives only pure 1° aliphatic amines.",
+    "Gabriel cannot make aniline, as aryl halides resist nucleophilic substitution."
+   ],
+   "example": "",
+   "video": {
+    "title": "(L-9) Gabriel Phthalimide Synthesis || Chemical reaction with important points || NEET JEE",
+    "url": "https://www.youtube.com/watch?v=90pgwbGdyh0",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Mixed biomolecule questions (several classes together)",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Biomolecule",
+     "meaning": "A compound found in living things, such as carbohydrates, proteins, nucleic acids, vitamins and hormones."
+    },
+    {
+     "term": "Monomer",
+     "meaning": "A small unit that joins with many others to form a polymer."
+    }
+   ],
+   "explain": "Some questions combine different classes of biomolecules. It helps to link each class to its building block and bond. Polysaccharides are built from monosaccharides joined by glycosidic linkages. Proteins are built from amino acids joined by peptide bonds. Nucleic acids are built from nucleotides joined by phosphodiester bonds. Carbohydrates give energy, and starch is the plant store while glycogen is the animal store. Proteins form body structure, and almost all enzymes, which act as biocatalysts, are proteins. Nucleic acids store and pass on genetic information. Vitamins are needed in small amounts in the diet for normal growth and health. Hormones are chemical messengers that keep body activities in balance. Common comparison questions ask for differences between pairs, such as DNA and RNA, α-helix and β-sheet, starch and cellulose, or essential and non-essential amino acids. Draw a short table to organise each difference.",
+   "remember": [
+    "Link, monomer pairs: glycosidic (sugars), peptide (amino acids), phosphodiester (nucleotides).",
+    "Know the difference pairs: DNA vs RNA, fibrous vs globular, essential vs non-essential.",
+    "Starch and glycogen are storage polysaccharides; cellulose is structural."
+   ],
+   "example": "",
+   "video": {
+    "title": "Biomolecules | 30+ PYQ | Class 12 Chemistry| CBSE Board 2024-25 | Sourabh Raina",
+    "url": "https://www.youtube.com/watch?v=ayjmlZS9QUo",
+    "source": "YouTube: Sourabh Raina"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Raoult's law, ideal solutions and vapour pressure",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Vapour pressure",
+     "meaning": "The pressure of the vapour in balance with its liquid at a given temperature."
+    },
+    {
+     "term": "Volatile",
+     "meaning": "Evaporating easily; having a high vapour pressure."
+    },
+    {
+     "term": "Ideal solution",
+     "meaning": "A solution that obeys Raoult's law over the whole range of concentrations."
+    }
+   ],
+   "explain": "Every liquid keeps sending molecules into the vapour above it. These vapour molecules create the vapour pressure. In a mixture of two volatile liquids, each liquid contributes its own share. Raoult's law says the partial vapour pressure of a component equals its mole fraction times the vapour pressure of the pure liquid: p₁ = x₁p₁°. The total pressure is the sum of the partial pressures: p_total = p₁ + p₂. If the solute is non-volatile, only the solvent adds to the pressure, so the vapour pressure falls. The lowering depends on the mole fraction of the solute: (p₁° − p₁)/p₁° = x₂. In an ideal solution, the attraction between unlike molecules equals that between like molecules. Then mixing has ΔH = 0 and ΔV = 0.",
+   "remember": [
+    "p₁ = x₁p₁°; p_total = p₁° x₁ + p₂° x₂.",
+    "Relative lowering of vapour pressure = mole fraction of non-volatile solute.",
+    "Ideal solution: ΔH_mix = 0 and ΔV_mix = 0; example hexane and heptane."
+   ],
+   "example": "Pure solvent has p° = 100 mmHg. With solute mole fraction 0.1, relative lowering = 0.1, so new vapour pressure = 90 mmHg.",
+   "video": {
+    "title": "Solutions 02 I Vapour Pressure of Solution of Two Volatile Liquids - RAULT'S Law JEEMAINS/NEET",
+    "url": "https://www.youtube.com/watch?v=ltirLC4AD2E",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Phenols: preparation, electrophilic substitution and named reactions",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Electrophile",
+     "meaning": "A species that seeks electrons and attacks the electron-rich benzene ring."
+    },
+    {
+     "term": "Activating group",
+     "meaning": "A group on the ring that makes electrophilic substitution easier; –OH is one."
+    }
+   ],
+   "explain": "Phenol is prepared from haloarenes, from benzenesulphonic acid, from diazonium salts, and industrially from cumene. In the cumene process, cumene is oxidised by air to cumene hydroperoxide. Treating this with dilute acid gives phenol and acetone. Because –OH pushes electrons into the ring, phenol undergoes electrophilic substitution easily, at the ortho and para positions. Nitration with dilute HNO₃ gives o- and p-nitrophenol. Bromine water gives a white precipitate of 2,4,6-tribromophenol. Two named reactions: In Reimer–Tiemann, phenol is treated with chloroform and aqueous NaOH, then acidified, giving salicylaldehyde. In Kolbe's reaction, sodium phenoxide reacts with CO₂ under pressure, then acid gives salicylic acid.",
+   "remember": [
+    "Cumene process gives phenol and acetone.",
+    "Phenol + Br₂ water → white ppt of 2,4,6-tribromophenol.",
+    "Reimer–Tiemann: CHCl₃/NaOH → salicylaldehyde; Kolbe: CO₂ → salicylic acid."
+   ],
+   "example": "",
+   "video": {
+    "title": "Alcohol, Phenol and Ethers Class 12 RAPID REVISION | 12th Chemistry Chapter 7 One Shot | CBSE 2026",
+    "url": "https://www.youtube.com/watch?v=r8e5NTkQaw0",
+    "source": "YouTube: Next Toppers - 12th Science"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech202.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Pseudo first order reactions",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Hydrolysis",
+     "meaning": "Breaking up a compound by reacting it with water."
+    },
+    {
+     "term": "Ester",
+     "meaning": "An organic compound made from an acid and an alcohol, for example ethyl acetate, CH₃COOC₂H₅."
+    },
+    {
+     "term": "Large excess",
+     "meaning": "Far more of one reactant than is needed, so its amount hardly changes during the reaction."
+    }
+   ],
+   "explain": "Some reactions are really second order but behave as if they were first order. This happens when one reactant is present in a large excess. Its concentration hardly changes, so it acts as part of the rate constant. A standard example is the hydrolysis of ethyl acetate with acid present: CH₃COOC₂H₅ + H₂O → CH₃COOH + C₂H₅OH. The true rate law is rate = k[ester][H₂O]. Water is taken in large excess, so [H₂O] stays almost constant. For example, if 0.01 mol of ester reacts with 10 mol of water, 9.99 mol of water is still left at the end. So rate = k′[ester], where k′ = k[H₂O]. The reaction follows first order kinetics and is called pseudo first order. The inversion of cane sugar, with water and acid, is another example.",
+   "remember": [
+    "Pseudo first order: truly second order, but behaves as first order because one reactant is in large excess.",
+    "Ester hydrolysis in acid and inversion of cane sugar are standard examples.",
+    "k′ = k × [excess reactant], which stays almost constant."
+   ],
+   "example": "",
+   "video": {
+    "title": "Pseudo first order Reaction | CHEMICAL KINETICS | 12th",
+    "url": "https://www.youtube.com/watch?v=KdJ9UUaNTdc",
+    "source": "YouTube: Chemistry Champions by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Werner's theory and primary/secondary valency",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Complex (coordination compound)",
+     "meaning": "A compound in which a central metal ion is bound to a fixed number of ions or molecules around it."
+    },
+    {
+     "term": "Valency",
+     "meaning": "The combining power of an element, shown by how many bonds or charges it takes up."
+    }
+   ],
+   "explain": "In the 1890s, chemists were puzzled by compounds like CoCl₃·6NH₃. Alfred Werner explained them. He said a metal in a complex shows two kinds of valency. Primary valency is the charge on the metal ion, as in CoCl₃ where it is 3. It is ionisable. Negative ions that satisfy it can be precipitated, for example by silver nitrate. Secondary valency is the number of groups directly attached to the metal. It is non-ionisable, and it has fixed directions in space, which give the complex its shape. In cobalt(III) complexes, the secondary valency is six, so they are octahedral. A group can satisfy both valencies, like Cl⁻ in CoCl₃·5NH₃, where it is attached to the metal and also balances charge. Secondary valency equals the coordination number.",
+   "remember": [
+    "Primary valency = oxidation state; ionisable. Secondary valency = coordination number; non-ionisable.",
+    "Secondary valencies point in fixed directions, giving octahedral, tetrahedral or square planar shapes.",
+    "Chloride ions outside the square bracket precipitate as AgCl with AgNO₃; chlorides inside the bracket do not."
+   ],
+   "example": "CoCl₃·5NH₃ gives 2 mol AgCl per mole with AgNO₃. So one Cl is inside: [Co(NH₃)₅Cl]Cl₂.",
+   "video": {
+    "title": "Werner's Theory of Coordination Compounds",
+    "url": "https://www.youtube.com/watch?v=iZmsbQVOiJw",
+    "source": "YouTube: Najam Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Definition of transition elements and group 12",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "d-block",
+     "meaning": "Elements in the middle of the periodic table where the last electron enters a d orbital."
+    },
+    {
+     "term": "Transition element",
+     "meaning": "An element that has an incomplete d subshell in its atom or in any of its common ions."
+    }
+   ],
+   "explain": "The d-block covers groups 3 to 12 and sits between the s-block and p-block. Not every d-block element is a transition element. The definition is strict: a transition element has a partly filled d subshell either in the neutral atom or in one of its common ions. Look at zinc, cadmium and mercury in group 12. Their atoms have a full d¹⁰ configuration. Their usual ions, Zn²⁺, Cd²⁺ and Hg²⁺, are also d¹⁰. So they do not meet the definition. They are d-block elements but are generally not treated as transition elements. They also show weaker transition-type properties. Copper is a different case. Atomic Cu is 3d¹⁰4s¹, but Cu²⁺ is 3d⁹, which is incomplete. So copper counts as a transition element. Scandium counts, because its atom is 3d¹4s², with an incomplete d subshell.",
+   "remember": [
+    "Transition element: incomplete d subshell in atom or in a common ion.",
+    "Zn, Cd, Hg (group 12) are d-block but not transition elements.",
+    "Cu is a transition element because Cu²⁺ has 3d⁹."
+   ],
+   "example": "",
+   "video": {
+    "title": "d and f Block Elements Class 12 in One Shot | 12th Chemistry Chapter-4 Rapid Revision | CBSE 2026",
+    "url": "https://www.youtube.com/watch?v=fv0gRU99c04",
+    "source": "YouTube: Next Toppers - 12th Science"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Reduction reactions of carbonyls (Rosenmund, Clemmensen, Wolff-Kishner)",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Reduction",
+     "meaning": "Gain of hydrogen or loss of oxygen by a compound."
+    },
+    {
+     "term": "Catalyst poison",
+     "meaning": "A substance added deliberately to make a catalyst less active so that it does not push the reaction too far."
+    }
+   ],
+   "explain": "Rosenmund reduction prepares aldehydes. An acyl chloride is hydrogenated over palladium on barium sulphate. The catalyst is partly poisoned so that reduction stops at the aldehyde and does not continue to the alcohol. R–COCl + H₂ → R–CHO + HCl. The next two reactions convert a carbonyl C=O into CH₂ completely. In Clemmensen reduction, the carbonyl compound is heated with zinc amalgam and concentrated HCl. It suits compounds that are stable in acid. In Wolff–Kishner reduction, the carbonyl is first converted with hydrazine to a hydrazone. Then heating with KOH in ethylene glycol gives the alkane and nitrogen. It suits compounds that are stable in base. Both give R–CH₂–R′.",
+   "remember": [
+    "Rosenmund: RCOCl + H₂ (Pd–BaSO₄) → RCHO.",
+    "Clemmensen: C=O → CH₂ with Zn–Hg/conc. HCl (acid conditions).",
+    "Wolff–Kishner: C=O → CH₂ with NH₂NH₂, then KOH/ethylene glycol, heat (basic conditions)."
+   ],
+   "example": "Propanone + Zn–Hg/HCl → propane.",
+   "video": {
+    "title": "Aldehydes & Ketones 08 : Properties -3 : Reduction Of Aldehydes and Ketones JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=1hs9Sd_rg0M",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Electrolysis and Faraday's laws",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Electrolysis",
+     "meaning": "Using electricity to force a non-spontaneous chemical change in a molten or dissolved electrolyte."
+    },
+    {
+     "term": "Coulomb (C)",
+     "meaning": "The unit of electric charge; one ampere flowing for one second carries one coulomb."
+    }
+   ],
+   "explain": "In an electrolytic cell, an external source pushes electrons, driving a reaction that would not happen on its own. Faraday gave two laws. The first law says the amount of substance changed at an electrode grows in direct step with the total charge passed, Q = It (coulombs = amperes × seconds). The second law says that, for the same charge, the amounts of different substances set free are proportional to their equivalent weights (atomic mass ÷ electrons needed per ion). One faraday (F), about 96487 C, is the charge of one mole of electrons. To deposit one mole of Ag from Ag⁺ needs 1 F. For Cu²⁺ we need 2 F, as two electrons are involved per atom. Products can differ from expectation, because water may be oxidised or reduced instead.",
+   "remember": [
+    "Q = I × t; moles of electrons = Q ÷ 96487.",
+    "m = (M ÷ nF) × Q, where n is electrons per ion.",
+    "1 F = 96487 C mol⁻¹ is charge on 1 mole of electrons."
+   ],
+   "example": "Current of 2 A for 965 s passes 1930 C = 0.02 F, so it deposits 0.02 mol Ag (about 2.16 g).",
+   "video": {
+    "title": "ElectroChemistry 07 : Faraday's Laws Of Electrolysis with IIT Questions JEE MAINS/NEET",
+    "url": "https://www.youtube.com/watch?v=OrYmCoFB44Q",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Hinsberg, carbylamine and other amine tests",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Hinsberg's reagent",
+     "meaning": "Benzenesulphonyl chloride, C₆H₅SO₂Cl, used to tell the three classes of amine apart."
+    },
+    {
+     "term": "Isocyanide",
+     "meaning": "A foul-smelling compound with the group –N≡C, also called carbylamine."
+    }
+   ],
+   "explain": "Carbylamine test: warm a primary amine, aliphatic or aromatic, with chloroform and ethanolic KOH. It gives a foul-smelling isocyanide. Secondary and tertiary amines do not. So this is a test for primary amines. Hinsberg's test uses benzenesulphonyl chloride. A primary amine gives a sulphonamide whose N–H is acidic, so it dissolves in alkali. A secondary amine gives a sulphonamide with no acidic hydrogen, which stays insoluble in alkali. A tertiary amine does not react. Nitrous acid (NaNO₂ + HCl) also helps tell them apart. Primary aliphatic amines give an alcohol with N₂ gas. Aromatic primary amines at 273–278 K give diazonium salts. With secondary and tertiary amines, nitrous acid reacts in other ways, and your textbook does not name the products.",
+   "remember": [
+    "Carbylamine: 1° amine + CHCl₃ + alc. KOH → foul-smelling RNC.",
+    "Hinsberg: 1° gives alkali-soluble product; 2° gives insoluble product; 3° no reaction.",
+    "HNO₂: 1° aliphatic → N₂ + alcohol; 1° aromatic at 273–278 K → diazonium salt."
+   ],
+   "example": "",
+   "video": {
+    "title": "All Distinguish Test in Organic Compounds Class 12 | 12th Organic Chemistry | CBSE 2026",
+    "url": "https://www.youtube.com/watch?v=t1PVsqLoeqo",
+    "source": "YouTube: Next Toppers - 12th Science"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Nucleophilic addition reactions of carbonyls",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Nucleophile",
+     "meaning": "A species with a lone pair of electrons that attacks an electron-poor atom."
+    },
+    {
+     "term": "Addition reaction",
+     "meaning": "A reaction in which a molecule adds across a double bond and the double bond is lost."
+    }
+   ],
+   "explain": "The carbon of C=O is slightly positive, so nucleophiles attack it. The attack pushes the double bond electrons onto oxygen, making an alkoxide intermediate. The carbon changes from flat sp² to tetrahedral sp³. Oxygen then picks up a proton to give the product. Common examples: Adding HCN gives cyanohydrins, in a reaction catalysed by a base. Adding sodium hydrogensulphite gives a crystalline addition product, useful for separating carbonyls. Adding alcohols gives hemiacetals and then acetals, with dry HCl. Ammonia derivatives such as hydroxylamine, hydrazine, phenylhydrazine and 2,4-dinitrophenylhydrazine (2,4-DNP) give C=N compounds, after losing water. Aldehydes react faster than ketones.",
+   "remember": [
+    "Attack on C=O carbon by Nu⁻, then protonation of O; carbon turns sp² to sp³.",
+    "HCN gives cyanohydrin; NaHSO₃ addition product purifies aldehydes; ROH with dry HCl gives acetal.",
+    "NH₂–Z derivatives (NH₂OH, 2,4-DNP, etc.) give C=N–Z compounds; 2,4-DNP products are coloured."
+   ],
+   "example": "CH₃CHO + HCN → CH₃CH(OH)CN (ethanal cyanohydrin).",
+   "video": {
+    "title": "Aldehydes & Ketones 06 : Properties -1 :Nucleophilic Addition - Addition of HCN ,Alcohols JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=PDd8LG1xze8",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Chelate effect and stability of complexes",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Chelate",
+     "meaning": "A ring-shaped complex formed when one ligand binds the metal through two or more donor atoms."
+    },
+    {
+     "term": "Stability constant",
+     "meaning": "A number showing how stable a complex is in solution; Ca²⁺ and Mg²⁺ complexes with EDTA have different values."
+    }
+   ],
+   "explain": "A ligand with two or more donor atoms can grip one metal ion at several points at once, like a claw. This forms a ring that includes the metal. Such a ligand is called a chelate ligand, and the number of donor atoms it uses is its denticity. Complexes with chelate rings are usually more stable than comparable complexes that have only unidentate ligands (ligands that bind through just one atom). This extra stability is called the chelate effect. Ethane-1,2-diamine (en) and oxalate are didentate (two donor atoms) chelating ligands. EDTA⁴⁻ is hexadentate: it binds through two nitrogen and four oxygen atoms. Water hardness is found by titration with Na₂EDTA, because Ca²⁺ and Mg²⁺ form stable EDTA complexes; their different stability constants let each ion be estimated separately. EDTA is also used to treat lead poisoning, and other chelating ligands remove excess copper and iron from the body.",
+   "remember": [
+    "Chelate effect: chelate rings make complexes more stable than similar ones with only unidentate ligands.",
+    "EDTA⁴⁻ is hexadentate: it binds through two N and four O donor atoms.",
+    "Na₂EDTA titration estimates water hardness; EDTA is also used to treat lead poisoning."
+   ],
+   "example": "",
+   "video": {
+    "title": "Q.what is chelate effect?( coordination compounds)",
+    "url": "https://www.youtube.com/watch?v=upqDCcKoFgw",
+    "source": "YouTube: TOMAR CHEMISTRY CLASSES INDORE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Elimination reactions of haloalkanes",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "β-hydrogen",
+     "meaning": "A hydrogen on the carbon next to the carbon bearing the halogen."
+    },
+    {
+     "term": "Alkene",
+     "meaning": "A hydrocarbon with a carbon–carbon double bond."
+    }
+   ],
+   "explain": "When a haloalkane with a β-hydrogen is heated with alcoholic KOH, it loses H and X from neighbouring carbons. This gives an alkene. It is called dehydrohalogenation, or β-elimination. For example, CH₃CH₂Br gives ethene. Where more than one alkene is possible, Zaitsev's (Saytzeff) rule applies. The preferred product is the more substituted alkene, the one with more alkyl groups on the double bond. For 2-bromobutane, but-2-ene is the major product, not but-1-ene. Substitution and elimination compete. Alcoholic KOH favours elimination, while aqueous KOH favours substitution to give an alcohol. A strong, bulky base and a higher temperature help elimination. Tertiary halides eliminate more easily than primary ones.",
+   "remember": [
+    "Alcoholic KOH: elimination to alkene. Aqueous KOH: substitution to alcohol.",
+    "Zaitsev rule: the more substituted alkene is the major product.",
+    "Elimination needs at least one β-hydrogen."
+   ],
+   "example": "2-bromobutane + alcoholic KOH → but-2-ene (major) + but-1-ene (minor).",
+   "video": {
+    "title": "E1 and E2 Elimintaion Reactions | Mechanism",
+    "url": "https://www.youtube.com/watch?v=L9VtDeIkPCg",
+    "source": "YouTube: Najam Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Ligands, coordination number and oxidation state",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Ligand",
+     "meaning": "An ion or molecule that donates a pair of electrons to the central metal atom in a complex."
+    },
+    {
+     "term": "Coordination sphere",
+     "meaning": "The central metal together with its ligands, written inside square brackets."
+    },
+    {
+     "term": "Denticity",
+     "meaning": "The number of donor atoms through which one ligand binds to the metal."
+    }
+   ],
+   "explain": "In [Co(NH₃)₆]³⁺, cobalt is the central metal ion and NH₃ molecules are ligands. Each ligand gives a lone pair to the metal. A unidentate ligand binds through one donor atom, like Cl⁻ or NH₃. A bidentate ligand binds through two, like ethane-1,2-diamine (en) or oxalate. EDTA is hexadentate. An ambidentate ligand can bind through either of two different atoms, like NO₂⁻ or SCN⁻. The coordination number is the number of donor atoms attached to the metal. It is six in [Co(NH₃)₆]³⁺. For a bidentate ligand, each counts as two. The oxidation state is the charge the metal would have if all ligands were removed with their electron pairs. It equals the complex's overall charge minus the total charge of the ligands.",
+   "remember": [
+    "Coordination number counts donor atoms, not ligands; en counts as 2.",
+    "Oxidation state = overall charge − sum of ligand charges.",
+    "Ambidentate ligands: NO₂⁻ (N or O) and SCN⁻ (S or N)."
+   ],
+   "example": "[Fe(CN)₆]⁴⁻: charge −4, six CN⁻ give −6, so Fe is +2. Coordination number is 6.",
+   "video": {
+    "title": "How to find coordination number? | How to find oxidation state? | Coordination Compounds",
+    "url": "https://www.youtube.com/watch?v=FtCHGI1soy8",
+    "source": "YouTube: Najam Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Nucleophilic substitution: SN1, SN2 and ambident nucleophiles",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Nucleophile",
+     "meaning": "A species with a lone pair that attacks a positively charged or electron-poor carbon."
+    },
+    {
+     "term": "Leaving group",
+     "meaning": "The atom or group that departs with the bonding electrons during substitution."
+    },
+    {
+     "term": "Carbocation",
+     "meaning": "An ion with a positively charged carbon that has only three bonds."
+    }
+   ],
+   "explain": "In nucleophilic substitution, a nucleophile replaces the halogen of a haloalkane. There are two paths. In SN2, the nucleophile attacks from the back while the halide leaves, in one step. The rate depends on both reactants, so it is second order. It is fastest for methyl halides, then primary halides, as they are least crowded, and the configuration is inverted. In SN1, the halide first leaves slowly, giving a carbocation. Then the nucleophile attacks it. The rate depends only on the haloalkane, so it is first order. It is fastest for tertiary halides, which give stable carbocations, and gives a racemic mixture. Ambident nucleophiles have two attacking sites. CN⁻ with KCN gives alkyl cyanide, while AgCN gives isocyanide. KNO₂ gives alkyl nitrite, and AgNO₂ gives nitroalkane.",
+   "remember": [
+    "SN2: one step, inversion, rate = k[RX][Nu]; order 3° < 2° < 1° < CH₃X.",
+    "SN1: two steps via carbocation, racemisation, rate = k[RX]; 3° > 2° > 1°.",
+    "Leaving group ability: I⁻ > Br⁻ > Cl⁻; polar protic solvents favour SN1."
+   ],
+   "example": "",
+   "video": {
+    "title": "Nucleophilic Substitution Reactions | SN1 Reaction and SN2 Reaction",
+    "url": "https://www.youtube.com/watch?v=VpFGcpYgwy8",
+    "source": "YouTube: Najam Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Williamson ether synthesis",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Alkyl halide",
+     "meaning": "A compound with a halogen atom bonded to an alkyl group, R–X."
+    },
+    {
+     "term": "Alkoxide",
+     "meaning": "The ion RO⁻, formed when an alcohol loses the hydrogen of its –OH, for example by reacting with sodium metal."
+    },
+    {
+     "term": "Elimination",
+     "meaning": "A reaction in which atoms are removed from neighbouring carbons, forming a double bond (an alkene)."
+    }
+   ],
+   "explain": "Williamson synthesis is a method to make ethers, especially unsymmetrical ones. An alkyl halide reacts with a sodium alkoxide. The alkoxide ion attacks the carbon carrying the halogen and replaces it, through an SN2 reaction. The general reaction is R–X + R′–ONa → R–O–R′ + NaX. For example, bromoethane and sodium methoxide give methoxyethane. Both symmetrical and unsymmetrical ethers can be made. There is an important limit. The alkyl halide should be primary, because alkoxides are also strong bases. With secondary halides, elimination competes with substitution, so some alkene forms. With tertiary halides, only an alkene forms and no ether is obtained. To make an ether with a tertiary group, like tert-butyl methyl ether, use sodium tert-butoxide with a primary halide such as CH₃Br, not the other way round.",
+   "remember": [
+    "Williamson: R–X + R′ONa → R–O–R′ + NaX (SN2).",
+    "Use a primary alkyl halide; with a tertiary halide, only an alkene forms.",
+    "Phenols give aryl alkyl ethers with sodium phenoxide and alkyl halide."
+   ],
+   "example": "CH₃CH₂Br + CH₃ONa → CH₃CH₂OCH₃ + NaBr (methoxyethane).",
+   "video": {
+    "title": "Williamson ether synthesis in organic chemistry | IIT JEE & NEET | Vineet Khatri Sir | ATP STAR Kota",
+    "url": "https://www.youtube.com/watch?v=qZuHU0Kf7jE",
+    "source": "YouTube: IIT JEE Prep by iQuanta"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech202.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Aldol condensation",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "α-hydrogen",
+     "meaning": "A hydrogen on the carbon directly next to the carbonyl group."
+    },
+    {
+     "term": "Enolate",
+     "meaning": "The negative ion formed when a base removes an α-hydrogen from a carbonyl compound."
+    }
+   ],
+   "explain": "Aldehydes and ketones that have at least one α-hydrogen can react with themselves in the presence of dilute alkali. The α-hydrogen is slightly acidic. A base removes it to form a carbanion (enolate). This attacks the carbonyl carbon of a second molecule. The product from an aldehyde is a β-hydroxy aldehyde, called an aldol. A ketone gives a β-hydroxy ketone, called a ketol. On heating, the aldol or ketol loses water easily to give an α,β-unsaturated carbonyl compound. This whole sequence is aldol condensation. For ethanal, 2CH₃CHO gives CH₃CH(OH)CH₂CHO, which on heating becomes CH₃CH=CHCHO (but-2-enal). If two different carbonyl compounds are used, the reaction is a cross aldol condensation, and it can give a mixture.",
+   "remember": [
+    "Needs at least one α-hydrogen; catalyst is dilute NaOH.",
+    "Aldehyde gives aldol (β-hydroxy aldehyde); ketone gives ketol; heating gives α,β-unsaturated carbonyl.",
+    "Cross aldol between two enolisable compounds gives a mixture of four products."
+   ],
+   "example": "",
+   "video": {
+    "title": "(L-30) Aldol Condensation || with Mechanism || Aldehyde ketones Chemical Rxn. || NEET JEE",
+    "url": "https://www.youtube.com/watch?v=FuS51DIbig8",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Colour, magnetic and catalytic properties and compounds",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "d–d transition",
+     "meaning": "Movement of an electron between two different d orbitals of a metal ion when it absorbs visible light."
+    },
+    {
+     "term": "Unpaired electron",
+     "meaning": "An electron that sits alone in an orbital, with no partner of opposite spin."
+    }
+   ],
+   "explain": "Most transition metal ions are coloured. In ions with unpaired d electrons, absorbing visible light moves an electron between d orbitals. The ion shows the colour of the light that is not absorbed. Ions with d⁰ or d¹⁰, such as Sc³⁺ or Zn²⁺, are colourless. Magnetic behaviour also comes from unpaired electrons. Such substances are paramagnetic, and the more unpaired electrons, the stronger the effect. The spin-only formula μ = √[n(n+2)], in Bohr magnetons (BM), estimates the moment, with n standing for the count of unpaired electrons. Transition metals and compounds are also good catalysts. Iron helps the Haber process, V₂O₅ the contact process, and nickel is used in hydrogenation. Variable oxidation states and surface adsorption help this.",
+   "remember": [
+    "Spin-only magnetic moment μ = √[n(n+2)] BM.",
+    "d⁰ and d¹⁰ ions are colourless and diamagnetic (e.g. Sc³⁺, Zn²⁺).",
+    "Catalysts: Fe (Haber), V₂O₅ (contact), Ni (hydrogenation)."
+   ],
+   "example": "Mn²⁺ is d⁵, so n = 5 and μ = √35 ≈ 5.92 BM.",
+   "video": {
+    "title": "Magnetic Properties and Formation of Coloured Ions | Class 12 Chemistry Chapter 4 | CBSE 2025-26",
+    "url": "https://www.youtube.com/watch?v=sp3PBMDcA7w",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Batteries and commercial cells",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Primary cell",
+     "meaning": "A cell that works until its reactants run out and then cannot be recharged."
+    },
+    {
+     "term": "Secondary cell",
+     "meaning": "A cell that can be recharged by passing current backwards through it."
+    }
+   ],
+   "explain": "Batteries are galvanic cells packed for practical use. Primary cells cannot be recharged. The dry cell, called the Leclanché cell, has a zinc container as anode and a graphite rod as cathode. The rod is surrounded by powdered MnO₂ and carbon, and the gap is filled with a moist paste of NH₄Cl and ZnCl₂. It gives about 1.5 V. The mercury cell, used in watches and hearing aids, keeps a steady 1.35 V because no ion concentration in solution changes. Secondary cells can be recharged. The lead storage battery has lead as anode and a lead grid packed with lead dioxide as cathode, in a 38% solution of sulphuric acid. On discharge, both electrodes form PbSO₄ and sulphuric acid is used up. On charging, the reactions are reversed. The nickel–cadmium cell is another rechargeable type; it lasts longer than the lead storage battery but costs more to make.",
+   "remember": [
+    "Lead storage anode: Pb; cathode: PbO₂; electrolyte about 38% H₂SO₄; PbSO₄ forms on both.",
+    "Dry cell: Zn anode, graphite cathode, about 1.5 V; not rechargeable.",
+    "Primary cells are not rechargeable; secondary cells are."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Chemistry | Electrochemistry | Primary Cell and Secondary Cell | Faraday's Law | NCERT Ch 3",
+    "url": "https://www.youtube.com/watch?v=Q_H_wX-0j6Q",
+    "source": "YouTube: Class 12 PCMB"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Fuel cells",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Fuel",
+     "meaning": "A substance that gives energy when it reacts, such as hydrogen or methane."
+    },
+    {
+     "term": "Catalyst",
+     "meaning": "A substance that speeds up a reaction without being used up."
+    }
+   ],
+   "explain": "Thermal power plants burn fuel to make steam, then use the steam to turn turbines, losing a lot of energy on the way. A fuel cell skips the burning. It converts the chemical energy of a fuel directly into electricity. In the hydrogen–oxygen fuel cell, the two gases are passed into porous carbon electrodes that hold a catalyst such as finely divided platinum or palladium. The electrolyte is concentrated aqueous NaOH. At the anode, hydrogen is oxidised: 2H₂ + 4OH⁻ → 4H₂O + 4e⁻. At the cathode, oxygen is reduced: O₂ + 2H₂O + 4e⁻ → 4OH⁻. The overall reaction is 2H₂ + O₂ → 2H₂O. The only product is water, so it is pollution free. Fuel cells run as long as reactants are supplied and are about 70% efficient, against about 40% for thermal plants. They powered the Apollo space programme.",
+   "remember": [
+    "Overall: 2H₂ + O₂ → 2H₂O; electrolyte is concentrated aqueous NaOH.",
+    "Fuel is supplied continuously, so the cell does not run down like a battery.",
+    "Advantages: about 70% efficiency, no pollution; water is the only product."
+   ],
+   "example": "",
+   "video": {
+    "title": "Fuel Cell and Its Advantage - Electrochemistry | Class 12 Chemistry Chapter 2 | CBSE 2025-26",
+    "url": "https://www.youtube.com/watch?v=4tcvO8nrMAw",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Nucleic acids: DNA, RNA, nucleosides and nucleotides",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Nucleoside",
+     "meaning": "A base joined to a sugar."
+    },
+    {
+     "term": "Nucleotide",
+     "meaning": "A nucleoside with a phosphate group attached; the repeating unit of a nucleic acid."
+    },
+    {
+     "term": "Base",
+     "meaning": "In a nucleic acid, a nitrogen-containing ring such as adenine, guanine, cytosine, thymine or uracil."
+    }
+   ],
+   "explain": "Nucleic acids carry the genetic information of living cells and direct protein making. They are polymers of nucleotides. A nucleoside is a nitrogen base joined to a sugar. Adding a phosphate group makes a nucleotide. Nucleotides link through phosphodiester bonds to form a chain. DNA has the sugar β-D-2-deoxyribose, and RNA has β-D-ribose. DNA has four bases: A for adenine, G for guanine, C for cytosine and T for thymine. In RNA, uracil (U) takes the place of thymine. Watson and Crick showed that DNA is a double helix. The two strands are held by hydrogen bonds between specific base pairs: A with T, and C with G. This is why the strands are complementary. RNA is usually single stranded. There are three types: messenger (m-RNA), ribosomal (r-RNA) and transfer (t-RNA).",
+   "remember": [
+    "DNA: deoxyribose, bases A, G, C, T, double helix; RNA: ribose, bases A, G, C, U, single strand.",
+    "Base pairing in DNA: A–T and C–G by hydrogen bonds.",
+    "Three RNA types: m-RNA, r-RNA, t-RNA."
+   ],
+   "example": "",
+   "video": {
+    "title": "Nucleic Acid - Biomolecules | Class 12 Chemistry Chapter 10 | CBSE 2025-26",
+    "url": "https://www.youtube.com/watch?v=4g35w5e7tG4",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Ethers: cleavage with HI and reactions",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Cleavage",
+     "meaning": "Breaking of a bond in a molecule."
+    },
+    {
+     "term": "Anisole",
+     "meaning": "Methoxybenzene, an aromatic ether with the formula C₆H₅OCH₃."
+    }
+   ],
+   "explain": "The C–O bond in ethers is quite strong, so ethers are fairly unreactive. They split only with a strong acid such as HI or HBr, on heating. The reaction first protonates the ether oxygen. Then the halide ion attacks. For ethers with two different primary or secondary alkyl groups, the halide attacks the smaller group in SN2 fashion. So CH₃–O–C₂H₅ gives CH₃I and C₂H₅OH. With excess HI, the alcohol also changes into the iodide. If one group is tertiary, the halide ends up on the tertiary carbon, through an SN1 path. Aryl alkyl ethers like anisole give phenol and an alkyl iodide, as the aryl C–O bond does not break. Anisole also undergoes electrophilic substitution at ortho and para positions, such as Friedel–Crafts reactions.",
+   "remember": [
+    "Cleavage with HI: smaller alkyl group gets the iodine (SN2); tertiary alkyl gets it by SN1.",
+    "Anisole + HI → phenol + CH₃I.",
+    "Anisole: –OCH₃ directs electrophiles to ortho and para positions."
+   ],
+   "example": "CH₃OC₂H₅ + HI → CH₃I + C₂H₅OH; with excess HI the C₂H₅OH becomes C₂H₅I.",
+   "video": {
+    "title": "(L-34) Ether Chemical Reactions | C-O Bond Cleavage | Rxn. with H-X | With Mechanism | JEE NEET",
+    "url": "https://www.youtube.com/watch?v=bPaD5WB2_gA",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech202.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Arrhenius equation, activation energy and temperature effect",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Activation energy (Ea)",
+     "meaning": "The minimum extra energy colliding molecules must have for a collision to give products."
+    },
+    {
+     "term": "Collision frequency",
+     "meaning": "The number of collisions per second in each unit volume of the reacting mixture."
+    }
+   ],
+   "explain": "Reactions go faster when heated. For many reactions, the rate roughly doubles for every 10 K rise. Arrhenius explained this. Molecules must collide, and they must have energy of at least the activation energy, Ea, to react. Raising temperature increases the fraction of molecules with this energy. Arrhenius wrote k = A e^(−Ea/RT). Here A is the pre-exponential (frequency) factor, R is the gas constant and T is the temperature. Taking logs, ln k = ln A − Ea/RT. A graph of ln k against 1/T is a straight line with slope −Ea/R. Using two temperatures, log(k₂/k₁) = (Ea/2.303R)(1/T₁ − 1/T₂). A higher Ea gives a slower reaction. Also, collisions must have the right orientation.",
+   "remember": [
+    "k = A e^(−Ea/RT); slope of ln k vs 1/T is −Ea/R.",
+    "log(k₂/k₁) = (Ea/2.303R)(1/T₁ − 1/T₂).",
+    "Rate roughly doubles for a 10° rise near room temperature."
+   ],
+   "example": "",
+   "video": {
+    "title": "Chemical Kinetics 10 : Arrhenius Equation I Effect of Temperature on Rate of Reaction JEE/NEET I",
+    "url": "https://www.youtube.com/watch?v=uexnw54Cluk",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Depression in freezing point",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Freezing point",
+     "meaning": "The temperature at which the solid and liquid forms of a substance have the same vapour pressure."
+    },
+    {
+     "term": "Molal depression constant (K_f)",
+     "meaning": "The fall in freezing point for a 1 molal solution; it depends only on the solvent."
+    }
+   ],
+   "explain": "A liquid freezes at the temperature where it and its solid have the same vapour pressure. A dissolved non-volatile solute (one that does not turn into vapour) lowers the vapour pressure of the liquid, so the two become equal at a lower temperature. The freezing point falls. This fall is ΔT_f = T_f° − T_f. For dilute solutions it is proportional to molality: ΔT_f = K_f m. Rearranging with masses gives M₂ = (K_f × w₂ × 1000)/(ΔT_f × w₁), with w₁ in grams. A real-life use is antifreeze: ethylene glycol is added to the water in car radiators, and a 35% (by volume) mixture stays liquid down to about 255.4 K. K_f has units K kg mol⁻¹, and its value depends on the solvent only.",
+   "remember": [
+    "ΔT_f = K_f m; M₂ = 1000 K_f w₂ / (ΔT_f w₁).",
+    "Freezing point of solution is lower than that of pure solvent.",
+    "Use: ethylene glycol antifreeze stops the water in car radiators from freezing in cold weather."
+   ],
+   "example": "Water has K_f = 1.86 K kg mol⁻¹. A 0.1 molal solution freezes at ΔT_f = 1.86 × 0.1 = 0.186 K below 273 K.",
+   "video": {
+    "title": "Solutions 06 I Colligative Property - Depression in Freezing Point :Concept and Numericals JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=aMbnHVKiYWg",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Structure of glucose: cyclic form, anomers, optical activity",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Chiral centre",
+     "meaning": "A carbon bonded to four different groups, which makes optical isomers possible."
+    },
+    {
+     "term": "Hemiacetal",
+     "meaning": "A compound with an –OH and an –OR on the same carbon, formed from an aldehyde and an alcohol."
+    },
+    {
+     "term": "Anomers",
+     "meaning": "The two ring forms of glucose that differ only in the position of the –OH at C1."
+    }
+   ],
+   "explain": "Glucose has the formula C₆H₁₂O₆. In the open chain, it is a six-carbon straight chain with an –CHO at one end and five –OH groups. It has four chiral centres, so it shows optical activity. The natural form is D-(+)-glucose. The open chain could not explain some facts. For example, glucose does not give some typical aldehyde reactions. The cyclic structure explains this. The –OH on C5 attacks the aldehyde at C1, forming a six-membered ring with oxygen, called the pyranose form. The new –OH at C1 can lie on either side. These two forms are the α- and β-anomers. They differ only at C1. In solution, the two ring forms and the open chain form exist together in equilibrium.",
+   "remember": [
+    "Glucose: C₆H₁₂O₆, D-(+)-glucose; ring form is pyranose, drawn as a Haworth structure.",
+    "α and β anomers differ only at C1; the C1 –OH is the new hemiacetal –OH.",
+    "Glucose has 4 chiral centres; the five –OH groups are confirmed by acetylation to a pentaacetate."
+   ],
+   "example": "",
+   "video": {
+    "title": "Cyclic Structure of Glucose - Biomolecules - Chemistry Class 12",
+    "url": "https://www.youtube.com/watch?v=1Rs83yrlqlk",
+    "source": "YouTube: Ekeeda"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Diazonium salts: stability and reactions",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Diazonium salt",
+     "meaning": "A compound with the group –N₂⁺X⁻; the benzene one is C₆H₅N₂⁺Cl⁻."
+    },
+    {
+     "term": "Diazotisation",
+     "meaning": "Making a diazonium salt from a primary aromatic amine with nitrous acid at low temperature."
+    }
+   ],
+   "explain": "Aromatic primary amines react with NaNO₂ and HCl at 273–278 K to give diazonium salts. This is diazotisation. Benzenediazonium chloride is stable only at low temperature, but aryl diazonium salts are more stable than aliphatic ones because resonance spreads the charge into the ring. The diazo group is an excellent leaving group, leaving as N₂, so it can be replaced by many groups. With Cu(I) salts, it gives chloro-, bromo- and cyano-benzene (Sandmeyer reaction). Copper powder with HCl or HBr gives only chloro- or bromobenzene (Gattermann reaction), with a lower yield. KI gives iodobenzene. HBF₄ then heating gives fluorobenzene. Warm water gives phenol, and hypophosphorous acid gives benzene. Diazonium salts also couple with phenols and aromatic amines at the para position to give coloured azo dyes.",
+   "remember": [
+    "Diazotisation: ArNH₂ + NaNO₂ + HCl at 273–278 K → ArN₂⁺Cl⁻.",
+    "Sandmeyer: Cu₂Cl₂/HCl, Cu₂Br₂/HBr or CuCN gives Ar–Cl, Ar–Br, Ar–CN.",
+    "Coupling with phenol or aniline gives azo dyes (–N=N–)."
+   ],
+   "example": "C₆H₅N₂⁺Cl⁻ + KI → C₆H₅I + N₂ + KCl.",
+   "video": {
+    "title": "DIAZONIUM SALT in One Shot - All Concepts, Tricks & PYQs | Class 12 | NEET",
+    "url": "https://www.youtube.com/watch?v=sJ2-3pe_-2Y",
+    "source": "YouTube: Competition Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Chirality and optical isomerism",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Chiral carbon",
+     "meaning": "A carbon bonded to four different atoms or groups."
+    },
+    {
+     "term": "Enantiomers",
+     "meaning": "A pair of non-superimposable mirror image forms of a chiral molecule."
+    },
+    {
+     "term": "Optical activity",
+     "meaning": "The ability of a compound to rotate the plane of plane-polarised light."
+    }
+   ],
+   "explain": "Your left and right hands are mirror images but cannot be placed exactly on each other. Some molecules behave like this. A molecule that cannot be superimposed on its mirror image is chiral. Most often this is because it has a carbon with four different groups, such as C-2 of 2-bromobutane, which carries H, Br, CH₃ and C₂H₅. The two mirror forms are enantiomers. They have identical physical properties, except they rotate plane-polarised light in opposite directions. The dextrorotatory form (d or +) turns it to the right and the laevorotatory form (l or −) turns it to the left. An equal mixture of the two cancels out, so it shows no rotation and is called a racemic mixture. Reactions of chiral halides help prove mechanisms: SN2 gives inversion, while SN1 leads to racemisation.",
+   "remember": [
+    "Chiral carbon has four different groups; molecule has no plane of symmetry.",
+    "Racemic mixture: equal d and l forms; optically inactive; shown as (±) or dl.",
+    "SN2: inversion of configuration; SN1: racemisation (partial or complete)."
+   ],
+   "example": "2-chlorobutane has a chiral carbon (C-2), so it has two enantiomers.",
+   "video": {
+    "title": "Isomerism 09 || Opical Isomers 01 || Introduction : Chiral Centre and Enantiomers JEE MAINS / NEET",
+    "url": "https://www.youtube.com/watch?v=ZiPzgGVJDvY",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Vitamins and hormones",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Vitamin",
+     "meaning": "An organic compound needed in small amounts in the diet to stay healthy; its lack causes a deficiency disease."
+    },
+    {
+     "term": "Hormone",
+     "meaning": "A chemical messenger made by a gland and carried in the blood to a target organ."
+    },
+    {
+     "term": "Fat-soluble",
+     "meaning": "Dissolving in fats and oils, not in water; the vitamins A, D, E and K are of this type."
+    }
+   ],
+   "explain": "The body needs vitamins in small amounts but cannot make most of them. Vitamins are classed by solubility. A, D, E and K dissolve in fat and are stored in the body. B-group vitamins and C dissolve in water and are lost in urine. Apart from B₁₂, they cannot be stored, so the diet must supply them regularly. Each deficiency causes a disease. Lack of vitamin A causes xerophthalmia and night blindness. Lack of B₁ causes beri beri. Lack of C causes scurvy. Lack of D causes rickets in children. B₁₂ deficiency leads to pernicious anaemia. Hormones are made by endocrine glands and carried by blood to their target sites. By chemistry, some are steroids, such as oestrogens and androgens. Some are polypeptides, such as insulin. Some are amino acid derivatives, such as adrenaline (epinephrine) and thyroxine. Insulin lowers blood glucose, and glucagon raises it.",
+   "remember": [
+    "Fat-soluble: A, D, E, K. Water-soluble: B group and C.",
+    "A: xerophthalmia/night blindness; B₁: beri beri; C: scurvy; D: rickets; B₁₂: pernicious anaemia.",
+    "Hormone types: steroids, polypeptides (insulin), amino acid derivatives (thyroxine, adrenaline)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Vitamins in 7 minutes for NEET/JEE🔥| 4 marks✅ | Biomolecules",
+    "url": "https://www.youtube.com/watch?v=OciOdS4IK_0",
+    "source": "YouTube: Dr. Atharva Aggarwal (AIIMS B)"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Non-ideal solutions, deviations and azeotropes",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Azeotrope",
+     "meaning": "A liquid mixture that boils at one fixed temperature and gives vapour of the same composition as the liquid."
+    },
+    {
+     "term": "Deviation",
+     "meaning": "Difference between the real vapour pressure and what Raoult's law predicts."
+    }
+   ],
+   "explain": "Most real solutions do not follow Raoult's law. The reason lies in the forces between molecules. If the new A–B attractions are weaker than A–A and B–B, molecules escape more easily. Vapour pressure becomes higher than expected. This is positive deviation, and ΔH_mix is positive. Ethanol with acetone is an example. If A–B attractions are stronger, molecules escape less. Vapour pressure is lower than expected. This is negative deviation, and ΔH_mix is negative. Chloroform with acetone is an example. Some mixtures form azeotropes, which cannot be separated even by fractional distillation (repeated boiling and condensing in a tall column). A large positive deviation gives a minimum-boiling azeotrope, such as ethanol and water at about 95% ethanol by volume. A large negative deviation gives a maximum-boiling azeotrope, such as nitric acid and water at about 68% acid by mass.",
+   "remember": [
+    "Positive deviation: A–B forces weaker; ΔH_mix > 0; large deviation gives a minimum-boiling azeotrope.",
+    "Negative deviation: A–B forces stronger; ΔH_mix < 0; large deviation gives a maximum-boiling azeotrope.",
+    "Examples: ethanol–acetone (positive); chloroform–acetone (negative)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Solutions 04 I Ideal and Non-Ideal Solutions - Rault's Law : +ve Deviatioan and -ve Deviation",
+    "url": "https://www.youtube.com/watch?v=Lrn31fEY5uc",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Osmosis and osmotic pressure",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Semipermeable membrane",
+     "meaning": "A thin sheet that lets solvent molecules pass but blocks larger solute particles."
+    },
+    {
+     "term": "Osmosis",
+     "meaning": "Flow of solvent through a semipermeable membrane towards the more concentrated solution."
+    },
+    {
+     "term": "Isotonic",
+     "meaning": "Having the same osmotic pressure as another solution."
+    }
+   ],
+   "explain": "Put a sugar solution and pure water on two sides of a semipermeable membrane. Water moves into the sugar solution. This is osmosis. To stop the flow, we must apply pressure on the solution side. The extra pressure needed is the osmotic pressure, π. For dilute solutions, π = CRT, where C is molarity, R is the gas constant and T is temperature in kelvin. Since C = n/V, we can write πV = nRT. This gives molar mass: M₂ = w₂RT/(πV). Osmotic pressure is useful because it works even for large molecules like proteins and polymers. Isotonic solutions have equal osmotic pressure, so no net flow occurs. Red blood cells stay normal in 0.9% salt solution, which is isotonic with blood. Applying pressure larger than π reverses the flow, which is reverse osmosis, used in desalination.",
+   "remember": [
+    "π = CRT or πV = nRT; π in bar or atm.",
+    "Isotonic: same π; hypertonic: higher; hypotonic: lower.",
+    "Reverse osmosis needs pressure larger than π; used for seawater desalination."
+   ],
+   "example": "",
+   "video": {
+    "title": "Solutions 07 I Colligative Property -Osmotic Pressure :Concept and Numericals JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=EEnbajugGfg",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Oxidation states of transition metals",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Oxidation state",
+     "meaning": "The charge an atom would have if all its bonds were treated as fully ionic."
+    },
+    {
+     "term": "Disproportionation",
+     "meaning": "A reaction where the same species is both oxidised and reduced."
+    }
+   ],
+   "explain": "Transition metals show several oxidation states because the ns and (n−1)d electrons have very similar energies, so both can take part in bonding. In the 3d series the lowest common state is +2 (from losing the two 4s electrons). From Sc to Mn, the highest stable state equals the total of 4s and 3d electrons; for example, manganese goes from +2 up to +7. After Mn, high states become much less stable, so Fe to Zn do not reach that total. In a given metal, states usually differ by one unit, such as Fe²⁺ and Fe³⁺. This differs from p-block elements, which usually change by two. High oxidation states are common in oxides and fluorides. Mn²⁺ (d⁵) is stable. Sc shows only +3. Cu⁺ is not stable in water and disproportionates: 2Cu⁺ → Cu²⁺ + Cu. In groups 4 to 10, heavier elements are more stable in high states; Mo(VI) and W(VI) are more stable than Cr(VI).",
+   "remember": [
+    "Highest state equals the s + d electron count only up to Mn (+7); Mn shows +2 to +7.",
+    "Successive states differ by one unit in d-block, unlike p-block.",
+    "Cu⁺ disproportionates in water: 2Cu⁺ → Cu²⁺ + Cu."
+   ],
+   "example": "",
+   "video": {
+    "title": "8.2- d~Block elements , physical properties [Variable Oxidation States of transition elements ]",
+    "url": "https://www.youtube.com/watch?v=nxwnRJDHt2s",
+    "source": "YouTube: IPL CHEMISTRY"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Grignard reagent with carbonyls, CO2 and nitriles",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Grignard reagent",
+     "meaning": "An organomagnesium compound R–MgX, made from an alkyl halide and magnesium in dry ether."
+    },
+    {
+     "term": "Hydrolysis",
+     "meaning": "Breaking down a compound by reaction with water, often with acid."
+    }
+   ],
+   "explain": "Grignard reagent R–MgX has a carbon that behaves like a carbanion, so it attacks the carbonyl carbon. With methanal, it gives a primary alcohol after acidic hydrolysis. With any other aldehyde, it gives a secondary alcohol. With a ketone, it gives a tertiary alcohol. With carbon dioxide, it forms a carboxylate salt, and acid hydrolysis gives a carboxylic acid with one more carbon: R–MgX + CO₂ → R–COOMgX → R–COOH. With a nitrile, R′–C≡N, it gives an imine salt, and hydrolysis gives a ketone. Grignard reagents are destroyed by water, so the reactions must be done in dry ether. This makes them very useful for building longer carbon chains.",
+   "remember": [
+    "HCHO → 1° alcohol; other RCHO → 2° alcohol; ketone → 3° alcohol.",
+    "CO₂ → carboxylic acid; R′CN → ketone (after hydrolysis).",
+    "Use dry ether; Grignard reagent reacts with water."
+   ],
+   "example": "CH₃MgBr + CH₃CHO, then H₃O⁺ → CH₃CH(OH)CH₃ (propan-2-ol).",
+   "video": {
+    "title": "Revise Grignard Reagent Reactions & Mechanism in 6 Min | Paaras Thakur",
+    "url": "https://www.youtube.com/watch?v=7pWbvj_4S4Q",
+    "source": "YouTube: Canvas Classes"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Corrosion and its prevention",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Corrosion",
+     "meaning": "The slow eating away of a metal by reaction with air, water or other substances in its surroundings."
+    },
+    {
+     "term": "Sacrificial metal",
+     "meaning": "A more reactive metal that corrodes in place of the metal being protected."
+    }
+   ],
+   "explain": "Corrosion is the slow damage of metals by their surroundings. The best-known case is rusting of iron. It is an electrochemical process. In a water drop on the iron surface, one spot acts as anode and another as cathode. At the anode, iron is oxidised: Fe → Fe²⁺ + 2e⁻. At the cathode, dissolved oxygen is reduced in the presence of H⁺: O₂ + 4H⁺ + 4e⁻ → 2H₂O. Fe²⁺ is further oxidised by air to Fe³⁺, which forms hydrated ferric oxide, Fe₂O₃·xH₂O, called rust. Both oxygen and moisture are needed. To prevent rust, we can cover iron with paint or a layer of zinc (galvanisation). We can also attach a more reactive metal such as magnesium, which corrodes instead.",
+   "remember": [
+    "Rust is hydrated ferric oxide, Fe₂O₃·xH₂O; needs both oxygen and water.",
+    "Anode: Fe → Fe²⁺ + 2e⁻; cathode: O₂ + 4H⁺ + 4e⁻ → 2H₂O.",
+    "Prevention: barrier coating, galvanisation, sacrificial anodes such as Mg or Zn."
+   ],
+   "example": "",
+   "video": {
+    "title": "ELECTROCHEMISTRY-CORROSION| RUSTING OF IRON |CLASS 12TH CHEMISTRY",
+    "url": "https://www.youtube.com/watch?v=2pz3hPEbZuM",
+    "source": "YouTube: CHEM-STREE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Van't Hoff factor and abnormal molar mass",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Dissociation",
+     "meaning": "Breaking of a compound into smaller particles or ions in solution."
+    },
+    {
+     "term": "Association",
+     "meaning": "Joining of several solute molecules into a larger unit in solution."
+    }
+   ],
+   "explain": "Colligative formulas assume that each solute formula unit gives one particle. This fails for electrolytes and for some molecules. NaCl splits into Na⁺ and Cl⁻, so it gives nearly twice the particles expected. Ethanoic acid in benzene pairs up into dimers, so it gives fewer particles. Van't Hoff introduced the factor i to correct for this. i = normal molar mass ÷ observed molar mass. Also, i = observed colligative property ÷ calculated property, and i = total moles of particles after dissociation or association ÷ moles before. For dissociation i is greater than 1. For association i is less than 1. With no change, i = 1. The modified equations are ΔT_b = iK_b m, ΔT_f = iK_f m and π = iCRT.",
+   "remember": [
+    "i = normal molar mass ÷ observed (abnormal) molar mass.",
+    "Dissociation: i > 1. Association: i < 1. No change: i = 1.",
+    "Modified forms: ΔT_f = iK_f m, ΔT_b = iK_b m, π = iCRT."
+   ],
+   "example": "Complete dissociation of K₂SO₄ gives 2K⁺ + SO₄²⁻, so i is about 3. For NaCl i is about 2.",
+   "video": {
+    "title": "Solutions 08 I Van't Hoff Factor and Abnormal Molar Masses - Most Important Concept IIT JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=1b0tmhf8c3s",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Reactions of glucose",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Oxidation",
+     "meaning": "Gain of oxygen or loss of hydrogen; here, turning –CHO into –COOH."
+    },
+    {
+     "term": "Acetylation",
+     "meaning": "Replacing the –OH hydrogens by acetyl groups, –COCH₃."
+    }
+   ],
+   "explain": "Reactions of glucose helped scientists to find its structure. Heating with HI for a long time gives n-hexane. This shows all six carbons are in a straight chain. Reaction with hydroxylamine gives an oxime, and with HCN a cyanohydrin. These show a carbonyl group. Mild oxidation with bromine water gives gluconic acid. This shows that the carbonyl is an aldehyde, not a ketone, and that it is at the end of the chain. Strong oxidation with nitric acid gives saccharic acid, a dicarboxylic acid. This means a primary –OH is at the other end. Acetylation gives a pentaacetate, which proves the presence of five –OH groups. Glucose reduces Tollens' and Fehling's reagents, so it is a reducing sugar.",
+   "remember": [
+    "HI (long heating) → n-hexane: straight six-carbon chain.",
+    "Br₂ water → gluconic acid; HNO₃ → saccharic acid.",
+    "Acetic anhydride → pentaacetate: five –OH groups."
+   ],
+   "example": "",
+   "video": {
+    "title": "All Reactions of Glucose | Biomolecules for JEE Mains 2023",
+    "url": "https://www.youtube.com/watch?v=_N6ne9_s8AU",
+    "source": "YouTube: Simply Concise"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Zero order reactions",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Heterogeneous catalysis",
+     "meaning": "A catalyst working in a different phase from the reactants, for example a solid metal surface with gases."
+    }
+   ],
+   "explain": "A zero order reaction has a rate that does not depend on the concentration of the reactant. The rate stays constant: rate = k. Zero order behaviour is seen when something other than concentration limits the rate. For instance, the decomposition of ammonia on a hot platinum surface is zero order at high pressure. The metal surface is fully covered, so adding more gas changes nothing. The integrated equation is [R] = −kt + [R]₀. Plotting [R] against t gives a straight line with slope −k. Half-life comes from [R] = [R]₀/2, so t½ = [R]₀/2k. Unlike a first order reaction, the half-life is proportional to the initial concentration. The unit of k is mol L⁻¹ s⁻¹.",
+   "remember": [
+    "Zero order: rate = k; [R] = [R]₀ − kt.",
+    "t½ = [R]₀/2k, proportional to initial concentration.",
+    "Example: NH₃ decomposing on hot Pt surface at high pressure."
+   ],
+   "example": "",
+   "video": {
+    "title": "(L-9) Zero Order Reaction | Integrated Rate Law | Half Life | Chemical Kinetics By Arvind Arora",
+    "url": "https://www.youtube.com/watch?v=_16Dg3E6XXU",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Preparation of amines by reduction",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Nitro compound",
+     "meaning": "An organic compound with an –NO₂ group attached to carbon."
+    },
+    {
+     "term": "Nitrile",
+     "meaning": "An organic compound containing a –C≡N group."
+    }
+   ],
+   "explain": "Reduction adds hydrogen. Several nitrogen-containing groups can be reduced to amines. Nitro compounds are reduced to primary amines by hydrogen gas in the presence of Pd, Ni or Pt, or by metals in acid such as Sn or Fe with HCl. Iron scrap with HCl is preferred, because the FeCl₂ formed is hydrolysed and releases HCl, so only a little HCl is needed to start the reaction. This route makes aniline from nitrobenzene. Nitriles are reduced by LiAlH₄ or catalytic hydrogenation to primary amines. This route lengthens the carbon chain by one, since the nitrile has one extra carbon compared with the alkyl halide it was made from. Amides are also reduced to amines by LiAlH₄, with the same number of carbons.",
+   "remember": [
+    "C₆H₅NO₂ + Sn/HCl (or H₂/Pd) → C₆H₅NH₂.",
+    "R–C≡N + LiAlH₄ (or H₂/Ni) → R–CH₂–NH₂.",
+    "Reduction of amide with LiAlH₄ keeps carbon count; Hofmann degradation loses one."
+   ],
+   "example": "Ethyl bromide → ethyl cyanide (KCN) → propanamine (LiAlH₄): amine has one more carbon.",
+   "video": {
+    "title": "(L-8) Preparation of R-NH2 (Amines) By Reduction of R-NO2(Nitro Compound) || NEET JEE || By A. Arora",
+    "url": "https://www.youtube.com/watch?v=ACgrRiumGKE",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Elevation of boiling point",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Boiling point",
+     "meaning": "The temperature at which the vapour pressure of a liquid equals the outside pressure."
+    },
+    {
+     "term": "Molal elevation constant (K_b)",
+     "meaning": "The rise in boiling point for a 1 molal solution; it depends only on the solvent."
+    }
+   ],
+   "explain": "A liquid boils when its vapour pressure equals the atmospheric pressure. Adding a non-volatile solute lowers the vapour pressure. So the solution must be heated to a higher temperature to reach the same pressure. This rise is the elevation of boiling point, ΔT_b = T_b − T_b°. For dilute solutions, ΔT_b is proportional to molality: ΔT_b = K_b m. Since m = (w₂ × 1000)/(M₂ × w₁), where w₂ and M₂ are the mass and molar mass of solute and w₁ is the mass of solvent in grams, we get M₂ = (K_b × w₂ × 1000)/(ΔT_b × w₁). So a boiling point measurement lets us find the molar mass of the solute. The unit of K_b is K kg mol⁻¹.",
+   "remember": [
+    "ΔT_b = K_b m; unit of K_b is K kg mol⁻¹.",
+    "M₂ = 1000 K_b w₂ / (ΔT_b w₁), with w₁ in grams.",
+    "Boiling point of a solution is higher than that of the pure solvent."
+   ],
+   "example": "Water has K_b = 0.52 K kg mol⁻¹. A 0.1 molal solution of a non-volatile solute boils at 0.052 K higher than pure water.",
+   "video": {
+    "title": "Solutions 05 I Colligative Property - Elevation in Boiling Point : Concept and Numericals JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=i5rSNwv9v9s",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Physical properties of haloalkanes and haloarenes",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Dipole–dipole attraction",
+     "meaning": "The pull between the slightly positive end of one polar molecule and the slightly negative end of another."
+    },
+    {
+     "term": "Van der Waals forces",
+     "meaning": "Weak attractions between molecules, stronger when molecules are larger."
+    }
+   ],
+   "explain": "Haloalkanes have polar C–X bonds, so they have stronger forces than alkanes of similar size. Their boiling points are higher than alkanes with the same carbon count. For a given alkyl group, the boiling point rises in the order RCl < RBr < RI, since larger halogen atoms mean larger molecules and stronger van der Waals forces. Among isomers, boiling point falls with branching, because molecules become more compact. Haloalkanes dissolve poorly in water. To dissolve, they would have to break hydrogen bonds between water molecules, and they cannot replace them with equally strong ones. They dissolve well in organic solvents. In haloarenes, para isomers have higher melting points than ortho and meta, because they fit better in the crystal lattice.",
+   "remember": [
+    "Boiling point order: RF < RCl < RBr < RI; branching lowers it.",
+    "Haloalkanes are slightly soluble in water but dissolve in organic solvents.",
+    "Para isomers melt higher than ortho and meta because of better packing."
+   ],
+   "example": "",
+   "video": {
+    "title": "Haloalkanes | Physical & Chemical Properties of Haloalkanes | Class 12 Chemistry | Ashu Ghai Sir",
+    "url": "https://www.youtube.com/watch?v=KwsmKuu_E8g",
+    "source": "YouTube: Class 12 PCMB"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Alcohol conversions, reagents and other reactions",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Esterification",
+     "meaning": "The reaction of an alcohol with a carboxylic acid (or its derivative) to form an ester."
+    },
+    {
+     "term": "Reagent",
+     "meaning": "A chemical used to bring about a specific change in a compound."
+    }
+   ],
+   "explain": "This group collects reagent-based reactions of alcohols. With sodium, alcohols form sodium alkoxide and hydrogen. With carboxylic acids or acid chlorides they form esters, as in esterification. With HX, they give haloalkanes; HCl needs ZnCl₂, and HI reacts most readily. With PCl₃, PCl₅ or SOCl₂, they give chloroalkanes. Alcohols also arise from other routes. Aldehydes and ketones are reduced by NaBH₄ or LiAlH₄ to alcohols. Grignard reagents add to carbonyl compounds to give alcohols after hydrolysis. Alkenes give alcohols by acid-catalysed hydration or hydroboration–oxidation. Questions often ask you to convert one compound to another, so remember which reagent does which job.",
+   "remember": [
+    "R–OH + Na → R–ONa + ½H₂; R–OH + SOCl₂ → R–Cl (gaseous by-products).",
+    "LiAlH₄ or NaBH₄ reduces aldehydes and ketones to alcohols.",
+    "Grignard + HCHO gives 1° alcohol; + other aldehyde gives 2°; + ketone gives 3°."
+   ],
+   "example": "",
+   "video": {
+    "title": "Conversion Of Alcohol, Phenol & Ether | Chemistry | Class 12th Board",
+    "url": "https://www.youtube.com/watch?v=Rno4VJV4HbM",
+    "source": "YouTube: NCERT Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech202.pdf"
+   ],
+   "check": true,
+   "check_why": "Catch-all bucket of mixed questions; scope should be confirmed by the editor."
+  },
+  {
+   "name": "Haloarenes: reactivity and substitution",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Resonance",
+     "meaning": "Spreading of electrons over several atoms, which makes a molecule more stable."
+    },
+    {
+     "term": "Electrophilic substitution",
+     "meaning": "A reaction where an electron-seeking species replaces a hydrogen on the ring."
+    }
+   ],
+   "explain": "Haloarenes are much less reactive than haloalkanes towards nucleophilic substitution. In chlorobenzene, the lone pair on chlorine spreads into the ring by resonance. This gives the C–Cl bond some double bond character, making it stronger and harder to break. Also, the carbon attached to Cl is sp² hybridised, which pulls electrons more than sp³ does. Reactivity increases if an electron withdrawing group like –NO₂ is present at the ortho or para position. It stabilises the negative charge formed during attack. A nitro group at the meta position does not help. In electrophilic substitution, halogens are slightly deactivating but direct the new group to ortho and para positions. Nitration and halogenation of chlorobenzene give ortho and para products, with para major.",
+   "remember": [
+    "Haloarenes resist SN because of resonance and sp² carbon in C–X bond.",
+    "–NO₂ at o- or p-positions makes nucleophilic substitution easier; at m- it does not.",
+    "Halogens are deactivating but ortho/para directing in electrophilic substitution."
+   ],
+   "example": "Chlorobenzene becomes phenol only with aqueous NaOH at 623 K and 300 atm. A nitro group at o- or p- makes this much easier.",
+   "video": {
+    "title": "HaloAlkanes and HaloArenes 09 : Chemical Properties of HaloArene JEE/NEET",
+    "url": "https://www.youtube.com/watch?v=FTV4Z0jQFbE",
+    "source": "YouTube: Physics Wallah - Alakh Pandey"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Unreadable reaction scheme (chapter unknown)",
+   "ch": 0,
+   "terms": [],
+   "explain": "This item is an unreadable reaction scheme with no known chapter, so it is not in the current chapter list; check the syllabus and the question paper.",
+   "remember": [],
+   "example": "",
+   "video": {
+    "title": "ALL NAMING REACTIONS CLASS 12 CHEMISTRY TRICKS , TRICK FOR NAMING REACTIONS",
+    "url": "https://www.youtube.com/watch?v=134YUGak0po",
+    "source": "YouTube: Munil Sir"
+   },
+   "based_on": [],
+   "check": true,
+   "check_why": "Outside the current chapter list or unreadable; no explanation written."
+  },
+  {
+   "name": "Physical properties: boiling point, solubility, hydrogen bonding",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Hydrogen bond",
+     "meaning": "A strong attraction between a hydrogen bonded to oxygen and a lone pair on a nearby oxygen atom."
+    },
+    {
+     "term": "Alcohol",
+     "meaning": "A compound with an –OH group attached to a saturated carbon atom."
+    },
+    {
+     "term": "Ether",
+     "meaning": "A compound with an oxygen atom joined to two alkyl or aryl groups, R–O–R′."
+    }
+   ],
+   "explain": "Alcohols and phenols have an –OH group. Because O–H is polar, their molecules attract each other through hydrogen bonds. Breaking these bonds needs extra energy, so alcohols boil at much higher temperatures than hydrocarbons, haloalkanes or ethers of similar mass. Ethers have no O–H, so they cannot form hydrogen bonds with each other. Their boiling points are close to those of alkanes. Boiling point rises with the carbon chain length and falls with branching. Small alcohols such as methanol and ethanol mix freely with water, since their –OH groups hydrogen-bond with water molecules. As the hydrocarbon part grows, it resists water, so solubility falls. Ethers also dissolve somewhat in water, as their oxygen can accept hydrogen bonds from water.",
+   "remember": [
+    "For similar mass, alcohols boil much higher than ethers; ethers boil close to alkanes.",
+    "Solubility of alcohols in water decreases as the alkyl chain gets longer.",
+    "Hydrogen bonding explains high boiling point and water solubility of alcohols."
+   ],
+   "example": "Ethanol (C₂H₅OH) and methoxymethane (CH₃OCH₃) have the same formula, but ethanol boils far higher because of hydrogen bonding.",
+   "video": {
+    "title": "All Physical Properties | Organic Chemistry |jee |neet | Class 12 Chemistry | CBSE Board",
+    "url": "https://www.youtube.com/watch?v=qdEO_eW38mo",
+    "source": "YouTube: Sourabh Raina"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech202.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Cannizzaro reaction",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Disproportionation",
+     "meaning": "A reaction in which the same species is both oxidised and reduced."
+    },
+    {
+     "term": "Carboxylate",
+     "meaning": "The negative ion RCOO⁻ formed from a carboxylic acid."
+    }
+   ],
+   "explain": "Aldehydes with no α-hydrogen cannot take part in aldol condensation. Instead, with concentrated alkali, they react in a different way. Half of the aldehyde molecules are oxidised to a carboxylate salt, and the other half are reduced to an alcohol. This is the Cannizzaro reaction. It is a type of disproportionation. Examples of aldehydes with no α-hydrogen are methanal (HCHO) and benzaldehyde (C₆H₅CHO). With methanal: 2HCHO + NaOH (conc.) → CH₃OH + HCOONa. With benzaldehyde: 2C₆H₅CHO + NaOH (conc.) → C₆H₅CH₂OH + C₆H₅COONa. A quick way to remember: aldehyde with α-H gives aldol; aldehyde without α-H gives Cannizzaro.",
+   "remember": [
+    "Cannizzaro: aldehyde without α-H + conc. NaOH → alcohol + sodium carboxylate.",
+    "Examples: HCHO and C₆H₅CHO; the aldehyde is both oxidised and reduced.",
+    "α-H present means aldol; no α-H means Cannizzaro."
+   ],
+   "example": "",
+   "video": {
+    "title": "(L-34) Cannizzaro Reaction || With easy trick & Mechanism || JEE NEET AIIMS || By A. Arora",
+    "url": "https://www.youtube.com/watch?v=AG7oz50sue8",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Electronic configuration of d-block elements",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Electronic configuration",
+     "meaning": "The way electrons are arranged in the orbitals of an atom."
+    },
+    {
+     "term": "Half-filled and fully filled subshells",
+     "meaning": "Subshells with exactly one electron in every orbital, or with all orbitals holding two electrons; they are extra stable."
+    }
+   ],
+   "explain": "The general outer configuration of the 3d series is (n−1)d¹⁻¹⁰ ns¹⁻². The 4s orbital is filled before 3d, but when ions form, the 4s electrons leave first. Most elements follow the pattern. There are two well-known exceptions in the first series. Chromium is 3d⁵4s¹, not 3d⁴4s². Copper is 3d¹⁰4s¹, not 3d⁹4s². The reason is that half-filled (d⁵) and fully filled (d¹⁰) arrangements have extra stability, from symmetry and exchange energy. One electron moves from 4s to 3d to reach these. Then zinc is 3d¹⁰4s², with the d subshell already full. Because of the Cr and Cu exceptions, the 3d electron counts are Sc 1, Ti 2, V 3, Cr 5, Mn 5, Fe 6, Co 7, Ni 8, Cu 10 and Zn 10.",
+   "remember": [
+    "Cr = [Ar] 3d⁵4s¹ and Cu = [Ar] 3d¹⁰4s¹ are the two exceptions in 3d series.",
+    "General configuration: (n−1)d¹⁻¹⁰ ns¹⁻².",
+    "Electrons are removed from ns before (n−1)d when forming ions."
+   ],
+   "example": "Fe: [Ar] 3d⁶4s². Fe³⁺ loses the two 4s and one 3d electron, giving 3d⁵.",
+   "video": {
+    "title": "Position and Electronic Configurations of d-block Elements | Class 12 Chemistry Chapter 4 | 2025-26",
+    "url": "https://www.youtube.com/watch?v=Q5FHScXENRQ",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Nomenclature, classification and isomers of halogen compounds",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Haloalkane",
+     "meaning": "An alkane in which one or more hydrogen atoms are replaced by a halogen atom."
+    },
+    {
+     "term": "Haloarene",
+     "meaning": "An aromatic compound with a halogen atom attached directly to the benzene ring."
+    },
+    {
+     "term": "Functional group",
+     "meaning": "The atom or group that gives a compound its characteristic reactions."
+    }
+   ],
+   "explain": "Halogen compounds contain F, Cl, Br or I in place of hydrogen. They are classed by the number of halogen atoms: mono, di or poly. Haloalkanes are further grouped by the carbon holding the halogen. If it is attached to a carbon with one other carbon, the compound is primary (1°). With two other carbons it is secondary (2°), and with three it is tertiary (3°). In the IUPAC system, haloalkanes are named as halo-substituted alkanes, such as 2-chloropropane. Common names use the alkyl group, such as isopropyl chloride. A haloarene with one halogen, such as chlorobenzene, has the same common and IUPAC name. For dihalobenzenes, common names use o-, m- and p-, while IUPAC names use 1,2-, 1,3- and 1,4-. Isomers occur through chain differences and through position of the halogen. C₄H₉Br has four structural isomers: two primary, one secondary and one tertiary. Some haloalkanes show optical isomerism too.",
+   "remember": [
+    "1°, 2° and 3° halides depend on the carbon bearing the halogen.",
+    "C₄H₉Br has four structural isomers; one of them (2-bromobutane) is chiral.",
+    "IUPAC name: prefix chloro-, bromo-, iodo- with the position number."
+   ],
+   "example": "",
+   "video": {
+    "title": "Haloalkanes and Haloarenes | Basic Introduction | Classification | Nomenclature | Class 12 | Part 1",
+    "url": "https://www.youtube.com/watch?v=uzRkuTqVM7A",
+    "source": "YouTube: Najam Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Polyhalogen compounds (chloroform, DDT, freons)",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Anaesthetic",
+     "meaning": "A substance that makes a person lose feeling or consciousness during surgery."
+    },
+    {
+     "term": "Pesticide",
+     "meaning": "A chemical used to kill insects or other pests that harm crops."
+    }
+   ],
+   "explain": "Polyhalogen compounds have more than one halogen atom. Chloroform (CHCl₃) was once an anaesthetic. In air and light it slowly oxidises to a poisonous gas, phosgene, so it is stored in dark bottles filled to the brim. Iodoform (CHI₃) was used as an antiseptic, but its action is due to free iodine released from it. Carbon tetrachloride (CCl₄) was used in fire extinguishers and cleaning, but is harmful to the liver. Freons are chlorofluorocarbons, such as CCl₂F₂ (Freon 12). They are stable, non-toxic and easy to liquefy, so they were used as refrigerants and aerosol propellants. However, they reach the stratosphere and damage the ozone layer. DDT is a powerful insecticide, but it is not easily broken down and builds up in fat tissue, so it is now restricted.",
+   "remember": [
+    "Chloroform oxidises in air to poisonous phosgene; store in dark, full bottles.",
+    "Freons (CFCs) damage the ozone layer; Freon 12 is CCl₂F₂.",
+    "DDT does not break down easily and builds up in the food chain."
+   ],
+   "example": "",
+   "video": {
+    "title": "Polyhalogen Compounds - Haloalkanes and Haloarenes | Class 12 Chemistry Chapter 6 | CBSE 2025-26",
+    "url": "https://www.youtube.com/watch?v=H4CH1aJ58xI",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Amino acids",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "α-amino acid",
+     "meaning": "A compound with an amino group (–NH₂) and a carboxyl group (–COOH) on the same carbon."
+    },
+    {
+     "term": "Zwitterion",
+     "meaning": "A molecule that carries both a positive and a negative charge but is neutral overall."
+    },
+    {
+     "term": "Amphoteric",
+     "meaning": "Able to behave both as an acid and as a base."
+    }
+   ],
+   "explain": "Amino acids are the building blocks of proteins. In an α-amino acid, both the –NH₂ and –COOH groups sit on the same carbon, which also carries a side chain R and a hydrogen. About twenty different α-amino acids occur in proteins. They are named in short forms such as Gly for glycine. Ten of them are essential, meaning the body cannot make them, so they must come from food. The other ten are non-essential, and the body can make them. In water, the acidic –COOH gives H⁺ to the basic –NH₂. This gives a dipolar ion, the zwitterion, H₃N⁺–CH(R)–COO⁻. Because it has both acidic and basic groups, an amino acid is amphoteric. All amino acids except glycine are optically active, as they have a chiral carbon.",
+   "remember": [
+    "General structure: H₂N–CH(R)–COOH; exists as zwitterion H₃N⁺–CH(R)–COO⁻.",
+    "Essential amino acids cannot be made by the body; they come from food.",
+    "Glycine (R = H) is the only common amino acid that is not optically active."
+   ],
+   "example": "",
+   "video": {
+    "title": "Physical and Chemical Properties of Amino Acid - Biomolecules | Class 12 Chemistry Chapter 10 | CBSE",
+    "url": "https://www.youtube.com/watch?v=JRU-tunfcm0",
+    "source": "YouTube: Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Physical properties of amines",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Hydrogen bonding",
+     "meaning": "An attraction involving a hydrogen bonded to N, O or F and a lone pair on a neighbouring atom."
+    },
+    {
+     "term": "Lone pair",
+     "meaning": "A pair of electrons on an atom that is not used in bonding."
+    }
+   ],
+   "explain": "Lower aliphatic amines such as methanamine are gases with a fishy smell. Higher ones are liquids or solids. Primary and secondary amines have N–H bonds, so they form hydrogen bonds with each other. Hence they boil higher than alkanes of similar mass. But nitrogen is less electronegative than oxygen, so N–H···N bonds are weaker than O–H···O. So amines boil lower than alcohols of similar mass. Tertiary amines have no N–H, so they boil lower than primary and secondary isomers. Boiling points of isomers follow: primary > secondary > tertiary. All three types can form hydrogen bonds with water through their lone pair, so lower amines dissolve in water. Solubility falls as the size of the alkyl group grows. Higher amines are not soluble in water.",
+   "remember": [
+    "Boiling point order for isomers: primary > secondary > tertiary amine.",
+    "Amines boil higher than alkanes but lower than alcohols of similar mass.",
+    "Lower amines dissolve in water; solubility falls as the alkyl part grows."
+   ],
+   "example": "",
+   "video": {
+    "title": "(L-14) Amine Physical properties || 12th Organic || JEE NEET || By Arvind Arora",
+    "url": "https://www.youtube.com/watch?v=M5cCu95Ayc8",
+    "source": "YouTube: VEDANTU NEET MADE EJEE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Concentration terms",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Solute",
+     "meaning": "The substance that dissolves, usually present in the smaller amount."
+    },
+    {
+     "term": "Solvent",
+     "meaning": "The substance that does the dissolving, usually present in the larger amount."
+    },
+    {
+     "term": "Mole",
+     "meaning": "A fixed large number of particles; the amount of substance used to count atoms or molecules."
+    }
+   ],
+   "explain": "Concentration tells us how much solute is present in a given amount of solution or solvent. Chemists use several measures. Mass percentage is mass of the component divided by total mass of solution, times 100. Mole fraction (x) is moles of one component divided by total moles of all components. Molarity (M) is moles of solute per litre of solution. Molality (m) is moles of solute per kilogram of solvent. For very dilute solutions we use parts per million (ppm). Molarity changes with temperature because the volume of a liquid expands when heated. Molality does not change, because mass stays the same. Mole fractions of all components add up to 1.",
+   "remember": [
+    "Molarity = moles of solute ÷ volume of solution in litres; unit mol L⁻¹.",
+    "Molality = moles of solute ÷ mass of solvent in kg; it is temperature independent.",
+    "Sum of mole fractions of all components in a solution is always 1."
+   ],
+   "example": "Dissolve 4 g NaOH (molar mass 40 g/mol) in water to make 500 mL. Moles = 4 ÷ 40 = 0.1. Molarity = 0.1 ÷ 0.5 = 0.2 M.",
+   "video": {
+    "title": "Solutions | Class 12 (L1) | Concentration terms",
+    "url": "https://www.youtube.com/watch?v=VTkOnF3AXqg",
+    "source": "YouTube: Pankaj Sir Chemistry"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Other electrochemistry items",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Half-cell",
+     "meaning": "One electrode dipped in its own solution; two half-cells joined make a complete cell."
+    },
+    {
+     "term": "Electrochemical series",
+     "meaning": "A table of half-cell reactions, arranged in order of their standard electrode potentials; it includes ions as well as elements."
+    }
+   ],
+   "explain": "This group covers mixed questions from Electrochemistry that do not fit one topic. Typical items use the electrochemical series. A metal with a lower (more negative) reduction potential pushes out a metal with a higher potential from its salt solution. So zinc displaces copper from copper sulphate. A metal with negative E° can displace hydrogen from dilute acids. You may be asked to write cell notation, which puts the anode on the left and cathode on the right, with a double line for the salt bridge: Zn | Zn²⁺ ‖ Cu²⁺ | Cu. Others ask to predict whether a reaction is feasible by checking that E°cell is positive.",
+   "remember": [
+    "A reaction is feasible if its E°cell is positive.",
+    "Cell notation: anode (left) | electrolyte ‖ electrolyte | cathode (right).",
+    "Metals with negative E° can liberate H₂ from dilute acids."
+   ],
+   "example": "",
+   "video": {
+    "title": "Electrochemistry Most Important Numericals board 2026 | Important Questions class 12th chemistry",
+    "url": "https://www.youtube.com/watch?v=4xKc2TYD_a8",
+    "source": "YouTube: Munil Sir"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "jeep2",
+ "name": "JEE Main Paper 2 (B.Arch / B.Planning)",
+ "checked": "8 Dec 2026",
+ "domains": [
+  "s3waas.gov.in",
+  "nta.nic.in",
+  "nta.ac.in"
+ ],
+ "page": "https://jeemain.nta.nic.in/question-papers-2025/",
+ "subjects": [
+  "Mathematics",
+  "Architecture Aptitude",
+  "Drawing Test",
+  "Planning"
+ ],
+ "note": "Only 2025 papers are on NTA's site, so this shows one year. Paper 2A (B.Arch) has Maths, Aptitude and a Drawing test on paper; Paper 2B (B.Planning) has Maths, Aptitude and Planning."
+}

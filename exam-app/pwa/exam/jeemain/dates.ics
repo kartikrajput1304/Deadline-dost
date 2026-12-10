@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JEE Main (B.E./B.Tech) dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jeemain-form1-formopens-20261024@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:JEE Main (B.E./B.Tech): form opens (Official)
+DESCRIPTION:Session 1: 24 Oct – 22 Nov 2026 (late fee window 23–26 Nov
+ ). Official date: confirm on the official website. https://jeemain.nta.ni
+ c.in Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:jeemain-form1-formcloses-20261122@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:JEE Main (B.E./B.Tech): form closes (Official)
+DESCRIPTION:Session 1: 24 Oct – 22 Nov 2026 (late fee window 23–26 Nov
+ ). Official date: confirm on the official website. https://jeemain.nta.ni
+ c.in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jeemain-admit1-admitcard-20270113@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:JEE Main (B.E./B.Tech): admit card (Official)
+DESCRIPTION:Session 1 admit card: 13 Jan 2027 (city slip 30 Dec 2026). Off
+ icial date: confirm on the official website. https://jeemain.nta.nic.in V
+ ia Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): admit card (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): admit card (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jeemain-exam1-exam-20270120@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270129
+SUMMARY:JEE Main (B.E./B.Tech): exam (Official)
+DESCRIPTION:Session 1: 20\, 21\, 22\, 23\, 24 and 28 Jan 2027. Official da
+ te: confirm on the official website. https://jeemain.nta.nic.in Via Deadl
+ ine Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jeemain-form2-formopens-20270105@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:JEE Main (B.E./B.Tech): form opens (Reported)
+DESCRIPTION:Session 2: 5 Jan – 3 Feb 2027\, late fee 4–7 Feb (tentativ
+ e schedule in the official bulletin). Reported date: confirm on the offic
+ ial website. https://jeemain.nta.nic.in Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:jeemain-form2-formcloses-20270203@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:JEE Main (B.E./B.Tech): form closes (Reported)
+DESCRIPTION:Session 2: 5 Jan – 3 Feb 2027\, late fee 4–7 Feb (tentativ
+ e schedule in the official bulletin). Reported date: confirm on the offic
+ ial website. https://jeemain.nta.nic.in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): form closes (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): form closes (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jeemain-corr2-correctionwindow-20270208@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:JEE Main (B.E./B.Tech): correction window (Reported)
+DESCRIPTION:Session 2 correction window: 8–10 Feb 2027 (tentative schedu
+ le in the official bulletin). Reported date: confirm on the official webs
+ ite. https://jeemain.nta.nic.in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): correction window (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): correction window (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jeemain-admit2-admitcard-20270325@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:JEE Main (B.E./B.Tech): admit card (Reported)
+DESCRIPTION:Session 2 admit card: 25 Mar 2027 (tentative schedule in the o
+ fficial bulletin). Reported date: confirm on the official website. https:
+ //jeemain.nta.nic.in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): admit card (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): admit card (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jeemain-exam2-exam-20270402@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270408
+SUMMARY:JEE Main (B.E./B.Tech): exam (Reported)
+DESCRIPTION:Session 2: 2–7 Apr 2027 (tentative schedule in the official 
+ bulletin). Reported date: confirm on the official website. https://jeemai
+ n.nta.nic.in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): exam (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main (B.E./B.Tech): exam (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

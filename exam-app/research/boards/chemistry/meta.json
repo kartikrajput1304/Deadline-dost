@@ -1,0 +1,910 @@
+{
+ "id": "chemistry",
+ "name": "Chemistry",
+ "board": "CBSE",
+ "cls": 12,
+ "code": "043",
+ "stream": "Science",
+ "max": 70,
+ "checked": "8 Dec 2026",
+ "syllabus": {
+  "label": "CBSE Chemistry syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Chemistry_SrSec_2025-26.pdf"
+ },
+ "pages": {
+  "qp": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+  "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme.html"
+ },
+ "units": [
+  {
+   "id": "1",
+   "name": "Solutions",
+   "ch": [
+    1
+   ]
+  },
+  {
+   "id": "2",
+   "name": "Electrochemistry",
+   "ch": [
+    2
+   ]
+  },
+  {
+   "id": "3",
+   "name": "Chemical Kinetics",
+   "ch": [
+    3
+   ]
+  },
+  {
+   "id": "4",
+   "name": "d and f Block Elements",
+   "ch": [
+    4
+   ]
+  },
+  {
+   "id": "5",
+   "name": "Coordination Compounds",
+   "ch": [
+    5
+   ]
+  },
+  {
+   "id": "6",
+   "name": "Haloalkanes and Haloarenes",
+   "ch": [
+    6
+   ]
+  },
+  {
+   "id": "7",
+   "name": "Alcohols, Phenols and Ethers",
+   "ch": [
+    7
+   ]
+  },
+  {
+   "id": "8",
+   "name": "Aldehydes, Ketones and Carboxylic Acids",
+   "ch": [
+    8
+   ]
+  },
+  {
+   "id": "9",
+   "name": "Amines",
+   "ch": [
+    9
+   ]
+  },
+  {
+   "id": "10",
+   "name": "Biomolecules",
+   "ch": [
+    10
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "1"
+   ],
+   "marks": 7
+  },
+  {
+   "units": [
+    "2"
+   ],
+   "marks": 9
+  },
+  {
+   "units": [
+    "3"
+   ],
+   "marks": 7
+  },
+  {
+   "units": [
+    "4"
+   ],
+   "marks": 7
+  },
+  {
+   "units": [
+    "5"
+   ],
+   "marks": 7
+  },
+  {
+   "units": [
+    "6"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "7"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "8"
+   ],
+   "marks": 8
+  },
+  {
+   "units": [
+    "9"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "10"
+   ],
+   "marks": 7
+  }
+ ],
+ "chapters": {
+  "1": "Solutions",
+  "2": "Electrochemistry",
+  "3": "Chemical Kinetics",
+  "4": "d and f Block Elements",
+  "5": "Coordination Compounds",
+  "6": "Haloalkanes and Haloarenes",
+  "7": "Alcohols, Phenols and Ethers",
+  "8": "Aldehydes, Ketones and Carboxylic Acids",
+  "9": "Amines",
+  "10": "Biomolecules"
+ },
+ "years": {
+  "2022": {
+   "max": 35,
+   "note": "35-mark Term II paper (reduced syllabus), 12 questions; not used for the ranking"
+  },
+  "2023": {
+   "max": 70
+  },
+  "2024": {
+   "max": 70
+  },
+  "2025": {
+   "max": 70
+  },
+  "2026": {
+   "max": 70
+  }
+ },
+ "rankFrom": 2023,
+ "files": {
+  "2022": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Chemistry.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Chemistry.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/CHEMISTRY.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Chemistry.zip"
+  },
+  "2023": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/CHEMISTRY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Chemistry.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Chemistry.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Chemistry.zip"
+  },
+  "2024": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/CHEMISTRY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Chemistry.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Chemistry.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Chemistry.zip"
+  },
+  "2025": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/CHEMISTRY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Chemistry.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Chemistry.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/CHEMISTRY.zip"
+  },
+  "2026": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Chemistry.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Chemistry.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/CHEMISTRY.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/CHEMISTRY.zip"
+  }
+ },
+ "families": [
+  [
+   [
+    0
+   ],
+   "adsorption|colloid|sol|coagulation|zeta|physisorption",
+   "Surface chemistry: adsorption and colloids (not in 2025-26 syllabus)"
+  ],
+  [
+   [
+    0
+   ],
+   ".",
+   "Unreadable reaction scheme (chapter unknown)"
+  ],
+  [
+   [
+    1
+   ],
+   "henry|solubility ?of ?gases",
+   "Henry's law and solubility of gases"
+  ],
+  [
+   [
+    1
+   ],
+   "azeotrope|deviation|non ??ideal",
+   "Non-ideal solutions, deviations and azeotropes"
+  ],
+  [
+   [
+    1
+   ],
+   "van ??t ?hoff|abnormal",
+   "Van't Hoff factor and abnormal molar mass"
+  ],
+  [
+   [
+    1
+   ],
+   "osmo|isotonic",
+   "Osmosis and osmotic pressure"
+  ],
+  [
+   [
+    1
+   ],
+   "freezing|depression",
+   "Depression in freezing point"
+  ],
+  [
+   [
+    1
+   ],
+   "boiling|elevation",
+   "Elevation of boiling point"
+  ],
+  [
+   [
+    1
+   ],
+   "raoult|vapour|ideal",
+   "Raoult's law, ideal solutions and vapour pressure"
+  ],
+  [
+   [
+    1
+   ],
+   "concentration",
+   "Concentration terms"
+  ],
+  [
+   [
+    1
+   ],
+   ".",
+   "Colligative properties (general)"
+  ],
+  [
+   [
+    2
+   ],
+   "fuel ?cell|apollo",
+   "Fuel cells"
+  ],
+  [
+   [
+    2
+   ],
+   "corrosion",
+   "Corrosion and its prevention"
+  ],
+  [
+   [
+    2
+   ],
+   "battery|batteries|dry ?cell|mercury ?cell",
+   "Batteries and commercial cells"
+  ],
+  [
+   [
+    2
+   ],
+   "kohlrausch",
+   "Kohlrausch's law and limiting molar conductivity"
+  ],
+  [
+   [
+    2
+   ],
+   "nernst",
+   "Nernst equation and cell potential"
+  ],
+  [
+   [
+    2
+   ],
+   "gibbs|delta ?g|equilibrium ?constant|log ?kc",
+   "Gibbs energy, cell EMF and equilibrium constant"
+  ],
+  [
+   [
+    2
+   ],
+   "electrolysis|faraday",
+   "Electrolysis and Faraday's laws"
+  ],
+  [
+   [
+    2
+   ],
+   "conduct|resistance|dilution|electrolyte|ac ?source|acetic|molar",
+   "Conductivity and molar conductivity"
+  ],
+  [
+   [
+    2
+   ],
+   "galvanic|electrolytic|electrode ?potential|emf|cell ?potential|electrochemical|daniell|cell",
+   "Galvanic cells, electrode potentials and EMF"
+  ],
+  [
+   [
+    2
+   ],
+   ".",
+   "Other electrochemistry items"
+  ],
+  [
+   [
+    3
+   ],
+   "pseudo",
+   "Pseudo first order reactions"
+  ],
+  [
+   [
+    3
+   ],
+   "zero ?order",
+   "Zero order reactions"
+  ],
+  [
+   [
+    3
+   ],
+   "arrhenius|activation|maxwell|temperature",
+   "Arrhenius equation, activation energy and temperature effect"
+  ],
+  [
+   [
+    3
+   ],
+   "catalyst|factors ?affecting|effect ?of ?concentration",
+   "Catalyst and factors affecting rate"
+  ],
+  [
+   [
+    3
+   ],
+   "molecularity|mechanism|elementary",
+   "Molecularity, elementary steps and mechanism"
+  ],
+  [
+   [
+    3
+   ],
+   "order ?from|initial ?rate|concentration ?data",
+   "Finding order from rate data and graphs"
+  ],
+  [
+   [
+    3
+   ],
+   "first ?order|half|decay|integrated|completion",
+   "First order reactions: rate constant, half-life, integrated rate law"
+  ],
+  [
+   [
+    3
+   ],
+   "rate ?law|units|order",
+   "Rate law, order of reaction and units of k"
+  ],
+  [
+   [
+    3
+   ],
+   ".",
+   "Rate of reaction and rate constant"
+  ],
+  [
+   [
+    4
+   ],
+   "contraction|zr ?hf",
+   "Lanthanoid contraction"
+  ],
+  [
+   [
+    4
+   ],
+   "lanthanoid|actinoid|misch|ce3",
+   "Lanthanoids and actinoids (f-block)"
+  ],
+  [
+   [
+    4
+   ],
+   "kmno4|dichromate|chromate|manganate|manganese|mn ?and ?cr|mn ?compounds|oxidising|oxidant|oxometal|redox|balancing|reducing ?agent|pyrolusite|cr2|3d ?ion ?stability",
+   "KMnO4, K2Cr2O7 and Mn/Cr chemistry"
+  ],
+  [
+   [
+    4
+   ],
+   "oxidation ?state",
+   "Oxidation states of transition metals"
+  ],
+  [
+   [
+    4
+   ],
+   "colour|colored|coloured|magnetic|spin|catalytic|cuprous|copper|interstitial",
+   "Colour, magnetic and catalytic properties and compounds"
+  ],
+  [
+   [
+    4
+   ],
+   "electrode|e0|enthalpy|ionisation|atomic ?radii|atomisation",
+   "Electrode potentials, enthalpies and atomic radii"
+  ],
+  [
+   [
+    4
+   ],
+   "definition|group ?12|zn ?cd ?hg|not ?transition",
+   "Definition of transition elements and group 12"
+  ],
+  [
+   [
+    4
+   ],
+   "electronic ?configuration",
+   "Electronic configuration of d-block elements"
+  ],
+  [
+   [
+    4
+   ],
+   "propert|transition|3d|d ?and ?f|dblock|d ?block",
+   "General properties of d-block and transition elements"
+  ],
+  [
+   [
+    4
+   ],
+   ".",
+   "Other d and f block items"
+  ],
+  [
+   [
+    5
+   ],
+   "werner|primary ?and ?secondary",
+   "Werner's theory and primary/secondary valency"
+  ],
+  [
+   [
+    5
+   ],
+   "isomer",
+   "Isomerism in coordination compounds"
+  ],
+  [
+   [
+    5
+   ],
+   "iupac|naming|nomenclature|\\bnames?\\b",
+   "IUPAC nomenclature of complexes"
+  ],
+  [
+   [
+    5
+   ],
+   "chelat|stability",
+   "Chelate effect and stability of complexes"
+  ],
+  [
+   [
+    5
+   ],
+   "vbt|valence ?bond|hybrid|inner|outer|magnetic|diamagnetic|spin",
+   "Valence bond theory: hybridisation and magnetism"
+  ],
+  [
+   [
+    5
+   ],
+   "cft|crystal|spectro|splitting|colour|strong ?vs ?weak|d5",
+   "Crystal field theory, splitting and colour"
+  ],
+  [
+   [
+    5
+   ],
+   "ligand|denticity|homoleptic|heteroleptic|double ?salt|coordination ?number|oxidation",
+   "Ligands, coordination number and oxidation state"
+  ],
+  [
+   [
+    5
+   ],
+   ".",
+   "Other coordination compound items"
+  ],
+  [
+   [
+    6
+   ],
+   "chiral|enantiomer|optical|racemic|stereo",
+   "Chirality and optical isomerism"
+  ],
+  [
+   [
+    6
+   ],
+   "sn1|sn2|nucleophilic|ambident|hydrolysis|solvent",
+   "Nucleophilic substitution: SN1, SN2 and ambident nucleophiles"
+  ],
+  [
+   [
+    6
+   ],
+   "boiling|physical|solubility",
+   "Physical properties of haloalkanes and haloarenes"
+  ],
+  [
+   [
+    6
+   ],
+   "haloarene|aryl ?halide|chlorobenzene",
+   "Haloarenes: reactivity and substitution"
+  ],
+  [
+   [
+    6
+   ],
+   "elimination|dehydrohalogenation|saytzeff",
+   "Elimination reactions of haloalkanes"
+  ],
+  [
+   [
+    6
+   ],
+   "finkelstein|swarts|wurtz|grignard",
+   "Named reactions of haloalkanes (Finkelstein, Swarts, Wurtz, Grignard)"
+  ],
+  [
+   [
+    6
+   ],
+   "chloroform|ddt|freon|haloform|polyhalogen",
+   "Polyhalogen compounds (chloroform, DDT, freons)"
+  ],
+  [
+   [
+    6
+   ],
+   "iupac|classification|isomers ?of|identification|hybridisation",
+   "Nomenclature, classification and isomers of halogen compounds"
+  ],
+  [
+   [
+    6
+   ],
+   ".",
+   "Other haloalkane preparation and reaction items"
+  ],
+  [
+   [
+    7
+   ],
+   "lucas|oxidation ?of",
+   "Lucas test and oxidation of alcohols"
+  ],
+  [
+   [
+    7
+   ],
+   "acid|vs ?cyclohexanol|amphoteric",
+   "Acidity of alcohols and phenols"
+  ],
+  [
+   [
+    7
+   ],
+   "boiling|solubility|hydrogen ?bond|steam",
+   "Physical properties: boiling point, solubility, hydrogen bonding"
+  ],
+  [
+   [
+    7
+   ],
+   "dehydration|hydration|hydroboration|mechanism",
+   "Dehydration, hydration and mechanisms of alcohol reactions"
+  ],
+  [
+   [
+    7
+   ],
+   "cleavage|anisole|ethers",
+   "Ethers: cleavage with HI and reactions"
+  ],
+  [
+   [
+    7
+   ],
+   "williamson|ether ?formation",
+   "Williamson ether synthesis"
+  ],
+  [
+   [
+    7
+   ],
+   "nitration|bromination|reimer|kolbe|electrophilic|dinitration|aspirin|cumene|phenol",
+   "Phenols: preparation, electrophilic substitution and named reactions"
+  ],
+  [
+   [
+    7
+   ],
+   ".",
+   "Alcohol conversions, reagents and other reactions"
+  ],
+  [
+   [
+    8
+   ],
+   "aldol",
+   "Aldol condensation"
+  ],
+  [
+   [
+    8
+   ],
+   "cannizzaro",
+   "Cannizzaro reaction"
+  ],
+  [
+   [
+    8
+   ],
+   "hvz|hell",
+   "Hell-Volhard-Zelinsky halogenation"
+  ],
+  [
+   [
+    8
+   ],
+   "rosenmund|clemmensen|wolff|reduction|dibal|etard",
+   "Reduction reactions of carbonyls (Rosenmund, Clemmensen, Wolff-Kishner)"
+  ],
+  [
+   [
+    8
+   ],
+   "cyanohydrin|nucleophilic ?addition|semicarbazone|dnp|hemiacetal",
+   "Nucleophilic addition reactions of carbonyls"
+  ],
+  [
+   [
+    8
+   ],
+   "grignard",
+   "Grignard reagent with carbonyls, CO2 and nitriles"
+  ],
+  [
+   [
+    8
+   ],
+   "acid ?strength|acidic ?strength|acidity|benzoic ?acid ?conversions|friedel",
+   "Acidity of carboxylic acids"
+  ],
+  [
+   [
+    8
+   ],
+   "identif",
+   "Identification of unknown carbonyl compounds"
+  ],
+  [
+   [
+    8
+   ],
+   "test|distinguish|distinction|fehling|tollens|iodoform",
+   "Chemical tests to distinguish carbonyl compounds"
+  ],
+  [
+   [
+    8
+   ],
+   "named",
+   "Named reactions of carbonyl compounds"
+  ],
+  [
+   [
+    8
+   ],
+   "conversion|sequence|synthesis|reagents ?for|major ?product|organic ?conversions",
+   "Organic conversions and reaction sequences"
+  ],
+  [
+   [
+    8
+   ],
+   "carboxylic ?acid|acyl|nitrile|ester|benzoic|carboxylate|acids",
+   "Carboxylic acids: reactions and reactivity"
+  ],
+  [
+   [
+    8
+   ],
+   "reactivity|ranking|solubility|boiling|properties|structures",
+   "Reactivity and physical properties of carbonyls"
+  ],
+  [
+   [
+    8
+   ],
+   ".",
+   "Other aldehyde, ketone and carboxylic acid items"
+  ],
+  [
+   [
+    9
+   ],
+   "hofmann|hoffmann",
+   "Hofmann bromamide degradation"
+  ],
+  [
+   [
+    9
+   ],
+   "gabriel|ammonolysis",
+   "Gabriel synthesis and ammonolysis of alkyl halides"
+  ],
+  [
+   [
+    9
+   ],
+   "hinsberg|carbylamine|distinguish|nitrous|tests|identif",
+   "Hinsberg, carbylamine and other amine tests"
+  ],
+  [
+   [
+    9
+   ],
+   "diazonium|sandmeyer",
+   "Diazonium salts: stability and reactions"
+  ],
+  [
+   [
+    9
+   ],
+   "basic|basicity",
+   "Basicity of amines"
+  ],
+  [
+   [
+    9
+   ],
+   "boiling|solubility|physical|pkb",
+   "Physical properties of amines"
+  ],
+  [
+   [
+    9
+   ],
+   "reduction|preparation",
+   "Preparation of amines by reduction"
+  ],
+  [
+   [
+    9
+   ],
+   "aniline|acetylation|acylation|friedel|nitration|amino ?group",
+   "Reactions of aniline"
+  ],
+  [
+   [
+    9
+   ],
+   "classification|iupac|nomenclature",
+   "Classification and naming of amines"
+  ],
+  [
+   [
+    9
+   ],
+   "conversion|sequence|equation|named|reaction|identify ?a ?and ?b|complete",
+   "Amine conversions and reaction sequences"
+  ],
+  [
+   [
+    9
+   ],
+   ".",
+   "Other amine items"
+  ],
+  [
+   [
+    10
+   ],
+   "^carbohydrates? ?(and ?(proteins?|amino)|proteins)|^carbohydrates ?proteins|^proteins ?carbohydrates|^biomolecules|^sugars ?and ?vitamins|^glucose ?and ?nucleic|glucose ?structure ?and ?peptide|hydrolysis ?of ?carbohydrates ?and ?dna|^reducing ?sugar ?nucleoside|^peptide ?glycosidic|amino ?acids ?amphoteric ?glucose|protein ?denaturation ?and ?invert|^carbohydrate ?and ?protein",
+   "Mixed biomolecule questions (several classes together)"
+  ],
+  [
+   [
+    10
+   ],
+   "vitamin|insulin|hormone",
+   "Vitamins and hormones"
+  ],
+  [
+   [
+    10
+   ],
+   "dna|rna|nucle",
+   "Nucleic acids: DNA, RNA, nucleosides and nucleotides"
+  ],
+  [
+   [
+    10
+   ],
+   "amino ?acid",
+   "Amino acids"
+  ],
+  [
+   [
+    10
+   ],
+   "protein|peptide|denatur",
+   "Proteins: peptide bond, structure and denaturation"
+  ],
+  [
+   [
+    10
+   ],
+   "glucose ?reactions|reactions ?of ?glucose|glucose ?oxidation|oxime|br2",
+   "Reactions of glucose"
+  ],
+  [
+   [
+    10
+   ],
+   "glucose|anomer|haworth|pyran|cyclic|^d ?and|stereochem|optical ?activity",
+   "Structure of glucose: cyclic form, anomers, optical activity"
+  ],
+  [
+   [
+    10
+   ],
+   "carbohydrate|sugar|saccharide|starch|hydrolysis|sucrose|maltose|glycosidic|invert|reducing",
+   "Classification of carbohydrates; di- and polysaccharides"
+  ],
+  [
+   [
+    10
+   ],
+   ".",
+   "Other biomolecule items"
+  ]
+ ]
+}

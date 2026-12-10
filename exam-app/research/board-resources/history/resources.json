@@ -1,0 +1,2604 @@
+{
+ "subject": "history",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE History syllabus 2025-26 (cbseacademic.nic.in)",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/History_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "en",
+   "why": "Official list of chapters and the map items for Class 12 History.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE sample question papers and marking schemes, Class 12 (2025-26)",
+   "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "Practise the exact paper pattern and see how answers are marked; pick History.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE sample question papers and marking schemes, Class 12 (2026-27)",
+   "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "Latest pattern papers with marking schemes for the coming exam.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Themes in Indian History Part I (all chapters)",
+   "url": "https://ncert.nic.in/textbook.php?lehs1=0-4",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Book page for Themes 1 to 4 with the full-book download.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Themes in Indian History Part II (all chapters)",
+   "url": "https://ncert.nic.in/textbook.php?lehs2=0-4",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Book page for Themes 5 to 8.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Themes in Indian History Part III (all chapters)",
+   "url": "https://ncert.nic.in/textbook.php?lehs3=0-4",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Book page for Themes 9 to 12.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Bharatiya Itihas ke Kuchh Vishay Part I (Hindi medium)",
+   "url": "https://ncert.nic.in/textbook.php?lhhs1=0-4",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi-medium book page; Parts II and III sit in the same list.",
+   "pick": "official"
+  },
+  {
+   "title": "Magnet Brains YouTube channel (Class 12 History playlists)",
+   "url": "https://www.youtube.com/@MagnetBrainsEducation",
+   "source": "YouTube: Magnet Brains",
+   "type": "video",
+   "lang": "en",
+   "why": "Free chapter-wise lessons many students follow; check each video before relying on it.",
+   "pick": "popular"
+  }
+ ],
+ "chapters": {
+  "0": {
+   "resources": [
+    {
+     "title": "CBSE History syllabus 2025-26 (cbseacademic.nic.in)",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/History_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Official list of chapters and the map items for Class 12 History.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE sample question papers and marking schemes, Class 12 (2025-26)",
+     "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Practise the exact paper pattern and see how answers are marked; pick History.",
+     "pick": "official"
+    }
+   ]
+  },
+  "1": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 1 (English): Bricks, Beads and Bones",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 1 (Hindi): Bricks, Beads and Bones",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "BRICKS,BEADS AND BONES THE HARAPPA CIVILISATION - Full Chapter in 45 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=0-SwHSK8rpA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "562K views"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 2 (English): Kings, Farmers and Towns",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 2 (Hindi): Kings, Farmers and Towns",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "KINGS, FARMERS AND TOWNS EARLY STATES & ECONOMIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=gy_S6Ygkhes",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "367K views"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 3 (English): Kingship, Caste and Class",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 3 (Hindi): Kingship, Caste and Class",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "KINGSHIP CASTE & CLASS EARLY SOCIETIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=8u3NFUPIA9o",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "262K views"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 4 (English): Thinkers, Beliefs and Buildings",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 4 (Hindi): Thinkers, Beliefs and Buildings",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "THINKERS, BELIEFS & BUILDINGS - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=n1WTw8HSvps",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "276K views"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 5 (English): Through the Eyes of Travellers",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 5 (Hindi): Through the Eyes of Travellers",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "THROUGH THE EYES OF TRAVELLERS PERCEPTION OF SOCIETY CLASS 12 NCERT | CLASS 12 HISTORY CHAPTER 5",
+     "url": "https://www.youtube.com/watch?v=5oSSQDC-bUQ",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "162K views"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 6 (English): Bhakti-Sufi Traditions",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 6 (Hindi): Bhakti-Sufi Traditions",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "BHAKTI SUFI TRADITIONS - Full Chapter in 50 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=PNpBa2qAzew",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "410K views"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 7 (English): An Imperial Capital - Vijayanagar (c. fourteenth to sixteenth centuries)",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 7 (Hindi): An Imperial Capital - Vijayanagar (c. fourteenth to sixteenth centuries)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "AN IMPERIAL CAPITAL VIJAYNAGAR - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=QYbfg3_BzKo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "287K views"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 8 (English): Peasants, Zamindars and the State",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 8 (Hindi): Peasants, Zamindars and the State",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "PEASANTS, ZAMINDARS AND THE STATES  - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=Vasvf-oIA2A",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "269K views"
+    }
+   ]
+  },
+  "9": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 9 (English): Colonialism and the Countryside",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 9 (Hindi): Colonialism and the Countryside",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs301.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "COLONIALISM AND THE COUNTRYSIDE  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=l-qgKElwGdk",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "342K views"
+    }
+   ]
+  },
+  "10": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 10 (English): Rebels and the Raj",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 10 (Hindi): Rebels and the Raj",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs302.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "Rebels and Raj1857 Revolt  Class 12 One Shot | Class 12 History Chapter 10 | TANDAV 2026",
+     "url": "https://www.youtube.com/watch?v=dc9lREwAgTc",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "133K views"
+    }
+   ]
+  },
+  "11": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 11 (English): Mahatma Gandhi and the National Movement",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 11 (Hindi): Mahatma Gandhi and the National Movement",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs303.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "MAHATMA GANDHI AND THE NATIONALIST MOVEMENT - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=ujH0z_jCTjo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "268K views"
+    }
+   ]
+  },
+  "12": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 12 (English): Framing of the Constitution",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 History, Theme 12 (Hindi): Framing of the Constitution",
+     "url": "https://ncert.nic.in/textbook/pdf/lhhs304.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium chapter of the same textbook.",
+     "pick": "official"
+    },
+    {
+     "title": "FRAMING THE CONSTITUTION  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=aUpkWw2Sjls",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Full-chapter free lesson from a channel many Class 12 Arts students use.",
+     "pick": "popular",
+     "popular": "234K views"
+    }
+   ]
+  },
+  "13": {
+   "resources": [
+    {
+     "title": "CBSE History syllabus 2025-26 (cbseacademic.nic.in)",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/History_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Official list of chapters and the map items for Class 12 History.",
+     "pick": "official"
+    },
+    {
+     "title": "Complete Class 12 History Map Work🔥 | Map Based Important Questions For 12th Board Exam 2026",
+     "url": "https://www.youtube.com/watch?v=gowMCfv9EXA",
+     "source": "YouTube: Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "both",
+     "why": "Map items revised in one video; practise on a blank outline map.",
+     "pick": "popular",
+     "popular": "24K views"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "Images and memory of 1857",
+   "ch": 10,
+   "tip": "Learn two or three paintings or pictures and what each shows: British avengers versus rebel heroes. Explain how images shaped memory.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 10 (English): Rebels and the Raj",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Rebels and Raj1857 Revolt  Class 12 One Shot | Class 12 History Chapter 10 | TANDAV 2026",
+     "url": "https://www.youtube.com/watch?v=dc9lREwAgTc",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "133K views"
+    }
+   ]
+  },
+  {
+   "name": "Non-Cooperation and Khilafat",
+   "ch": 11,
+   "tip": "Know why Gandhi linked the Khilafat issue to swaraj, the programme of boycott, and why Chauri Chaura ended it in 1922.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 11 (English): Mahatma Gandhi and the National Movement",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "MAHATMA GANDHI AND THE NATIONALIST MOVEMENT - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=ujH0z_jCTjo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "268K views"
+    }
+   ]
+  },
+  {
+   "name": "Salt Satyagraha and Civil Disobedience",
+   "ch": 11,
+   "tip": "Be able to narrate the Dandi march with dates, why salt was chosen, and who joined; do not mix it up with Quit India.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 11 (English): Mahatma Gandhi and the National Movement",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "MAHATMA GANDHI AND THE NATIONALIST MOVEMENT - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=ujH0z_jCTjo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "268K views"
+    }
+   ]
+  },
+  {
+   "name": "Rights of minorities and separate electorates",
+   "ch": 12,
+   "tip": "Contrast Pant, Ambedkar and Nehru views on minority rights; remember the 1947 shift away from separate electorates and why.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 12 (English): Framing of the Constitution",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Defining Rights & the Problem with Separate Electorates | Class 12 History Ch 12 L4 | CBSE",
+     "url": "https://www.youtube.com/watch?v=oVoWmIKK8iI",
+     "source": "YouTube: Prepzy",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "5 views"
+    },
+    {
+     "title": "FRAMING THE CONSTITUTION  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=aUpkWw2Sjls",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "234K views"
+    }
+   ]
+  },
+  {
+   "name": "Permanent Settlement, zamindars and jotedars",
+   "ch": 9,
+   "tip": "Practise why Bengal zamindars lost estates in auctions and how jotedars gained local power; use the 1793 terms precisely.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 9 (English): Colonialism and the Countryside",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Zamindars of Bengal- Colonialism and the Countryside (Theme 10) | Class 12 History Ch 10 2025-26",
+     "url": "https://www.youtube.com/watch?v=s0642UirEfA",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "59K views"
+    },
+    {
+     "title": "COLONIALISM AND THE COUNTRYSIDE  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=l-qgKElwGdk",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "342K views"
+    }
+   ]
+  },
+  {
+   "name": "Awadh, Subsidiary Alliance and taluqdars",
+   "ch": 10,
+   "tip": "Link annexation of Awadh in 1856 to taluqdar and sepoy anger; know what the Subsidiary Alliance did to rulers.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 10 (English): Rebels and the Raj",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Rebels and Raj1857 Revolt  Class 12 One Shot | Class 12 History Chapter 10 | TANDAV 2026",
+     "url": "https://www.youtube.com/watch?v=dc9lREwAgTc",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "133K views"
+    }
+   ]
+  },
+  {
+   "name": "National language debate",
+   "ch": 12,
+   "tip": "Remember the Hindi versus Hindustani argument, R. V. Dhulekar and Gandhi's view, and the compromise reached on English.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 12 (English): Framing of the Constitution",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "FRAMING THE CONSTITUTION  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=aUpkWw2Sjls",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "234K views"
+    }
+   ]
+  },
+  {
+   "name": "Centre-State powers and federalism",
+   "ch": 12,
+   "tip": "Know why the Assembly favoured a strong Centre, the three lists, and Gopalaswami Ayyangar and K. Santhanam's arguments.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 12 (English): Framing of the Constitution",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "FRAMING THE CONSTITUTION  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=aUpkWw2Sjls",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "234K views"
+    }
+   ]
+  },
+  {
+   "name": "Kings and Chronicles: Mughal courts (2022 only, not in 2025-26 syllabus)",
+   "ch": 0,
+   "tip": "Not in the current syllabus, so do not spend time here; check the syllabus PDF before studying anything for this.",
+   "resources": [
+    {
+     "title": "CBSE History syllabus 2025-26 (cbseacademic.nic.in)",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/History_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Official list of chapters and the map items for Class 12 History.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE sample question papers and marking schemes, Class 12 (2025-26)",
+     "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Practise the exact paper pattern and see how answers are marked; pick History.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th History Most Repeated Questions | Class 12 History Important Questions | By Sameer Sir",
+     "url": "https://www.youtube.com/watch?v=ivPyZgz1uBA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Board-style important questions and revision for the whole subject.",
+     "pick": "popular",
+     "popular": "51K views"
+    }
+   ]
+  },
+  {
+   "name": "Gandhi as social reformer; charkha",
+   "ch": 11,
+   "tip": "Connect the charkha, khadi and Harijan work to Gandhi's idea of swaraj; use two examples in a long answer.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 11 (English): Mahatma Gandhi and the National Movement",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "MAHATMA GANDHI AND THE NATIONALIST MOVEMENT - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=ujH0z_jCTjo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "268K views"
+    }
+   ]
+  },
+  {
+   "name": "Map work (5 marks)",
+   "ch": 13,
+   "tip": "Practise marking and naming sites on a blank outline map; revise the list of places given in the syllabus for each theme.",
+   "resources": [
+    {
+     "title": "CBSE History syllabus 2025-26 (cbseacademic.nic.in)",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/History_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Official list of chapters and the map items for Class 12 History.",
+     "pick": "official"
+    },
+    {
+     "title": "Complete Class 12 History Map Work🔥 | Map Based Important Questions For 12th Board Exam 2026",
+     "url": "https://www.youtube.com/watch?v=gowMCfv9EXA",
+     "source": "YouTube: Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "24K views"
+    }
+   ]
+  },
+  {
+   "name": "Leaders and centres of 1857",
+   "ch": 10,
+   "tip": "Match each leader to a centre: Nana Sahib at Kanpur, Rani Lakshmibai at Jhansi, Kunwar Singh at Arrah and so on.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 10 (English): Rebels and the Raj",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Rebels and Raj1857 Revolt  Class 12 One Shot | Class 12 History Chapter 10 | TANDAV 2026",
+     "url": "https://www.youtube.com/watch?v=dc9lREwAgTc",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "133K views"
+    }
+   ]
+  },
+  {
+   "name": "Paharias, Santhals and Buchanan",
+   "ch": 9,
+   "tip": "Compare Paharia hill life with the Santhals' settled plough farming; know Damin-i-Koh and why Santhals revolted.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 9 (English): Colonialism and the Countryside",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "COLONIALISM AND THE COUNTRYSIDE  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=l-qgKElwGdk",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "342K views"
+    }
+   ]
+  },
+  {
+   "name": "Constituent Assembly: members, committees and working",
+   "ch": 12,
+   "tip": "Learn the key members and committees, Ambedkar as Drafting Committee chair, and dates of sittings and adoption.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 12 (English): Framing of the Constitution",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Framing the Constitution - One Shot | Class 12 History By Ayushi Ma'am | CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=kLlWbHVslsU",
+     "source": "YouTube: Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "33K views"
+    },
+    {
+     "title": "FRAMING THE CONSTITUTION  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=aUpkWw2Sjls",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "234K views"
+    }
+   ]
+  },
+  {
+   "name": "Gandhi's early career and nationalism before him",
+   "ch": 11,
+   "tip": "Cover South Africa, Champaran, Ahmedabad and Kheda in order; contrast Gandhi with Moderates and Extremists.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 11 (English): Mahatma Gandhi and the National Movement",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "MAHATMA GANDHI AND THE NATIONALIST MOVEMENT - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=ujH0z_jCTjo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "268K views"
+    }
+   ]
+  },
+  {
+   "name": "Objectives Resolution and the national flag",
+   "ch": 12,
+   "tip": "Know who moved the Objectives Resolution and its main promises; recall the flag design and the wheel replacing the charkha.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 12 (English): Framing of the Constitution",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "FRAMING THE CONSTITUTION  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=aUpkWw2Sjls",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "234K views"
+    }
+   ]
+  },
+  {
+   "name": "Causes, rumours and spread of the revolt",
+   "ch": 10,
+   "tip": "Separate the causes (political, economic, religious) from the greased cartridge rumour; trace where the revolt began and spread.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 10 (English): Rebels and the Raj",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Rebels and the Raj Class 12 RAPID REVISION | 12th History Chapter 10 One Shot | CBSE 2027",
+     "url": "https://www.youtube.com/watch?v=NTF3j_5xOAk",
+     "source": "YouTube: Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "37K views"
+    },
+    {
+     "title": "Rebels and Raj1857 Revolt  Class 12 One Shot | Class 12 History Chapter 10 | TANDAV 2026",
+     "url": "https://www.youtube.com/watch?v=dc9lREwAgTc",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "133K views"
+    }
+   ]
+  },
+  {
+   "name": "Sources for Gandhi and the national movement",
+   "ch": 11,
+   "tip": "Know the types of sources: letters, autobiographies, newspapers, police reports; say how each can mislead.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 11 (English): Mahatma Gandhi and the National Movement",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "MAHATMA GANDHI AND THE NATIONALIST MOVEMENT - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=ujH0z_jCTjo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "268K views"
+    }
+   ]
+  },
+  {
+   "name": "Women in the Constituent Assembly",
+   "ch": 12,
+   "tip": "Know that 15 women were members and name two or three; use their views on rights and representation.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 12 (English): Framing of the Constitution",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "FRAMING THE CONSTITUTION  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=aUpkWw2Sjls",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "234K views"
+    }
+   ]
+  },
+  {
+   "name": "British suppression of the revolt",
+   "ch": 10,
+   "tip": "Link British military reinforcements, the fall of Delhi, and how Indian rulers' help shaped the reprisals.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 10 (English): Rebels and the Raj",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Rebels and Raj1857 Revolt  Class 12 One Shot | Class 12 History Chapter 10 | TANDAV 2026",
+     "url": "https://www.youtube.com/watch?v=dc9lREwAgTc",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "133K views"
+    }
+   ]
+  },
+  {
+   "name": "The Fifth Report (1813)",
+   "ch": 9,
+   "tip": "Know what the Fifth Report said about the Company and Bengal, and why historians treat it with caution.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 9 (English): Colonialism and the Countryside",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "The Fifth Report - Colonialism and the Countryside (Theme 10) | Class 12 History Ch 10 (2025-26)",
+     "url": "https://www.youtube.com/watch?v=6G7CIY4umYs",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "38K views"
+    },
+    {
+     "title": "COLONIALISM AND THE COUNTRYSIDE  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=l-qgKElwGdk",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "342K views"
+    }
+   ]
+  },
+  {
+   "name": "Harappan sites and features",
+   "ch": 1,
+   "tip": "Learn the main sites, their locations and one feature each; this supports map questions.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 1 (English): Bricks, Beads and Bones",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BRICKS,BEADS AND BONES THE HARAPPA CIVILISATION - Full Chapter in 45 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=0-SwHSK8rpA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "562K views"
+    }
+   ]
+  },
+  {
+   "name": "Archaeologists and the discovery of Harappa",
+   "ch": 1,
+   "tip": "Remember Cunningham, Daya Ram Sahni, Rakhal Das Banerji, Marshall and Wheeler with their roles and dates.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 1 (English): Bricks, Beads and Bones",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BRICKS,BEADS AND BONES THE HARAPPA CIVILISATION - Full Chapter in 45 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=0-SwHSK8rpA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "562K views"
+    }
+   ]
+  },
+  {
+   "name": "Sanchi and the stupa",
+   "ch": 4,
+   "tip": "Know how stupas were built, why Sanchi survived and what the carvings show; Begums of Bhopal helped save it.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 4 (English): Thinkers, Beliefs and Buildings",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "The Structures of Stupa | Know all about Buddhist Architecture | Great Stupa of Sanchi | (Part 2)",
+     "url": "https://www.youtube.com/watch?v=zp5oi7m_DXU",
+     "source": "YouTube: Smart Tute",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "17K views"
+    },
+    {
+     "title": "THINKERS, BELIEFS & BUILDINGS - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=n1WTw8HSvps",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "276K views"
+    }
+   ]
+  },
+  {
+   "name": "The Mahabharata as a source",
+   "ch": 3,
+   "tip": "Know the Critical Edition of the epic, V. S. Sukthankar and how historians treat it as a source.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 3 (English): Kingship, Caste and Class",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "KINGSHIP CASTE & CLASS EARLY SOCIETIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=8u3NFUPIA9o",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "262K views"
+    }
+   ]
+  },
+  {
+   "name": "Inscriptions and epigraphy",
+   "ch": 2,
+   "tip": "Know how Prinsep deciphered Brahmi, what inscriptions record, and their limits as evidence.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 2 (English): Kings, Farmers and Towns",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "KINGS, FARMERS AND TOWNS EARLY STATES & ECONOMIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=gy_S6Ygkhes",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "367K views"
+    }
+   ]
+  },
+  {
+   "name": "Puranic Hinduism, temples and sculpture",
+   "ch": 4,
+   "tip": "Link Vaishnavism and Shaivism with the avatara idea, and name the early temple features and sculpture styles.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 4 (English): Thinkers, Beliefs and Buildings",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "THINKERS, BELIEFS & BUILDINGS - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=n1WTw8HSvps",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "276K views"
+    }
+   ]
+  },
+  {
+   "name": "Ibn Battuta",
+   "ch": 5,
+   "tip": "Remember his Rihla, what he noted about Indian cities, postal system and slaves, and his Delhi Sultanate experience.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 5 (English): Through the Eyes of Travellers",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "THROUGH THE EYES OF TRAVELLERS PERCEPTION OF SOCIETY CLASS 12 NCERT | CLASS 12 HISTORY CHAPTER 5",
+     "url": "https://www.youtube.com/watch?v=5oSSQDC-bUQ",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "162K views"
+    }
+   ]
+  },
+  {
+   "name": "Bernier and the Mughal Empire",
+   "ch": 5,
+   "tip": "Be ready to explain Bernier's view of land ownership and poverty, and why historians question it.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 5 (English): Through the Eyes of Travellers",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "THROUGH THE EYES OF TRAVELLERS PERCEPTION OF SOCIETY CLASS 12 NCERT | CLASS 12 HISTORY CHAPTER 5",
+     "url": "https://www.youtube.com/watch?v=5oSSQDC-bUQ",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "162K views"
+    }
+   ]
+  },
+  {
+   "name": "Foreign travellers and their countries",
+   "ch": 5,
+   "tip": "Match each traveller with country, period and main book; this works well for short-answer and match-the-column items.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 5 (English): Through the Eyes of Travellers",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "THROUGH THE EYES OF TRAVELLERS PERCEPTION OF SOCIETY CLASS 12 NCERT | CLASS 12 HISTORY CHAPTER 5",
+     "url": "https://www.youtube.com/watch?v=5oSSQDC-bUQ",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "162K views"
+    }
+   ]
+  },
+  {
+   "name": "Mirabai",
+   "ch": 6,
+   "tip": "Remember her devotion to Krishna, her defiance of family expectations, and how her songs were passed on orally.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 6 (English): Bhakti-Sufi Traditions",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Mirabai Class 12 History | Bhakti Movement | NCERT History | Full Explanation",
+     "url": "https://www.youtube.com/watch?v=7fHM7QnDhrE",
+     "source": "YouTube: Lucky Education",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "469 views"
+    },
+    {
+     "title": "BHAKTI SUFI TRADITIONS - Full Chapter in 50 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=PNpBa2qAzew",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "410K views"
+    }
+   ]
+  },
+  {
+   "name": "Guru Nanak and the Sikh tradition",
+   "ch": 6,
+   "tip": "Know his message of one formless God, the langar and Kartarpur, and how the Guru Granth Sahib was compiled.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 6 (English): Bhakti-Sufi Traditions",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Guru Nanak Dev Ki Shiksha | Guru Nanak | Guru Nanak Dev Ji | Guru Nanak Dev Story | 12 History Ch- 6",
+     "url": "https://www.youtube.com/watch?v=8d7OpPqnkFQ",
+     "source": "YouTube: Fluenta Family Of Scholars",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "33K views"
+    },
+    {
+     "title": "BHAKTI SUFI TRADITIONS - Full Chapter in 50 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=PNpBa2qAzew",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "410K views"
+    }
+   ]
+  },
+  {
+   "name": "Vijayanagara rulers, history and decline",
+   "ch": 7,
+   "tip": "Know Harihara and Bukka, Krishnadeva Raya, and the 1565 battle of Rakshasa-Tangadi that ended the empire.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 7 (English): An Imperial Capital - Vijayanagar (c. fourteenth to sixteenth centuries)",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Vijayanagar Empire: Complete History through Animation | StudyIQ",
+     "url": "https://www.youtube.com/watch?v=JJS3fuIs3KA",
+     "source": "YouTube: StudyIQ IAS",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "430K views"
+    },
+    {
+     "title": "AN IMPERIAL CAPITAL VIJAYNAGAR - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=QYbfg3_BzKo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "287K views"
+    }
+   ]
+  },
+  {
+   "name": "Land revenue and classification",
+   "ch": 8,
+   "tip": "Know the zabt system, classification of land as polaj, parauti, chachar and banjar, and how revenue was assessed.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 8 (English): Peasants, Zamindars and the State",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "PEASANTS, ZAMINDARS AND THE STATES  - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=Vasvf-oIA2A",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "269K views"
+    }
+   ]
+  },
+  {
+   "name": "Harappan town planning and drainage",
+   "ch": 1,
+   "tip": "Describe the citadel and lower town, grid streets, standard bricks and covered drains; Mohenjodaro Great Bath is a favourite.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 1 (English): Bricks, Beads and Bones",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Town planning & Architecture in Harappan Civilisation | Ancient History for UPSC",
+     "url": "https://www.youtube.com/watch?v=kzW11gIRjIk",
+     "source": "YouTube: Bookstawa",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "274K views"
+    },
+    {
+     "title": "BRICKS,BEADS AND BONES THE HARAPPA CIVILISATION - Full Chapter in 45 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=0-SwHSK8rpA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "562K views"
+    }
+   ]
+  },
+  {
+   "name": "Harappan seals, script, weights and religion",
+   "ch": 1,
+   "tip": "Be ready to say the script is undeciphered, how seals and weights show trade control, and which items suggest religion.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 1 (English): Bricks, Beads and Bones",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BRICKS,BEADS AND BONES THE HARAPPA CIVILISATION - Full Chapter in 45 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=0-SwHSK8rpA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "562K views"
+    }
+   ]
+  },
+  {
+   "name": "Alvars, Nayanars and Chola patronage",
+   "ch": 6,
+   "tip": "Differentiate Alvars (Vishnu) from Nayanars (Shiva); know their hymns, Chola temples and the bronze images.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 6 (English): Bhakti-Sufi Traditions",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BHAKTI SUFI TRADITIONS - Full Chapter in 50 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=PNpBa2qAzew",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "410K views"
+    }
+   ]
+  },
+  {
+   "name": "Sufi traditions and dargahs",
+   "ch": 6,
+   "tip": "Remember khanqah, silsila, pir and murid, ziyarat and the main Chishti saints; link to Sufi devotion.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 6 (English): Bhakti-Sufi Traditions",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BHAKTI SUFI TRADITIONS - Full Chapter in 50 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=PNpBa2qAzew",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "410K views"
+    }
+   ]
+  },
+  {
+   "name": "Al-Biruni and Kitab-ul-Hind",
+   "ch": 5,
+   "tip": "Know what he studied, the Sanskrit sources used, his comments on caste and how he explained untouchability.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 5 (English): Through the Eyes of Travellers",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "THROUGH THE EYES OF TRAVELLERS PERCEPTION OF SOCIETY CLASS 12 NCERT | CLASS 12 HISTORY CHAPTER 5",
+     "url": "https://www.youtube.com/watch?v=5oSSQDC-bUQ",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "162K views"
+    }
+   ]
+  },
+  {
+   "name": "Deccan: Ryotwari, cotton boom and the 1875 riots",
+   "ch": 9,
+   "tip": "Explain the cotton boom and crash, debt to moneylenders and the 1875 Deccan riots; compare Ryotwari with Permanent Settlement.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 9 (English): Colonialism and the Countryside",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "COLONIALISM AND THE COUNTRYSIDE  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=l-qgKElwGdk",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "342K views"
+    }
+   ]
+  },
+  {
+   "name": "Royal Centre and Mahanavami Dibba",
+   "ch": 7,
+   "tip": "Describe the main buildings of the royal centre and what the Mahanavami Dibba was used for.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 7 (English): An Imperial Capital - Vijayanagar (c. fourteenth to sixteenth centuries)",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "AN IMPERIAL CAPITAL VIJAYNAGAR - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=QYbfg3_BzKo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "287K views"
+    }
+   ]
+  },
+  {
+   "name": "Quit India Movement",
+   "ch": 11,
+   "tip": "Learn the 1942 timeline, the 'Do or Die' call, role of underground leaders and spontaneous mass actions.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 11 (English): Mahatma Gandhi and the National Movement",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "MAHATMA GANDHI AND THE NATIONALIST MOVEMENT - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=ujH0z_jCTjo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "268K views"
+    }
+   ]
+  },
+  {
+   "name": "Mauryan Empire and Ashoka",
+   "ch": 2,
+   "tip": "Cover Mauryan administration, Ashoka's dhamma and inscriptions; remember Megasthenes as a source.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 2 (English): Kings, Farmers and Towns",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "KINGS, FARMERS AND TOWNS EARLY STATES & ECONOMIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=gy_S6Ygkhes",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "367K views"
+    }
+   ]
+  },
+  {
+   "name": "Ain-i-Akbari as a source",
+   "ch": 8,
+   "tip": "Know what Abu'l Fazl compiled, its tables on land revenue, and what historians say about its strengths and limits.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 8 (English): Peasants, Zamindars and the State",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "PEASANTS, ZAMINDARS AND THE STATES  - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=Vasvf-oIA2A",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "269K views"
+    }
+   ]
+  },
+  {
+   "name": "Varna, social differences and kingship",
+   "ch": 3,
+   "tip": "Know the Brahmanical varna rules, Dharmasutras, jati and how kings claimed status; compare with Buddhist views.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 3 (English): Kingship, Caste and Class",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "KINGSHIP CASTE & CLASS EARLY SOCIETIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=8u3NFUPIA9o",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "262K views"
+    }
+   ]
+  },
+  {
+   "name": "Harappan agriculture and subsistence",
+   "ch": 1,
+   "tip": "Learn crops found, evidence for ploughs and granaries, and how archaeologists infer farming from seeds and bones.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 1 (English): Bricks, Beads and Bones",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BRICKS,BEADS AND BONES THE HARAPPA CIVILISATION - Full Chapter in 45 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=0-SwHSK8rpA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "562K views"
+    }
+   ]
+  },
+  {
+   "name": "Early dynasties and chronology",
+   "ch": 2,
+   "tip": "Keep a simple timeline of Mauryas, Shungas, Kushanas, Satavahanas and Guptas; sequence matters more than details.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 2 (English): Kings, Farmers and Towns",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "KINGS, FARMERS AND TOWNS EARLY STATES & ECONOMIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=gy_S6Ygkhes",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "367K views"
+    }
+   ]
+  },
+  {
+   "name": "The Buddha, his teachings and the Sangha",
+   "ch": 4,
+   "tip": "State the Four Noble Truths, the eightfold path and how the Sangha was organised; link to Sanchi.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 4 (English): Thinkers, Beliefs and Buildings",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "THINKERS, BELIEFS & BUILDINGS - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=n1WTw8HSvps",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "276K views"
+    }
+   ]
+  },
+  {
+   "name": "Fortifications, water resources and site",
+   "ch": 7,
+   "tip": "Describe the Tungabhadra site, the three lines of fortification, and how water was stored and moved.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 7 (English): An Imperial Capital - Vijayanagar (c. fourteenth to sixteenth centuries)",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "AN IMPERIAL CAPITAL VIJAYNAGAR - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=QYbfg3_BzKo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "287K views"
+    }
+   ]
+  },
+  {
+   "name": "Vijayanagara temples",
+   "ch": 7,
+   "tip": "Name the main temples at Hampi, their features such as gopurams and halls, and how kings used festivals.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 7 (English): An Imperial Capital - Vijayanagar (c. fourteenth to sixteenth centuries)",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "AN IMPERIAL CAPITAL VIJAYNAGAR - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=QYbfg3_BzKo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "287K views"
+    }
+   ]
+  },
+  {
+   "name": "Mahajanapadas and the rise of Magadha",
+   "ch": 2,
+   "tip": "Know the 16 Mahajanapadas, why Magadha rose and how it used its natural and military strengths.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 2 (English): Kings, Farmers and Towns",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Mahajanapadas | Complete Ancient History Through Animation | By Aadesh Singh | StudyIQ IAS",
+     "url": "https://www.youtube.com/watch?v=k2F9lHYqWrI",
+     "source": "YouTube: StudyIQ IAS",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "322K views"
+    },
+    {
+     "title": "KINGS, FARMERS AND TOWNS EARLY STATES & ECONOMIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=gy_S6Ygkhes",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "367K views"
+    }
+   ]
+  },
+  {
+   "name": "Early states, cities and trade",
+   "ch": 2,
+   "tip": "Know the features of early cities such as Pataliputra and Mathura, and the major trade routes and coins.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 2 (English): Kings, Farmers and Towns",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "KINGS, FARMERS AND TOWNS EARLY STATES & ECONOMIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=gy_S6Ygkhes",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "367K views"
+    }
+   ]
+  },
+  {
+   "name": "Mid-first millennium BCE thinkers and traditions",
+   "ch": 4,
+   "tip": "Compare the rise of Buddhism, Jainism and Upanishadic ideas with earlier Vedic practices.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 4 (English): Thinkers, Beliefs and Buildings",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "THINKERS, BELIEFS & BUILDINGS - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=n1WTw8HSvps",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "276K views"
+    }
+   ]
+  },
+  {
+   "name": "Kabir",
+   "ch": 6,
+   "tip": "Remember his verse style, rejection of caste and ritual, and sources (Kabir Granthavali, Guru Granth Sahib, Bijak).",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 6 (English): Bhakti-Sufi Traditions",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BHAKTI SUFI TRADITIONS - Full Chapter in 50 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=PNpBa2qAzew",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "410K views"
+    }
+   ]
+  },
+  {
+   "name": "Harappan crafts, raw materials and trade",
+   "ch": 1,
+   "tip": "Match crafts to raw materials and sources, such as carnelian from Gujarat and lapis lazuli from Afghanistan, and trade with Mesopotamia.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 1 (English): Bricks, Beads and Bones",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BRICKS,BEADS AND BONES THE HARAPPA CIVILISATION - Full Chapter in 45 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=0-SwHSK8rpA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "562K views"
+    }
+   ]
+  },
+  {
+   "name": "Mughal agrarian society and agriculture",
+   "ch": 8,
+   "tip": "Link peasants, crops and irrigation, and the jati panchayat; know how cash crops entered farming.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 8 (English): Peasants, Zamindars and the State",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "PEASANTS, ZAMINDARS AND THE STATES  - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=Vasvf-oIA2A",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "269K views"
+    }
+   ]
+  },
+  {
+   "name": "Women, kinship and Satavahana/Vakataka evidence",
+   "ch": 3,
+   "tip": "Use matronymics and Prabhavati Gupta as evidence for women's status; do not generalise from one example.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 3 (English): Kingship, Caste and Class",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "KINGSHIP CASTE & CLASS EARLY SOCIETIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=8u3NFUPIA9o",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "262K views"
+    }
+   ]
+  },
+  {
+   "name": "Bhakti traditions and regions",
+   "ch": 6,
+   "tip": "Know the saguna and nirguna split and give one example of each from different regions.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 6 (English): Bhakti-Sufi Traditions",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BHAKTI SUFI TRADITIONS - Full Chapter in 50 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=PNpBa2qAzew",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "410K views"
+    }
+   ]
+  },
+  {
+   "name": "Colonial land policy and chronology",
+   "ch": 9,
+   "tip": "Make a simple timeline of the Permanent Settlement, Ryotwari and Mahalwari with the regions each applied to.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 9 (English): Colonialism and the Countryside",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "COLONIALISM AND THE COUNTRYSIDE  - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=l-qgKElwGdk",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "342K views"
+    }
+   ]
+  },
+  {
+   "name": "National movement chronology",
+   "ch": 11,
+   "tip": "Make a one-page timeline from 1915 to 1947 with the main movements, pacts and acts.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 11 (English): Mahatma Gandhi and the National Movement",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "MAHATMA GANDHI AND THE NATIONALIST MOVEMENT - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=ujH0z_jCTjo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "268K views"
+    }
+   ]
+  },
+  {
+   "name": "Coins as sources",
+   "ch": 2,
+   "tip": "Remember punch-marked coins, who issued them and what coins tell us about trade and rulers.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 2 (English): Kings, Farmers and Towns",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Coins & Kings | Class 12 History Chapter 2 | Kings Farmers & Towns: Early States & Economies",
+     "url": "https://www.youtube.com/watch?v=kBcV4sDW1Ss",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "4K views"
+    },
+    {
+     "title": "KINGS, FARMERS AND TOWNS EARLY STATES & ECONOMIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=gy_S6Ygkhes",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "367K views"
+    }
+   ]
+  },
+  {
+   "name": "Colin Mackenzie and the rediscovery of Hampi",
+   "ch": 7,
+   "tip": "Remember Mackenzie's survey work and how the Virupaksha temple priests and maps shaped what we know.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 7 (English): An Imperial Capital - Vijayanagar (c. fourteenth to sixteenth centuries)",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "COLIN MACKENZIE | DISCOVERY OF VIJAYANAGARA & HAMPI | CLASS 12 HISTORY | CHAPTER 7 | NCERT",
+     "url": "https://www.youtube.com/watch?v=Dpe0g7AAIeI",
+     "source": "YouTube: NAVYAAN STUDY",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "33 views"
+    },
+    {
+     "title": "AN IMPERIAL CAPITAL VIJAYNAGAR - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=QYbfg3_BzKo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "287K views"
+    }
+   ]
+  },
+  {
+   "name": "Zamindars",
+   "ch": 8,
+   "tip": "Know who zamindars were under the Mughals, their rights and military role, and how they differed from later zamindars.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 8 (English): Peasants, Zamindars and the State",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 History Chapter-8 Peasants, zamindars & the state | Full Chapter Explanation NCERT #cbse",
+     "url": "https://www.youtube.com/watch?v=uKaUcMN9VQw",
+     "source": "YouTube: HUMAN-AT-EASE",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "283K views"
+    },
+    {
+     "title": "PEASANTS, ZAMINDARS AND THE STATES  - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=Vasvf-oIA2A",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "269K views"
+    }
+   ]
+  },
+  {
+   "name": "Village panchayats",
+   "ch": 8,
+   "tip": "Explain the role of the village headman and the panchayat, and how the jati panchayat settled disputes.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 8 (English): Peasants, Zamindars and the State",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "PEASANTS, ZAMINDARS AND THE STATES  - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=Vasvf-oIA2A",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "269K views"
+    }
+   ]
+  },
+  {
+   "name": "Kinship, marriage rules and patriliny",
+   "ch": 3,
+   "tip": "Know endogamy, exogamy, gotra rules and the eight forms of marriage; give epic examples for each.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 3 (English): Kingship, Caste and Class",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "KINGSHIP CASTE & CLASS EARLY SOCIETIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=8u3NFUPIA9o",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "262K views"
+    }
+   ]
+  },
+  {
+   "name": "Forest dwellers and tribes",
+   "ch": 8,
+   "tip": "Explain how Mughals treated forest dwellers, nomads and hunters, and why forest clearing and zamindars mattered.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 8 (English): Peasants, Zamindars and the State",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "PEASANTS, ZAMINDARS AND THE STATES  - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=Vasvf-oIA2A",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "269K views"
+    }
+   ]
+  },
+  {
+   "name": "Amara-nayaka system",
+   "ch": 7,
+   "tip": "Explain what amara-nayakas were, how they paid the king and how their power grew and later changed.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 7 (English): An Imperial Capital - Vijayanagar (c. fourteenth to sixteenth centuries)",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "AN IMPERIAL CAPITAL VIJAYNAGAR - Full Chapter in 30 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=QYbfg3_BzKo",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "287K views"
+    }
+   ]
+  },
+  {
+   "name": "Jainism",
+   "ch": 4,
+   "tip": "Remember Mahavira, the five vows and ahimsa, and how Jain monks and traders spread the faith.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 4 (English): Thinkers, Beliefs and Buildings",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "THINKERS, BELIEFS & BUILDINGS - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=n1WTw8HSvps",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "276K views"
+    }
+   ]
+  },
+  {
+   "name": "Harappan society, burials and authority",
+   "ch": 1,
+   "tip": "Discuss evidence for social difference from burials and houses, and the debate on who ruled.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 1 (English): Bricks, Beads and Bones",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BRICKS,BEADS AND BONES THE HARAPPA CIVILISATION - Full Chapter in 45 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=0-SwHSK8rpA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "562K views"
+    }
+   ]
+  },
+  {
+   "name": "Women in agrarian society",
+   "ch": 8,
+   "tip": "Cover women's farm labour and inheritance rights; note that sources are mostly written by men.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 8 (English): Peasants, Zamindars and the State",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "PEASANTS, ZAMINDARS AND THE STATES  - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=Vasvf-oIA2A",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "269K views"
+    }
+   ]
+  },
+  {
+   "name": "Virashaiva tradition",
+   "ch": 6,
+   "tip": "Know Basavanna, rejection of caste and rituals, the linga worn on the body and the vachanas.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 6 (English): Bhakti-Sufi Traditions",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BHAKTI SUFI TRADITIONS - Full Chapter in 50 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=PNpBa2qAzew",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "410K views"
+    }
+   ]
+  },
+  {
+   "name": "Decline of the Harappan civilisation",
+   "ch": 1,
+   "tip": "List the competing theories (climate, river shift, floods, trade decline) and say that no single cause is agreed.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 1 (English): Bricks, Beads and Bones",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "BRICKS,BEADS AND BONES THE HARAPPA CIVILISATION - Full Chapter in 45 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=0-SwHSK8rpA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole-chapter free lesson; use the part on this topic.",
+     "pick": "popular",
+     "popular": "562K views"
+    }
+   ]
+  },
+  {
+   "name": "Agrarian change and land grants",
+   "ch": 2,
+   "tip": "Explain why land grants were made and how they changed rural society; know Prabhavati Gupta's inscription.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 History, Theme 2 (English): Kings, Farmers and Towns",
+     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter; board questions follow it closely.",
+     "pick": "official"
+    },
+    {
+     "title": "Why Land Grants Were Given?, Agrahara | Class 12 History Chapter 2",
+     "url": "https://www.youtube.com/watch?v=4po9I7_ON0s",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Covers this topic directly.",
+     "pick": "popular",
+     "popular": "4K views"
+    },
+    {
+     "title": "KINGS, FARMERS AND TOWNS EARLY STATES & ECONOMIES - Full Chapter in 40 Min | Class 12th HISTORY",
+     "url": "https://www.youtube.com/watch?v=gy_S6Ygkhes",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Whole chapter, for the surrounding context.",
+     "pick": "popular",
+     "popular": "367K views"
+    }
+   ]
+  },
+  {
+   "name": "Questions outside the chapter list (world history, reformers)",
+   "ch": 0,
+   "tip": "Check the syllabus and the latest sample paper first; these are rare and not worth heavy time.",
+   "resources": [
+    {
+     "title": "CBSE History syllabus 2025-26 (cbseacademic.nic.in)",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/History_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Official list of chapters and the map items for Class 12 History.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE sample question papers and marking schemes, Class 12 (2025-26)",
+     "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Practise the exact paper pattern and see how answers are marked; pick History.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th History Most Repeated Questions | Class 12 History Important Questions | By Sameer Sir",
+     "url": "https://www.youtube.com/watch?v=ivPyZgz1uBA",
+     "source": "YouTube: Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "both",
+     "why": "Board-style important questions and revision for the whole subject.",
+     "pick": "popular",
+     "popular": "51K views"
+    }
+   ]
+  }
+ ],
+ "notes": "NCERT History has no Exemplar and no lab manual, so none is listed. Hindi chapter PDFs exist for all 12 themes (lhhs prefix). Video picks are mostly whole-chapter lessons from Humanities Wallah Class 12th (Hinglish/Hindi); topic-specific videos exist only for a few topics (Magnet Brains, StudyIQ and others), the rest use the chapter video. View counts are as shown on the watch pages on 9 Dec 2026. No web explainer pages were added because none could be fetched and checked. The two topics with chapter code 0 (Mughal courts chapter, dropped from the 2025-26 syllabus; questions outside the list) have only syllabus, sample-paper and revision links. NCERT and CBSE pages opened by automated fetch without blocks; NCERT Hindi PDFs were checked for type and size, with spot content checks on Themes 1, 5, 9."
+}

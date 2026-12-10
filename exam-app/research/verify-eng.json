@@ -1,0 +1,883 @@
+{
+ "items": [
+  {
+   "id": "jeeadv",
+   "checks": [
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "Tuition ~₹1–1.2 lakh/semester for general category (~₹8–9.5 lakh over 4 yr) + hostel/other; sources differ by IIT",
+     "new": "Tuition ₹1 lakh/semester for general category (₹8 lakh over 8 semesters) + roughly ₹8,000/semester other fees and ~₹15,500 one-time (2025-26); SC/ST/PwD tuition-exempt; hostel extra",
+     "status": "corrected",
+     "source": {
+      "title": "IIT Bombay UG fee circular (acad.iitb.ac.in)",
+      "url": "https://acad.iitb.ac.in/sites/default/files/Fee%20Circular%20UG.pdf"
+     },
+     "note": "Official Academic Office circulars (autumn 2025-26 and 2026-27) give statutory tuition Rs 1,00,000 per semester for Indian nationals, so the ₹1.2 lakh / ₹9.5 lakh upper end is not supported. Read via a text extract of the circulars; other-fee amounts are approximate (2025-26: registration 2,300, gymkhana 2,300, plus small insurance/benevolent/medical items per semester; one-time 9,200 + 1,300 + alumni fee)."
+    },
+    {
+     "path": "institutes[0].medianPackage",
+     "old": "₹19.61 LPA (NIRF 2025, UG 4-yr; median)",
+     "new": "₹19.61 LPA (NIRF 2025, UG 4-yr; median)",
+     "status": "confirmed",
+     "source": {
+      "title": "IIT Bombay NIRF 2025 Engineering data (iitb.ac.in copy of IR-E-U-0306)",
+      "url": "https://iitb.ac.in/sites/default/files/2025-02/NIRF_IITBombay_2025_Engineering_Category.pdf"
+     },
+     "note": "NIRF nirfindia.org PDF returns HTTP 403, so the institute-hosted copy of the same NIRF submission was read. UG 4-yr median for the 2023-24 batch = Rs 19,61,000 (2022-23 batch ₹19.63 L, 2021-22 ₹18.80 L). NIRF 2026 data for the 2024-25 batch was not read."
+    },
+    {
+     "path": "institutes[0].placementRate",
+     "old": "~70% of registered (2024-25 report, secondary); NIRF 731 UG placed",
+     "new": "~73.8% (731 of 990 UG 4-yr graduating, NIRF 2025, 2023-24 batch; my calculation)",
+     "status": "corrected",
+     "source": {
+      "title": "IIT Bombay NIRF 2025 Engineering data (iitb.ac.in copy of IR-E-U-0306)",
+      "url": "https://iitb.ac.in/sites/default/files/2025-02/NIRF_IITBombay_2025_Engineering_Category.pdf"
+     },
+     "note": "NIRF 2025: 990 graduating in minimum time, 731 placed = 73.8%. The '~70% of registered' secondary figure uses a different base and is not supported by an official source."
+    },
+    {
+     "path": "institutes[0].higherStudies",
+     "old": "NIRF 2025: 259 (unclear if UG only); 154 in NIRF 2024",
+     "new": "259 of 990 UG 4-yr graduating (~26.2%) (NIRF 2025, 2023-24 batch)",
+     "status": "corrected",
+     "source": {
+      "title": "IIT Bombay NIRF 2025 Engineering data (iitb.ac.in copy of IR-E-U-0306)",
+      "url": "https://iitb.ac.in/sites/default/files/2025-02/NIRF_IITBombay_2025_Engineering_Category.pdf"
+     },
+     "note": "259 is in the UG 4-year table for the 2023-24 batch; 154 was the 2022-23 batch and 83 the 2021-22 batch in the same table."
+    },
+    {
+     "path": "institutes[1].feeTotal",
+     "old": "Tuition ~₹8 lakh (4 yr) general; see IIT Delhi 2025-26 fee PDF",
+     "new": "Tuition ~₹8 lakh (4 yr) general; see IIT Delhi 2025-26 fee PDF",
+     "status": "confirmed",
+     "source": {
+      "title": "IIT Delhi fee structure 2025 entry (home.iitd.ac.in)",
+      "url": "https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf"
+     },
+     "note": "Official notice lists tuition Rs 1,00,000 in the first-semester registration table (per-semester basis is the standard IIT slab; the notice does not say 'per semester' in words), other charges Rs 8,150 + 6,250, residence Rs 8,600, refundable deposit Rs 8,000; total Rs 1,31,000 with residence. Family income below ₹1 lakh pays nil tuition; ₹1-5 lakh pays one-third (Rs 33,333); SC/ST/PwD nil tuition."
+    },
+    {
+     "path": "institutes[1].medianPackage",
+     "old": "₹20 LPA (NIRF, UG 4-yr, 2024-25 batch; median)",
+     "new": "₹20 LPA (NIRF, UG 4-yr, 2024-25 batch; median)",
+     "status": "confirmed",
+     "source": {
+      "title": "IIT Delhi NIRF 2026 Engineering data (home.iitd.ac.in copy of IR-E-U-0100)",
+      "url": "https://home.iitd.ac.in/uploads/nirf/2026/NIRF_2026_Engineering_Indian%20Institute%20of%20Technology%20Delhi20260402.pdf"
+     },
+     "note": "NIRF nirfindia.org PDF returns HTTP 403, so the institute-hosted copy of the same NIRF submission was read. NIRF 2026: 2024-25 batch median Rs 20,00,000 (2023-24 ₹19.08 L; 2022-23 ₹20 L)."
+    },
+    {
+     "path": "institutes[1].placementRate",
+     "old": "818 UG 4-yr placed (NIRF via Vedantu)",
+     "new": "~83.0% (818 of 986 UG 4-yr graduating, NIRF 2026, 2024-25 batch; my calculation)",
+     "status": "corrected",
+     "source": {
+      "title": "IIT Delhi NIRF 2026 Engineering data (home.iitd.ac.in copy of IR-E-U-0100)",
+      "url": "https://home.iitd.ac.in/uploads/nirf/2026/NIRF_2026_Engineering_Indian%20Institute%20of%20Technology%20Delhi20260402.pdf"
+     },
+     "note": "Official NIRF 2026 table: 986 graduating, 818 placed. The count was right, the rate was missing."
+    },
+    {
+     "path": "institutes[1].higherStudies",
+     "old": "~49-50 UG 4-yr (NIRF 2024/2025)",
+     "new": "73 of 986 UG 4-yr graduating (~7.4%) (NIRF 2026, 2024-25 batch)",
+     "status": "corrected",
+     "source": {
+      "title": "IIT Delhi NIRF 2026 Engineering data (home.iitd.ac.in copy of IR-E-U-0100)",
+      "url": "https://home.iitd.ac.in/uploads/nirf/2026/NIRF_2026_Engineering_Indian%20Institute%20of%20Technology%20Delhi20260402.pdf"
+     },
+     "note": "49 and 50 were the 2023-24 and 2022-23 batches; the latest 2024-25 batch shows 73."
+    },
+    {
+     "path": "institutes[2].feeTotal",
+     "old": "Tuition ~₹8 lakh (4 yr) general; fee circular on fees.iitm.ac.in",
+     "new": "Tuition ₹1 lakh/semester general (₹8 lakh over 8 semesters); total semester fees ~₹1.15 lakh incl. enrolment, medical etc. (2025-26); hostel extra; SC/ST/PwD tuition-exempt",
+     "status": "corrected",
+     "source": {
+      "title": "IIT Madras institute fee circular Jul-Nov 2025 (fees.iitm.ac.in)",
+      "url": "https://fees.iitm.ac.in/assets/circular/institute_fee_circular_jul_nov_2025.pdf"
+     },
+     "note": "Tuition Rs 1,00,000 per semester is confirmed by official circulars (same for 2026 admission); 'Total B (semester fees)' Rs 1,15,402 per search text extract, so add-on fees should be re-checked. Tuition figure unchanged; text expanded."
+    },
+    {
+     "path": "institutes[2].medianPackage",
+     "old": "₹17.78 LPA (NIRF, UG 4-yr, 2024-25; median)",
+     "new": "₹17.78 LPA (NIRF, UG 4-yr, 2024-25; median)",
+     "status": "confirmed",
+     "source": {
+      "title": "IIT Madras NIRF 2026 Engineering data (iitm.ac.in)",
+      "url": "https://www.iitm.ac.in/sites/default/files/NIRF/NIRF_Engineering_2026.pdf"
+     },
+     "note": "NIRF nirfindia.org PDF returns HTTP 403, so the institute-hosted copy of the same NIRF submission was read. NIRF 2026: 2024-25 batch median Rs 17,78,000 (2023-24 ₹17.5 L; 2022-23 ₹16.63 L)."
+    },
+    {
+     "path": "institutes[2].placementRate",
+     "old": "~81% (631 placed of 781 graduating; my calculation)",
+     "new": "~81% (631 placed of 781 graduating; my calculation)",
+     "status": "confirmed",
+     "source": {
+      "title": "IIT Madras NIRF 2026 Engineering data (iitm.ac.in)",
+      "url": "https://www.iitm.ac.in/sites/default/files/NIRF/NIRF_Engineering_2026.pdf"
+     },
+     "note": "NIRF 2026: 781 graduating, 631 placed = 80.8%."
+    },
+    {
+     "path": "institutes[2].higherStudies",
+     "old": "~19% (147 of 781)",
+     "new": "~19% (147 of 781)",
+     "status": "confirmed",
+     "source": {
+      "title": "IIT Madras NIRF 2026 Engineering data (iitm.ac.in)",
+      "url": "https://www.iitm.ac.in/sites/default/files/NIRF/NIRF_Engineering_2026.pdf"
+     },
+     "note": "NIRF 2026: 147 selected for higher studies of 781 = 18.8%."
+    },
+    {
+     "path": "institutes[3].feeTotal",
+     "old": "Same national IIT tuition slab (~₹8 lakh/4 yr); subsidy scheme PDF exists",
+     "new": "Same national IIT tuition slab (~₹8 lakh/4 yr); subsidy scheme PDF exists",
+     "status": "unverified",
+     "source": {
+      "title": "IIT Palakkad (iitpkd.ac.in)",
+      "url": "https://iitpkd.ac.in/"
+     },
+     "note": "IIT Palakkad's own fee notice was not read. The ₹1 lakh/semester slab is confirmed only for IIT Bombay, Delhi and Madras."
+    },
+    {
+     "path": "institutes[3].medianPackage",
+     "old": "₹12 LPA (NIRF 2025, UG; median)",
+     "new": "₹12 LPA (NIRF 2025, UG; median)",
+     "status": "confirmed",
+     "source": {
+      "title": "IIT Palakkad NIRF 2026 Engineering data (iitpkd.ac.in, IR-E-U-0878)",
+      "url": "https://iitpkd.ac.in/sites/default/files/2026-03/4bc0d928-8fa0-42e6-8140-a54bf872535f.pdf"
+     },
+     "note": "IIT Palakkad NIRF 2026 file: UG 4-yr median Rs 12,00,000 for both 2023-24 (the NIRF 2025 batch) and 2024-25; 2022-23 was ₹14.10 L."
+    },
+    {
+     "path": "institutes[3].placementRate",
+     "old": "~82% (155 of 190; unverified)",
+     "new": "~73.2% (104 of 142 UG 4-yr graduating, NIRF 2026, 2024-25 batch; my calculation)",
+     "status": "corrected",
+     "source": {
+      "title": "IIT Palakkad NIRF 2026 Engineering data (iitpkd.ac.in, IR-E-U-0878)",
+      "url": "https://iitpkd.ac.in/sites/default/files/2026-03/4bc0d928-8fa0-42e6-8140-a54bf872535f.pdf"
+     },
+     "note": "Official NIRF 2026: 142 graduating, 104 placed. '155 of 190' does not match the latest batch (NIRF 2023-24 batch: 156 graduating, 105 placed)."
+    },
+    {
+     "path": "institutes[3].higherStudies",
+     "old": "not found",
+     "new": "15 of 142 UG 4-yr graduating (~10.6%) (NIRF 2026, 2024-25 batch)",
+     "status": "corrected",
+     "source": {
+      "title": "IIT Palakkad NIRF 2026 Engineering data (iitpkd.ac.in, IR-E-U-0878)",
+      "url": "https://iitpkd.ac.in/sites/default/files/2026-03/4bc0d928-8fa0-42e6-8140-a54bf872535f.pdf"
+     },
+     "note": "Added from the official NIRF 2026 table."
+    },
+    {
+     "path": "institutes[4].feeTotal",
+     "old": "Same national IIT slab (~₹8 lakh/4 yr)",
+     "new": "Same national IIT slab (~₹8 lakh/4 yr)",
+     "status": "unverified",
+     "source": {
+      "title": "IIT Jammu (iitjammu.ac.in)",
+      "url": "https://www.iitjammu.ac.in/"
+     },
+     "note": "IIT Jammu fee notice not read."
+    },
+    {
+     "path": "institutes[4].medianPackage",
+     "old": "₹11.7 LPA (NIRF 2025; median)",
+     "new": "₹11.7 LPA (NIRF 2025; median)",
+     "status": "unverified",
+     "source": {
+      "title": "IIT Jammu NIRF 2025 submission (iitjammu.ac.in)",
+      "url": "https://iitjammu.ac.in/nirf/Indian%20Institute%20of%20Technology%20Jammu20250221.pdf"
+     },
+     "note": "The institute-hosted NIRF PDF returned only a page title through the fetcher; nirfindia.org is 403. IIT Jammu RTI replies give only branch-wise medians (e.g. CSE ₹20.75 LPA for 2024-25), not an institute-wide figure."
+    },
+    {
+     "path": "institutes[4].placementRate",
+     "old": "85-90% (2023-24, secondary)",
+     "new": "85-90% (2023-24, secondary)",
+     "status": "unverified",
+     "source": {
+      "title": "IIT Jammu RTI reply (iitjammu.ac.in)",
+      "url": "https://iitjammu.ac.in/pdf/rti/2026/IITJKRT2600088.pdf"
+     },
+     "note": "A search extract of an official RTI reply says 175 of 231 B.Tech students were placed for the 2024 batch (~75.8%), which contradicts 85-90%, but the document was not read directly; treat 85-90% as unsupported."
+    },
+    {
+     "path": "institutes[5].feeTotal",
+     "old": "not found (aggregators range ₹0.6–3.6 lakh total; unreliable)",
+     "new": "not found (aggregators range ₹0.6–3.6 lakh total; unreliable)",
+     "status": "unverified",
+     "source": {
+      "title": "IISc BS admissions FAQ",
+      "url": "https://bs-ug.iisc.ac.in/admissions/faq"
+     },
+     "note": "Official IISc fee notice not read; the aggregator range should not be shown as a figure."
+    },
+    {
+     "path": "successRate",
+     "old": "JEE Adv 2025: 54,378 qualified of 1.80 lakh appeared (~30%); 18,188 seats allotted vs 18,160 IIT intake, so ~10% of appearing candidates got an IIT seat.",
+     "new": "JEE Adv 2025: 54,378 qualified of 1.80 lakh appeared (~30%); 18,188 seats allotted vs 18,160 IIT intake, so ~10% of appearing candidates got an IIT seat.",
+     "status": "confirmed",
+     "source": {
+      "title": "JEE (Advanced) 2025 JIC Report (jeeadv.ac.in)",
+      "url": "https://jeeadv.ac.in/reports/2025.pdf"
+     },
+     "note": "Official JIC report: 1,80,422 appeared, 54,378 qualified (30.1%), IIT seat capacity 18,160, 18,188 allotted in final round (18,160 / 1,80,422 = 10.1%). Read via search extract; the PDF exceeds the fetch size limit."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "jeemain",
+   "checks": [
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "~₹6.4-7 lakh total for 4 yr (secondary); tuition ₹62,500/sem per Careers360; hostel extra",
+     "new": "~₹6.52 lakh total institute fees for 4 yr (Open/EWS/OBC-NCL, 2025 batch: tuition ₹62,500/sem = ₹5 lakh, annual fees ~₹1.17 lakh, one-time ₹35,300 incl. refundable deposits); hostel/mess extra; tuition waiver if family income < ₹5 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "NIT Trichy B.Tech fee structure 2025 (nitt.edu)",
+      "url": "https://www.nitt.edu/home/admissions/btech/B.Tech._Fee%20Structure_2025.pdf"
+     },
+     "note": "Summed from the official fee table: 1,22,950+62,500+90,250+62,500+92,950+62,500+95,950+62,500 = ₹6,52,100. Full tuition remission if income < ₹1 lakh, 2/3 remission for ₹1-5 lakh; SC/ST/PwD pay no tuition."
+    },
+    {
+     "path": "institutes[0].medianPackage",
+     "old": "₹14.01 LPA (NIRF, 2024-25; 738 of 981 placed; median)",
+     "new": "₹14.01 LPA (NIRF, 2024-25; 738 of 981 placed; median)",
+     "status": "confirmed",
+     "source": {
+      "title": "NIT Trichy NIRF 2026 Engineering data (nitt.edu, IR-E-U-0467)",
+      "url": "https://www.nitt.edu/home/academics/nirf/2.%20NIRF%202026%20IR-E-U-0467_Engineering.pdf"
+     },
+     "note": "NIRF nirfindia.org PDF returns HTTP 403, so the institute-hosted copy of the same NIRF submission was read. NIRF 2026: 2024-25 batch 981 graduating, 738 placed, median Rs 14,01,000 (2023-24 ₹14.35 L; 2022-23 ₹15.76 L)."
+    },
+    {
+     "path": "institutes[0].placementRate",
+     "old": "~75% (738/981; my calculation)",
+     "new": "~75% (738/981; my calculation)",
+     "status": "confirmed",
+     "source": {
+      "title": "NIT Trichy NIRF 2026 Engineering data (nitt.edu, IR-E-U-0467)",
+      "url": "https://www.nitt.edu/home/academics/nirf/2.%20NIRF%202026%20IR-E-U-0467_Engineering.pdf"
+     },
+     "note": "738/981 = 75.2%."
+    },
+    {
+     "path": "institutes[0].higherStudies",
+     "old": "not found",
+     "new": "159 of 981 UG 4-yr graduating (~16.2%) (NIRF 2026, 2024-25 batch)",
+     "status": "corrected",
+     "source": {
+      "title": "NIT Trichy NIRF 2026 Engineering data (nitt.edu, IR-E-U-0467)",
+      "url": "https://www.nitt.edu/home/academics/nirf/2.%20NIRF%202026%20IR-E-U-0467_Engineering.pdf"
+     },
+     "note": "Added from the official NIRF 2026 table."
+    },
+    {
+     "path": "institutes[1].feeTotal",
+     "old": "~₹5-5.45 lakh total (secondary; tuition+misc), hostel extra",
+     "new": "~₹5-5.45 lakh total (secondary; tuition+misc), hostel extra",
+     "status": "unverified",
+     "source": {
+      "title": "NIT Warangal admissions / fee notices (nitw.ac.in)",
+      "url": "https://nitw.ac.in/adm/"
+     },
+     "note": "A search extract of nitw.ac.in notices indicates tuition ₹62,500/semester (about ₹5 lakh over 8 semesters) plus other fees (₹30,000 one-time + ₹12,500/yr), but the fee document itself was not read, so the total is unverified."
+    },
+    {
+     "path": "institutes[1].medianPackage",
+     "old": "~₹12.5 LPA overall B.Tech (secondary; CSE ~₹20 LPA)",
+     "new": "₹14.6 LPA (NIRF 2026, UG 4-yr, 2024-25 batch; median)",
+     "status": "corrected",
+     "source": {
+      "title": "NIT Warangal NIRF 2026 Engineering data (nitw.ac.in, IR-E-U-0025)",
+      "url": "https://nitw.ac.in/api/static/files/Engineering_2026-4-2-15-50-15.pdf"
+     },
+     "note": "NIRF nirfindia.org PDF returns HTTP 403, so the institute-hosted copy of the same NIRF submission was read. NIRF 2026: 958 graduating, 771 placed, median Rs 14,60,000 (2023-24 ₹14.20 L; 2022-23 ₹15.00 L)."
+    },
+    {
+     "path": "institutes[1].placementRate",
+     "old": "86.5% UG (annual report via Cracku)",
+     "new": "~80.5% (771 of 958 UG 4-yr graduating, NIRF 2026, 2024-25 batch; my calculation)",
+     "status": "corrected",
+     "source": {
+      "title": "NIT Warangal NIRF 2026 Engineering data (nitw.ac.in, IR-E-U-0025)",
+      "url": "https://nitw.ac.in/api/static/files/Engineering_2026-4-2-15-50-15.pdf"
+     },
+     "note": "The official NIRF table gives 80.5%; 86.5% is not supported by it (NITW's own placement report PDF was not read)."
+    },
+    {
+     "path": "institutes[1].higherStudies",
+     "old": "not found",
+     "new": "124 of 958 UG 4-yr graduating (~12.9%) (NIRF 2026, 2024-25 batch)",
+     "status": "corrected",
+     "source": {
+      "title": "NIT Warangal NIRF 2026 Engineering data (nitw.ac.in, IR-E-U-0025)",
+      "url": "https://nitw.ac.in/api/static/files/Engineering_2026-4-2-15-50-15.pdf"
+     },
+     "note": "Added from the official NIRF 2026 table."
+    },
+    {
+     "path": "institutes[2].feeTotal",
+     "old": "similar NIT slab (~₹5-7 lakh)",
+     "new": "similar NIT slab (~₹5-7 lakh)",
+     "status": "unverified",
+     "source": {
+      "title": "NIT Patna fee structure page (nitp.ac.in)",
+      "url": "https://www.nitp.ac.in/Academic/Fee"
+     },
+     "note": "Fee structure is only available as download links (2024-25 onwards); not read."
+    },
+    {
+     "path": "institutes[2].medianPackage",
+     "old": "₹7 LPA (2024, secondary)",
+     "new": "₹7 LPA (2024, secondary)",
+     "status": "unverified",
+     "source": {
+      "title": "NIT Patna T&P statistics (tnp.nitp.ac.in)",
+      "url": "https://tnp.nitp.ac.in/statistics"
+     },
+     "note": "The official T&P page publishes average, highest and offers only; no median. NIRF file for NIT Patna not located on an official domain."
+    },
+    {
+     "path": "institutes[2].placementRate",
+     "old": "591 UG placed (secondary)",
+     "new": "505 UG offers in 2024-25 (591 offers in 2023-24); students placed and rate not published",
+     "status": "corrected",
+     "source": {
+      "title": "NIT Patna T&P statistics (tnp.nitp.ac.in)",
+      "url": "https://tnp.nitp.ac.in/statistics"
+     },
+     "note": "The official page lists total offers (505 for 2024-25, 591 for 2023-24), not students placed, so '591 UG placed' is mislabelled and refers to 2023-24 offers."
+    },
+    {
+     "path": "institutes[3].feeTotal",
+     "old": "~₹6.5-11 lakh (sources vary widely)",
+     "new": "~₹6.5-11 lakh (sources vary widely)",
+     "status": "unverified",
+     "source": {
+      "title": "IIIT Allahabad (iiita.ac.in)",
+      "url": "https://www.iiita.ac.in/"
+     },
+     "note": "No official fee notice read."
+    },
+    {
+     "path": "institutes[3].medianPackage",
+     "old": "~₹18.5 LPA (NIRF 2025 per secondary)",
+     "new": "~₹18.5 LPA (NIRF 2025 per secondary)",
+     "status": "unverified",
+     "source": {
+      "title": "IIIT Allahabad NIRF 2025 Engineering (iiita.ac.in)",
+      "url": "https://www.iiita.ac.in/uploads/20250116-NIRF%20(Engineering)%202025%20Submitted%20Report914.pdf"
+     },
+     "note": "Institute-hosted NIRF PDFs returned 404 via the fetcher; nirfindia.org is 403. The official placement page publishes average only (₹33.35 LPA, 2026 batch), no median."
+    },
+    {
+     "path": "institutes[3].placementRate",
+     "old": "~98% of registered (secondary)",
+     "new": "~92.1% (433 of 470 registered UG, 2026 batch)",
+     "status": "corrected",
+     "source": {
+      "title": "IIIT Allahabad placement statistics (iiita.ac.in)",
+      "url": "https://www.iiita.ac.in/placement-statistics"
+     },
+     "note": "Official page: UG batch 2026, 470 registered, 433 placed, 92.12%. ~98% is not supported."
+    },
+    {
+     "path": "successRate",
+     "old": "JEE Main 2025: 14.75 lakh unique candidates appeared; JoSAA 2025 had 62,853 seats (NIT 24,525, IIT 18,160, GFTI 10,228, IIIT 9,940), so ~1 in 24 gets a JoSAA seat, ~1 in 10 for NIT/IIIT/GFTI.",
+     "new": "JEE Main 2025: 14.75 lakh unique candidates appeared; JoSAA 2025 had 62,853 seats (NIT 24,525, IIT 18,160, GFTI 10,228, IIIT 9,940), so ~1 in 24 gets a JoSAA seat, ~1 in 10 for NIT/IIIT/GFTI.",
+     "status": "unverified",
+     "source": {
+      "title": "NTA JEE Main 2025 results (jeemain.nta.nic.in)",
+      "url": "https://jeemain.nta.nic.in/final-answer-key-for-jeemain-2025-paper-1-b-e-b-tech-is-live/"
+     },
+     "note": "NTA page returned 403 and JoSAA seat-matrix totals could not be retrieved. Only IIT seats 18,160 (JIC report) and 2,58,765 JoSAA registrations (search extract) are officially supported. The 14.75 lakh and 62,853 figures and the NIT/GFTI/IIIT splits remain unverified."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "statecet",
+   "checks": [
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "very low govt fee (~₹1.1-1.4 lakh total per sources; unverified)",
+     "new": "very low govt fee (~₹1.1-1.4 lakh total per sources; unverified)",
+     "status": "unverified",
+     "source": {
+      "title": "College of Engineering Trivandrum (cet.ac.in)",
+      "url": "https://www.cet.ac.in/"
+     },
+     "note": "No official CET fee notice read."
+    },
+    {
+     "path": "institutes[0].medianPackage",
+     "old": "₹5.5-6.75 LPA (sources/NIRF years conflict)",
+     "new": "₹6.95 LPA (NIRF 2025, UG 4-yr, 2023-24 batch; median)",
+     "status": "corrected",
+     "source": {
+      "title": "CET Trivandrum NIRF 2025 data (cet.ac.in, UG 4-yr table)",
+      "url": "https://www.cet.ac.in/wp-content/uploads/2025/02/NIRF_2025_-Overall.pdf"
+     },
+     "note": "NIRF 2025 institute copy: 2021-22 ₹6.00 L, 2022-23 ₹6.75 L, 2023-24 ₹6.95 L. The file is the Overall submission (IR-O-C-43708) with the same UG 4-yr table layout. A NIRF 2026 Engineering file for CET was not found."
+    },
+    {
+     "path": "institutes[0].placementRate",
+     "old": "not found",
+     "new": "~88.8% (553 of 623 UG 4-yr graduating, NIRF 2025, 2023-24 batch; my calculation)",
+     "status": "corrected",
+     "source": {
+      "title": "CET Trivandrum NIRF 2025 data (cet.ac.in, UG 4-yr table)",
+      "url": "https://www.cet.ac.in/wp-content/uploads/2025/02/NIRF_2025_-Overall.pdf"
+     },
+     "note": "From the official institute copy of the NIRF 2025 submission."
+    },
+    {
+     "path": "institutes[0].higherStudies",
+     "old": "not found",
+     "new": "57 of 623 UG 4-yr graduating (~9.1%) (NIRF 2025, 2023-24 batch)",
+     "status": "corrected",
+     "source": {
+      "title": "CET Trivandrum NIRF 2025 data (cet.ac.in, UG 4-yr table)",
+      "url": "https://www.cet.ac.in/wp-content/uploads/2025/02/NIRF_2025_-Overall.pdf"
+     },
+     "note": "From the official institute copy of the NIRF 2025 submission."
+    },
+    {
+     "path": "institutes[1].feeTotal",
+     "old": "~₹1.4 lakh total (regular, one source) – unverified",
+     "new": "~₹1.4 lakh total (regular, one source) – unverified",
+     "status": "unverified",
+     "source": {
+      "title": "Anna University (annauniv.edu)",
+      "url": "https://www.annauniv.edu/"
+     },
+     "note": "No official fee notice read."
+    },
+    {
+     "path": "institutes[1].medianPackage",
+     "old": "₹7.5 LPA (NIRF 2025/2026, UG 4-yr; across 4 constituent colleges)",
+     "new": "₹7.5 LPA (NIRF 2025/2026, UG 4-yr; across 4 constituent colleges)",
+     "status": "confirmed",
+     "source": {
+      "title": "Anna University NIRF 2026 Engineering data (annauniv.edu, IR-E-U-0439)",
+      "url": "https://www.annauniv.edu/NIRF/Engineering_Anna%20University_09.03.2026.pdf"
+     },
+     "note": "NIRF nirfindia.org PDF returns HTTP 403, so the institute-hosted copy of the same NIRF submission was read. NIRF 2026: 2024-25 batch median Rs 7,50,000 (2023-24 batch ₹8.00 L; 2022-23 ₹7.50 L). Figures cover the whole university's UG 4-yr programmes, not CEG alone."
+    },
+    {
+     "path": "institutes[1].placementRate",
+     "old": "~64% (1,289 of 2,000, NIRF; my calculation)",
+     "new": "~64% (1,289 of 2,000, NIRF; my calculation)",
+     "status": "confirmed",
+     "source": {
+      "title": "Anna University NIRF 2026 Engineering data (annauniv.edu, IR-E-U-0439)",
+      "url": "https://www.annauniv.edu/NIRF/Engineering_Anna%20University_09.03.2026.pdf"
+     },
+     "note": "NIRF 2026 (2024-25 batch): 2,000 graduating, 1,289 placed = 64.5%."
+    },
+    {
+     "path": "institutes[1].higherStudies",
+     "old": "not found",
+     "new": "116 of 2,000 UG 4-yr graduating (~5.8%) (NIRF 2026, 2024-25 batch)",
+     "status": "corrected",
+     "source": {
+      "title": "Anna University NIRF 2026 Engineering data (annauniv.edu, IR-E-U-0439)",
+      "url": "https://www.annauniv.edu/NIRF/Engineering_Anna%20University_09.03.2026.pdf"
+     },
+     "note": "Added from the official NIRF 2026 table."
+    },
+    {
+     "path": "successRate",
+     "old": "TNEA 2025: ~3.02 lakh applied, 1.45 lakh seats filled, 45,000+ seats vacant. Kerala/other CET numbers not found.",
+     "new": "TNEA 2025: ~3.02 lakh applied, 1.45 lakh seats filled, 45,000+ seats vacant. Kerala/other CET numbers not found.",
+     "status": "unverified",
+     "source": {
+      "title": "TNEA 2025 seat matrix (tneaonline.org)",
+      "url": "https://static.tneaonline.org/docs/GENERAL_ACADEMIC_SEAT_MATRIX_2025.pdf"
+     },
+     "note": "Official TNEA documents found are seat matrices and allotment lists without aggregate applied/filled/vacant totals; the figures come from a news source and remain unverified."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "bitsat",
+   "checks": [
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "~₹22-25 lakh tuition for 4 yr (₹2.75 lakh/sem, +5%/yr, ₹60,500 admission) + hostel ~₹23-33k/sem; sources vary",
+     "new": "~₹22-25 lakh tuition for 4 yr (₹2.75 lakh/sem, +5%/yr, ₹60,500 admission) + hostel ~₹23-33k/sem; sources vary",
+     "status": "unverified",
+     "source": {
+      "title": "BITS fee schedule AY 2025-26 (admissions.bits-pilani.ac.in)",
+      "url": "https://admissions.bits-pilani.ac.in/HD/downloads/Fee_Structure_AY_2025-26.pdf"
+     },
+     "note": "The fee PDF could not be fetched (certificate error), and the search hit sits in the 'HD' folder, so first-degree fees are not confirmed. A search extract says ₹2,75,000/sem for AY 2025-26 entrants, 5%/yr rise, ₹60,500 admission fee; compounding gives about ₹23.7 lakh over 8 semesters, consistent with the range, but unverified for first degree."
+    },
+    {
+     "path": "institutes[0].medianPackage",
+     "old": "₹19.05 LPA (university stats 2024-25; median)",
+     "new": "₹19.05 LPA (university stats 2024-25; median)",
+     "status": "confirmed",
+     "source": {
+      "title": "BITS Pilani University Statistics 2024-25 (bits-pilani.ac.in)",
+      "url": "https://www.bits-pilani.ac.in/wp-content/uploads/University_Statistics_for_2024-25.pdf"
+     },
+     "note": "Official PDF text read: AY 2024-25 overall median 19.05 LPA, average 22.28 LPA, 2490+ students placed, 615+ recruiters. University-wide, not per campus."
+    },
+    {
+     "path": "institutes[0].placementRate",
+     "old": "Goa ~82%, Hyderabad ~81% (2024, secondary); 2,490+ placed",
+     "new": "2,490+ students placed (AY 2024-25, university-wide); placement % not published in the official statistics sheet",
+     "status": "corrected",
+     "source": {
+      "title": "BITS Pilani University Statistics 2024-25 (bits-pilani.ac.in)",
+      "url": "https://www.bits-pilani.ac.in/wp-content/uploads/University_Statistics_for_2024-25.pdf"
+     },
+     "note": "The official sheet gives the placed count but no graduating count, so no rate can be computed; per-campus percentages are secondary and unverified."
+    },
+    {
+     "path": "successRate",
+     "old": "About 2,000-3,200 BE seats across 3 campuses (estimates 850-1,080 per campus); total BITSAT registrations not found.",
+     "new": "About 2,000-3,200 BE seats across 3 campuses (estimates 850-1,080 per campus); total BITSAT registrations not found.",
+     "status": "unverified",
+     "source": {
+      "title": "BITS admission modality (bits-pilani.ac.in)",
+      "url": "https://www.bits-pilani.ac.in/wp-content/uploads/Admission_Modality_FD.pdf"
+     },
+     "note": "No official seat or registration count read; the estimates are from a coaching blog."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "viteee",
+   "checks": [
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "~₹7.8 lakh tuition for 4 yr (Category 1 CSE ~₹1.95 lakh/yr, 2025; excludes hostel/mess)",
+     "new": "Tuition (CSE, Group B, 2026-27 table): ₹1.95 lakh/yr in Category 1 (~₹7.8 lakh over 4 yr) up to ₹4.9 lakh/yr (~₹19.6 lakh) in Category 5 / no scholarship; excludes hostel/mess and caution deposit",
+     "status": "corrected",
+     "source": {
+      "title": "VIT UG fee structure (vit.ac.in)",
+      "url": "https://vit.ac.in/admission/ug/fee-structure"
+     },
+     "note": "The official page shows only the 2026-27 B.Tech table (no 2025-26 table). 4-yr sums are my calculation (annual x 4, assuming no increase). ₹7.8 lakh applies only to scholarship Category 1, not the typical no-scholarship fee."
+    },
+    {
+     "path": "institutes[0].medianPackage",
+     "old": "₹6 LPA (NIRF 2026 data, 2024-25; median)",
+     "new": "₹6 LPA (NIRF 2026 data, 2024-25; median)",
+     "status": "confirmed",
+     "source": {
+      "title": "VIT NIRF 2026 Engineering data (vit.ac.in, IR-E-U-0490)",
+      "url": "https://vit.ac.in/files/nirf/Engineering-NIRF-2026.pdf"
+     },
+     "note": "NIRF nirfindia.org PDF returns HTTP 403, so the institute-hosted copy of the same NIRF submission was read. NIRF 2026: 2024-25 median Rs 6,00,000 (2023-24 ₹8.99 L; 2022-23 ₹9.00 L)."
+    },
+    {
+     "path": "institutes[0].placementRate",
+     "old": "68.5% (NIRF 2026 via Careers360; other sources claim 99%)",
+     "new": "~59.0% (7,023 of 11,913 UG 4-yr graduating, NIRF 2026, 2024-25 batch; my calculation)",
+     "status": "corrected",
+     "source": {
+      "title": "VIT NIRF 2026 Engineering data (vit.ac.in, IR-E-U-0490)",
+      "url": "https://vit.ac.in/files/nirf/Engineering-NIRF-2026.pdf"
+     },
+     "note": "Official NIRF 2026: 11,913 graduating, 7,023 placed = 58.95%. (2023-24 batch: 4,031 of 5,964 = 67.6%.) The 68.5% matches neither."
+    },
+    {
+     "path": "institutes[0].higherStudies",
+     "old": "not found",
+     "new": "1,660 of 11,913 UG 4-yr graduating (~13.9%) (NIRF 2026, 2024-25 batch)",
+     "status": "corrected",
+     "source": {
+      "title": "VIT NIRF 2026 Engineering data (vit.ac.in, IR-E-U-0490)",
+      "url": "https://vit.ac.in/files/nirf/Engineering-NIRF-2026.pdf"
+     },
+     "note": "Added from the official NIRF 2026 table."
+    },
+    {
+     "path": "successRate",
+     "old": "VITEEE 2025 registrations and seats not found.",
+     "new": "VITEEE 2025 registrations and seats not found.",
+     "status": "unverified",
+     "source": {
+      "title": "VITEEE information brochure (vit.ac.in)",
+      "url": "https://vit.ac.in/files/prospectus/VITREE_July_2025_Information_Brochure.pdf"
+     },
+     "note": "No official figure read; none claimed on the site."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "srmjeee",
+   "checks": [
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "not found",
+     "new": "not found",
+     "status": "unverified",
+     "source": {
+      "title": "SRMIST B.Tech CSE program page (srmist.edu.in)",
+      "url": "https://www.srmist.edu.in/program/b-tech-computer-science-and-engineering/"
+     },
+     "note": "Page returned 403; a search extract suggests CSE (KTR) ₹4.75 lakh/yr (~₹19 lakh over 4 yr) but it was not read directly."
+    },
+    {
+     "path": "institutes[0].medianPackage",
+     "old": "₹6.32 LPA (NIRF 2026, 2024-25 engineering; median)",
+     "new": "₹6.32 LPA (NIRF 2026, 2024-25 engineering; median)",
+     "status": "unverified",
+     "source": {
+      "title": "SRMIST NIRF 2024 Engineering data (webstor.srmist.edu.in, IR-E-U-0473)",
+      "url": "https://webstor.srmist.edu.in/web_assets/downloads/2024/nirf-engineering.pdf"
+     },
+     "note": "SRM's NIRF 2026 engineering file could not be read (flipbook only; page 1 header confirms IR-E-U-0473, NIRF'2026). The SRM-hosted NIRF 2024 file shows median ₹6.10 LPA for the 2022-23 batch (₹4.00 L 2020-21, ₹4.50 L 2021-22), so ₹6.32 LPA is plausible but unconfirmed."
+    },
+    {
+     "path": "institutes[0].placementRate",
+     "old": "94% (4,144 of 4,408; msmunify citing NIRF 2026)",
+     "new": "94% (4,144 of 4,408; msmunify citing NIRF 2026)",
+     "status": "unverified",
+     "source": {
+      "title": "SRMIST NIRF 2024 Engineering data (webstor.srmist.edu.in, IR-E-U-0473)",
+      "url": "https://webstor.srmist.edu.in/web_assets/downloads/2024/nirf-engineering.pdf"
+     },
+     "note": "Official NIRF 2024 file: 4,105 of 4,195 placed (97.9%) for the 2022-23 batch. The NIRF 2026 numbers (4,144/4,408) could not be checked."
+    },
+    {
+     "path": "successRate",
+     "old": "SRMJEEE applicant/seat numbers not found.",
+     "new": "SRMJEEE applicant/seat numbers not found.",
+     "status": "unverified",
+     "source": {
+      "title": "SRMIST engineering admissions (srmist.edu.in)",
+      "url": "https://www.srmist.edu.in/admission-india/engineering/"
+     },
+     "note": "No official figure read; none claimed."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "met",
+   "checks": [
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "~₹6-24 lakh total tuition range by branch (Shiksha; CSE at top end)",
+     "new": "~₹6-24 lakh total tuition range by branch (Shiksha; CSE at top end)",
+     "status": "unverified",
+     "source": {
+      "title": "MAHE B.Tech fees 2025 general category (manipal.edu)",
+      "url": "https://www.manipal.edu/content/dam/manipal/mu/documents/Admissions/adm2025/FEES%20UPDATION%20-%20GENERAL.pdf"
+     },
+     "note": "The fetcher could not read this official PDF. A search extract shows 4-yr general-category totals of ₹17.06 lakh (Civil) to ₹22.10 lakh (CSE, CS & FinTech) for 2025, with AICTE-TFW totals of ₹6.54-8.38 lakh; so the '₹6-24 lakh' range likely mixes TFW and general fees. Recommend ₹17-22 lakh after re-checking the PDF."
+    },
+    {
+     "path": "institutes[0].medianPackage",
+     "old": "₹8.5 LPA (NIRF 2025, 2023-24 batch; median); 2024-25 not confirmed",
+     "new": "₹8.5 LPA (NIRF 2025, 2023-24 batch; median); 2024-25 not confirmed",
+     "status": "unverified",
+     "source": {
+      "title": "MIT Manipal NIRF 2025 Engineering (IR-E-C-7252, nirfindia.org)",
+      "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-C-7252.pdf"
+     },
+     "note": "nirfindia.org returns 403 and MIT's NIRF engineering file is not hosted on the manipal.edu pages found (MAHE hosts Overall/Innovation/SDG only)."
+    },
+    {
+     "path": "institutes[0].placementRate",
+     "old": "~86% (Shiksha 2025; unclear scope)",
+     "new": "~86% (Shiksha 2025; unclear scope)",
+     "status": "unverified",
+     "source": {
+      "title": "MIT Manipal NIRF 2025 Engineering (IR-E-C-7252, nirfindia.org)",
+      "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-C-7252.pdf"
+     },
+     "note": "No official source readable."
+    },
+    {
+     "path": "successRate",
+     "old": "MET 2025 candidates/seats not found.",
+     "new": "MET 2025 candidates/seats not found.",
+     "status": "unverified",
+     "source": {
+      "title": "MAHE engineering admissions (manipal.edu)",
+      "url": "https://admissions.manipal.edu/engineering/"
+     },
+     "note": "No official figure read; none claimed."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "comedk",
+   "checks": [
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "COMEDK/management quota total much higher than KCET (e.g. ~₹10 lakh to ₹75 lakh listed for CSE management; sources conflict)",
+     "new": "COMEDK/management quota total much higher than KCET (e.g. ~₹10 lakh to ₹75 lakh listed for CSE management; sources conflict)",
+     "status": "unverified",
+     "source": {
+      "title": "RVCE admission circulars (rvce.edu.in)",
+      "url": "https://rvce.edu.in/admission-circulars/"
+     },
+     "note": "RVCE posts a COMEDK balance-fee document for 2025-26 but its amounts could not be read; the ₹10-75 lakh range is unsupported."
+    },
+    {
+     "path": "institutes[0].medianPackage",
+     "old": "₹10.5 LPA (NIRF 2024-25; same for all quotas)",
+     "new": "₹10.5 LPA (NIRF 2024-25; same for all quotas)",
+     "status": "unverified",
+     "source": {
+      "title": "RVCE NIRF 2026 data (rvce.edu.in)",
+      "url": "https://rvce.edu.in/wp-content/uploads/2026/04/rvce_merged_nirf.pdf"
+     },
+     "note": "RVCE-hosted NIRF PDFs and nirfindia.org returned 403."
+    },
+    {
+     "path": "institutes[0].placementRate",
+     "old": "not found",
+     "new": "not found",
+     "status": "unverified",
+     "source": {
+      "title": "RVCE NIRF 2026 data (rvce.edu.in)",
+      "url": "https://rvce.edu.in/wp-content/uploads/2026/04/rvce_merged_nirf.pdf"
+     },
+     "note": "Not computed; PDF blocked."
+    },
+    {
+     "path": "successRate",
+     "old": "COMEDK 2025: 1,31,937 registered, 1,13,111 appeared; ~20,000-26,000 seats (official page says ~20,000).",
+     "new": "COMEDK 2025: engineering programmes offer around 20,000 seats (official COMEDK page); registered/appeared counts (reported ~1.32 lakh / ~1.13 lakh) are not verified from an official source",
+     "status": "corrected",
+     "source": {
+      "title": "COMEDK UGET 2025 notification (comedk.org)",
+      "url": "https://www.comedk.org/about-uget-and-notification-2025"
+     },
+     "note": "The official page says 'around 20000 seats'; the 26,000 upper bound is unsupported. It gives no registration or appeared numbers."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "privengg",
+   "checks": [
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "not found",
+     "new": "not found",
+     "status": "unverified",
+     "source": {
+      "title": "KIIT (kiit.ac.in)",
+      "url": "https://kiit.ac.in/"
+     },
+     "note": "No official fee table read."
+    },
+    {
+     "path": "institutes[0].medianPackage",
+     "old": "₹7.5 LPA (2024, secondary) / ₹9.7 LPA (NIRF 2023-24 per Shiksha)",
+     "new": "₹7.5 LPA (2024, secondary) / ₹9.7 LPA (NIRF 2023-24 per Shiksha)",
+     "status": "unverified",
+     "source": {
+      "title": "KIIT placement 2025 highlights (kiit.ac.in)",
+      "url": "https://kiit.ac.in/placement/campus-placement-2025-graduating-batch/"
+     },
+     "note": "KIIT page and nirfindia.org returned 403. The two medians conflict and neither is confirmed; show neither."
+    },
+    {
+     "path": "institutes[0].placementRate",
+     "old": "83% (2024, Shiksha)",
+     "new": "83% (2024, Shiksha)",
+     "status": "unverified",
+     "source": {
+      "title": "KIIT placement 2025 highlights (kiit.ac.in)",
+      "url": "https://kiit.ac.in/placement/campus-placement-2025-graduating-batch/"
+     },
+     "note": "Official page blocked."
+    },
+    {
+     "path": "institutes[1].feeTotal",
+     "old": "not found",
+     "new": "not found",
+     "status": "unverified",
+     "source": {
+      "title": "Amrita B.Tech information handbook 2025 (amrita.edu)",
+      "url": "https://webfiles.amrita.edu/2025/01/btech-information-handbook-2025.pdf"
+     },
+     "note": "Per search extract, program pages list annual slabs (₹1.25-6 lakh/yr depending on branch and scholarship slab); no single total was read."
+    },
+    {
+     "path": "institutes[1].medianPackage",
+     "old": "₹7.75 LPA (NIRF, 2023-24; median)",
+     "new": "₹7.75 LPA (NIRF, 2023-24; median)",
+     "status": "confirmed",
+     "source": {
+      "title": "Amrita NIRF 2025 Engineering data (webfiles.amrita.edu, IR-E-U-0436)",
+      "url": "https://webfiles.amrita.edu/2025/02/avvp-2025-engineering.pdf"
+     },
+     "note": "NIRF nirfindia.org PDF returns HTTP 403, so the institute-hosted copy of the same NIRF submission was read. Amrita-hosted NIRF 2025 file: 2023-24 batch median Rs 7,75,000 (2022-23 ₹7.24 L; 2021-22 ₹4.50 L)."
+    },
+    {
+     "path": "institutes[1].placementRate",
+     "old": "not found",
+     "new": "~61.5% (1,619 of 2,634 UG 4-yr graduating, NIRF 2025, 2023-24 batch; my calculation)",
+     "status": "corrected",
+     "source": {
+      "title": "Amrita NIRF 2025 Engineering data (webfiles.amrita.edu, IR-E-U-0436)",
+      "url": "https://webfiles.amrita.edu/2025/02/avvp-2025-engineering.pdf"
+     },
+     "note": "From the official NIRF 2025 table."
+    },
+    {
+     "path": "institutes[1].higherStudies",
+     "old": "not found",
+     "new": "311 of 2,634 UG 4-yr graduating (~11.8%) (NIRF 2025, 2023-24 batch)",
+     "status": "corrected",
+     "source": {
+      "title": "Amrita NIRF 2025 Engineering data (webfiles.amrita.edu, IR-E-U-0436)",
+      "url": "https://webfiles.amrita.edu/2025/02/avvp-2025-engineering.pdf"
+     },
+     "note": "From the official NIRF 2025 table."
+    },
+    {
+     "path": "institutes[2].feeTotal",
+     "old": "not found",
+     "new": "not found",
+     "status": "unverified",
+     "source": {
+      "title": "LPU (lpu.in)",
+      "url": "https://www.lpu.in/"
+     },
+     "note": "No official fee read."
+    },
+    {
+     "path": "institutes[2].placementRate",
+     "old": "~1,700 job offers reported",
+     "new": "~1,700 job offers reported",
+     "status": "unverified",
+     "source": {
+      "title": "LPU (lpu.in)",
+      "url": "https://www.lpu.in/"
+     },
+     "note": "Only a Careers360 news item; no official LPU report read, so the offers claim is unverified."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  }
+ ]
+}

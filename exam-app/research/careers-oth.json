@@ -1,0 +1,685 @@
+[
+ {
+  "id": "clat",
+  "type": "college",
+  "name": "CLAT - BA LLB at NLUs",
+  "institutes": [
+   {
+    "name": "NLSIU Bangalore",
+    "feeTotal": "approx Rs 21.6 lakh (secondary estimate; official not verified)",
+    "year": "2024 batch / NIRF 2025",
+    "minPackage": "not found",
+    "medianPackage": "Rs 16 lakh (NIRF 2025)",
+    "avgPackage": "Rs 18 lakh (secondary, unverified)",
+    "highestPackage": "approx Rs 25-26 lakh (secondary; some sites claim higher)",
+    "placementRate": "70-85 BA LLB students placed (sources disagree)",
+    "higherStudies": "not found",
+    "source": "https://www.shiksha.com/university/national-law-school-of-india-university-bangalore-483/placement"
+   },
+   {
+    "name": "NALSAR Hyderabad",
+    "feeTotal": "approx Rs 13.5-16 lakh (sources conflict)",
+    "year": "NIRF 2025 (2024 batch)",
+    "minPackage": "not found",
+    "medianPackage": "Rs 17.5 lakh",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "108 of 115 opting for placement (about 94%)",
+    "higherStudies": "not found",
+    "source": "https://law.careers360.com/articles/nirf-2025-nalsar-hyderabad-placements-intake-and-key-highlights"
+   }
+  ],
+  "successRate": "CLAT UG 2025: 62,832 registered, 60,544 appeared; about 3,700-3,900 UG seats across all NLUs (about 6%). Top 3 NLUs have only a few hundred seats each.",
+  "after": "Corporate law firms (Tier-1 Mumbai/Delhi/Bangalore), litigation chambers, judiciary exams, in-house counsel, LLM abroad or at NLUs, policy and public sector.",
+  "bestPaths": "Top-5 NLU plus corporate law firm offers give the best pay (Rs 16-18 lakh median). Litigation starts low but can grow; judiciary gives stable government pay.",
+  "flow": [
+   {
+    "stage": "BA LLB at NLU (5 years)",
+    "salary": "fees approx Rs 13-22 lakh total"
+   },
+   {
+    "stage": "Campus placement: junior associate at law firm",
+    "salary": "median Rs 16-18 lakh/yr (NIRF 2025)"
+   },
+   {
+    "stage": "Associate, 3-5 years",
+    "salary": "approx Rs 25-40 lakh/yr (approximate, not sourced)"
+   },
+   {
+    "stage": "Senior associate or LLM abroad",
+    "salary": "approx Rs 40-70 lakh/yr (approximate)"
+   },
+   {
+    "stage": "Partner / General Counsel",
+    "salary": "approx Rs 1 crore+ (approximate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shiksha NLSIU placement (cites NIRF 2025)",
+    "url": "https://www.shiksha.com/university/national-law-school-of-india-university-bangalore-483/placement",
+    "official": false
+   },
+   {
+    "title": "Careers360 NIRF 2025 NALSAR",
+    "url": "https://law.careers360.com/articles/nirf-2025-nalsar-hyderabad-placements-intake-and-key-highlights",
+    "official": false
+   },
+   {
+    "title": "Careers360 CLAT 2025 candidates",
+    "url": "https://law.careers360.com/articles/how-many-candidates-register-for-the-clat-exam-every-year",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Official NIRF/NLSIU pages not opened; figures from secondary summaries of NIRF 2025. Fee totals conflict. Min/highest packages unverified. Newer NLU not covered."
+ },
+ {
+  "id": "ailet",
+  "type": "college",
+  "name": "AILET - BA LLB at NLU Delhi",
+  "institutes": [
+   {
+    "name": "NLU Delhi",
+    "feeTotal": "not verified; sources conflict (Rs 7.45-11.05 lakh vs about Rs 1.47 lakh/yr tuition)",
+    "year": "NIRF 2025 (2024 batch)",
+    "minPackage": "not found",
+    "medianPackage": "Rs 18 lakh (2023: Rs 14 lakh)",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "65 of 79 graduates placed (about 82%)",
+    "higherStudies": "not found",
+    "source": "https://law.careers360.com/articles/nirf-2025-law-report-nlu-delhi-placements-up-29-percent-salaries-and-rising-expenditure-revealed"
+   }
+  ],
+  "successRate": "About 110-120 BA LLB seats (not verified); AILET applicants not found this session. Very selective.",
+  "after": "Corporate law firms, litigation, judiciary, civil services prep, LLM, policy and in-house roles.",
+  "bestPaths": "Corporate law firm campus offers give the best median (Rs 18 lakh). Judiciary and civil services give stability.",
+  "flow": [
+   {
+    "stage": "BA LLB at NLU Delhi (5 years)",
+    "salary": "fees see above, unverified"
+   },
+   {
+    "stage": "Junior associate at law firm",
+    "salary": "median Rs 18 lakh/yr (NIRF 2025)"
+   },
+   {
+    "stage": "Associate 3-5 yrs",
+    "salary": "approx Rs 25-40 lakh (approximate)"
+   },
+   {
+    "stage": "Senior associate / LLM",
+    "salary": "approx Rs 40-70 lakh (approximate)"
+   },
+   {
+    "stage": "Partner / counsel",
+    "salary": "approx Rs 1 crore+ (approximate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360 NIRF 2025 NLU Delhi",
+    "url": "https://law.careers360.com/articles/nirf-2025-law-report-nlu-delhi-placements-up-29-percent-salaries-and-rising-expenditure-revealed",
+    "official": false
+   },
+   {
+    "title": "Shiksha NLU Delhi BA LLB",
+    "url": "https://www.shiksha.com/university/nlu-delhi-nlud-national-law-university-29811/courses/ba-llb-hons-bc",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Fee total and AILET applicant/seat numbers not verified. No official page opened."
+ },
+ {
+  "id": "ipmat",
+  "type": "college",
+  "name": "IPMAT - IPM at IIM Indore / IIM Rohtak",
+  "institutes": [
+   {
+    "name": "IIM Indore (PGP+IPM combined batch)",
+    "feeTotal": "IPM-specific total not found; MBA fee Rs 24 lakh (2026-28 batch)",
+    "year": "2024 placements",
+    "minPackage": "not found",
+    "medianPackage": "approx Rs 24.5 lakh (PGP+IPM)",
+    "avgPackage": "Rs 25.68 lakh (PGP+IPM)",
+    "highestPackage": "Rs 1 crore (some sources say Rs 47 lakh; conflicting)",
+    "placementRate": "594 students got offers (PGP and IPM combined)",
+    "higherStudies": "not found",
+    "source": "https://www.freepressjournal.in/amp/education/iim-indore-placement-2024-highest-package-of-rs-1-cr-avg-salary-at-rs-256-lpa-19-offers-from-sales-marketing"
+   }
+  ],
+  "successRate": "IPMAT 2025: about 30,220 appeared for Indore and 13,414 for Rohtak (single secondary source); about 150 seats each (sources vary 120-150). Roughly 1-2% selection.",
+  "after": "Consulting, finance and banking, marketing and sales, product and analytics roles after the IPM MBA phase; some go abroad for masters.",
+  "bestPaths": "IIM Indore IPM with consulting or finance placements gives the best pay. Rohtak packages not found.",
+  "flow": [
+   {
+    "stage": "IPM years 1-3 (BBA)",
+    "salary": "fees approx Rs 15 lakh+ (unverified)"
+   },
+   {
+    "stage": "IPM years 4-5 (MBA)",
+    "salary": "MBA-level fee approx Rs 20-24 lakh"
+   },
+   {
+    "stage": "Campus placement",
+    "salary": "avg Rs 25.68 lakh (2024, PGP+IPM)"
+   },
+   {
+    "stage": "Manager level, 4-6 yrs",
+    "salary": "approx Rs 35-60 lakh (approximate)"
+   },
+   {
+    "stage": "Senior leadership",
+    "salary": "approx Rs 1 crore+ (approximate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Free Press Journal IIM Indore 2024",
+    "url": "https://www.freepressjournal.in/amp/education/iim-indore-placement-2024-highest-package-of-rs-1-cr-avg-salary-at-rs-256-lpa-19-offers-from-sales-marketing",
+    "official": false
+   },
+   {
+    "title": "Physics Wallah IPMAT appearance",
+    "url": "https://www.pw.live/ipmat/exams/how-many-students-appear-for-ipmat",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "IPM-only package and fee not found; figures are PGP+IPM combined. IIM Rohtak data not found. Official IIM Indore pages not read."
+ },
+ {
+  "id": "jipmat",
+  "type": "college",
+  "name": "JIPMAT - IPM at IIM Bodh Gaya / IIM Jammu",
+  "institutes": [
+   {
+    "name": "IIM Jammu",
+    "feeTotal": "conflicting (about Rs 6.77 lakh per year first-year; total claims up to Rs 43 lakh)",
+    "year": "latest report cited",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "Rs 16.04 lakh (institute report, programme unclear)",
+    "highestPackage": "Rs 31.75 lakh",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.careerlauncher.com/blogs/ipm/iim-jammu-vs-iim-bodh-gaya-ipm/"
+   },
+   {
+    "name": "IIM Bodh Gaya",
+    "feeTotal": "Rs 15 lakh (yrs 1-3) plus MBA fee (yrs 4-5); another source says Rs 29.70 lakh",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.careerlauncher.com/ipm/college/iim-bodh-gaya"
+   }
+  ],
+  "successRate": "JIPMAT 2025: result for 12,939 candidates; about 60 seats each in 2025 (newer intake 120-140). Roughly 1 seat per 100+ qualified.",
+  "after": "Corporate roles in finance, marketing, consulting and analytics after the MBA phase.",
+  "bestPaths": "Package data for these newer IPMs is thin; pick based on first batch outcomes and exit options.",
+  "flow": [
+   {
+    "stage": "IPM years 1-3",
+    "salary": "fees approx Rs 15 lakh (unverified)"
+   },
+   {
+    "stage": "IPM years 4-5 (MBA)",
+    "salary": "MBA fee, unverified"
+   },
+   {
+    "stage": "Campus placement",
+    "salary": "avg approx Rs 16 lakh (IIM Jammu, approximate)"
+   },
+   {
+    "stage": "Manager level",
+    "salary": "approx Rs 25-40 lakh (approximate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careerlauncher IIM Jammu vs Bodh Gaya IPM",
+    "url": "https://www.careerlauncher.com/blogs/ipm/iim-jammu-vs-iim-bodh-gaya-ipm/",
+    "official": false
+   },
+   {
+    "title": "Careers360 JIPMAT 2025 result",
+    "url": "https://news.careers360.com/jipmat-2025-result-declared-for-12939-candidates-download-scorecard-at-exams-nta-ac-in-jipmat",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "First IPM batches only recently graduating; no IPM-specific placement data found. Fees conflict."
+ },
+ {
+  "id": "uceed",
+  "type": "college",
+  "name": "UCEED - B.Des at IIT Bombay (IDC), Delhi, Guwahati, Hyderabad",
+  "institutes": [
+   {
+    "name": "IIT Bombay IDC",
+    "feeTotal": "not found",
+    "year": "2023-24 report",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "B.Des figure not found (institute-wide average Rs 23.5 lakh, not B.Des)",
+    "highestPackage": "not found",
+    "placementRate": "B.Des: 9 placed of 17 participating (52.9%) per 2023-24 report as cited",
+    "higherStudies": "not found (many go to M.Des)",
+    "source": "https://static.collegedekho.com/media/uploads/2026/01/29/iit-b-placement_report_2023_24.pdf"
+   }
+  ],
+  "successRate": "UCEED 2025: about 15,408 appeared, 5,703 qualified; about 225 B.Des seats across IITs (sources vary). Roughly 1.5% seat rate.",
+  "after": "UX/product design at tech firms, M.Des at IDC, design studios, own studio, startups, higher studies abroad.",
+  "bestPaths": "UX/product design roles at tech companies pay best; M.Des from IDC or abroad boosts entry salary.",
+  "flow": [
+   {
+    "stage": "B.Des at IIT (4 years)",
+    "salary": "IIT fees, not verified"
+   },
+   {
+    "stage": "Junior UX/product designer",
+    "salary": "approx Rs 8-18 lakh/yr (approximate)"
+   },
+   {
+    "stage": "Designer 3-5 yrs",
+    "salary": "approx Rs 18-35 lakh (approximate)"
+   },
+   {
+    "stage": "Senior/lead designer",
+    "salary": "approx Rs 35-60 lakh (approximate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "IIT Bombay placement report 2023-24 (hosted by CollegeDekho)",
+    "url": "https://static.collegedekho.com/media/uploads/2026/01/29/iit-b-placement_report_2023_24.pdf",
+    "official": false
+   },
+   {
+    "title": "Free Press Journal UCEED 2025 result",
+    "url": "https://www.freepressjournal.in/amp/education/uceed-2025-iit-bombay-declares-results-over-5700-candidates-qualify",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No verified B.Des package or fee. Report notes IITB will stop publishing average/highest package details from 2024-25. Other IITs not covered."
+ },
+ {
+  "id": "nid",
+  "type": "college",
+  "name": "NID DAT - B.Des at NID Ahmedabad",
+  "institutes": [
+   {
+    "name": "NID Ahmedabad",
+    "feeTotal": "approx Rs 15.8-19.2 lakh for 4 years (secondary, conflicting)",
+    "year": "2025-26 estimates",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://design.careers360.com/articles/nid-fee-structure"
+   }
+  ],
+  "successRate": "About 425 B.Des seats across NID campuses (most consistent figure); B.Des applicants about 15,800 in one unconfirmed cycle (about 3% seat rate).",
+  "after": "UX/UI and product design, graphic and communication design, animation, own studio, M.Des in India or abroad.",
+  "bestPaths": "Product/UX and interaction design tends to pay best; strong portfolio matters more than branch.",
+  "flow": [
+   {
+    "stage": "B.Des at NID (4 years)",
+    "salary": "cost approx Rs 16-19 lakh (secondary)"
+   },
+   {
+    "stage": "Junior designer",
+    "salary": "approx Rs 5-10 lakh/yr (approximate, not sourced)"
+   },
+   {
+    "stage": "Designer 3-5 yrs",
+    "salary": "approx Rs 12-25 lakh (approximate)"
+   },
+   {
+    "stage": "Senior designer or own studio",
+    "salary": "variable, approx Rs 25 lakh+ (approximate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360 NID fee structure",
+    "url": "https://design.careers360.com/articles/nid-fee-structure",
+    "official": false
+   },
+   {
+    "title": "NID B.Des admissions handbook 2026-27",
+    "url": "https://admissions.nid.edu/NIDA2026/download/BDes_AdmissionsHandbook2026-27.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "No NID placement package data found (one source says report not announced). Official handbook not opened."
+ },
+ {
+  "id": "nift",
+  "type": "college",
+  "name": "NIFT - B.Des / B.FTech",
+  "institutes": [
+   {
+    "name": "NIFT Delhi",
+    "feeTotal": "not found",
+    "year": "2024",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "approx Rs 7 lakh (secondary)",
+    "highestPackage": "approx Rs 12 lakh (secondary)",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.pw.live/design-architecture/exams/nift-delhi-placement"
+   },
+   {
+    "name": "NIFT Kolkata",
+    "feeTotal": "not found",
+    "year": "2024",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "approx Rs 4.2 lakh (secondary)",
+    "highestPackage": "approx Rs 7.5 lakh (secondary)",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://collegedekho.com/amp/articles/nift-placements"
+   }
+  ],
+  "successRate": "NIFT 2025: about 4,837 seats overall per one source (UG seats differ; spot round showed 1,088 UG seats left); applicants conflict (about 18,000 to 33,877).",
+  "after": "Fashion/apparel design, merchandising, retail, textile and apparel production, export houses, own label, M.Des/MFM.",
+  "bestPaths": "Metro campuses (Delhi, Bangalore) show higher averages; merchandising and tech roles in large retail or export firms pay steadily.",
+  "flow": [
+   {
+    "stage": "B.Des/B.FTech at NIFT (4 years)",
+    "salary": "fees not verified"
+   },
+   {
+    "stage": "Junior designer/merchandiser",
+    "salary": "avg Rs 4-8 lakh/yr (2024, secondary)"
+   },
+   {
+    "stage": "Mid-level, 3-5 yrs",
+    "salary": "approx Rs 8-15 lakh (approximate)"
+   },
+   {
+    "stage": "Design head or own label",
+    "salary": "variable (approximate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "PW NIFT Delhi placement",
+    "url": "https://www.pw.live/design-architecture/exams/nift-delhi-placement",
+    "official": false
+   },
+   {
+    "title": "CollegeDekho NIFT placements",
+    "url": "https://collegedekho.com/amp/articles/nift-placements",
+    "official": false
+   },
+   {
+    "title": "NIFT seat matrix 2025 (official)",
+    "url": "https://nift.ac.in/sites/default/files/inline-files/Seat matrix-2025.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "Placement figures are campus-level aggregator numbers; fees, medians, NIRF data not found; official pages not opened."
+ },
+ {
+  "id": "nchm",
+  "type": "college",
+  "name": "NCHM JEE - B.Sc Hospitality at IHMs",
+  "institutes": [
+   {
+    "name": "IHM Pusa Delhi",
+    "feeTotal": "conflicting: Rs 3.1-6.35 lakh total (secondary)",
+    "year": "2024 placements",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "approx Rs 5 lakh (secondary)",
+    "highestPackage": "approx Rs 8.8 lakh (secondary)",
+    "placementRate": "97.4% (secondary claim)",
+    "higherStudies": "not found",
+    "source": "https://collegedunia.com/college/7980-institute-of-hotel-management-catering-and-nutrition-ihm-pusa-new-delhi"
+   }
+  ],
+  "successRate": "NCHM JEE 2025: about 11,068 appeared; about 12,627 seats (6,957 central govt, 3,246 state, 2,424 private) so most qualified students find a seat; IHM Pusa itself is much tougher.",
+  "after": "Hotels (front office, F&B, kitchen), cruise lines, airlines and catering, QSR chains, hospitality management abroad, entrepreneurship.",
+  "bestPaths": "Top hotel chain management trainee programmes and cruise or international hotel jobs pay best; IHM Pusa gives the strongest brand.",
+  "flow": [
+   {
+    "stage": "B.Sc at IHM (3 years)",
+    "salary": "fees Rs 3-6 lakh (secondary)"
+   },
+   {
+    "stage": "Management trainee",
+    "salary": "approx Rs 2.5-5 lakh/yr (secondary avg Rs 5 lakh at Pusa)"
+   },
+   {
+    "stage": "Executive/supervisor, 3-5 yrs",
+    "salary": "approx Rs 5-8 lakh (approximate)"
+   },
+   {
+    "stage": "Department manager",
+    "salary": "approx Rs 8-15 lakh (approximate)"
+   },
+   {
+    "stage": "General manager / abroad",
+    "salary": "approx Rs 20 lakh+ (approximate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Collegedunia IHM Pusa",
+    "url": "https://collegedunia.com/college/7980-institute-of-hotel-management-catering-and-nutrition-ihm-pusa-new-delhi",
+    "official": false
+   },
+   {
+    "title": "Careers360 NCHM JEE candidates",
+    "url": "https://hospitality.careers360.com/articles/how-many-students-appeared-for-nchmct-jee",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No official IHM data read; fees and packages are aggregator figures that conflict."
+ },
+ {
+  "id": "ncet",
+  "type": "college",
+  "name": "NCET - 4-year ITEP (B.Sc B.Ed)",
+  "institutes": [
+   {
+    "name": "ITEP at participating institutions (NITs, central/state universities)",
+    "feeTotal": "not found (varies widely by institute)",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found (no NIRF ITEP data)",
+    "higherStudies": "not found",
+    "source": "https://ncte.gov.in/Website/PDF/ITEP/Public_Notice_NCET_2025.pdf"
+   }
+  ],
+  "successRate": "NCET 2025: 54,470 registered, 44,927 appeared; about 6,100 ITEP seats in 77 institutions (about 14% of appearing). One source claims 16,950 seats in 2026 (unverified).",
+  "after": "Government teaching (KVS/NVS PRT, TGT after exams like CTET/KVS recruitment), private schools, ed-tech, further M.Ed/M.A.",
+  "bestPaths": "Government school posts give best pay and security, but need clearing CTET and recruitment exams.",
+  "flow": [
+   {
+    "stage": "ITEP (4 years)",
+    "salary": "fees vary by institute"
+   },
+   {
+    "stage": "Private school teacher",
+    "salary": "approx Rs 2.5-5 lakh/yr (approximate)"
+   },
+   {
+    "stage": "KVS/NVS PRT (Level 6, Rs 35,400-1,12,400 basic)",
+    "salary": "approx Rs 55,000-60,000/month in hand (third-party estimate)"
+   },
+   {
+    "stage": "TGT (Level 7, Rs 44,900-1,42,400 basic)",
+    "salary": "approx Rs 65,000-72,000/month in hand (third-party)"
+   },
+   {
+    "stage": "PGT / Vice Principal / Principal",
+    "salary": "higher levels (approximate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "NCTE public notice NCET 2025",
+    "url": "https://ncte.gov.in/Website/PDF/ITEP/Public_Notice_NCET_2025.pdf",
+    "official": true
+   },
+   {
+    "title": "Testbook KVS salary",
+    "url": "https://testbook.com/kvs/salary",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Seat and registration numbers from news summaries of NTA/NCTE. In-hand pay depends on DA/HRA (sources conflict on DA). ITEP graduates have no placement data yet."
+ },
+ {
+  "id": "cafnd",
+  "type": "college",
+  "name": "ICAI CA Foundation - Chartered Accountancy",
+  "institutes": [
+   {
+    "name": "ICAI campus placement (60th programme, 2024)",
+    "feeTotal": "not found (no verified full course cost)",
+    "year": "2024",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "Rs 12.49 lakh",
+    "highestPackage": "Rs 26.70 lakh domestic (PFC)",
+    "placementRate": "4,782 offers across about 241 companies",
+    "higherStudies": "not applicable",
+    "source": "https://finance.careers360.com/articles/icai-60th-campus-placement-2024-4782-cas-placed-highest-salary-2670-lpa"
+   }
+  ],
+  "successRate": "Pass rates: Foundation Sept 2025 14.78% (98,827 appeared); Inter Sept 2025 10.06% (both groups); Final May 2024 both groups 19.88%; Final Sept 2025 both groups 16.23%.",
+  "after": "Big 4 and audit firms, industry finance roles, own practice, PSUs and banks, CFO track.",
+  "bestPaths": "Big 4/consulting and top PSU or industry campus roles pay best; own practice grows slowly but can exceed salaried pay.",
+  "flow": [
+   {
+    "stage": "Foundation + Inter + articleship",
+    "salary": "Regulation 48 minimum stipend Rs 1,000-3,000/month by city size and training year (ICAI page last updated 2017); actual firm stipends vary"
+   },
+   {
+    "stage": "Newly qualified CA (campus)",
+    "salary": "avg Rs 12.49 lakh/yr (ICAI 2024)"
+   },
+   {
+    "stage": "Experienced 3-5 yrs",
+    "salary": "approx Rs 15-25 lakh (approximate)"
+   },
+   {
+    "stage": "Manager / finance head",
+    "salary": "approx Rs 25-50 lakh (approximate)"
+   },
+   {
+    "stage": "CFO / partner",
+    "salary": "Rs 50 lakh to Rs 1 crore+ (approximate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360 ICAI 60th campus placement",
+    "url": "https://finance.careers360.com/articles/icai-60th-campus-placement-2024-4782-cas-placed-highest-salary-2670-lpa",
+    "official": false
+   },
+   {
+    "title": "ICAI results Sept 2025",
+    "url": "https://icai.org/post/icai-sep-ca-exam-result-declared-03110205",
+    "official": true
+   },
+   {
+    "title": "Careers360 CA pass percentage Sept 2025",
+    "url": "https://finance.careers360.com/articles/ca-pass-percentage-sep-2025-for-foundation-inter-and-final-exam",
+    "official": false
+   },
+   {
+    "title": "ICAI Regulation 48 - stipend to articled clerks",
+    "url": "https://icai.org/post/781",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Full CA course cost not found. Pass-rate numbers from secondary sources citing ICAI; some sources conflict. ICAI placement figures are for those who join campus, not all CAs."
+ },
+ {
+  "id": "igrua",
+  "type": "college",
+  "name": "IGRUA / CPL pilot training",
+  "institutes": [
+   {
+    "name": "IGRUA Rae Bareli",
+    "feeTotal": "Rs 55 lakh (current, IGRUA website) plus about Rs 2.5 lakh extras; was Rs 45 lakh in the 2024 entrance advertisement",
+    "year": "2023",
+    "minPackage": "Not found (cadet pay lower)",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not applicable",
+    "source": "https://goldenepaulettes.com/pilot-salary-india-2025"
+   }
+  ],
+  "successRate": "CPL completion and airline hiring rates not found. IGRUA has no bank tie-up for loans (per its site).",
+  "after": "Airline First Officer (IndiGo, Air India, Akasa, etc.), flight instructor, charter or cargo, then Captain.",
+  "bestPaths": "Airline cadet programmes and early hiring by large carriers give the fastest route; CPL cost is high so loans/finance planning matters.",
+  "flow": [
+   {
+    "stage": "CPL training (about 2 years)",
+    "salary": "cost approx Rs 55 lakh + about Rs 2.5 lakh extras (IGRUA)"
+   },
+   {
+    "stage": "Type rating and job hunt",
+    "salary": "extra cost; income nil to cadet pay"
+   },
+   {
+    "stage": "First Officer",
+    "salary": "approx Rs 1.5-3 lakh/month (secondary estimate)"
+   },
+   {
+    "stage": "Senior First Officer, 3-5 yrs",
+    "salary": "approx Rs 3-4 lakh/month (approximate)"
+   },
+   {
+    "stage": "Captain",
+    "salary": "approx Rs 5-7 lakh/month (secondary estimate)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "IGRUA financial assistance",
+    "url": "https://igrua.gov.in/financial-assistance",
+    "official": true
+   },
+   {
+    "title": "Golden Epaulettes pilot salary India",
+    "url": "https://goldenepaulettes.com/pilot-salary-india-2025",
+    "official": false
+   },
+   {
+    "title": "IGRUA approved courses (Ab-initio to CPL fee)",
+    "url": "https://igrua.gov.in/approved-courses",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pay is from a pilot-training blog, not airline data. Current IGRUA fee not confirmed. No hiring or completion statistics found."
+ }
+]

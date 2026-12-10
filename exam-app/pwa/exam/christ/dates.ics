@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CHRIST University Entrance Test dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:christ-form1-formopens-20261015@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:CHRIST University Entrance Test: form opens (Official)
+DESCRIPTION:Session 1: 15 Oct – 25 Nov 2026 (closed). Official date: con
+ firm on the official website. https://christuniversity.in/admission/ugpg-
+ selection-process-dates-2027 Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:christ-form1-formcloses-20261125@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:CHRIST University Entrance Test: form closes (Official)
+DESCRIPTION:Session 1: 15 Oct – 25 Nov 2026 (closed). Official date: con
+ firm on the official website. https://christuniversity.in/admission/ugpg-
+ selection-process-dates-2027 Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CHRIST University Entrance Test: form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CHRIST University Entrance Test: form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:christ-exam1-exam-20261205@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:CHRIST University Entrance Test: exam (Official)
+DESCRIPTION:Session 1 test: 5 Dec 2026 (held)\; skill test\, micro present
+ ation & interview 11–13 Dec\; final list 21 Dec 2026. Official date: co
+ nfirm on the official website. https://christuniversity.in/admission/ugpg
+ -selection-process-dates-2027 Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CHRIST University Entrance Test: exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CHRIST University Entrance Test: exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

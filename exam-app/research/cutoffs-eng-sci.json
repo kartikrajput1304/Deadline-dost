@@ -1,0 +1,993 @@
+[
+ {
+  "id": "jeeadv",
+  "name": "JEE Advanced",
+  "published": true,
+  "kind": "qualifying",
+  "what": "Minimum aggregate marks (Maths + Physics + Chemistry, Paper 1 + Paper 2) needed to be included in each JEE Advanced rank list. A per-subject minimum must also be met; it is given in the note for each year.",
+  "unit": "marks out of 360",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "CRL": "92",
+     "GEN-EWS": "82",
+     "OBC-NCL": "82",
+     "SC": "46",
+     "ST": "46",
+     "PwD": "46",
+     "PC": "23"
+    },
+    "note": "Official IIT Roorkee press release of 1 Jun 2026. Maximum aggregate is 360 (120 per subject). Per-subject minimums: CRL 8, OBC-NCL and GEN-EWS 7, SC, ST and all PwD lists 4, PC 2. The PwD value applies to every PwD list (CRL-PwD, OBC-NCL-PwD, GEN-EWS-PwD, SC-PwD and ST-PwD are all 46). The release gives aggregate percentages of 25.56% for CRL, 22.78% for GEN-EWS and OBC-NCL, 12.78% for SC, ST and PwD, and 6.39% for PC. 56,880 of 179,694 candidates qualified.",
+    "src": "https://jeeadv.ac.in/documents/Result2026PressRelease.pdf",
+    "s": "o",
+    "quote": "Maximum aggregate marks: 360 ... Common Rank List (CRL) 8 92 | OBC-NCL Rank List 7 82 | GEN-EWS Rank List 7 82 | SC Rank List 4 46 | ST Rank List 4 46 | Common-PwD Rank List (CRL-PwD) 4 46 | ... Preparatory Course (PC) Rank List 2 23"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "CRL": "74",
+     "GEN-EWS": "66",
+     "OBC-NCL": "66",
+     "SC": "37",
+     "ST": "37",
+     "PwD": "37",
+     "PC": "18"
+    },
+    "note": "From Careers360. Per-subject minimums: CRL 7, OBC/EWS 6, SC/ST/PwD 3, PC 1. Sources conflict on CRL: a Careers360 news article on the 2026 cut-off gives 76. I used 74 because it matches 7/120 = 5.83% and 74/360 = 20.56%, the same pair Physics Wallah lists as the CRL criteria. Official IIT Kanpur release not retrieved (jeeadv.ac.in now hosts only the current cycle). Maximum assumed 360, but no fetched page states it explicitly for 2025.",
+    "src": "https://engineering.careers360.com/articles/jee-advanced-2026-cutoff-category-wise-qualifying-marks-rank-analysis",
+    "s": "r",
+    "quote": "JEE Advanced 2025 Cutoff: CRL 7 / 74; OBC-NCL / GEN-EWS 6 / 66; SC / ST / PwD 3 / 37; PC 1 / 18 (min per subject / min aggregate)"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "CRL": "109",
+     "GEN-EWS": "98",
+     "OBC-NCL": "98",
+     "SC": "54",
+     "ST": "54",
+     "PwD": "54",
+     "PC": "27"
+    },
+    "note": "From Careers360. Per-subject minimums: CRL 10, OBC/EWS 9, SC/ST/PwD 5, PC 2. Physics Wallah also gives 109/98/54 out of 360 for 2024. Its page also has a conflicting set (86/77/43/22), which matches the 2023 figures and looks mislabelled. Official IIT Madras release not retrieved.",
+    "src": "https://engineering.careers360.com/articles/jee-advanced-2026-cutoff-category-wise-qualifying-marks-rank-analysis",
+    "s": "r",
+    "quote": "JEE Advanced 2024 Cutoff: CRL 10 / 109; OBC-NCL / GEN-EWS 9 / 98; SC / ST / PwD 5 / 54; PC 2 / 27"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "CRL": "86",
+     "GEN-EWS": "77",
+     "OBC-NCL": "77",
+     "SC": "43",
+     "ST": "43",
+     "PwD": "43",
+     "PC": "22"
+    },
+    "note": "From Careers360. Per-subject minimums: CRL 8, OBC/EWS 7, SC/ST/PwD 4, PC 2. Official IIT Guwahati release not retrieved. Maximum assumed 360, but not stated on a fetched page for 2023.",
+    "src": "https://engineering.careers360.com/articles/jee-advanced-2026-cutoff-category-wise-qualifying-marks-rank-analysis",
+    "s": "r",
+    "quote": "JEE Advanced 2023 Cutoff Marks: CRL 8 / 86; OBC-NCL / GEN-EWS 7 / 77; SC / ST / PwD 4 / 43; PC 2 / 22"
+   },
+   {
+    "year": 2022,
+    "values": {
+     "CRL": "55",
+     "GEN-EWS": "50",
+     "OBC-NCL": "50",
+     "SC": "28",
+     "ST": "28",
+     "PwD": "28",
+     "PC": "14"
+    },
+    "note": "From Careers360. Per-subject minimums: CRL 5, OBC/EWS 5, SC/ST/PwD 3, PC 1. Physics Wallah's 2022 table gives the same values (55/50/50/28/14). Official IIT Bombay release not retrieved. Careers360's 2022 percentages do not exactly match marks/120 (e.g. 4.40% vs 5/120), so the 2022 maximum marks could not be confirmed from these pages.",
+    "src": "https://engineering.careers360.com/articles/jee-advanced-2026-cutoff-category-wise-qualifying-marks-rank-analysis",
+    "s": "r",
+    "quote": "JEE Advanced 2022 Cutoff: CRL 5 / 55; OBC-NCL / GEN-EWS 5 / 50; SC / ST / PwD 3 / 28; PC 1 / 14"
+   }
+  ],
+  "notes": "Only 2026 is official. jeeadv.ac.in hosts only the current cycle and has since moved on to the 2027 site (IIT Delhi), so past press releases were not reachable, and the web-search budget ran out before I could look for archived copies. 2022-2025 come from one Careers360 page, cross-checked against Physics Wallah, whose pages contain some mislabelled tables. GEN-EWS and OBC-NCL share one threshold, and SC, ST and all PwD lists share another.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "jeemain",
+  "name": "JEE Main (B.E./B.Tech)",
+  "published": true,
+  "kind": "qualifying",
+  "what": "Minimum JEE Main Paper 1 NTA score (percentile) a candidate needs, by category, to become eligible to sit JEE Advanced. The 'To' value of NTA's category-wise cut-off table is the minimum.",
+  "unit": "percentile (NTA score)",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "GEN": "93.4123549",
+     "EWS": "82.4164528",
+     "OBC-NCL": "80.9232583",
+     "SC": "63.9172792",
+     "ST": "52.0174712",
+     "UR-PwD": "0.0023186"
+    },
+    "note": "From the official NTA press note of 20 Apr 2026 (scanned PDF; read from the page image). Categories are labelled UR-ALL, UR-PwBD, EWS-ALL, OBC-ALL, SC-ALL and ST-ALL. Candidate counts: UR 96,873, UR-PwBD 4,391, EWS 25,009, OBC 67,597, SC 37,522, ST 18,790.",
+    "src": "https://nta.ac.in/Download/Notice/Notice_20260420194021.pdf",
+    "s": "o",
+    "quote": "1 UR-ALL 100.0000000 93.4123549 96,873 | 2 UR-PwBD 93.3244144 0.0023186 4,391 | 3 EWS-ALL 93.4105172 82.4164528 25,009 | 4 OBC-ALL 93.4105172 80.9232583 67,597 | 5 SC-ALL 93.4105172 63.9172792 37,522 | 6 ST-ALL 93.4041748 52.0174712 18,790"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "GEN": "93.1023262",
+     "EWS": "80.3830119",
+     "OBC-NCL": "79.4313582",
+     "SC": "61.1526933",
+     "ST": "47.9026465",
+     "UR-PwD": "0.0079349"
+    },
+    "note": "Official NTA notice of 19 Apr 2025, text extracted from the PDF.",
+    "src": "https://nta.ac.in/Download/Notice/Notice_20250419125449.pdf",
+    "s": "o",
+    "quote": "1 UR-ALL 100 93.1023262 97,321 | 2 UR-PwBD 93.0950208 0.0079349 3,950 | 3 EWS-ALL 93.0950208 80.3830119 25,009 | 4 OBC-ALL 93.0950208 79.4313582 67,614 | 5 SC-ALL 93.0950208 61.1526933 37,519 | 6 ST-ALL 93.0950208 47.9026465 18,823"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "GEN": "93.2362181",
+     "EWS": "81.3266412",
+     "OBC-NCL": "79.6757881",
+     "SC": "60.0923182",
+     "ST": "46.6975840",
+     "UR-PwD": "0.0018700"
+    },
+    "note": "This is a copy of the NTA press note on NTA letterhead, hosted by Collegedunia. The original was on jeemain.nta.ac.in and I could not find it on the nta.ac.in notice archive. News reports (Careers360, Republic World) give the same GEN value, 93.2362181, with 97,351 candidates.",
+    "src": "https://assets.collegedunia.com/public/image/JEE_Main_2024_Session_2_Toppers_List_327c17ee7179206ad1eb8e8d190c3407.pdf",
+    "s": "r",
+    "quote": "1 UR-ALL 100.0000000 93.2362181 97351 | 2 UR-PwD 93.2041331 0.0018700 3973 | 3 EWS-ALL 93.2312696 81.3266412 25029 | 4 OBC-ALL 93.2312696 79.6757881 67570 | 5 SC-ALL 93.2312696 60.0923182 37581 | 6 ST-ALL 93.2312696 46.6975840 18780"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "GEN": "90.7788642",
+     "EWS": "75.6229025",
+     "OBC-NCL": "73.6114227",
+     "SC": "51.9776027",
+     "ST": "37.2348772",
+     "UR-PwD": "0.0013527"
+    },
+    "note": "From Careers360. I could not reach the official NTA notice (jeemain.nta.nic.in returns 403). Search snippets from other education sites show the same values.",
+    "src": "https://news.careers360.com/jee-main-2023-cut-off-increases-all-categories-slightly-drops-pwd-advanced-iit-josaa-counselling-jeemain-nta-nic-in",
+    "s": "r",
+    "quote": "General 88.4121383 90.7788642 | EWS 63.1114141 75.6229025 | OBC 67.0090297 73.6114227 | SC 43.0820954 51.9776027 | ST 26.7771328 37.2348772 | PwD 0.0031029 0.0013527 (columns: 2022, 2023)"
+   },
+   {
+    "year": 2022,
+    "values": {
+     "GEN": "88.4121383",
+     "EWS": "63.1114141",
+     "OBC-NCL": "67.0090297",
+     "SC": "43.0820954",
+     "ST": "26.7771328",
+     "UR-PwD": "0.0031029"
+    },
+    "note": "From Careers360 (the 2022 column of its comparison table). Careers360 Q&A and CollegeDekho search snippets show the same values. Official NTA notice not retrieved.",
+    "src": "https://news.careers360.com/jee-main-2023-cut-off-increases-all-categories-slightly-drops-pwd-advanced-iit-josaa-counselling-jeemain-nta-nic-in",
+    "s": "r",
+    "quote": "General 88.4121383 | EWS 63.1114141 | OBC 67.0090297 | SC 43.0820954 | ST 26.7771328 | PwD 0.0031029 (2022 column)"
+   }
+  ],
+  "notes": "These are eligibility cut-offs for JEE Advanced, not admission cut-offs for NITs or IIITs. Only about the top 2.5 lakh candidates across categories qualify, so the percentile moves from year to year. Only 2025 and 2026 come from official nta.ac.in PDFs. 2024 comes from an NTA press note hosted by Collegedunia. 2022 and 2023 come from Careers360, because jeemain.nta.nic.in blocks automated fetches and those notices are not on the nta.ac.in archive.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "jeep2",
+  "name": "JEE Main Paper 2A (B.Arch)",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "There is no qualifying cut-off. As an example of admission competitiveness, this gives the JoSAA last-round closing rank for B.Arch at NIT Tiruchirappalli (OPEN, Gender-Neutral), ranked on the JEE Main Paper 2A (B.Arch) CRL. NIT Trichy has Home-State (HS) and Other-State (OS) quotas, not an All-India quota; OS is the figure for most applicants.",
+  "unit": "rank (JEE Main Paper 2A CRL)",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "NIT Trichy B.Arch OS": "235",
+     "NIT Trichy B.Arch HS": "487"
+    },
+    "note": "From the JoSAA 2026-27 current ORCR page, round 5 (the last round listed), OPEN Gender-Neutral. Opening ranks: OS 45, HS 198. The page is a form; the values come from submitting it for Round 5, NIT, NIT Tiruchirappalli, Architecture, OPEN.",
+    "src": "https://josaa.admissions.nic.in/applicant/SeatAllotmentResult/CurrentORCR.aspx",
+    "s": "o",
+    "quote": "National Institute of Technology, Tiruchirappalli | Architecture (5 Years, Bachelor of Architecture) | OS | OPEN | Gender-Neutral | 45 | 235"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "NIT Trichy B.Arch OS": "227",
+     "NIT Trichy B.Arch HS": "470"
+    },
+    "note": "From the JoSAA ORCR archive, 2025, round 6 (final), OPEN Gender-Neutral. Opening ranks: OS 20, HS 112.",
+    "src": "https://josaa.admissions.nic.in/applicant/seatmatrix/openingclosingrankarchieve.aspx",
+    "s": "o",
+    "quote": "National Institute of Technology, Tiruchirappalli | Architecture (5 Years, Bachelor of Architecture) | OS | OPEN | Gender-Neutral | 20 | 227"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "NIT Trichy B.Arch OS": "404",
+     "NIT Trichy B.Arch HS": "486"
+    },
+    "note": "From the JoSAA ORCR archive, 2024, round 5 (final; 2024 had 5 rounds), OPEN Gender-Neutral. Opening ranks: OS 29, HS 2.",
+    "src": "https://josaa.admissions.nic.in/applicant/seatmatrix/openingclosingrankarchieve.aspx",
+    "s": "o",
+    "quote": "National Institute of Technology, Tiruchirappalli | Architecture (5 Years, Bachelor of Architecture) | OS | OPEN | Gender-Neutral | 29 | 404"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "NIT Trichy B.Arch OS": "260",
+     "NIT Trichy B.Arch HS": "367"
+    },
+    "note": "From the JoSAA ORCR archive, 2023, round 6 (final), OPEN Gender-Neutral. Opening ranks: OS 149, HS 100.",
+    "src": "https://josaa.admissions.nic.in/applicant/seatmatrix/openingclosingrankarchieve.aspx",
+    "s": "o",
+    "quote": "National Institute of Technology, Tiruchirappalli | Architecture (5 Years, Bachelor of Architecture) | OS | OPEN | Gender-Neutral | 149 | 260"
+   },
+   {
+    "year": 2022,
+    "values": {
+     "NIT Trichy B.Arch OS": "248",
+     "NIT Trichy B.Arch HS": "797"
+    },
+    "note": "From the JoSAA ORCR archive, 2022, round 6 (final), OPEN Gender-Neutral. Opening ranks: OS 162, HS 296.",
+    "src": "https://josaa.admissions.nic.in/applicant/seatmatrix/openingclosingrankarchieve.aspx",
+    "s": "o",
+    "quote": "National Institute of Technology, Tiruchirappalli | Architecture (5 Years, Bachelor of Architecture) | OS | OPEN | Gender-Neutral | 162 | 248"
+   }
+  ],
+  "notes": "These are closing ranks for one college, not a cut-off for the exam. The JoSAA pages are ASP.NET forms, so the URL alone does not show the numbers; they were read by submitting the form (year, last round, NIT, NIT Tiruchirappalli, Architecture, OPEN). SPA Delhi was not found under the 'Government Funded Technical Institutions' filter with my name match, so it is left out. Ranks are JEE Main Paper 2A (B.Arch) CRL ranks.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "bitsat",
+  "name": "BITSAT",
+  "published": true,
+  "kind": "closing-score",
+  "what": "Lowest BITSAT score that got a B.E. Computer Science seat at the end of admissions (the page calls these 'final BITSAT cut-off scores'), at BITS Pilani and BITS Goa (K K Birla Goa campus). Year = BITSAT exam year (admission academic year YYYY-YY+1).",
+  "unit": "score out of 390",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "CS, BITS Pilani": "308",
+     "CS, BITS Goa": "274"
+    },
+    "note": "Academic Year 2026-2027 table. Hyderabad CS 272.",
+    "src": "https://bitsadmission.com/FD/BITSAT_cutOffs.html?06012025=",
+    "s": "o",
+    "quote": "BITSAT Cut-off Scores for Academic Year 2026-2027 ... B.E. Computer Science 308 390 ... B.E. Computer Science 274 390"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "CS, BITS Pilani": "304",
+     "CS, BITS Goa": "274"
+    },
+    "note": "Academic Year 2025-26 table. Hyderabad CS 270.",
+    "src": "https://bitsadmission.com/FD/BITSAT_cutOffs.html?06012025=",
+    "s": "o",
+    "quote": "BITSAT Cut-off Scores for Academic Year 2025-26 ... B.E. Computer Science 304 390 ... B.E. Computer Science 274 390"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "CS, BITS Pilani": "327",
+     "CS, BITS Goa": "301"
+    },
+    "note": "Academic Year 2024-25 table. Hyderabad CS 298.",
+    "src": "https://bitsadmission.com/FD/BITSAT_cutOffs.html?06012025=",
+    "s": "o",
+    "quote": "BITSAT Cut-off Scores for Academic Year 2024-25 ... B.E. Computer Science 327 390 ... B.E. Computer Science 301 390"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "CS, BITS Pilani": "331",
+     "CS, BITS Goa": "295"
+    },
+    "note": "Academic Year 2023-2024 table. Hyderabad CS 284.",
+    "src": "https://bitsadmission.com/FD/BITSAT_cutOffs.html?06012025=",
+    "s": "o",
+    "quote": "BITSAT Cut-off Scores for Academic Year 2023-2024 ... B.E. Computer Science 331 390 ... B.E. Computer Science 295 390"
+   },
+   {
+    "year": 2022,
+    "values": {
+     "CS, BITS Pilani": "320",
+     "CS, BITS Goa": "286"
+    },
+    "note": "Academic Year 2022-2023 table; first year with max 390 (450 up to 2021). Hyderabad CS 279.",
+    "src": "https://bitsadmission.com/FD/BITSAT_cutOffs.html?06012025=",
+    "s": "o",
+    "quote": "BITSAT Cut-off Scores for Academic Year 2022-2023 ... B.E. Computer Science 320 390 ... B.E. Computer Science 286 390"
+   }
+  ],
+  "notes": "All five years come from one official page (bitsadmission.com), which calls them 'The final BITSAT cut-off scores' (it does not use the word 'iteration'). Max marks 390 for every year 2022-2026 (450 up to 2021). Ties at the cut-off score are broken by PCM marks per the page's bracketing note. Campus order on page is Pilani, Goa, Hyderabad; verified by fetching the page text twice.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "nata",
+  "name": "NATA (Council of Architecture)",
+  "published": true,
+  "kind": "qualifying",
+  "what": "The rule for a qualifying NATA score. For 2026 the official brochure sets no minimum raw score: any final scorecard with a non-zero percentile is a valid qualifying score. NATA is marked out of 200 (Part A drawing 80 + Part B MCQ/NCQ 120).",
+  "unit": "marks out of 200",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "ALL": "No minimum raw score"
+    },
+    "note": "From the official NATA 2026 brochure, section 10.1 Qualifying Criteria. Total marks: Part A 80 + Part B 120 = 200. There are no category-wise thresholds. Separately, B.Arch admission also needs the CoA Class 12 eligibility rule.",
+    "src": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+    "s": "o",
+    "quote": "No minimum Raw Score is prescribed for qualifying in NATA 2026. The Final Scorecard issued by the Council, indicating the best Raw Score and the corresponding non-zero Percentile Score, shall be the valid qualifying NATA score."
+   }
+  ],
+  "notes": "2022-2025 are missing. nata.in now hosts only 2026 brochures (its /assets/pdf/ directory lists only 2026 files), coa.gov.in had no old NATA brochure links, and the news pages I tried returned 403 or 404. The web-search budget ran out before I could find archived 2022-2025 brochures. Earlier-year rules (any total or part-wise minimum) are not verified and are left out; check them first, because the 2026 'no minimum' rule looks like a change from earlier years. The 2026 brochure says only that a 'valid and qualifying NATA 2025 score' stays valid for 2026-27, without restating the 2025 threshold.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "mhtcet",
+  "name": "MHT CET",
+  "published": true,
+  "kind": "closing-score",
+  "what": "MHT CET percentile of the last candidate allotted a GOPENS seat (General Open, State Level) in Computer Engineering at VJTI Mumbai (inst. 03012) and in Computer Engineering / Computer Science and Engineering at COEP Technological University Pune (inst. 16006). Taken from the latest CAP round whose official cut-off list still shows a GOPENS allotment for that branch; later rounds have no GOPENS entry because no GOPENS seat was allotted.",
+  "unit": "MHT CET PCM percentile (state merit no. in notes)",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "VJTI Computer Engg": "99.9923062",
+     "COEP CSE": "99.9723948"
+    },
+    "note": "VJTI: CAP Round I (merit no. 71); the CAP II, III and IV lists have no GOPENS entry for VJTI Computer Engg. COEP CSE: CAP Round II (merit no. 170, from https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP2_MH_CutOff.pdf); CAP III and IV have no GOPENS entry (IV shows only LOPENS 99.9503286).",
+    "src": "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP1_MH_CutOff_V1.pdf",
+    "s": "o",
+    "quote": "0301224510 - Computer Engineering ... GOPENS ... I 71 ... (99.9923062) | CAP II: 1600624210 - Computer Science and Engineering ... GOPENS 170 (99.9723948)"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "VJTI Computer Engg": "99.9456266",
+     "COEP CSE": "99.6725154"
+    },
+    "note": "VJTI: CAP Round II (merit 119; CAP I was 103 / 99.9522882; CAP III and IV have no GOPENS entry). COEP CSE: CAP Round IV (merit 913, from https://fe2026.mahacet.org/2025/2025ENGG_CAP4_CutOff.pdf); earlier rounds were CAP I 99.8985029, CAP II 99.8379314, CAP III 99.8159339.",
+    "src": "https://fe2026.mahacet.org/2025/2025ENGG_CAP2_CutOff.pdf",
+    "s": "o",
+    "quote": "0301224510 - Computer Engineering ... GOPENS ... I 119 ... (99.9456266) | CAP IV: 1600624210 - Computer Science and Engineering ... GOPENS 913 (99.6725154)"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "VJTI Computer Engg": "99.9619675",
+     "COEP CSE": "99.9551931"
+    },
+    "note": "Both from CAP Round II (VJTI merit 112, COEP merit 121); the CAP Round III list has no entry for either branch. CAP I: VJTI 99.9641545, COEP 99.9666110.",
+    "src": "https://fe2025.mahacet.org/2024/2024ENGG_CAP2_CutOff.pdf",
+    "s": "o",
+    "quote": "1600624210 - Computer Science and Engineering ... GOPENS ... I 121 ... (99.9551931) ... 0301224510 - Computer Engineering ... GOPENS ... I 112 ... (99.9619675)"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "VJTI Computer Engg": "99.8918758",
+     "COEP CSE": "99.8428732"
+    },
+    "note": "Both from CAP Round III, A.Y. 2023-24 (VJTI merit 208, COEP merit 322). COEP's branch was named 'Computer Engineering' (code 600624510) in 2023.",
+    "src": "https://fe2025.mahacet.org/2023/2023ENGG_CAP3_CutOff.pdf",
+    "s": "o",
+    "quote": "600624510 - Computer Engineering ... GOPENS ... I 322 ... (99.8428732) ... 301224510 - Computer Engineering ... GOPENS ... I 208 (99.8918758)"
+   },
+   {
+    "year": 2022,
+    "values": {
+     "VJTI Computer Engg": "99.8176145",
+     "COEP CSE": "99.7722095"
+    },
+    "note": "Both from CAP Round III, A.Y. 2022-23 (VJTI merit 229, COEP merit 292). COEP's branch was named 'Computer Engineering' in 2022.",
+    "src": "https://fe2025.mahacet.org/2022/2022ENGG_CAP3_CutOff.pdf",
+    "s": "o",
+    "quote": "600624510 - Computer Engineering ... GOPENS ... I 292 ... (99.7722095) ... 301224510 - Computer Engineering ... GOPENS ... I 229 ... (99.8176145)"
+   }
+  ],
+  "notes": "Read from official State CET Cell CAP cut-off PDFs (Maharashtra and Minority seats) after extracting their text locally. These top-demand seats fill early, so in several years the later CAP rounds show no GOPENS allotment and the final GOPENS closing comes from the last round that has one. The round therefore differs by year. COEP's 2025 CAP IV value (99.67) is well below other years, but it is what the official CAP IV list shows (a Careers360 page repeats the CAP III value for round 4). The 2026 PDFs are on cappublicdocs2026.blob.core.windows.net, linked from fe2026.mahacet.org. On the official list the bare number is the State General Merit No. and the percentile is in brackets. For 2025 and 2026 the two colleges' values come from different round PDFs: src gives the VJTI one and the COEP PDF URL is in the year's note. Hosts: fe20xx.mahacet.org is official; cappublicdocs2026.blob.core.windows.net is the CET Cell's document store, linked from the official fe2026.mahacet.org home page, so it is marked 'o'.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "wbjee",
+  "name": "WBJEE",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "Closing WBJEE General Merit Rank in the last round shown in the official WBJEEB opening/closing rank (ORCR) report, for Computer Science & Engineering at Jadavpur University, WBJEE Seats, Home State quota, Open category.",
+  "unit": "WBJEE GMR",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "CSE, Jadavpur Univ": "161"
+    },
+    "note": "Round 3, the last round in the ORCR report. Round 1 closing 108, Round 2 closing 137.",
+    "src": "https://admissions.nic.in/wbjeeb/Applicant/report/orcrreport.aspx?enc=yVQCIiq12npg+pcvNJRdc0HDRnuJ9gFOaCInZL4j9NW30CHtS0gho2BQTEcrr6Wa",
+    "s": "o",
+    "quote": "Round 3 | Jadavpur University | Computer Science & Engineering | ... | WBJEE Seats | Home State | Open | 141 | 161"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "CSE, Jadavpur Univ": "238"
+    },
+    "note": "Round 2 is the last round in the 2025 ORCR report (no Round 3 listed). Round 1 closing 202.",
+    "src": "https://admissions.nic.in/wbjeeb/Applicant/report/orcrreport.aspx?enc=Nm7QwHILXclJQSv2YVS+7ud0s9OnRxxLItScoKR31F4qbKNJ7YB3loiJ7DTFho11",
+    "s": "o",
+    "quote": "Round 2 | Jadavpur University | Computer Science & Engineering | ... | WBJEE Seats | Home State | Open | 212 | 238"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "CSE, Jadavpur Univ": "309"
+    },
+    "note": "Round 3. Round 1 closing 89, Round 2 closing 159.",
+    "src": "https://admissions.nic.in/wbjeeb/Applicant/report/orcrreport.aspx?enc=Nm7QwHILXclJQSv2YVS+7l8OpFY/O746kfneOXEneV50mv1B/txHsSKB11hFlsvw",
+    "s": "o",
+    "quote": "Round 3 | Jadavpur University | Computer Science & Engineering | ... | WBJEE Seats | Home State | Open | 160 | 309"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "CSE, Jadavpur Univ": "266"
+    },
+    "note": "Round 3. Round 1 closing 90, Round 2 closing 209.",
+    "src": "https://admissions.nic.in/wbjeeb/Applicant/report/orcrreport.aspx?enc=b6w3EPyuw0C4FADZ4v1XmYUz0XFq314fzLjkE3wbM2xr/DbsjpvUS9LBCKXjSeSL",
+    "s": "o",
+    "quote": "Round 3 | Jadavpur University | Computer Science & Engineering | ... | WBJEE Seats | Home State | Open | 211 | 266"
+   },
+   {
+    "year": 2022,
+    "values": {
+     "CSE, Jadavpur Univ": "81"
+    },
+    "note": "Round 2 is the last round in the 2022 ORCR report. Round 1 closing 66.",
+    "src": "https://admissions.nic.in/wbjeeb/applicant/report/orcrreport.aspx?enc=Nm7QwHILXclJQSv2YVS+7hcjwg9gJLL3dN9nSB9R2fAEJ/7sG2MvnUlvdh4rG3CN",
+    "s": "o",
+    "quote": "Round 2 | Jadavpur University | Computer Science & Engineering | B.E/B. Tech | Home State | Open | 11 | 81"
+   }
+  ],
+  "notes": "Official ORCR reports linked from https://wbjeeb.nic.in/ewbjee/ and hosted on admissions.nic.in (a government NIC host serving WBJEEB). The number of rounds in the report differs by year (2 in 2022 and 2025; 3 in 2023, 2024 and 2026), so the last round is not the same round number every year. Mop-up or spot rounds not in the ORCR report are not covered. The low 2022 value (81) reflects only 2 rounds. All-India quota (Open) closings are much smaller (e.g. 2026 Round 2: 17). Host note: admissions.nic.in is not wbjeeb.nic.in itself, but the reports are linked from WBJEEB's official eServices/OR-CR page, so they are marked 'o'.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "kcet",
+  "name": "KCET",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "KCET (UGCET) engineering rank of the last candidate allotted a GM (General Merit) seat on the general / Rest-of-Karnataka list in Computer Science and Engineering at R. V. College of Engineering, Bengaluru (college code E005), in the last allotment round for which KEA published an engineering cut-off list.",
+  "unit": "KCET engineering rank",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "CSE, RVCE": "425"
+    },
+    "note": "UGCET-2026 Third Round provisional allotment cut-off ranks (PDF dated 04-09-2026), Seat Type: Rest of Karnataka, GM column.",
+    "src": "https://cetonline.karnataka.gov.in/keawebentry456/ugcet2026/PROF_CODE_E_R_04092026kannada.pdf",
+    "s": "o",
+    "quote": "UGCET-2026 THIRD ROUND PROVISIONAL ALLOTMENT CUT-OFF RANKS FOR Engineering ... COMPUTER SCIENCE AND ENGINEERING 700 -- 1498 ... 883 425 1057 -- 878"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "CSE, RVCE": "499"
+    },
+    "note": "UGCET-2025 Third Round cut-off ranks (PDF dated 11-09-2025), Rest of Karnataka, GM column.",
+    "src": "https://cetonline.karnataka.gov.in/keawebentry456/ugcet2025/PROF_CODE_E_R_11092025kannada.pdf",
+    "s": "o",
+    "quote": "UGCET-2025 THIRD ROUND CUT-OFF RANKS FOR Engineering ... COMPUTER SCIENCE AND ENGINEERING 2013 -- 2620 1726 ... 1027 499 1462 -- 813"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "CSE, RVCE": "501"
+    },
+    "note": "CET-2024 Extended Round allotment (General), dated 09-Oct-24; course 'CS Computers'.",
+    "src": "https://cetonline.karnataka.gov.in/keawebentry456/ugcet2024/ENGG_CUTOFF_2024_GEN_EXT_RNDkannada.pdf",
+    "s": "o",
+    "quote": "ENGINEERING CUTOFF RANK OF CET-2024 - EXT RND ALLOTMENT ( GENERAL ) ... CS Computers 2410 -- 4288 ... 1165 501 2203 1130"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "CSE, RVCE": "360"
+    },
+    "note": "CET-2023 Second Extended Round allotment (General), dated 27-Sep-23. The 2nd round closing was 310.",
+    "src": "https://cetonline.karnataka.gov.in/keawebentry456/cet2023/ENR2_CUTGENkannada.pdf",
+    "s": "o",
+    "quote": "ENGINEERING CUTOFF RANK OF CET-2023 - SECOND EXTENTED ROUND ALLOTMENT ( GENERAL ) ... CS Computers 749 -- 1226 ... 830 360 1659 800"
+   },
+   {
+    "year": 2022,
+    "values": {
+     "CSE, RVCE": "454"
+    },
+    "note": "CET-2022 Second Extended Round allotment (General); file is under cet2022/R3.",
+    "src": "https://cetonline.karnataka.gov.in/keawebentry456/cet2022/R3/engg_cutoff_gen.pdf",
+    "s": "o",
+    "quote": "ENGINEERING CUTOFF RANK OF CET-2022 - SECOND EXTENDED ROUND ALLOTMENT ( GENERAL ) ... CS Computers 964 -- 1283 ... 1777 454 1162 1206"
+   }
+  ],
+  "notes": "Official KEA PDFs, with text extracted locally. The GM value was read by column position (columns 1G..3BR, then GM, GMK, (GMP), GMR, ...). The round label differs by year (Extended, Second Extended, Third Round), but each is the last engineering cut-off list KEA posted. The 2026 list is labelled 'provisional allotment'. Later vacant-seat or college-level rounds are excluded.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "eapcet",
+  "name": "AP EAPCET / TS EAPCET",
+  "published": true,
+  "kind": "qualifying",
+  "what": "Minimum EAPCET score needed to be given a rank (and so to join counselling). General/OC/BC candidates need 25% of the maximum marks; SC/ST candidates have no minimum.",
+  "unit": "marks (of 160) / % of maximum marks",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "AP qualifying (GEN)": "25% of the maximum marks considered for the ranking",
+     "AP qualifying (SC/ST)": "no minimum qualifying mark is prescribed"
+    },
+    "note": "Official AP EAPCET-2026 Engineering instruction booklet, section 9. The paper has 160 questions, so 25% = 40/160.",
+    "src": "https://cets.apsche.ap.gov.in/eapcet/PDF/APEAPCET2026_Instruction_Booklet_Engineering_V4.pdf",
+    "s": "o",
+    "quote": "The qualifying percentage of marks for the AP EAPCET-2026 is 25% of the maximum marks considered for the ranking. However, for candidates belonging to Scheduled Caste and Scheduled Tribe, no minimum qualifying mark is prescribed."
+   },
+   {
+    "year": 2026,
+    "values": {
+     "TS qualifying (GEN)": "25% of the maximum marks (normalized marks)",
+     "TS qualifying (SC/ST)": "no minimum qualifying mark is prescribed"
+    },
+    "note": "Official TG EAPCET-2026 Engineering instruction booklet, section IX. The paper has 160 questions, so 25% = 40/160.",
+    "src": "https://eapcet.tgche.ac.in/TGEAPCET/Doc2026/05%20I%20Booklet%20-%20E%20-%202026.pdf",
+    "s": "o",
+    "quote": "The qualifying percentage of marks (normalized marks) for the TG EAPCET-2026 is 25% of the maximum marks for consideration for ranking. However, for candidates belonging to SC / ST, no minimum qualifying mark is prescribed."
+   },
+   {
+    "year": 2025,
+    "values": {
+     "AP qualifying (GEN)": "40 out of 160 (25%)",
+     "AP qualifying (SC/ST)": "No minimum marks"
+    },
+    "note": "Careers360 year-wise table (General / BC / OBC / EWS column).",
+    "src": "https://engineering.careers360.com/articles/ap-eamcet-qualifying-marks-2026-category-wise-passing-marks",
+    "s": "r",
+    "quote": "2025 | 40 out of 160 (25%) | No minimum marks"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "TS qualifying (OC)": "40 marks out of 160",
+     "TS qualifying (BC)": "40 marks out of 160",
+     "TS qualifying (SC/ST)": "No minimum qualifying marks"
+    },
+    "note": "",
+    "src": "https://www.collegedekho.com/news/ts-eamcet-qualifying-marks-2025-for-oc-bc-sc-st-65554",
+    "s": "r",
+    "quote": "OC | 40 marks out of 160 | 25% ... SC | No minimum qualifying marks"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "AP qualifying (GEN)": "40 out of 160 (25%)",
+     "AP qualifying (SC/ST)": "No minimum marks"
+    },
+    "note": "Careers360 year-wise table.",
+    "src": "https://engineering.careers360.com/articles/ap-eamcet-qualifying-marks-2026-category-wise-passing-marks",
+    "s": "r",
+    "quote": "2024 | 40 out of 160 (25%) | No minimum marks"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "TS qualifying (OC)": "40 out of 160 (25% marks)",
+     "TS qualifying (BC)": "40 out of 160 (25% marks)",
+     "TS qualifying (SC/ST)": "No minimum qualifying marks required"
+    },
+    "note": "",
+    "src": "https://www.collegedekho.com/amp/news/ts-eamcet-qualifying-marks-2024-oc-bc-sc-st-52933/",
+    "s": "r",
+    "quote": "OC: 40 out of 160 (25% marks) ... SC/ST: No minimum qualifying marks required"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "AP qualifying (GEN)": "40 out of 160 (25%)",
+     "AP qualifying (SC/ST)": "No minimum marks"
+    },
+    "note": "Careers360 year-wise table.",
+    "src": "https://engineering.careers360.com/articles/ap-eamcet-qualifying-marks-2026-category-wise-passing-marks",
+    "s": "r",
+    "quote": "2023 | 40 out of 160 (25%) | No minimum marks"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "TS qualifying (General/OBC)": "25%",
+     "TS qualifying (SC/ST)": "No Minimum Marks"
+    },
+    "note": "The article's table wording ('25% of the total marks in the qualifying exam') is loose; the rule is 25% of EAMCET maximum marks.",
+    "src": "https://www.collegedekho.com/amp/news/ts-eamcet-qualifying-marks-2023-general-sc-st-obc-ews-40979/",
+    "s": "r",
+    "quote": "General and OBC candidates at 25% and no minimum qualifying marks for SC, ST"
+   },
+   {
+    "year": 2022,
+    "values": {
+     "AP qualifying (GEN)": "40 out of 160 (25%)",
+     "AP qualifying (SC/ST)": "No minimum marks"
+    },
+    "note": "Careers360 year-wise table. No TS 2022 source fetched.",
+    "src": "https://engineering.careers360.com/articles/ap-eamcet-qualifying-marks-2026-category-wise-passing-marks",
+    "s": "r",
+    "quote": "2022 | 40 out of 160 (25%) | No minimum marks"
+   }
+  ],
+  "notes": "Each year has separate AP and TS entries (two objects per year where both were found). Only 2026 comes from official booklets. Older official booklets have been taken down (old AP PDF URLs now redirect to the APSCHE index; the TG Doc2025 path returns 404) and web.archive.org could not be fetched, so 2022-2025 come from Careers360/CollegeDekho. Gap: TS 2022 not found. Sources disagree on BC/OBC in TS: one Careers360 page says OBC need no minimum, but the official 2026 TG booklet exempts only SC/ST. Exam names: EAMCET in earlier years, now EAPCET; TS is now TG. Closing ranks (JNTUH CSE / AU CSE) were not researched within the time-box.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "statecet",
+  "name": "Other state CETs",
+  "published": false,
+  "kind": "qualifying",
+  "what": "Each state CET (KEAM, OJEE, GUJCET, TNEA, REAP, UPCET...) sets its own qualifying rule and publishes its own closing ranks.",
+  "unit": "",
+  "years": [],
+  "notes": "Not covered: each state publishes separately in its own prospectus and allotment pages. KEAM was checked, but news sites disagree year to year: one quotes a minimum of 10 marks with SC/ST exempt (2025), another quotes 10 marks in each paper (2026), others quote unrelated percentage figures. The official prospectus (cee.kerala.gov.in) was not fetched, so no per-year value is given. Examples of the conflicting secondary reporting: https://engineering.careers360.com/articles/keam-rank-list/amp and https://engineering.careers360.com/articles/keam-2026-qualifying-marks-for-engineering-admission-category-wise-criteria",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "comedk",
+  "name": "COMEDK UGET",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "Closing COMEDK UGET rank for a GM (General Merit) seat in CS - Computer Science & Engineering at R V College of Engineering, Bengaluru (COMEDK code E095). Taken from the official 'cut-off after all rounds' list, or from the last round's list where no all-rounds list is published.",
+  "unit": "COMEDK UGET rank",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "CSE, RVCE": "510"
+    },
+    "note": "After Round 4 allotment (notified 01.09.2026), the latest engineering cut-off list on comedk.org's counselling-document-2026 page; no 2026 'after all rounds' list exists yet. (The Round 2 list of 07.08.2026 has KKR rows only.)",
+    "src": "https://www.comedk.org/uploads/Engineering-Cut-Off-Ranks-after-Round-4-Allotment-Notified-on%20-01.09.2026.pdf",
+    "s": "o",
+    "quote": "Engineering - Cut-off Ranks after Round 4 Allotment. Notified on 01.09.2026 ... E095 R V College of Engineering-Mysore Road, Bengaluru GM 510"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "CSE, RVCE": "692"
+    },
+    "note": "After Round 4 allotment (notified 05.09.2025); no 2025 'after all rounds' list was found on comedk.org. Round 3 (22.08.2025) closing was 542 (https://www.comedk.org/uploads/Engineering_Cut_Off_Ranks_after_Round_3_Allotment__Notified_on_22_08_2025.pdf).",
+    "src": "https://www.comedk.org/uploads/Engineering-Cut-Off-Rank-after.pdf",
+    "s": "o",
+    "quote": "Engineering Cut-off Ranks after Round 4 Allotment. Notified on 05.09.2025 ... E095 R V College of Engineering-Mysore Road, Bengaluru GM 692"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "CSE, RVCE": "434"
+    },
+    "note": "2024 cut-off after all rounds (notified 17.07.2025). KKR closing 592.",
+    "src": "https://www.comedk.org/uploads/Engineering-2024-Cut-off-Ranks-after-all-rounds-Notified-on-17_07_2025.pdf",
+    "s": "o",
+    "quote": "2024 Engineering cut-off after all rounds ... E095 R V College of Engineering-Mysore Road, Bengaluru GM ... 434"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "CSE, RVCE": "403"
+    },
+    "note": "2023 cut-off after all rounds (notified 27.05.2024). KKR closing 1220.",
+    "src": "https://www.comedk.org/uploads/2023-Engineering-Cut-Off-Ranks-After-All-Rounds-Notified-on-27_05_2024-final.pdf",
+    "s": "o",
+    "quote": "2023 Engineering cut-off after all rounds ... E095 R.V. College of Engineering GM 403"
+   },
+   {
+    "year": 2022,
+    "values": {
+     "CSE, RVCE": "1314"
+    },
+    "note": "2022 cut-off after all rounds (notified 16.06.2023), column 'Computer Science & Engineering'. Cross-checked: the official Round 3 list (14.11.2022, https://www.comedk.org/uploads/cut-off-rank-report-round-3-allotment-14-11-2022.pdf) also shows RVCE GM 1314 under Computer Science & Engineering. Much higher than other years (2022 counselling ran late, Oct-Nov 2022).",
+    "src": "https://www.comedk.org/uploads/2022-cut-off-ranks-after-all-rounds-notified-on-16.06.2023.pdf",
+    "s": "o",
+    "quote": "2022 Engineering cut-off after all rounds ... E095 R.V. College of Engineering, Bangalore GM 33748 42314 ... 1314"
+   }
+  ],
+  "notes": "Values read by column position from wide official PDF tables (local text extraction); alignment checked against the column headers for each year. 2025 and 2026 come from the Round 4 lists (the last engineering cut-off lists published), not 'after all rounds' lists, so they may differ slightly from any later all-rounds list. 2022-2024 are the official 'after all rounds' lists. The 2026 Round 4 PDF filename contains a space (encoded as %20 in src).",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "viteee",
+  "name": "VITEEE",
+  "published": false,
+  "kind": "selection",
+  "what": "VIT admits by VITEEE merit rank through counselling; it does not publish a cut-off or closing rank.",
+  "unit": "",
+  "years": [],
+  "notes": "The official VITEEE site FAQ says admission is based on merit rank and differs year to year; it publishes no cut-off. In counselling, candidates choose a fee 'category' subject to rank and availability, and the category cannot be changed after allotment. The official fee structure is at https://vit.ac.in/admission/ug/fee-structure (not fetched). Rank bands for Categories 1-5 seen on news sites are unofficial and inconsistent. Source: https://viteee.vit.ac.in/ (FAQ: 'Admissions for B.Tech Programmes are based on the merit rank from VITEEE and therefore it differs from year to year.')",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "met",
+  "name": "MET (Manipal)",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "MAHE publishes round-wise cut-off (closing) rank PDFs during its online counselling.",
+  "unit": "MET rank",
+  "years": [],
+  "notes": "DATA GAP, not 'unpublished': web search showed official MAHE 2026 cut-off rank PDFs on manipal.edu (e.g. https://www.manipal.edu/content/dam/manipal/mu/documents/Admissions/adm2026/B.Tech%20AICTE%20TFW%20Counseling%202026-%20Round_2%20Cutoff%20Rank.pdf for the tuition-fee-waiver quota, plus lateral-entry and M.Tech round PDFs), and news sites report general B.Tech round cut-offs on counseling.manipal.edu. The general B.Tech cut-off PDFs were not located or fetched within the time-box (the counselling page https://www.manipal.edu/online-counseling-2026 renders without links), so no values are given. Unverified secondary numbers were not used.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "srmjeee",
+  "name": "SRMJEEE",
+  "published": false,
+  "kind": "selection",
+  "what": "SRM allots seats by SRMJEEE rank in phased counselling; it does not publish a consolidated official cut-off.",
+  "unit": "",
+  "years": [],
+  "notes": "No official cut-off or closing-rank document found on srmist.edu.in. SRM publishes phase-wise counselling results and scholarship slabs (e.g. https://webstor.srmist.edu.in/web_assets/downloads/2026/srmjeee-ug-phase-1-scholarships-2026.pdf, not fetched). Shiksha says the exact cut-off is not disclosed by the institute (https://www.shiksha.com/srmjeee-exampage). Figures on Careers360/Collegedunia are old (2016) or 'expected'.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "privengg",
+  "name": "Other private university exams (KIITEE, Amrita AEEE, LPUNEST)",
+  "published": false,
+  "kind": "closing-rank",
+  "what": "Each private university runs its own counselling; no common, official year-wise cut-off was found.",
+  "unit": "",
+  "years": [],
+  "notes": "Not covered. Careers360 says Amrita has in some years put round-wise closing ranks on amrita.edu but is 'less likely' to for 2026 (https://engineering.careers360.com/articles/aeee-cutoff). KIITEE closing ranks are reported by news sites pointing to kiitee.kiit.ac.in (https://www.shiksha.com/engineering/kiitee-exam-cutoff). Nothing found for LPUNEST. No official page was fetched, so no values are given.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "imucet",
+  "name": "IMU CET",
+  "published": true,
+  "kind": "qualifying",
+  "what": "IMU fixes a cut-off for IMU CET before counselling and announces it on its website; only candidates scoring at or above it can apply in the counselling portal.",
+  "unit": "IMU CET marks",
+  "years": [],
+  "notes": "DATA GAP: the official IMU Academic Brochure 2023-24 (https://www.imu.edu.in/imunew/public/images/AcademicBrochure_2023_24_30042023.pdf) states: 'The cut-off for IMU-CET 2023 ... will be fixed by IMU before counselling and announced in the IMU website. Candidates scoring marks equal or more than cut-off can apply in counselling portal.' The actual cut-off values for 2022-2026 were not found on any fetched page. Careers360's qualifying-marks page has only a 2019 table and 'expected' figures (https://engineering.careers360.com/articles/imu-cet-qualifying-marks). A single low-reliability site claims 80/200 or 60/200 for 2026 (not used). Separate eligibility rule (not a cut-off): 10+2 PCM average min 60% and min 50% in English for B.Tech Marine Engg.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "iat",
+  "name": "IAT (IISER Aptitude Test)",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "IISERs publish no qualifying marks; admission is by IAT rank. The closing rank is the rank of the last General/Unreserved candidate offered a BS-MS seat at that IISER in a counselling round.",
+  "unit": "IAT rank (lower is better)",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "IISER Pune GEN": "809",
+     "IISER Kolkata GEN": "2357"
+    },
+    "note": "Pune: Round 3, the last 2026 round with a Pune value (rounds 4-9 show '--'); rounds 1-2: 263, 715. Kolkata: Round 5 = 2357, last round with a value (rounds 1-4: 720, 2,038, 2024, 2184). Page says the round 9 cutoff was released but does not call any round final.",
+    "src": "https://engineering.careers360.com/articles/iiser-merit-list-and-cutoff",
+    "s": "r",
+    "quote": "IISER 2026 Cutoff in Round 3 ... BS-MS IISER Pune 809 ... IISER 2026 Cutoff in Round 5 ... BS-MS IISER Kolkata 2357"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "IISER Pune GEN": "1671"
+    },
+    "note": "Round 4, the last round shown for Pune on the page (labelled 'Unreserved'); rounds 1-3: 355, 1215, 1271. Page does not call Round 4 final (2025 had up to 9 rounds overall). No Kolkata 2025 figure found.",
+    "src": "https://www.careers360.com/university/indian-institute-of-science-education-and-research-pune/cut-off",
+    "s": "r",
+    "quote": "Round 4: | Unreserved | 1671 |"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "IISER Pune GEN": "1023",
+     "IISER Kolkata GEN": "1987"
+    },
+    "note": "Pune: Round 4, the last 2024 round with a Pune GEN value (rounds 5-8 show '--'); rounds 1-3: 259, 734, 757. Kolkata: Round 4 = 1987 (highest), Round 5 = 1801. The page does not label any round 'final'.",
+    "src": "https://engineering.careers360.com/articles/iiser-merit-list-and-cutoff",
+    "s": "r",
+    "quote": "IISER IAT 2024 Closing Ranks for Fourth Round of Counseling/Admission Offers ... PUN : BS-MS 1023 ... KOL : BS-MS 1987"
+   }
+  ],
+  "notes": "No official figures: iiseradmission.in returned only a page title when fetched; closing-rank PDFs there were not reached. All values from Careers360 (unofficial). 2022 GAP: Careers360 2022 tables are split by admission channel (SCB/JEE Advanced/KVPY) with no per-IISER rows. 2023 GAP: Careers360 2023 round tables were empty; a search snippet cited 717 for Pune 2023 but no fetched page showed it, so omitted. Closing ranks fluctuate between rounds (e.g. Kolkata 2024 R4 1987 > R5 1801), so 'last round shown' is not necessarily the maximum.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "nest",
+  "name": "NEST",
+  "published": true,
+  "kind": "qualifying",
+  "what": "NEST has no single overall cut-off mark. To get a merit rank a candidate must (1) score at or above the Section-wise Minimum Admissible Score (SMAS) in at least 3 of the 4 sections (Biology, Chemistry, Mathematics, Physics), and (2) have a percentile at or above the Minimum Admissible Percentile (MAP). Total score = best three SMAS-qualified sections. Admission merit lists are then published by NISER and UM-DAE CEBS.",
+  "unit": "SMAS = marks per section (each section out of 60, per NEST 2026 brochure); MAP = percentile",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "UR Biology": "8.83",
+     "UR Chemistry": "11.26",
+     "UR Mathematics": "9.63",
+     "UR Physics": "9.44",
+     "UR-Divyang Biology": "8.39",
+     "UR-Divyang Chemistry": "10.70",
+     "UR-Divyang Mathematics": "9.15",
+     "UR-Divyang Physics": "8.97",
+     "OBC Biology": "7.95",
+     "OBC Chemistry": "10.14",
+     "OBC Mathematics": "8.67",
+     "OBC Physics": "8.49",
+     "OBC-Divyang Biology": "7.50",
+     "OBC-Divyang Chemistry": "9.57",
+     "OBC-Divyang Mathematics": "8.19",
+     "OBC-Divyang Physics": "8.02",
+     "SC/ST Biology": "4.41",
+     "SC/ST Chemistry": "5.63",
+     "SC/ST Mathematics": "4.82",
+     "SC/ST Physics": "4.72",
+     "SC/ST-Divyang Biology": "3.97",
+     "SC/ST-Divyang Chemistry": "5.07",
+     "SC/ST-Divyang Mathematics": "4.33",
+     "SC/ST-Divyang Physics": "4.25",
+     "MAP UR/EWS/OBC ~ Divyang": "80 ~ 40",
+     "MAP SC/ST ~ Divyang": "75 ~ 40"
+    },
+    "note": "Official, from nestexam.in results section (result date 24 June 2026). No separate EWS SMAS column (EWS grouped with UR/OBC for MAP). MAP shown as 'Percentile | 80 ~ 40 | 75 ~ 40'; page does not explain '~' (most likely category ~ Divyang, i.e. Divyang MAP 40, not confirmed). One question each in Chemistry and Physics was dropped and section scores scaled up.",
+    "src": "https://www.nestexam.in/",
+    "s": "o",
+    "quote": "| Biology | 8.83/8.39 | 7.95/7.50 | 4.41/3.97 | ... | Percentile | 80 ~ 40 | 75 ~ 40 |"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "GEN/EWS/JK Biology": "8.652",
+     "GEN/EWS/JK Chemistry": "9.646",
+     "GEN/EWS/JK Mathematics": "9.83794",
+     "GEN/EWS/JK Physics": "9.81",
+     "OBC Biology": "7.7868",
+     "OBC Chemistry": "8.6814",
+     "OBC Mathematics": "8.854146",
+     "OBC Physics": "8.829",
+     "SC/ST/PwD Biology": "4.326",
+     "SC/ST/PwD Chemistry": "4.832",
+     "SC/ST/PwD Mathematics": "4.91897",
+     "SC/ST/PwD Physics": "4.905",
+     "MAP GEN/EWS/JK": ">=95",
+     "MAP OBC": ">=90",
+     "MAP SC/ST/PwD": ">=75"
+    },
+    "note": "Single session. MAP table headed 'Minimum Admissible Percentile (MAP) for merit-list'. Same page has a 'Marks vs Percentile' table with an inconsistent OBC value of 135; ignored.",
+    "src": "https://university.careers360.com/articles/nest-2025-cut-off",
+    "s": "r",
+    "quote": "Minimum Admissible Percentile (MAP) for merit-list ... General /EWS/JK | >=95 ... OBC | >=90 ... SC/ST/PwD | >=75"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "GEN/EWS Biology": "9.2947 / 8.054",
+     "GEN/EWS Chemistry": "8.198 / 8.504",
+     "GEN/EWS Mathematics": "6.358 / 6.824",
+     "GEN/EWS Physics": "5.534 / 6.1010",
+     "OBC-NCL Biology": "8.3652 / 7.2486",
+     "OBC-NCL Chemistry": "7.3782 / 7.6536",
+     "OBC-NCL Mathematics": "5.7222 / 6.1416",
+     "OBC-NCL Physics": "4.9806 / 5.4909",
+     "SC/ST/Divyangjan/JK Biology": "4.6473 / 4.027",
+     "SC/ST/Divyangjan/JK Chemistry": "4.099 / 4.252",
+     "SC/ST/Divyangjan/JK Mathematics": "3.179 / 3.412",
+     "SC/ST/Divyangjan/JK Physics": "2.767 / 3.0505"
+    },
+    "note": "Values are Shift-I / Shift-II. MAP not found for 2024.",
+    "src": "https://university.careers360.com/articles/nest-cutoff",
+    "s": "r",
+    "quote": "2024 SMAS (Shift-I / Shift-II) ... Biology | 9.2947 / 8.054 | 8.3652 / 7.2486 | 4.6473 / 4.027"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "GEN/EWS Biology": "5.698 / 5.541",
+     "GEN/EWS Chemistry": "5.215 / 6.106",
+     "GEN/EWS Mathematics": "4.979 / 6",
+     "GEN/EWS Physics": "5 / 5",
+     "OBC-NCL Biology": "5.128 / 4.987",
+     "OBC-NCL Chemistry": "4.694 / 5.495",
+     "OBC-NCL Mathematics": "4.481 / 5.474",
+     "OBC-NCL Physics": "4.335 / 4.613",
+     "SC/ST/Divyangjan/JK Biology": "2.849 / 2.771",
+     "SC/ST/Divyangjan/JK Chemistry": "2.608 / 3.053",
+     "SC/ST/Divyangjan/JK Mathematics": "2.49 / 3.041",
+     "SC/ST/Divyangjan/JK Physics": "2.409 / 2.563"
+    },
+    "note": "Values are Shift-I / Shift-II. MAP not found for 2023. GEN Physics '5 / 5' looks odd (OBC should be 90% of GEN, i.e. 4.5, but OBC shows 4.335 / 4.613; SC/ST 2.409 implies GEN ~4.818), so that row is probably misprinted on the source page.",
+    "src": "https://university.careers360.com/articles/nest-cutoff",
+    "s": "r",
+    "quote": "2023 SMAS (Shift-I / Shift-II) ... Biology | 5.698 / 5.541 | 5.128 / 4.987 | 2.849 / 2.771"
+   }
+  ],
+  "notes": "2022 GAP: no fetched page had NEST 2022 SMAS/MAP. 2023-2025 values are from Careers360 (unofficial; nestexam.in shows only the current year). MAP for 2023 and 2024 not found. NEST 2026 brochure (https://www.nestexam.in/docs/26/NEST2026_Brochure_Syllabus_Updated_12Jan2026.pdf) confirms: four sections of 60 marks each; total = sum of best three SMAS-qualified sections (max 180); SMAS for OBC = 90% of UR, SC/ST = 50% of UR, Divyang 95%/85%/45% of UR; MAP announced with results and candidates below MAP get no merit rank. No separate 'merit list cut-off' marks on nestexam.in; it says 'Merit-List for Admission will be available with respective institutes' (NISER / UM-DAE CEBS). A getmyuni page lists 'General 23, OBC 15, SC 09, ST 04' for 2025 but the measure is unexplained; not used.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "isi",
+  "name": "ISI Admission Test (B.Stat / B.Math)",
+  "published": false,
+  "kind": "qualifying",
+  "what": "ISI does not publish actual category-wise cut-off marks for B.Stat/B.Math. It publishes a selection policy (pass marks if pre-declared; a qualifying score defined as the score of the n-th ranked candidate) and lists of shortlisted/selected candidates.",
+  "unit": "",
+  "years": [],
+  "notes": "Official 2026-27 Selection Policy (https://admission.isical.ac.in/Documents/IsiAdmission2026/Selection-Policy-Non-JRF-2026.pdf): B Stat - seats 63+16, Test I max 120, Test II max 80, n1 = 550 (Stage 1 shortlist size), A1=1, B1=3.5, n2=160; B Math - seats 63+16, 120/80, n1 = 500, A1=1, B1=4, n2=160. Qualifying score q1 = score of the n1-th candidate, relaxed for OBC-NCL/SC/ST/PwD, but the resulting scores are not printed. Third-party sites (Careers360, CollegePravesh) quote figures such as 73/120 or 66/120 for Test I, undated/unverified (CollegePravesh returned 403); not recorded.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "cmi",
+  "name": "CMI Entrance",
+  "published": false,
+  "kind": "qualifying",
+  "what": "CMI does not publish cut-off marks. It publishes lists of selected candidates for its BSc (Hons) programmes, not a cut-off score.",
+  "unit": "",
+  "years": [],
+  "notes": "CMI admissions page (https://www.cmi.ac.in/admissions/) fetched: no mention of cut-off or qualifying marks. Entrance-results pages (https://www.cmi.ac.in/admissions/entrance-results-2026.php and the 2025 equivalent) returned 404 when fetched; a search snippet indicated CMI says it does not rank accepted students and lists are ordered by Applicant ID (not verified by fetch). A third-party site (sciastra.com) reported 2026 cut-offs but was not fetched or verified, so no numbers recorded.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "cuet",
+  "name": "CUET-UG (Delhi University CSAS)",
+  "published": true,
+  "kind": "closing-score",
+  "what": "CUET-UG has no qualifying cut-off. Delhi University admits through CSAS using CUET normalised scores; the 'cut-off' is the score of the last Unreserved candidate allocated a seat in a round. Shown for Shri Ram College of Commerce (SRCC).",
+  "unit": "CSAS/CUET normalised score; scale changes by year (see notes)",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "SRCC B.Com (Hons) UR": "923.8384",
+     "SRCC B.A. (Hons) Economics UR": "892.5581"
+    },
+    "note": "Round 2 (last round shown on page). First cut-off: 924.3009 (B.Com), 897.4357 (Eco). Careers360 news gives Round 2 as 923.84/923.83 and 892.56/892.55, plus St. Stephen's B.A. (Hons) Economics UR 885.77. Scale not stated.",
+    "src": "https://www.careers360.com/colleges/shri-ram-college-of-commerce-delhi/cut-off",
+    "s": "r",
+    "quote": "BCom (Hons.) | 923.8384 | 796.3987 | 723.6367 | 887.9131"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "SRCC B.Com (Hons) UR": "917.4305733",
+     "SRCC B.A. (Hons) Economics UR": "908.9028325"
+    },
+    "note": "Round 1 only; last-round figure not found. Scale not stated; values above 800 show the scale differs from 2022-2024.",
+    "src": "https://www.careers360.com/colleges/shri-ram-college-of-commerce-delhi/cut-off",
+    "s": "r",
+    "quote": "SRCC B.Com Hons Cutoff 2025 for Round 1: UR | 917.4305733"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "SRCC B.Com (Hons) UR": "782",
+     "SRCC B.A. (Hons) Economics UR": "758"
+    },
+    "note": "Table 'CUET SRCC Cut-Off 2024'; round not labelled (other sites call it Round 1). Cut-off ranks 323 (B.Com) and 130 (Eco). Scale not stated in the 2024 table; the same page's 2022/2023 tables say 'out of 800'.",
+    "src": "https://testbook.com/cuet/shri-ram-college-of-commerce-cut-off",
+    "s": "r",
+    "quote": "B.Com (Hons.) | Unreserved | 782 | 323 ... B.A. (Hons.) Economics | Unreserved | 758 | 130"
+   }
+  ],
+  "notes": "No official DU figures fetched (CSAS allocation PDFs on admission.uod.ac.in not reached; web-search budget ran out). Units: 2022 and 2023 out of 800 per Testbook headings; 2024 scale not stated (values consistent with 800); 2025 and 2026 values exceed 900, so the scale changed, but no fetched page states the new maximum. 2022 GAP: Testbook gives only a range '780 - 800' (B.Com) / '770 - 800' (Eco), not a cut-off. 2023 GAP: Testbook gives a round '770' for both courses (out of 800), looks approximate; not recorded. All values are early-round, not final-round, cut-offs: final/last-round CSAS figures were not found for any year. Careers360 SRCC page shows '100' for 2024 (percent-style, meaningless); ignored. St. Stephen's 2026 source: https://news.careers360.com/du-ug-csas-2nd-cut-off-2026-out-ba-bcom-bsc-admissions-hindu-college-srcc-st-stephens-hansraj-lsr-set-highest-allocation-scores",
+  "checked": "2026-12-08"
+ }
+]

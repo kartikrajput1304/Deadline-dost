@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Azim Premji University UG (National Entrance Test) dates (Dea
+ dline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:apunet-exam1-exam-20261220@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Azim Premji University UG (National Entrance Test): exam (Official
+ )
+DESCRIPTION:Round 1 NET: 20 Dec 2026 (interviews 4–8 Jan 2027). Official
+  date: confirm on the official website. https://azimpremjiuniversity.edu.
+ in/undergraduate/admissions-calendar Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Azim Premji University UG (National Entrance Test): exam (Offi
+ cial)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Azim Premji University UG (National Entrance Test): exam (Offi
+ cial)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apunet-form2-formopens-20261125@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Azim Premji University UG (National Entrance Test): form opens (Of
+ ficial)
+DESCRIPTION:Round 2: apply by 2 Apr 2027. Official date: confirm on the of
+ ficial website. https://azimpremjiuniversity.edu.in/undergraduate/admissi
+ ons-calendar Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:apunet-form2-formcloses-20270402@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Azim Premji University UG (National Entrance Test): form closes (O
+ fficial)
+DESCRIPTION:Round 2: apply by 2 Apr 2027. Official date: confirm on the of
+ ficial website. https://azimpremjiuniversity.edu.in/undergraduate/admissi
+ ons-calendar Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Azim Premji University UG (National Entrance Test): form close
+ s (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Azim Premji University UG (National Entrance Test): form close
+ s (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apunet-exam2-exam-20270502@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Azim Premji University UG (National Entrance Test): exam (Official
+ )
+DESCRIPTION:Round 2 NET: 2 May 2027 (interviews 17–21 May). Official dat
+ e: confirm on the official website. https://azimpremjiuniversity.edu.in/u
+ ndergraduate/admissions-calendar Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Azim Premji University UG (National Entrance Test): exam (Offi
+ cial)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Azim Premji University UG (National Entrance Test): exam (Offi
+ cial)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

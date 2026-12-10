@@ -1,0 +1,526 @@
+year	paper	source	q_no	subject	section	marks	neg	type	chapter	concept	gist	nature	flag
+2025	23 Jan S2	image	1	Mathematics	A	4	1	MCQ1	M11-5	Modulus inequalities region	Sum of |x+y| over lattice-type points on the axes lying in the intersection of two modulus-defined regions	numerical	chapter unsure
+2025	23 Jan S2	image	2	Mathematics	A	4	1	AR	M12-1	Equivalence relation	Judge whether a relation on R x R defined by equal second coordinates is equivalence and a statement about its classes being lines	reasoning	
+2025	23 Jan S2	image	3	Mathematics	A	4	1	MCQ1	M11-4	Complex numbers: modulus equation	Count unit-modulus complex numbers satisfying a condition on the sum of z/zbar and zbar/z	numerical	
+2025	23 Jan S2	image	4	Mathematics	A	4	1	MCQ1	M12-4	System of linear equations: no solution	Find parameter conditions under which a 3-variable linear system has no solution	reasoning	
+2025	23 Jan S2	image	5	Mathematics	A	4	1	MCQ1	M12-3	Matrix from given images	Recover an entry of a 3x3 matrix from its action on three given column vectors	numerical	
+2025	23 Jan S2	image	6	Mathematics	A	4	1	MCQ1	M11-7	Binomial coefficients product	Given coefficients of x and x^2 in (1+x)^p(1-x)^q, find p^2+q^2	numerical	
+2025	23 Jan S2	image	7	Mathematics	A	4	1	MCQ1	M12-13	Probability: choosing grid squares	Chance that two randomly chosen squares of a 4x4 board share no side	numerical	
+2025	23 Jan S2	image	8	Mathematics	A	4	1	MCQ1	M11-9	Locus of dividing point	Locus of a point dividing a sliding rod in a ratio when ends lie on two lines; find combination of coefficients	numerical	
+2025	23 Jan S2	image	9	Mathematics	A	4	1	MCQ1	M11-10	Ellipse: chord with given midpoint	Length of the chord of an ellipse bisected at a given point	numerical	
+2025	23 Jan S2	image	10	Mathematics	A	4	1	MCQ1	M11-10	Parabola: focus and circle	Equation of circle through a point and the focus of a parabola with centre on the axis, given a shortest-distance condition	numerical	
+2025	23 Jan S2	image	11	Mathematics	A	4	1	MCQ1	0	unreadable	PAGE NOT RENDERABLE IN PDF	reasoning	question image missing in PDF
+2025	23 Jan S2	image	12	Mathematics	A	4	1	MCQ1	M12-11	Distance of point from line (3D)	Distance of a point from a line measured parallel to another given line	numerical	
+2025	23 Jan S2	image	13	Mathematics	A	4	1	MCQ1	M12-11	Shortest distance between skew lines	Square of shortest distance between two skew lines is a fraction m/n; find m+n	numerical	
+2025	23 Jan S2	image	14	Mathematics	A	4	1	MCQ1	M11-12	Limits at infinity	Evaluate a limit of a ratio of polynomial-root expression and an exponential-type term	numerical	
+2025	23 Jan S2	image	15	Mathematics	A	4	1	MCQ1	M12-6	Related rates: sphere with ice-cream layer	Surface area of inner ball given melting rate and shrinking layer thickness	numerical	
+2025	23 Jan S2	image	16	Mathematics	A	4	1	MCQ1	M12-8	Area under curve with exponentials	Find parameter a so that area of a region bounded by an exponential curve equals given value	numerical	
+2025	23 Jan S2	image	17	Mathematics	A	4	1	MCQ1	M12-7	Integration by parts	Evaluate a combination from antiderivative of x^3 sin x at pi/2	numerical	
+2025	23 Jan S2	image	18	Mathematics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	reasoning	question image missing in PDF
+2025	23 Jan S2	image	19	Mathematics	A	4	1	MCQ1	M12-9	Differential equation: homogeneous type	Solve a first-order homogeneous-type DE with a trigonometric term and evaluate cosine of solution at a point	numerical	
+2025	23 Jan S2	image	20	Mathematics	A	4	1	MCQ1	M12-10	Vectors: section formula with dot and cross	Find ratio r in which a point divides a segment given a condition involving dot and cross products from origin	numerical	
+2025	23 Jan S2	image	21	Mathematics	B	4	1	NUM	M11-8	Arithmetic progression terms	Roots of a quadratic are two consecutive AP terms with given common difference and sum; find q-2p	numerical	
+2025	23 Jan S2	image	22	Mathematics	B	4	1	NUM	M11-4	Quadratic with complex roots	Roots with sign condition on imaginary parts, differences of powers given; find modulus of sum of fourth powers	numerical	
+2025	23 Jan S2	image	23	Mathematics	B	4	1	NUM	M11-6	Arrangements in a row	Ways to seat boys and girls so that all boys sit together or no two boys are adjacent	numerical	
+2025	23 Jan S2	image	24	Mathematics	B	4	1	NUM	M11-13	Variance of AP data	Variance of a given arithmetic sequence of numbers	numerical	
+2025	23 Jan S2	image	25	Mathematics	B	4	1	NUM	M11-10	Parabola focus and circle	Circle centred at parabola focus passes through intersection of two lines; find combination of the two parameter values	numerical	
+2025	23 Jan S2	image	26	Physics	A	4	1	MATCH	P11-1	Dimensions of physical quantities	Match physical quantities (permeability, magnetic field, moment, torsion constant) with their dimensional formulae	recall	
+2025	23 Jan S2	image	27	Physics	A	4	1	MCQ1	P11-1	Error propagation	Maximum percentage error in an exponential energy expression from errors in two measured quantities	numerical	
+2025	23 Jan S2	image	28	Physics	A	4	1	MCQ1	P11-3	Projectile motion energy	Kinetic energy at top of flight of a ball projected at 60 degrees	numerical	
+2025	23 Jan S2	image	29	Physics	A	4	1	MCQ1	P11-6	Rotational power	Power delivered by torque to a disk with given angular position function at an instant	numerical	
+2025	23 Jan S2	image	30	Physics	A	4	1	MCQ1	P11-7	Satellite time period	Orbital period of a satellite at a fraction of the Moon's distance using Kepler's law	numerical	
+2025	23 Jan S2	image	31	Physics	A	4	1	MCQ1	P11-8	Spring/Hooke's law tension	Find tension for a combination of two extensions of a massless spring under two tensions	numerical	
+2025	23 Jan S2	image	32	Physics	A	4	1	MCQ1	P11-9	Bernoulli: pipe flow speed	Speed of water in a pipe in terms of gauge reading drop when valve opens	reasoning	
+2025	23 Jan S2	image	33	Physics	A	4	1	MCQ1	P11-11	Work along P-V path	Work done by ideal gas along a multi-step path on a P-V diagram	diagram/graph	
+2025	23 Jan S2	image	34	Physics	A	4	1	MCQ1	P11-11	Entropy change on heating	Change in entropy of water heated slowly between two temperatures	numerical	
+2025	23 Jan S2	image	35	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	reasoning	question image missing in PDF
+2025	23 Jan S2	image	36	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF; options in mJ	reasoning	stem missing in PDF; options are energies in mJ
+2025	23 Jan S2	image	37	Physics	A	4	1	MCQ1	P12-4	Galvanometer shunt	Shunt resistance needed to convert a galvanometer to a higher-range ammeter	numerical	
+2025	23 Jan S2	image	38	Physics	A	4	1	MCQ1	P12-2	Electrostatic potential energy	Potential energy of a two-point-charge configuration	numerical	
+2025	23 Jan S2	image	39	Physics	A	4	1	MCQ1	P12-8	EM wave field relation	Magnetic field amplitude of a plane EM wave at a point from the given electric field	numerical	
+2025	23 Jan S2	image	40	Physics	A	4	1	MCQ1	P12-9	Prism: minimum deviation	Prism angle when refractive index is given and minimum deviation equals the prism angle	numerical	
+2025	23 Jan S2	image	41	Physics	A	4	1	MCQ1	P12-10	YDSE intensity ratio	Find slit-width ratio from the maximum to minimum intensity ratio in interference	numerical	
+2025	23 Jan S2	image	42	Physics	A	4	1	MCQ1	P12-9	Mirror dipped in liquid	Focal length of a concave mirror when immersed in a liquid of given refractive index	conceptual	
+2025	23 Jan S2	image	43	Physics	A	4	1	MCQ1	P12-11	Photoelectric effect	Wavelength of incident light from work function and stopping potential	numerical	
+2025	23 Jan S2	image	44	Physics	A	4	1	AR	P12-13	Binding energy per nucleon	Assertion-reason on near-constant binding energy per nucleon and long-range nuclear force	conceptual	
+2025	23 Jan S2	image	45	Physics	A	4	1	MCQ1	P12-14	Diodes in circuit	Battery current in a circuit with parallel diode-resistor branches	diagram/graph	
+2025	23 Jan S2	image	46	Physics	B	4	1	NUM	P11-7	Satellite angular momentum	Find a number in the angular momentum expression for a satellite orbiting at a fraction of Earth's radius above the surface	numerical	English stem image corrupt; read from Hindi
+2025	23 Jan S2	image	47	Physics	B	4	1	NUM	P11-9	Surface tension: bubble excess pressure	Pressure difference between inside of an air bubble and atmosphere at some depth in a liquid	numerical	
+2025	23 Jan S2	image	48	Physics	B	4	1	NUM	P12-8	Displacement current	Rate of change of potential across a capacitor from the displacement current	numerical	
+2025	23 Jan S2	image	49	Physics	B	4	1	NUM	P12-7	Series LCR resonance	Angular frequency for maximum current in a series LCR circuit	numerical	
+2025	23 Jan S2	image	50	Physics	B	4	1	NUM	P12-2	Capacitor steady-state charge	Charge on a capacitor in a DC circuit at steady state	numerical	
+2025	23 Jan S2	image	51	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	reasoning	question image missing in PDF
+2025	23 Jan S2	image	52	Chemistry	A	4	1	MCQ1	C11-5	Spontaneity and temperature	Identify incorrect combinations of enthalpy and entropy signs with temperature and spontaneity	conceptual	
+2025	23 Jan S2	image	53	Chemistry	A	4	1	MCQ1	C12-2	Electrode potentials and cell	Pick the cell with the most negative standard free energy from half-cell potentials	reasoning	
+2025	23 Jan S2	image	54	Chemistry	A	4	1	MCQ1	C12-1	Relative lowering of vapour pressure	Mole fraction of solvent from pressure drop with non-volatile solute	numerical	
+2025	23 Jan S2	image	55	Chemistry	A	4	1	MCQ1	C12-1	Binary solution vapour-liquid plot	Slope and intercept of a 1/x1 versus 1/y1 plot for an ideal binary solution	reasoning	
+2025	23 Jan S2	image	56	Chemistry	A	4	1	MCQ1	C11-6	Degree of dissociation and Kp	Relation between small degree of dissociation and Kp for a gas-phase decomposition	numerical	
+2025	23 Jan S2	image	57	Chemistry	A	4	1	MCQ1	C12-3	Zero-order kinetics graph	Choose the graph that best represents a zero-order reaction	diagram/graph	
+2025	23 Jan S2	image	58	Chemistry	A	4	1	MCQ1	C11-6	Ionic product of water vs temperature	Effect of heating pure water from 25C to 80C on its pH	conceptual	
+2025	23 Jan S2	image	59	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	reasoning	question image missing in PDF
+2025	23 Jan S2	image	60	Chemistry	A	4	1	MCQ1	X:p-Block Elements	Group 14 properties	Atomic number of the group-14 element with the lowest melting point from a given set	recall	stem read from Hindi text
+2025	23 Jan S2	image	61	Chemistry	A	4	1	MCQ1	C12-4	Chromate and dichromate interconversion	Products when potassium dichromate is treated with alkali and then acid	recall	
+2025	23 Jan S2	image	62	Chemistry	A	4	1	MATCH	X:Alloys	Alloy composition	Match alloys (bronze, brass, silver coin, stainless steel) with constituent metals	recall	
+2025	23 Jan S2	image	63	Chemistry	A	4	1	MCQ1	C12-5	d-electron configuration in complexes	Pick complexes whose central metal ion has d4 configuration	reasoning	
+2025	23 Jan S2	image	64	Chemistry	A	4	1	MCQ1	X:p-Block Elements	Lead compounds reaction sequence	Identify lead compounds in a sequence ending with a yellow precipitate	recall	English stem partly corrupt
+2025	23 Jan S2	image	65	Chemistry	A	4	1	AR	C12-8	Carbonyl hydration equilibrium	Two statements about hydration equilibrium constants of formaldehyde and trichloroacetaldehyde	conceptual	
+2025	23 Jan S2	image	66	Chemistry	A	4	1	MATCH	C11-9	Ozonolysis of C10H14 isomers	Match bicyclic alkene isomers with their ozonolysis products	reasoning	
+2025	23 Jan S2	image	67	Chemistry	A	4	1	MCQ1	C12-6	Solvolysis rate order	Ascending order of SN1 solvolysis rate of four alkyl bromides	reasoning	
+2025	23 Jan S2	image	68	Chemistry	A	4	1	MCQ1	C12-6	Chlorobenzene to phenol and oxidation	Products of dow-type hydrolysis of chlorobenzene then dichromate treatment	recall	
+2025	23 Jan S2	image	69	Chemistry	A	4	1	AR	C12-7	Boiling points of alcohols and phenols	Two statements on boiling point trends of alcohols and phenols versus ethers and haloalkanes	conceptual	
+2025	23 Jan S2	image	70	Chemistry	A	4	1	MCQ1	C12-10	Protein structure levels	Which structural level of proteins contains alpha-helix and beta-pleated sheet	recall	
+2025	23 Jan S2	image	71	Chemistry	B	4	1	NUM	C11-1	Stoichiometry: limiting reagent	Mass of aluminium oxide formed from given masses of aluminium and oxygen	numerical	
+2025	23 Jan S2	image	72	Chemistry	B	4	1	NUM	C11-5	Born-Haber cycle	Bond dissociation enthalpy of X2 from lattice, sublimation, ionisation, electron gain and formation data	numerical	
+2025	23 Jan S2	image	73	Chemistry	B	4	1	NUM	C11-1	Combustion analysis	Molar mass of an organic compound from its hydrogen content and water produced on combustion	numerical	
+2025	23 Jan S2	image	74	Chemistry	B	4	1	NUM	C11-9	Unsaturation and oxidation products	Count sigma bonds in a compound deduced from hydrogen uptake and oxidative cleavage products	reasoning	
+2025	23 Jan S2	image	75	Chemistry	B	4	1	NUM	C12-9	Diazonium coupling sequence	Number of sp3 carbons in the final product of a diazotisation, coupling and alkylation sequence	reasoning	
+2025	28 Jan S1	image	1	Mathematics	A	4	1	MCQ1	M12-1	Types of relations	Classify the relation on integers defined by x+y being even (reflexive, symmetric, transitive)	conceptual	
+2025	28 Jan S1	image	2	Mathematics	A	4	1	MCQ1	M11-2	Function symmetry sum	Evaluate a sum of an exponential-ratio function at equally spaced arguments using f(x)+f(1-x) pairing	numerical	
+2025	28 Jan S1	image	3	Mathematics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	reasoning	question image missing in PDF
+2025	28 Jan S1	image	4	Mathematics	A	4	1	MCQ1	M11-4	Modulus quadratic equation	Sum of squares of all roots of an equation with a modulus term	numerical	
+2025	28 Jan S1	image	5	Mathematics	A	4	1	MCQ1	M11-8	Recurrence sequence sum	Sum of first 100 terms of a sequence given by a second-order linear recurrence	reasoning	
+2025	28 Jan S1	image	6	Mathematics	A	4	1	MCQ1	M11-8	AP terms and sums	Given two terms and a sum of an AP, evaluate a scaled sum of terms between m and 2m	numerical	
+2025	28 Jan S1	image	7	Mathematics	A	4	1	MCQ1	M11-6	Counting 5-digit numbers	Count 5-digit numbers above 50000 with distinct digits and a bound on first plus last digit	numerical	
+2025	28 Jan S1	image	8	Mathematics	A	4	1	MCQ1	M12-13	Variance of random variable	Variance of number of defective oranges drawn from a mixed lot	numerical	
+2025	28 Jan S1	image	9	Mathematics	A	4	1	MCQ1	M12-13	Probability with powers of i	Probability that a sum of two powers of the imaginary unit is nonzero for randomly chosen exponents	numerical	
+2025	28 Jan S1	image	10	Mathematics	A	4	1	MCQ1	M11-10	Trapezium on a parabola	Area of a trapezium inscribed in a parabola given a diagonal length and a point it passes through	numerical	
+2025	28 Jan S1	image	11	Mathematics	A	4	1	MCQ1	M11-7	nCr ratios and centroid locus	Find n and r from consecutive binomial coefficients, then a constant in the locus of a triangle centroid	numerical	chapter unsure
+2025	28 Jan S1	image	12	Mathematics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	reasoning	question image missing in PDF
+2025	28 Jan S1	image	13	Mathematics	A	4	1	MCQ1	M12-2	Inverse trig sum	Evaluate cosine of a sum of three inverse sines	numerical	
+2025	28 Jan S1	image	14	Mathematics	A	4	1	MCQ1	M11-11	3D points: triangle properties	Check whether a triangle with a point equidistant from three given points is isosceles right and its area	reasoning	
+2025	28 Jan S1	image	15	Mathematics	A	4	1	MCQ1	M12-11	Image of point in a line	Sum of coordinates of the reflection of a point in a given line in 3D	numerical	
+2025	28 Jan S1	image	16	Mathematics	A	4	1	MCQ1	M12-6	Local minima of piecewise function	Sum of all local minimum values of a three-piece function	numerical	
+2025	28 Jan S1	image	17	Mathematics	A	4	1	MCQ1	M12-8	Area between curves	Area of a region bounded by lines, a parabola and vertical bounds	numerical	
+2025	28 Jan S1	image	18	Mathematics	A	4	1	MCQ1	M12-9	Integral equation for function	Function defined through an integral relation; evaluate it at a point	numerical	stem partly corrupt; chapter inferred
+2025	28 Jan S1	image	19	Mathematics	A	4	1	MCQ1	M12-1	Functional equation	Quadratic function satisfying an additive-type functional equation; evaluate a scaled sum of values	numerical	
+2025	28 Jan S1	image	20	Mathematics	A	4	1	MCQ1	M12-7	Definite integral with e^x	Evaluate a symmetric-limit definite integral with an exponential in the denominator and find a square of a sum	numerical	
+2025	28 Jan S1	image	21	Mathematics	B	4	1	NUM	M12-3	Counting special matrices	Count 3x3 matrices that are symmetric, skew-symmetric or have zero trace with entries from a set	numerical	
+2025	28 Jan S1	image	22	Mathematics	B	4	1	NUM	M11-7	Binomial sum and point-line distance	Evaluate alternating binomial sum then distance of a point from a line using it	numerical	
+2025	28 Jan S1	image	23	Mathematics	B	4	1	NUM	M11-10	Ellipse sequence area sum	Sum of areas of a chain of ellipses with related eccentricities and axes	numerical	English stem partly corrupt
+2025	28 Jan S1	image	24	Mathematics	B	4	1	NUM	M12-10	Vectors: cross and dot conditions	Vector conditions yield a magnitude expression involving dot and cross products	numerical	English stem corrupt; read from Hindi
+2025	28 Jan S1	image	25	Mathematics	B	4	1	NUM	M12-5	Discontinuity and non-differentiability	Count points of discontinuity and non-differentiability of a piecewise function with greatest integer	numerical	
+2025	28 Jan S1	image	26	Physics	A	4	1	MCQ1	P11-6	Centre of mass of variable-density plate	Coordinates of centre of mass of a rectangular plate whose surface density grows linearly with x	numerical	
+2025	28 Jan S1	image	27	Physics	A	4	1	MCQ1	P11-5	Bead on hoop with spring	Speed of a bead sliding on a vertical hoop under gravity and a spring when spring length returns to natural value	numerical	English stem figure partly corrupt
+2025	28 Jan S1	image	28	Physics	A	4	1	AR	P11-5	Conservative forces	Assertion-reason: path independence of work in central field and whether every force has a potential energy	conceptual	
+2025	28 Jan S1	image	29	Physics	A	4	1	AR	P11-9	Viscosity and surface tension statements	Choose the correct set among statements on surface tension, viscosity vs temperature, turbulence and streamlines	conceptual	
+2025	28 Jan S1	image	30	Physics	A	4	1	AR	P11-9	Terminal velocity experiment statements	Evaluate statements about the falling-ball viscosity experiment	conceptual	
+2025	28 Jan S1	image	31	Physics	A	4	1	MCQ1	P11-12	Mean squared speed vs temperature	Pick the graph of mean squared molecular speed against temperature for an ideal gas	diagram/graph	
+2025	28 Jan S1	image	32	Physics	A	4	1	MCQ1	P11-11	Carnot engine efficiencies	Compare efficiency of a Carnot engine with the efficiencies of two engines operating in series between split temperatures	reasoning	
+2025	28 Jan S1	image	33	Physics	A	4	1	AR	P11-14	Speed of sound in solids and gases	Assertion-reason about wave speed in solids vs gases and bulk modulus	conceptual	
+2025	28 Jan S1	image	34	Physics	A	4	1	MCQ1	P12-3	Resistance of wire shapes	Ratio of end-point resistance of an equilateral-triangle wire to that of a square from identical wires	numerical	
+2025	28 Jan S1	image	35	Physics	A	4	1	MCQ1	P12-4	Charge near current-carrying wire	Distance at which a charged particle turns back when moving near a long wire carrying current	numerical	English stem partly corrupt
+2025	28 Jan S1	image	36	Physics	A	4	1	MCQ1	P12-3	Equivalent resistance network	Find equivalent resistance between two ends of a small network of identical-fraction resistors	diagram/graph	
+2025	28 Jan S1	image	37	Physics	A	4	1	MCQ1	P12-1	Charged bead on string in field	Speed of a charged particle tied by a string in a uniform field when it crosses the x-axis	numerical	English stem corrupt; read from Hindi
+2025	28 Jan S1	image	38	Physics	A	4	1	MCQ1	P12-2	Series capacitors charging graph	Compare capacitances and stored energies from charge-time curves of two series capacitors	diagram/graph	English stem corrupt; read from Hindi
+2025	28 Jan S1	image	39	Physics	A	4	1	MCQ1	P12-2	Equipotential from line charges	Which expression is constant on an equipotential surface for three mutually perpendicular line charges	reasoning	
+2025	28 Jan S1	image	40	Physics	A	4	1	MCQ1	P12-8	EM wave energy in cylinder	Required electric-field amplitude for a thinner cylinder to hold the same EM energy	numerical	
+2025	28 Jan S1	image	41	Physics	A	4	1	MCQ1	P12-9	Total internal reflection in vessel	Minimum refractive index for viewing a coin at the bottom of a hemispherical vessel from the rim level	numerical	
+2025	28 Jan S1	image	42	Physics	A	4	1	MCQ1	P12-9	Achromatic prism combination	Angle of second prism for dispersion without deviation given indices of two glasses	numerical	
+2025	28 Jan S1	image	43	Physics	A	4	1	MCQ1	P12-11	de Broglie wavelength of proton	Ratio of a proton's de Broglie wavelength to photon wavelength when both have equal energy	numerical	
+2025	28 Jan S1	image	44	Physics	A	4	1	MCQ1	P12-13	Beta decay process	Choose the correct nuclear decay equation among options involving neutrino and antineutrino	recall	
+2025	28 Jan S1	image	45	Physics	A	4	1	MCQ1	P12-14	Logic gate circuit equivalence	Pick the single-gate-based circuit giving the same output as a given combination of gates	diagram/graph	English and Hindi stem images corrupt; chapter inferred from options
+2025	28 Jan S1	image	46	Physics	B	4	1	NUM	P11-1	Dimensional analysis	Exponent of time in dimensions of modulus of elasticity per unit torque, given exponent of length	numerical	
+2025	28 Jan S1	image	47	Physics	B	4	1	NUM	P11-1	Screw gauge error	Maximum fractional error in area of a small sheet measured with a screw gauge of given pitch and divisions	numerical	
+2025	28 Jan S1	image	48	Physics	B	4	1	NUM	P11-6	Moment of inertia of discs	Ratio of moments of inertia of two iron discs with radius ratio two	numerical	
+2025	28 Jan S1	image	49	Physics	B	4	1	NUM	P11-6	Moment of inertia of ring disc sphere	Ratio of solid sphere inertia to ring inertia given disc-to-ring ratio, equal mass and radius	numerical	
+2025	28 Jan S1	image	50	Physics	B	4	1	NUM	P12-10	YDSE fringe position	Distance of tenth bright fringe when wavelength is changed	numerical	
+2025	28 Jan S1	image	51	Chemistry	A	4	1	AR	0	unreadable	STEM NOT RENDERABLE IN PDF; options are combinations of lettered statements	reasoning	stem image missing in PDF
+2025	28 Jan S1	image	52	Chemistry	A	4	1	MCQ1	C11-4	Molecular geometry	Identify molecules with square pyramidal geometry among given halides and oxyhalides	recall	
+2025	28 Jan S1	image	53	Chemistry	A	4	1	MCQ1	C12-1	Cryoscopic constant	Freezing point depression constant from mass of solute and solvent and measured depression	numerical	
+2025	28 Jan S1	image	54	Chemistry	A	4	1	MCQ1	C11-6	Phase equilibrium ice-water	Effect of doubling pressure on an ice-water system at 273.15 K	conceptual	
+2025	28 Jan S1	image	55	Chemistry	A	4	1	MCQ1	C11-6	Weak acid degree of dissociation	Express pH minus pKa for a weak acid in terms of its degree of dissociation	reasoning	English stem partly corrupt; read from Hindi
+2025	28 Jan S1	image	56	Chemistry	A	4	1	MATCH	C11-7	Types of redox reactions	Match reactions with types such as combination, decomposition, displacement, disproportionation	recall	
+2025	28 Jan S1	image	57	Chemistry	A	4	1	AR	C12-3	Half-life vs initial concentration	Deduce order of reaction from half-life table and judge four statements	numerical	
+2025	28 Jan S1	image	58	Chemistry	A	4	1	MCQ1	C11-3	Atomic radii order	Identify the incorrect decreasing order of atomic radii among four sequences	recall	
+2025	28 Jan S1	image	59	Chemistry	A	4	1	MCQ1	X:p-Block Elements	Inert pair effect group 13 and 14	Most stable oxidation states of elements with highest and lowest first ionisation enthalpy among In, Tl, Al, Pb, Sn, Ge	recall	English stem partly corrupt; read from Hindi
+2025	28 Jan S1	image	60	Chemistry	A	4	1	AR	C12-4	Oxidising ability of dichromate and permanganate	Which listed oxidations are performed by both K2Cr2O7 and KMnO4 in acidic medium	recall	
+2025	28 Jan S1	image	61	Chemistry	A	4	1	AR	C11-4	VSEPR and unpaired electrons	Count equatorial lone pairs in ClF3 then find d-block ions with that many unpaired electrons	reasoning	chapter unsure (mixes bonding and d-block)
+2025	28 Jan S1	image	62	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF; options are ions such as Ti3+ and Mn2+	reasoning	stem missing in PDF; options list d-block ions
+2025	28 Jan S1	image	63	Chemistry	A	4	1	AR	C12-6	Neighbouring group participation	Two statements on faster alkaline hydrolysis of a nitrogen mustard-type chloride via intramolecular substitution	conceptual	
+2025	28 Jan S1	image	64	Chemistry	A	4	1	MCQ1	C11-8	Carbocation stability	Correct stability order of four carbocations including tropylium and benzylic	conceptual	
+2025	28 Jan S1	image	65	Chemistry	A	4	1	MCQ1	C11-9	Acid rearrangement and ozonolysis	Identify starting alkene/alcohol P from rearrangement then ozonolysis-aldol product R	reasoning	
+2025	28 Jan S1	image	66	Chemistry	A	4	1	MCQ1	C12-6	Ambident nucleophiles	Products of a propyl bromide with silver nitrite and silver cyanide	recall	
+2025	28 Jan S1	image	67	Chemistry	A	4	1	AR	C12-8	Reactions of aldehydes and ketones	Which named reactions are given by both acetaldehyde and acetone	recall	
+2025	28 Jan S1	image	68	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	reasoning	question image missing in PDF
+2025	28 Jan S1	image	69	Chemistry	A	4	1	AR	C12-10	Carbohydrate statements	Two statements on glucose pentaacetate with DNP reagent and starch hydrolysis with acid	conceptual	
+2025	28 Jan S1	image	70	Chemistry	A	4	1	AR	C11-7	Redox titration practice	Statements on heating requirements in oxalic acid and ferrous ammonium sulphate titrations with permanganate	conceptual	English statement partly corrupt
+2025	28 Jan S1	image	71	Chemistry	B	4	1	NUM	C12-1	Molarity from mass percent	Molarity of a 70 percent by mass aqueous acid solution given density and molar mass	numerical	
+2025	28 Jan S1	image	72	Chemistry	B	4	1	NUM	C11-5	Average bond enthalpy	Average O-H bond enthalpy in water from formation enthalpies of H, O and water vapour	numerical	
+2025	28 Jan S1	image	73	Chemistry	B	4	1	NUM	C12-2	Molar conductivity vs root concentration	Resistance of the same cell with a dilute KCl solution from a molar conductivity plot	numerical	
+2025	28 Jan S1	image	74	Chemistry	B	4	1	NUM	C11-1	Empirical formula from percentage composition	Empirical formula mass of a chloro-organic compound from percent composition	numerical	
+2025	28 Jan S1	image	75	Chemistry	B	4	1	NUM	C12-9	Grignard carboxylation and Hofmann degradation	Mass of product from given mass of chlorobenzene through a Grignard, carboxylation, amide and Hofmann bromamide sequence	numerical	
+2025	2 Apr S1	image	1	Mathematics	A	4	1	MCQ1	M11-10	Parabola focal chord and circle	Circle on a focal-chord segment as diameter touches the y-axis; find a scaled square of the intercept	numerical	
+2025	2 Apr S1	image	2	Mathematics	A	4	1	MCQ1	M11-4	Complex number locus and distance	Maximum distance of a point derived from a unit-modulus complex relation to a given circle	numerical	
+2025	2 Apr S1	image	3	Mathematics	A	4	1	MCQ1	M11-3	Trigonometric equation solutions	Number of solutions in a symmetric interval of a quadratic-in-cosine equation	numerical	
+2025	2 Apr S1	image	4	Mathematics	A	4	1	MCQ1	M11-10	Ellipse focal distances	Minimum plus maximum of product of focal distances on an ellipse	numerical	
+2025	2 Apr S1	image	5	Mathematics	A	4	1	MCQ1	M12-11	Orthogonal-edge tetrahedron	Area of the fourth face from areas of three faces meeting at mutually perpendicular edges	numerical	
+2025	2 Apr S1	image	6	Mathematics	A	4	1	MCQ1	M11-6	Highest power of prime in factorial	Largest n such that 3 to the n divides 50 factorial	numerical	chapter unsure
+2025	2 Apr S1	image	7	Mathematics	A	4	1	MCQ1	M11-12	Limit with parameters	Find parameter combination so a limit with sine and exponential terms equals a given value	numerical	
+2025	2 Apr S1	image	8	Mathematics	A	4	1	MCQ1	M12-6	Local extrema of cubic	Value of a cubic at a point given local max and min satisfy a squared relation	numerical	
+2025	2 Apr S1	image	9	Mathematics	A	4	1	MCQ1	M11-6	Counting sequences	Number of ten-term sequences of 0,1,2 with fixed count of ones and twos	numerical	
+2025	2 Apr S1	image	10	Mathematics	A	4	1	MCQ1	M11-10	Hyperbola focus and directrix	Evaluate a combination of eccentricity and latus rectum from focus and directrix	numerical	
+2025	2 Apr S1	image	11	Mathematics	A	4	1	MCQ1	M12-10	Vector projections equal	Unit vector with equal projections on given vectors	numerical	
+2025	2 Apr S1	image	12	Mathematics	A	4	1	MCQ1	M12-1	Relation on set of functions	Classify a relation defined on integer functions by equality of values at 0 and 1	conceptual	
+2025	2 Apr S1	image	13	Mathematics	A	4	1	MCQ1	M12-11	Triangle area on a line in 3D	Area relation of a triangle whose base lies on a given line with fixed length and apex given	numerical	
+2025	2 Apr S1	image	14	Mathematics	A	4	1	MCQ1	M12-5	Functional equation and derivatives	Second derivative at a point from a trigonometric functional identity and f'(0)	reasoning	
+2025	2 Apr S1	image	15	Mathematics	A	4	1	MCQ1	M12-4	Determinant and adjoint	Find exponents from determinant of scalar multiple of adjoint of a 3x3 matrix with parameter	numerical	
+2025	2 Apr S1	image	16	Mathematics	A	4	1	MCQ1	M11-7	Term independent of x	Constant term in the tenth power of a difference of two rational-power expressions	numerical	
+2025	2 Apr S1	image	17	Mathematics	A	4	1	MCQ1	M11-4	Power sums of quadratic roots	Quadratic equation with reciprocal roots from given power sums	reasoning	
+2025	2 Apr S1	image	18	Mathematics	A	4	1	MCQ1	M12-3	Matrix power	Eighth power of identity plus a singular 2x2 matrix with constraint	numerical	
+2025	2 Apr S1	image	19	Mathematics	A	4	1	MCQ1	M11-8	Arithmetic progression sums	Number of terms n for which sum is zero given a relation on odd-indexed terms	numerical	
+2025	2 Apr S1	image	20	Mathematics	A	4	1	MCQ1	M12-4	Linear system with infinitely many solutions	Value of a combination of two parameters for a consistent dependent 3x3 system	numerical	
+2025	2 Apr S1	image	21	Mathematics	B	4	1	NUM	M12-8	Area bounded by curves	Area of a region between modulus-parabola curves with a horizontal bound; find sum of two integers from the answer form	numerical	
+2025	2 Apr S1	image	22	Mathematics	B	4	1	NUM	M11-10	Circles through point touching lines	Difference of squared radii of the two circles through a point that touch two given lines	numerical	
+2025	2 Apr S1	image	23	Mathematics	B	4	1	NUM	M12-7	Integral with greatest integer	Integral of floor of a reciprocal exponential over an interval giving form with a log term; find a cube	numerical	
+2025	2 Apr S1	image	24	Mathematics	B	4	1	NUM	M12-9	Odd function with f'' = f	Value of a scaled function at ln 3 for a thrice differentiable odd function with given derivative conditions	reasoning	
+2025	2 Apr S1	image	25	Mathematics	B	4	1	NUM	M12-13	Probability of GP selection	Probability that three randomly chosen distinct numbers from 1 to 40 form an increasing geometric progression	numerical	
+2025	2 Apr S1	image	26	Physics	A	4	1	MCQ1	P11-1	Dimensions in van der Waals equation	Find the physical quantity matching the dimension of a ratio of two van der Waals constants	conceptual	
+2025	2 Apr S1	image	27	Physics	A	4	1	MATCH	P11-1	Dimensions of quantities	Match viscosity coefficient, wave intensity, pressure gradient and compressibility with dimensional formulae	recall	
+2025	2 Apr S1	image	28	Physics	A	4	1	MCQ1	P11-6	Wheel with unwinding cord	Angular speed of a wheel after a cord pulled with constant force has unwound a given length	numerical	
+2025	2 Apr S1	image	29	Physics	A	4	1	MCQ1	P11-3	River crossing	Width of river from crossing time when boat moves at an angle relative to current	numerical	
+2025	2 Apr S1	image	30	Physics	A	4	1	MCQ1	P11-6	Lamina in equilibrium	Magnitude of unknown force keeping a pivoted square lamina at rest under several forces	numerical	
+2025	2 Apr S1	image	31	Physics	A	4	1	MCQ1	P11-11	Adiabatic process statements	Pick the true statement about work, internal energy and molar heat capacity in an adiabatic process	conceptual	
+2025	2 Apr S1	image	32	Physics	A	4	1	MCQ1	P11-6	Moment of inertia of rod cross	Moment of inertia of a cross made from two halves of a rod about the central normal axis	numerical	
+2025	2 Apr S1	image	33	Physics	A	4	1	MCQ1	P11-13	Superposition of SHMs	Maximum acceleration of particle subject to two SHMs with phase difference	numerical	
+2025	2 Apr S1	image	34	Physics	A	4	1	MCQ1	P12-1	Charged bob near sheet	Surface charge density of a large sheet from the equilibrium angle of a charged pendulum bob	numerical	
+2025	2 Apr S1	image	35	Physics	A	4	1	MCQ1	P12-3	Battery energy	Energy stored in a phone battery from voltage and capacity rating	numerical	
+2025	2 Apr S1	image	36	Physics	A	4	1	MCQ1	P12-5	Magnetic susceptibility and permeability	Relation connecting magnetic susceptibility to permeability and relative permeability	recall	
+2025	2 Apr S1	image	37	Physics	A	4	1	MCQ1	P12-1	Field between charged plates	Force on a point charge midway between two infinite plates with different surface charge densities	numerical	
+2025	2 Apr S1	image	38	Physics	A	4	1	MCQ1	P12-4	Magnetic field on coil axis	Ratio of axial field at a given distance to the field at centre of a circular coil	numerical	
+2025	2 Apr S1	image	39	Physics	A	4	1	MCQ1	P12-1	Null point of two charges	Point between charges q and 9q on the axis where electric field vanishes	numerical	
+2025	2 Apr S1	image	40	Physics	A	4	1	MCQ1	P12-10	Plane wavefront direction	Angle between propagation direction and x-axis for wavefronts of constant x+y+z	numerical	
+2025	2 Apr S1	image	41	Physics	A	4	1	MCQ1	P12-9	Image of slanted object in lens	Angle made with principal axis by the image of a tilted object in a convex lens	numerical	
+2025	2 Apr S1	image	42	Physics	A	4	1	MCQ1	P12-9	Refraction at spherical surface	Image distance for an object facing a spherical surface between two media	numerical	
+2025	2 Apr S1	image	43	Physics	A	4	1	AR	P12-12	Bohr model energy comparisons	Which statements on equal energies of H, He+ and Li++ in different levels hold	reasoning	
+2025	2 Apr S1	image	44	Physics	A	4	1	MCQ1	P12-11	Photoelectron in magnetic field	Distance between emission and return points of a fastest photoelectron moving in a magnetic field	numerical	
+2025	2 Apr S1	image	45	Physics	A	4	1	MCQ1	P12-14	Zener diode regulator	Load current and load resistance in a Zener regulator given series resistor and current ratio	numerical	
+2025	2 Apr S1	image	46	Physics	B	4	1	NUM	P11-8	Elastic energy density of wire	Elastic energy per volume of a stretched steel wire using Young's modulus and Poisson ratio	numerical	
+2025	2 Apr S1	image	47	Physics	B	4	1	NUM	P11-9	Pressure force on hinged window	Force required to keep a hinged window shut between water and denser liquid at a depth	numerical	
+2025	2 Apr S1	image	48	Physics	B	4	1	NUM	P11-12	Specific heat ratio and degrees of freedom	Find n from ratio of specific heat ratios of monatomic and polyatomic gases	numerical	
+2025	2 Apr S1	image	49	Physics	B	4	1	NUM	P11-2	Average velocity	Second speed from average speed over two distance segments	numerical	
+2025	2 Apr S1	image	50	Physics	B	4	1	NUM	P12-10	Single slit diffraction minima	Slit width from angular separation of two minima on opposite sides	numerical	
+2025	2 Apr S1	image	51	Chemistry	A	4	1	MCQ1	C11-1	Stoichiometry of CaCO3 and HCl	Mass of calcium chloride formed from given HCl volume and molarity with excess carbonate	numerical	
+2025	2 Apr S1	image	52	Chemistry	A	4	1	MCQ1	C11-2	Bohr orbit radii	Identify the incorrect statement about ratios of Bohr orbit radii	conceptual	
+2025	2 Apr S1	image	53	Chemistry	A	4	1	MCQ1	C11-5	Free expansion of gas	Thermodynamic quantities that are non-zero when gas expands into an evacuated vessel in a thermostat	conceptual	
+2025	2 Apr S1	image	54	Chemistry	A	4	1	MCQ1	C12-1	Henry's constant vs temperature	Choose graph of Henry's law constant against temperature for gases in water	diagram/graph	
+2025	2 Apr S1	image	55	Chemistry	A	4	1	MCQ1	C12-1	Raoult's law solution	Vapour pressure of pure B and least volatile component from a solution of A and B	numerical	
+2025	2 Apr S1	image	56	Chemistry	A	4	1	MCQ1	C11-6	Solubility product precipitation	Mixture giving a precipitate of AY2 given Ksp and mixing of equal volumes	numerical	
+2025	2 Apr S1	image	57	Chemistry	A	4	1	MCQ1	C11-4	Hybridisation and polarity	Hybridisation of the polar molecule with the most central-atom lone pairs among several halides and hydrides	reasoning	
+2025	2 Apr S1	image	58	Chemistry	A	4	1	AR	C11-3	Group 17 irregular trends	Which properties of first four halogens show irregular variation down the group	recall	
+2025	2 Apr S1	image	59	Chemistry	A	4	1	AR	C11-3	Group 13 radii	Statements on metallic and ionic radius of Al versus Ga	conceptual	
+2025	2 Apr S1	image	60	Chemistry	A	4	1	AR	C12-5	Spin states and crystal field	Statements on high and low spin octahedral and tetrahedral complexes based on splitting and pairing energy	conceptual	
+2025	2 Apr S1	image	61	Chemistry	A	4	1	MCQ1	C11-4	Shape of AX4Y molecule	Deduce element identities from properties (rarest noble gas, most electronegative elements) and give molecular shape	reasoning	chapter unsure
+2025	2 Apr S1	image	62	Chemistry	A	4	1	AR	X:Qualitative Analysis	Tests with potassium ferrocyanide	Choose correct pairs of metal salts and precipitate colours with K4[Fe(CN)6]	recall	
+2025	2 Apr S1	image	63	Chemistry	A	4	1	MCQ1	C11-1	Combustion analysis	Empirical formula mass from masses of CO2 and H2O obtained on burning a sample	numerical	
+2025	2 Apr S1	image	64	Chemistry	A	4	1	MCQ1	C11-8	Radical stability	Most and least stable radicals formed by homolytic C-H cleavage in a terminal alkyne with branching	conceptual	
+2025	2 Apr S1	image	65	Chemistry	A	4	1	MCQ1	C11-8	Aromaticity	Classify cyclic ions and rings as aromatic or non-aromatic	conceptual	
+2025	2 Apr S1	image	66	Chemistry	A	4	1	MCQ1	C12-6	Alkyl halide reaction sequence	Identify final compound in a chain from an optically active bromide through elimination, bromination and hydration	reasoning	
+2025	2 Apr S1	image	67	Chemistry	A	4	1	MCQ1	C12-8	Hydrolysis rate of acid derivatives	Order of hydrolysis rates among acyl chloride, anhydride, ester and amide	conceptual	
+2025	2 Apr S1	image	68	Chemistry	A	4	1	AR	C12-8	Vanillin reactivity	Statements on vanillin reacting with NaOH, Tollens reagent and self aldol condensation	conceptual	
+2025	2 Apr S1	image	69	Chemistry	A	4	1	MCQ1	C12-9	Basicity of amines	Order of basic strength in water among ammonia, hydrazine and alkylamines	conceptual	
+2025	2 Apr S1	image	70	Chemistry	A	4	1	MCQ1	C12-10	Amino acid facts	Pick correct statement about chirality, optical activity, cysteine dimerisation and glutamic acid	recall	
+2025	2 Apr S1	image	71	Chemistry	B	4	1	NUM	C12-2	Electrode potential and pKb	pKb of ammonium halide from a cell with quinhydrone electrode and silver electrode	numerical	
+2025	2 Apr S1	image	72	Chemistry	B	4	1	NUM	C12-3	Half-life plot for zero-order reaction	Concentration after given time from a half-life versus initial concentration graph	numerical	
+2025	2 Apr S1	image	73	Chemistry	B	4	1	NUM	C11-6	Equilibrium constant Kp	Standard Kp for methanol synthesis from amounts and pressure in a flask	numerical	
+2025	2 Apr S1	image	74	Chemistry	B	4	1	NUM	C12-5	Crystal field: eg electrons	Pick the metal with highest M3+/M2+ potential and count eg electrons in its cyanide complex	numerical	
+2025	2 Apr S1	image	75	Chemistry	B	4	1	NUM	C11-1	Molar mass calculation	Mass of 0.1 mol of a given halogenated nucleoside antiviral compound	numerical	chapter unsure
+2025	3 Apr S1	image	1	Mathematics	A	4	1	MCQ1	M12-1	Reflexive relation on a set	Count elements of an inequality-defined relation and extra pairs needed to make it reflexive	numerical	
+2025	3 Apr S1	image	2	Mathematics	A	4	1	MCQ1	M12-2	Domain with log and inverse sine	Find domain endpoints of a function combining logarithm and arcsine and evaluate an expression in them	numerical	
+2025	3 Apr S1	image	3	Mathematics	A	4	1	MCQ1	M11-4	Power sums of roots	Evaluate an expression using power sums of roots of two quadratics	numerical	
+2025	3 Apr S1	image	4	Mathematics	A	4	1	MCQ1	M11-4	Complex equation	Sum of all possible squares of a complex number satisfying a rational equation	numerical	
+2025	3 Apr S1	image	5	Mathematics	A	4	1	MCQ1	M12-4	Adjoint and determinant scaling	Exponents from determinant of scalar multiples and adjoints of a 3x3 matrix with given determinant	numerical	
+2025	3 Apr S1	image	6	Mathematics	A	4	1	MCQ1	M11-8	Geometric progression	Value of a scaled sum of first three terms of an increasing GP with product and sum conditions	numerical	
+2025	3 Apr S1	image	7	Mathematics	A	4	1	MCQ1	M11-8	Series sum of mixed pattern	Sum of first twenty terms of a sequence with quadratic-type growth	numerical	
+2025	3 Apr S1	image	8	Mathematics	A	4	1	MCQ1	M11-7	Binomial weighted sum	Evaluate a sum of binomial coefficients weighted by powers of one half and read off two integers	numerical	
+2025	3 Apr S1	image	9	Mathematics	A	4	1	MCQ1	M11-7	Rational terms in expansion	Sum of the rational terms in the expansion of a binomial with a surd	numerical	
+2025	3 Apr S1	image	10	Mathematics	A	4	1	MCQ1	M11-3	Trigonometric equation solutions	Number of solutions of an equation mixing linear and tangent terms with excluded points	numerical	
+2025	3 Apr S1	image	11	Mathematics	A	4	1	MCQ1	M11-10	Circle touching two parabolas	Radius of the smallest circle touching two mutually reflected parabolas	numerical	
+2025	3 Apr S1	image	12	Mathematics	A	4	1	MCQ1	M11-10	Ellipse chord extreme	Value of a scaled sum of squared segment lengths for the chord through a point with maximum product	numerical	
+2025	3 Apr S1	image	13	Mathematics	A	4	1	MCQ1	M11-9	Line through origin cutting two lines	Ratio of segments from a foot of perpendicular on a line cut by a line through origin at equal axis angles	numerical	
+2025	3 Apr S1	image	14	Mathematics	A	4	1	MCQ1	M12-11	Skew lines shortest distance	Square of distance of a point from a line after solving a shortest-distance condition for parameters	numerical	
+2025	3 Apr S1	image	15	Mathematics	A	4	1	MCQ1	M12-11	Line intersecting two lines	Value of a 3x3 determinant of coordinates of intersection points of a line through a point with two given lines	numerical	
+2025	3 Apr S1	image	16	Mathematics	A	4	1	MCQ1	M12-4	Determinant-defined function	Evaluate y'' + y for a function defined by a 3x3 trigonometric determinant	numerical	
+2025	3 Apr S1	image	17	Mathematics	A	4	1	MCQ1	M12-5	Continuity of piecewise function	Find product expression of parameters ensuring continuity at zero	numerical	
+2025	3 Apr S1	image	18	Mathematics	A	4	1	MCQ1	M12-7	Integration by substitution	Evaluate an antiderivative of x^3 root(3-x^2) at a point given its value at another	numerical	
+2025	3 Apr S1	image	19	Mathematics	A	4	1	MCQ1	M12-7	Domain and floor-function integral	Domain of nested logs then integral of a floor of a square over an interval	numerical	
+2025	3 Apr S1	image	20	Mathematics	A	4	1	MCQ1	M12-9	Linear DE with integral condition	Solve a first-order linear DE whose forcing term comes from an integral equation; evaluate at a point	numerical	
+2025	3 Apr S1	image	21	Mathematics	B	4	1	NUM	M11-6	Counting seven-digit numbers	Count seven-digit numbers with even digit sum and express in a given form	numerical	
+2025	3 Apr S1	image	22	Mathematics	B	4	1	NUM	M12-13	Probability of dictionary-ordered words	Probability of a particular word in a doubling-probability scheme over arrangements of five letters	numerical	
+2025	3 Apr S1	image	23	Mathematics	B	4	1	NUM	M11-10	Hyperbola focal distances	Combine conjugate axis and latus rectum of a hyperbola given product of focal distances at a point	numerical	
+2025	3 Apr S1	image	24	Mathematics	B	4	1	NUM	M12-10	Vector conditions	Magnitude expression from cross-product equality, dot product and perpendicularity conditions	numerical	
+2025	3 Apr S1	image	25	Mathematics	B	4	1	NUM	M12-8	Area under max-type curve	Area bounded by a curve defined as a maximum of two expressions, the x-axis and two vertical lines	numerical	
+2025	3 Apr S1	image	26	Physics	A	4	1	MCQ1	P11-1	Significant figures in addition	Sum of three measured masses reported with correct significant figures	conceptual	
+2025	3 Apr S1	image	27	Physics	A	4	1	MATCH	P11-7	Dimensions of gravitational quantities	Match gravitational constant, potential energy, potential and field with dimensional formulae	recall	
+2025	3 Apr S1	image	28	Physics	A	4	1	MCQ1	P11-5	Kinetic and potential energy during fall	Height and speed when kinetic energy is three times potential energy for a released particle	numerical	
+2025	3 Apr S1	image	29	Physics	A	4	1	MCQ1	P11-3	Projectile max height vs angle	Graph of maximum height as a function of projection angle measured from the vertical	diagram/graph	
+2025	3 Apr S1	image	30	Physics	A	4	1	AR	P11-2	One-dimensional motion graphs	Which of the given curves can represent motion of a particle along a line	conceptual	
+2025	3 Apr S1	image	31	Physics	A	4	1	MCQ1	P11-6	Rolling sphere with applied force	Acceleration of centre of a solid sphere rolling without slipping under a tangential force at its top	numerical	
+2025	3 Apr S1	image	32	Physics	A	4	1	MCQ1	P11-9	Efflux speed with load on water	Speed of water from a side hole of a tank with an extra load on the top surface	numerical	
+2025	3 Apr S1	image	33	Physics	A	4	1	MCQ1	P11-11	Melting of ice thermodynamics	True statement about work and internal energy for ice melting at atmospheric pressure	conceptual	
+2025	3 Apr S1	image	34	Physics	A	4	1	MCQ1	P11-11	Adiabatic compression	Temperature change when a gas is adiabatically compressed to a fraction of its volume	numerical	
+2025	3 Apr S1	image	35	Physics	A	4	1	MCQ1	P11-11	Work on gas with spring piston	Total energy supplied by heating filament as a piston with a nonlinear spring rises isothermally	numerical	
+2025	3 Apr S1	image	36	Physics	A	4	1	AR	P11-13	Two blocks and spring oscillation	Evaluate statements on time period, acceleration, friction and amplitude for a stacked block system on a spring	reasoning	
+2025	3 Apr S1	image	37	Physics	A	4	1	MCQ1	P12-3	Resistance of wire bent into circle	Resistance between diametrically opposite points of a wire formed into a circle	numerical	
+2025	3 Apr S1	image	38	Physics	A	4	1	MCQ1	P12-2	Capacitor with two dielectrics	Ratio of capacitances for two arrangements of two dielectric halves	reasoning	
+2025	3 Apr S1	image	39	Physics	A	4	1	MCQ1	P12-2	Potential of charged shell	Potential at centre and at inside and outside points of a charged spherical shell	conceptual	
+2025	3 Apr S1	image	40	Physics	A	4	1	MCQ1	P12-8	Radiation pressure	Pressure on a perfectly reflecting surface from a light source at a given distance	numerical	
+2025	3 Apr S1	image	41	Physics	A	4	1	AR	P12-9	Minimum deviation in a prism	Evaluate statements about refracted ray, incidence and emergence angles at minimum deviation	conceptual	
+2025	3 Apr S1	image	42	Physics	A	4	1	MCQ1	P12-9	Lens maker's formula	Refractive index of a thin convex lens material from radii of curvature and focal length	numerical	
+2025	3 Apr S1	image	43	Physics	A	4	1	MCQ1	P12-11	Photoelectric threshold colour	Visible colour of light needed to eject electrons from a metal of given work function	numerical	
+2025	3 Apr S1	image	44	Physics	A	4	1	MATCH	P12-13	Nuclear and chemical reactions	Match reaction equations with fission, fusion with positive or negative Q value, and chemical reaction	recall	
+2025	3 Apr S1	image	45	Physics	A	4	1	MCQ1	P12-14	Logic gates from truth table	Choose the gate combination that realises a given truth table	diagram/graph	
+2025	3 Apr S1	image	46	Physics	B	4	1	NUM	P11-7	Gravitational collision time	Time of collision of three spheres at triangle vertices after scaling sizes and masses	reasoning	
+2025	3 Apr S1	image	47	Physics	B	4	1	NUM	P12-4	Force on current-carrying wire	Magnetic force on a short wire perpendicular to a uniform field	numerical	
+2025	3 Apr S1	image	48	Physics	B	4	1	NUM	P12-4	Field at centre of semicircular loops	Resultant magnetic field at the centre of a loop made of two semicircular arcs	numerical	
+2025	3 Apr S1	image	49	Physics	B	4	1	NUM	P12-3	Ammeter with shunt	Reading of an ammeter placed with a parallel shunt in a series circuit	numerical	
+2025	3 Apr S1	image	50	Physics	B	4	1	NUM	P12-10	Interference of unequal intensities	Difference between maximum and minimum intensity from two coherent beams of given intensities	numerical	
+2025	3 Apr S1	image	51	Chemistry	A	4	1	MCQ1	C11-1	Atoms in given mass	Which element has the most atoms in an equal tiny mass	numerical	
+2025	3 Apr S1	image	52	Chemistry	A	4	1	MCQ1	C11-2	Bohr vs quantum mechanical model	Identify the Bohr postulate not consistent with the quantum mechanical atom	conceptual	
+2025	3 Apr S1	image	53	Chemistry	A	4	1	MCQ1	C12-1	Intensive properties of solutions	Which property changes when a solution is divided and diluted as shown	conceptual	
+2025	3 Apr S1	image	54	Chemistry	A	4	1	MCQ1	C12-1	Boiling point elevation	Boiling point of solution from moles of non-electrolytes in water and ebullioscopic constant	numerical	
+2025	3 Apr S1	image	55	Chemistry	A	4	1	MCQ1	C11-6	Equilibrium with inert gas	Effect on PCl5 dissociation equilibrium of adding xenon at constant temperature and pressure	conceptual	
+2025	3 Apr S1	image	56	Chemistry	A	4	1	MCQ1	C12-2	Limiting molar conductivity order	Correct order of limiting molar conductivity of some cations in water	recall	
+2025	3 Apr S1	image	57	Chemistry	A	4	1	AR	C11-6	Catalyst and equilibrium	Statements on a catalyst's effect on equilibrium constant and composition	conceptual	
+2025	3 Apr S1	image	58	Chemistry	A	4	1	MCQ1	C12-3	First order half lives	Time when concentrations of two reactants are equal given different half lives and initial ratio	numerical	
+2025	3 Apr S1	image	59	Chemistry	A	4	1	MATCH	C11-4	Hybridisation of central atom	Match molecules and ions with hybridisation of the central atom	recall	
+2025	3 Apr S1	image	60	Chemistry	A	4	1	AR	C11-3	Periodic properties statements	Evaluate statements on electron gain and removal enthalpy, ionisation energy and electronegativity	recall	
+2025	3 Apr S1	image	61	Chemistry	A	4	1	AR	X:p-Block Elements	Group 15 bonding and oxidation states	Statements on N-N versus P-P bond strength and disproportionation of +3 compounds	conceptual	
+2025	3 Apr S1	image	62	Chemistry	A	4	1	AR	C12-4	Spin-only magnetic moment	Identify metal ions with spin-only magnetic moment 4.9 BM from a list of d-block ions	numerical	
+2025	3 Apr S1	image	63	Chemistry	A	4	1	MCQ1	C12-5	Crystal field and light absorbed	Order four cobalt(III) complexes by wavelength of light absorbed	reasoning	
+2025	3 Apr S1	image	64	Chemistry	A	4	1	AR	C11-8	Types of isomerism	Judge statements on metamers, functional isomers, position isomers and homologues for drawn structures	conceptual	
+2025	3 Apr S1	image	65	Chemistry	A	4	1	MCQ1	C11-9	Ozonolysis product identification	Alkene that gives a given keto-aldehyde on ozonolysis	reasoning	
+2025	3 Apr S1	image	66	Chemistry	A	4	1	MCQ1	C12-9	Diazonium reaction sequence	Identify aniline-derived compounds in a diazotisation, iodide substitution and Wurtz-Fittig-type sequence	recall	
+2025	3 Apr S1	image	67	Chemistry	A	4	1	MCQ1	C12-7	Relative acidity	Identify the least acidic compound among a phenol, sulphonic acid, carboxylic acid and alkyne	conceptual	
+2025	3 Apr S1	image	68	Chemistry	A	4	1	MCQ1	C12-8	Iodoform test	Count molecules in a list that cannot give the iodoform reaction	reasoning	
+2025	3 Apr S1	image	69	Chemistry	A	4	1	MCQ1	C12-9	Diazonium salt reactions	Identify the incorrect reaction among transformations of benzenediazonium chloride	recall	
+2025	3 Apr S1	image	70	Chemistry	A	4	1	MCQ1	C12-10	Structure of fructose	Pick correct Fischer structure of L-fructose	recall	
+2025	3 Apr S1	image	71	Chemistry	B	4	1	NUM	C11-5	Enthalpy of formation from bond data	Enthalpy of formation of ethene from atomisation and bond enthalpy data	numerical	
+2025	3 Apr S1	image	72	Chemistry	B	4	1	NUM	C12-5	Optical isomers of complex	Number of optical isomers of the iron oxalate complex formed from ferric chloride, KOH and oxalic acid	reasoning	
+2025	3 Apr S1	image	73	Chemistry	B	4	1	NUM	C12-4	Chromyl chloride test	Number of terminal oxygens in the final chromium compound from the chromyl chloride sequence	reasoning	
+2025	3 Apr S1	image	74	Chemistry	B	4	1	NUM	C11-1	Percentage composition	Percentage of carbon from combustion data	numerical	
+2025	3 Apr S1	image	75	Chemistry	B	4	1	NUM	C11-8	Dumas method	Volume of nitrogen at STP released from a given mass of a cyclic diamine	numerical	
+2025	4 Apr S1	image	1	Mathematics	A	4	1	MCQ1	M12-1	One-one function counting	Count injective maps from an intersection set of a circle and ellipse onto integer points inside a smaller circle	numerical	
+2025	4 Apr S1	image	2	Mathematics	A	4	1	MCQ1	M12-1	Composite function range	Range of a composite of two rational functions on an interval gives endpoints; evaluate a reciprocal of their gap	numerical	
+2025	4 Apr S1	image	3	Mathematics	A	4	1	MCQ1	M11-4	Integral roots of quadratic	Count values of n in a range for which a quadratic with parameter n has integer roots	reasoning	
+2025	4 Apr S1	image	4	Mathematics	A	4	1	MCQ1	M11-8	Union of two APs	Size of union of two arithmetic progressions each with 2025 terms	reasoning	
+2025	4 Apr S1	image	5	Mathematics	A	4	1	MCQ1	M11-8	Sum of mixed series	Sum of the first 40 terms of a series with alternating plain and squared odd terms	numerical	
+2025	4 Apr S1	image	6	Mathematics	A	4	1	MCQ1	M11-7	Binomial term ratio	Use ratio of terms from both ends of an expansion to find n, then evaluate a combination	numerical	
+2025	4 Apr S1	image	7	Mathematics	A	4	1	MCQ1	M11-7	Mean of binomial coefficients	Mean of coefficients fixes n; then distance of a point from a line	numerical	
+2025	4 Apr S1	image	8	Mathematics	A	4	1	MCQ1	M11-14	Committee selection probability	Probability that a committee drawn from three groups has minimum counts of two groups	numerical	
+2025	4 Apr S1	image	9	Mathematics	A	4	1	MCQ1	M12-13	Variance of defectives	Variance of count of defective items in a sample drawn without replacement from a box	numerical	
+2025	4 Apr S1	image	10	Mathematics	A	4	1	MCQ1	M11-9	Orthocentre distance	Distance between orthocentres of two triangles defined by given lines	numerical	
+2025	4 Apr S1	image	11	Mathematics	A	4	1	MCQ1	M11-10	Latus rectum of ellipse	Latus rectum from two foci and eccentricity	numerical	
+2025	4 Apr S1	image	12	Mathematics	A	4	1	MCQ1	M11-3	Trig equation evaluation	Given a relation among powers of sine and cosine, evaluate a cosec and sec expression	numerical	
+2025	4 Apr S1	image	13	Mathematics	A	4	1	MCQ1	M12-2	Inverse trig simplification	Simplify sin inverse of a sine-cosine combination over a restricted domain	reasoning	
+2025	4 Apr S1	image	14	Mathematics	A	4	1	MCQ1	M12-11	Shortest distance between lines	Use given shortest distance between skew lines to find a combination of two parameters	numerical	
+2025	4 Apr S1	image	15	Mathematics	A	4	1	MCQ1	M12-11	Points on a line	Two points at fixed distance from foot of perpendicular on a line; dot product of their position vectors	numerical	
+2025	4 Apr S1	image	16	Mathematics	A	4	1	MCQ1	M12-10	Vector resolution	Split a vector into components parallel and perpendicular to another, sum of squared magnitudes	numerical	
+2025	4 Apr S1	image	17	Mathematics	A	4	1	MCQ1	M11-12	Limit with parameters	Find parameters so a limit at one from the right equals minus one, then their sum	numerical	
+2025	4 Apr S1	image	18	Mathematics	A	4	1	MCQ1	M12-5	Limit of functional difference	From a doubling functional relation derive a limit function, then sum its values at squares up to ten	reasoning	
+2025	4 Apr S1	image	19	Mathematics	A	4	1	MCQ1	M12-7	Definite integral with modulus	Evaluate a definite integral over a symmetric interval with exponential and root-modulus terms	numerical	
+2025	4 Apr S1	image	20	Mathematics	A	4	1	MCQ1	M12-9	Integral equation to function	Solve an integral equation for a differentiable function, then area under its graph with the axes	reasoning	
+2025	4 Apr S1	image	21	Mathematics	B	4	1	NUM	M11-4	Complex number loci	Sum of squared moduli of points common to a circle locus and a line locus in the complex plane	numerical	
+2025	4 Apr S1	image	22	Mathematics	B	4	1	NUM	M12-3	Matrix power and transpose	Use a matrix condition relating square and transpose to evaluate trace of a matrix polynomial	numerical	
+2025	4 Apr S1	image	23	Mathematics	B	4	1	NUM	M11-10	Tangent ellipses and circle	Two axis-centred ellipses touching a circle and a line; evaluate a coordinate expression at tangency points	numerical	
+2025	4 Apr S1	image	24	Mathematics	B	4	1	NUM	M12-5	Non-differentiable points of max	Count points where max of odd powers fails differentiability and continuity, then add	reasoning	
+2025	4 Apr S1	image	25	Mathematics	B	4	1	NUM	M12-8	Area between curves	Area of region between a modulus line and a root curve, scaled by three	numerical	
+2025	4 Apr S1	image	26	Physics	A	4	1	MCQ1	P11-14	Closed organ pipe with water	Percentage change in fundamental frequency when a closed pipe is partly filled with water	numerical	
+2025	4 Apr S1	image	27	Physics	A	4	1	MCQ1	P11-1	Dimensions of flux ratio	Dimensional exponents of the ratio of electric to magnetic flux	numerical	
+2025	4 Apr S1	image	28	Physics	A	4	1	AR	P11-6	Torque expressions	Select all correct expressions for torque from a list of vector relations	conceptual	
+2025	4 Apr S1	image	29	Physics	A	4	1	MCQ1	P11-4	Two-string equilibrium	Angles of two strings holding a mass given a tension ratio	numerical	
+2025	4 Apr S1	image	30	Physics	A	4	1	AR	P11-7	Escape energy and potential energy	Assertion about kinetic energy to project a body to infinity and reason about zero potential energy	conceptual	
+2025	4 Apr S1	image	31	Physics	A	4	1	MCQ1	P11-3	Force on circular motion	Direction of force for a particle with a position vector tracing a circle uniformly	reasoning	
+2025	4 Apr S1	image	32	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	33	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	34	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	35	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	36	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	37	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	38	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	39	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	40	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	41	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	42	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	43	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	44	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	45	Physics	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	46	Physics	B	4	1	NUM	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	47	Physics	B	4	1	NUM	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	48	Physics	B	4	1	NUM	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	49	Physics	B	4	1	NUM	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	50	Physics	B	4	1	NUM	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	51	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	52	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	53	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	54	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	55	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	56	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	57	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	58	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	59	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	60	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	61	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	62	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	63	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	64	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	65	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	66	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	67	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	68	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	69	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	70	Chemistry	A	4	1	MCQ1	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	71	Chemistry	B	4	1	NUM	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	72	Chemistry	B	4	1	NUM	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	73	Chemistry	B	4	1	NUM	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	74	Chemistry	B	4	1	NUM	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	4 Apr S1	image	75	Chemistry	B	4	1	NUM	0	unreadable	STEM NOT RENDERABLE IN PDF	recall	question image missing from source PDF
+2025	7 Apr S1	image	1	Mathematics	A	4	1	MCQ1	M11-10	Locus of parametric points	Points given by tangent expressions in a parameter lie on a second-degree curve; find sum of squared coefficients	numerical	chapter unsure
+2025	7 Apr S1	image	2	Mathematics	A	4	1	AR	M11-4	Complex locus statements	Judge two statements about points with unit modulus making a Mobius-type ratio real or imaginary	reasoning	
+2025	7 Apr S1	image	3	Mathematics	A	4	1	MCQ1	M11-4	Roots both negative real	Parameter interval for which both quadratic roots are negative reals; evaluate a combination of endpoints	numerical	
+2025	7 Apr S1	image	4	Mathematics	A	4	1	MCQ1	M12-4	Infinitely many solutions system	Conditions for infinite solutions of three linear equations, then radius of a circle tangent to a line	numerical	
+2025	7 Apr S1	image	5	Mathematics	A	4	1	MCQ1	M12-4	Adjoint of adjoint determinant	Use determinant of repeated adjoint to find |A|, then sum of determinant values over an integer set	numerical	
+2025	7 Apr S1	image	6	Mathematics	A	4	1	MCQ1	M11-8	GP with AP after subtraction	Four terms in GP become an AP after subtracting given numbers; evaluate product scaled	numerical	
+2025	7 Apr S1	image	7	Mathematics	A	4	1	MCQ1	M11-7	Remainder of tower power	Remainder on division by seven of a nested power of 64	numerical	
+2025	7 Apr S1	image	8	Mathematics	A	4	1	MCQ1	M11-6	Team selection with constraints	Ways to choose ten players from batsmen and bowlers with minimum counts and fixed captain roles	numerical	
+2025	7 Apr S1	image	9	Mathematics	A	4	1	MCQ1	M11-13	Corrected mean and SD	Correct mean and standard deviation after one observation is recorded wrongly	numerical	
+2025	7 Apr S1	image	10	Mathematics	A	4	1	MCQ1	M11-10	Parabola ordinates	Sum of ordinates of points on a parabola with given focus and directrix at a fixed abscissa	numerical	
+2025	7 Apr S1	image	11	Mathematics	A	4	1	MCQ1	M11-9	Triangle area with orthocentre	Area of triangle formed by a vertex, a point and orthocentre given two side lines and base on the axis	numerical	
+2025	7 Apr S1	image	12	Mathematics	A	4	1	MCQ1	M11-10	Tangent circles	Circle tangent to both axes and another circle touching it externally; compute a squared difference as a fraction	numerical	
+2025	7 Apr S1	image	13	Mathematics	A	4	1	MCQ1	M12-11	Line meeting two lines	Line through a point meeting two given lines; identify which listed point lies on it	numerical	
+2025	7 Apr S1	image	14	Mathematics	A	4	1	MCQ1	M12-11	Shortest distance parameter	Given shortest distance between two skew lines, sum of all possible values of a parameter	numerical	
+2025	7 Apr S1	image	15	Mathematics	A	4	1	MCQ1	M12-10	Unit vector combination	Evaluate a dot-product expression for a vector built with a cross product of unit vectors at a given angle	numerical	
+2025	7 Apr S1	image	16	Mathematics	A	4	1	MCQ1	M11-12	Limit with trig and exp	Limit as x tends to zero from the right of a ratio of tangent, log, inverse tangent and exponential terms	numerical	
+2025	7 Apr S1	image	17	Mathematics	A	4	1	MCQ1	M12-6	Extrema on interval	Find parameters from critical points of a cubic with log term, then absolute extrema on an interval and their sum	numerical	
+2025	7 Apr S1	image	18	Mathematics	A	4	1	MCQ1	M12-7	Definite integral with trig	Evaluate integral of linear times sine over one plus three cosine squared on zero to pi	numerical	
+2025	7 Apr S1	image	19	Mathematics	A	4	1	MCQ1	M12-8	Area between parabola and line	Area enclosed by a downward parabola and a line, scaled by six	numerical	
+2025	7 Apr S1	image	20	Mathematics	A	4	1	MCQ1	M12-9	First order differential equation	Solve a non-homogeneous first order equation with exponential term through a given point and evaluate at two	numerical	
+2025	7 Apr S1	image	21	Mathematics	B	4	1	NUM	M11-6	Subsets without consecutive numbers	Count subsets of a small set containing no two consecutive integers	numerical	
+2025	7 Apr S1	image	22	Mathematics	B	4	1	NUM	M12-3	Singular matrices count	Count order two singular matrices with entries from a given four-element set	numerical	
+2025	7 Apr S1	image	23	Mathematics	B	4	1	NUM	M11-10	Hyperbola latus rectum	Hyperbola with a focus given and latus rectum of other focus subtending right angle at a point; find a sum	numerical	
+2025	7 Apr S1	image	24	Mathematics	B	4	1	NUM	M12-1	Counting relations	Count reflexive transitive but not symmetric relations on a three-element set with at most six pairs	reasoning	
+2025	7 Apr S1	image	25	Mathematics	B	4	1	NUM	M12-5	Discontinuities of greatest integer	Count discontinuity points of a difference of greatest-integer functions on an interval	reasoning	
+2025	7 Apr S1	image	26	Physics	A	4	1	MCQ1	P11-1	Dimensions of flux rate term	Dimensions of permittivity times rate of change of electric flux	conceptual	
+2025	7 Apr S1	image	27	Physics	A	4	1	MCQ1	P12-9	Two lens combination	Power of two coaxial convex lenses separated by a gap	numerical	
+2025	7 Apr S1	image	28	Physics	A	4	1	MCQ1	P11-5	Instantaneous power from force	Power at time t from a time-dependent vector force on a mass using impulse and velocity	numerical	
+2025	7 Apr S1	image	29	Physics	A	4	1	MCQ1	P11-6	Centre of mass of bent rod	Centre of mass of an L-shaped rod with sides along both axes	numerical	
+2025	7 Apr S1	image	30	Physics	A	4	1	MCQ1	P11-4	Kinetic friction on incline	Coefficient of kinetic friction for a block sliding at a given fraction of g on a steep incline	numerical	
+2025	7 Apr S1	image	31	Physics	A	4	1	MCQ1	P11-3	Projectile time ratio	Ratio of flight times of two projectiles launched at complementary-offset angles from forty-five degrees	numerical	
+2025	7 Apr S1	image	32	Physics	A	4	1	MCQ1	P11-8	Wire elongation ratio	Ratio of elongations of two wires with different lengths and diameters under equal force	numerical	
+2025	7 Apr S1	image	33	Physics	A	4	1	MATCH	P11-12	Heat capacity ratio of gases	Match gas types by atomicity and rigidity to their ratio of specific heats	recall	
+2025	7 Apr S1	image	34	Physics	A	4	1	MCQ1	P11-14	Beat period from superposition	Find beat period of a wave expressed as a product of two cosines with given angular frequencies	numerical	
+2025	7 Apr S1	image	35	Physics	A	4	1	MCQ1	P12-7	RMS value of alternating current	RMS of a current with a constant part and a cosine part	numerical	
+2025	7 Apr S1	image	36	Physics	A	4	1	MCQ1	P12-3	Resistance of pyramid network	Equivalent resistance between two corners of a wire-frame triangular pyramid with equal segments	reasoning	
+2025	7 Apr S1	image	37	Physics	A	4	1	MCQ1	P12-4	Radius versus energy in field	Pick the graph of orbit radius against kinetic energy for a charged particle in a magnetic field	diagram/graph	
+2025	7 Apr S1	image	38	Physics	A	4	1	MCQ1	P12-2	Work along arc between charges	Potential energy change moving a charge on an arc near two fixed charges; find coefficient	numerical	
+2025	7 Apr S1	image	39	Physics	A	4	1	MCQ1	P12-5	Susceptibility and solenoid field	Percentage rise in field when a solenoid is filled with a weakly magnetic material of given susceptibility	numerical	
+2025	7 Apr S1	image	40	Physics	A	4	1	MCQ1	P12-4	Particle across two field regions	Displacement along the interface of a charged particle moving through two regions of different magnetic field	numerical	
+2025	7 Apr S1	image	41	Physics	A	4	1	MCQ1	P12-10	Amplitude of two polarized waves	Resultant amplitude of two equal waves with a fixed phase difference	numerical	
+2025	7 Apr S1	image	42	Physics	A	4	1	MCQ1	P12-9	Lens focal length in water	Focal length of a glass lens when immersed in water using lens maker relation	numerical	
+2025	7 Apr S1	image	43	Physics	A	4	1	MCQ1	P12-12	Spectral series wavelength ratio	Ratio of longest wavelength of Lyman series to that of Balmer series in hydrogen	numerical	
+2025	7 Apr S1	image	44	Physics	A	4	1	MCQ1	P12-12	Hydrogen-like ion energy gap	Find atomic number of an ion from the energy gap between ground and second excited state	numerical	
+2025	7 Apr S1	image	45	Physics	A	4	1	MCQ1	P12-14	Zener circuit current	Ammeter reading in a circuit with a series resistor and a Zener diode in parallel with a load	numerical	
+2025	7 Apr S1	image	46	Physics	B	4	1	NUM	P11-6	Moment of inertia of three bodies	Moment of inertia of a disc, solid sphere and spherical shell system about an axis through the arrangement	numerical	
+2025	7 Apr S1	image	47	Physics	B	4	1	NUM	P11-10	Radiated power and emissivity	Emissivity of a hot filament from its radiated power using Stefan-Boltzmann law	numerical	
+2025	7 Apr S1	image	48	Physics	B	4	1	NUM	P11-11	Work in a cyclic process	Work done in a circular cycle on a pressure-volume diagram	numerical	
+2025	7 Apr S1	image	49	Physics	B	4	1	NUM	P12-7	Phase condition in RC bridge	Find input frequency exponent where phase difference between two nodes in an RC circuit is a right angle	numerical	
+2025	7 Apr S1	image	50	Physics	B	4	1	NUM	P12-9	Apparent depth of layered liquids	Height of upper liquid from total apparent shift of container bottom seen from above	numerical	
+2025	7 Apr S1	image	51	Chemistry	A	4	1	MCQ1	X:Gaseous State	Partial pressure from mass percent	Partial pressure ratios of gases in dry air from mass percentage composition and total pressure	numerical	
+2025	7 Apr S1	image	52	Chemistry	A	4	1	MCQ1	C11-2	Photoelectric effect statements	Choose correct statements on photocurrent with different colours of light for a metal with given threshold frequency	conceptual	
+2025	7 Apr S1	image	53	Chemistry	A	4	1	MCQ1	C11-5	Enthalpy change of freezing	Total enthalpy change cooling liquid water, freezing, then cooling ice using heat capacities	numerical	
+2025	7 Apr S1	image	54	Chemistry	A	4	1	MCQ1	C11-6	pH after dilution	Change in pH of a strong acid on adding equal volume of water	numerical	
+2025	7 Apr S1	image	55	Chemistry	A	4	1	AR	C12-2	Molar conductance of Mohr salt	Judge statements on ions in Mohr salt and its limiting molar conductance in terms of ionic values	conceptual	
+2025	7 Apr S1	image	56	Chemistry	A	4	1	MCQ1	C12-3	First order pressure data	Identify the incorrect option for a gas phase first order reaction from pressure readings	numerical	
+2025	7 Apr S1	image	57	Chemistry	A	4	1	MCQ1	C12-3	Bacterial decay kinetics	Pick graphs of growth before and decay rate after medicine treatment under first order assumption	diagram/graph	
+2025	7 Apr S1	image	58	Chemistry	A	4	1	MATCH	C11-4	Bond pair and lone pair counts	Match molecules and ions to ratios of bond pairs to lone pairs on the central atom	recall	
+2025	7 Apr S1	image	59	Chemistry	A	4	1	MCQ1	C12-4	Valence electrons and atomisation	Valence electron count of the first-row metal with lowest enthalpy of atomisation among four	recall	
+2025	7 Apr S1	image	60	Chemistry	A	4	1	MCQ1	X:p-Block Elements	Group 14 ionic nature	Redox character of lower oxidation state ions of group 14 elements from ionisation enthalpy trend	conceptual	
+2025	7 Apr S1	image	61	Chemistry	A	4	1	MCQ1	C12-4	Oxide nature of transition metal	Identify the nature of the oxide of the first-row metal with highest atomisation enthalpy and green aqua ion	conceptual	
+2025	7 Apr S1	image	62	Chemistry	A	4	1	MCQ1	C12-5	Isomerism in cobalt complex	Isomerism shown by a complex when its solutions give different precipitates with silver and barium salts	conceptual	
+2025	7 Apr S1	image	63	Chemistry	A	4	1	MCQ1	X:Qualitative Analysis	Gas from salt with base	Identify gas released by a salt with sodium hydroxide and reagent giving brown precipitate	recall	
+2025	7 Apr S1	image	64	Chemistry	A	4	1	AR	C12-7	Solubility and drying of ethers	Judge statements on solubility of ethers and use of sodium metal to dry ether versus alcohol	conceptual	
+2025	7 Apr S1	image	65	Chemistry	A	4	1	MCQ1	C11-8	IUPAC naming of haloalkene	Correct IUPAC name for a drawn bromo substituted alkene	recall	
+2025	7 Apr S1	image	66	Chemistry	A	4	1	MCQ1	C12-6	Elimination reactions	Identify reactions that cannot give an alkene by elimination from a set of five drawn reactions	reasoning	
+2025	7 Apr S1	image	67	Chemistry	A	4	1	AR	C11-9	Ozonolysis statements	Judge statements on ozonolysis products of a cis alkene and a branched alkene	reasoning	
+2025	7 Apr S1	image	68	Chemistry	A	4	1	MCQ1	C12-8	Carboxylic acid effervescence	Pick the compound least likely to liberate carbon dioxide with aqueous bicarbonate	conceptual	
+2025	7 Apr S1	image	69	Chemistry	A	4	1	MCQ1	C12-9	Carbylamine test amines	Select the amines that give a positive carbylamine test from a drawn list	conceptual	
+2025	7 Apr S1	image	70	Chemistry	A	4	1	AR	C12-10	Invert sugar statements	Judge statements on sucrose formation from glucose and fructose and invert sugar from its hydrolysis	conceptual	
+2025	7 Apr S1	image	71	Chemistry	B	4	1	NUM	C12-2	Cell emf after electrolysis	Emf of a Cu-Ag cell formed after changing concentrations by passing given charge through electrolytic cells	numerical	
+2025	7 Apr S1	image	72	Chemistry	B	4	1	NUM	C12-1	Degree of dissociation from i	Percentage dissociation of an MX3 salt given its van't Hoff factor	numerical	
+2025	7 Apr S1	image	73	Chemistry	B	4	1	NUM	C12-5	Paramagnetic inner orbital complexes	Count paramagnetic complexes among six that use d2sp3 hybridisation	reasoning	
+2025	7 Apr S1	image	74	Chemistry	B	4	1	NUM	C11-1	Percentage of carbon	Percentage carbon in a compound from mass of carbon dioxide formed on combustion	numerical	
+2025	7 Apr S1	image	75	Chemistry	B	4	1	NUM	C11-1	Percentage of iodine	Percentage of iodine in thyroxine from its structure and atomic masses	numerical	
+2025	8 Apr S2	image	1	Mathematics	A	4	1	AR	M12-1	Relation properties and count	Judge statements on size and symmetry, reflexivity and transitivity of a relation defined by a max condition	reasoning	
+2025	8 Apr S2	image	2	Mathematics	A	4	1	MCQ1	M11-4	Roots of modulus equations	Sum of squares of roots of two equations containing modulus terms	numerical	
+2025	8 Apr S2	image	3	Mathematics	A	4	1	MCQ1	M11-4	Complex equation angles	Angles in a range satisfying a real-part condition of a complex ratio; sum of their squares	numerical	
+2025	8 Apr S2	image	4	Mathematics	A	4	1	MCQ1	M12-4	Determinant of adjoint of matrix	Find parameters making a matrix rows dependent, then determinant of nested adjoint of a scaled matrix in prime powers	numerical	
+2025	8 Apr S2	image	5	Mathematics	A	4	1	MCQ1	M12-3	Matrix equation with cube root of unity	Row vector times matrix equal zero, then evaluate an expression in a complex root of x squared plus x plus one	numerical	
+2025	8 Apr S2	image	6	Mathematics	A	4	1	MCQ1	M11-8	Reciprocal fourth powers series	Ratio of sums over odd and even terms of reciprocal fourth powers given the total sum	numerical	
+2025	8 Apr S2	image	7	Mathematics	A	4	1	MCQ1	M11-6	Triangles from points	Number of triangles from twelve points of which five are collinear	numerical	
+2025	8 Apr S2	image	8	Mathematics	A	4	1	MCQ1	M11-7	Integral terms in expansion	Count integral terms in a binomial expansion with fractional-power radicals	numerical	
+2025	8 Apr S2	image	9	Mathematics	A	4	1	MCQ1	M12-13	Conditional probability	Probability of an event given the union of two events from given marginal and joint data	numerical	
+2025	8 Apr S2	image	10	Mathematics	A	4	1	MCQ1	M11-9	Rotated line slope	Line through a point rotated by half its angle; use new slope and origin distance to evaluate an expression	numerical	
+2025	8 Apr S2	image	11	Mathematics	A	4	1	MCQ1	M11-9	Square from diagonals	Side of square found from equations of its diagonals through origin vertex; compute squared side	numerical	
+2025	8 Apr S2	image	12	Mathematics	A	4	1	MCQ1	M11-10	Focal distances of ellipse	Focal distances of a circle centre lying on an ellipse, combined with circle radius	numerical	
+2025	8 Apr S2	image	13	Mathematics	A	4	1	MCQ1	M12-2	Inverse cotangent difference	Simplify a difference of inverse cotangent expressions with tangent and secant forms	reasoning	
+2025	8 Apr S2	image	14	Mathematics	A	4	1	MCQ1	M12-10	Unit vector in plane	Unit vector coplanar with two vectors and perpendicular to one of them	numerical	
+2025	8 Apr S2	image	15	Mathematics	A	4	1	MCQ1	M12-11	Shortest distance and circle radius	Parameter values giving a given shortest distance between lines, then circumradius through related points	numerical	
+2025	8 Apr S2	image	16	Mathematics	A	4	1	AR	M11-12	Two limits statements	Judge two limit statements involving inverse tangent, logarithm and exponent forms	reasoning	
+2025	8 Apr S2	image	17	Mathematics	A	4	1	MCQ1	M12-6	Monotonic intervals of function	Sum of squares of the endpoints where a function with reciprocal term switches between increasing and decreasing	numerical	
+2025	8 Apr S2	image	18	Mathematics	A	4	1	MCQ1	M12-7	Integral ratio by substitution	Ratio of two definite integrals of a positive function related by substitution and symmetry	reasoning	
+2025	8 Apr S2	image	19	Mathematics	A	4	1	MCQ1	M12-7	Integral with greatest integer	Evaluate a definite integral of an expression with sine and a floor-type function over an interval	numerical	
+2025	8 Apr S2	image	20	Mathematics	A	4	1	MCQ1	M12-9	Differential equation with composite	Solve a first order equation built from composites of linear and exponential functions with initial value, then evaluate at one	numerical	
+2025	8 Apr S2	image	21	Mathematics	B	4	1	NUM	M12-2	Domains of inverse and log functions	Combine domain endpoints of an inverse cosine function and a log-type function into a modulus expression	numerical	
+2025	8 Apr S2	image	22	Mathematics	B	4	1	NUM	M11-7	Last two digits of power	Product of the last two digits of a four-digit number raised to a large power	numerical	
+2025	8 Apr S2	image	23	Mathematics	B	4	1	NUM	M11-10	Circle touching parabola and axis	Radius of circle tangent to the x-axis and to a parabola at a given point	numerical	
+2025	8 Apr S2	image	24	Mathematics	B	4	1	NUM	M12-11	Triangle from three lines	Squared area of triangle bounded by three lines in space	numerical	
+2025	8 Apr S2	image	25	Mathematics	B	4	1	NUM	M12-8	Area of bounded region	Area of region bounded by a parabola and a line, scaled by six	numerical	
+2025	8 Apr S2	image	26	Physics	A	4	1	MCQ1	P11-1	Maximum error in quantity	Maximum fractional error of a product of powers of three independent measured variables	numerical	
+2025	8 Apr S2	image	27	Physics	A	4	1	MCQ1	P11-4	Body entering force field	Velocity after a body spends given time in a constant force field along one axis	numerical	
+2025	8 Apr S2	image	28	Physics	A	4	1	MCQ1	P11-6	Moment of inertia of ring	Diameter moment of inertia of a ring made by bending a rod of given linear density	numerical	
+2025	8 Apr S2	image	29	Physics	A	4	1	MCQ1	P11-13	Block-spring speed	Speed of a block released from a compressed spring at a given distance from the wall	numerical	
+2025	8 Apr S2	image	30	Physics	A	4	1	MCQ1	P11-3	Projectile time ratio from heights	Ratio of flight times when maximum height of one ball is eight times that of another	numerical	
+2025	8 Apr S2	image	31	Physics	A	4	1	MCQ1	P11-8	Youngs modulus from extension	Compute Young's modulus of a wire from load, length, radius and extension	numerical	
+2025	8 Apr S2	image	32	Physics	A	4	1	MCQ1	P11-10	Temperature rise from falling water	Temperature rise of water falling from a height using potential energy and specific heat	numerical	
+2025	8 Apr S2	image	33	Physics	A	4	1	MCQ1	P11-11	Adiabatic compression pressure	Ratio of final to initial pressure on sudden compression of a monatomic gas to a fraction of its volume	numerical	
+2025	8 Apr S2	image	34	Physics	A	4	1	MCQ1	P11-14	Wave speed in two strings	Ratio of transverse wave speeds in two same-material strings with different radii under equal tension	numerical	
+2025	8 Apr S2	image	35	Physics	A	4	1	AR	P12-2	Shell potential and work	Assertion on zero work between points inside a charged shell and reason about constant potential inside	conceptual	
+2025	8 Apr S2	image	36	Physics	A	4	1	MCQ1	P12-1	Flux through cube from line charge	Net flux through a cube when a long line charge passes through two far corners	numerical	
+2025	8 Apr S2	image	37	Physics	A	4	1	AR	P12-1	Charge density on irregular conductor	Compare surface charge densities at four points of a charged irregular metal disc	conceptual	
+2025	8 Apr S2	image	38	Physics	A	4	1	MCQ1	P12-2	Charge sharing between spheres	Ratio of surface charge densities after two spheres of different radii touch and separate	numerical	
+2025	8 Apr S2	image	39	Physics	A	4	1	MCQ1	P12-4	Field at centre of loop	Resultant magnetic field at centre of a square loop with unequal resistance arms	numerical	
+2025	8 Apr S2	image	40	Physics	A	4	1	MCQ1	P11-14	Superposition of travelling waves	Amplitude and phase of the sum of two harmonic waves with a given phase difference	numerical	
+2025	8 Apr S2	image	41	Physics	A	4	1	MCQ1	P12-9	Liquid and glass lens combination	Focal length of a concave-convex glass lens with a liquid filling the concave surface	numerical	
+2025	8 Apr S2	image	42	Physics	A	4	1	MCQ1	P12-10	Double slit with colour filters	Fringe pattern when each slit of a double slit is covered by a different colour filter	conceptual	
+2025	8 Apr S2	image	43	Physics	A	4	1	MCQ1	P12-9	Image from lens in contact	Image distance for a system of convex and concave lenses in contact with object at given distance	numerical	
+2025	8 Apr S2	image	44	Physics	A	4	1	MCQ1	P12-13	Nuclear density and mass number	How mass density of a nucleus depends on mass number	recall	
+2025	8 Apr S2	image	45	Physics	A	4	1	MCQ1	P12-14	Diode gate output voltage	Output voltage of a two-diode circuit with ideal diodes	reasoning	
+2025	8 Apr S2	image	46	Physics	B	4	1	NUM	P11-9	Balance with buoyancy	Unknown mass of a cube on a rod balance when half its volume is submerged in water	numerical	
+2025	8 Apr S2	image	47	Physics	B	4	1	NUM	P11-6	Torque and angular speed change	Diameter of a rotating disc from applied torque, time and change in rotational speed	numerical	
+2025	8 Apr S2	image	48	Physics	B	4	1	NUM	P11-8	Bulk modulus volume	Initial liquid volume from pressure increase, volume change and bulk modulus	numerical	
+2025	8 Apr S2	image	49	Physics	B	4	1	NUM	P12-2	Capacitor with layered dielectrics	Effective capacitance of a layered dielectric capacitor in parallel with another capacitor	numerical	
+2025	8 Apr S2	image	50	Physics	B	4	1	NUM	P12-11	de Broglie wavelength in uniform field	Power of time with which wavelength varies for an electron accelerated near a charged sheet	reasoning	
+2025	8 Apr S2	image	51	Chemistry	A	4	1	AR	C11-2	Electron configuration of fluorine	Judge statements on spin counts, orbital occupancy, last electron quantum numbers and angular nodes for atomic number nine	conceptual	
+2025	8 Apr S2	image	52	Chemistry	A	4	1	MCQ1	C12-1	Minimum boiling azeotropes	Pick the binary mixture that does not form a minimum boiling azeotrope	recall	
+2025	8 Apr S2	image	53	Chemistry	A	4	1	MCQ1	C12-1	Freezing point depression of weak acid	Dissociation constant of a weak acid from observed depression in freezing point	numerical	
+2025	8 Apr S2	image	54	Chemistry	A	4	1	MCQ1	C12-3	First order time ratio	Ratio of times for a first order reaction to reach one fourth and one eighth of initial concentration	numerical	
+2025	8 Apr S2	image	55	Chemistry	A	4	1	MCQ1	C11-4	Species with sp3d2 hybridisation	Count the species among six that use sp3d2 hybridisation	reasoning	
+2025	8 Apr S2	image	56	Chemistry	A	4	1	MCQ1	C11-3	Lowest ionisation enthalpy element	Pick the element with lowest first ionisation enthalpy from four atomic numbers	recall	
+2025	8 Apr S2	image	57	Chemistry	A	4	1	AR	X:p-Block Elements	Acidity of group 16 hydrides	Judge statements on acid strength and dissociation bond enthalpy of H2Se versus H2Te	conceptual	
+2025	8 Apr S2	image	58	Chemistry	A	4	1	MCQ1	C12-4	Spin-only magnetic moment order	Decreasing order of spin-only moments of four transition metal ions	numerical	
+2025	8 Apr S2	image	59	Chemistry	A	4	1	AR	C12-5	Stereoisomerism in complexes	Judge statements on homoleptic octahedral complexes and cis-trans platin complexes of palladium	conceptual	
+2025	8 Apr S2	image	60	Chemistry	A	4	1	MATCH	C12-5	Shape and magnetism of complexes	Match four nickel and manganese species to shape and magnetic moment	recall	
+2025	8 Apr S2	image	61	Chemistry	A	4	1	MATCH	C11-8	Reagent tests for functional groups	Match reagents such as bicarbonate, ferric chloride, ceric ammonium nitrate to functional groups detected	recall	
+2025	8 Apr S2	image	62	Chemistry	A	4	1	MCQ1	C11-1	Percent H and O from combustion	Percentages of hydrogen and oxygen in an organic compound from masses of water and carbon dioxide formed	numerical	
+2025	8 Apr S2	image	63	Chemistry	A	4	1	MCQ1	C11-8	IUPAC name of cyclic alcohol	Correct IUPAC name for a drawn ethyl substituted cyclopentenol	recall	
+2025	8 Apr S2	image	64	Chemistry	A	4	1	MATCH	C11-8	Reactive intermediates and species	Match carbocation, carbon radical, nucleophile and electrophile to their electron descriptions	recall	
+2025	8 Apr S2	image	65	Chemistry	A	4	1	MCQ1	C12-6	Dihaloalkane reaction sequence	Major product after sequential base, sodamide, mercury acid and Clemmensen-type steps on a cyclic dibromide	reasoning	
+2025	8 Apr S2	image	66	Chemistry	A	4	1	MCQ1	C11-9	Reagent sequence on ethylbenzene	Choose the reagent set that converts ethylbenzene to a para-bromo styrene	reasoning	
+2025	8 Apr S2	image	67	Chemistry	A	4	1	MCQ1	C12-7	Williamson ether synthesis	Pick the reaction that will not give the desired ether in major proportion	reasoning	
+2025	8 Apr S2	image	68	Chemistry	A	4	1	MCQ1	C12-8	Intramolecular aldol product	Major product of intramolecular aldol condensation of a keto-aldehyde	reasoning	
+2025	8 Apr S2	image	69	Chemistry	A	4	1	MCQ1	C12-8	Identify A B C from clues	Identify an amide, acid and ester sequence from Lassaigne test, molar mass and effervescence clues	reasoning	
+2025	8 Apr S2	image	70	Chemistry	A	4	1	MCQ1	C12-10	Amino acid at different pH	Structures of an amino acid at pH two and pH ten	conceptual	
+2025	8 Apr S2	image	71	Chemistry	B	4	1	NUM	C11-1	Molarity from precipitate mass	Molarity of sodium iodide solution from mass of silver iodide formed	numerical	
+2025	8 Apr S2	image	72	Chemistry	B	4	1	NUM	C11-2	Bohr energy for Be3+	Magnitude of electron energy in first excited state of a hydrogen-like ion	numerical	
+2025	8 Apr S2	image	73	Chemistry	B	4	1	NUM	C11-5	Resonance energy	Resonance energy of a molecule from enthalpy of formation and bond energies	numerical	
+2025	8 Apr S2	image	74	Chemistry	B	4	1	NUM	C11-6	Degree of dissociation of water	Degree of dissociation of water vapour from equilibrium constant at given temperature and total pressure	numerical	
+2025	8 Apr S2	image	75	Chemistry	B	4	1	NUM	C12-2	Half cell pH for zero emf	pH at which the dichromate half cell potential becomes zero for a given ion ratio using the Nernst equation	numerical	

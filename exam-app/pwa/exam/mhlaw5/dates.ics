@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MH CET Law (5-yr LLB) dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mhlaw5-exam1-exam-20270328@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270330
+SUMMARY:MH CET Law (5-yr LLB): exam (Reported)
+DESCRIPTION:Attempt 1: 28–29 Mar 2027 (tentative). Reported date: confir
+ m on the official website. https://cetcell.mahacet.org Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MH CET Law (5-yr LLB): exam (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MH CET Law (5-yr LLB): exam (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mhlaw5-exam2-exam-20270524@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:MH CET Law (5-yr LLB): exam (Reported)
+DESCRIPTION:Attempt 2 (optional): 24 May 2027 (tentative). Reported date: 
+ confirm on the official website. https://cetcell.mahacet.org Via Deadline
+  Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MH CET Law (5-yr LLB): exam (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MH CET Law (5-yr LLB): exam (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

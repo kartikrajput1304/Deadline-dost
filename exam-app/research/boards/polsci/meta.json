@@ -1,0 +1,771 @@
+{
+ "id": "polsci",
+ "name": "Political Science",
+ "board": "CBSE",
+ "cls": 12,
+ "code": "028",
+ "stream": "Humanities",
+ "max": 80,
+ "checked": "8 Dec 2026",
+ "syllabus": {
+  "label": "CBSE Political Science syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/PoliticalScience_SrSec_2025-26.pdf"
+ },
+ "pages": {
+  "qp": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+  "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme.html"
+ },
+ "units": [
+  {
+   "id": "A1",
+   "name": "Part A (Contemporary World Politics) Chapter 1: The End of Bipolarity",
+   "ch": [
+    1
+   ]
+  },
+  {
+   "id": "A2",
+   "name": "Part A (Contemporary World Politics) Chapter 2: Contemporary Centres of Power",
+   "ch": [
+    2
+   ]
+  },
+  {
+   "id": "A3",
+   "name": "Part A (Contemporary World Politics) Chapter 3: Contemporary South Asia",
+   "ch": [
+    3
+   ]
+  },
+  {
+   "id": "A4",
+   "name": "Part A (Contemporary World Politics) Chapter 4: International Organizations",
+   "ch": [
+    4
+   ]
+  },
+  {
+   "id": "A5",
+   "name": "Part A (Contemporary World Politics) Chapter 5: Security in the Contemporary World",
+   "ch": [
+    5
+   ]
+  },
+  {
+   "id": "A6",
+   "name": "Part A (Contemporary World Politics) Chapter 6: Environment and Natural Resources",
+   "ch": [
+    6
+   ]
+  },
+  {
+   "id": "A7",
+   "name": "Part A (Contemporary World Politics) Chapter 7: Globalisation",
+   "ch": [
+    7
+   ]
+  },
+  {
+   "id": "B1",
+   "name": "Part B (Politics in India since Independence) Chapter 1: Challenges of Nation-Building",
+   "ch": [
+    8
+   ]
+  },
+  {
+   "id": "B2",
+   "name": "Part B (Politics in India since Independence) Chapter 2: Era of One-Party Dominance",
+   "ch": [
+    9
+   ]
+  },
+  {
+   "id": "B3",
+   "name": "Part B (Politics in India since Independence) Chapter 3: Politics of Planned Development",
+   "ch": [
+    10
+   ]
+  },
+  {
+   "id": "B4",
+   "name": "Part B (Politics in India since Independence) Chapter 4: India's External Relations",
+   "ch": [
+    11
+   ]
+  },
+  {
+   "id": "B5",
+   "name": "Part B (Politics in India since Independence) Chapter 5: Challenges to and Restoration of the Congress System",
+   "ch": [
+    12
+   ]
+  },
+  {
+   "id": "B6",
+   "name": "Part B (Politics in India since Independence) Chapter 6: The Crisis of Democratic Order",
+   "ch": [
+    13
+   ]
+  },
+  {
+   "id": "B7",
+   "name": "Part B (Politics in India since Independence) Chapter 7: Regional Aspirations",
+   "ch": [
+    14
+   ]
+  },
+  {
+   "id": "B8",
+   "name": "Part B (Politics in India since Independence) Chapter 8: Recent Developments in Indian Politics",
+   "ch": [
+    15
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "A1"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A2"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A3"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A4"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A5"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A6"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A7"
+   ],
+   "marks": 4
+  },
+  {
+   "units": [
+    "B1"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "B2"
+   ],
+   "marks": 4
+  },
+  {
+   "units": [
+    "B3"
+   ],
+   "marks": 2
+  },
+  {
+   "units": [
+    "B4"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "B5"
+   ],
+   "marks": 4
+  },
+  {
+   "units": [
+    "B6"
+   ],
+   "marks": 4
+  },
+  {
+   "units": [
+    "B7"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "B8"
+   ],
+   "marks": 8
+  }
+ ],
+ "chapters": {
+  "1": "The End of Bipolarity",
+  "2": "Contemporary Centres of Power",
+  "3": "Contemporary South Asia",
+  "4": "International Organizations",
+  "5": "Security in the Contemporary World",
+  "6": "Environment and Natural Resources",
+  "7": "Globalisation",
+  "8": "Challenges of Nation-Building",
+  "9": "Era of One-Party Dominance",
+  "10": "Politics of Planned Development",
+  "11": "India's External Relations",
+  "12": "Challenges to and Restoration of the Congress System",
+  "13": "The Crisis of Democratic Order",
+  "14": "Regional Aspirations",
+  "15": "Recent Developments in Indian Politics"
+ },
+ "years": {
+  "2022": {
+   "max": 40,
+   "note": "40-mark Term II paper (reduced syllabus), 13 questions; not used for the ranking"
+  },
+  "2023": {
+   "max": 80
+  },
+  "2024": {
+   "max": 80
+  },
+  "2025": {
+   "max": 80
+  },
+  "2026": {
+   "max": 80
+  }
+ },
+ "rankFrom": 2023,
+ "files": {
+  "2022": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Poltical_Science.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Political_Science.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/POL_SCIENCE.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Political_Science.zip"
+  },
+  "2023": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/POLITICAL_SCIENCE.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Political_Science_English.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Political_Science.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Political_Science.zip"
+  },
+  "2024": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/POLITICAL_SCIENCE.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Poltical_Science.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Poltical_Science.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Political%20Science.zip"
+  },
+  "2025": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/POLITICAL_SCIENCE.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Political_Science.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Poltical_Science.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/POLITICAL_SCIENCE.zip"
+  },
+  "2026": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Political_Science.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Political_Science.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/POLITICAL_SCIENCE.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/POLITICAL_SCIENCE.zip"
+  }
+ },
+ "families": [
+  [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "\\bmap\\b",
+   "Map question: Indian states and events (several chapters)"
+  ],
+  [
+   [
+    0
+   ],
+   ".",
+   "Outside the 2025-26 chapter list"
+  ],
+  [
+   [
+    1
+   ],
+   "shock",
+   "Shock therapy and its consequences"
+  ],
+  [
+   [
+    1
+   ],
+   "arab ?spring|iraq|gulf|us ?soldier",
+   "Arab Spring and US-led wars in West Asia"
+  ],
+  [
+   [
+    1
+   ],
+   "india ?russia|indo ?russian|russia ?relation",
+   "India's relations with Russia"
+  ],
+  [
+   [
+    1
+   ],
+   "gorbachev|disintegrat|collapse|reasons|soviet ?system|second ?world|secession|republic|central ?asia",
+   "Soviet system and the disintegration of the USSR"
+  ],
+  [
+   [
+    1
+   ],
+   ".",
+   "End of bipolarity: chronology and consequences"
+  ],
+  [
+   [
+    2
+   ],
+   "asean",
+   "ASEAN"
+  ],
+  [
+   [
+    2
+   ],
+   "\\beu\\b|europe|marshall",
+   "European Union"
+  ],
+  [
+   [
+    2
+   ],
+   "china|chinese",
+   "Rise of the Chinese economy"
+  ],
+  [
+   [
+    2
+   ],
+   ".",
+   "Other centres of power (Japan, South Korea, Israel and others)"
+  ],
+  [
+   [
+    3
+   ],
+   "sri ?lanka",
+   "Sri Lanka: ethnic conflict and democracy"
+  ],
+  [
+   [
+    3
+   ],
+   "saarc|safta",
+   "SAARC and regional cooperation"
+  ],
+  [
+   [
+    3
+   ],
+   "pakistan|bangladesh|1971|dhaka|east ?pak",
+   "Pakistan and Bangladesh: democracy and military rule"
+  ],
+  [
+   [
+    3
+   ],
+   "nepal|bhutan|maldiv",
+   "Nepal, Bhutan and Maldives"
+  ],
+  [
+   [
+    3
+   ],
+   "india ?.*relation|relations|neighbour|indo ?pak",
+   "India and its South Asian neighbours"
+  ],
+  [
+   [
+    3
+   ],
+   ".",
+   "South Asia: democracy and conflicts"
+  ],
+  [
+   [
+    4
+   ],
+   "reform|restructur|claim|criteria|membership",
+   "UN reform and India's claim to a permanent UNSC seat"
+  ],
+  [
+   [
+    4
+   ],
+   "veto|security ?council|unsc|permanent ?member",
+   "UN Security Council and the veto"
+  ],
+  [
+   [
+    4
+   ],
+   "agenc|unicef|world ?bank|imf|wto|ilo|iaea|amnesty|ngo|unesco|who",
+   "UN agencies and other international organisations"
+  ],
+  [
+   [
+    4
+   ],
+   "brics",
+   "BRICS and other groupings"
+  ],
+  [
+   [
+    4
+   ],
+   ".",
+   "UN: organs, objectives and relevance"
+  ],
+  [
+   [
+    5
+   ],
+   "human ?security|non ?traditional|terror|health|epidemic|poverty|refugee|migrant|displaced|new ?threat|new ?source",
+   "Non-traditional security and human security"
+  ],
+  [
+   [
+    5
+   ],
+   "arms|disarm|confidence|treaty|treaties",
+   "Arms control, disarmament and confidence building"
+  ],
+  [
+   [
+    5
+   ],
+   "india|indian",
+   "India's security strategy"
+  ],
+  [
+   [
+    5
+   ],
+   ".",
+   "Traditional security: balance of power, alliances, deterrence"
+  ],
+  [
+   [
+    6
+   ],
+   "common ?but|differentiated|kyoto|india",
+   "Common but differentiated responsibilities, Kyoto and India's stand"
+  ],
+  [
+   [
+    6
+   ],
+   "commons|common ?property",
+   "Global commons and common property resources"
+  ],
+  [
+   [
+    6
+   ],
+   "rio|earth ?summit|sustainable|greenhouse|ozone|warming",
+   "Earth Summit, sustainable development and climate"
+  ],
+  [
+   [
+    6
+   ],
+   "oil|resource|mining|indigenous|water",
+   "Resource geopolitics and indigenous peoples"
+  ],
+  [
+   [
+    6
+   ],
+   ".",
+   "Environmental concerns in world politics"
+  ],
+  [
+   [
+    7
+   ],
+   "resist|protest|wsf|social ?forum",
+   "Resistance to globalisation"
+  ],
+  [
+   [
+    7
+   ],
+   "cause|technolog|flow|meaning|nature|interconnect|dimension",
+   "Meaning and causes of globalisation"
+  ],
+  [
+   [
+    7
+   ],
+   "cultur|food|daily",
+   "Cultural consequences of globalisation"
+  ],
+  [
+   [
+    7
+   ],
+   "political|state|role",
+   "Political consequences: globalisation and the state"
+  ],
+  [
+   [
+    7
+   ],
+   ".",
+   "Economic consequences of globalisation and India"
+  ],
+  [
+   [
+    8
+   ],
+   "partition|two ?nation|muslim ?league|displaced|communal|gandhi",
+   "Partition: two-nation theory and its consequences"
+  ],
+  [
+   [
+    8
+   ],
+   "princely|patel|hyderabad|manipur|accession|merger|junagadh",
+   "Integration of princely states"
+  ],
+  [
+   [
+    8
+   ],
+   "reorganis|linguistic|src",
+   "Reorganisation of states on linguistic lines"
+  ],
+  [
+   [
+    8
+   ],
+   ".",
+   "Challenges of nation-building after independence"
+  ],
+  [
+   [
+    9
+   ],
+   "election|franchise|commission",
+   "First general elections"
+  ],
+  [
+   [
+    9
+   ],
+   "jana ?sangh|communist|cpi|socialist|swatantra|opposition|party|kerala",
+   "Opposition parties in the era of one-party dominance"
+  ],
+  [
+   [
+    9
+   ],
+   ".",
+   "Congress dominance and its nature"
+  ],
+  [
+   [
+    10
+   ],
+   "niti|planning ?commission",
+   "Planning Commission and NITI Aayog"
+  ],
+  [
+   [
+    10
+   ],
+   "plan|bombay",
+   "First and Second Five Year Plans"
+  ],
+  [
+   [
+    10
+   ],
+   ".",
+   "Development models and planned development debates"
+  ],
+  [
+   [
+    11
+   ],
+   "nuclear|npt|ctbt",
+   "India's nuclear policy"
+  ],
+  [
+   [
+    11
+   ],
+   "china|tibet|dalai|1962",
+   "India-China relations and the 1962 war"
+  ],
+  [
+   [
+    11
+   ],
+   "non ?align|nam|nehru|peaceful|features|objective|panchsheel|bandung|afro|asian ?unity|principles|decoloni",
+   "Non-alignment and Nehru's foreign policy"
+  ],
+  [
+   [
+    11
+   ],
+   "pakistan|tashkent|bangladesh|1971|kashmir",
+   "India-Pakistan wars and relations"
+  ],
+  [
+   [
+    11
+   ],
+   ".",
+   "India's relations with other countries"
+  ],
+  [
+   [
+    12
+   ],
+   "split|1969|syndicate|president",
+   "Congress split of 1969 and the Syndicate"
+  ],
+  [
+   [
+    12
+   ],
+   "1967|defection|aya ?ram|aaya ?ram|lohia|non ?congress",
+   "1967 elections, non-Congressism and defections"
+  ],
+  [
+   [
+    12
+   ],
+   "1971|garibi|poverty|indira",
+   "Indira Gandhi and the 1971 restoration"
+  ],
+  [
+   [
+    12
+   ],
+   ".",
+   "Challenges of the 1960s: succession and crises"
+  ],
+  [
+   [
+    13
+   ],
+   "janata|1977|shah ?commission|charan|jagjivan",
+   "Janata government and the 1977 elections"
+  ],
+  [
+   [
+    13
+   ],
+   "jp|jayaprakash|total ?revolution|railway|bihar|gujarat|agitation|1974|parliament ?march|satyagraha",
+   "Background: JP movement, railway strike and agitations"
+  ],
+  [
+   [
+    13
+   ],
+   ".",
+   "Emergency of 1975: causes, excesses and lessons"
+  ],
+  [
+   [
+    14
+   ],
+   "kashmir|370",
+   "Jammu and Kashmir"
+  ],
+  [
+   [
+    14
+   ],
+   "punjab|akali|longowal",
+   "Punjab crisis and the Punjab Accord"
+  ],
+  [
+   [
+    14
+   ],
+   "north ?east|assam|mizo|seven ?sisters|bodo|karbi|dimasa|khasi|tribal|sikkim|naga",
+   "The North-East: autonomy, secession and outsiders"
+  ],
+  [
+   [
+    14
+   ],
+   ".",
+   "Regional aspirations and Indian democracy"
+  ],
+  [
+   [
+    15
+   ],
+   "mandal|obc|backward|bamcef|dalit",
+   "Mandal Commission and the rise of OBCs"
+  ],
+  [
+   [
+    15
+   ],
+   "coalition|upa|nda|short ?tenure|prime ?minister|1989",
+   "Coalition governments since 1989 and NDA/UPA governments"
+  ],
+  [
+   [
+    15
+   ],
+   "consensus",
+   "Growing consensus among parties"
+  ],
+  [
+   [
+    15
+   ],
+   "bjp|hindutva|ayodhya|integral|humanism|shah ?bano|communal|individualism",
+   "Rise of the BJP and communalism"
+  ],
+  [
+   [
+    15
+   ],
+   ".",
+   "Indian politics after 1990 and after 2014"
+  ]
+ ]
+}

@@ -1,0 +1,1576 @@
+{
+ "basis": {
+  "da_percent": 63,
+  "da_source": {
+   "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+   "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+  },
+  "da_source_secondary_official": {
+   "title": "PIB: Cabinet approves DA to Central Govt employees and DR to pensioners w.e.f. 01.07.2026 (3% over 60%)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329485&reg=48&lang=1"
+  },
+  "msp": {
+   "service_officers": 15500,
+   "nursing_officers_MNS": 10800,
+   "JCO_OR": 5200,
+   "non_combatants_enrolled_AF": 3600,
+   "applies_up_to": "Brigadier and equivalents (not Maj Gen and above)",
+   "da_base": "MSP is reckoned as Basic Pay for DA, not for HRA/annual increment/CTG (7th CPC report 5.2.22 / 17.11)",
+   "source": {
+    "title": "PIB 2016: Cabinet approves 7th CPC - MSP revised to 3,600/5,200/10,800/15,500",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=146644&reg=48&lang=2"
+   },
+   "source_2": {
+    "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+    "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+   }
+  },
+  "formulas": {
+   "defence_gross": "(basic + MSP) x 1.63; excludes TPTA, field/risk/hardship, HRA/CILQ",
+   "civil_gross_Xcity": "basic x 1.63 + 30% basic (HRA) + TPTA x 1.63; TPTA Level1-2 1,350, Level3-8 3,600, Level9+ 7,200 (higher-TPTA cities)"
+  },
+  "pay_matrix_entry": {
+   "civil_7cpc_report": {
+    "1": 18000,
+    "2": 19900,
+    "3": 21700,
+    "4": 25500,
+    "5": 29200,
+    "6": 35400,
+    "7": 44900,
+    "8": 47600,
+    "9": 53100,
+    "10": 56100,
+    "11": 67700,
+    "12": 78800,
+    "13": 118500,
+    "13A": 131100,
+    "14": 144200,
+    "15": 182200,
+    "16": 205400,
+    "17": 225000,
+    "18": 250000,
+    "_note": "Report values; Levels 12-13A in the notified civil matrix not opened separately."
+   },
+   "defence_notified_TGC142_and_UPSC": {
+    "10": 56100,
+    "10B": 61300,
+    "11": 69400,
+    "12A": 121200,
+    "13": 130600,
+    "13A": 139600,
+    "14": 144200,
+    "15": 182200,
+    "16": 205400,
+    "17": 225000,
+    "18": 250000,
+    "_note": "Levels 12A/13/13A differ from CPC report recommendation (1,16,700 / 1,25,700 / 1,34,400); notified values used."
+   },
+   "MNS_7cpc_report_entry": {
+    "10 Lt": 56100,
+    "10A Capt": 59000,
+    "10B Maj": 64100,
+    "11 LtCol": 96300,
+    "12 Col": 109800,
+    "12B Brig": 119700,
+    "13B MajGen": 129800,
+    "_note": "CPC report values; MoD-notified MNS matrix not opened."
+   }
+  },
+  "hra": "30/20/10% (X/Y/Z) assumed because DA > 50%: DoE press note says rates revise when DA crosses 25% and 50%; the 30/20/10 outcome and the OM itself were not opened. Source: https://doe.gov.in/files/whats_new_documents/7CPC_Allowances06072017.pdf",
+  "agnipath": {
+   "package": "30,000 / 33,000 / 36,500 / 40,000 per month (confirmed, PIB 2022)",
+   "corpus_contribution": "30% of package + equal GoI contribution (confirmed)",
+   "seva_nidhi": "~Rs 11.71 lakh incl. interest (PIB); Rs 10.04 lakh = 5.02+5.02 lakh contributions",
+   "insurance": "Rs 48 lakh (confirmed)",
+   "second_tour_nov_2026": "CONFIRMED by PIB (PRID 2332524): remaining 75% offered another 2-year engagement subject to willingness; higher remuneration, enhanced Seva Nidhi, seniority benefits; then enrolment as regular soldiers subject to criteria. Rupee amounts (43,500 / 47,500) NOT in PIB release: unverified.",
+   "sources": [
+    {
+     "title": "PIB: Cabinet clears Agnipath scheme (package table, 30% corpus, Rs 11.71 lakh Seva Nidhi, Rs 48 lakh cover)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833765&reg=48&lang=2"
+    },
+    {
+     "title": "PIB: Cabinet creates a pathway for all Agniveers to be absorbed in Defence Forces (2026)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332524&reg=48&lang=2"
+    }
+   ]
+  },
+  "notes": "DA 63% applies to central civil employees per DoE OM 1/2(i)/2026-E.II(B) dated 29 Oct 2026 (para 5: Armed Forces and Railways get separate MoD/MoR orders; none found), so defence/railway figures assume the same rate. Old vs new figures are entry-cell based; real pay rises with increments. Not opened/unverified: AFMC brochure (TLS cert error, not bypassed), RRB sites (blocked), TES-56 and MNS notifications, UP DA, applicant counts, TPTA and HRA OM texts. Ladder 'monthly' values are recomputed gross figures (DA included) shown as 'from ~' minimums."
+ },
+ "items": [
+  {
+   "id": "nda",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "Level 10",
+     "new": "Level 10",
+     "status": "confirmed",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Lieutenant/equivalent = Level 10 (Army TGC-142 and UPSC notice: 56,100-1,77,500)."
+    },
+    {
+     "path": "start.basic",
+     "old": 56100,
+     "new": 56100,
+     "status": "confirmed",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Level 10 entry Rs 56,100 confirmed in notified terms and 7th CPC matrix."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "~₹1,05,000",
+     "new": "~₹1,16,700",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). (56,100+15,500)x1.63=1,16,708. Old figure applied DA to basic only at ~60% (56,100x1.6+15,500=1,05,260); at 60% on basic+MSP it would be 1,14,560."
+    },
+    {
+     "path": "start.note",
+     "old": "Cadets get a stipend during NDA training (amount not verified).",
+     "new": "UPSC notice: Rs 56,100/month fixed stipend to cadets 'during training period at IMA' (starting pay of Level 10); NDA-phase stipend not stated.",
+     "status": "corrected",
+     "source": {
+      "title": "UPSC Examination Notice 3/2026-NDA-I (394 vacancies; stipend Rs 56,100; Levels 10-18)",
+      "url": "https://upsc.gov.in/uploads/2026/05/National-Defence-Academy-and-Naval-Academy-Examination-I-2026-Notice-E.pdf"
+     },
+     "note": "Stipend figure applies to IMA phase per notice; NDA-phase amount unverified."
+    },
+    {
+     "path": "max.monthly",
+     "old": 225000,
+     "new": 225000,
+     "status": "confirmed",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Level 17 fixed Rs 2,25,000 and COAS Level 18 fixed Rs 2,50,000 confirmed (TGC-142). Gross L17 = 2,25,000x1.63 = 3,66,750; L18 = 4,07,500 (no MSP above Brigadier)."
+    },
+    {
+     "path": "max.note",
+     "old": "Service chiefs sit at Level 18 (₹2,50,000), recalled from memory, not verified here.",
+     "new": "Service chiefs sit at Level 18 (₹2,50,000), recalled from memory, not verified here.",
+     "status": "confirmed",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Level 18 Rs 2,50,000 confirmed for COAS; Navy/IAF chiefs assumed equivalent."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "~₹1.05 lakh (approx)",
+     "new": "from ~₹1.17 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 10: (56,100+15,500)x1.63=1,16,708. Entry cell only; real pay higher with increments. Years: Army promotion criteria (Capt 2, Maj 6, Lt Col 13, Col 26 yrs) confirmed in TGC-142; Navy/IAF equivalents not checked; 30-yr step is selection-based. "
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "~₹1.14 lakh (approx)",
+     "new": "from ~₹1.25 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 10B: (61,300+15,500)x1.63=1,25,184. Entry cell only; real pay higher with increments. Years: Army promotion criteria (Capt 2, Maj 6, Lt Col 13, Col 26 yrs) confirmed in TGC-142; Navy/IAF equivalents not checked; 30-yr step is selection-based. "
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹1.27 lakh (approx)",
+     "new": "from ~₹1.38 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 11: (69,400+15,500)x1.63=1,38,387. Entry cell only; real pay higher with increments. Years: Army promotion criteria (Capt 2, Maj 6, Lt Col 13, Col 26 yrs) confirmed in TGC-142; Navy/IAF equivalents not checked; 30-yr step is selection-based. "
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹2.09 lakh (approx)",
+     "new": "from ~₹2.23 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 12A: (1,21,200+15,500)x1.63=2,22,821. Entry cell only; real pay higher with increments. Years: Army promotion criteria (Capt 2, Maj 6, Lt Col 13, Col 26 yrs) confirmed in TGC-142; Navy/IAF equivalents not checked; 30-yr step is selection-based. "
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹2.24 lakh (approx)",
+     "new": "from ~₹2.38 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 13: (1,30,600+15,500)x1.63=2,38,143. Entry cell only; real pay higher with increments. Years: Army promotion criteria (Capt 2, Maj 6, Lt Col 13, Col 26 yrs) confirmed in TGC-142; Navy/IAF equivalents not checked; 30-yr step is selection-based. "
+    },
+    {
+     "path": "ladder[5].monthly",
+     "old": "~₹2.3-2.4 lakh (approx)",
+     "new": "from ~₹2.35–2.53 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). L13A (Brigadier): (1,39,600+15,500)x1.63=2,52,813; L14 (Maj Gen): 1,44,200x1.63=2,35,046 (no MSP at Maj Gen). Selection-based."
+    },
+    {
+     "path": "selectionRate",
+     "old": "About 394 vacancies (NDA 1 2026) vs lakhs of applicants; 617 recommended in NDA 1 2026 final list. Applicant count for 2026 not found (CollegeDekho lists 5.3 lakh registered / 2.4 lakh appeared, labelled 2020 data).",
+     "new": "About 394 vacancies (NDA I 2026: 370 NDA + 24 Naval Academy); 617 recommended in the final list (551 male, 66 female). Applicant count not verified.",
+     "status": "corrected",
+     "source": {
+      "title": "UPSC NDA & NA (I) 2026 Recommendation Details and Cut-off Marks (394 vacancies, 617 recommended)",
+      "url": "https://www.upsc.gov.in/uploads/2026/11/CutOff-NDA-NA-I-2026-Engl-061126.pdf"
+     },
+     "note": "394 (370+24) and 617 confirmed in UPSC recommendation document; secondary/dated applicant figures dropped."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "navybt",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "Level 10",
+     "new": "Level 10",
+     "status": "confirmed",
+     "source": {
+      "title": "UPSC Examination Notice 3/2026-NDA-I (394 vacancies; stipend Rs 56,100; Levels 10-18)",
+      "url": "https://upsc.gov.in/uploads/2026/05/National-Defence-Academy-and-Naval-Academy-Examination-I-2026-Notice-E.pdf"
+     },
+     "note": "Sub Lt = equivalent of Army Lt (UPSC notice: 'Army Officers and equivalent ranks in Air Force and Navy'). Navy 10+2 BTech pay page not opened."
+    },
+    {
+     "path": "start.basic",
+     "old": 56100,
+     "new": 56100,
+     "status": "confirmed",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Level 10 entry Rs 56,100 confirmed in notified terms and 7th CPC matrix."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "~₹1,05,000",
+     "new": "~₹1,16,700",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). (56,100+15,500)x1.63=1,16,708. Old figure applied DA to basic only at ~60% (56,100x1.6+15,500=1,05,260); at 60% on basic+MSP it would be 1,14,560. Navy's own SSC ad (Jun 2026) says Sub Lt initial gross 'approximately Rs 1,10,000', consistent in size with the corrected method, not the old 1.05 lakh."
+    },
+    {
+     "path": "start.note",
+     "old": "Cadet stipend during 4-year training not verified.",
+     "new": "Cadet stipend during 4-year training not verified.",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Navy B.Tech ad refers to website for pay details; stipend not stated in an opened official document."
+    },
+    {
+     "path": "max.monthly",
+     "old": 225000,
+     "new": 225000,
+     "status": "confirmed",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Level 17 Rs 2,25,000 and Level 18 Rs 2,50,000 confirmed in Army notification; Navy equivalence (CNS) assumed. Gross L17 3,66,750; L18 4,07,500."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "~₹1.05 lakh (approx)",
+     "new": "from ~₹1.17 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 10: (56,100+15,500)x1.63=1,16,708. Entry cell only; real pay higher with increments. Years/rank mapping are Army criteria; Navy equivalents not checked. "
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "~₹1.14 lakh (approx)",
+     "new": "from ~₹1.25 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 10B: (61,300+15,500)x1.63=1,25,184. Entry cell only; real pay higher with increments. Years/rank mapping are Army criteria; Navy equivalents not checked. "
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹1.27 lakh (approx)",
+     "new": "from ~₹1.38 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 11: (69,400+15,500)x1.63=1,38,387. Entry cell only; real pay higher with increments. Years/rank mapping are Army criteria; Navy equivalents not checked. "
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹2.09 lakh (approx)",
+     "new": "from ~₹2.23 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 12A: (1,21,200+15,500)x1.63=2,22,821. Entry cell only; real pay higher with increments. Years/rank mapping are Army criteria; Navy equivalents not checked. "
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹2.24 lakh (approx)",
+     "new": "from ~₹2.38 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 13: (1,30,600+15,500)x1.63=2,38,143. Entry cell only; real pay higher with increments. Years/rank mapping are Army criteria; Navy equivalents not checked. "
+    },
+    {
+     "path": "ladder[5].monthly",
+     "old": "~₹2.3-2.4 lakh (approx)",
+     "new": "from ~₹2.35–2.53 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). L13A (Brigadier): (1,39,600+15,500)x1.63=2,52,813; L14 (Maj Gen): 1,44,200x1.63=2,35,046 (no MSP at Maj Gen). Selection-based."
+    },
+    {
+     "path": "selectionRate",
+     "old": "About 44 vacancies (July 2026 course) and 60 (Jan 2027 course); selection via JEE Main rank then SSB. Applicant numbers not found.",
+     "new": "60 vacancies (Jan 2027 course: 30 Mechanical + 30 Electronics & Communication; max 8 for women); shortlisting on JEE (Main) CRL then SSB.",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Navy Advertisement 10+2 B.Tech Cadet Entry Jan 2027 (30 Mech + 30 ECE)",
+      "url": "https://www.joinindiannavy.gov.in/files/Advertisement_10+2_B.Tech_Jan_27.pdf"
+     },
+     "note": "60 confirmed in official advertisement; 44 (July 2026) not found in any opened official source - dropped as unverified."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "tes",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "Level 10",
+     "new": "Level 10",
+     "status": "confirmed",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Lieutenant/equivalent = Level 10 (Army TGC-142 and UPSC notice: 56,100-1,77,500)."
+    },
+    {
+     "path": "start.basic",
+     "old": 56100,
+     "new": 56100,
+     "status": "confirmed",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Level 10 entry Rs 56,100 confirmed in notified terms and 7th CPC matrix."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "~₹1,05,000",
+     "new": "~₹1,16,700",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). (56,100+15,500)x1.63=1,16,708. Old figure applied DA to basic only at ~60% (56,100x1.6+15,500=1,05,260); at 60% on basic+MSP it would be 1,14,560."
+    },
+    {
+     "path": "start.note",
+     "old": "Training stipend and exact course length not verified (one aggregator quotes ₹56,100 but unconfirmed).",
+     "new": "Training stipend and exact course length not verified (one aggregator quotes ₹56,100 but unconfirmed).",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "TES-56 notification not opened; Army TGC-142 states Rs 56,100/month for IMA training only."
+    },
+    {
+     "path": "max.monthly",
+     "old": 225000,
+     "new": 225000,
+     "status": "confirmed",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Level 17 Rs 2,25,000 confirmed."
+    },
+    {
+     "path": "max.note",
+     "old": "Army Lt General HAG scale basic ₹1,82,200 (Level 15) per SuperTutor.",
+     "new": "Army Lt General HAG scale basic ₹1,82,200 (Level 15) per SuperTutor.",
+     "status": "confirmed",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Lt General HAG Scale Level 15, 1,82,200-2,24,100 confirmed in TGC-142."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "~₹1.05 lakh (approx)",
+     "new": "from ~₹1.17 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 10: (56,100+15,500)x1.63=1,16,708. Entry cell only; real pay higher with increments. Years: Army promotion criteria (Capt 2, Maj 6, Lt Col 13, Col 26 yrs) confirmed in TGC-142; Navy/IAF equivalents not checked; 30-yr step is selection-based. "
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "~₹1.14 lakh (approx)",
+     "new": "from ~₹1.25 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 10B: (61,300+15,500)x1.63=1,25,184. Entry cell only; real pay higher with increments. Years: Army promotion criteria (Capt 2, Maj 6, Lt Col 13, Col 26 yrs) confirmed in TGC-142; Navy/IAF equivalents not checked; 30-yr step is selection-based. "
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹1.27 lakh (approx)",
+     "new": "from ~₹1.38 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 11: (69,400+15,500)x1.63=1,38,387. Entry cell only; real pay higher with increments. Years: Army promotion criteria (Capt 2, Maj 6, Lt Col 13, Col 26 yrs) confirmed in TGC-142; Navy/IAF equivalents not checked; 30-yr step is selection-based. "
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹2.09 lakh (approx)",
+     "new": "from ~₹2.23 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 12A: (1,21,200+15,500)x1.63=2,22,821. Entry cell only; real pay higher with increments. Years: Army promotion criteria (Capt 2, Maj 6, Lt Col 13, Col 26 yrs) confirmed in TGC-142; Navy/IAF equivalents not checked; 30-yr step is selection-based. "
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹2.24 lakh (approx)",
+     "new": "from ~₹2.38 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 13: (1,30,600+15,500)x1.63=2,38,143. Entry cell only; real pay higher with increments. Years: Army promotion criteria (Capt 2, Maj 6, Lt Col 13, Col 26 yrs) confirmed in TGC-142; Navy/IAF equivalents not checked; 30-yr step is selection-based. "
+    },
+    {
+     "path": "ladder[5].monthly",
+     "old": "~₹2.39 lakh (approx)",
+     "new": "from ~₹2.35–2.53 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). L13A (Brigadier): (1,39,600+15,500)x1.63=2,52,813; L14 (Maj Gen): 1,44,200x1.63=2,35,046 (no MSP at Maj Gen). Selection-based."
+    },
+    {
+     "path": "selectionRate",
+     "old": "About 90 provisional vacancies per entry (TES-55/56); selection by JEE Main rank (60% PCM) then SSB. Applicant numbers not found.",
+     "new": "About 90 provisional vacancies per entry (TES-55/56); selection by JEE Main rank (60% PCM) then SSB. Applicant numbers not found.",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Official TES-56 notification not found/opened on joinindianarmy.nic.in; 90 vacancies appears only on secondary sites."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "afmc",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "Level 10B",
+     "new": "Level 10B",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Level 10B (Captain) Rs 61,300 exists in the notified matrix, but the commissioning rank/level of AMC medical officers was not found in an opened official document."
+    },
+    {
+     "path": "start.basic",
+     "old": 61300,
+     "new": 61300,
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Rs 61,300 = Level 10B entry (TGC-142); applicability to MBBS graduates not verified."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "~₹1,00,000+",
+     "new": "~₹1,25,200 (before NPA)",
+     "status": "unverified",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Formula if commissioned at Level 10B: (61,300+15,500)x1.63=1,25,184; NPA excluded (NPA rule not verified). Entry rank unverified, hence 'unverified'; old ~1.0 lakh was low."
+    },
+    {
+     "path": "max.monthly",
+     "old": 225000,
+     "new": 225000,
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Level 17 = Rs 2,25,000 confirmed in general, but DGAFMS-specific level not verified."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "~₹1.0 lakh (approx)",
+     "new": "from ~₹1.25 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 10B: (61,300+15,500)x1.63=1,25,184; NPA excluded; AMC timings not verified."
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "~₹1.3 lakh (approx)",
+     "new": "from ~₹1.38 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 11: (69,400+15,500)x1.63=1,38,387; NPA excluded; AMC timings not verified."
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹1.4 lakh+ (approx)",
+     "new": "~₹1.4 lakh+ (approx)",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "No level stated ('Major / Specialist'); not recomputed."
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹2.1 lakh (approx)",
+     "new": "from ~₹2.23 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 12A: (1,21,200+15,500)x1.63=2,22,821; NPA excluded; AMC timings not verified."
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹2.25 lakh (approx)",
+     "new": "from ~₹2.38 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). Level 13: (1,30,600+15,500)x1.63=2,38,143; NPA excluded; AMC timings not verified."
+    },
+    {
+     "path": "ladder[5].monthly",
+     "old": "~₹2.3-2.4 lakh (approx)",
+     "new": "from ~₹2.35–2.53 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+      "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf"
+     },
+     "note": "Gross = (basic + MSP) x 1.63; DA is reckoned on basic+MSP (7th CPC para 17.11); excludes HRA/TPTA/field/risk allowances. DA 63% assumed for armed forces (MoD order not found). L13A 2,52,813; L14 2,35,046. NPA excluded."
+    },
+    {
+     "path": "selectionRate",
+     "old": "About 145 seats (115 boys + 30 girls) in 2026; 150 incl. sponsored seats per some sources. Via NEET UG then ToELR, PAT, interview. Applicant count not verified.",
+     "new": "About 145 seats (115 boys + 30 girls) in 2026; 150 incl. sponsored seats per some sources. Via NEET UG then ToELR, PAT, interview. Applicant count not verified.",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Search snippet of the afmc.nic.in 2026 MBBS brochure states 145 (115 boys + 30 girls) plus up to 5 foreign sponsored cadets beyond 145, but the brochure could not be opened (TLS certificate error; not bypassed)."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "mns",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "Level 10",
+     "new": "Level 10",
+     "status": "confirmed",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "MNS matrix Level 10 entry Rs 56,100 (7th CPC report). Notified MNS matrix after Cabinet revisions not opened."
+    },
+    {
+     "path": "start.basic",
+     "old": 56100,
+     "new": 56100,
+     "status": "confirmed",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "MNS Lieutenant entry 56,100 (CPC para 5.2.20)."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "~₹1,00,000",
+     "new": "~₹1,09,000",
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "MNS MSP is Rs 10,800 (not 15,500). (56,100+10,800)x1.63=1,09,047. DA on basic+MSP. Excludes allowances. DA 63% assumed for armed forces (MoD order not found)."
+    },
+    {
+     "path": "start.note",
+     "old": "Lieutenant MNS on matrix Level 10 (₹56,100) plus MSP ₹15,500 and DA; not verified from an MNS source.",
+     "new": "Lieutenant MNS: Level 10 (₹56,100) plus MSP ₹10,800 (Nursing Officers) and DA",
+     "status": "corrected",
+     "source": {
+      "title": "PIB 2016: Cabinet approves 7th CPC - MSP revised to 3,600/5,200/10,800/15,500",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=146644&reg=48&lang=2"
+     },
+     "note": "MSP: Service Officers 15,500; Nursing Officers 10,800; JCO/OR 5,200; Non-Combatants (Enrolled) AF 3,600 (Cabinet 2016; CPC 5.2.22)."
+    },
+    {
+     "path": "max.monthly",
+     "old": 144200,
+     "new": 129800,
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "MNS matrix: Major General = Level 13B, first cell Rs 1,29,800 (CPC report; formula 1,44,200x9000/10000). Research used general-officer Level 14. Cabinet-revised/notified MNS value and 'Additional DG MNS' as top rank NOT verified. Gross = 1,29,800x1.63 = 2,11,574 (MSP subsumed)."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "~₹1.05 lakh (approx)",
+     "new": "from ~₹1.09 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "MNS matrix (separate from officers'): Lt = Level 10, entry 56,100; (basic+10,800)x1.63=1,09,047. Research level labels (10B/11/12A/13/13A) are general-officer levels and do not apply. CPC report value; notified rules and promotion years not verified."
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "~₹1.14 lakh (approx)",
+     "new": "from ~₹1.14 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "MNS matrix (separate from officers'): Capt = Level 10A, entry 59,000; (basic+10,800)x1.63=1,13,774. Research level labels (10B/11/12A/13/13A) are general-officer levels and do not apply. CPC report value; notified rules and promotion years not verified."
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹1.27 lakh (approx)",
+     "new": "from ~₹1.22 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "MNS matrix (separate from officers'): Maj = Level 10B, entry 64,100; (basic+10,800)x1.63=1,22,087. Research level labels (10B/11/12A/13/13A) are general-officer levels and do not apply. CPC report value; notified rules and promotion years not verified."
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹2.09 lakh (approx)",
+     "new": "from ~₹1.75 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "MNS matrix (separate from officers'): LtCol = Level 11, entry 96,300; (basic+10,800)x1.63=1,74,573. Research level labels (10B/11/12A/13/13A) are general-officer levels and do not apply. CPC report value; notified rules and promotion years not verified."
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹2.24 lakh (approx)",
+     "new": "from ~₹1.97 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "MNS matrix (separate from officers'): Col = Level 12, entry 1,09,800; (basic+10,800)x1.63=1,96,578. Research level labels (10B/11/12A/13/13A) are general-officer levels and do not apply. CPC report value; notified rules and promotion years not verified."
+    },
+    {
+     "path": "ladder[5].monthly",
+     "old": "~₹2.39 lakh (approx)",
+     "new": "from ~₹2.13 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "MNS matrix (separate from officers'): Brig = Level 12B, entry 1,19,700; (basic+10,800)x1.63=2,12,715. Research level labels (10B/11/12A/13/13A) are general-officer levels and do not apply. CPC report value; notified rules and promotion years not verified."
+    },
+    {
+     "path": "selectionRate",
+     "old": "About 220 seats across 6 colleges (secondary source); NEET UG score then ToGIGE, psychological test, interview, medical.",
+     "new": "About 220 seats across 6 colleges (secondary source); NEET UG score then ToGIGE, psychological test, interview, medical.",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Official MNS B.Sc Nursing 2026 notification not found/opened; 220 seats only on secondary sites."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "agvayu",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "Agniveer package (not on pay matrix)",
+     "new": "Agniveer package (not on pay matrix)",
+     "status": "confirmed",
+     "source": {
+      "title": "PIB: Cabinet clears Agnipath scheme (package table, 30% corpus, Rs 11.71 lakh Seva Nidhi, Rs 48 lakh cover)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833765&reg=48&lang=2"
+     },
+     "note": "Customised package, not a pay level."
+    },
+    {
+     "path": "start.basic",
+     "old": 30000,
+     "new": 30000,
+     "status": "confirmed",
+     "source": {
+      "title": "PIB: Cabinet clears Agnipath scheme (package table, 30% corpus, Rs 11.71 lakh Seva Nidhi, Rs 48 lakh cover)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833765&reg=48&lang=2"
+     },
+     "note": "Year-1 package Rs 30,000/month."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "₹30,000 package (~₹21,000 in hand)",
+     "new": "₹30,000 package (~₹21,000 in hand)",
+     "status": "confirmed",
+     "source": {
+      "title": "PIB: Cabinet clears Agnipath scheme (package table, 30% corpus, Rs 11.71 lakh Seva Nidhi, Rs 48 lakh cover)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833765&reg=48&lang=2"
+     },
+     "note": "PIB table: Y1 30,000; in-hand 70% = 21,000; corpus 9,000 + GoI 9,000."
+    },
+    {
+     "path": "start.note",
+     "old": "Year 1 ₹30,000, Y2 ₹33,000, Y3 ₹36,500, Y4 ₹40,000; about 30% goes to the Seva Nidhi corpus (govt matches). Risk/hardship and other allowances paid separately per sources.",
+     "new": "Year 1 ₹30,000, Y2 ₹33,000, Y3 ₹36,500, Y4 ₹40,000; about 30% goes to the Seva Nidhi corpus (govt matches). Risk/hardship and other allowances paid separately per sources.",
+     "status": "confirmed",
+     "source": {
+      "title": "PIB: Cabinet clears Agnipath scheme (package table, 30% corpus, Rs 11.71 lakh Seva Nidhi, Rs 48 lakh cover)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833765&reg=48&lang=2"
+     },
+     "note": "Confirmed 30,000/33,000/36,500/40,000; 30% corpus + equal GoI contribution. Separate risk/hardship allowances not verified from an opened page (agnipathvayu.cdac.in unreachable)."
+    },
+    {
+     "path": "max.monthly",
+     "old": 47600,
+     "new": 47600,
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Level 8 entry Rs 47,600 is in the 7th CPC matrix, but IAF MWO = Level 8 not verified from an official IAF/MoD source."
+    },
+    {
+     "path": "max.note",
+     "old": "Basic ₹47,600 + MSP ₹5,200 + DA; gross ~₹81,000 (approx, equal-rank mapping from Army JCO table, not verified for IAF).",
+     "new": "Basic ₹47,600 + MSP ₹5,200 + DA 63%; gross ~₹86,100",
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "JCO/OR MSP Rs 5,200 confirmed (PIB 2016). (47,600+5,200)x1.63=86,064; rank-level mapping unverified."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "₹30,000 package",
+     "new": "₹30,000 package",
+     "status": "confirmed",
+     "source": {
+      "title": "PIB: Cabinet clears Agnipath scheme (package table, 30% corpus, Rs 11.71 lakh Seva Nidhi, Rs 48 lakh cover)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833765&reg=48&lang=2"
+     },
+     "note": "Y1 package confirmed."
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "₹40,000 package",
+     "new": "₹40,000 package",
+     "status": "confirmed",
+     "source": {
+      "title": "PIB: Cabinet clears Agnipath scheme (package table, 30% corpus, Rs 11.71 lakh Seva Nidhi, Rs 48 lakh cover)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833765&reg=48&lang=2"
+     },
+     "note": "Y4 package 40,000 confirmed."
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹10.04-11.71 lakh one time",
+     "new": "~₹10.04-11.71 lakh one time",
+     "status": "confirmed",
+     "source": {
+      "title": "PIB: Cabinet clears Agnipath scheme (package table, 30% corpus, Rs 11.71 lakh Seva Nidhi, Rs 48 lakh cover)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833765&reg=48&lang=2"
+     },
+     "note": "PIB: contributions 5.02 lakh each = 10.04 lakh; ~Rs 11.71 lakh incl. interest; tax-exempt."
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹40,000 (approx)",
+     "new": "from ~₹0.44 lakh",
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "If retained at Level 3: (21,700+5,200)x1.63=43,847. Rank-level mapping for retained Agniveer not verified."
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹60,000-77,000 (approx)",
+     "new": "~₹60,000-77,000 (approx)",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "No specific level; not recomputed (L5-L7 + MSP 5,200 with DA would be roughly 56,100 to 81,700; mapping unverified)."
+    },
+    {
+     "path": "ladder[5].monthly",
+     "old": "~₹81,000 (approx)",
+     "new": "~₹86,100",
+     "status": "corrected",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "(47,600+5,200)x1.63=86,064; mapping unverified."
+    },
+    {
+     "path": "notes",
+     "old": "New 2026 extension (75% may take a 2-year second tour at ₹43,500 and ₹47,500) is reported but not confirmed on an official source.",
+     "new": "Second 2-year engagement for willing 75% Agniveers CONFIRMED by PIB (Cabinet, Nov 2026): higher remuneration, enhanced Seva Nidhi, seniority benefits; then enrolment as regular soldiers subject to criteria. ₹43,500 / ₹47,500 are NOT in the PIB release - unverified (Business Today only).",
+     "status": "corrected",
+     "source": {
+      "title": "PIB: Cabinet creates a pathway for all Agniveers to be absorbed in Defence Forces (2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332524&reg=48&lang=2"
+     },
+     "note": "PIB release gives no rupee amounts."
+    },
+    {
+     "path": "selectionRate",
+     "old": "Applicant and vacancy numbers for IAF not found.",
+     "new": "Applicant and vacancy numbers for IAF not found.",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "No official IAF vacancy/applicant count found."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "chsl",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "Level 2 (LDC/JSA); DEO Level 4",
+     "new": "Level 2 (LDC/JSA); DEO Level 4/5",
+     "status": "corrected",
+     "source": {
+      "title": "SSC CHSL 2025 Notice (pay levels, 3,131 tentative vacancies)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf"
+     },
+     "note": "SSC CHSL 2025 notice: LDC/JSA Level-2 (19,900-63,200); DEO Level-4 (25,500-81,100) and Level-5 (29,200-92,300); DEO Gr A Level-4."
+    },
+    {
+     "path": "start.basic",
+     "old": 19900,
+     "new": 19900,
+     "status": "confirmed",
+     "source": {
+      "title": "SSC CHSL 2025 Notice (pay levels, 3,131 tentative vacancies)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf"
+     },
+     "note": "Level 2 entry 19,900 confirmed."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "~₹40,000 (X city, Level 2); DEO Level 4 ~₹54,000",
+     "new": "~₹40,600 (X city, Level 2); DEO Level 4 ~₹55,100, Level 5 ~₹62,200",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). L2: 19,900 + DA 12,537 + HRA 5,970 + TPTA 1,350+DA = 40,608; L4: 25,500 + DA 16,065 + HRA 7,650 + TPTA 3,600+DA = 55,083; L5: 29,200 + DA 18,396 + HRA 8,760 + TPTA 3,600+DA = 62,224."
+    },
+    {
+     "path": "max.monthly",
+     "old": "~₹1,30,000–1,60,000",
+     "new": "~₹1,30,000–1,60,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Career estimate; not derivable from official documents."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "~₹40,000",
+     "new": "from ~₹40,600",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 2 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "~₹60,000",
+     "new": "from ~₹55,100",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 4 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹80,000",
+     "new": "from ~₹62,200–74,200",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 5/6 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹1,00,000",
+     "new": "from ~₹92,500–97,700",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 7/8 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹1,25,000",
+     "new": "from ~₹97,700",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 8 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[5].monthly",
+     "old": "~₹1,50,000",
+     "new": "~₹1,50,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "No level stated ('approx'); not recomputed."
+    },
+    {
+     "path": "selectionRate",
+     "old": "CHSL 2025: ~30.69 lakh applications vs 3,131 tentative vacancies (~980 per post); one secondary source quotes 3,522 final vacancies. Applications fell to ~15.7 lakh in 2026 cycle.",
+     "new": "CHSL 2025: 3,131 tentative vacancies (notice), 3,522 final vacancies (SSC list as on 18.06.2026). Application counts (~30.69 lakh) not verified from an official source.",
+     "status": "corrected",
+     "source": {
+      "title": "SSC CHSL 2025 final vacancies as on 18.06.2026 (total 3,522)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancies_18062026.pdf"
+     },
+     "note": "3,522 = Total row of the SSC final list; applications unverified."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "steno",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "Level 4 (Gr D); Level 4-5 (Gr C)",
+     "new": "Level 4 (Gr D); Level 6 or 7 (Gr C, department-dependent)",
+     "status": "corrected",
+     "source": {
+      "title": "SSC Stenographer Gr C & D final vacancy list as on 21.04.2026 (Gr D Level-4; Gr C Level-6/7; total 1,483)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancy_21042026.pdf"
+     },
+     "note": "SSC vacancy lists: Stenographer Gr 'D' Level-4; Gr 'C' Level-6 (some depts) or Level-7 (e.g. MEA, ECI, CVC)."
+    },
+    {
+     "path": "start.basic",
+     "old": 25500,
+     "new": 25500,
+     "status": "confirmed",
+     "source": {
+      "title": "SSC Stenographer Gr C & D final vacancy list as on 21.04.2026 (Gr D Level-4; Gr C Level-6/7; total 1,483)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancy_21042026.pdf"
+     },
+     "note": "Gr D Level 4 entry 25,500 confirmed. Gr C entry would be 35,400 (L6) or 44,900 (L7)."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "~₹54,000 (Level 4) to ~₹61,000 (Level 5), X city",
+     "new": "~₹55,100 (Gr D, Level 4) to ~₹74,200 (Gr C, Level 6) / ~₹92,500 (Gr C, Level 7), X city",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). L4: 25,500 + DA 16,065 + HRA 7,650 + TPTA 3,600+DA = 55,083; L6: 35,400 + DA 22,302 + HRA 10,620 + TPTA 3,600+DA = 74,190; L7: 44,900 + DA 28,287 + HRA 13,470 + TPTA 3,600+DA = 92,525."
+    },
+    {
+     "path": "start.note",
+     "old": "Gr D basic 25,500; Gr C notified at Level 4 25,500 in recent notices (some older notes cite Level 5 29,200) - verify against the latest notice.",
+     "new": "Gr D basic 25,500 (Level 4); Gr C is Level 6 (35,400) or Level 7 (44,900) per SSC lists.",
+     "status": "corrected",
+     "source": {
+      "title": "SSC Stenographer Gr C & D final vacancy list as on 21.04.2026 (Gr D Level-4; Gr C Level-6/7; total 1,483)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancy_21042026.pdf"
+     },
+     "note": "Gr C is not Level 4/5."
+    },
+    {
+     "path": "max.monthly",
+     "old": "~₹1,40,000–1,80,000",
+     "new": "~₹1,40,000–1,80,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Career estimate."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "~₹54,000",
+     "new": "from ~₹55,100 (Gr D L4); Gr C from ~₹74,200–~₹92,500",
+     "status": "corrected",
+     "source": {
+      "title": "SSC Stenographer Gr C & D final vacancy list as on 21.04.2026 (Gr D Level-4; Gr C Level-6/7; total 1,483)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancy_21042026.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cells only."
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "~₹75,000",
+     "new": "from ~₹74,200–~₹92,500",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Level 6-7 entry; PA level mapping and years not verified."
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹90,000",
+     "new": "~₹90,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "No level stated (PA / Sr PA)."
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹1,15,000",
+     "new": "from ~₹97,700",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Level 8 entry; PS level and years not verified."
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹1,45,000",
+     "new": "from ~₹1,20,000–~₹1,42,400",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Level 10-11 entry (Level 11 = 67,700 per CPC report); years not verified."
+    },
+    {
+     "path": "ladder[5].monthly",
+     "old": "~₹1,70,000",
+     "new": "~₹1,70,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "No level stated ('approx')."
+    },
+    {
+     "path": "selectionRate",
+     "old": "Not found for the latest cycle; typically a few thousand vacancies and 1-2 lakh+ applicants (not verified).",
+     "new": "Steno Exam 2025: 1,483 final vacancies (SSC list as on 21.04.2026; exam year inferred); Steno Exam 2026 notice: ~731 tentative vacancies. Applicant counts not found.",
+     "status": "corrected",
+     "source": {
+      "title": "SSC Stenographer Gr C & D final vacancy list as on 21.04.2026 (Gr D Level-4; Gr C Level-6/7; total 1,483)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancy_21042026.pdf"
+     },
+     "note": "Totals from SSC Total rows / notice; applicants unverified."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "sscmts",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "Level 1",
+     "new": "Level 1",
+     "status": "confirmed",
+     "source": {
+      "title": "SSC MTS (NT) & Havaldar 2025 Notice (Pay Level-1)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+     },
+     "note": "MTS (NT) and Havaldar both Pay Level-1."
+    },
+    {
+     "path": "start.basic",
+     "old": 18000,
+     "new": 18000,
+     "status": "confirmed",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "Level 1 entry Rs 18,000 (7th CPC matrix)."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "~₹37,000 (X city); ~₹33,000–34,000 (Y city)",
+     "new": "~₹36,900 (X city); ~₹34,400 (Y city)",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). L1: 18,000 + DA 11,340 + HRA 5,400 + TPTA 1,350+DA = 36,940. Y city: 18,000x1.63 + 20% HRA 3,600 + TPTA 900x1.63 = 34,407."
+    },
+    {
+     "path": "max.monthly",
+     "old": "~₹90,000–1,30,000",
+     "new": "~₹90,000–1,30,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Career estimate."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "~₹37,000",
+     "new": "from ~₹36,900",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 1 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "~₹50,000",
+     "new": "from ~₹40,600",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 2 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹58,000",
+     "new": "from ~₹40,600–55,100",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 2/4 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹68,000",
+     "new": "from ~₹47,700",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 3 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹85,000–1,05,000",
+     "new": "from ~₹55,100–74,200",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 4/6 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "selectionRate",
+     "old": "SSC MTS 2025: ~36.2 lakh applications vs 5,464 to 7,948 reported vacancies (~450–660 per post; sources inconsistent).",
+     "new": "SSC MTS & Havaldar 2025: 8,859 vacancies in SSC's vacancy summary of 27.11.2026 (MTS 6,863 + 978; Havaldar 1,018). Application count (~36.2 lakh) not verified.",
+     "status": "corrected",
+     "source": {
+      "title": "SSC MTS & Havaldar vacancy summary dated 27.11.2026 (8,859 total)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/vacancy_27112026.pdf"
+     },
+     "note": "Official summary row 8,859 supersedes the 5,464/7,948 reports; applications unverified."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "ntpc",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "Level 2 (ACCT/JCCT/Trains Clerk); Level 3 (CCTC)",
+     "new": "Level 2 (ACCT/JCCT/Trains Clerk); Level 3 (CCTC)",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "A search summary of the RRB CEN 06/2024 indicative notice shows Level-3 (21,700) and Level-2 (19,900) posts, but RRB PDFs could not be opened here."
+    },
+    {
+     "path": "start.basic",
+     "old": 19900,
+     "new": 19900,
+     "status": "confirmed",
+     "source": {
+      "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+      "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf"
+     },
+     "note": "Level 2 entry 19,900 (7th CPC matrix); Level 3 = 21,700."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "~₹40,000–47,000",
+     "new": "~₹40,600–~₹47,700",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). L2: 19,900 + DA 12,537 + HRA 5,970 + TPTA 1,350+DA = 40,608; L3: 21,700 + DA 13,671 + HRA 6,510 + TPTA 3,600+DA = 47,749. Railways DA/allowances are notified separately by MoR (OM para 5); 63% adoption not verified."
+    },
+    {
+     "path": "max.monthly",
+     "old": "~₹1,10,000–1,40,000",
+     "new": "~₹1,10,000–1,40,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Career estimate."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "~₹42,000",
+     "new": "from ~₹40,600–47,700",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 2/3 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "~₹62,000",
+     "new": "from ~₹62,200",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 5 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹80,000",
+     "new": "from ~₹74,200",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 6 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹1,00,000",
+     "new": "from ~₹92,500",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 7 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹1,30,000",
+     "new": "from ~₹97,700",
+     "status": "corrected",
+     "source": {
+      "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+      "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf"
+     },
+     "note": "Gross (X city, higher-TPTA city) = basic x1.63 + 30% HRA + TPTA x1.63, before NPS. TPTA (Level1-2: 1,350; 3-8: 3,600; 9+: 7,200, plus DA) is from a DoE annual-report snippet that could not be cleanly read; HRA 30% inferred from DoE thresholds (revised at DA 25%/50%). Entry cell(s) of Level 8 only; real pay higher with increments; years/role-level mapping not verified."
+    },
+    {
+     "path": "selectionRate",
+     "old": "NTPC UG (CEN 07/2025): ~63.27 lakh applications (secondary) vs ~3,058 vacancies (~2,070 per post).",
+     "new": "NTPC UG (CEN 07/2025): ~63.27 lakh applications (secondary) vs ~3,058 vacancies (~2,070 per post).",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "CEN 07/2025 vacancy table and application counts not opened (RRB sites blocked)."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "statepol",
+   "checks": [
+    {
+     "path": "start.payLevel",
+     "old": "State pay matrix (UP/Bihar Level 3; Maharashtra S-6)",
+     "new": "State pay matrix (UP: initial pay ₹21,700 = Level 3 equivalent; Bihar/Maharashtra not verified)",
+     "status": "corrected",
+     "source": {
+      "title": "UPPRPB Constable (Civil Police) Direct Recruitment notice 2023 - initial pay Rs 21,700; 60,244 posts",
+      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Constable-Vigyapti-2023694b8925-2df1-442c-979d-da485890da30.pdf"
+     },
+     "note": "UPPRPB constable notice: initial pay Rs 21,700 (pay band 5200-20200, GP 2000); Hindi PDF text partly garbled but 21,700 and 60,244 legible. Bihar/Maharashtra unchecked."
+    },
+    {
+     "path": "start.basic",
+     "old": 21700,
+     "new": 21700,
+     "status": "confirmed",
+     "source": {
+      "title": "UPPRPB Constable (Civil Police) Direct Recruitment notice 2023 - initial pay Rs 21,700; 60,244 posts",
+      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Constable-Vigyapti-2023694b8925-2df1-442c-979d-da485890da30.pdf"
+     },
+     "note": "UP constable initial pay 21,700 confirmed; Bihar 21,700 / Maharashtra 19,900 unverified."
+    },
+    {
+     "path": "start.grossMonthly",
+     "old": "~₹32,000–42,000 (state-dependent; DA and HRA vary)",
+     "new": "~₹32,000–42,000 (state-dependent; DA and HRA vary)",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "State DA/HRA not verified. Reference: at central DA 63%, 21,700x1.63 = 35,371 before HRA/TA."
+    },
+    {
+     "path": "max.monthly",
+     "old": "~₹70,000–1,10,000",
+     "new": "~₹70,000–1,10,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "Career estimate."
+    },
+    {
+     "path": "ladder[0].monthly",
+     "old": "~₹38,000",
+     "new": "~₹38,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "State matrix/DA not verified; estimate."
+    },
+    {
+     "path": "ladder[1].monthly",
+     "old": "~₹50,000",
+     "new": "~₹50,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "State matrix/DA not verified; estimate."
+    },
+    {
+     "path": "ladder[2].monthly",
+     "old": "~₹65,000",
+     "new": "~₹65,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "State matrix/DA not verified; estimate."
+    },
+    {
+     "path": "ladder[3].monthly",
+     "old": "~₹80,000",
+     "new": "~₹80,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "State matrix/DA not verified; estimate."
+    },
+    {
+     "path": "ladder[4].monthly",
+     "old": "~₹95,000",
+     "new": "~₹95,000",
+     "status": "unverified",
+     "source": {
+      "title": "No official source opened",
+      "url": ""
+     },
+     "note": "State matrix/DA not verified; estimate."
+    },
+    {
+     "path": "selectionRate",
+     "old": "UP Police 2024: ~48.17 lakh applications vs 60,244 posts (~80 per post). Other states not found.",
+     "new": "UP Police Constable (notice 2023, exam 2024): 60,244 posts per UPPRPB notice; ~48.17 lakh applications not verified from an official source. Other states not found.",
+     "status": "corrected",
+     "source": {
+      "title": "UPPRPB Constable (Civil Police) Direct Recruitment notice 2023 - initial pay Rs 21,700; 60,244 posts",
+      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Constable-Vigyapti-2023694b8925-2df1-442c-979d-da485890da30.pdf"
+     },
+     "note": "60,244 posts confirmed in UPPRPB notice; application count is from a secondary source."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  }
+ ]
+}

@@ -1,0 +1,559 @@
+[
+ {
+  "id": "neet",
+  "type": "college",
+  "name": "NEET-UG (MBBS/BDS/AYUSH)",
+  "institutes": [
+   {
+    "name": "AIIMS Delhi MBBS",
+    "feeTotal": "approx ₹6,000-8,000 for 5.5 yr (first-year ~₹1,389 per Collegedunia; not verified from AIIMS notice)",
+    "year": "2025",
+    "minPackage": "JR: ₹56,100 basic + allowances (Level 10, 7th CPC); intern stipend unverified",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not applicable (NIRF placement not reported for MBBS)",
+    "higherStudies": "Most pursue PG (NEET-PG/INI-CET); exact % not found",
+    "source": "https://s3.collegedunia.com/university/25446-all-india-institute-of-medical-sciences-aiims-new-delhi/bachelor-of-science-bsc-hons-nursing-2978"
+   },
+   {
+    "name": "State govt medical college MBBS",
+    "feeTotal": "varies widely by state, roughly ₹1-10 lakh total (not verified; state-specific)",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not applicable",
+    "higherStudies": "not found",
+    "source": ""
+   },
+   {
+    "name": "Private / Deemed MBBS",
+    "feeTotal": "Deemed: crosses ₹1 crore (4.5-yr tuition) at 32 of 54 deemed univs; guides cite ₹80 lakh-1.25 crore; private ₹50 lakh-1.5 crore",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not applicable",
+    "higherStudies": "not found",
+    "source": "https://news.careers360.com/mcc-neet-ug-counselling-2025-mbbs-fees-cross-rs-1-crore-32-private-medical-colleges-deemed-university-tamil-nadu-maharashtra/amp"
+   }
+  ],
+  "successRate": "NEET-UG 2025: ~22.7 lakh registered, 12.36 lakh qualified, ~1.18 lakh MBBS seats (Careers360 citing health ministry; another report 1.159 lakh). Roughly 1 in 10 qualifiers gets MBBS. NEET-PG 2025: ~2.3-2.4 lakh appeared, 1.28 lakh qualified, ~40,000 MD/MS seats filled in counselling.",
+  "after": "Compulsory 1-yr internship, then NEET-PG/INI-CET for MD/MS, govt Medical Officer, USMLE/PLAB abroad, private hospitals.",
+  "bestPaths": "MBBS from a govt college then MD/MS in a high-demand branch gives best long-run earnings and lowest debt. Private/deemed MBBS costs a crore with uncertain payback; weigh ROI.",
+  "flow": [
+   {
+    "stage": "MBBS 5.5 yr (incl. internship)",
+    "salary": "Intern stipend varies by state, approx ₹20,000-30,000/month (not verified)"
+   },
+   {
+    "stage": "Junior Resident / MBBS Medical Officer",
+    "salary": "JR (AIIMS) Level 10 basic ₹56,100 (confirmed); total with allowances ~₹90,000-1.1 lakh/month unverified"
+   },
+   {
+    "stage": "MD/MS 3 yr (then Senior Resident)",
+    "salary": "SR Level 11 basic ₹67,700 (confirmed); total/PG stipend ~₹90,000-1.3 lakh/month unverified"
+   },
+   {
+    "stage": "Consultant / Specialist",
+    "salary": "approx ₹1.5-5 lakh+/month depending on branch and sector (estimate, not sourced)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360: NEET 2025 12.36 lakh qualify",
+    "url": "https://news.careers360.com/neet-result-2025-12-36-lakh-qualify-for-mbbs-bds-admission-up-performs-best-maharashtra-kota-bihar-tougher-lower-cut-off-link/amp",
+    "official": false
+   },
+   {
+    "title": "Medical Dialogues: 12 lakh qualify, 1.18 lakh MBBS seats",
+    "url": "https://medicaldialogues.in/amp/news/education/medical-admissions/over-12-lakh-qualify-neet-2025-but-only-118-lakh-mbbs-seats-up-for-grabs-150800",
+    "official": false
+   },
+   {
+    "title": "Careers360: Deemed MBBS fees cross 1 crore",
+    "url": "https://news.careers360.com/mcc-neet-ug-counselling-2025-mbbs-fees-cross-rs-1-crore-32-private-medical-colleges-deemed-university-tamil-nadu-maharashtra/amp",
+    "official": false
+   },
+   {
+    "title": "AIIMS Raipur JR notice (7th CPC Level 10)",
+    "url": "https://www.aiimsraipur.edu.in/upload/vacancies/5fa3cdfec443b_Website JR Walk in Interview October 2020.pdf",
+    "official": true
+   },
+   {
+    "title": "Careers360: NEET PG 2025 pass percentage",
+    "url": "https://medicine.careers360.com/articles/neet-pg-pass-percentage-2025",
+    "official": false
+   },
+   {
+    "title": "AIIMS Nagpur JR advertisement 15/05/2026 (Level 10, Rs 56,100)",
+    "url": "https://aiimsnagpur.edu.in/upload/recruitment/JR_Advt_2026.pdf",
+    "official": false
+   },
+   {
+    "title": "AIIMS Raipur SR advertisement 24.06.2025 (Level 11, Rs 67,700)",
+    "url": "https://www.aiimsraipur.edu.in/upload/vacancies/685a513db4966_Advertisement for Recruitement of SR (Non-acad) - June 2025 - 24.06.2025.pdf",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Exact AIIMS MBBS total fee, state-college fees, intern stipend, MBBS MO pay and specialist ranges not verified from official sources. MBBS seat total differs (1.18 vs 1.159 lakh). No official MCC/NMC page read directly."
+ },
+ {
+  "id": "aiimsnur",
+  "type": "college",
+  "name": "AIIMS B.Sc Nursing / Paramedical",
+  "institutes": [
+   {
+    "name": "AIIMS (Delhi and other AIIMS) B.Sc (Hons) Nursing",
+    "feeTotal": "approx ₹3,165 for 4 yr (excl. hostel/mess ~₹700/month)",
+    "year": "2025",
+    "minPackage": "approx ₹2 lakh/yr (AIIMS staff nurse range ₹2-5.6 lakh, secondary)",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found (NIRF placement data not located)",
+    "higherStudies": "not found",
+    "source": "https://medicine.careers360.com/articles/aiims-bsc-nursing-fees"
+   }
+  ],
+  "successRate": "Not found: AIIMS B.Sc Nursing applicant and seat counts were not verified. Seats are few (tens per AIIMS) versus lakhs of applicants.",
+  "after": "Nursing Officer at AIIMS/central govt (NORCET), private hospitals, M.Sc Nursing, abroad via NCLEX/other licensing.",
+  "bestPaths": "AIIMS B.Sc then NORCET central govt nursing officer posts gives stable pay at near-zero fee. Abroad (NCLEX etc.) typically pays more; specifics not verified.",
+  "flow": [
+   {
+    "stage": "B.Sc Nursing 4 yr",
+    "salary": "Fee ~₹3,165 total; stipend not verified"
+   },
+   {
+    "stage": "Staff nurse / Nursing Officer (govt)",
+    "salary": "approx ₹2-5.6 lakh/yr at AIIMS (secondary, Internshala)"
+   },
+   {
+    "stage": "Senior nursing officer / after 5-10 yr",
+    "salary": "approx ₹6-9 lakh/yr (Safdarjung range cited; indicative)"
+   },
+   {
+    "stage": "Abroad via NCLEX",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360: AIIMS B.Sc Nursing fees",
+    "url": "https://medicine.careers360.com/articles/aiims-bsc-nursing-fees",
+    "official": false
+   },
+   {
+    "title": "Internshala: nurse salary in India",
+    "url": "https://internshala.com/blog/nurse-salary-in-india/",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No AIIMS prospectus or NIRF data read. Salary from aggregator blogs. NCLEX/abroad salary and success rate not found."
+ },
+ {
+  "id": "statenur",
+  "type": "college",
+  "name": "State nursing / paramedical (B.Sc Nursing, BPT, MLT, optometry)",
+  "institutes": [
+   {
+    "name": "B.Sc Nursing (state govt vs private)",
+    "feeTotal": "not verified; govt colleges low, private typically several lakh (unverified)",
+    "year": "2025",
+    "minPackage": "approx ₹25,000/month private fresher (secondary)",
+    "medianPackage": "approx ₹3.1 lakh/yr private average (Collegedunia, secondary)",
+    "avgPackage": "₹1.5-2.5 lakh/yr govt staff nurse (secondary)",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.collegedekho.com/courses/bsc-nursing-salary"
+   }
+  ],
+  "successRate": "Not found (entrance and seat data for state nursing/BPT/MLT not verified).",
+  "after": "Hospital staff nurse, state govt nursing officer exams, M.Sc Nursing, overseas licensing (NCLEX, etc.).",
+  "bestPaths": "Govt job via state/central nursing officer recruitment gives stability; overseas nursing gives highest pay (not verified here). Choose INC-recognised colleges.",
+  "flow": [
+   {
+    "stage": "B.Sc Nursing 4 yr",
+    "salary": "fee varies; not verified"
+   },
+   {
+    "stage": "Private staff nurse",
+    "salary": "approx ₹25,000-40,000/month (secondary)"
+   },
+   {
+    "stage": "Govt staff nurse",
+    "salary": "approx ₹1.5-2.5 lakh/yr per one source; others higher under 7th CPC (conflicting)"
+   },
+   {
+    "stage": "Abroad",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "CollegeDekho: B.Sc Nursing salary",
+    "url": "https://www.collegedekho.com/courses/bsc-nursing-salary",
+    "official": false
+   },
+   {
+    "title": "Internshala: nurse salary",
+    "url": "https://internshala.com/blog/nurse-salary-in-india/",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "BPT, MLT, optometry not researched. Fees, success rates, placement rates not found. Salary sources conflict."
+ },
+ {
+  "id": "pharm",
+  "type": "college",
+  "name": "Pharmacy (B.Pharm / Pharm.D)",
+  "institutes": [
+   {
+    "name": "Parul Institute of Pharmacy B.Pharm (example, private)",
+    "feeTotal": "not found",
+    "year": "NIRF 2025 data (2023-24 grads)",
+    "minPackage": "not found",
+    "medianPackage": "₹4,45,000",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "51 of 99 placed (~52%)",
+    "higherStudies": "47 of 99 (~47%)",
+    "source": "https://www.careers360.com/colleges/parul-institute-of-pharmacy-vadodara/placement"
+   },
+   {
+    "name": "MIT-WPU School of Pharmacy B.Pharm (example)",
+    "feeTotal": "not found",
+    "year": "NIRF 2025 data",
+    "minPackage": "not found",
+    "medianPackage": "₹3,00,000",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "16 of 79 placed (~20%)",
+    "higherStudies": "not found",
+    "source": "https://www.careers360.com/colleges/mit-wpu-school-of-pharmacy-pune/placement"
+   }
+  ],
+  "successRate": "Not found for B.Pharm entry (GPAT/state CET data not researched).",
+  "after": "Higher education (M.Pharm via GPAT, NIPER, MBA, abroad MS), pharma industry (QC/QA, R&D, regulatory), pharmacist/hospital, drug inspector.",
+  "bestPaths": "M.Pharm/NIPER or MS abroad into R&D/regulatory raises pay; NIPER PG median about ₹4.5-6.2 lakh. B.Pharm-only placement is modest.",
+  "flow": [
+   {
+    "stage": "B.Pharm 4 yr",
+    "salary": "fee not found"
+   },
+   {
+    "stage": "Entry industry/pharmacist",
+    "salary": "approx ₹3-4.5 lakh/yr (NIRF medians, example colleges)"
+   },
+   {
+    "stage": "M.Pharm / NIPER 2 yr",
+    "salary": "NIPER median ₹4.5-6.2 lakh (NIRF 2025/26, secondary)"
+   },
+   {
+    "stage": "Senior R&D / regulatory",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360: Parul Institute of Pharmacy placement (NIRF)",
+    "url": "https://www.careers360.com/colleges/parul-institute-of-pharmacy-vadodara/placement",
+    "official": false
+   },
+   {
+    "title": "NIRF 2025 Pharmacy IR-P-U-0380",
+    "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Pharmacy/IR-P-U-0380.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "Only two example colleges via aggregators; Jamia Hamdard and top govt pharmacy data not found; Pharm.D not covered; fees not found."
+ },
+ {
+  "id": "iat",
+  "type": "college",
+  "name": "IAT (IISER BS-MS)",
+  "institutes": [
+   {
+    "name": "IISER Pune BS-MS",
+    "feeTotal": "not found",
+    "year": "NIRF 2025 (2023-24 graduates)",
+    "minPackage": "not found",
+    "medianPackage": "₹11,95,000 (2023-24); ₹8,30,800 (2022-23)",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "12 of 167 placed (~7%); 14 of 164 in 2022-23 (only those seeking jobs)",
+    "higherStudies": "98 of 167 (~59%) in 2023-24; 70 of 164 in 2022-23",
+    "source": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Overall/IR-O-U-0305.pdf"
+   }
+  ],
+  "successRate": "IAT 2025: ~2,363 seats across IISERs (BS-MS, BS, B.Tech), about half filled via IAT, half via JEE Advanced. Registered candidate count not found.",
+  "after": "Most go for PhD (IISERs, IISc, abroad); some do MS/MBA, data science, a few jobs.",
+  "bestPaths": "PhD at top global universities and data-science/quant roles pay best; BS-MS is research-oriented, so placement % looks low because most go for further study.",
+  "flow": [
+   {
+    "stage": "BS-MS 5 yr",
+    "salary": "INSPIRE/institute scholarship (not verified)"
+   },
+   {
+    "stage": "PhD (5-6 yr)",
+    "salary": "fellowship, not verified here"
+   },
+   {
+    "stage": "Postdoc",
+    "salary": "not found"
+   },
+   {
+    "stage": "Industry job (few)",
+    "salary": "median ₹8-12 lakh/yr (IISER Pune NIRF)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "NIRF 2025 IISER Pune IR-O-U-0305",
+    "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Overall/IR-O-U-0305.pdf",
+    "official": true
+   },
+   {
+    "title": "Careers360: IISER IAT 2025 counselling seats",
+    "url": "https://news.careers360.com/iiser-iat-2025-counselling-registration-deadline-extended-to-july-7-seats-round-1-allotment-result/amp",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "IISER Pune figures taken from search summaries of NIRF PDFs, not read in full; other IISERs and fees not checked; some aggregators report conflicting numbers."
+ },
+ {
+  "id": "nest",
+  "type": "college",
+  "name": "NEST (NISER / CEBS)",
+  "institutes": [
+   {
+    "name": "NISER Bhubaneswar Integrated M.Sc",
+    "feeTotal": "not found",
+    "year": "",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found (aggregators claim ~81%, unsourced)",
+    "higherStudies": "not found",
+    "source": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Overall/IR-O-U-0355.pdf"
+   }
+  ],
+  "successRate": "not found",
+  "after": "PhD in India/abroad, research institutes, some data science and industry jobs.",
+  "bestPaths": "Research PhD route (NISER/IISER style); similar to IISER.",
+  "flow": [
+   {
+    "stage": "Integrated M.Sc 5 yr",
+    "salary": "DAE scholarship (not verified)"
+   },
+   {
+    "stage": "PhD",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "NIRF 2025 reports (nirfindia.org)",
+    "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Overall/IR-O-U-0355.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "The IR-O-U-0355 PDF appeared to be for IIT Bhubaneswar, not NISER; NISER NIRF not located. Nothing verified."
+ },
+ {
+  "id": "isi",
+  "type": "college",
+  "name": "ISI (B.Stat / B.Math)",
+  "institutes": [
+   {
+    "name": "ISI Kolkata (programme-wide figures; B.Stat-specific not found)",
+    "feeTotal": "not found",
+    "year": "2023-2024",
+    "minPackage": "not found",
+    "medianPackage": "₹21.77 lakh (2-yr PG, 2023-24, secondary); PGD ₹7.78 lakh",
+    "avgPackage": "M.Stat avg ₹28.7 lakh (2023 brochure, secondary); PagalGuy ₹23 lakh (2024)",
+    "highestPackage": "₹44 lakh (M.Stat, 2023); ₹34 lakh (2024 per PagalGuy)",
+    "placementRate": "not found for B.Stat",
+    "higherStudies": "not found (very high expected)",
+    "source": "https://oldweb.isical.ac.in/~placement/assets/docs/ISI Placement Brochure 2025-26.pdf"
+   }
+  ],
+  "successRate": "not found",
+  "after": "M.Stat/MS/PhD in India/abroad, quant finance, data science, analytics.",
+  "bestPaths": "B.Stat then M.Stat/PhD (abroad) or quant/data-science roles; the figures above are for postgraduate degrees, not B.Stat.",
+  "flow": [
+   {
+    "stage": "B.Stat/B.Math 3 yr",
+    "salary": "ISI stipend (not verified)"
+   },
+   {
+    "stage": "M.Stat/M.Math 2 yr",
+    "salary": "not found"
+   },
+   {
+    "stage": "Quant / data science job",
+    "salary": "median ~₹21.8 lakh, avg ~₹23-29 lakh (PG, secondary)"
+   },
+   {
+    "stage": "PhD",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ISI Placement Brochure 2025-26",
+    "url": "https://oldweb.isical.ac.in/~placement/assets/docs/ISI Placement Brochure 2025-26.pdf",
+    "official": true
+   },
+   {
+    "title": "ISI NIRF 2026",
+    "url": "https://smd.isical.ac.in/isical_web/files/quicklinks/ISI_NIRF_2026.pdf",
+    "official": true
+   },
+   {
+    "title": "Careers360: ISI Kolkata placement",
+    "url": "https://www.careers360.com/university/indian-statistical-institute-kolkata/placement",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Official PDFs identified but figures not read; numbers come from search snippets and are mostly PG-level, not B.Stat."
+ },
+ {
+  "id": "cmi",
+  "type": "college",
+  "name": "CMI (B.Sc Maths & CS)",
+  "institutes": [
+   {
+    "name": "Chennai Mathematical Institute B.Sc",
+    "feeTotal": "not found",
+    "year": "2023-24",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "₹18.3 lakh mean (2023-24 CMI placement brochure); CMI brochure: ₹18-20 lakh/yr",
+    "highestPackage": "₹62 lakh (2023, Careers360 secondary)",
+    "placementRate": "CMI states all students seeking campus jobs are placed",
+    "higherStudies": "NIRF 2023 table suggests nearly all B.Sc graduates went to higher studies (read from dense table, unverified)",
+    "source": "https://www.cmi.ac.in/~placement/Placement-Brochure-23-25.pdf"
+   }
+  ],
+  "successRate": "not found (CMI entrance is small-intake; seat count not verified)",
+  "after": "MS/PhD in maths, CS, data science (India and abroad), quant finance, software/data roles.",
+  "bestPaths": "CS/quant jobs from CMI have the highest pay (avg ~₹18-20 lakh); PhD abroad is the other main path. Note: B.Sc is becoming a 4-year B.S. from 2026.",
+  "flow": [
+   {
+    "stage": "B.Sc 3 yr (B.S. 4 yr from 2026)",
+    "salary": "fee not found"
+   },
+   {
+    "stage": "Job: SWE/quant/data",
+    "salary": "mean ~₹18.3 lakh/yr (2023-24 brochure)"
+   },
+   {
+    "stage": "MSc/MS/PhD",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "CMI Placement Brochure 2023-25",
+    "url": "https://www.cmi.ac.in/~placement/Placement-Brochure-23-25.pdf",
+    "official": true
+   },
+   {
+    "title": "CMI Brochure 2026",
+    "url": "https://www.cmi.ac.in/admissions/brochure/2026/cmi-brochure-2026.pdf",
+    "official": true
+   },
+   {
+    "title": "NIRF 2023 CMI Report",
+    "url": "https://www.cmi.ac.in//NIRF/NIRF-2023-College-Report.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Mean figures from official brochure via search summary; median, fees and exact higher-study % not verified; B.Sc vs M.Sc packages may be mixed."
+ },
+ {
+  "id": "cuet",
+  "type": "college",
+  "name": "CUET-UG (DU, BHU)",
+  "institutes": [
+   {
+    "name": "SRCC (DU) B.Com (Hons)",
+    "feeTotal": "not found",
+    "year": "2024-25 (2023-24 for comparison)",
+    "minPackage": "not found",
+    "medianPackage": "₹13.56 lakh (2024-25, CollegeDekho); ₹7.15-8 lakh (2023-24)",
+    "avgPackage": "₹13.17 lakh (2024-25); ₹8.63 lakh (2023-24)",
+    "highestPackage": "₹36 lakh (2024-25); ₹35 lakh (2023-24)",
+    "placementRate": "500+ offers / 520+ students placed (2024-25 news); rate not computed",
+    "higherStudies": "not found",
+    "source": "https://news.careers360.com/srcc-placement-2024-25-offers-increase-19-percent-highest-package-at-rs-36-lakh-per-annum/amp"
+   },
+   {
+    "name": "Hindu College (DU) BA/B.Sc",
+    "feeTotal": "not found",
+    "year": "not clear",
+    "minPackage": "not found",
+    "medianPackage": "approx ₹7 lakh",
+    "avgPackage": "approx ₹8.7 lakh",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://news.careers360.com/placements-job-offers-salary-package-arts-commerce-ba-bcom-freshers-du-hindu-srcc-mithibai-nmims-internship/amp"
+   }
+  ],
+  "successRate": "Not researched: CUET-UG registrations and DU seat counts not found. SRCC is among the most selective, with very high cutoffs.",
+  "after": "Jobs via campus placements (consulting, finance), CAT/MBA, CA/CFA, UPSC/law, masters in India/abroad.",
+  "bestPaths": "SRCC/Hindu campus placements for B.Com/Econ pay best; many BA grads rely on MBA/UPSC. Commerce/Economics at top DU colleges beat general BA outcomes.",
+  "flow": [
+   {
+    "stage": "B.Com/BA 3 yr",
+    "salary": "DU fees low (not verified)"
+   },
+   {
+    "stage": "Campus job (SRCC)",
+    "salary": "median ₹7-13.5 lakh/yr (varies by year/source)"
+   },
+   {
+    "stage": "MBA/CAT or CA",
+    "salary": "not found"
+   },
+   {
+    "stage": "UPSC",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360: SRCC placement 2024-25",
+    "url": "https://news.careers360.com/srcc-placement-2024-25-offers-increase-19-percent-highest-package-at-rs-36-lakh-per-annum/amp",
+    "official": false
+   },
+   {
+    "title": "Careers360: BA/BCom placements",
+    "url": "https://news.careers360.com/placements-job-offers-salary-package-arts-commerce-ba-bcom-freshers-du-hindu-srcc-mithibai-nmims-internship/amp",
+    "official": false
+   },
+   {
+    "title": "SRCC Recruitment Brochure 2024-25",
+    "url": "https://srcc.edu/sites/default/files/Recruitment%20Brochure%202024-25.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "Medians conflict between sources and years (7.15, 8, 13.56 lakh); NIRF not read; fees, BHU, St Stephen's not covered."
+ }
+]

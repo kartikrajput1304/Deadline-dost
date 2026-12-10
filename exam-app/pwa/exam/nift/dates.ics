@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NIFT Entrance dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nift-form-formopens-20261016@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:NIFT Entrance: form opens (Official)
+DESCRIPTION:UG/PG regular and NLEA: 16 Oct – 29 Nov 2026 (closed). Artis
+ an B.Des: till 31 Jan 2027\; NRI/foreign/OCI/SAARC: till 31 Mar 2027. Off
+ icial date: confirm on the official website. https://exams.nta.nic.in/nif
+ tee/ Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:nift-form-formcloses-20261129@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:NIFT Entrance: form closes (Official)
+DESCRIPTION:UG/PG regular and NLEA: 16 Oct – 29 Nov 2026 (closed). Artis
+ an B.Des: till 31 Jan 2027\; NRI/foreign/OCI/SAARC: till 31 Mar 2027. Off
+ icial date: confirm on the official website. https://exams.nta.nic.in/nif
+ tee/ Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NIFT Entrance: form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NIFT Entrance: form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nift-admit-admitcard-20270104@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:NIFT Entrance: admit card (Official)
+DESCRIPTION:Admit card: 4 Jan 2027 (city slip 21 Dec 2026). Official date:
+  confirm on the official website. https://exams.nta.nic.in/niftee/ Via De
+ adline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NIFT Entrance: admit card (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NIFT Entrance: admit card (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nift-exam-exam-20270110@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:NIFT Entrance: exam (Official)
+DESCRIPTION:Stage 1 entrance exam: 10 Jan 2027. Official date: confirm on 
+ the official website. https://exams.nta.nic.in/niftee/ Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NIFT Entrance: exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NIFT Entrance: exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

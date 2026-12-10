@@ -1,0 +1,929 @@
+year	exam	paper_code	source	q_no	section	marks	type	chapter	concept	gist	nature	choice	or_chapter	or_concept	flag
+2022	main	58/2/1	text	1	A	2	VSA	1	Precautions income method	Two precautions while estimating national income by income method	recall	Y	1	Value of output vs value added	OR: distinguish value of output and value added (inferred from Hindi text; English partly lost)
+2022	main	58/2/1	text	2	A	2	VSA	7	Worker population ratio	Define worker-population ratio and state its usefulness	recall	Y	7	Chemical fertilizers harm	OR: two harmful effects of chemical fertilizers;English of 2a lost in text, read from Hindi
+2022	main	58/2/1	text	3	A	2	VSA	3	Full employment classical	Justify statement that full employment is essential condition under a school of economics (classical)	conceptual	Y	3	Involuntary unemployment	OR: agree that involuntary unemployment means able willing people get no work at prevailing wage;English of 3a partly lost
+2022	main	58/2/1	text	4	A	2	VSA	3	Components of aggregate demand	State and discuss one component of aggregate demand in two-sector economy	conceptual	N			
+2022	main	58/2/1	text	5	A	2	VSA	3	Equilibrium income	Find equilibrium income given C=500+0.80Y and autonomous investment 1000 crore	numerical	N			
+2022	main	58/2/1	text	6	B	3	SA	8	India China comparison	Compare any two of HDI value, HDI rank, life expectancy, GDP per capita for India and China	conceptual	N			
+2022	main	58/2/1	text	7	A	3	SA	1	Double counting problem	Discuss double counting problem with a suitable example	conceptual	Y	1	Real vs nominal GDP	OR: distinguish real and nominal GDP with numerical example;7a English partly lost
+2022	main	58/2/1	text	8	A	3	SA	3	Savings investment equilibrium	Agree or not that when planned savings differ from planned investment employment and income change	conceptual	N			
+2022	main	58/2/1	text	9	A	3	SA	3	Inflationary gap	Define inflationary gap and how taxation policy can control it	conceptual	N			
+2022	main	58/2/1	text	10	B	3	SA	8	India Pakistan strategies	Justify statement that India and Pakistan began development together yet chose different strategies	conceptual	N			English partly lost
+2022	main	58/2/1	text	11	A	5	LA	1	GDP at factor cost	Find missing values given GDPfc 370 crore by both expenditure and income methods (GFCE and operating surplus)	numerical	N			
+2022	main	58/2/1	text	12	B	5	LA	7	Health and regular salaried employment	Define global burden of disease and mortality rate; why fewer women in regular salaried jobs	conceptual	Y	7	Urban regular salaried and public health drawbacks	OR: why regular salaried more in urban areas; two drawbacks of public health care
+2022	main	58/2/1	text	13	B	5	CASE	7	Workforce COVID case	Passage on pandemic and workforce: analyse workforce distribution Q4 2020-21 (2); two government initiatives against pandemic effects (3)	conceptual	N			sub-parts a,b are both compulsory
+2022	main	58/4/1	text	1	A	2	VSA	1	Consumption vs capital goods	Distinguish consumption goods from capital goods	recall	Y	1	Stock and flow variables	OR: classify India population on 31 March 2021 and domestic income 2020-21 as stock or flow
+2022	main	58/4/1	text	2	A	2	VSA	3	MPS and break-even	Given C=100+0.8Y find MPS and break-even income	numerical	Y	3	Equilibrium income	OR: S=60+0.1Y and I=4000 crore find equilibrium income
+2022	main	58/4/1	text	3	A	2	VSA	3	Savings investment gap	Effect on output and employment when planned savings exceed planned investment	conceptual	Y	3	Savings investment gap	OR: effect when planned savings fall short of planned investment
+2022	main	58/4/1	text	4	B	2	VSA	7	Formal vs informal sector income	Defend or refute that formal sector workers earn more than informal sector workers	conceptual	N			English partly lost
+2022	main	58/4/1	text	5	B	2	VSA	7	Development and environment	Agree or not that economic development in India has come with environmental problems	conceptual	N			English partly lost
+2022	main	58/4/1	text	6	B	3	SA	8	China population decline	Reason and impact of China population falling sharply since late 1970s compared to India	conceptual	N			English partly lost
+2022	main	58/4/1	text	7	B	3	SA	7	Status-wise workforce distribution	Compare self-employed regular salaried casual share 1972-73 vs 2011-12 table	conceptual	N			
+2022	main	58/4/1	text	8	B	3	SA	8	India Pakistan strategies	Discuss briefly two similar development strategies of India and Pakistan	conceptual	N			
+2022	main	58/4/1	text	9	A	3	SA	1	Circular flow of income	Explain phases of circular flow of income	conceptual	Y	1	Nominal from real GDP	OR: real GDP 300 crore price index 110 find nominal GDP
+2022	main	58/4/1	text	10	A	3	SA	3	Investment multiplier	Working of multiplier with change in investment 4000 crore and MPC 0.5	numerical	N			
+2022	main	58/4/1	text	11	A	5	LA	3	Deficient demand	Explain deficient demand and how government spending policy corrects it	conceptual	N			
+2022	main	58/4/1	text	12	A	5	LA	1	Income vs expenditure method	Show national income is equal by income and expenditure methods using given data with missing items	numerical	Y	1	Operating surplus and NFIA	OR: compute operating surplus from GDPfc 650 (2); three components of NFIA (3)
+2022	main	58/4/1	text	13	B	5	CASE	7	NITI Aayog SDG urban index	Passage on NITI Aayog SDG Urban Index: two steps for sustainable development (2); explain ranking scale (3)	conceptual	N			sub-parts a,b both compulsory; some Hindi/English glitches
+2022	main	58/5/1	text	1	A	2	VSA	1	Factor income vs transfer income	Distinguish factor income from transfer income	recall	Y	1	Domestic vs national income	OR: distinguish domestic income and national income
+2022	main	58/5/1	text	2	A	2	VSA	3	Autonomous investment calculation	Justify autonomous investment 300 given autonomous consumption 100 MPC 0.6 equilibrium income 2000	numerical	Y	3	MPS from equilibrium	OR: find MPS given Y=4400 autonomous consumption 1000 investment 70
+2022	main	58/5/1	text	3	A	2	VSA	3	Consumption function intercept	Justify that consumption curve of involuntarily unemployed starts above zero at zero income	conceptual	N			English of Q3 and Q4 from Hindi/English mix
+2022	main	58/5/1	text	4	B	2	VSA	7	Health and well-being	Justify that health is a yardstick of human well-being	conceptual	N			
+2022	main	58/5/1	text	5	B	2	VSA	7	Sector-wise employment trend	Compare primary secondary tertiary employment share 1999-2000 vs 2011-12	conceptual	Y	7	Who is a worker	OR: can salon owner temporarily absent through injury be called worker
+2022	main	58/5/1	text	6	A	3	SA	1	Items in domestic income treatment	How Japanese tourist payment and broker commission on second hand goods are treated in domestic income	conceptual	Y	1	GDP and welfare	OR: GDP loses significance as welfare indicator when income distribution unequal
+2022	main	58/5/1	text	7	B	3	SA	7	Women health in India	Defend or refute that womens health is a major concern in India	conceptual	N			
+2022	main	58/5/1	text	8	A	3	SA	3	Income tax exemption deficient demand	Impact of raising income tax exemption limit 2 to 2.5 lakh under deficient demand	conceptual	N			also 4
+2022	main	58/5/1	text	9	B	3	SA	8	Liberty indicator	Define liberty indicator with example and state its importance	recall	N			
+2022	main	58/5/1	text	10	B	3	SA	8	India Pakistan strategies	Explain two similar development strategies chosen by India and Pakistan	recall	N			
+2022	main	58/5/1	text	11	A	5	LA	3	Multiplier and MPC	Explain with numerical example that investment multiplier and MPC are directly related	numerical	N			
+2022	main	58/5/1	text	12	A	5	LA	1	Operating surplus	Compute operating surplus from NDPfc and rent interest profit data (3); fixed vs inventory investment (2)	numerical	Y	1	Compensation of employees	OR: compute COE from wages PF contributions etc (3); stock vs flow (2)
+2022	main	58/5/1	text	13	B	5	CASE	7	Sustainable development green investment	Passage on green investment: two steps for sustainable development in India (3); two factors straining carrying capacity (2)	conceptual	N			
+2022	compartment	58/6/1	text	1	A	2	VSA	1	Consumption vs capital goods	Distinguish consumption goods from capital goods	recall	Y	1	Domestic territory national income	OR: defend or refute that national income counts only factor income earned within domestic territory;English of 1b partly lost, read from Hindi
+2022	compartment	58/6/1	text	2	B	2	VSA	7	Worker population ratio	Explain meaning of worker-population ratio	recall	Y	7	Health infrastructure challenges	OR: two emerging challenges in health infrastructure
+2022	compartment	58/6/1	text	3	A	2	VSA	3	MPC from zero savings	At zero savings income 100 crore autonomous consumption 40 crore find MPC	numerical	N			
+2022	compartment	58/6/1	text	4	A	2	VSA	3	Effective demand	State meaning of effective demand	recall	Y	3	Voluntary vs involuntary unemployment	OR: distinguish voluntary and involuntary unemployment
+2022	compartment	58/6/1	text	5	B	2	VSA	7	Air quality index	Agree that maintaining air quality index is need of the hour with reasons (statement partly lost)	conceptual	Y	7	Mini-hydel plants	OR: two advantages of mini-hydel plants;English of 5a partly lost
+2022	compartment	58/6/1	text	6	A	3	SA	1	GVA at market price	Calculate GVA at market price from depreciation sales stock change exports and intermediate goods	numerical	Y	1	Precautions expenditure method	OR: two precautions in expenditure method of national income
+2022	compartment	58/6/1	text	7	B	3	SA	8	Population growth China Pakistan	Compare population and annual growth rate of China 1371m 0.5% and Pakistan 188m 2.1%	conceptual	N			
+2022	compartment	58/6/1	text	8	A	3	SA	2	Bank rate and credit demand	Effect of fall in bank rate on demand for credit	conceptual	N			
+2022	compartment	58/6/1	text	9	B	3	SA	7	Extraction vs regeneration rate	Consequences when extraction rate exceeds regeneration rate (carrying capacity falls)	conceptual	Y	7	Non-conventional energy advantages	OR: two advantages of non-conventional energy sources;English of 9a partly lost
+2022	compartment	58/6/1	text	10	B	3	SA	8	Pakistan slow growth poverty	Two reasons for slow growth and re-emergence of poverty in Pakistan	recall	N			
+2022	compartment	58/6/1	text	11	B	5	LA	7	Health and infrastructure	Health as source of human capital formation (2); infrastructure contribution to economic development with reasons (3)	conceptual	N			two compulsory parts 2+3 (Hindi shows no OR); English partly lost
+2022	compartment	58/6/1	text	12	A	5	LA	3	Fiscal measures deficient demand	Explain two fiscal measures to correct deficient demand	conceptual	N			
+2022	compartment	58/6/1	text	13	A	5	CASE	3	GDP recovery passage	Passage on India 2021-22 recovery: percentage change in real GDP (2); two variables positive after pandemic (2); define real GDP (1)	numerical	N			sub-parts 2+3 compulsory; also 1
+2023	main	58/1/1	text	1	A	1	MCQ	2	Primary and secondary deposits	Two statements on primary deposits (cash from public) and secondary deposits (from bank credit); judge truth	recall	N			
+2023	main	58/1/1	text	2	A	1	MCQ	1	National income at market vs factor cost	Fill blank: gap between NI at market price and at factor cost	recall	Y	1	Circular flow real flow	OR: identify diagram showing only the real flow between firms and households
+2023	main	58/1/1	text	3	A	1	MCQ	2	Bank rate	Rate at which commercial banks borrow from RBI for long-term needs	recall	N			
+2023	main	58/1/1	text	4	A	1	MCQ	5	Autonomous transactions BoP	Two statements: World Bank borrowing to finance BoP deficit in capital account; autonomous transactions independent of BoP	recall	N			
+2023	main	58/1/1	text	5	A	1	MCQ	2	Functions of central bank	News of RBI fining cooperative banks for rule violation; identify central bank function	conceptual	N			News report partly lost in text; read from marking scheme
+2023	main	58/1/1	text	6	A	1	MCQ	3	Saving function from multiplier	Multiplier 4 and dissavings 60; pick correct saving function	numerical	Y	3	Investment multiplier	OR: multiplier for consumption function C=205+0.9Y
+2023	main	58/1/1	text	7	A	1	AR	3	Average propensity to consume	Assertion APC above one before break-even; reason APC is total consumption over total income	conceptual	N			
+2023	main	58/1/1	text	8	A	1	MCQ	5	Balance of trade	Trade deficit 50000 crore with visible imports five times exports; find exports	numerical	Y	5	Gifts and remittances in BoP	OR: side and account where gifts sent abroad are recorded
+2023	main	58/1/1	text	9	A	1	MCQ	3	MPC plus MPS equals one	Identify true relation between MPC and MPS	recall	N			
+2023	main	58/1/1	text	10	A	1	MCQ	3	Voluntary unemployment	Able-bodied person unwilling to work at existing wage; name the situation	recall	N			
+2023	main	58/1/1	text	11	A	3	SA	1	Value added vs final value of output	Distinguish value addition from final value of output	recall	Y	1	Value added by firm	OR: compute firm A value added from purchases sales imports and stock change
+2023	main	58/1/1	text	12	A	3	SA	5	Exchange rate and supply of foreign exchange	Agree or not: positive link between exchange rate and supply of foreign exchange, justify	conceptual	N			
+2023	main	58/1/1	text	13	A	4	SA	3	Savings investment adjustment	Describe adjustment mechanism when ex-ante savings are less than ex-ante investment	conceptual	N			
+2023	main	58/1/1	text	14	A	4	SA	2	Repo rate hike	News of RBI raising benchmark lending rate by 140 basis points; identify likely cause and consequences	conceptual	N			News text partly lost; rate hike read from Hindi
+2023	main	58/1/1	text	15	A	4	SA	2	Government bank function of central bank	Explain central bank as banker to the government	recall	Y	2	Reserve ratio and credit creation	OR: numerical example of effect of higher reserve ratio on credit creation
+2023	main	58/1/1	text	16	A	6	LA	1	National income vs domestic income	Two compulsory statements: NI always above domestic income; expenditure GDP counts only residents spending	conceptual	N			two parts of 3 marks each both compulsory (no OR in Hindi text); English partly lost
+2023	main	58/1/1	text	17	A	6	LA	4	Revenue and capital receipts	Classify budget rupee diagram items into revenue and capital receipts; revenue vs fiscal deficit (4+2)	conceptual	Y	4	Primary deficit	OR: compute primary deficit from data (3); explain economic stability function of budget (3)
+2023	main	58/1/1	text	18	B	1	MCQ	6	Commercialisation of agriculture British rule	Two statements: commercialisation caused famines 1875-1900; India began exporting food grains	recall	N			colonial-era topic; mapped to unit 6 as nearest
+2023	main	58/1/1	text	19	B	1	MCQ	7	Minimum support price	Two statements on MSP buffer stock and protection against price fall	recall	Y	6	Import substitution and licensing	OR: pick incorrect statement among import substitution license policy Russian model small industries; MSP assigned to rural development unit
+2023	main	58/1/1	text	20	B	1	MCQ	7	Mini-hydel plants	Why mini-hydel plants are environment friendly; pick valid reasons	recall	N			
+2023	main	58/1/1	text	21	B	1	MCQ	8	Great Leap Forward	Fill blank: GLF campaign in China focused on	recall	Y	8	Regional and global economic groups	OR: which group India is not a member of among EU BRICS G20 SAARC
+2023	main	58/1/1	text	22	B	1	MCQ	7	Human capital formation programmes	Fill blank: a government programme is not an attempt to increase which item (human capital, input use, GDP growth, vocational spread)	conceptual	N			programme name lost in text
+2023	main	58/1/1	text	23	B	1	MCQ	8	Great Proletarian Cultural Revolution	Identify movement of Mao 1966-76 sending students and professionals to learn in rural areas	recall	N			
+2023	main	58/1/1	text	24	B	1	MCQ	8	Service sector and life expectancy comparison	Two statements: services lead in India and Pakistan; China has highest life expectancy among neighbours	recall	N			
+2023	main	58/1/1	text	25	B	1	MCQ	7	Regular workers	Workers on permanent payroll of employer are called	recall	Y	7	Jobless growth	OR: why jobless growth leads to unemployment
+2023	main	58/1/1	text	26	B	1	MCQ	7	Diversification of agricultural production	Term for producing varied crops instead of one	recall	N			
+2023	main	58/1/1	text	27	B	1	MCQ	8	Five year plans India Pakistan China	Two statements: India first plan 1951; all three adopted planning as core strategy	recall	N			
+2023	main	58/1/1	text	28	B	3	SA	7	Environmental challenge from picture	Interpret given picture in terms of a current environmental challenge	diagram/graph	N			picture not in text; marking scheme answer is deforestation; alternate question for visually impaired candidates
+2023	main	58/1/1	text	29	B	3	SA	7	Rural banking role	Critically evaluate rural banking system in rural development	conceptual	Y	7	Human capital expenditure type	OR: identify expenditure type by doctor who moved to town for better income that built human capital
+2023	main	58/1/1	text	30	B	4	SA	8	Pakistan slow growth and poverty	Explain reasons for slow growth and return of poverty in Pakistan	conceptual	N			
+2023	main	58/1/1	text	31	B	4	SA	6	License Raj	Rationale behind licence raj under Industrial Policy Resolution 1956 (3); define multilateral trade (1)	conceptual	N			two compulsory parts 3+1; multilateral trade part may fit unit 8 or 6
+2023	main	58/1/1	text	32	B	4	SA	7	Self-employed and underemployment	Say whether a statement on jobs is true or false with reasons; OR suggest two measures for productive employment of self-employed	conceptual	Y	7	Productive employment for self-employed	OR: two measures to ensure more productive employment for self-employed; statement in part a lost in text
+2023	main	58/1/1	text	33	B	6	LA	7	Women in regular salaried jobs	Why fewer women in regular salaried work (3); human capital vs physical capital (3)	conceptual	Y	7	Sustainable development strategy	OR: one strategy for sustainable development (3); importance of microcredit in rural India (3)
+2023	main	58/1/1	text	34	B	6	CASE	2	Digital banking NITI Aayog	Passage on digital banking licensing: body replaced by NITI Aayog and its chair (2); two advantages of digital banking (4)	conceptual	N			also 6 for NITI Aayog; both parts compulsory
+2022	main	58/1/1	image	1	A	2	VSA	1	Positive and negative externalities	Distinguish positive from negative externalities with an example	recall	Y	1	Stock and flow variables	OR: distinguish stock variables from flow variables with example
+2022	main	58/1/1	image	2	A	2	VSA	3	MPC at higher income	Justify that people at higher income levels generally have lower MPC	conceptual	N			
+2022	main	58/1/1	image	3	B	2	VSA	7	Global warming effects	State two harmful effects of global warming	recall	Y	7	Sustainable development advantages	OR: two advantages of sustainable development
+2022	main	58/1/1	image	4	A	2	VSA	3	Equilibrium income	Autonomous investment 2500 crore and C=1000+0.8Y; find equilibrium income	numerical	Y	3	Investment multiplier	OR: MPC 0.75 and change in investment 20000 crore; find change in income
+2022	main	58/1/1	image	5	B	2	VSA	7	Infrastructure composition and income	Agree or not that infrastructure needs change as income rises	conceptual	N			
+2022	main	58/1/1	image	6	A	3	SA	1	Nominal from real GDP	Real GDP 500 crore and price index 125; find nominal GDP	numerical	Y	1	Items excluded from national income	OR: say with reasons which of share purchase embassy salaries abroad and depreciation are excluded from national income
+2022	main	58/1/1	image	7	B	3	SA	8	India Sri Lanka health comparison	Compare health of India and Sri Lanka using any two indicators from given table	conceptual	N			
+2022	main	58/1/1	image	8	A	3	SA	3	Investment multiplier	Explain working of investment multiplier with a hypothetical example	conceptual	N			
+2022	main	58/1/1	image	9	A	5	LA	1	GNP at factor cost	Compute GNPfc from compensation rent profits depreciation taxes subsidies NFIA mixed income (3); rent vs royalty (2)	numerical	Y	1	NVA at factor cost	OR: compute NVAfc for a farm from rice sales tractor purchase and subsidy (3); value of output vs value addition (2)
+2022	main	58/1/1	image	10	A	5	LA	3	Monetary measures for deficient demand	State and discuss two monetary policy measures to fight deficient demand after Covid lockdown	conceptual	N			also 2
+2022	main	58/1/1	image	11	B	5	LA	7	Indian system of medicine and casualisation	Agree that government revived Indian medicine (2); casualisation of workforce as perennial problem (3)	conceptual	N			two compulsory parts 2+3
+2022	main	58/1/1	image	12	B	3	CASE	8	China economic slowdown passage	From Bloomberg passage on China slowdown: state and describe two causes of the slowdown	conceptual	N			Q12 and Q13 share one passage
+2022	main	58/1/1	image	13	B	3	CASE	8	China economic slowdown passage	From same passage: explain two measures you would advise as China's economic adviser	conceptual	N			Q12 and Q13 share one passage
+2022	main	58/3/1	image	1	A	2	VSA	1	Negative NFIA	State when net factor income from abroad is negative	recall	Y	1	Retained earnings	OR: meaning of retained earning
+2022	main	58/3/1	image	2	A	2	VSA	3	MPS and autonomous consumption	From income-savings schedule find MPS at income 150 crore (1) and autonomous consumption (1)	numerical	Y	3	Investment multiplier	OR: 75 percent of extra income spent on consumption and investment up 1000 crore; find total rise in income
+2022	main	58/3/1	image	3	A	2	VSA	3	Excess demand and employment	Defend or refute that excess demand creates more job opportunities	conceptual	N			
+2022	main	58/3/1	image	4	B	2	VSA	7	Women participation urban vs rural	Explain why women participation rate is lower in urban than rural India	conceptual	Y	7	Infrastructure and development	OR: agree that infrastructure contributes directly to economic development
+2022	main	58/3/1	image	5	B	2	VSA	7	Public transport and sustainable development	Explain how promoting public transport helps sustainable development	conceptual	N			
+2022	main	58/3/1	image	6	A	3	SA	1	Items in national income estimation	Treatment of indirect taxes paid by a firm (1.5) and purchases by foreign tourists (1.5)	conceptual	Y	1	GDP deflator	OR: compute and analyse GDP deflator from nominal GDP 6.5 and 9 and real GDP 6.5 and 7.2
+2022	main	58/3/1	image	7	B	3	SA	7	Bio-composting	Explain how bio-composting helps achieve sustainable development objectives	conceptual	N			
+2022	main	58/3/1	image	8	B	3	SA	8	Great Leap Forward problems	Explain briefly the problems faced by China Great Leap Forward campaign	recall	N			
+2022	main	58/3/1	image	9	B	3	SA	8	Population growth India China	Compare and analyse 2015 population growth rates India 1.2 percent and China 0.5 percent	conceptual	N			
+2022	main	58/3/1	image	10	A	3	SA	2	Bank rate and credit demand	Explain effect of a bank rate rise on demand for credit	conceptual	N			
+2022	main	58/3/1	image	11	A	5	LA	1	NVA at factor cost	Compute NVAfc from price units sold excise duty depreciation stock change inputs (3); why final and intermediate goods are distinguished (2)	numerical	Y	1	Externalities	OR: externalities with example (3); why exports are not part of NFIA (2)
+2022	main	58/3/1	image	12	A	5	LA	3	Monetary tools against inflation	State and discuss any two monetary tools to control inflationary pressure	conceptual	N			also 2
+2022	main	58/3/1	image	13	B	5	CASE	7	PM Gati Shakti infrastructure	Passage on PM Gati Shakti: meaning of infrastructure (2); two objectives of the scheme (3)	conceptual	N			sub-parts 2+3 both compulsory
+2023	main	58/2/1	image	1	A	1	MCQ	4	Disinvestment receipts	Disinvestment proceeds of 65000 crore classified as which receipt and effect on government assets	conceptual	N			
+2023	main	58/2/1	image	2	A	1	AR	5	Autonomous transactions and BoP surplus	Assertion BoP surplus when autonomous receipts exceed payments; reason autonomous items depend on BoP difference	conceptual	N			
+2023	main	58/2/1	image	3	A	1	MCQ	3	Induced consumption	Two statements on induced consumption and its direct link with income	recall	N			
+2023	main	58/2/1	image	4	A	1	MCQ	2	Demand deposits and M1	Teacher describes deposits in M1 payable on demand; identify deposit type	recall	N			
+2023	main	58/2/1	image	5	A	1	MCQ	5	Foreign portfolio investment in BoP	Net FPI outflow of 15.2 billion dollars; account and side where recorded	conceptual	N			
+2023	main	58/2/1	image	6	A	1	MCQ	1	GDP and GVA statements	Two statements on GDP as sum of final market values and GVA at market price	recall	Y	1	Circular flow real flow	OR: identify type of flow marked B and D in circular flow figure; figure for part B not viewed; answer real flow from marking scheme
+2023	main	58/2/1	image	7	A	1	MCQ	5	Balance of trade	Visible exports and imports in 2020 and 2021; change in balance of trade	numerical	N			
+2023	main	58/2/1	image	8	A	1	MCQ	4	Surplus budget objective	Surplus budget to curb rising prices serves which budget objective	conceptual	N			
+2023	main	58/2/1	image	9	A	1	AR	3	APC at break-even income	Assertion APC is zero at break-even; reason APC plus APS equals one	conceptual	Y	3	Effective demand	OR: level of aggregate demand matched by supply; fill blank
+2023	main	58/2/1	image	10	A	1	MCQ	2	Legal tender money	Which items issued by RBI act as legal tender in India	recall	Y	2	Monetary policy formulation	OR: which body formulates monetary policy
+2023	main	58/2/1	image	11	A	3	SA	1	NDP at factor cost	Compute NDPfc by expenditure method from consumption investment exports imports net indirect taxes and depreciation	numerical	N			
+2023	main	58/2/1	image	12	A	3	SA	5	Flexible exchange rate system	Justify that central bank does not intervene under flexible exchange rates	conceptual	Y	5	Depreciation and exports	OR: impact of home currency depreciation on exports
+2023	main	58/2/1	image	13	A	4	SA	2	Credit creation	Prove with numerical example that credit creation ends when required reserves equal initial deposits	numerical	N			
+2023	main	58/2/1	image	14	A	4	SA	3	Aggregate demand above supply	Explain effect of ex-ante AD exceeding AS on output income and employment	conceptual	Y	3	Investment multiplier	OR: MPC rises 75 to 90 percent and investment change 1000 crore; find rise in income
+2023	main	58/2/1	image	15	A	4	SA	4	Direct and indirect taxes	Distinguish direct from indirect taxes with examples	recall	N			
+2023	main	58/2/1	image	16	A	6	LA	1	GDP and welfare	Agree that some welfare goods are not in GDP (3); final vs intermediate goods with examples (3)	conceptual	Y	1	Real vs nominal GDP	OR: real vs nominal GDP with numerical example (4); meaning of normal resident (2)
+2023	main	58/2/1	image	17	A	6	CASE	2	Repo rate hike passage	RBI raised repo rate 50 basis points to 5.9 percent: define repo rate (1); recent change (1); justify as anti-inflation tool (4)	conceptual	N			sub-parts 1+1+4 all compulsory
+2023	main	58/2/1	image	18	B	1	MCQ	6	Foreign trade under colonial rule	Pick statement not true about foreign trade in colonial period	recall	N			colonial-era topic; mapped to unit 6 as nearest
+2023	main	58/2/1	image	19	B	1	MCQ	7	Agricultural marketing	Fill blank: process from sowing to sale of produce	recall	Y	7	Self help groups	OR: micro finance system that empowered women
+2023	main	58/2/1	image	20	B	1	AR	7	Human capital traded services	Assertion human capital not traded but services are; reason it is intangible	conceptual	Y	7	Social benefits of human capital	OR: fill blank on private and social benefits of human capital
+2023	main	58/2/1	image	21	B	1	MCQ	8	Economic reforms China and India	Two statements: China reformed on its own without pressure; Indian reforms worsened all indicators	recall	N			also 6
+2023	main	58/2/1	image	22	B	1	MCQ	7	Golden Revolution	Pick item that was not a benefit of Golden Revolution	recall	N			
+2023	main	58/2/1	image	23	B	1	MCQ	6	Colonial period events and years	Choose incorrect pair among railways TISCO census Suez Canal and years	recall	N			colonial-era topic; mapped to unit 6 as nearest
+2023	main	58/2/1	image	24	B	1	MCQ	8	Great Leap Forward	Fill blank: China 1958 campaign for mass industrialisation	recall	Y	8	Liberty indicator	OR: measure of democratic participation in decisions
+2023	main	58/2/1	image	25	B	1	MCQ	7	Carrying capacity	Extraction below regeneration rate means environment operates within what limit	recall	N			
+2023	main	58/2/1	image	26	B	1	MCQ	8	Population China one-child policy	Two statements: China largest and densest; one-child policy cut growth rate	recall	N			
+2023	main	58/2/1	image	27	B	1	MCQ	8	GDP growth India China Pakistan	From table of 1980-90 and 2015-17 growth, pick incorrect statement	conceptual	N			
+2023	main	58/2/1	image	28	B	3	SA	7	Climate change strategies from picture	Using picture of wind and solar power, discuss two strategies against environmental degradation	diagram/graph	N			picture-based
+2023	main	58/2/1	image	29	B	3	SA	7	Agricultural diversification	Explain two advantages of diversification in agriculture	conceptual	Y	7	Government role in education and health	OR: agree that active government intervention is essential in education and health
+2023	main	58/2/1	image	30	B	4	SA	6	Green Revolution merits demerits	Discuss two merits and two demerits of Green Revolution	conceptual	N			
+2023	main	58/2/1	image	31	B	4	CASE	8	HDI indicators India China Pakistan	From human development table: identify an income and a health indicator (2); compare India and China on one (2)	conceptual	N			data-table question with two compulsory parts
+2023	main	58/2/1	image	32	B	4	SA	7	On-the-job training	Justify that on-the-job training expenditure builds human capital	conceptual	Y	7	Organic farming	OR: two advantages and two limitations of organic farming
+2023	main	58/2/1	image	33	B	6	LA	7	Worker population ratio	Define worker population ratio and usefulness (3); employment status of Mr Rishi with zero marginal productivity (3)	conceptual	Y	7	Women as workers and jobless growth	OR: can Kavya unpaid on family farm be a worker (3); gap between GDP and jobs in late 1990s (3)
+2023	main	58/2/1	image	34	B	6	CASE	6	1991 reforms passage	Passage on 1991 reforms: two reasons for initiating reforms (2); key stabilisation and structural initiatives and objectives (4)	conceptual	N			both parts compulsory
+2023	main	58/3/1	text	1	A	1	MCQ	3	Consumption and saving function	Two statements: saving function derivable from consumption function; consumption curve starts at origin	conceptual	N			
+2023	main	58/3/1	text	2	A	1	MCQ	5	Trade deficit and oil price	Effect on trade deficit when international crude oil price falls	conceptual	N			
+2023	main	58/3/1	text	3	A	1	MCQ	2	Functions of RBI	Identify which is not an RBI function (preparing annual budget)	recall	N			
+2023	main	58/3/1	text	4	A	1	MCQ	5	BoP recording of transactions	Gold import from Dubai and FII outflow: debit/credit side recording statements	conceptual	N			
+2023	main	58/3/1	text	5	A	1	MCQ	1	Stock and flow variables	Two statements on stock vs flow variables	recall	Y	1	Identify flow variable	OR: pick the flow variable among four items
+2023	main	58/3/1	text	6	A	1	MCQ	3	Investment multiplier	Multiplier 5, dissavings 100 crore: find savings at income 1400 crore	numerical	Y	3	Range of multiplier	OR: range of investment multiplier values
+2023	main	58/3/1	text	7	A	1	MCQ	2	Monetary policy instruments	Which measures a central bank takes to reduce money supply	conceptual	N			Q7 stem partly read from marking scheme
+2023	main	58/3/1	text	8	A	1	MCQ	5	Sources of foreign exchange supply	Identify which is not a source of forex supply for India	recall	Y	5	BoP transaction types match	OR: match columns on autonomous/accommodating transactions; marking scheme gives 1 mark to all
+2023	main	58/3/1	text	9	A	1	AR	3	Ex-ante saving and investment	A: ex-ante S and I never equal; R: AD may differ from AS at equilibrium	conceptual	N			Marking scheme gives 1 mark to all candidates
+2023	main	58/3/1	text	10	A	1	AR	3	Average propensity to consume	A: APC never zero or negative; R: APC independent of income	conceptual	N			
+2023	main	58/3/1	text	11	A	3	SA	1	Value of output vs value added	Differentiate value of output and value added	conceptual	Y	1	Depreciation	OR: justify that depreciation is fall in asset value from expected obsolescence
+2023	main	58/3/1	text	12	A	3	SA	5	Flexible exchange rate determination	Discuss how exchange rate is determined under flexible regime	conceptual	N			
+2023	main	58/3/1	text	13	A	4	SA	3	Equilibrium income numerical	C=100+0.75Y, I=200: equilibrium income, AD at equilibrium, MPS	numerical	N			
+2023	main	58/3/1	text	14	A	4	SA	2	Repo rate and monetary policy	RBI raised repo rate 50 bps: nature of measure and rationale	conceptual	Y	3	Deficient demand effects	OR: effects of deficient demand in short run
+2023	main	58/3/1	text	15	A	4	SA	2	Credit creation process	Explain credit creation by banks with numerical example	numerical	N			
+2023	main	58/3/1	text	16	A	6	LA	4	Objectives of government budget	Taxing luxuries more: redistribution objective; two non-tax receipts	conceptual	Y	4	Capital and revenue expenditure	OR: defence spending as capital vs revenue expenditure; meaning of fiscal deficit
+2023	main	58/3/1	text	17	A	6	CASE	1	PFCE and GDP	Passage on PFCE nominal and real trends, share in GDP; justify PFCE as determinant of GDP	conceptual	N			
+2023	main	58/3/1	text	18	B	1	AR	6	Public sector role after independence	A: public sector prominent for huge investment in industry; R: industry is backbone	conceptual	N			
+2023	main	58/3/1	text	19	B	1	MCQ	6	Full form of NITI Aayog	Identify full form of NITI	recall	Y	6	Mixed economy	OR: economy with public and private ownership is called mixed
+2023	main	58/3/1	text	20	B	1	MCQ	8	Cultural Revolution China	Identify the Mao movement 1966-76 of learning from rural life	recall	Y	8	China reforms communes and SEZs	OR: two statements on communes and SEZs in China
+2023	main	58/3/1	text	21	B	1	MCQ	7	Microcredit and rural development	Role of micro credit programmes in rural development	recall	Y	7	Green revolution rural credit	OR: revolution that diversified rural credit to production lending
+2023	main	58/3/1	text	22	B	1	MCQ	8	Pakistan economic slowdown causes	Identify which is not a reason for slowdown and poverty in Pakistan	recall	N			
+2023	main	58/3/1	text	23	B	1	MCQ	7	Human capital and growth	Which does not show direct link between human capital and growth	conceptual	N			
+2023	main	58/3/1	text	24	B	1	AR	8	Gender indicators	A: low child mortality better gender indicator; R: son preference in India Pakistan China	conceptual	N			
+2023	main	58/3/1	text	25	B	1	MCQ	7	Montreal Protocol	Which agreement banned CFC use	recall	Y	7	Herman Daly sustainable steps	OR: which is not an essential step per Herman Daly
+2023	main	58/3/1	text	26	B	1	AR	7	Poverty removal and employment	A: govt can cut unemployment via poverty programmes; R: they generate employment	conceptual	N			
+2023	main	58/3/1	text	27	B	1	MCQ	8	One child policy China	Two statements on one-child policy and gender ratio	conceptual	N			
+2023	main	58/3/1	text	28	B	3	SA	7	Worker population ratio	Define worker-population ratio and give significance	recall	Y	7	Human capital vs human development	OR: distinguish human capital and human development
+2023	main	58/3/1	text	29	B	3	SA	7	Agricultural marketing	How a well-structured agricultural marketing system raises farmers income	conceptual	N			
+2023	main	58/3/1	text	30	B	4	SA	8	Sectoral growth India China	Compare agriculture industry service growth India vs China 1980-90 and 2011-15 table	conceptual	N			Table read from marking scheme and Hindi page
+2023	main	58/3/1	text	31	B	4	SA	6	Reforms impact on agriculture	Do you agree reforms 1991 harmed agriculture; give arguments	conceptual	Y	6	British industrial policy and plan goals	OR: two shortfalls of British industrial policy; four goals of five year plans
+2023	main	58/3/1	text	32	B	4	SA	1	True false with reasons	(a) homemaker work not in GDP; (b) shift from informal to formal sector	conceptual	N			also 7
+2023	main	58/3/1	text	33	B	6	LA	7	Education and rural banking	Role of education in development; importance of rural banking	conceptual	Y	7	Casual labourer education commission sustainable development	OR: casual wage labourer; Education Commission 1964-66 recommendation; strategy from image
+2023	main	58/3/1	text	34	B	6	CASE	6	Industrial growth Second plan	Passage on industrial growth: Second Plan period, Mahalanobis, two reasons for growth	recall	N			
+2023	main	58/4/1	text	1	A	1	MCQ	3	Investment and ex-post equality	Two statements: investment definition; ex-post investment equals ex-post saving at equilibrium	conceptual	N			
+2023	main	58/4/1	text	2	A	1	MCQ	5	BoP loan from abroad	Loan received from foreign company: which side of which BoP account	conceptual	N			
+2023	main	58/4/1	text	3	A	1	MCQ	2	Open market operations	RBI sells or buys government securities to change money stock	conceptual	N			
+2023	main	58/4/1	text	4	A	1	MCQ	5	BoP always balanced	Statements: BoP balanced in accounting sense; autonomous transactions restore balance	conceptual	N			
+2023	main	58/4/1	text	5	A	1	MCQ	1	Circular flow of income	Fill blanks in circular flow figure with factor and consumption items	diagram/graph	Y	1	Operating surplus components	OR: which item operating surplus does not include
+2023	main	58/4/1	text	6	A	1	MCQ	3	Investment multiplier	MPS 0.5: find multiplier	numerical	Y	3	Investment multiplier	OR: income rises 3000 crore when investment rises 1200 crore, find multiplier
+2023	main	58/4/1	text	7	A	1	MCQ	2	Demand deposits	Which items demand deposits include	recall	N			Marking scheme lists (c) or (d) as accepted
+2023	main	58/4/1	text	8	A	1	MCQ	5	Depreciation of currency	Two statements on effects of rupee depreciation on exports and dollar purchasing power	conceptual	Y	5	Invisible items in BoP	OR: identify intangible BoP item (software exports)
+2023	main	58/4/1	text	9	A	1	AR	3	Excess demand	A: excess demand does not raise real output; R: excess demand creates demand gap at full employment	conceptual	N			
+2023	main	58/4/1	text	10	A	1	AR	3	MPC and consumption curve	A: rich have lower MPC than poor; R: consumption curve has positive intercept	conceptual	N			
+2023	main	58/4/1	text	11	A	3	SA	1	National income from GDP	GDPmp 1100, NFIA 100, net indirect tax 150, NI 850: find depreciation	numerical	N			
+2023	main	58/4/1	text	12	A	3	SA	5	Managed floating exchange rate	Agree that central bank must intervene under managed floating; reasons	conceptual	Y	5	Trade balance vs current account surplus	OR: distinguish surplus in balance of trade and current account surplus
+2023	main	58/4/1	text	13	A	4	SA	3	Equilibrium income numerical	C=80+0.75Y, I=200: equilibrium income, consumption and saving	numerical	N			
+2023	main	58/4/1	text	14	A	4	SA	4	Deflation control by government	How taxation policy and public expenditure can control deflation	conceptual	N			
+2023	main	58/4/1	text	15	A	4	CASE	2	Central bank digital currency	Passage on e-Rupee: central bank function discussed, advantages of digital rupee	conceptual	N			
+2023	main	58/4/1	text	16	A	6	LA	1	Capital goods and national income terms	Machine purchased by firm always capital good, agree; define net exports, externalities, double counting	conceptual	N			Both parts (a) 3 and (b) 3 compulsory per header; also 3-mark part defines terms
+2023	main	58/4/1	text	17	A	6	LA	4	Redistribution objective of budget	Free foodgrains to BPL: budget objective; define revenue deficit and primary deficit	conceptual	Y	4	True false budget statements	OR: three statements true or false: reallocation via taxes, borrowing as revenue receipt, fiscal deficit inflationary
+2023	main	58/4/1	text	18	B	1	MCQ	6	Commercialisation of agriculture	British rule shifted production from food crops to cash crops	recall	N			
+2023	main	58/4/1	text	19	B	1	MCQ	6	Goals of planning	Identify option not a planning goal (luxury imports)	recall	Y	6	Sector share in 1951	OR: agriculture share of national income in 1951
+2023	main	58/4/1	text	20	B	1	MCQ	8	Reforms India Pakistan	Years economic reforms started in India vs Pakistan	recall	Y	8	India Pakistan comparison	OR: area where Pakistan is ahead of India (sanitation)
+2023	main	58/4/1	text	21	B	1	MCQ	7	Regulated markets	Markets set up to protect farmers from mandi malpractices	recall	N			
+2023	main	58/4/1	text	22	B	1	MCQ	8	China chronology	Order events: First Plan, Great Leap, Cultural Revolution, reforms	recall	N			
+2023	main	58/4/1	text	23	B	1	MCQ	7	Growth vs human capital	Two statements: economic growth meaning; human capital same as human development	conceptual	N			also 8
+2023	main	58/4/1	text	24	B	1	MCQ	8	Liberty indicators	Statements on liberty indicators and constitutional protection in India	recall	N			
+2023	main	58/4/1	text	25	B	1	MCQ	7	Carrying capacity	Meaning of carrying capacity of environment	recall	Y	7	Organic farming	OR: system restoring ecological balance
+2023	main	58/4/1	text	26	B	1	AR	7	Unemployment nature	A: unemployment in India multi-faceted; R: WPR indicator	conceptual	N			
+2023	main	58/4/1	text	27	B	1	AR	8	China Open Door Policy	A: China adopted Open Door policy; R: aimed at massive industrialisation	conceptual	N			
+2023	main	58/4/1	text	28	B	3	SA	7	Renewable energy picture	Interpret given picture of energy source relating to environmental challenges	diagram/graph	N			Picture not in text; read from marking scheme as renewable energy. diagram/graph item. Visually impaired alt asks one environmental challenge
+2023	main	58/4/1	text	29	B	3	SA	7	Formal sector employment	Defend or refute: create jobs in formal rather than informal sector	conceptual	Y	7	Diversification of rural livelihoods	OR: need for diversification of rural employment
+2023	main	58/4/1	text	30	B	4	SA	8	India China GDP composition	Compare sector shares of GVA 2018-19 from table	numerical	N			
+2023	main	58/4/1	text	31	B	4	SA	6	Financial sector reforms	Two liberalisation measures in financial sector after 1991	recall	N			
+2023	main	58/4/1	text	32	B	4	SA	7	Self-help groups	Justify SHGs help lending employment and women empowerment	conceptual	N			
+2023	main	58/4/1	text	33	B	6	CASE	7	Saansad Adarsh Gram Yojana	Passage on SAGY: objectives of the scheme and conditions for village selection	recall	N			Sub-parts read as 4+2 from header
+2023	main	58/4/1	text	34	B	6	LA	6	Land reforms and public sector	Need and types of land reforms; why public sector led industry	conceptual	Y	6	Industry in reform period	OR: why industrial sector performed poorly after reforms; bilateral vs multilateral trade
+2023	main	58/5/1	image	1	A	1	MCQ	2	Functions of money	Statement that money can be stored for future use: identify the function	recall	N			
+2023	main	58/5/1	image	2	A	1	MCQ	5	Managed floating exchange rate	RBI buys rupee in open market as rupee depreciates: which exchange rate system	conceptual	N			
+2023	main	58/5/1	image	3	A	1	MCQ	3	Aggregate demand components	Statements: AD components in two-sector economy; AD curve from origin	conceptual	N			
+2023	main	58/5/1	image	4	A	1	MCQ	5	BoP deficit meaning	Deficit in BoP means excess of autonomous payments over receipts	recall	N			
+2023	main	58/5/1	image	5	A	1	MCQ	1	Consumer capital goods and non-market	Match items: garden vegetables, taxi car, AC, scholarship with categories	conceptual	Y	1	Value added table	OR: complete table of value of output, intermediate consumption, value added for farmer baker retailer
+2023	main	58/5/1	image	6	A	1	MCQ	3	Multiplier and consumption function	Multiplier 4, autonomous consumption 30: pick consumption function	numerical	Y	3	MPC when income change equals saving change	OR: if rise in income equals rise in saving, MPC value
+2023	main	58/5/1	image	7	A	1	MCQ	2	Money supply M1	Statements on whether M1 includes demand deposits	recall	N			
+2023	main	58/5/1	image	8	A	1	MCQ	5	Exchange rate appreciation depreciation	Pound rises from 70 to 80 rupees: what happens to rupee value	conceptual	Y	5	Inflation and trade balance	OR: higher inflation in country X effect on its trade balance
+2023	main	58/5/1	image	9	A	1	AR	3	Full employment	A: full employment is absence of involuntary unemployment; R: all willing people get work at going wage	conceptual	N			
+2023	main	58/5/1	image	10	A	1	MCQ	3	Investment multiplier numerical	MPS 0.25, investment up 200 crore: rise in income	numerical	N			
+2023	main	58/5/1	image	11	A	3	SA	1	Real GDP growth	One good, 100 units at 50 and 110 units at 55: percent change in real GDP	numerical	N			
+2023	main	58/5/1	image	12	A	3	SA	5	Forex and BoP statements	True or false with reasons: dividend from abroad in current account; depreciation boosts exports	conceptual	Y	5	Autonomous vs accommodating transactions	OR: distinguish autonomous and accommodating BoP transactions
+2023	main	58/5/1	image	13	A	4	SA	3	Saving exceeds investment	Planned saving above planned investment: impact on income output employment	conceptual	N			
+2023	main	58/5/1	image	14	A	4	SA	2	Repo rate hike	RBI raised repo rate 50 bps: cause and consequences	conceptual	N			
+2023	main	58/5/1	image	15	A	4	SA	2	Central bank functions	Role of central bank as government agent and adviser	recall	Y	2	Reverse repo and credit creation	OR: reverse repo rate meaning and its use to control credit creation
+2023	main	58/5/1	image	16	A	6	LA	1	National income treatment items	Treat profits of foreign banks and upgradation expenditure; compute depreciation from GDPmp NFIA NIT NI	numerical	Y	1	Expenditure method and domestic income	OR: agree that expenditure method counts only residents spending; compute domestic income from data; each alternative split 3+3
+2023	main	58/5/1	image	17	A	6	CASE	4	Tax receipts picture and inequality	Pie chart of state and local tax revenue: classify tax and non-tax items; budget policy reducing inequality	conceptual	N			
+2023	main	58/5/1	image	18	B	1	MCQ	6	Stagnation under British rule	Cause of agricultural stagnation under British rule (land settlement)	recall	N			
+2023	main	58/5/1	image	19	B	1	MCQ	6	Green Revolution first phase	Crops limited in first phase of Green Revolution	recall	Y	6	Architect of Indian planning	OR: who is called architect of Indian planning
+2023	main	58/5/1	image	20	B	1	MCQ	8	China Cultural Revolution	Statements on Cultural Revolution timing and manufacturing-led growth in China	recall	Y	8	China Pakistan comparison	OR: identify incorrect statement on China Pakistan India
+2023	main	58/5/1	image	21	B	1	MCQ	7	NABARD	Apex institution for rural credit	recall	N			
+2023	main	58/5/1	image	22	B	1	AR	8	Pakistan growth in 1980s	A: Pakistan grew faster than India in 1980s; R: mixed structure with equal public private role	conceptual	N			
+2023	main	58/5/1	image	23	B	1	MCQ	7	Human capital formation problems	Which are problems of human capital formation in India (brain drain etc.)	recall	N			
+2023	main	58/5/1	image	24	B	1	MCQ	8	China SEZ and growth	Statements on SEZ policy bringing FDI and reforms year 1981	recall	N			
+2023	main	58/5/1	image	25	B	1	MCQ	7	Functions of environment	Identify incorrect function of environment (land degradation)	recall	N			
+2023	main	58/5/1	image	26	B	1	MCQ	7	Worker population ratio formula	Choose correct formula for worker-population ratio	recall	N			
+2023	main	58/5/1	image	27	B	1	MCQ	8	China Five Year Plan	Statements on China first plan year and socialist model	recall	N			
+2023	main	58/5/1	image	28	B	3	SA	7	Global warming picture	Interpret picture of sick earth with thermometer regarding environmental challenges	diagram/graph	N			cartoon picture based
+2023	main	58/5/1	image	29	B	3	SA	7	Disguised unemployment	Identify unemployment type in family with many workers but low income, explain paradox	conceptual	Y	7	Micro-credit role	OR: role of micro-credit in meeting poor credit needs
+2023	main	58/5/1	image	30	B	4	SA	8	India China GDP growth	Compare annual GDP growth 1980-90 and 2015-17 table for India and China	numerical	N			
+2023	main	58/5/1	image	31	B	4	SA	6	Privatisation and reforms	Meaning of privatisation; comment that reforms hurt agriculture	conceptual	Y	6	British infrastructure development	OR: two causes of infrastructure development under British rule
+2023	main	58/5/1	image	32	B	4	SA	7	Human capital true false	Productivity from human resource investment; rising population and quality of human capital	conceptual	N			
+2023	main	58/5/1	image	33	B	6	LA	7	Agri diversification and organic farming	Define agricultural diversification; organic farming and sustainable development	conceptual	Y	7	Women education and absorptive capacity	OR: need to promote female education; absorptive capacity of environment with example
+2023	main	58/5/1	image	34	B	6	CASE	6	WTO and food security	Passage on India asking WTO to relax rules for food grain exports: two WTO objectives; two food security steps	recall	N			also 7
+2023	compartment	58/C/1	text	1	A	1	MCQ	1	Real GDP and output flow	Meaning of rise in real GDP for goods and services flow	conceptual	N			
+2023	compartment	58/C/1	text	2	A	1	MCQ	4	Tax features	Statements: tax legally compulsory; direct taxes are capital receipts	recall	N			
+2023	compartment	58/C/1	text	3	A	1	MCQ	5	BoP deficit	BoP deficit is excess of autonomous payments over autonomous receipts	recall	Y	5	Managed floating	OR: central bank buys rupee as it falls: which exchange system (managed floating)
+2023	compartment	58/C/1	text	4	A	1	AR	4	Recovery of loans	A: loan recovery is revenue receipt; R: recovery reduces financial assets	conceptual	N			
+2023	compartment	58/C/1	text	5	A	1	MCQ	5	Balance of trade	Exports 600 and imports 450 crore: trade balance	numerical	Y	5	Remittances in BoP	OR: where remittances from abroad are recorded in BoP
+2023	compartment	58/C/1	text	6	A	1	MCQ	4	Direct tax incidence	Tax whose burden cannot be shifted is levied on income earners	recall	N			
+2023	compartment	58/C/1	text	7	A	1	MCQ	3	Deflationary gap	Figure with gap EF: identify it as deflationary gap	diagram/graph	Y	3	Deflationary gap	OR: AD short of full employment demand is called deflationary gap
+2023	compartment	58/C/1	text	8	A	1	MCQ	2	CRR and investment	Central bank action to encourage investment (cut CRR)	conceptual	N			
+2023	compartment	58/C/1	text	9	A	1	MCQ	3	Average propensity to consume	Meaning of APC as ratio of consumption to income	recall	N			
+2023	compartment	58/C/1	text	10	A	1	MCQ	3	Ex-ante saving	Statements on ex-ante saving and its link to income	conceptual	N			
+2023	compartment	58/C/1	text	11	A	3	SA	1	Consumption of fixed capital	GDPmp 5000, NI 3500, NFIA paid 450, NIT 400: find depreciation	numerical	Y	1	Precautions production method	OR: three precautions in production method of national income
+2023	compartment	58/C/1	text	12	A	3	SA	4	Revenue and primary deficit	Given tax revenue 47, non-tax 10, borrowings 32, interest 20: compute revenue and primary deficit	numerical	N			
+2023	compartment	58/C/1	text	13	A	4	SA	3	Multiplier and full employment	State meaning of investment multiplier and full employment	recall	Y	3	Ex-ante AD less than AS	OR: adjustment when ex-ante AD is below ex-ante AS
+2023	compartment	58/C/1	text	14	A	4	SA	3	Equilibrium income numerical	C=200+0.75Y, I=4000 crore: equilibrium income and consumption	numerical	N			
+2023	compartment	58/C/1	text	15	A	4	SA	5	Sources of forex supply	Explain two sources of supply of foreign exchange	conceptual	N			
+2023	compartment	58/C/1	text	16	A	6	LA	1	Domestic income and welfare	Meaning of domestic income; how income distribution affects welfare	conceptual	Y	1	NVAfc equals factor income	OR: show NVA at factor cost equals sum of factor incomes from long data list
+2023	compartment	58/C/1	text	17	A	6	LA	2	CRR hike and store of value	RBI raises CRR 4 to 4.5 percent: impact on credit creation; store of value function	conceptual	N			
+2023	compartment	58/C/1	text	18	B	1	MCQ	6	Impact of 1991 reforms	Statements on reforms giving growth to all sectors and agriculture	conceptual	N			
+2023	compartment	58/C/1	text	19	B	1	MCQ	7	Self employment	Worker using own resources is in self employment	recall	Y	7	Seasonal unemployment	OR: landowner idle part of year faces seasonal unemployment
+2023	compartment	58/C/1	text	20	B	1	MCQ	6	Features of planning policies	Which is not a feature of policy before 1991 (unrestricted foreign capital)	recall	N			
+2023	compartment	58/C/1	text	21	B	1	MCQ	7	Right to Education	Age group covered by RTE fundamental right	recall	N			
+2023	compartment	58/C/1	text	22	B	1	MCQ	7	Human capital externalities	Statements on benefits of human capital to society	conceptual	N			
+2023	compartment	58/C/1	text	23	B	1	MCQ	7	Agricultural diversification	What diversification includes: cropping pattern, allied activities, non-farm shift	recall	N			
+2023	compartment	58/C/1	text	24	B	1	AR	8	China life expectancy	A: China has highest life expectancy; R: India maternal mortality higher	conceptual	Y	8	China phased reforms	OR: reforms in later phases in industrial sector
+2023	compartment	58/C/1	text	25	B	1	MCQ	8	Pakistan nationalisation	Industries nationalised in Pakistan in 1970s (capital goods)	recall	N			
+2023	compartment	58/C/1	text	26	B	1	MCQ	8	Economic groups membership	India is not a member of which group (G-7)	recall	N			chapter uncertain, regional/global groups
+2023	compartment	58/C/1	text	27	B	1	MCQ	8	Sectoral contribution to GDP	India relies more on which sector (tertiary)	recall	N			chapter could also be 6
+2023	compartment	58/C/1	text	28	B	3	SA	7	Deforestation picture	Two ill-effects of deforestation shown in picture	diagram/graph	N			picture based; nature diagram/graph
+2023	compartment	58/C/1	text	29	B	3	SA	7	Casual workers	Justify casual workers face poor working conditions	conceptual	Y	7	Agricultural marketing obstacles	OR: two obstacles in agricultural marketing
+2023	compartment	58/C/1	text	30	B	4	SA	7	Information and migration spending	How expenditure on information and migration build human capital	conceptual	Y	7	Institutional credit objectives	OR: two objectives of institutional credit for farmers
+2023	compartment	58/C/1	text	31	B	4	SA	8	India Pakistan strategies	Agree that India and Pakistan adopted similar development strategies; reasons	conceptual	N			
+2023	compartment	58/C/1	text	32	B	4	SA	6	Agriculture before independence	Two reasons for backward agriculture at independence	recall	N			
+2023	compartment	58/C/1	text	33	B	6	LA	7	Horticulture and environment functions	Horticulture and rural development; two environment functions	conceptual	Y	7	Green vs Golden revolution	OR: distinguish green and golden revolution; three limits of organic farming
+2023	compartment	58/C/1	text	34	B	6	CASE	4	GST collections case	Passage on GST rise: why GST comprehensive indirect tax; buoyancy shows business recovery	conceptual	N			also 6; placed in Section B but content is taxation
+2024	main	58/1/1	text	1	A	1	MCQ	3	Consumption and MPC MPS	Statements: income rise always raises consumption proportionately; MPC equals MPS	conceptual	N			
+2024	main	58/1/1	text	2	A	1	MCQ	1	National income identities	Pick the correct equation among GDP NNP NDP relations	recall	N			
+2024	main	58/1/1	text	3	A	1	AR	3	Full employment	A: full employment is absence of involuntary unemployment; R: all willing people get work at going wage	conceptual	N			
+2024	main	58/1/1	text	4	A	1	MCQ	5	FII outflow in BoP	Net selling by FIIs of 309 crore: side and account of BoP	conceptual	N			
+2024	main	58/1/1	text	5	A	1	MCQ	2	Money supply M1	Identify incorrect features of M1 (held by central bank)	recall	N			
+2024	main	58/1/1	text	6	A	1	MCQ	3	Components of consumption	Keynesian household consumption: autonomous plus induced consumption	recall	N			
+2024	main	58/1/1	text	7	A	1	MCQ	2	Credit creation table	Fill missing deposits, loans and reserves with 20 percent ratio table	numerical	N			
+2024	main	58/1/1	text	8	A	1	MCQ	5	BoP surplus	Surplus in BoP means autonomous receipts exceed autonomous payments	recall	N			
+2024	main	58/1/1	text	9	A	1	MCQ	3	Investment multiplier	C=100+0.75Y, I=400: value of multiplier	numerical	N			
+2024	main	58/1/1	text	10	A	1	MCQ	5	Balance of trade numerical	Favourable trade balance 500, exports 1200, transfers 400: find imports	numerical	N			
+2024	main	58/1/1	text	11	A	3	SA	1	Net domestic product at factor cost	Expenditure data list with GDFCF 200 exports 50 government 320 CFC 35 etc: find NDPfc	numerical	Y	1	Externalities and operating surplus	OR: explain externalities with example; define operating surplus
+2024	main	58/1/1	text	12	A	3	SA	5	Fixed vs flexible exchange rate	Distinguish fixed and flexible exchange rate systems	conceptual	N			
+2024	main	58/1/1	text	13	A	4	SA	3	Consumption function from table	Complete table of saving APC MPS and write consumption function at 200 crore income	numerical	Y	3	Ex-ante AS less than AD adjustment	OR: effect on output income employment when ex-ante supply is below demand
+2024	main	58/1/1	text	14	A	4	SA	2	Central bank and money functions	Justify: central bank sole currency issuer; money standard of deferred payments	recall	N			
+2024	main	58/1/1	text	15	A	4	CASE	2	Repo rate unchanged	RBI panel keeps benchmark rate at 6.5 percent: economic issue and effect if rate had been cut	conceptual	N			
+2024	main	58/1/1	text	16	A	6	LA	4	Revenue vs capital receipts	Classify loan interest, disinvestment receipts and US aid as revenue or capital with reasons	conceptual	Y	4	Budget expenditure trend	OR: analyse chart of transport and rural development spending; fiscal vs revenue deficit
+2024	main	58/1/1	text	17	A	6	LA	1	Circular flow and real GDP	Circular flow of income in two-sector model; real GDP better than nominal with numerical example	conceptual	N			Both parts 3+3 compulsory
+2024	main	58/1/1	text	18	B	1	AR	6	Permit licence raj	A: excessive licensing hurt private firms competitiveness; R: firms wasted money on licences	conceptual	N			
+2024	main	58/1/1	text	19	B	1	MCQ	8	Pakistan nationalisation	Pakistan nationalised capital goods industries in 1970s	recall	N			
+2024	main	58/1/1	text	20	B	1	MCQ	6	Colonial infrastructure	Statements: infrastructure built under colonial rule; motive to strengthen British interests	conceptual	N			
+2024	main	58/1/1	text	21	B	1	MCQ	7	Agricultural marketing components	Identify incorrect combination of marketing system components	recall	N			
+2024	main	58/1/1	text	22	B	1	AR	6	WTO rule based trading	A: WTO sets rule-based trade regime; R: need to enlarge world production and protect environment	conceptual	N			
+2024	main	58/1/1	text	23	B	1	AR	8	China market mechanism	A: China used market to create social opportunities; R: social infrastructure improved human development	conceptual	N			
+2024	main	58/1/1	text	24	B	1	MCQ	7	Regulated markets objectives	Identify incorrect objectives of regulated agricultural markets	recall	N			
+2024	main	58/1/1	text	25	B	1	MCQ	8	Reform years India Pakistan	Years reforms began in India and Pakistan (1991, 1988)	recall	N			
+2024	main	58/1/1	text	26	B	1	MCQ	7	Unemployment definition	Statements on NSSO unemployment definition and disguised unemployment in India	conceptual	N			
+2024	main	58/1/1	text	27	B	1	MCQ	8	G20 membership	Which is not a G20 member (Bangladesh)	recall	N			chapter uncertain; international groups
+2024	main	58/1/1	text	28	B	3	SA	6	Colonial occupational structure	Agree that occupational structure under colonial rule was lopsided; arguments	conceptual	Y	6	Industrial Policy Resolution 1956	OR: how IPR 1956 regulated private sector
+2024	main	58/1/1	text	29	B	3	SA	7	On-the-job training	NEP stress on in-service teacher training: identify HCF source and its impact on development	conceptual	N			
+2024	main	58/1/1	text	30	B	4	SA	8	China one-child policy and SEZ	Consequences of one-child policy; impact of SEZs on China growth	conceptual	N			Parts (a) and (b) 2+2 both required
+2024	main	58/1/1	text	31	B	4	SA	7	True false financial inclusion and WPR	Jan-Dhan for resource allocation; worker-population ratio indicator	conceptual	Y	7	Women education and diversification	OR: need to promote women education; two non-agro diversification examples
+2024	main	58/1/1	text	32	B	4	SA	7	Organic farming and IT	Two problems farmers face in early organic farming; IT role in sustainable development and food security	conceptual	N			Split 1+3
+2024	main	58/1/1	text	33	B	6	LA	6	Liberalisation and Green Revolution	Reject or support industrial deregulation claim; why 65 percent still in agriculture after Green Revolution	conceptual	Y	6	Farm subsidies and growth with equity	OR: arguments for and against farm subsidies; importance of growth with equity in planning
+2024	main	58/1/1	text	34	B	6	CASE	7	Pollution control boards	Passage on CPCB: two concerns for its creation, its functions, strategies for sustainable development	recall	N			
+2024	main	58/2/1	text	1	A	1	MCQ	3	Consumption function	Statements: consumption function links consumption and saving; has autonomous and induced parts	conceptual	N			
+2024	main	58/2/1	text	2	A	1	MCQ	5	Fixed exchange rate	Identify which is not a merit of fixed exchange rate system	recall	N			
+2024	main	58/2/1	text	3	A	1	MCQ	5	BoP capital account debit	Which item appears on debit side of capital account	recall	N			
+2024	main	58/2/1	text	4	A	1	MCQ	5	BoP structure figure	Fill blank in figure of current account components (trade of services)	diagram/graph	N			Figure not visible in text; answer from marking scheme
+2024	main	58/2/1	text	5	A	1	MCQ	1	Economic territory	Statements: economic territory equals political frontier; US embassy part of Indian territory	conceptual	N			
+2024	main	58/2/1	text	6	A	1	MCQ	2	Money and medium of exchange	Statements on money as medium of exchange and solving double coincidence	recall	N			
+2024	main	58/2/1	text	7	A	1	MCQ	3	Saving function	Autonomous consumption 500 crore, MPC 0.8: derive saving function	numerical	N			
+2024	main	58/2/1	text	8	A	1	AR	3	MPS and break-even	A: maximum MPS can be one; R: saving zero at break-even income	conceptual	N			
+2024	main	58/2/1	text	9	A	1	MCQ	2	Cash reserve ratio	Identify incorrect statement about CRR (not binding)	recall	N			
+2024	main	58/2/1	text	10	A	1	AR	3	Equilibrium income	A: equilibrium when ex-ante spending equals output; R: equilibrium may differ from full employment	conceptual	N			
+2024	main	58/2/1	text	11	A	3	SA	5	Accommodating transactions	Justify that accommodating transactions keep BoP stable	conceptual	Y	5	Depreciation and exports	OR: defend or refute that depreciation can promote exports
+2024	main	58/2/1	text	12	A	3	SA	1	GNP at factor cost	Wages 2000 rent 700 corporate tax 500 etc and NFIA minus 50: find GNPfc	numerical	N			
+2024	main	58/2/1	text	13	A	4	SA	3	Multiplier numerical	Investment up 10000 crore, MPC 0.8: rise in income and consumption	numerical	N			
+2024	main	58/2/1	text	14	A	4	SA	3	Demand shortfall and inventories	Agree that demand below output builds unintended inventories	conceptual	Y	3	Consumption function from table	OR: complete table of saving APC MPS and write consumption function at 200 income
+2024	main	58/2/1	text	15	A	4	SA	2	RBI as government banker	Discuss RBI function of managing government banking transactions	recall	N			
+2024	main	58/2/1	text	16	A	6	LA	4	Direct and indirect taxes	Distinguish direct and indirect tax with examples; redistribution objective of budget	conceptual	Y	4	Revenue and fiscal deficit	OR: compute revenue deficit and fiscal deficit from data; public provision vs public production
+2024	main	58/2/1	text	17	A	6	CASE	1	Externalities and carbon pricing	Passage on externalities: define, positive vs negative, why promote carbon pricing	conceptual	N			
+2024	main	58/2/1	text	18	B	1	MCQ	6	British foreign trade	Which was not a feature of Indian trade under British (free trade from India)	recall	N			
+2024	main	58/2/1	text	19	B	1	MCQ	8	China population control	China controlled population growth through one-child policy	recall	N			
+2024	main	58/2/1	text	20	B	1	MCQ	6	Modernisation objective	Which statements describe modernisation in planning	recall	N			
+2024	main	58/2/1	text	21	B	1	MCQ	8	China reforms 1978	Features of China 1978 reforms: agriculture first, dual pricing	recall	N			
+2024	main	58/2/1	text	22	B	1	MCQ	7	Organic farming	System restoring ecological balance is organic farming	recall	N			
+2024	main	58/2/1	text	23	B	1	MCQ	8	India Pakistan China comparison	Statements on similar endowments, different political systems, private sector emphasis	conceptual	N			
+2024	main	58/2/1	text	24	B	1	MCQ	7	Sources of human capital	Identify sources of HCF to fill blanks (health, migration)	recall	N			
+2024	main	58/2/1	text	25	B	1	MCQ	7	Types of workers	Match cement shop owner, construction worker, civil engineer to work type	recall	N			
+2024	main	58/2/1	text	26	B	1	MCQ	8	Pakistan growth slowdown	Reasons for slowdown after reforms in Pakistan	recall	N			
+2024	main	58/2/1	text	27	B	1	AR	7	Jobless growth	A: India faces jobless growth; R: more output without added employment	conceptual	N			
+2024	main	58/2/1	text	28	B	3	SA	7	Self help groups	Self-help groups stimulate rural socio-economic development	conceptual	Y	7	Agricultural marketing measures	OR: agree that marketing system was aligned to rural production; two reasons
+2024	main	58/2/1	text	29	B	3	SA	7	Air pollution picture	Interpret picture of pollution and give one strategy to avoid ecological disaster	diagram/graph	N			Picture based; visually impaired alternative asks two sustainable development strategies
+2024	main	58/2/1	text	30	B	4	SA	6	Agriculture stagnation British	Two factors behind stagnation of agriculture under British rule	recall	Y	6	Tax reforms 1991	OR: two tax reform liberalisation measures
+2024	main	58/2/1	text	31	B	4	SA	7	Human capital and growth	Justify positive link between human capital formation and economic growth	conceptual	N			
+2024	main	58/2/1	text	32	B	4	SA	8	Sectoral share India China	Compare GVA share and workforce share by sector 2018-19 table	numerical	N			
+2024	main	58/2/1	text	33	B	6	LA	7	Formal sector and women education	Amita regular worker in firm with 12 workers: sector; sources of unemployment data; need for women education	conceptual	Y	7	Rural urban participation and disguised unemployment	OR: justify rural participation higher than urban; define disguised unemployment and its effect
+2024	main	58/2/1	text	34	B	6	CASE	6	Industrial Policy Resolution 1956	Passage on IPR 1948 and 1956: justify public sector role; classify industries into three categories	recall	N			
+2024	main	58/3/1	text	1	A	1	AR	3	Voluntary unemployment	A: voluntarily unemployed refuse going wage; R: zero involuntary unemployment at full employment	conceptual	N			
+2024	main	58/3/1	text	2	A	1	MCQ	1	GDP and GNP relations	Identify incorrect statement on GNP and GDP (sum always zero)	conceptual	N			
+2024	main	58/3/1	text	3	A	1	MCQ	3	Inflationary gap	Inflationary gap exists when actual AD exceeds potential AD at full employment	recall	N			
+2024	main	58/3/1	text	4	A	1	MCQ	5	Forex reserves in BoP	Forex reserves reach 600 billion dollars: effect on which side of BoP	conceptual	N			
+2024	main	58/3/1	text	5	A	1	MCQ	2	Reserve ratio and credit creation	Statements: reserve ratio inverse to credit creation; central bank controls credit	conceptual	N			
+2024	main	58/3/1	text	6	A	1	MCQ	4	Fiscal policy for demand	Government action on tax rate to discourage fall in aggregate demand	conceptual	N			
+2024	main	58/3/1	text	7	A	1	MCQ	2	Credit creation schedule	Complete deposits and loans schedule with 90 percent lending	numerical	N			
+2024	main	58/3/1	text	8	A	1	MCQ	5	BoP terms matching	Match remittances, devaluation, balance of trade, flexible rate with terms	recall	N			
+2024	main	58/3/1	text	9	A	1	MCQ	3	Consumption curve and APC	Statements on constant slope of consumption curve and APC definition	conceptual	N			
+2024	main	58/3/1	text	10	A	1	AR	5	Trade balance and current account	A: unfavourable trade balance with current account surplus possible; R: net invisibles exceed net visibles	conceptual	N			
+2024	main	58/3/1	text	11	A	3	SA	1	National income by expenditure	Private consumption 200, government 110, GDFCF 30 net exports -40 etc: find NNPfc	numerical	Y	1	Precautions expenditure method	OR: three precautions in expenditure method
+2024	main	58/3/1	text	12	A	3	SA	5	Demand for foreign exchange	Two factors directly affecting demand for foreign exchange	conceptual	N			
+2024	main	58/3/1	text	13	A	4	SA	3	Aggregate supply components	Two components of aggregate supply in two-sector economy	recall	N			
+2024	main	58/3/1	text	14	A	4	SA	2	Open market operations	Justify that OMO regulate money supply	conceptual	Y	2	RBI banker to government	OR: central bank as banker and financial adviser to government
+2024	main	58/3/1	text	15	A	4	SA	3	Multiplier and MPS change	Investment 5000 crore; MPS falls from 20 to 10 percent: change in income; meaning of autonomous investment	numerical	N			
+2024	main	58/3/1	text	16	A	6	LA	1	Circular flow and GDP equals GVA	Circular flow in two-sector economy; GDP equals sum of GVA justify	conceptual	Y	1	GDP deflator	OR: disagree that GDP deflator... with numerical example; meaning of income from property and entrepreneurship
+2024	main	58/3/1	text	17	A	6	LA	4	Fiscal and primary deficit	Capital expenditure 30, revenue receipts 20, revenue deficit 20, interest 10: fiscal and primary deficit; private goods examples; public provision vs production	numerical	N			
+2024	main	58/3/1	text	18	B	1	AR	6	Agriculture under British rule	A: agriculture base of sectoral growth under British; R: rulers wanted farm output for English industry	conceptual	N			
+2024	main	58/3/1	text	19	B	1	MCQ	8	China economy statements	Identify untrue statements on China (communes 1958, SEZs, mortality)	recall	N			marking scheme gives 1 mark to all candidates
+2024	main	58/3/1	text	20	B	1	MCQ	7	Regulated agricultural markets	Which are not objectives of regulated markets	recall	N			
+2024	main	58/3/1	text	21	B	1	MCQ	6	Land reforms	Statements on land ceiling and abolition of zamindari	recall	N			
+2024	main	58/3/1	text	22	B	1	AR	6	GST introduction	A: GST implemented on 8 November 2016; R: unified indirect tax system aim	recall	N			chapter uncertain; taxation not strictly in syllabus unit 6
+2024	main	58/3/1	text	23	B	1	MCQ	8	G20 membership	Identify non-member of G20 (Bangladesh)	recall	N			chapter uncertain
+2024	main	58/3/1	text	24	B	1	MCQ	7	Crop diversification	Varied crops against one specialised crop is diversification of crops	recall	N			
+2024	main	58/3/1	text	25	B	1	MCQ	8	Human development indicators	Identify what is not an HDI (unemployment)	recall	N			also 7
+2024	main	58/3/1	text	26	B	1	MCQ	7	Human development vs capital	Statements on human development and human capital as means	conceptual	N			
+2024	main	58/3/1	text	27	B	1	MCQ	8	GDP growth India China Pakistan	Table 1980-2017: identify incorrect statement	numerical	N			
+2024	main	58/3/1	text	28	B	3	SA	6	Trade and investment reforms	Agree trade and investment policy changed after 1991; two arguments	conceptual	Y	6	Industry 1950-1990 features	OR: two salient features of Indian industry 1950-1990
+2024	main	58/3/1	text	29	B	3	SA	7	On-the-job training	NEP stress on in-service training: identify HCF source and impact	conceptual	N			
+2024	main	58/3/1	text	30	B	4	SA	8	Sectoral contribution India China	Compare GVA shares by sector for India and China 2018-19 table	numerical	N			
+2024	main	58/3/1	text	31	B	4	SA	7	True false organic farming and Jan Dhan	Organic farming need; Jan-Dhan Yojana financial allocation	conceptual	Y	7	Worker population ratio and disguised unemployment	OR: define worker-population ratio and usefulness; meaning of disguised unemployment
+2024	main	58/3/1	text	32	B	4	SA	7	Informal sector employment	Identify situation shown in image and impact on Indian economy	diagram/graph	N			picture of informal sector read from marking scheme; visually impaired alternative given
+2024	main	58/3/1	text	33	B	6	LA	6	British infrastructure and Navratna	Agree real motive of infrastructure was British interest; Navratna policy for PSUs	conceptual	Y	6	Farm subsidies and growth with equity	OR: arguments for and against farm subsidies; importance of growth with equity
+2024	main	58/3/1	text	34	B	6	CASE	7	Green growth and net zero	Passage on green growth and net zero: meanings, connection, one factor to promote net zero	conceptual	N			
+2024	main	58/4/1	image	1	A	1	AR	5	Devaluation and national income	A: devaluation raises national income ceteris paribus; R: devaluation lowers domestic currency value under fixed rate	conceptual	N			
+2024	main	58/4/1	image	2	A	1	MCQ	2	Reducing money supply	Central bank reduces money supply by raising bank rate	conceptual	N			
+2024	main	58/4/1	image	3	A	1	MCQ	5	Demand for foreign exchange	Identify which is not a source of demand for forex (loans from ROW)	recall	N			
+2024	main	58/4/1	image	4	A	1	MCQ	3	Consumption function intercept	Straight line with positive intercept: MPC constant and APC falls	conceptual	N			
+2024	main	58/4/1	image	5	A	1	MCQ	5	Managed floating	System where central bank controls exchange rate within a range	recall	N			
+2024	main	58/4/1	image	6	A	1	MCQ	2	Features of money supply	Identify incorrect features of money supply	recall	N			
+2024	main	58/4/1	image	7	A	1	AR	1	Real vs nominal GDP	A: real GDP better growth indicator; R: real GDP uses current year prices	conceptual	N			
+2024	main	58/4/1	image	8	A	1	MCQ	3	Break-even income	From consumption table find income where APS is zero	numerical	N			
+2024	main	58/4/1	image	9	A	1	MCQ	3	Consumption saving and income	Statements: consumption and saving make output; higher income lowers saving	conceptual	N			
+2024	main	58/4/1	image	10	A	1	MCQ	3	Inflationary gap correction	Arrange sequence of fiscal steps: raise taxes, cut disposable income, cut AD	conceptual	N			
+2024	main	58/4/1	image	11	A	3	SA	1	NNP at factor cost	Household consumption 1200 business investment 800 government 500 etc: find NNPfc	numerical	Y	1	Circular flow phases	OR: defend or refute statement about factor income flow in circular flow
+2024	main	58/4/1	image	12	A	3	SA	5	Autonomous and accommodating items	Meaning of autonomous and accommodating BoP items with example	recall	N			
+2024	main	58/4/1	image	13	A	4	SA	3	Public investment effects	Government defence project of 40000 crore: effect on income employment output	conceptual	N			
+2024	main	58/4/1	image	14	A	4	SA	2	Banker's bank and supervisor	Elaborate RBI function as banker's bank and supervisor	recall	N			
+2024	main	58/4/1	image	15	A	4	SA	3	Equilibrium investment	Y=40000, MPC 0.8, autonomous consumption 100: find investment	numerical	Y	2	Bank rate and deflation	OR: why RBI may cut bank rate to correct deflation
+2024	main	58/4/1	image	16	A	6	LA	4	Capital vs revenue receipts	Classify Maharatna dividend, PSU share sale, Sri Lanka debt repayment with reasons	conceptual	Y	4	Budget and inequality	OR: agree budget reduces inequality; meaning and formula of fiscal deficit
+2024	main	58/4/1	image	17	A	6	LA	1	Externalities and value added method	Justify positive externalities from infrastructure; steps of value added method	conceptual	N			Parts 3+3 both compulsory
+2024	main	58/4/1	image	18	B	1	AR	6	Licence permit raj	A: licence raj hurt private sector growth; R: firms wasted money on licences	conceptual	N			
+2024	main	58/4/1	image	19	B	1	MCQ	7	Agricultural marketing components	Identify incorrect combination of marketing system components	recall	N			
+2024	main	58/4/1	image	20	B	1	MCQ	8	China market and social infrastructure	Statements on China market mechanism and social infrastructure results	conceptual	N			
+2024	main	58/4/1	image	21	B	1	MCQ	7	Unemployment definition	Statements on NSSO unemployment definition and disguised unemployment	conceptual	N			
+2024	main	58/4/1	image	22	B	1	MCQ	6	Commercialisation of agriculture	Shift from food to cash crops under British rule	recall	N			
+2024	main	58/4/1	image	23	B	1	MCQ	8	Reform years India Pakistan	Years reforms began in India and Pakistan (1991, 1988)	recall	N			
+2024	main	58/4/1	image	24	B	1	MCQ	7	Organic farming	System restoring ecological balance is organic farming	recall	N			
+2024	main	58/4/1	image	25	B	1	AR	8	India Pakistan similarities	A: similar development experience; R: both stressed large private sector	conceptual	N			
+2024	main	58/4/1	image	26	B	1	MCQ	7	Functions of environment	Identify which is not a function of environment	recall	N			
+2024	main	58/4/1	image	27	B	1	MCQ	8	Pakistan nationalisation	Pakistan nationalised capital goods industry in 1970s	recall	N			
+2024	main	58/4/1	image	28	B	3	SA	6	Farm subsidies	Justify that farm subsidies burden finances yet are needed by poor	conceptual	Y	6	Small scale industries	OR: role of small-scale industries in growth
+2024	main	58/4/1	image	29	B	3	SA	6	Abolition of intermediaries	Agree equity goal fully met by abolition of intermediaries; arguments	conceptual	N			
+2024	main	58/4/1	image	30	B	4	SA	7	In-service teacher training	NEP stress on teacher training: importance of on-the-job training; define casual wage labourer	conceptual	Y	7	Women in salaried jobs	OR: why fewer women in regular salaried jobs; define worker-population ratio
+2024	main	58/4/1	image	31	B	4	SA	8	Son preference and liberty	Son preference in India Pakistan China; two liberty indicators	recall	N			parts 2+2 read from marking scheme
+2024	main	58/4/1	image	32	B	4	SA	6	Reforms impact on sectors	Impact of 1991 reforms on agriculture and industry	conceptual	N			
+2024	main	58/4/1	image	33	B	6	CASE	7	G20 Delhi Declaration	Passage on G20 leaders SDG pledge: importance of collective fight for SDGs; One Health action plan	conceptual	N			also 8
+2024	main	58/4/1	image	34	B	6	LA	7	Agricultural marketing and rural credit	Two government measures for agricultural marketing; importance of credit in rural development	conceptual	Y	7	Knowledge economy IT and formal sector jobs	OR: justify IT can make India knowledge economy; need for formal sector jobs
+2024	compartment	58/S/1	text	1	A	1	MCQ	5	Floating exchange rate	Exchange rate system with no central bank interference	recall	N			
+2024	compartment	58/S/1	text	2	A	1	MCQ	2	Demand for money	Blank on total money held by public for disposal; options include money supply, demand for money	recall	N			
+2024	compartment	58/S/1	text	3	A	1	MCQ	1	GNP and GDP	Two statements: GNP can exceed GDP in two-sector economy; net factor income zero	conceptual	N			
+2024	compartment	58/S/1	text	4	A	1	MCQ	5	Trade surplus in BoP	Which change creates trade surplus: rise in coffee exports to Japan etc	conceptual	N			
+2024	compartment	58/S/1	text	5	A	1	MCQ	2	Money creation reserve ratio	Reserve ratio raised 10% to 25%, initial deposits Rs 1,000 crore; total money created	numerical	N			
+2024	compartment	58/S/1	text	6	A	1	MCQ	3	MPC and APC	Which relation shows proportional consumption-income link	conceptual	N			
+2024	compartment	58/S/1	text	7	A	1	MCQ	3	Break-even income	Conditions for break-even level of income among MPC=MPS, Y=C, S=0, APC=APS	conceptual	N			
+2024	compartment	58/S/1	text	8	A	1	MCQ	5	Capital account	Account of BoP showing net change in financial claims on rest of world	recall	N			
+2024	compartment	58/S/1	text	9	A	1	MCQ	3	Investment multiplier	APS 0.4, income Rs 100 crore, autonomous consumption Rs 10 crore; find multiplier	numerical	N			
+2024	compartment	58/S/1	text	10	A	1	MCQ	3	APC and MPC	Two statements on APC definition and change in consumption never exceeding change in income	conceptual	N			
+2024	compartment	58/S/1	text	11	A	3	SA	1	Net value added at factor cost	Estimate NVAFC from sales, change in stock, raw material purchase, investments, net indirect tax	numerical	N			
+2024	compartment	58/S/1	text	12	A	3	SA	5	Devaluation vs depreciation	Agree that devaluation and depreciation have same implications but different origins; reasons	conceptual	Y	5	Current account deficit narrowing	OR: meaning and reasons for narrowing current account deficit
+2024	compartment	58/S/1	text	13	A	4	SA	3	Equilibrium income	Autonomous C 25, MPS 0.1, Y 2000, I 25; check equilibrium	numerical	Y	3	Ex-ante AD and AS	OR: defend/refute AD below AS leads to fall in unintended inventories
+2024	compartment	58/S/1	text	14	A	4	SA	2	Central bank functions for government	Discuss two RBI functions for government like banker to government	conceptual	N			
+2024	compartment	58/S/1	text	15	A	4	SA	3	Inflation control measures	Image shows repo up, sell securities, reverse repo up; identify situation and explain two RBI steps	conceptual	N			also 2; image-based question
+2024	compartment	58/S/1	text	16	A	6	LA	1	Stock and flow variables	Differentiate stock and flow with example; also externalities and GDP correlation (two 3-mark parts, no OR)	conceptual	N			both parts compulsory as printed
+2024	compartment	58/S/1	text	17	A	6	LA	4	Government budget objectives	Objective of MSME allocation, deficit formulae	conceptual	Y	4	Tax revenue types	OR: classify tax revenue; budget deficit surplus balanced
+2024	compartment	58/S/1	text	18	B	1	MCQ	6	Colonial trade monopoly	Britain's monopoly on India's trade; countries allowed like China, Ceylon, Persia	recall	N			colonial-era item
+2024	compartment	58/S/1	text	19	B	1	MCQ	8	Cultural Revolution China	Mao 1965 policy sending students and professionals to countryside	recall	N			
+2024	compartment	58/S/1	text	20	B	1	MCQ	7	Agricultural marketing channels	Alternative marketing channel in Punjab Haryana Rajasthan	recall	N			
+2024	compartment	58/S/1	text	21	B	1	MCQ	6	Economic planning	Identify correct statement on socialism, Five Year Plans, land reforms	conceptual	N			
+2024	compartment	58/S/1	text	22	B	1	MCQ	8	China economic reforms	Zones set up in China after 1978 to attract foreign investors	recall	N			
+2024	compartment	58/S/1	text	23	B	1	MCQ	8	India China Pakistan comparison	Largest nation geographically among three and its density	recall	N			
+2024	compartment	58/S/1	text	24	B	1	MCQ	6	Colonial agriculture commercialisation	Two statements on coercive commercialisation and motive for food crop enforcement	conceptual	N			colonial-era item
+2024	compartment	58/S/1	text	25	B	1	AR	7	Human capital	Assertion human capital not tradable but services are; reason intangible	conceptual	N			
+2024	compartment	58/S/1	text	26	B	1	MCQ	7	Diversification from farm output	Horticulture as alternative source of diversification	recall	N			
+2024	compartment	58/S/1	text	27	B	1	MCQ	8	One-child norm China	Measure in China that cut population and sex ratio	recall	N			
+2024	compartment	58/S/1	text	28	B	3	SA	6	Green Revolution	Self-sufficiency in foodgrains but ecological criticism	conceptual	Y	6	Colonial infrastructure	OR: three infrastructure activities by colonial government; OR part is colonial-era item
+2024	compartment	58/S/1	text	29	B	3	SA	7	Global warming strategy	Figure on greenhouse gases and temperature rise; identify problem and explain one strategy	conceptual	N			figure-based; VI alternative provided
+2024	compartment	58/S/1	text	30	B	4	SA	7	Agricultural marketing	Justify marketing system as backbone with two govt steps	conceptual	Y	7	Organic farming	OR: two reasons for shift to organic produce
+2024	compartment	58/S/1	text	31	B	4	SA	8	Sectoral employment and GVA	Table of sector shares India China Pakistan; discuss shifts in employment and output	numerical	N			data table based
+2024	compartment	58/S/1	text	32	B	4	SA	7	Education expenditure	Defend or refute that spending on education levels is in same proportion	conceptual	N			
+2024	compartment	58/S/1	text	33	B	6	LA	7	Jobless growth	Employment not rising with growth since 1991, disguised unemployment example	conceptual	Y	7	Employment types and WPR	OR: regular salaried employment and indicator for employment situation
+2024	compartment	58/S/1	text	34	B	6	CASE	6	1991 trade reforms	Passage on 1991 liberalisation and tariffs; justify comprehensive trade reforms, two areas of tariff cuts	conceptual	N			
+2025	main	58/4/1	text	1	A	1	MCQ	3	Deflationary gap and repo rate	Two statements: repo cut and G-Sec sales to reduce deflationary gap	conceptual	N			also 2
+2025	main	58/4/1	text	2	A	1	MCQ	1	GVA at factor cost	What to add or subtract between GVA at market price and at factor cost	recall	N			
+2025	main	58/4/1	text	3	A	1	MCQ	4	Public and private goods	Two statements defining public goods and private goods	conceptual	N			
+2025	main	58/4/1	text	4	A	1	MCQ	5	Managed floating exchange rate	Exchange rate system where central bank controls rate in a range	recall	N			
+2025	main	58/4/1	text	5	A	1	AR	4	Direct taxes	Assertion direct taxes on income/profits; reason burden cannot be shifted	conceptual	N			
+2025	main	58/4/1	text	6	A	1	MCQ	3	Reference line 45 degree	Angle of the Keynesian reference line through origin	recall	N			
+2025	main	58/4/1	text	7	A	1	MCQ	3	MPC	Two statements on MPC as consumption per unit income and proportionate rise	conceptual	N			
+2025	main	58/4/1	text	8	A	1	MCQ	4	Primary deficit	Main objective of measuring primary deficit	recall	N			
+2025	main	58/4/1	text	9	A	1	MCQ	5	Demand and supply of foreign exchange	Machinery import from Japan and IBRD aid for Wayanad landslide as sources	conceptual	N			
+2025	main	58/4/1	text	10	A	1	MCQ	3	Aggregate demand two-sector	Components added to get AD in two-sector economy	recall	N			
+2025	main	58/4/1	text	11	A	3	SA	1	Expenditure method precautions	Two precautions in expenditure method of national income	recall	Y	1	Real GDP growth	OR: percent change in real GDP from nominal 3,000 / 4,000 and adjusted 5,000 / 6,000
+2025	main	58/4/1	text	12	A	3	SA	4	Taxation and inequality	Justify taxation as tool to reduce income inequalities	conceptual	N			quoted statement text missing in extraction; taken from marking scheme
+2025	main	58/4/1	text	13	A	4	SA	5	Capital account components	Elaborate two components of capital account of BoP	conceptual	Y	5	Autonomous and accommodating transactions	OR: distinguish autonomous from accommodating transactions
+2025	main	58/4/1	text	14	A	4	SA	3	Break-even and equilibrium income	Autonomous consumption 250, MPS 0.2, investment 200; find break-even and equilibrium income	numerical	N			MPS value from marking scheme
+2025	main	58/4/1	text	15	A	4	SA	3	Deflation remedies	Passage on sharp fall in demand; measure government may take	conceptual	N			also 4; short passage with single question
+2025	main	58/4/1	text	16	A	6	LA	1	GDP by value added method	Three firms X Y Z transactions; compute GDPMP, plus impact of two expressways on GDP and welfare	numerical	Y	1	NNPFC and producer goods	OR: NNPFC from expenditure items (consumption 800 etc) and defend/refute all producer goods are capital goods
+2025	main	58/4/1	text	17	A	6	LA	2	Credit creation	Process of credit creation with numerical example	conceptual	Y	2	Functions of money	OR: passage on unit of account function; list two other functions; sub-part marks not fully readable, total 6 inferred from paper design and marking scheme
+2025	main	58/4/1	text	18	B	1	MCQ	6	Colonial agriculture and infrastructure	Statements on British commercialisation of agriculture and infrastructure for Indians	conceptual	N			colonial-era item
+2025	main	58/4/1	text	19	B	1	AR	7	Human capital information	Assertion on role of information in investing in human capital	conceptual	N			
+2025	main	58/4/1	text	20	B	1	MCQ	8	India and Pakistan policies	Which is not a similarity in post-1947 policies (dual pricing, green revolution etc)	conceptual	N			
+2025	main	58/4/1	text	21	B	1	MCQ	7	Rural banking	Identify incorrect statement on rural banking system in India	conceptual	N			
+2025	main	58/4/1	text	22	B	1	MCQ	6	Five Year Plans self-reliance	Number of Five Year Plans pushing self-reliance	recall	N			
+2025	main	58/4/1	text	23	B	1	MCQ	7	Agricultural diversification	Production of diverse crops is diversification of what	recall	N			
+2025	main	58/4/1	text	24	B	1	MCQ	7	Functions of environment	Identify incorrect statement about functions of environment	recall	N			
+2025	main	58/4/1	text	25	B	1	MCQ	7	Agricultural marketing MSP	Statements on FCI buffer stock and MSP	conceptual	N			
+2025	main	58/4/1	text	26	B	1	MCQ	7	Jobless growth	Rise in real GDP without rise in jobs is called what growth	recall	N			
+2025	main	58/4/1	text	27	B	1	AR	6	Permit licence raj	Assertion on excessive regulation hurting private firms efficiency; reason about wasted time	conceptual	N			
+2025	main	58/4/1	text	28	B	3	SA	8	China agricultural reforms	Elaborate economic reforms in China's agriculture sector	recall	N			
+2025	main	58/4/1	text	29	B	3	SA	6	Colonial drain of wealth	Justify that British rule exploited and diverted India's wealth	conceptual	Y	6	Navratna policy	OR: appraise Navratan policy of 1991 reforms; colonial-era item in main part
+2025	main	58/4/1	text	30	B	4	SA	7	Human capital and sustainable development	Human vs physical capital; LPG and gobar gas for rural sustainable development	conceptual	Y	7	Micro-credit programmes	OR: appraise micro-credit and meaning of sustainable development
+2025	main	58/4/1	text	31	B	4	CASE	8	One Child Policy China	Passage on one-child policy; consequences and one reason for it	conceptual	N			
+2025	main	58/4/1	text	32	B	4	SA	7	Diversification and informalisation	True/false with reasons: diversification solves farmers problems; informalisation worries youth employment	conceptual	N			
+2025	main	58/4/1	text	33	B	6	LA	6	Tax reforms and trade	Causes and consequences of tax reforms; multilateral vs bilateral trade	conceptual	Y	6	Import substitution	OR: import substitution double-edged sword and stabilisation vs structural measures
+2025	main	58/4/1	text	34	B	6	CASE	7	Employment and PLFS data	Passage on labour indicators; significance of youth/female participation, two promising sectors, disguised unemployment example	conceptual	N			
+2025	main	58/5/1	text	1	A	1	MCQ	1	Net value added at market price	What to subtract from GVA at market price to get NVA at market price	recall	N			
+2025	main	58/5/1	text	2	A	1	MCQ	4	Public goods	Identify which option is not a public good (railway ticket purchase)	conceptual	N			
+2025	main	58/5/1	text	3	A	1	MCQ	5	Flexible exchange rate	System where demand and supply forces determine exchange rate	recall	N			
+2025	main	58/5/1	text	4	A	1	MCQ	3	Deflationary gap remedies	Statements on repo rate rise and government purchasing securities during deflationary gap	conceptual	N			also 2
+2025	main	58/5/1	text	5	A	1	MCQ	3	Reference line 45 degree	Angle of Keynesian reference line through origin	recall	N			
+2025	main	58/5/1	text	6	A	1	MCQ	4	Fiscal deficit	Union Budget 2023-24 receipts 20 lakh crore, expenditure 45 lakh crore; which deficit is 25 lakh crore	numerical	N			
+2025	main	58/5/1	text	7	A	1	MCQ	3	MPC	Two statements on MPC as consumption per unit income and proportionate rise	conceptual	N			
+2025	main	58/5/1	text	8	A	1	MCQ	3	Aggregate supply two-sector	Components added to get AS in two-sector economy	recall	N			
+2025	main	58/5/1	text	9	A	1	MCQ	4	Capital receipts	Statements: foreign aid is capital receipt; disinvestment reduces government assets	conceptual	N			
+2025	main	58/5/1	text	10	A	1	MCQ	5	Current account surplus	Identify situation showing current account surplus in BoP	recall	N			
+2025	main	58/5/1	text	11	A	3	SA	1	Income method steps	State steps for estimating national income by income method	recall	Y	1	Real GDP growth	OR: percent change in real GDP from nominal 3,000 / 4,000 and adjusted 5,000 / 6,000
+2025	main	58/5/1	text	12	A	3	SA	4	Stabilisation function of budget	Passage on fuel and fertiliser subsidy after geopolitical conflict; identify and explain budget objective	conceptual	N			
+2025	main	58/5/1	text	13	A	4	SA	5	FDI and FPI	Distinguish FDI and FPI (inflows 70.9 bn and 32.4 bn); which BoP account and why	conceptual	Y	5	Autonomous and accommodating transactions	OR: how accommodating differ from autonomous transactions
+2025	main	58/5/1	text	14	A	4	SA	3	Break-even and equilibrium income	MPC 0.8 and 0.6 for A and B, autonomous consumption 400, investment 2,000; break-even for A, equilibrium for B	numerical	N			
+2025	main	58/5/1	text	15	A	4	SA	3	Deflation remedies	Passage on large fall in aggregate demand; measures government may take	conceptual	N			also 4; short passage with single question
+2025	main	58/5/1	text	16	A	6	LA	2	Functions and measures of money	Medium of exchange function; M1 meaning and components; credit multiplier formula (three compulsory parts)	conceptual	N			parts 3+2+1 all compulsory
+2025	main	58/5/1	text	17	A	6	LA	1	GDP and welfare	Three firms A B C transactions, NDPMP with depreciation 120; impact of 2000 new schools on GDP and welfare	numerical	Y	1	NNPFC and consumption goods	OR: all consumption goods durable defend/refute; NNPFC from expenditure items consumption 1,800 etc
+2025	main	58/5/1	text	18	B	1	MCQ	7	Agricultural diversification	Diverse crops instead of one specialised crop is diversification of what	recall	N			
+2025	main	58/5/1	text	19	B	1	AR	7	Human capital information	Assertion on spending to acquire labour market information; reason about efficient use of human capital	conceptual	N			
+2025	main	58/5/1	text	20	B	1	MCQ	6	Five Year Plans self-reliance	Number of Five Year Plans emphasising self-reliance	recall	N			
+2025	main	58/5/1	text	21	B	1	MCQ	7	Rural banking	Identify incorrect statement on rural banking system	conceptual	N			
+2025	main	58/5/1	text	22	B	1	MCQ	7	Functions of environment	Identify incorrect statement about functions of environment	recall	N			
+2025	main	58/5/1	text	23	B	1	AR	6	Financial sector reforms 1991	Assertion foreign investment cap in banks raised to 74%; reason FIIs allowed	conceptual	N			
+2025	main	58/5/1	text	24	B	1	MCQ	7	Jobless growth	Rise in real GDP without adequate job rise is called what growth	recall	N			
+2025	main	58/5/1	text	25	B	1	MCQ	6	Colonial economy motives	Statements on British policies and jobs in secondary and tertiary sectors; infrastructure motive	conceptual	N			colonial-era item
+2025	main	58/5/1	text	26	B	1	MCQ	7	MSP and buffer stock	Statements on food grain purchase at MSP and MSP protecting farmers	conceptual	N			
+2025	main	58/5/1	text	27	B	1	MCQ	8	India Pakistan policy similarities	Image-based; pick policy common to India and Pakistan post-1947 (import substitution)	conceptual	N			image-based; image not in extracted text
+2025	main	58/5/1	text	28	B	3	SA	6	Colonial drain of wealth	Justify that British rule extracted India's resources and wealth	conceptual	Y	6	Disinvestment policy	OR: rationale behind disinvestment of PSUs in 1991 reforms; colonial-era item in main part
+2025	main	58/5/1	text	29	B	3	SA	8	Sectoral GVA comparison	Data table of GVA and workforce shares 2018-19; analyse sectoral contribution of India and Pakistan	numerical	N			data table based
+2025	main	58/5/1	text	30	B	4	SA	8	India China reforms compared	Passage on China's rapid growth after 1978 and India's 1991 reforms; compare impact	conceptual	N			passage-based, single question
+2025	main	58/5/1	text	31	B	4	SA	7	Human capital and sustainable development	Human vs physical capital and define sustainable development	conceptual	Y	7	Micro-credit programmes	OR: importance of micro-credit in rural India and one sustainable development strategy
+2025	main	58/5/1	text	32	B	4	SA	7	Informalisation and diversification	True/false with reasons: progress in formalisation; agricultural diversification as income alternative	conceptual	N			
+2025	main	58/5/1	text	33	B	6	LA	6	Import substitution and trade	Import substitution double-edged sword; multilateral vs bilateral trade	conceptual	Y	6	Tax reforms	OR: causes and consequences of tax reforms and examples of Navratna and Maharatna firms
+2025	main	58/5/1	text	34	B	6	CASE	7	Labour force participation rate	Passage on LFPR trends; define unemployment, meaning of LFPR, comment on gender gap in rural and urban LFPR	conceptual	N			
+2024	main	58/5/1	image	1	A	1	MCQ	3	Ex-post savings and investment	Statements: ex-post S=I at all incomes; equilibrium output equals ex-ante AD	conceptual	N			
+2024	main	58/5/1	image	2	A	1	MCQ	1	Normal resident	Which person is not a normal resident of India (embassy staff, summit visit, NY employee)	conceptual	N			
+2024	main	58/5/1	image	3	A	1	MCQ	3	Investment multiplier	Value of multiplier when entire additional income is consumed	conceptual	N			
+2024	main	58/5/1	image	4	A	1	MCQ	5	Balance of trade	Trade deficit 200 crore, imports 900 crore; find exports	numerical	N			
+2024	main	58/5/1	image	5	A	1	MCQ	2	Functions of money	Borrowing from bank to buy a house; identify function of money (deferred payments)	conceptual	N			
+2024	main	58/5/1	image	6	A	1	MCQ	3	Average propensity to save	From income-consumption table identify income where APS is zero	numerical	N			
+2024	main	58/5/1	image	7	A	1	MCQ	2	Money creation reserve ratio	Initial deposits 4,000 crore, RR 10%; total deposits created	numerical	N			
+2024	main	58/5/1	image	8	A	1	MCQ	5	Supply of foreign exchange	Pick events affecting supply: land purchase in England, tourists to Taj Mahal, Microsoft donation, students to Australia	conceptual	N			
+2024	main	58/5/1	image	9	A	1	MCQ	3	Consumption function diagram	Shaded triangle EFG between 45 degree line and consumption line; what it indicates	conceptual	N			figure-based; VI alternative on MPS as slope of saving function
+2024	main	58/5/1	image	10	A	1	MCQ	5	BoP deficit measurement	Measurement of BoP deficit is based on which transactions	recall	N			
+2024	main	58/5/1	image	11	A	3	SA	1	Net value added at factor cost	NVAFC from fixed capital goods life 5 years, sales, stock change, exports, single use goods, NIT	numerical	Y	1	Net indirect taxes	OR: find NIT from NNPMP 1,400, NFIA minus 20, GNPFC 1,300, depreciation 100
+2024	main	58/5/1	image	12	A	3	SA	5	Trade deficit and CAD	Defend or refute that trade deficit must exist if country has current account deficit	conceptual	N			
+2024	main	58/5/1	image	13	A	4	SA	3	Equilibrium investment	Equilibrium with Y 10,000, MPC 0.8, autonomous consumption 100; find investment	numerical	N			
+2024	main	58/5/1	image	14	A	4	SA	3	Reducing inflation and effective demand	Rationale of cutting public expenditure to curb inflation; define effective demand principle	conceptual	Y	3	AD more than AS	OR: meaning of unintended inventory accumulation; impact of AD exceeding AS on output income employment; also 4 for public expenditure part
+2024	main	58/5/1	image	15	A	4	SA	2	Open market operations	Justify that RBI open market operations regulate money supply	conceptual	N			
+2024	main	58/5/1	image	16	A	6	LA	4	Revenue and capital expenditure	Distinguish revenue vs capital expenditure with example; PLI scheme budget objective and consequences	conceptual	Y	4	Budget objectives and direct indirect taxes	OR: ZED scheme budget objective; distinguish direct and indirect taxes
+2024	main	58/5/1	image	17	A	6	LA	1	GDP welfare and circular flow	Impact of EV sales above 10 lakh on GDP and welfare; circular flow in two-sector economy	conceptual	N			both parts compulsory (3+3)
+2024	main	58/5/1	image	18	B	1	AR	6	Colonial industrial base	Assertion India lacked sound industrial base under British; reason restrictive trade policies strengthened handicrafts	conceptual	N			colonial-era item
+2024	main	58/5/1	image	19	B	1	MCQ	8	China development facts	Match China events with facts: structural transformation, Great Leap Forward, GDP slowdown since 2014	recall	N			
+2024	main	58/5/1	image	20	B	1	MCQ	6	Planning objective modernisation	Rationale for choosing modernisation as planning objective	conceptual	N			
+2024	main	58/5/1	image	21	B	1	MCQ	7	Diversification of agriculture	Pie chart of livestock; fill blank with diversification activity (animal husbandry)	recall	N			figure-based; VI alternative on organic farming
+2024	main	58/5/1	image	22	B	1	MCQ	6	Globalisation outsourcing	Statements: outsourcing outcome of globalisation; Indian firms expanding abroad	conceptual	N			
+2024	main	58/5/1	image	23	B	1	MCQ	8	Pakistan economic reforms	Year economic reforms began in Pakistan	recall	N			
+2024	main	58/5/1	image	24	B	1	MCQ	8	India China Pakistan comparison	Statements on China market mechanism with political commitment; similar endowments different political systems	conceptual	N			
+2024	main	58/5/1	image	25	B	1	MCQ	8	Human development indicators	Indicator measuring demographic participation in social and political decisions (liberty)	recall	N			
+2024	main	58/5/1	image	26	B	1	MCQ	7	Types of workers	Statements on casual workers and workforce composition	conceptual	N			
+2024	main	58/5/1	image	27	B	1	MCQ	7	Micro finance	Micro finance extended through which credit provision (self help groups)	recall	N			
+2024	main	58/5/1	image	28	B	3	SA	6	Suez Canal and British trade	Justify that opening of Suez Canal helped British monopoly over India's foreign trade	conceptual	Y	6	Railways in colonial India	OR: railways encouraged colonial exploitation of Indian resources; colonial-era item in both parts
+2024	main	58/5/1	image	29	B	3	SA	7	Healthcare and human capital	Explain role of affordable healthcare in promoting human capital	conceptual	N			
+2024	main	58/5/1	image	30	B	4	SA	8	Demographic indicators comparison	Compare population density and fertility rate of China and Pakistan from 2017-18 table	numerical	N			data table based
+2024	main	58/5/1	image	31	B	4	SA	7	Rural infrastructure	Justify infrastructure as essential for rural sector; meaning of human development	conceptual	Y	7	Self employment	OR: defend or refute that self employment is key avenue for employment; also 8 for human development part
+2024	main	58/5/1	image	32	B	4	SA	7	Employment and GDP growth	Line chart of GDP and employment growth 1951-2012; analyse trend 1990-2012; define worker-population ratio	conceptual	N			chart-based; VI alternative on salaried employees in urban areas
+2024	main	58/5/1	image	33	B	6	LA	6	Outsourcing and privatisation	Agree India favourite outsourcing destination; privatising profit-making PSUs	conceptual	Y	6	Land reforms and industry in reform period	OR: need and type of land reforms (4); industrial sector performed poorly in reforms (2)
+2024	main	58/5/1	image	34	B	6	CASE	7	Green finance	Passage on sovereign green bonds; define sustainable development, areas of green bonds, business benefits	conceptual	N			
+2025	main	58/1/1	image	1	A	1	MCQ	5	Current account recording	Identify incorrect statement on BoP current account items (credits, debits, transfers)	conceptual	N			
+2025	main	58/1/1	image	2	A	1	MCQ	1	Factor incomes	Match income types such as property income, profit, mixed income, compensation with examples	recall	N			
+2025	main	58/1/1	image	3	A	1	MCQ	5	Managed floating exchange rate	Statements: mix of fixed and flexible systems; also called hybrid system	conceptual	N			
+2025	main	58/1/1	image	4	A	1	MCQ	2	Functions of money	Student loan repayment after graduation over 10 years; identify function of money	conceptual	N			
+2025	main	58/1/1	image	5	A	1	MCQ	3	Investment multiplier	Saving curve intercept minus 50 crore; 20% of income increase saved; find multiplier	numerical	N			
+2025	main	58/1/1	image	6	A	1	AR	4	Public goods	Assertion public goods consumed collectively; reason non-excludable and non-rival	conceptual	N			
+2025	main	58/1/1	image	7	A	1	MCQ	3	APC and saving	APC 0.8, national income 4,000 crore; find savings	numerical	N			
+2025	main	58/1/1	image	8	A	1	MCQ	2	Commercial banks	Which statements about commercial banks are true (deposits are liabilities, credit creators)	conceptual	N			
+2025	main	58/1/1	image	9	A	1	MCQ	5	Balance of trade	Exports 600 crore, imports 450 crore; value and nature of trade balance	numerical	N			
+2025	main	58/1/1	image	10	A	1	MCQ	4	Budget terms matching	Match non-tax revenue, indirect tax, capital expenditure, private goods with terms	recall	N			
+2025	main	58/1/1	image	11	A	3	SA	1	Net value added at factor cost	NVAFC from operating surplus, stock change, sales, raw material, depreciation, subsidy, indirect tax	numerical	Y	1	NFIA and net exports	OR: distinguish NFIA from net exports
+2025	main	58/1/1	image	12	A	3	SA	5	Tourism and BoP	Incredible India campaign; effects on foreign exchange reserves and balance of payments	conceptual	N			
+2025	main	58/1/1	image	13	A	4	SA	4	Ayushman Bharat budget expenditure	Identify nature and objective of budget expenditure on free medical treatment for poor	conceptual	N			
+2025	main	58/1/1	image	14	A	4	SA	2	Credit creation	Primary deposit 500, reserve ratio 25%; estimate total deposits and total loans	numerical	N			
+2025	main	58/1/1	image	15	A	4	SA	3	Equilibrium income	C = 200 + 0.75Y, investment 4,000; equilibrium income and consumption	numerical	Y	3	Adjustment ex-ante savings above investment	OR: explain adjustment mechanism when ex-ante saving exceeds ex-ante investment
+2025	main	58/1/1	image	16	A	6	CASE	2	Inflation control	Passage on retail inflation 5.55%, 140 price monitoring centres, export bans; number of centres, two measures, one monetary measure	conceptual	N			also 4; parts 1+2+3
+2025	main	58/1/1	image	17	A	6	LA	1	National income precautions and welfare	Two precautions in expenditure method; defend or refute GDP rise always means more per capita goods and welfare	conceptual	Y	1	Stock and flow; profits in income method	OR: stock vs flow with examples; components of profit in income method NNPFC
+2025	main	58/1/1	image	18	B	1	MCQ	8	Great Leap Forward	Primary sector focus of Great Leap Forward in China	recall	N			
+2025	main	58/1/1	image	19	B	1	MCQ	7	Environmental crisis	Picture of polluted industrial city; identify situation where resource demand exceeds supply	conceptual	N			picture-based; VI alternative on strategies not part of sustainable development
+2025	main	58/1/1	image	20	B	1	MCQ	7	Types of workers	Statements on regular salaried or casual workers and regular salaried jobs in rural India	conceptual	N			
+2025	main	58/1/1	image	21	B	1	MCQ	6	Planning terms matching	Match import quota, land ceiling, small industry, modernisation with descriptions	recall	N			
+2025	main	58/1/1	image	22	B	1	MCQ	7	Frictional unemployment	Identify type of unemployment from short-term job switching definition	recall	N			
+2025	main	58/1/1	image	23	B	1	AR	8	China human development	Assertion China public investment in social structure gave better HDI before reforms; reason China ahead of India and Pakistan	conceptual	N			
+2025	main	58/1/1	image	24	B	1	MCQ	6	Import substitution	Cartoon of exports and imports cars; identify trade policy replacing foreign goods	recall	N			picture-based; VI alternative provided
+2025	main	58/1/1	image	25	B	1	MCQ	8	China and Pakistan terms matching	Match HDI, demographic indicator, SEZ, commune system with descriptions	recall	N			
+2025	main	58/1/1	image	26	B	1	AR	7	Human capital and growth	Assertion human capital raises participation rate and growth; reason participation rate defined	conceptual	N			
+2025	main	58/1/1	image	27	B	1	MCQ	6	Regional and global groupings	Which grouping among BRICS SAARC G-20 G-7 India is not a member of	recall	N			globalisation-era item
+2025	main	58/1/1	image	28	B	3	SA	7	Cooperative societies	Justify that cooperative societies faced a setback recently	conceptual	Y	7	Regular salaried workers rural urban	OR: reasons for fewer regular salaried workers in rural than urban areas
+2025	main	58/1/1	image	29	B	3	SA	7	Human capital and growth	Establish relation between human capital and economic growth	conceptual	N			
+2025	main	58/1/1	image	30	B	4	SA	7	Organic pesticides and sustainability	Justify that biopesticides limit soil and water damage; define absorptive capacity	conceptual	N			
+2025	main	58/1/1	image	31	B	4	SA	6	Self-reliance in planning	Briefly describe rationale for self-reliance as planning objective	conceptual	Y	6	GST	OR: how GST simplified multiplicity of taxes
+2025	main	58/1/1	image	32	B	4	SA	8	Pakistan development path	Describe development steps taken by Pakistan	recall	N			
+2025	main	58/1/1	image	33	B	6	LA	6	True or false on development	Colonial rule unbalanced growth; 1950-90 policies for regional equality; India outsourcing hub after 1991	conceptual	Y	6	Trade barriers and small industry protection	OR: tariff vs non-tariff barriers, bilateral vs multilateral trade; steps to protect small industries; colonial-era item in main part
+2025	main	58/1/1	image	34	B	6	CASE	7	Agri-startups	Passage on agri startups and rural enterprises; how they solve rural challenges; government support role	conceptual	N			
+2025	main	58/2/1	image	1	A	1	MCQ	2	Monetary policy authority	Which institution formulates monetary policy in India (RBI)	recall	N			
+2025	main	58/2/1	image	2	A	1	MCQ	4	Revenue deficit	Which item is not considered in revenue deficit: wages, interest, direct tax, flyover construction	conceptual	N			
+2025	main	58/2/1	image	3	A	1	MCQ	3	Reference line 45 degree	Curve starting at origin always drawn at 45 degrees in Keynesian economics	recall	N			
+2025	main	58/2/1	image	4	A	1	AR	4	Public goods	Assertion no one excluded from public goods; reason non-rival and non-excludable	conceptual	N			
+2025	main	58/2/1	image	5	A	1	MCQ	1	Value added	Value added = what minus intermediate consumption (value of output)	recall	N			
+2025	main	58/2/1	image	6	A	1	MCQ	3	Induced consumption	Autonomous consumption 100 crore, total consumption 130 crore; induced consumption	numerical	N			
+2025	main	58/2/1	image	7	A	1	MCQ	2	RBI as banker to banks	RBI functions as banker to banks except buying and selling securities for public	conceptual	N			
+2025	main	58/2/1	image	8	A	1	AR	3	MPC and MPS	Assertion MPS 0.5 makes MPC equal to MPS; reason MPC plus MPS equals one	conceptual	N			
+2025	main	58/2/1	image	9	A	1	MCQ	4	Balanced budget	Budget where government spends amount equal to revenue collected	recall	N			
+2025	main	58/2/1	image	10	A	1	MCQ	3	Equilibrium income condition	Equality of ex-ante aggregate demand and supply or savings and investment	conceptual	N			
+2025	main	58/2/1	image	11	A	3	SA	1	GDP deflator	Meaning and significance of GDP deflator	recall	N			
+2025	main	58/2/1	image	12	A	3	SA	4	Budget objective and taxes	Higher GST on cigarettes and liquor; identify budget objective	conceptual	Y	4	Direct and indirect taxes	OR: Ramesh income tax and Pihu GST; identify tax types and differences
+2025	main	58/2/1	image	13	A	4	SA	3	Inflation control	Cartoon of inflation bull; steps by government to control; define open market operations	conceptual	N			also 2 and 4; image-based; VI alternative provided
+2025	main	58/2/1	image	14	A	4	SA	2	Money supply and central bank	Justify money supply is stock variable; central bank banking services to government	conceptual	Y	2	Reserve ratio and credit creation	OR: effect of reserve ratio rise 20% to 25% on credit creation with deposits 1,000
+2025	main	58/2/1	image	15	A	4	SA	3	Investment multiplier	Expressway investment 1,200 crore, 80% of income spent; find change in income and consumption	numerical	N			
+2025	main	58/2/1	image	16	A	6	LA	1	National income estimation	NNPFC from consumption, investment, net exports and other items; real vs money flow	numerical	Y	1	Final and intermediate goods	OR: classify boutique purchases as final or intermediate; national income equals domestic income in two-sector economy
+2025	main	58/2/1	image	17	A	6	CASE	5	Balance of payments structure	Passage on current and capital accounts; define BoP, differentiate accounts, BoP deficit formula	conceptual	N			
+2025	main	58/2/1	image	18	B	1	MCQ	6	Commercialisation of agriculture	Production of crops for sale in open market rather than self use	recall	N			colonial or rural agriculture item; chapter ambiguous
+2025	main	58/2/1	image	19	B	1	MCQ	8	China communes and reforms	Statements on 1978 commune land division and professionals sent to countryside	conceptual	N			
+2025	main	58/2/1	image	20	B	1	MCQ	7	Role of information technology	Identify options emphasising role of IT (sustainable development, food security, emerging technologies)	conceptual	N			
+2025	main	58/2/1	image	21	B	1	AR	6	Land reforms	Assertion govt fixed minimum land size; reason land ceiling avoids concentration	conceptual	N			
+2025	main	58/2/1	image	22	B	1	MCQ	7	Self-employed	People operating their own farms or enterprises are called what	recall	N			
+2025	main	58/2/1	image	23	B	1	MCQ	7	Agricultural marketing	Agricultural marketing involves processing, assembling, grading of commodities	recall	N			
+2025	main	58/2/1	image	24	B	1	MCQ	7	Human development	Concept based on education and health being integral to well-being	recall	N			also 8
+2025	main	58/2/1	image	25	B	1	MCQ	7	Financial inclusion	Scheme encouraging all adults to open bank accounts (Jan Dhan Yojana)	recall	N			
+2025	main	58/2/1	image	26	B	1	MCQ	7	Jobless growth	Chart of GDP and employment growth 1951-2012; problem after 1990-92	conceptual	N			chart-based; VI alternative provided
+2025	main	58/2/1	image	27	B	1	MCQ	7	Environmental crisis	Statements on waste, pollution and resource extraction versus regeneration	conceptual	N			
+2025	main	58/2/1	image	28	B	3	SA	8	Liberty indicators	Define liberty indicator; name two liberty indicators	recall	N			
+2025	main	58/2/1	image	29	B	3	SA	7	Human capital investment	Farmer who trained workers vs one who bought machinery; agree Danish invested in human capital	conceptual	Y	7	Health expenditure and human capital	OR: preventive curative social medicine builds human capital
+2025	main	58/2/1	image	30	B	4	SA	6	Colonial infrastructure	Two causes behind infrastructure development by colonial government	conceptual	N			colonial-era item
+2025	main	58/2/1	image	31	B	4	SA	7	Employment generation schemes	Justify government initiatives generating employment directly or indirectly	conceptual	Y	7	Micro-credit programmes	OR: agree micro-credit helps rural development
+2025	main	58/2/1	image	32	B	4	SA	8	Sectoral GVA and workforce	Table 2018-19; compare workforce distribution and GVA contribution India and China	numerical	N			data table based
+2025	main	58/2/1	image	33	B	6	LA	6	Subsidies and disinvestment	Two arguments for fertiliser subsidy; Air India sale step and two ways to execute it	conceptual	Y	6	External sector reforms and public sector role	OR: reforms raising forex inflows; rationale for dominant public sector in planning
+2025	main	58/2/1	image	34	B	6	CASE	7	Sustainable agriculture	Passage on climate change and sustainable farming finance; define, long-term benefits of organic farming, two strategies	conceptual	N			
+2025	main	58/6/1	text	1	A	1	MCQ	3	Investment multiplier	Pick saving function consistent with multiplier of 5 (MPS 0.20)	numerical	N			
+2025	main	58/6/1	text	2	A	1	MCQ	1	National income inclusions	Which item is excluded from national income: smuggling income vs embassy salary, in-kind pay, interest	recall	N			
+2025	main	58/6/1	text	3	A	1	MCQ	3	Consumption function	Positive intercept straight-line consumption: MPC constant, APC falls with income	conceptual	N			
+2025	main	58/6/1	text	4	A	1	AR	5	Devaluation	Devaluation of currency may raise national income; devaluation defined under fixed rate	conceptual	N			also 3
+2025	main	58/6/1	text	5	A	1	MCQ	2	Monetary policy tools	Which action by central bank reduces money supply (bank rate rise)	recall	N			
+2025	main	58/6/1	text	6	A	1	MCQ	2	Credit creation	Total credit 500, reserve ratio 20%, find primary deposits	numerical	N			
+2025	main	58/6/1	text	7	A	1	MCQ	3	APC and saving schedule	Complete table of income, saving, consumption, APC (negative saving at zero income)	numerical	N			
+2025	main	58/6/1	text	8	A	1	MCQ	5	Foreign exchange demand	Which is not a source of demand for foreign exchange (loans from abroad)	recall	N			
+2025	main	58/6/1	text	9	A	1	MCQ	3	Aggregate demand and output	Planned spending exceeds planned output: effects on inventories and income	conceptual	N			
+2025	main	58/6/1	text	10	A	1	MCQ	5	Exchange rate	Two statements: currency price is bank rate; forex demand curve slopes down	conceptual	N			also 2
+2025	main	58/6/1	text	11	A	3	SA	5	Balance of payments	Distinguish autonomous from accommodating transactions in BoP	recall	N			
+2025	main	58/6/1	text	12	A	3	SA	1	NDPFC calculation	Compute domestic income NDPFC from GNPMP, depreciation, NFIA, indirect taxes, subsidies	numerical	Y	1	Net factor income from abroad	OR: define NFIA and its components
+2025	main	58/6/1	text	13	A	4	SA	3	Aggregate demand	Find AD from autonomous investment, MPS 0.2, Y 4000, autonomous consumption 50; meaning of propensity to consume	numerical	N			
+2025	main	58/6/1	text	14	A	4	SA	3	Under-employment equilibrium	Under-employment income indicates deficient demand; one fiscal measure	conceptual	Y	3	Investment multiplier	OR: explain multiplier with numerical example
+2025	main	58/6/1	text	15	A	4	SA	2	Central bank functions	Role of central bank as banker, agent and adviser to government (gold hypothecation context)	recall	N			
+2025	main	58/6/1	text	16	A	6	CASE	4	Public goods	Passage on public goods: role in community welfare; define free riders and their problems	conceptual	N			
+2025	main	58/6/1	text	17	A	6	LA	1	Value added method	Three firms A B C transactions, find NDPMP with depreciation 120; impact of 2000 new schools on GDP and welfare	numerical	Y	1	Real vs nominal GDP	OR: real vs nominal GDP; EV sales and GDP welfare. VI alternate on non-monetary transactions not counted
+2025	main	58/6/1	text	18	B	1	AR	6	Demographic transition	Year of Great Divide 1921 and population growth rate	recall	N			
+2025	main	58/6/1	text	19	B	1	MCQ	8	China Great Leap Forward	Year Mao started Great Leap Forward (1958)	recall	N			
+2025	main	58/6/1	text	20	B	1	MCQ	6	Land reforms	Maximum land holding limit policy known as land ceiling	recall	N			
+2025	main	58/6/1	text	21	B	1	MCQ	7	Agricultural marketing	Image based: identify marketing measure (regulated markets)	recall	N			image question; VI alternate given
+2025	main	58/6/1	text	22	B	1	MCQ	6	Liberalisation	Identify correct definition of liberalisation	recall	N			
+2025	main	58/6/1	text	23	B	1	MCQ	8	China commune system	Pooled land and shared implements in China called commune system	recall	N			
+2025	main	58/6/1	text	24	B	1	MCQ	7	White Revolution	White Revolution associated with dairy production	recall	N			
+2025	main	58/6/1	text	25	B	1	MCQ	8	Human development indicators	Indicator of participation in social and political decisions is liberty	recall	N			
+2025	main	58/6/1	text	26	B	1	MCQ	7	Employment and worker	Two statements on meaning of employment and worker	conceptual	N			
+2025	main	58/6/1	text	27	B	1	MCQ	8	Five Year Plans	Which countries followed five year planning: India China Pakistan	recall	N			
+2025	main	58/6/1	text	28	B	3	SA	6	British rule industry	Justify industrial sector contributed little to GDP under British rule	conceptual	Y	6	British infrastructure motives	OR: agree that infrastructure built to serve colonial interests
+2025	main	58/6/1	text	29	B	3	SA	7	Human capital formation	Image based: identify source (education) and explain its role in growth	conceptual	N			image question; VI alternate given
+2025	main	58/6/1	text	30	B	4	SA	8	China growth factors	Evaluate any two factors behind rapid growth of China	conceptual	N			
+2025	main	58/6/1	text	31	B	4	SA	7	IT and sustainable development	Justify IT role in sustainable development and food security	conceptual	Y	7	Rural credit	OR: importance of credit availability in rural development
+2025	main	58/6/1	text	32	B	4	SA	7	Formal vs informal employment	Justify need to generate more formal sector jobs	conceptual	N			
+2025	main	58/6/1	text	33	B	6	LA	6	Globalisation	Refute globalisation having only positive results; abolition of intermediaries and equity	conceptual	Y	6	Farm subsidies	OR: justify farm subsidies; role of small scale industries in employment and equity
+2025	main	58/6/1	text	34	B	6	CASE	7	Green finance	Passage on green financing: meaning and objective; two benefits	conceptual	N			
+2025	main	58/7/1	text	1	A	1	MCQ	5	Exchange rate	Two statements on forex price versus demand and exchange rate as purchasing power	conceptual	N			
+2025	main	58/7/1	text	2	A	1	MCQ	1	GDP deflator	Complete table of nominal GDP, real GDP, deflator for two years	numerical	N			
+2025	main	58/7/1	text	3	A	1	MCQ	2	Money supply data	Which body releases money supply data in India (RBI)	recall	N			
+2025	main	58/7/1	text	4	A	1	AR	5	Current account of BoP	Shipping service to foreign firms recorded in current account	conceptual	N			
+2025	main	58/7/1	text	5	A	1	MCQ	2	Credit creation	Why commercial banks are called money creators: loans create deposits	conceptual	N			
+2025	main	58/7/1	text	6	A	1	MCQ	3	Investment multiplier	Find multiplier from consumption function C = 205 + 0.9Y	numerical	N			
+2025	main	58/7/1	text	7	A	1	MCQ	3	MPC	MPC is the slope of which function (consumption)	recall	N			
+2025	main	58/7/1	text	8	A	1	MCQ	2	Open market operations	Two statements on OMO and selling G-secs to cut money supply	conceptual	N			
+2025	main	58/7/1	text	9	A	1	MCQ	3	Aggregate demand	Aggregate expenditure in an accounting year also called aggregate demand	recall	N			
+2025	main	58/7/1	text	10	A	1	MCQ	3	45 degree line	What the 45 degree line shows in Keynesian diagram	recall	N			
+2025	main	58/7/1	text	11	A	3	SA	1	Income method	Find value of sales from NVAFC, stock changes, intermediate consumption, subsidies, depreciation	numerical	Y	1	Precautions in income method	OR: two precautions in income method of national income
+2025	main	58/7/1	text	12	A	3	SA	2	Central bank functions	Image based: identify and explain one function (banker's bank and supervisor)	conceptual	N			image question; VI alternate given
+2025	main	58/7/1	text	13	A	4	SA	3	Ex-ante investment and saving	Effect on output, employment, income when ex-ante investment exceeds ex-ante saving; define excess demand	conceptual	N			
+2025	main	58/7/1	text	14	A	4	SA	5	Balance of payments	Distinguish BoP from balance of trade; define current account surplus	conceptual	Y	5	FDI and FII	OR: FDI versus FII with example; one external assistance example
+2025	main	58/7/1	text	15	A	4	SA	2	Margin requirement	Justify margin requirements help correct deflationary gap	conceptual	N			also 3
+2025	main	58/7/1	text	16	A	6	LA	1	Domestic and national income	Agree that domestic income is always less than national income; positive vs negative externalities	conceptual	Y	1	Circular flow and double counting	OR: two-sector consumption equals aggregate expenditure; double counting overestimates output
+2025	main	58/7/1	text	17	A	6	CASE	6	MSMEs	Budget text on MSMEs: agree MSMEs pivotal to development; government measures to strengthen them	conceptual	N			printed in Section A before Section B heading though content is Indian economy
+2025	main	58/7/1	text	18	B	1	MCQ	7	Physical capital	Which is not a feature of physical capital	recall	N			
+2025	main	58/7/1	text	19	B	1	MCQ	6	Minimum support price	Main beneficiary of MSP is the farmer	recall	N			
+2025	main	58/7/1	text	20	B	1	MCQ	7	Formal sector employment	Incorrect feature of formal sector (irregular payments)	recall	N			
+2025	main	58/7/1	text	21	B	1	MCQ	7	Environment and pollution	Statements on CPCB and deforestation	conceptual	N			
+2025	main	58/7/1	text	22	B	1	MCQ	6	Planning objectives	Modernisation as planning objective: technology and social outlook	recall	N			
+2025	main	58/7/1	text	23	B	1	MCQ	6	G20 summit	India hosted and chaired G20 summit	recall	N			
+2025	main	58/7/1	text	24	B	1	MCQ	7	Disguised unemployment	Type of unemployment with zero marginal productivity	recall	N			
+2025	main	58/7/1	text	25	B	1	MCQ	8	Demographic indicators	Indicator where Pakistan leads India and China (fertility rate)	recall	N			
+2025	main	58/7/1	text	26	B	1	MCQ	6	Outsourcing	Outsourcing from India grew due to IT sector expansion	recall	N			
+2025	main	58/7/1	text	27	B	1	MCQ	7	Casualisation of workforce	Rising share of casual workers called casualisation	recall	N			
+2025	main	58/7/1	text	28	B	3	SA	6	British industrialisation effects	Justify India became feeder economy for British industry with one argument	conceptual	Y	6	British infrastructure motives	OR: critical appraisal of infrastructure development under British rule
+2025	main	58/7/1	text	29	B	3	SA	6	Globalisation and industry	Argue post-1991 globalisation hurt industrial sector performance	conceptual	N			
+2025	main	58/7/1	text	30	B	4	SA	7	Employment distribution	Compare male and female employment shares across sectors from given data	conceptual	N			VI alternate on rural women given
+2025	main	58/7/1	text	31	B	4	SA	6	Small scale industry protection	Two steps to protect small industries 1950 to 1990	recall	Y	6	Land ceiling	OR: role of land ceiling as institutional reform
+2025	main	58/7/1	text	32	B	4	SA	7	Education and health	Argue for government intervention in education and health sectors	conceptual	N			
+2025	main	58/7/1	text	33	B	6	LA	8	India Pakistan strategies	Two similar strategies of India and Pakistan after 1947; two reasons for slow growth in Pakistan	conceptual	Y	8	China SEZs	OR: SEZs in China; two human development indicators where China does well
+2025	main	58/7/1	text	34	B	6	CASE	7	Organic farming	Cooperative society text: define organic farming; two benefits	conceptual	N			
+2025	compartment	58/S/1	text	1	A	1	MCQ	3	Autonomous investment	Shape of autonomous investment curve: straight line parallel to x-axis	recall	N			
+2025	compartment	58/S/1	text	2	A	1	MCQ	2	Credit creation	CRR 20%, primary deposits 1000: find derivative deposits created	numerical	N			
+2025	compartment	58/S/1	text	3	A	1	MCQ	1	Real vs nominal GDP	Two statements: real national income always below nominal; real income defined at base prices	conceptual	N			
+2025	compartment	58/S/1	text	4	A	1	MCQ	3	Equilibrium income determination	Which expressions describe short-run Keynesian equilibrium income	conceptual	N			
+2025	compartment	58/S/1	text	5	A	1	MCQ	4	Capital expenditure	Expressway construction is capital expenditure raising assets	conceptual	N			
+2025	compartment	58/S/1	text	6	A	1	MCQ	3	APS and break-even point	Statements: APS can exceed one; break-even where consumption equals income	conceptual	N			
+2025	compartment	58/S/1	text	7	A	1	MCQ	4	Revenue deficit	Which item is not counted in revenue deficit (acquisition of land and buildings)	recall	N			
+2025	compartment	58/S/1	text	8	A	1	MCQ	3	Under-employment equilibrium	Identify incorrect statement on under-employment equilibrium	conceptual	N			
+2025	compartment	58/S/1	text	9	A	1	MCQ	4	Balanced budget	Budget with planned spending equal to revenue is balanced budget	recall	N			
+2025	compartment	58/S/1	text	10	A	1	MCQ	2	Money supply	Correct features of money supply: stock concept, held by households and firms	recall	N			
+2025	compartment	58/S/1	text	11	A	3	SA	1	Expenditure method	Find NNPFC from consumption, investment, net exports, stocks, depreciation, NFIA, net indirect taxes	numerical	N			
+2025	compartment	58/S/1	text	12	A	3	SA	4	Direct and indirect taxes	Define tax; classify two taxes shown in image as direct or indirect	recall	Y	4	Budgetary objectives	OR: budgetary objectives when government expands or reduces demand
+2025	compartment	58/S/1	text	13	A	4	SA	2	Margin requirement	How changes in margin requirement affect credit availability	conceptual	Y	3	Investment multiplier	OR: investment rise of 1000 with MPC 0.8, find multiplier and income change
+2025	compartment	58/S/1	text	14	A	4	SA	3	Consumption and saving curves	Figure based: identify AB and CD curves; why AB starts from Y-intercept	diagram/graph	N			figure not visible in text; read from marking scheme
+2025	compartment	58/S/1	text	15	A	4	SA	2	Money creation	Change in money creation when reserve ratio rises from 10% to 20% on 1000 primary deposits	numerical	N			
+2025	compartment	58/S/1	text	16	A	6	CASE	1	GDP deflator	Passage on GDP deflator: meaning and significance; real versus nominal GDP	conceptual	N			
+2025	compartment	58/S/1	text	17	A	6	LA	5	Exchange rate appreciation	Effect of appreciation on imports with example	conceptual	Y	5	Forex demand and BoP entries	OR: forex price rise lowers demand; commercial borrowing inflow recorded where in BoP
+2025	compartment	58/S/1	text	18	B	1	MCQ	8	Pakistan five year plans	Pakistan implemented its 12th five year plan in 2018	recall	N			
+2025	compartment	58/S/1	text	19	B	1	MCQ	6	Privatisation	Shedding ownership or management of government enterprise is privatisation	recall	N			
+2025	compartment	58/S/1	text	20	B	1	AR	8	India Pakistan strategies	Similar strategies of India and Pakistan; denationalisation policy claim	conceptual	N			
+2025	compartment	58/S/1	text	21	B	1	MCQ	7	Human capital formation	Health expenditure source: medical intervention during illness as curative measure	recall	N			
+2025	compartment	58/S/1	text	22	B	1	MCQ	6	Special Economic Zones	Areas with special laws to attract foreign investment are SEZs	recall	N			
+2025	compartment	58/S/1	text	23	B	1	MCQ	8	Human development indicators	Judicial independence and rule of law is a liberty indicator	recall	N			
+2025	compartment	58/S/1	text	24	B	1	MCQ	6	Green Revolution	Image based: essential requirement for Green Revolution (chemical fertilisers)	recall	N			image question
+2025	compartment	58/S/1	text	25	B	1	MCQ	6	WTO and India	Statements on India advocating developing world and removing quantitative restrictions	conceptual	N			
+2025	compartment	58/S/1	text	26	B	1	MCQ	7	Rural banking	Multi-agency rural banking structure excludes private moneylenders	recall	N			
+2025	compartment	58/S/1	text	27	B	1	MCQ	7	Land degradation	Which is not a cause of land degradation (crop rotation)	recall	N			
+2025	compartment	58/S/1	text	28	B	3	SA	6	Colonial agriculture	Two reasons for low agricultural productivity under British rule	conceptual	Y	6	Colonial foreign trade	OR: two features of foreign trade under British rule
+2025	compartment	58/S/1	text	29	B	3	SA	7	Employment sectors	Images: identify and discuss types of employment sectors shown	conceptual	N			image question
+2025	compartment	58/S/1	text	30	B	4	SA	8	China economic reforms	Elaborate two economic reforms China introduced in 1978	conceptual	N			
+2025	compartment	58/S/1	text	31	B	4	SA	7	Human capital formation	How skill training by MSDE and ISRO affects human capital formation	conceptual	Y	7	Physical vs human capital depreciation	OR: agree both capitals depreciate but differently
+2025	compartment	58/S/1	text	32	B	4	SA	7	Sustainable development	Two strategies to protect quality of life for future generations	recall	N			
+2025	compartment	58/S/1	text	33	B	6	LA	6	Modernisation and financial reforms	Modernisation beyond technology; two financial sector reforms of 1991	conceptual	Y	6	Farm subsidies and trade reforms	OR: phase out farm subsidies; reversal of quantitative restrictions after trade reforms
+2025	compartment	58/S/1	text	34	B	6	CASE	7	Organic farming	Eco-friendly agriculture text: two problems of chemical fertilisers; rationale for promoting organic farming	conceptual	N			
+2026	main	58/1/1	text	1	A	1	MCQ	1	Circular flow of income	Direction of factor payments in a two sector economy: firms to households	recall	N			
+2026	main	58/1/1	text	2	A	1	AR	2	Functions of money	Money perishable and accepted by all; money as store of value	conceptual	N			
+2026	main	58/1/1	text	3	A	1	MCQ	5	Exchange rate systems	Statements on depreciation under fixed rate and intervention under floating rate	conceptual	N			
+2026	main	58/1/1	text	4	A	1	MCQ	3	Deflationary gap	Gap arises when ex-ante aggregate demand is insufficient for full employment	recall	N			
+2026	main	58/1/1	text	5	A	1	MCQ	1	GDP limitations	Exclusion of barter and family services underestimates GDP	conceptual	N			
+2026	main	58/1/1	text	6	A	1	MCQ	3	Break-even income	What holds at break-even level: APC equals one	recall	N			
+2026	main	58/1/1	text	7	A	1	MCQ	1	Final goods	Statements on final goods losing identity in production and changing in consumption	conceptual	N			
+2026	main	58/1/1	text	8	A	1	AR	5	BoP current and capital account	Unilateral transfers in current account; capital account changes assets or liabilities	conceptual	N			
+2026	main	58/1/1	text	9	A	1	MCQ	2	Statutory liquidity ratio	SLR controls credit creation by requiring liquid assets	recall	N			
+2026	main	58/1/1	text	10	A	1	MCQ	2	Money supply M1	Find M1 from currency 1,42,000, demand deposits 22,000, time deposits 86,000	numerical	N			
+2026	main	58/1/1	text	11	A	3	SA	1	Real vs nominal GDP	Debate: which of nominal or real GDP better indicates welfare and why	conceptual	Y	1	Second-hand goods and brokerage	OR: treatment of old car sale and dealer brokerage in national income
+2026	main	58/1/1	text	12	A	3	SA	2	Central bank functions	RBI Act sections: explain RBI as banker to the government	recall	N			
+2026	main	58/1/1	text	13	A	4	SA	1	Domestic sales	Two firms X and Y: find domestic sales from output, purchases, exports, stock additions	numerical	Y	1	Factor and transfer income	OR: classify pensioner's rent, interest, remittances into factor and transfer income
+2026	main	58/1/1	text	14	A	4	SA	5	Autonomous transactions	Agree that private loan and government loan to manage BoP are both autonomous transactions	conceptual	N			
+2026	main	58/1/1	text	15	A	4	SA	2	Monetary policy tools	Image of macro problem: two central bank measures to control it (deficient demand)	conceptual	N			image question; VI alternate given; also 3
+2026	main	58/1/1	text	16	A	6	LA	3	APC and APS	Income 20,000 to 50,000, saving 2,000 to 10,000: APC APS before and after, conclusion	numerical	Y	3	Consumption function and AD slope	OR: autonomous consumption type from text; why aggregate demand curve slopes upward
+2026	main	58/1/1	text	17	A	6	CASE	4	Direct and indirect taxes	Economic Survey tax projections: differentiate direct and indirect taxes; consequences of projections	conceptual	N			
+2026	main	58/1/1	text	18	B	1	MCQ	6	Drain of wealth	Statements: export surplus used for invisibles; Indians paid colonial office expenses	conceptual	N			
+2026	main	58/1/1	text	19	B	1	AR	7	Human capital formation	Education assimilates knowledge and fosters inventiveness; transforms outlook	conceptual	N			
+2026	main	58/1/1	text	20	B	1	MCQ	6	Financial sector reforms	Measures to boost public participation in capital market belong to financial sector	recall	N			
+2026	main	58/1/1	text	21	B	1	MCQ	7	Montreal Protocol	1987 Protocol commits nations to protect ozone layer	recall	N			
+2026	main	58/1/1	text	22	B	1	AR	7	Rural development	Rural development wider than agriculture; government intervention imperative	conceptual	N			
+2026	main	58/1/1	text	23	B	1	MCQ	7	Employment trends	Relevant issue in employment trends: rising casual employment share	conceptual	N			
+2026	main	58/1/1	text	24	B	1	MCQ	7	Types of unemployment	Match seasonal, self-employed, unorganised, disguised with meanings	recall	N			
+2026	main	58/1/1	text	25	B	1	MCQ	7	Sustainable development	Who gave definition of sustainable development (UNCED/Brundtland)	recall	N			
+2026	main	58/1/1	text	26	B	1	AR	7	Agricultural marketing	Regulated markets improve marketing: transparent pricing and fair trade	conceptual	N			
+2026	main	58/1/1	text	27	B	1	MCQ	8	China development chronology	Order four events: First Plan, Great Leap Forward, Cultural Revolution, reforms	recall	N			
+2026	main	58/1/1	text	28	B	3	SA	7	Formal vs informal sector	Defend or refute that formal sector gives better income and benefits	conceptual	Y	7	Health and human capital	OR: how investment in healthcare (Trachoma free India) contributes to development
+2026	main	58/1/1	text	29	B	3	SA	8	Population policy China India	Reasons and impacts of China's sharp fall in population growth since late 1970s	conceptual	N			
+2026	main	58/1/1	text	30	B	4	SA	6	Occupational structure	Two changes in India's occupational structure under British rule	recall	Y	6	British infrastructure motives	OR: agree British infrastructure served vested interests
+2026	main	58/1/1	text	31	B	4	SA	8	India Pakistan strategies	Explain two similarities in India and Pakistan development paths after independence	conceptual	N			
+2026	main	58/1/1	text	32	B	4	SA	7	Disguised unemployment	Meaning of disguised unemployment; chart analysis of gender-wise sectoral workers	conceptual	N			chart question; VI alternate on rural women given
+2026	main	58/1/1	text	33	B	6	LA	6	Outsourcing and protective tariff	Two factors making India an outsourcing hub; agree India adopted protective tariffs	conceptual	Y	6	Disinvestment and trade agreements	OR: strategic and minority sale as disinvestment; bilateral vs multilateral trade agreements
+2026	main	58/1/1	text	34	B	6	CASE	7	Education schemes	Text on RTE, SSA, Digital India: law guaranteeing education to 14; public spending on education effects	conceptual	N			
+2026	main	58/2/1	text	1	A	1	MCQ	3	Consumption function	Diagram based: choose consumption function with given MPC 0.6 and dissavings 100	numerical	N			diagram question; VI alternate given
+2026	main	58/2/1	text	2	A	1	MCQ	1	Domestic income	Air India aircraft income between Canada and England added to which country's domestic income	conceptual	N			
+2026	main	58/2/1	text	3	A	1	MCQ	2	Functions of money	Function of money that solves double coincidence of wants (medium of exchange)	recall	N			
+2026	main	58/2/1	text	4	A	1	MCQ	5	Flexible exchange rate	Statements on automatic BoP correction and mis-valuation under flexible rate	conceptual	N			
+2026	main	58/2/1	text	5	A	1	MCQ	1	Classification of goods	Flow chart based: identify category (capital goods)	recall	N			flow chart question
+2026	main	58/2/1	text	6	A	1	MCQ	3	Aggregate demand curve	AD curve parallel to consumption curve means same slope (MPC)	conceptual	N			
+2026	main	58/2/1	text	7	A	1	MCQ	1	National income inclusions	Statements on brokerage of second hand car dealer and imputed value of self-consumption	conceptual	N			
+2026	main	58/2/1	text	8	A	1	MCQ	2	Money supply M1	Savings deposit by Sumit counted in demand deposits in M1	recall	N			
+2026	main	58/2/1	text	9	A	1	AR	5	Exchange rate	Exchange rate rise means foreign currency costlier; balance of trade records forex flows	conceptual	N			
+2026	main	58/2/1	text	10	A	1	MCQ	2	Central bank functions	Which is not an RBI function as banker, agent and adviser to government	recall	N			
+2026	main	58/2/1	text	11	A	3	SA	1	Compensation of employees	Find compensation of employees from GDPMP, interest, profits, rent, taxes, depreciation	numerical	N			
+2026	main	58/2/1	text	12	A	3	SA	2	Credit creation	Defend or refute: higher money multiplier raises credit created, with numerical example	numerical	Y	2	Central bank functions	OR: central bank keeps commercial bank reserves to settle interbank claims, agree or not
+2026	main	58/2/1	text	13	A	4	SA	1	Stock and flow variables	Classify national income, GDP rise, depreciation, savings, investment as stock or flow	conceptual	Y	1	GNP deflator	OR: GNP deflator from nominal and real GNP; defend price level rise
+2026	main	58/2/1	text	14	A	4	SA	5	Balance of payments	Impact of Make in India on BoP; meaning of BoP surplus and deficit	conceptual	N			
+2026	main	58/2/1	text	15	A	4	SA	2	Repo rate	Repo rate cut from 6% to 5.50%: identify issue, causes and consequences	conceptual	N			
+2026	main	58/2/1	text	16	A	6	LA	3	Equilibrium income and saving	Find subsistence consumption from Y 1200, MPS 0.2, I 100; unintended inventory build-up and AD	numerical	Y	3	Multiplier table and monetary tools	OR: complete multiplier table; identify selling G-secs and parking funds with RBI as tools
+2026	main	58/2/1	text	17	A	6	CASE	4	Government budget receipts	Budget text: major revenue sources with percentages; need to allocate funds across sectors	conceptual	N			
+2026	main	58/2/1	text	18	B	1	MCQ	6	Financial sector reforms	Administrative interest-rate intervention in credit markets belongs to which reform sector	recall	N			
+2026	main	58/2/1	text	19	B	1	AR	7	Non-farm employment	Agro-processing creates alternate jobs; women seeking non-farm work	conceptual	N			
+2026	main	58/2/1	text	20	B	1	MCQ	7	Education pyramid	Steep Indian education pyramid indicates what	recall	N			
+2026	main	58/2/1	text	21	B	1	MCQ	6	National income estimates colonial	Whose estimates of colonial India's income were significant	recall	N			
+2026	main	58/2/1	text	22	B	1	MCQ	7	Types of employment	Match disguised and seasonal unemployment and government employment types	recall	N			
+2026	main	58/2/1	text	23	B	1	MCQ	7	Rural credit	Rural growth depends on infusion of capital	recall	N			
+2026	main	58/2/1	text	24	B	1	MCQ	7	Sustainable development strategies	Image based: strategy usable for sustainable development	recall	N			image question; VI alternate on Montreal Protocol given
+2026	main	58/2/1	text	25	B	1	MCQ	7	Organic farming	Statements on off-season crops and cost of inputs in organic farming	conceptual	N			
+2026	main	58/2/1	text	26	B	1	MCQ	8	China dual pricing	China strategy with fixed price quotas and market price remainder	recall	N			
+2026	main	58/2/1	text	27	B	1	MCQ	7	Education and human capital	Education provides scientific advancement, innovation, adapting to technology	recall	N			
+2026	main	58/2/1	text	28	B	3	SA	8	Pakistan policy changes	Agree that Pakistan changed policies and investments in late 1970s and 1980s	conceptual	N			
+2026	main	58/2/1	text	29	B	3	SA	7	Formal and informal sector	Distinguish formal and informal employment with examples	conceptual	Y	7	Environmental resource demand	OR: long term implications of resource demand exceeding regeneration
+2026	main	58/2/1	text	30	B	4	SA	6	Colonial foreign trade	Justify restrictive colonial policies hurt structure, composition and volume of foreign trade	conceptual	Y	6	Land settlement policies	OR: objectives and impacts of British land settlement policies
+2026	main	58/2/1	text	31	B	4	SA	7	Workforce distribution	Image based: compare gender distribution of workforce; meaning of worker-population ratio	conceptual	N			image question; VI alternate given
+2026	main	58/2/1	text	32	B	4	SA	8	China commune and Pakistan growth	Meaning of commune system; two reasons for slow growth in Pakistan	recall	N			
+2026	main	58/2/1	text	33	B	6	CASE	6	Green Revolution	High-yielding seeds: approach of 1966, its goal, two impacts	conceptual	Y	6	Outsourcing	OR: outsourcing as globalisation outcome; factors for India; IT service examples
+2026	main	58/2/1	text	34	B	6	CASE	7	Rural development	Budget text on rural package: significance of rural development; two government policies	conceptual	N			
+2026	main	58/3/1	text	1	A	1	AR	4	Primary deficit	Borrowing requirement includes interest on debt; aim of measuring primary deficit	conceptual	N			
+2026	main	58/3/1	text	2	A	1	MCQ	1	Capital formation	Which variables add to future productive capacity: fixed investment vs raw material, inventories	conceptual	N			
+2026	main	58/3/1	text	3	A	1	MCQ	1	Value added	Table of farmer and baker: find baker's value added	numerical	N			
+2026	main	58/3/1	text	4	A	1	MCQ	5	Demand for foreign exchange	Identify factor influencing demand for foreign exchange	recall	N			
+2026	main	58/3/1	text	5	A	1	MCQ	3	MPS	Correct formula for marginal propensity to save	recall	N			
+2026	main	58/3/1	text	6	A	1	MCQ	5	Current account of BoP	Statements on trade in services and current account contents	conceptual	N			
+2026	main	58/3/1	text	7	A	1	MCQ	3	Investment multiplier	Find multiplier from given consumption function with autonomous 50 and MPC 0.8	numerical	N			
+2026	main	58/3/1	text	8	A	1	MCQ	4	Public goods	Non-rival consumption of goods: identify type of goods	recall	N			
+2026	main	58/3/1	text	9	A	1	MCQ	3	Break-even level of income	Statements on consumption curve slope at break-even and MPC meaning	conceptual	N			
+2026	main	58/3/1	text	10	A	1	MCQ	5	Devaluation	Fixed rate system: government lowering domestic currency value is devaluation	recall	N			
+2026	main	58/3/1	text	11	A	3	SA	1	Gross domestic capital formation	Meaning and two components of gross domestic capital formation	recall	Y	1	Final goods	OR: nature of use decides whether good is final good, justify
+2026	main	58/3/1	text	12	A	3	SA	5	Trade tariffs and exports	US tariff of 50%: effect on India's exports	conceptual	N			
+2026	main	58/3/1	text	13	A	4	SA	4	Revenue and capital expenditure	Distinguish revenue expenditure from capital expenditure with examples	conceptual	Y	4	Revenue and capital receipts	OR: distinguish revenue receipts from capital receipts with examples
+2026	main	58/3/1	text	14	A	4	SA	3	Investment multiplier	Find incremental investment if income rises 50,000 crore and half of extra income saved	numerical	N			
+2026	main	58/3/1	text	15	A	4	SA	2	Margin requirement	RBI raises loan limit to 90% of security from 80%: instrument and effect on aggregate demand	conceptual	N			
+2026	main	58/3/1	text	16	A	6	LA	1	Operating surplus and GDPMP	Find operating surplus and GDPMP from rent, profit, interest, wages, taxes, depreciation, NFIA	numerical	Y	1	Real vs nominal GDP and externalities	OR: real versus nominal GDP with numerical example; define externalities
+2026	main	58/3/1	text	17	A	6	CASE	2	Banking and money supply	Passage on banks: meaning of bank; two traits of central bank; open market operations	conceptual	N			
+2026	main	58/3/1	text	18	B	1	MCQ	6	Colonial infrastructure	Statements on uneconomical inland waterways and effective British administration	conceptual	N			
+2026	main	58/3/1	text	19	B	1	MCQ	8	Pakistan economic history	Order Pakistan events: nationalisation, establishment, reforms, First Plan	recall	N			
+2026	main	58/3/1	text	20	B	1	AR	7	Types of unemployment	Unemployment problem multifaceted; some work year round, others a few months	conceptual	N			
+2026	main	58/3/1	text	21	B	1	MCQ	6	Minimum support price	MSP fixed to safeguard interests of farmers	recall	N			
+2026	main	58/3/1	text	22	B	1	MCQ	6	New Economic Policy outcomes	Primary outcome of liberalisation and privatisation efforts under 1991 policy	recall	N			
+2026	main	58/3/1	text	23	B	1	MCQ	8	Cultural Revolution China	1966-67 movement sending professionals and students to countryside	recall	N			
+2026	main	58/3/1	text	24	B	1	MCQ	7	Livestock and rural livelihood	Statements on livestock as alternative livelihood and stable year round employment	conceptual	N			
+2026	main	58/3/1	text	25	B	1	MCQ	6	Regional economic groupings	Why nations form regional and global economic groups	recall	N			
+2026	main	58/3/1	text	26	B	1	MCQ	7	Education pyramid	Steep Indian education pyramid indicates what	recall	N			
+2026	main	58/3/1	text	27	B	1	MCQ	8	Human development indicators	Identify which item is an income indicator	recall	N			
+2026	main	58/3/1	text	28	B	3	SA	6	WTO and India	Role of India as important WTO member	recall	Y	6	Industrial licensing	OR: critically appraise industrial licensing policy in planning period
+2026	main	58/3/1	text	29	B	3	SA	6	Farm subsidies	Defend or refute withdrawing subsidies once technology becomes profitable	conceptual	N			
+2026	main	58/3/1	text	30	B	4	SA	8	India Pakistan sectoral growth	Table of sector growth 1980-90 and 2014-18: comment on trends for India and Pakistan	diagram/graph	N			table data partly unreadable in text
+2026	main	58/3/1	text	31	B	4	SA	7	Human capital formation	Role of government in improving efficiency of human capital formation	conceptual	Y	7	Traditional knowledge and sustainability	OR: traditional practices still apply to sustainable development, agree or not
+2026	main	58/3/1	text	32	B	4	SA	6	Suez Canal	Image based: artificial waterway India-Britain, year opened, economic significance	recall	N			image question; VI alternate on infrastructure motives given
+2026	main	58/3/1	text	33	B	6	LA	7	IT and sustainable development	IT role in sustainable development and food security; meaning of self-employed worker	conceptual	Y	7	Formal vs informal and WPR	OR: formal versus informal sector with examples; worker population ratio and significance
+2026	main	58/3/1	text	34	B	6	CASE	7	Sustainable development	Passage on green investment: two steps for sustainable development; carrying capacity factors; greenhouse effect	conceptual	N			
+2026	main	58/4/1	text	1	A	1	MCQ	3	MPC and break-even	Consumption 50 at zero income and break-even income 200: find MPC	numerical	N			
+2026	main	58/4/1	text	2	A	1	MCQ	2	Functions of money	Statements on measure of value and facilitating exchange	conceptual	N			
+2026	main	58/4/1	text	3	A	1	MCQ	1	National income NNPFC	Add NFIA to net domestic product at factor cost to get NNPFC	recall	N			
+2026	main	58/4/1	text	4	A	1	MCQ	5	Fixed exchange rate	Under which system authorities devalue currency to raise exports	recall	N			
+2026	main	58/4/1	text	5	A	1	MCQ	1	Capital formation	Investment defined as addition to stock of physical capital	recall	N			
+2026	main	58/4/1	text	6	A	1	MCQ	2	Credit creation	Primary deposits 1000 and credit 5000: find reserve ratio	numerical	N			
+2026	main	58/4/1	text	7	A	1	MCQ	3	Consumption function	Image based: identify what line LK represents	diagram/graph	N			figure not readable in text; VI alternate on autonomous consumption
+2026	main	58/4/1	text	8	A	1	AR	4	Fiscal policy for deficient demand	Tax cuts raise disposable income and control deficient demand	conceptual	N			also 3
+2026	main	58/4/1	text	9	A	1	MCQ	2	Central bank functions	RBI as banker to banks acts as custodian of cash reserves and clearing house	recall	N			
+2026	main	58/4/1	text	10	A	1	MCQ	5	BoP capital account	Property purchase abroad by resident recorded on which side of which account	conceptual	N			
+2026	main	58/4/1	text	11	A	3	SA	1	Expenditure method GDPFC	Find GDPFC from consumption, investment, net imports, net indirect taxes, depreciation, NFIA	numerical	Y	1	Precautions in income method	OR: two precautions in income method of national income
+2026	main	58/4/1	text	12	A	3	SA	2	Money supply	Define money supply; explain one component	recall	N			
+2026	main	58/4/1	text	13	A	4	SA	5	BoP accommodating items	Define accommodating items; agree trade surplus is net inflow of merchandise and invisibles	conceptual	N			
+2026	main	58/4/1	text	14	A	4	SA	3	Ex-ante AD and AS	Adjustment mechanism when ex-ante AD exceeds ex-ante AS	conceptual	Y	3	Investment multiplier	OR: working of multiplier with MPC 0.8 and investment rise of 2000 crore
+2026	main	58/4/1	text	15	A	4	SA	2	Cash reserve ratio	RBI cuts CRR by 50 basis points to 4%: rationale and impact; define CRR	conceptual	N			
+2026	main	58/4/1	text	16	A	6	LA	4	Budget objectives and taxes	Credit-linked housing subsidy: budget objective; two types of tax revenue	conceptual	Y	4	Capital expenditure and fiscal deficit	OR: defence spending as capital expenditure; fiscal deficit from primary deficit 1000 and interest 20%
+2026	main	58/4/1	text	17	A	6	CASE	1	Domestic and national product	Passage on national income: domestic versus national product; constant prices better for real growth	conceptual	N			
+2026	main	58/4/1	text	18	B	1	MCQ	7	Worker population ratio	Statements on WPR and daily-wage garment workers as formal sector	conceptual	N			
+2026	main	58/4/1	text	19	B	1	MCQ	7	Agricultural marketing	Identify incorrect statement on farmers, marketing and profitability	conceptual	N			
+2026	main	58/4/1	text	20	B	1	AR	7	Education and growth	Education drives growth; healthy person gives uninterrupted labour	conceptual	N			
+2026	main	58/4/1	text	21	B	1	MCQ	6	Green Revolution	Which is not an advantage of Green Revolution	recall	N			
+2026	main	58/4/1	text	22	B	1	MCQ	7	Informal sector	Image based: choose incorrect option on formal and informal employment	conceptual	N			image question
+2026	main	58/4/1	text	23	B	1	MCQ	7	Agricultural diversification	Statements on diversification and process of agricultural marketing	conceptual	N			
+2026	main	58/4/1	text	24	B	1	MCQ	8	Human development	Human development rests on ideas integral to wellbeing (choices and freedoms)	recall	N			
+2026	main	58/4/1	text	25	B	1	MCQ	8	China dual pricing	Identify strategy: fixed quantities at government prices, rest at market price	recall	N			
+2026	main	58/4/1	text	26	B	1	MCQ	6	WTO and GATT	Successor organisation to GATT is WTO	recall	N			
+2026	main	58/4/1	text	27	B	1	MCQ	7	Carrying capacity	Statements on population stress on environment and carrying capacity	conceptual	N			
+2026	main	58/4/1	text	28	B	3	SA	8	Liberty indicator	Define liberty indicator and its significance	recall	N			
+2026	main	58/4/1	text	29	B	3	SA	7	Human capital formation	Agree both Anaya (training) and Rohan (machinery) invested in human capital	conceptual	Y	7	Health expenditure	OR: preventive and curative medicine builds human capital, agree or not
+2026	main	58/4/1	text	30	B	4	SA	6	British infrastructure motives	Two infrastructure developments under British rule serving British interests	conceptual	Y	6	Protective tariff policy	OR: agree India adopted protective tariffs after independence
+2026	main	58/4/1	text	31	B	4	SA	7	Employment generation	How government efforts generated employment directly or indirectly	conceptual	N			
+2026	main	58/4/1	text	32	B	4	SA	8	Sector share India China	Table of employment and GVA shares: compare prospective employer sector in India and China	diagram/graph	N			table partly unreadable in text
+2026	main	58/4/1	text	33	B	6	LA	6	Subsidies and disinvestment	Phase out fertiliser subsidies; two ways of disinvestment	conceptual	Y	6	Financial sector reforms	OR: 1991 financial reforms impact; name one Maharatna and one Navratna
+2026	main	58/4/1	text	34	B	6	CASE	7	Air pollution	Passage on PM2.5 in India: four sources; impacts of PM2.5; full form of CPCB	conceptual	N			
+2026	main	58/5/1	text	1	A	1	MCQ	1	Base year revision	Revising GDP base year by MoSPI: real GDP measured at constant prices	conceptual	N			
+2026	main	58/5/1	text	2	A	1	MCQ	3	Consumption function	Diagram based: OL indicates autonomous consumption	diagram/graph	N			figure question; VI alternate given
+2026	main	58/5/1	text	3	A	1	MCQ	2	Money supply	Money supply is a stock variable held by public at a point of time	recall	N			
+2026	main	58/5/1	text	4	A	1	MCQ	5	Flexible exchange rate	Under flexible rate, exchange rate is set by demand and supply	recall	N			
+2026	main	58/5/1	text	5	A	1	MCQ	1	Value added method	Order the steps to measure NNPFC by value added method	conceptual	N			
+2026	main	58/5/1	text	6	A	1	MCQ	3	Under-employment equilibrium	Deficient AD leads to under-employment equilibrium	recall	N			
+2026	main	58/5/1	text	7	A	1	MCQ	1	Externalities	Statements on positive externalities and GDP overestimating welfare	conceptual	N			
+2026	main	58/5/1	text	8	A	1	MCQ	2	Credit creation	Reserve ratio falls from 25% to 20% with primary deposits 1000: new total deposits	numerical	N			
+2026	main	58/5/1	text	9	A	1	AR	5	BoP accounts	Remittances recorded on credit side of capital account; inflows on credit side	conceptual	N			
+2026	main	58/5/1	text	10	A	1	MCQ	2	Commercial banks	Main liability of a bank is deposits	recall	N			
+2026	main	58/5/1	text	11	A	3	SA	1	Factor income	Find income from property and entrepreneurship from rent, royalty, interest, dividends, retained profit	numerical	N			
+2026	main	58/5/1	text	12	A	3	SA	2	Repo rate and bank rate	Defend or refute that both rates have similar implication for money supply	conceptual	Y	2	Currency issue by RBI	OR: RBI sole note issuer except one rupee note; rationale for monopoly
+2026	main	58/5/1	text	13	A	4	SA	5	Autonomous and accommodating transactions	Define BoP account; distinguish autonomous from accommodating transactions	recall	N			
+2026	main	58/5/1	text	14	A	4	SA	1	Final goods	Tech Info printers: agree machinery and printers are both final goods	conceptual	Y	1	Gross investment	OR: define gross investments; components from image; explain one component
+2026	main	58/5/1	text	15	A	4	SA	2	Cash reserve ratio	RBI cuts CRR by 100 basis points: cause and impact on aggregate demand	conceptual	N			
+2026	main	58/5/1	text	16	A	6	LA	3	Equilibrium income	Complete AD schedule; effective demand; check equilibrium income 200 and adjustment	numerical	Y	3	Investment multiplier	OR: multiplier 4, change in consumption when income 400 to 500; MPC plus MPS equals one
+2026	main	58/5/1	text	17	A	6	CASE	4	Direct and indirect taxes	Economic Survey tax projections: differentiate direct and indirect taxes; consequences of projections	conceptual	N			
+2026	main	58/5/1	text	18	B	1	MCQ	7	Sectors of employment	Identify option showing primary sector	recall	N			
+2026	main	58/5/1	text	19	B	1	MCQ	6	Colonial deindustrialisation	Statements on dual objectives and India as importer of raw materials	conceptual	N			
+2026	main	58/5/1	text	20	B	1	MCQ	7	Worker population ratio	Compute WPR from village population and workers table	numerical	N			
+2026	main	58/5/1	text	21	B	1	MCQ	7	Sustainable development	Identify which is not a sustainable development strategy	recall	N			
+2026	main	58/5/1	text	22	B	1	MCQ	7	Rural diversification	Diversification into livestock and fisheries reduces agricultural risk	recall	N			
+2026	main	58/5/1	text	23	B	1	MCQ	7	Self Help Groups	SHGs fill gap left by formal credit system	recall	N			
+2026	main	58/5/1	text	24	B	1	MCQ	6	Planning Commission	Body set up in 1950 to formulate plans for balanced use of resources	recall	N			
+2026	main	58/5/1	text	25	B	1	MCQ	6	Drain of wealth	Colonial export surplus used to import invisible items	recall	N			
+2026	main	58/5/1	text	26	B	1	AR	6	Regional economic groupings	India member of BRICS, G20; membership shows strengths and weaknesses	conceptual	N			
+2026	main	58/5/1	text	27	B	1	MCQ	7	Right to Education	2009 Act made free education fundamental right for ages 6 to 14	recall	N			
+2026	main	58/5/1	text	28	B	3	SA	6	Planning objectives	Explain planning objective of growth with equity	conceptual	N			
+2026	main	58/5/1	text	29	B	3	SA	8	India Pakistan strategies	Two similarities in development paths of India and Pakistan	conceptual	Y	8	Great Leap Forward	OR: rationale of GLF in 1958 and two failures
+2026	main	58/5/1	text	30	B	4	SA	7	Environmental crisis	Image based: environmental crisis from changed production and consumption patterns	conceptual	N			image question; VI alternate given
+2026	main	58/5/1	text	31	B	4	SA	8	GDP growth India China	Table of annual GDP growth 1980-2022: comment on India and China	diagram/graph	N			table partly unreadable in text
+2026	main	58/5/1	text	32	B	4	SA	7	Formal and informal sector	Classify teacher and toy shop worker sectors; distinguish the two	conceptual	Y	7	Human capital formation	OR: define HCF; expenditure on migration as a source
+2026	main	58/5/1	text	33	B	6	LA	6	Industrial Policy 1956	IPR 1956 classified industries by state ownership; did 1991 reforms hurt agriculture	conceptual	Y	6	Disinvestment and inward trade policy	OR: LIC stake sale as disinvestment; reasons and methods of inward-looking trade strategy
+2026	main	58/5/1	text	34	B	6	CASE	7	Organic farming	PKVY passage: define organic farming, two merits; two thrust areas of PKVY	conceptual	N			
+2026	compartment	58/7/1	text	1	A	1	MCQ	3	Break-even income	Diagram based: income level where APS is zero (break-even)	diagram/graph	N			diagram question; VI alternate given
+2026	compartment	58/7/1	text	2	A	1	MCQ	1	Income method inclusions	Which item counts in income method: mixed income vs windfall gains, transfers	recall	N			
+2026	compartment	58/7/1	text	3	A	1	MCQ	2	Functions of money	Home loan repaid over 25 years: standard of deferred payment	conceptual	N			
+2026	compartment	58/7/1	text	4	A	1	MCQ	5	BoP capital account	Identify transactions recorded in capital account	conceptual	N			
+2026	compartment	58/7/1	text	5	A	1	MCQ	1	Intermediate expenditure	Repair of vehicles by transport company classified as intermediate expenditure	conceptual	N			
+2026	compartment	58/7/1	text	6	A	1	MCQ	3	45 degree line	Keynesian reference line drawn at 45 degrees	recall	N			
+2026	compartment	58/7/1	text	7	A	1	MCQ	1	Stock and flow variables	Statements on stock measured at a point and change in stock as flow	conceptual	N			
+2026	compartment	58/7/1	text	8	A	1	MCQ	2	Credit creation	Reserve ratio 10%: total deposits are ten times primary deposit	numerical	N			
+2026	compartment	58/7/1	text	9	A	1	AR	5	BoP capital account	Capital account balanced when inflows equal outflows; autonomous inflows	conceptual	N			
+2026	compartment	58/7/1	text	10	A	1	MCQ	2	Repo rate	Repo rate cut lowers borrowing cost and raises liquidity	conceptual	N			
+2026	compartment	58/7/1	text	11	A	3	SA	1	National income NNPFC	Find NNPFC from mixed income, rent, wages, profits, interest, NFIA (negative), employer contributions	numerical	Y	1	Domestic income inclusion	OR: include in domestic income or not: stationery by firm; SBI Germany branch interest
+2026	compartment	58/7/1	text	12	A	3	SA	2	Cash reserve ratio	CRR cut from 4% to 3%: explain how it promotes credit expansion	conceptual	N			
+2026	compartment	58/7/1	text	13	A	4	SA	1	Intermediate and final goods	Tea seller items: classify as intermediate or final; basis of distinction	conceptual	Y	1	GDP and welfare	OR: pollution by petrochemical unit: effect on GDP and welfare
+2026	compartment	58/7/1	text	14	A	4	SA	5	Exchange rate changes	Dollar-rupee rate fluctuation: effect on India's exports and imports	conceptual	N			
+2026	compartment	58/7/1	text	15	A	4	SA	3	Effective demand	Meaning of effective demand; adjustment when ex-ante AD exceeds AS	conceptual	N			
+2026	compartment	58/7/1	text	16	A	6	LA	3	Investment multiplier	Five-fold income rise, income change 2000: find investment rise; fiscal measure for inflationary gap	numerical	Y	3	Equilibrium income and OMO	OR: equilibrium income with 20% saving, autonomous consumption 200, investment 100; OMO effect on AD
+2026	compartment	58/7/1	text	17	A	6	CASE	4	Government subsidies	Subsidy budget text: budget objective; category of expenditure subsidies belong to	conceptual	N			
+2026	compartment	58/7/1	text	18	B	1	MCQ	6	Import substitution	Identify policy protecting producers from foreign competition	recall	N			
+2026	compartment	58/7/1	text	19	B	1	MCQ	7	Worker population ratio	WPR 30 and 1500 workers: find total population	numerical	N			
+2026	compartment	58/7/1	text	20	B	1	MCQ	6	Planning and industrial policy	Statements on Mahalanobis and Industrial Policy Resolution 1948	conceptual	N			
+2026	compartment	58/7/1	text	21	B	1	MCQ	7	Sustainable development	Herman Daly condition for sustainable development	recall	N			
+2026	compartment	58/7/1	text	22	B	1	MCQ	7	Human and physical capital	Identify correct statement: human capital benefits society beyond owner	conceptual	N			
+2026	compartment	58/7/1	text	23	B	1	MCQ	7	Organic farming	Identify limitation of organic farming	recall	N			
+2026	compartment	58/7/1	text	24	B	1	MCQ	7	Disguised unemployment	Factory lays off 5 of 50 workers, output same: disguised unemployment	conceptual	N			
+2026	compartment	58/7/1	text	25	B	1	MCQ	7	Education expenditure	Government education spending expressed as percentage of GDP	recall	N			
+2026	compartment	58/7/1	text	26	B	1	MCQ	7	Casual worker	Identify example of casual worker	recall	N			
+2026	compartment	58/7/1	text	27	B	1	MCQ	8	China development events	Match Great Leap, Cultural Revolution, reforms, PRC with facts	recall	N			
+2026	compartment	58/7/1	text	28	B	3	SA	8	India Pakistan strategies	Agree India and Pakistan followed similar development strategies	conceptual	N			
+2026	compartment	58/7/1	text	29	B	3	SA	7	Human capital formation	Agree HCF through education and health is central to development	conceptual	Y	7	Growth and environment balance	OR: ways to balance economic growth with sustainable development
+2026	compartment	58/7/1	text	30	B	4	SA	8	China productivity growth	Reasons for China's productivity growth 1979-94 from given figures	conceptual	N			
+2026	compartment	58/7/1	text	31	B	4	SA	6	Trade and investment reforms	Objectives and impacts of 1991 trade and investment policy reforms	recall	Y	6	Land ceiling	OR: land ceiling laws faced challenges, agree or not
+2026	compartment	58/7/1	text	32	B	4	SA	7	Workforce distribution	Image based: category with largest share of workers; two reasons for the pattern	conceptual	N			image question; VI alternate given
+2026	compartment	58/7/1	text	33	B	6	LA	6	Disinvestment and colonial agriculture	Sector and justification of disinvestment strategy; British land settlement caused agricultural stagnation	conceptual	Y	6	Regulation and tax reforms	OR: 1950s regulation blocked entrepreneurship; tax cuts did not raise revenue
+2026	compartment	58/7/1	text	34	B	6	CASE	7	Floriculture and farmers	Floriculture text: why essential for sustainable livelihood; two ways government helps small farmers	conceptual	N			

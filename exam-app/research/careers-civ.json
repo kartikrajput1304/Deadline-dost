@@ -1,0 +1,948 @@
+[
+ {
+  "id": "chsl",
+  "type": "job",
+  "name": "SSC CHSL",
+  "posts": "LDC, JSA (Level 2), DEO (Level 4/5)",
+  "start": {
+   "payLevel": "Level 2 (LDC/JSA); DEO Level 4/5",
+   "basic": 19900,
+   "grossMonthly": "~₹40,600 (X city, Level 2); DEO Level 4 ~₹55,100, Level 5 ~₹62,200",
+   "note": "Approx. gross = basic + 60% DA + HRA 30% (X city) + transport allowance, before NPS deduction. Y city roughly ₹3,000–5,000 lower."
+  },
+  "max": {
+   "role": "Section Officer / Under Secretary-level (via seniority, departmental exams, MACP)",
+   "payLevel": "Level 8 to Level 10-11",
+   "monthly": "~₹1,30,000–1,60,000",
+   "note": "Estimate for 30+ years with annual increments at today's DA; many clerks stop at Assistant/ASO level (~₹85,000–1,10,000)."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "LDC/JSA (Level 2)",
+    "monthly": "from ~₹40,600"
+   },
+   {
+    "years": 6,
+    "role": "UDC (Level 4)",
+    "monthly": "from ~₹55,100"
+   },
+   {
+    "years": 12,
+    "role": "Senior UDC / Head Clerk (Level 5-6)",
+    "monthly": "from ~₹62,200–74,200"
+   },
+   {
+    "years": 20,
+    "role": "Assistant / ASO (Level 7-8)",
+    "monthly": "from ~₹92,500–97,700"
+   },
+   {
+    "years": 28,
+    "role": "Section Officer (Level 8)",
+    "monthly": "from ~₹97,700"
+   },
+   {
+    "years": 33,
+    "role": "Senior SO / Under Secretary (approx)",
+    "monthly": "~₹1,50,000"
+   }
+  ],
+  "image": "Very high job security and a respected office job in the marriage market; 10-to-5 workload; Delhi-heavy postings but few transfers in many departments. NPS (UPS option) rather than old pension.",
+  "after": "Many keep preparing for SSC CGL (Inspector/Assistant/Tax posts) or state exams; others do departmental LDCE for UDC/Assistant and distance degrees (BA/B.Com) for eligibility.",
+  "selectionRate": "CHSL 2025: 3,131 tentative vacancies (notice), 3,522 final vacancies (SSC list as on 18.06.2026). Application counts (~30.69 lakh) not verified from an official source.",
+  "sources": [
+   {
+    "title": "Adda247: SSC CHSL 2025 applications vs 3131 vacancies (secondary)",
+    "url": "https://www.adda247.com/exams/ssc/ssc-received-30-lakh-applications-for-chsl-posts-against-3131-vacancies",
+    "official": false
+   },
+   {
+    "title": "Business Standard: DA hike news (secondary)",
+    "url": "https://www.business-standard.com/finance/personal-finance/centre-govt-hikes-da-by-3-here-s-how-it-lifts-salaries-and-pensions-125100200321_1.html",
+    "official": false
+   },
+   {
+    "title": "SSC CHSL 2025 Notice (pay levels, 3,131 tentative vacancies)",
+    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf",
+    "official": true
+   },
+   {
+    "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+    "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf",
+    "official": false
+   },
+   {
+    "title": "SSC CHSL 2025 final vacancies as on 18.06.2026 (total 3,522)",
+    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancies_18062026.pdf",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Pay levels and matrix basics from 7th CPC knowledge, not re-fetched from an official PDF. DA assumed 60% (effective Jan 2026); a July 2026 raise to 63% is reported but I could not confirm the order. Ladder timings and max are estimates. 8th Pay Commission pending."
+ },
+ {
+  "id": "steno",
+  "type": "job",
+  "name": "SSC Stenographer Gr. C & D",
+  "posts": "Stenographer Grade C (Group B non-gazetted) and Grade D (Group C)",
+  "start": {
+   "payLevel": "Level 4 (Gr D); Level 6 or 7 (Gr C, department-dependent)",
+   "basic": 25500,
+   "grossMonthly": "~₹55,100 (Gr D, Level 4) to ~₹74,200 (Gr C, Level 6) / ~₹92,500 (Gr C, Level 7), X city",
+   "note": "Gr D basic 25,500 (Level 4); Gr C is Level 6 (35,400) or Level 7 (44,900) per SSC lists."
+  },
+  "max": {
+   "role": "Private Secretary / Principal Private Secretary",
+   "payLevel": "Level 8 to Level 11",
+   "monthly": "~₹1,40,000–1,80,000",
+   "note": "Estimate. Steno ladder (PA -> PS -> PPS) is among the better ladders for a 12th-level entrant."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Steno Gr D/C (Level 4)",
+    "monthly": "from ~₹55,100 (Gr D L4); Gr C from ~₹74,200–~₹92,500"
+   },
+   {
+    "years": 6,
+    "role": "Personal Assistant (Level 6-7)",
+    "monthly": "from ~₹74,200–~₹92,500"
+   },
+   {
+    "years": 12,
+    "role": "PA / Sr PA",
+    "monthly": "~₹90,000"
+   },
+   {
+    "years": 20,
+    "role": "Private Secretary (Level 8)",
+    "monthly": "from ~₹97,700"
+   },
+   {
+    "years": 28,
+    "role": "Sr PS / PPS (Level 10-11)",
+    "monthly": "from ~₹1,20,000–~₹1,42,400"
+   },
+   {
+    "years": 33,
+    "role": "PPS / Principal PS (approx)",
+    "monthly": "~₹1,70,000"
+   }
+  ],
+  "image": "Stable, respected office job close to senior officers; moderate workload with long hours for officers' staff. NPS/UPS pension.",
+  "after": "Many stay for the PA/PS ladder; some try CGL or UPSC-linked exams; departmental LDCE exists.",
+  "selectionRate": "Steno Exam 2025: 1,483 final vacancies (SSC list as on 21.04.2026; exam year inferred); Steno Exam 2026 notice: ~731 tentative vacancies. Applicant counts not found.",
+  "sources": [
+   {
+    "title": "Business Standard: DA hike news (secondary)",
+    "url": "https://www.business-standard.com/finance/personal-finance/centre-govt-hikes-da-by-3-here-s-how-it-lifts-salaries-and-pensions-125100200321_1.html",
+    "official": false
+   },
+   {
+    "title": "SSC Stenographer Gr C & D final vacancy list as on 21.04.2026 (Gr D Level-4; Gr C Level-6/7; total 1,483)",
+    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancy_21042026.pdf",
+    "official": true
+   },
+   {
+    "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+    "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No steno-specific page was fetched. Pay level for Grade C vs D and promotion ladder are from memory of the 7th CPC matrix and need verification. Selection ratio not found."
+ },
+ {
+  "id": "sscgd",
+  "type": "job",
+  "name": "SSC GD Constable",
+  "posts": "BSF, CRPF, CISF, ITBP, SSB, Assam Rifles, SSF, NCB (Level 3)",
+  "start": {
+   "payLevel": "Level 3",
+   "basic": 21700,
+   "grossMonthly": "~₹45,000–55,000",
+   "note": "Basic 21,700 + DA 60% + HRA by posting + ration/dress/risk allowances. Field/border postings pay more; in-hand ~₹38,000–45,000 after NPS."
+  },
+  "max": {
+   "role": "Inspector (via HC -> ASI -> SI promotions/LDCE)",
+   "payLevel": "Level 7",
+   "monthly": "~₹1,00,000–1,15,000",
+   "note": "Estimate. Group A Assistant Commandant via LDCE is possible but rare."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Constable (Level 3)",
+    "monthly": "~₹47,000"
+   },
+   {
+    "years": 8,
+    "role": "Head Constable (Level 4)",
+    "monthly": "~₹60,000"
+   },
+   {
+    "years": 15,
+    "role": "ASI (Level 5)",
+    "monthly": "~₹72,000"
+   },
+   {
+    "years": 22,
+    "role": "SI (Level 6)",
+    "monthly": "~₹85,000"
+   },
+   {
+    "years": 30,
+    "role": "Inspector (Level 7)",
+    "monthly": "~₹1,05,000"
+   }
+  ],
+  "image": "Secure and respected (uniform, 'sarkari' status), but hard workload, remote postings, and long family separation. CAPF pension is NPS (OPS litigation reported - unverified).",
+  "after": "Many prepare for SSC CGL/CHSL, SI exams or CAPF-AC via LDCE; departmental SI/HC LDCE also available.",
+  "selectionRate": "SSC GD 2026: ~48.83 lakh applications (single secondary source citing RTI) vs 25,487 vacancies (~190 per post).",
+  "sources": [
+   {
+    "title": "Careers360: SSC GD 2026, 25,487 vacancies (secondary)",
+    "url": "https://news.careers360.com/ssc-gd-constable-2026-registration-begins-exam-date-february-april-25487-vacancies-cisf-crpf-assam-rifles-recruitment",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Applications figure single-sourced. Allowance details not verified from a CAPF notice. Promotion years are estimates. Pension status for CAPF not confirmed."
+ },
+ {
+  "id": "sscmts",
+  "type": "job",
+  "name": "SSC MTS & Havaldar",
+  "posts": "MTS (Non-Technical) and Havaldar in CBIC/CBN (Level 1)",
+  "start": {
+   "payLevel": "Level 1",
+   "basic": 18000,
+   "grossMonthly": "~₹36,900 (X city); ~₹34,400 (Y city)",
+   "note": "18,000 + 60% DA + HRA + small transport allowance."
+  },
+  "max": {
+   "role": "UDC/Assistant/Section Officer-level for those who clear departmental LDCE; otherwise Level 4-5 via MACP",
+   "payLevel": "Level 4 to Level 8",
+   "monthly": "~₹90,000–1,30,000",
+   "note": "Estimate. Pure MACP-only path gives ~Level 4 (~₹85,000) after 30 years."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "MTS (Level 1)",
+    "monthly": "from ~₹36,900"
+   },
+   {
+    "years": 10,
+    "role": "MACP-1 to Level 2",
+    "monthly": "from ~₹40,600"
+   },
+   {
+    "years": 15,
+    "role": "LDC/UDC via LDCE (Level 2-4)",
+    "monthly": "from ~₹40,600–55,100"
+   },
+   {
+    "years": 20,
+    "role": "MACP-2 to Level 3 / UDC",
+    "monthly": "from ~₹47,700"
+   },
+   {
+    "years": 30,
+    "role": "MACP-3 Level 4 (or Assistant Level 6 via LDCE)",
+    "monthly": "from ~₹55,100–74,200"
+   }
+  ],
+  "image": "Job security is the main draw; lower prestige than clerk posts, with some peon-type duties; Havaldar involves field/physical work. NPS/UPS.",
+  "after": "Most keep preparing for CHSL/CGL; departmental exams to LDC/UDC are common.",
+  "selectionRate": "SSC MTS & Havaldar 2025: 8,859 vacancies in SSC's vacancy summary of 27.11.2026 (MTS 6,863 + 978; Havaldar 1,018). Application count (~36.2 lakh) not verified.",
+  "sources": [
+   {
+    "title": "Adda247: 36 lakh applications for MTS posts (secondary)",
+    "url": "https://www.adda247.com/exams/ssc/ssc-received-36-lakh-applications-for-mts-posts-against-5464-vacancies/",
+    "official": false
+   },
+   {
+    "title": "PW: SSC MTS result statistics (secondary)",
+    "url": "https://www.pw.live/ssc/exams/ssc-mts-havaldar-result-2026-statistics",
+    "official": false
+   },
+   {
+    "title": "SSC MTS (NT) & Havaldar 2025 Notice (Pay Level-1)",
+    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf",
+    "official": true
+   },
+   {
+    "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+    "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf",
+    "official": true
+   },
+   {
+    "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+    "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf",
+    "official": false
+   },
+   {
+    "title": "SSC MTS & Havaldar vacancy summary dated 27.11.2026 (8,859 total)",
+    "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/vacancy_27112026.pdf",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Vacancy count was revised several times (5,464, 7,948, 8,859 in different sources). MACP timing from rules in memory; not re-fetched."
+ },
+ {
+  "id": "sscsel",
+  "type": "job",
+  "name": "SSC Selection Post (12th level)",
+  "posts": "LDC, DEO, Postal/Sorting Assistant, Court Clerk etc. (Level 2-4, varies by post)",
+  "start": {
+   "payLevel": "Level 2 to Level 4",
+   "basic": 19900,
+   "grossMonthly": "~₹40,000–54,000 (X city)",
+   "note": "Pay depends on post and department: 19,900 (LDC/PA/SA) to 25,500 (DEO/some clerical)."
+  },
+  "max": {
+   "role": "Same as CHSL clerical track: Section Officer / Assistant Postal Superintendent-type roles",
+   "payLevel": "Level 8 and above",
+   "monthly": "~₹1,20,000–1,50,000",
+   "note": "Estimate; depends heavily on department."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "LDC/PA/SA (Level 2-4)",
+    "monthly": "~₹40,000–54,000"
+   },
+   {
+    "years": 8,
+    "role": "UDC / Senior assistant",
+    "monthly": "~₹62,000"
+   },
+   {
+    "years": 16,
+    "role": "Assistant (Level 6)",
+    "monthly": "~₹82,000"
+   },
+   {
+    "years": 24,
+    "role": "ASO / SO (Level 8)",
+    "monthly": "~₹1,10,000"
+   },
+   {
+    "years": 32,
+    "role": "SO-level (approx)",
+    "monthly": "~₹1,35,000"
+   }
+  ],
+  "image": "Similar to CHSL: secure, respected clerical post, often in posts with a regional (non-Delhi) location and less competition. NPS/UPS.",
+  "after": "Many treat it as a stepping stone to CGL; others stay and take departmental exams.",
+  "selectionRate": "Not found for the latest phase; usually fewer applicants than CHSL (not verified).",
+  "sources": [],
+  "confidence": "low",
+  "notes": "I did not fetch the Selection Post notification or application statistics. Pay levels and ladder are generic. Treat as indicative only."
+ },
+ {
+  "id": "dpcons",
+  "type": "job",
+  "name": "Delhi Police Constable (Exe.)",
+  "posts": "Constable (Executive) Male/Female, Delhi Police",
+  "start": {
+   "payLevel": "Level 3",
+   "basic": 21700,
+   "grossMonthly": "~₹47,000–52,000 (Delhi, X city)",
+   "note": "21,700 + 60% DA + HRA 30% + transport; shift/uniform allowances extra. In-hand ~₹40,000–44,000."
+  },
+  "max": {
+   "role": "Inspector (via HC -> ASI -> SI), mostly ASI/SI in practice",
+   "payLevel": "Level 6 to Level 7",
+   "monthly": "~₹1,00,000–1,15,000",
+   "note": "Estimate. SI via LDCE or direct SI exam is a faster route."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Constable (Level 3)",
+    "monthly": "~₹47,000"
+   },
+   {
+    "years": 8,
+    "role": "Head Constable (Level 4)",
+    "monthly": "~₹60,000"
+   },
+   {
+    "years": 16,
+    "role": "ASI (Level 5)",
+    "monthly": "~₹75,000"
+   },
+   {
+    "years": 24,
+    "role": "SI (Level 6)",
+    "monthly": "~₹88,000"
+   },
+   {
+    "years": 32,
+    "role": "Inspector (Level 7)",
+    "monthly": "~₹1,05,000"
+   }
+  ],
+  "image": "Respected and secure, with local posting in Delhi (no frequent transfers) but very long hours, shifts and VIP duty. NPS.",
+  "after": "Many prepare for SI Delhi Police/CAPF, SSC CGL or CHSL; some do distance degrees to qualify for LDCE.",
+  "selectionRate": "Delhi Police 2025: ~27.26 lakh applications (secondary) vs 7,565 vacancies (~360 per post).",
+  "sources": [
+   {
+    "title": "Careers360: Delhi Police Constable 2025, 7,565 vacancies (secondary)",
+    "url": "https://news.careers360.com/ssc-delhi-police-constable-exam-2025-registration-begins-for-7565-vacancies-apply-october-21-ssc-gov-in-eligibility-fee",
+    "official": false
+   },
+   {
+    "title": "CareerPower: applications figure (secondary)",
+    "url": "https://www.careerpower.in/delhi-police-constable.html",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Application count not verified on an official site. Promotion years are estimates."
+ },
+ {
+  "id": "ntpc",
+  "type": "job",
+  "name": "RRB NTPC (Undergraduate)",
+  "posts": "CCTC, ACCT, JCCT, Trains Clerk (Level 2/3)",
+  "start": {
+   "payLevel": "Level 2 (ACCT/JCCT/Trains Clerk); Level 3 (CCTC)",
+   "basic": 19900,
+   "grossMonthly": "~₹40,600–~₹47,700",
+   "note": "CCTC basic 21,700; others 19,900. Gross adds 60% DA, HRA, transport allowance; night-duty allowance for station staff."
+  },
+  "max": {
+   "role": "Station Master / Chief Office Superintendent via promotion/GDCE",
+   "payLevel": "Level 6 to Level 8",
+   "monthly": "~₹1,10,000–1,40,000",
+   "note": "Estimate. Railways also promote clerks via LDCE to Group B."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Clerk/Typist (Level 2-3)",
+    "monthly": "from ~₹40,600–47,700"
+   },
+   {
+    "years": 6,
+    "role": "Sr Clerk (Level 5)",
+    "monthly": "from ~₹62,200"
+   },
+   {
+    "years": 14,
+    "role": "Head Clerk / Sr Commercial Clerk (Level 6)",
+    "monthly": "from ~₹74,200"
+   },
+   {
+    "years": 22,
+    "role": "Chief Booking Supervisor / SM (Level 7)",
+    "monthly": "from ~₹92,500"
+   },
+   {
+    "years": 32,
+    "role": "Chief Office Superintendent (Level 8, approx)",
+    "monthly": "from ~₹97,700"
+   }
+  ],
+  "image": "Very secure with railway perks (passes, medical, quarters); respected in family; shift duty possible, transfers within a railway zone. NPS/UPS.",
+  "after": "Many prepare for NTPC Graduate/CGL/state PSC; some do distance degrees to become eligible for graduate-level and LDCE posts.",
+  "selectionRate": "NTPC UG (CEN 07/2025): ~63.27 lakh applications (secondary) vs ~3,058 vacancies (~2,070 per post).",
+  "sources": [
+   {
+    "title": "Testbook: RRB NTPC form fill-up 2026 (secondary)",
+    "url": "https://testbook.com/news/rrb-ntpc-form-fill-up-2026/",
+    "official": false
+   },
+   {
+    "title": "RRB Chandigarh CEN 06/2024 NTPC UG page",
+    "url": "https://www.rrbcdg.gov.in/2024-06-ntpcug.php",
+    "official": true
+   },
+   {
+    "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+    "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf",
+    "official": true
+   },
+   {
+    "title": "Dept of Expenditure OM No. 1/2(i)/2026-E.II(B) dated 29 Oct 2026 - DA 60% to 63% w.e.f. 01.07.2026 (read from scanned PDF image)",
+    "url": "https://doe.gov.in/files/circulars_document/7thCPCEng.pdf",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Vacancy count varies by source (3,050 to 3,445); applications may include multi-RRB duplicates. Post-level pay split from memory of notification."
+ },
+ {
+  "id": "rrbd",
+  "type": "job",
+  "name": "RRB Group D (Level 1)",
+  "posts": "Track Maintainer, Helper/Assistant (various depts), Pointsman etc.",
+  "start": {
+   "payLevel": "Level 1",
+   "basic": 18000,
+   "grossMonthly": "~₹37,000 (X city)",
+   "note": "18,000 + 60% DA + HRA + transport; workload-linked allowances may add."
+  },
+  "max": {
+   "role": "Senior technician / supervisor, or JE via LDCE",
+   "payLevel": "Level 5 to Level 6",
+   "monthly": "~₹90,000–1,10,000",
+   "note": "Estimate for the usual promotions/MACP route; JE (Level 6) via departmental exam gives more."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Group D (Level 1)",
+    "monthly": "~₹37,000"
+   },
+   {
+    "years": 10,
+    "role": "MACP to Level 2 / Mate (Level 2-3)",
+    "monthly": "~₹50,000"
+   },
+   {
+    "years": 18,
+    "role": "Technician / Senior (Level 3-4)",
+    "monthly": "~₹62,000"
+   },
+   {
+    "years": 25,
+    "role": "Sr Technician / Supervisor (Level 5)",
+    "monthly": "~₹80,000"
+   },
+   {
+    "years": 33,
+    "role": "Chief Supervisor / Level 5-6",
+    "monthly": "~₹1,00,000"
+   }
+  ],
+  "image": "Highly valued for the security and railway benefits, but physical and shift-based work with night duty; limited prestige compared with clerk posts. NPS/UPS.",
+  "after": "Many keep preparing for NTPC/ALP/SSC; departmental LDCE to JE or clerk is possible; some pursue ITI/diploma.",
+  "selectionRate": "Group D CEN 08/2024: ~1.08 crore applications vs 32,438 vacancies (~334 per post).",
+  "sources": [
+   {
+    "title": "Free Press Journal: 1.08 crore applications (secondary)",
+    "url": "https://www.freepressjournal.in/education/rrb-group-d-recruitment-2025-over-108-crore-applications-received-mumbai-zone-records-highest-numbers",
+    "official": false
+   },
+   {
+    "title": "RRB Bhopal CEN 08/2024 notification",
+    "url": "https://rrbbhopal.gov.in/CEN 08 2024.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Application total taken from a secondary source citing an RRB notice. Promotion path estimates."
+ },
+ {
+  "id": "rrbalp",
+  "type": "job",
+  "name": "RRB ALP / Technician",
+  "posts": "Assistant Loco Pilot, Technician Gr III (Level 2), Technician Gr I Signal (Level 5)",
+  "start": {
+   "payLevel": "Level 2 (ALP, Tech Gr III); Level 5 (Tech Gr I)",
+   "basic": 19900,
+   "grossMonthly": "~₹42,000 base; ALP with running allowance ~₹50,000–60,000",
+   "note": "Tech Gr I Signal basic 29,200 (~₹61,000 gross). ALP running allowance depends on kilometres run; figure is approximate."
+  },
+  "max": {
+   "role": "Loco Pilot Mail/Express or Chief Loco Inspector / Senior Section Engineer-level via LDCE",
+   "payLevel": "Level 8 and above",
+   "monthly": "~₹1,40,000–1,80,000",
+   "note": "Estimate including running allowance for loco pilots; technicians cap lower unless they take LDCE."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "ALP / Technician (Level 2)",
+    "monthly": "~₹45,000–55,000"
+   },
+   {
+    "years": 5,
+    "role": "Sr ALP / Goods Loco Pilot (Level 5-6)",
+    "monthly": "~₹75,000"
+   },
+   {
+    "years": 12,
+    "role": "Passenger Loco Pilot (Level 6-7)",
+    "monthly": "~₹95,000"
+   },
+   {
+    "years": 20,
+    "role": "Mail/Express Loco Pilot (Level 7-8)",
+    "monthly": "~₹1,25,000"
+   },
+   {
+    "years": 30,
+    "role": "Chief Loco Inspector / senior (Level 8+)",
+    "monthly": "~₹1,50,000"
+   }
+  ],
+  "image": "Prestigious technical job in railways; high pay with running allowance but tough shift duty and time away from home; technicians have steadier hours. NPS/UPS.",
+  "after": "Many stay for the loco pilot ladder; others prepare for JE/SSE via LDCE or diploma/ITI upgrades.",
+  "selectionRate": "ALP CEN 01/2025: 9,970 vacancies; application count not found. Technician CEN 02/2025: ~6,238 vacancies (partly unverified).",
+  "sources": [
+   {
+    "title": "RRB Chandigarh CEN 01/2025 ALP application status",
+    "url": "https://www.rrbcdg.gov.in/uploads/2025/01-ALP/012025ALP-ApplicationStatus.pdf",
+    "official": true
+   },
+   {
+    "title": "RRB Bhopal CEN 01/2025 ALP",
+    "url": "https://rrbbhopal.gov.in/Final_CEN_01-2025_ALP_English.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "Running allowance and top-of-career numbers are estimates. Application statistics PDF found but not read. ALP requires ITI/diploma, not just 12th."
+ },
+ {
+  "id": "cisffire",
+  "type": "job",
+  "name": "CISF Constable / Fire",
+  "posts": "CISF Constable (Fire) and Constable/Tradesman",
+  "start": {
+   "payLevel": "Level 3",
+   "basic": 21700,
+   "grossMonthly": "~₹45,000–55,000",
+   "note": "21,700 + DA + HRA + CISF allowances; actual depends on posting (airport/metro/industrial)."
+  },
+  "max": {
+   "role": "Inspector (via HC -> ASI -> SI, LDCE)",
+   "payLevel": "Level 7",
+   "monthly": "~₹1,00,000–1,15,000",
+   "note": "Estimate. Fire wing has a separate promotion ladder."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Constable/Fire (Level 3)",
+    "monthly": "~₹47,000"
+   },
+   {
+    "years": 8,
+    "role": "Head Constable (Level 4)",
+    "monthly": "~₹60,000"
+   },
+   {
+    "years": 15,
+    "role": "ASI (Level 5)",
+    "monthly": "~₹72,000"
+   },
+   {
+    "years": 22,
+    "role": "SI (Level 6)",
+    "monthly": "~₹85,000"
+   },
+   {
+    "years": 30,
+    "role": "Inspector (Level 7)",
+    "monthly": "~₹1,05,000"
+   }
+  ],
+  "image": "Secure uniformed job; postings at airports and industrial units are popular; shift duty and transfers across India. NPS.",
+  "after": "Many prepare for SSC CGL/SI/CAPF AC; departmental HC and SI exams are common.",
+  "selectionRate": "Not found for the latest CISF Fire cycle.",
+  "sources": [
+   {
+    "title": "PW: CISF Constable GD 2026 (secondary)",
+    "url": "https://www.pw.live/ssc/exams/ssc-cisf-constable-gd-recruitment-2026",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "CISF notice not fetched; ladder mirrors the generic CAPF constable ladder. Selection ratio not found."
+ },
+ {
+  "id": "capfhc",
+  "type": "job",
+  "name": "CAPF Head Constable (Ministerial) / ASI Steno",
+  "posts": "HC Ministerial (clerk) in BSF/CRPF/ITBP etc.; ASI Steno",
+  "start": {
+   "payLevel": "Level 4 (HC Min); Level 5 (ASI Steno)",
+   "basic": 25500,
+   "grossMonthly": "~₹54,000–62,000 (X-city equivalent)",
+   "note": "ASI Steno basic 29,200 (~₹61,000). CAPF allowances may add."
+  },
+  "max": {
+   "role": "Inspector / Sub Inspector (Ministerial) and Staff Officer-type",
+   "payLevel": "Level 7 to Level 8",
+   "monthly": "~₹1,10,000–1,35,000",
+   "note": "Estimate."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "HC Ministerial (Level 4)",
+    "monthly": "~₹55,000"
+   },
+   {
+    "years": 8,
+    "role": "ASI (Level 5)",
+    "monthly": "~₹70,000"
+   },
+   {
+    "years": 16,
+    "role": "SI (Level 6)",
+    "monthly": "~₹85,000"
+   },
+   {
+    "years": 24,
+    "role": "Inspector (Level 7)",
+    "monthly": "~₹1,05,000"
+   },
+   {
+    "years": 32,
+    "role": "Inspector / Staff Officer (Level 8, approx)",
+    "monthly": "~₹1,25,000"
+   }
+  ],
+  "image": "Ministerial jobs in CAPFs are valued for desk-based work in a uniformed force, better hours and family time than field constables; transfers less frequent. NPS.",
+  "after": "Many stay, some prepare for CGL/CAPF AC or departmental SI exams.",
+  "selectionRate": "Not found.",
+  "sources": [],
+  "confidence": "low",
+  "notes": "No CAPF recruitment notice was fetched. Pay levels from 7th CPC memory; verify against current notices."
+ },
+ {
+  "id": "bsfro",
+  "type": "job",
+  "name": "BSF / ITBP HC Radio Operator & RM",
+  "posts": "HC Radio Operator (RO), HC Radio Mechanic (RM)",
+  "start": {
+   "payLevel": "Level 4",
+   "basic": 25500,
+   "grossMonthly": "~₹54,000–60,000 (with CAPF allowances)",
+   "note": "25,500 + 60% DA + HRA by posting + CAPF allowances."
+  },
+  "max": {
+   "role": "Inspector / Sub Inspector (Communication)",
+   "payLevel": "Level 7",
+   "monthly": "~₹1,10,000–1,30,000",
+   "note": "Estimate."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "HC RO/RM (Level 4)",
+    "monthly": "~₹55,000"
+   },
+   {
+    "years": 8,
+    "role": "ASI (Level 5)",
+    "monthly": "~₹70,000"
+   },
+   {
+    "years": 16,
+    "role": "SI (Level 6)",
+    "monthly": "~₹85,000"
+   },
+   {
+    "years": 24,
+    "role": "Inspector (Level 7)",
+    "monthly": "~₹1,05,000"
+   },
+   {
+    "years": 32,
+    "role": "Inspector / Sr (Level 7-8)",
+    "monthly": "~₹1,25,000"
+   }
+  ],
+  "image": "Technical uniformed role with field postings in border/Naxal areas; secure and prestigious but tough conditions and transfers. NPS.",
+  "after": "Many stay for the communication cadre ladder; some prepare for AC (Group A) via LDCE or CGL.",
+  "selectionRate": "Not found.",
+  "sources": [],
+  "confidence": "low",
+  "notes": "BSF/ITBP notices not fetched. Pay levels, qualifications (PCM/ITI/diploma may be required) not verified."
+ },
+ {
+  "id": "statepol",
+  "type": "job",
+  "name": "State Police Constable",
+  "posts": "Constable (Civil/Armed) - UP, Bihar, Rajasthan, Maharashtra and others",
+  "start": {
+   "payLevel": "State pay matrix (UP: initial pay ₹21,700 = Level 3 equivalent; Bihar/Maharashtra not verified)",
+   "basic": 21700,
+   "grossMonthly": "~₹32,000–42,000 (state-dependent; DA and HRA vary)",
+   "note": "UP/Bihar basic ~21,700; Maharashtra ~19,900. Rajasthan on its own matrix - not verified."
+  },
+  "max": {
+   "role": "Sub Inspector / Inspector via promotions",
+   "payLevel": "State equivalent of Level 6-7",
+   "monthly": "~₹70,000–1,10,000",
+   "note": "Estimate; most constables retire as HC/ASI."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Constable",
+    "monthly": "~₹38,000"
+   },
+   {
+    "years": 10,
+    "role": "Head Constable",
+    "monthly": "~₹50,000"
+   },
+   {
+    "years": 20,
+    "role": "ASI",
+    "monthly": "~₹65,000"
+   },
+   {
+    "years": 28,
+    "role": "SI",
+    "monthly": "~₹80,000"
+   },
+   {
+    "years": 34,
+    "role": "Inspector (rare)",
+    "monthly": "~₹95,000"
+   }
+  ],
+  "image": "Highly desired in UP/Bihar/Rajasthan villages for job security and local status; long hours, frequent duty changes, politicians' pressure. Pension is NPS in most states; OPS restored in some.",
+  "after": "Many prepare for SI, state PSC or SSC exams; distance graduation is common to qualify for SI.",
+  "selectionRate": "UP Police Constable (notice 2023, exam 2024): 60,244 posts per UPPRPB notice; ~48.17 lakh applications not verified from an official source. Other states not found.",
+  "sources": [
+   {
+    "title": "Free Press Journal: UP Police 60,244 constable posts (secondary)",
+    "url": "https://www.freepressjournal.in/amp/education/up-police-constable-recruitment-2024-48-lakh-aspirants-to-compete-for-60244-posts-in-retest",
+    "official": false
+   },
+   {
+    "title": "Careers360: UP Police constable result 2024 (secondary)",
+    "url": "https://news.careers360.com/up-police-constable-result-2024-out-at-uppbpbgovin-60244-vacancies-be-filled/amp",
+    "official": false
+   },
+   {
+    "title": "UPPRPB Constable (Civil Police) Direct Recruitment notice 2023 - initial pay Rs 21,700; 60,244 posts",
+    "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Constable-Vigyapti-2023694b8925-2df1-442c-979d-da485890da30.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "State pay levels from memory; Bihar, Rajasthan and Maharashtra ratios not found; state DA rates not verified."
+ },
+ {
+  "id": "statessc",
+  "type": "job",
+  "name": "State SSC / subordinate",
+  "posts": "Clerk, Lekhpal/Patwari, Forest Guard, Junior Assistant (varies by state)",
+  "start": {
+   "payLevel": "State matrix, roughly equivalent to Level 2-5",
+   "basic": 19900,
+   "grossMonthly": "~₹30,000–45,000 (typical range)",
+   "note": "Basic ~19,900–29,200 depending on state/post. State DA/HRA vary and may lag central rates."
+  },
+  "max": {
+   "role": "Section/Assistant Section Officer / Revenue Inspector-Tehsildar (via promotion)",
+   "payLevel": "State equivalent of Level 8-10",
+   "monthly": "~₹80,000–1,30,000",
+   "note": "Wide range; Tehsildar path possible via departmental promotion in some states."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Clerk/Patwari/Forest Guard",
+    "monthly": "~₹35,000"
+   },
+   {
+    "years": 8,
+    "role": "Senior clerk / Revenue Inspector",
+    "monthly": "~₹50,000"
+   },
+   {
+    "years": 16,
+    "role": "Head clerk / Supervisor",
+    "monthly": "~₹65,000"
+   },
+   {
+    "years": 24,
+    "role": "Assistant section officer / Naib Tehsildar",
+    "monthly": "~₹80,000"
+   },
+   {
+    "years": 32,
+    "role": "Section officer / Tehsildar (approx)",
+    "monthly": "~₹1,05,000"
+   }
+  ],
+  "image": "Local status and security, especially Lekhpal/Patwari with land-record powers (respected locally); transfers within district. Pension varies by state (NPS mostly, OPS in some).",
+  "after": "Many keep preparing for state PCS, central SSC exams; distance degrees and departmental exams are common.",
+  "selectionRate": "Not found; varies widely by state.",
+  "sources": [],
+  "confidence": "low",
+  "notes": "Typical ranges only; no state-specific pay notification fetched. Treat as indicative."
+ },
+ {
+  "id": "gds",
+  "type": "job",
+  "name": "India Post GDS",
+  "posts": "BPM, ABPM, Dak Sevak (TRCA slabs)",
+  "start": {
+   "payLevel": "TRCA (not a pay level)",
+   "basic": 10000,
+   "grossMonthly": "~₹12,000–18,000 (ABPM ~₹10,000-24,470 slab; BPM ~₹12,000-29,380 slab)",
+   "note": "TRCA slabs: BPM 12,000-29,380; ABPM/Dak Sevak 10,000-24,470. Reported figures from secondary sources; DA on TRCA not verified."
+  },
+  "max": {
+   "role": "Postman/Postal Assistant via departmental exam (regular Level 3-4), or BPM at top of TRCA slab",
+   "payLevel": "Level 3 to Level 5 (after absorption); GDS max TRCA 29,380",
+   "monthly": "~₹29,380 (GDS) or ~₹55,000–90,000 (regular postal staff)",
+   "note": "Estimate. GDS are not regular government employees; absorption into Postman/MTS via exam is the real growth path."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "ABPM/Dak Sevak (TRCA)",
+    "monthly": "~₹12,000"
+   },
+   {
+    "years": 5,
+    "role": "ABPM with increments",
+    "monthly": "~₹16,000"
+   },
+   {
+    "years": 10,
+    "role": "BPM (TRCA)",
+    "monthly": "~₹20,000"
+   },
+   {
+    "years": 15,
+    "role": "Postman/MTS via exam (Level 1-3)",
+    "monthly": "~₹45,000"
+   },
+   {
+    "years": 25,
+    "role": "Postal Assistant (Level 4)",
+    "monthly": "~₹70,000"
+   },
+   {
+    "years": 32,
+    "role": "Postal Assistant / PA senior (approx)",
+    "monthly": "~₹90,000"
+   }
+  ],
+  "image": "Local village prestige and flexible hours, but low pay, no regular pension, and limited career growth; considered a stepping stone rather than a final career.",
+  "after": "Many keep preparing for MTS/CHSL/Postman via departmental exams, bank exams or state jobs; GDS also do distance degrees.",
+  "selectionRate": "GDS 2025: 21,413 vacancies (Feb 2025 notification, secondary); application count not found. 2026 notices report 25,000+ to 28,636 vacancies.",
+  "sources": [
+   {
+    "title": "India Post GDS model notification",
+    "url": "https://indiapostgdsonline.cept.gov.in/Notifications1/Model_Notification.pdf",
+    "official": true
+   },
+   {
+    "title": "Business Standard: GDS 21,413 vacancies (secondary)",
+    "url": "https://www.business-standard.com/education/news/india-post-gds-recruitment-2025-apply-for-21-413-posts-at-official-website-nc-125021101541_1.html",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "TRCA figures from secondary reports; official PDF listed but not read. Pension/allowances (DA, gratuity) not verified. Selection ratio not found."
+ }
+]

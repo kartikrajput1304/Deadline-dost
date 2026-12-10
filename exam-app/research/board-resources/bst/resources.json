@@ -1,0 +1,2666 @@
+{
+ "subject": "bst",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE Business Studies syllabus 2025-26",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/BusinessStudies_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "en",
+   "why": "Official list of chapters and topics.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class 12 sample question paper 2025-26 (Business Studies)",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/BusinessStudies-SQP.pdf",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "Practise the latest paper pattern.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class 12 marking scheme 2025-26 (Business Studies)",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/BusinessStudies-MS.pdf",
+   "source": "CBSE",
+   "type": "marking-scheme",
+   "lang": "en",
+   "why": "See how marks are given and how to write answers.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE sample question papers page, Class 12",
+   "url": "https://cbseacademic.nic.in/sqp_classxii_2025-26.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "All subjects' papers and schemes in one place.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Business Studies Part I (English)",
+   "url": "https://ncert.nic.in/textbook/pdf/lebs1ps.pdf",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Part I front matter and contents, chapters 1 to 8.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Business Studies Part II (English)",
+   "url": "https://ncert.nic.in/textbook/pdf/lebs2ps.pdf",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Part II front matter: finance, marketing and consumers.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Business Studies Part I (Hindi)",
+   "url": "https://ncert.nic.in/textbook/pdf/lhbs1ps.pdf",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi-medium Part I front matter.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Business Studies Part II (Hindi)",
+   "url": "https://ncert.nic.in/textbook/pdf/lhbs2ps.pdf",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi-medium Part II front matter.",
+   "pick": "official"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Nature and Significance of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Nature and Significance of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Nature and Significance of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-1",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 1 | Nature and Significance of Management | Class 12 | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=cgpwHsJ_JdA",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "1,000,078 views"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Principles of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Principles of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Principles of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-2",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 2 | Principles of Management | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=cqpsZKPaf78",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "882,731 views"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Business Environment",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Business Environment",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Business Environment",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-3",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 3 | Business Environment | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=t_GnXhYRHSc",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "603,194 views"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Planning",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Planning",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Planning",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-4",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 4 | Planning | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=4BZzSTP3cmM",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "762,612 views"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Organising",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Organising",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Organising",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-5",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 5 | Organising | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=XE411Z7u1mI",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "654,293 views"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Staffing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Staffing",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Staffing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-6",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 6 | Staffing | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=auZy_5geDi4",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "580,435 views"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Directing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Directing",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Directing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-7",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 7 | Directing | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=u7kbnt_Xlbo",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "555,092 views"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Controlling",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Controlling",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Controlling",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-8",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 8 | Controlling | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=K7iQB6rupm0",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "344,839 views"
+    }
+   ]
+  },
+  "9": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Financial Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Financial Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Financial Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-9",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 9 | Financial management | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=Dh7XBCR-jII",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "607,178 views"
+    }
+   ]
+  },
+  "10": {
+   "resources": [
+    {
+     "title": "Financial Markets chapter (old NCERT text, hosted by CBSE)",
+     "url": "https://cbseacademic.nic.in/web_material/publication/BusinessStudiesXII_Chapter10_2023.pdf",
+     "source": "CBSE",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Still in the CBSE syllabus but dropped from the new NCERT book, so use this copy.",
+     "pick": "official"
+    },
+    {
+     "title": "NIOS lesson: Indian Financial Market",
+     "url": "https://www.nios.ac.in/media/documents/SrSec319NEW/319_Bus_Studies_Eng/319_Bus_Studies_Eng_Lesson18.pdf",
+     "source": "NIOS",
+     "type": "notes",
+     "lang": "en",
+     "why": "Clear free lesson on money market, capital market and stock exchange.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 9 | Financial markets | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=XnND3bxiVtc",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "355,550 views"
+    }
+   ]
+  },
+  "11": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Marketing Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Marketing Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Marketing Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-10",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 11 | Marketing Management | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=QoPWBHk0VO8",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "530,601 views"
+    }
+   ]
+  },
+  "12": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Consumer Protection",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook (Hindi): Consumer Protection",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Vedantu revision notes: Consumer Protection",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-11",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    },
+    {
+     "title": "Recharge Chapter 12 | Consumer protection | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=DPHmALm3tfk",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "362,305 views"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "Staffing: meaning and importance",
+   "ch": 6,
+   "tip": "Know staffing as part of HRM; link its importance to the right person for the right job.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Staffing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 6 | Staffing | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=auZy_5geDi4",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "580,435 views"
+    },
+    {
+     "title": "Vedantu revision notes: Staffing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-6",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "SEBI: objectives and functions",
+   "ch": 10,
+   "tip": "Split functions into regulatory, development and protective; learn one example each.",
+   "resources": [
+    {
+     "title": "Financial Markets chapter (old NCERT text, hosted by CBSE)",
+     "url": "https://cbseacademic.nic.in/web_material/publication/BusinessStudiesXII_Chapter10_2023.pdf",
+     "source": "CBSE",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Still in the CBSE syllabus but dropped from the new NCERT book, so use this copy.",
+     "pick": "official"
+    },
+    {
+     "title": "SEBI | Functions | Most Important. Financial market part 5 | class 12 Business studies",
+     "url": "https://www.youtube.com/watch?v=nvFjcW8ut3Q",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "139,833 views"
+    },
+    {
+     "title": "NIOS lesson: Indian Financial Market",
+     "url": "https://www.nios.ac.in/media/documents/SrSec319NEW/319_Bus_Studies_Eng/319_Bus_Studies_Eng_Lesson18.pdf",
+     "source": "NIOS",
+     "type": "notes",
+     "lang": "en",
+     "why": "Clear free lesson on money market, capital market and stock exchange.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Sources of recruitment",
+   "ch": 6,
+   "tip": "Make a table of internal vs external sources with merits and limits; case questions ask which source fits.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Staffing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Sources of Recruitment-Internal and External - Staffing | Class 12 Business Studies Chapter 6",
+     "url": "https://www.youtube.com/watch?v=ksEjz9rhSYU",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "155,236 views"
+    },
+    {
+     "title": "Vedantu revision notes: Staffing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-6",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Controlling: meaning and importance",
+   "ch": 8,
+   "tip": "Planning looks ahead and controlling looks back; learn five importance points with short examples.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Controlling",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 8 | Controlling | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=K7iQB6rupm0",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "344,839 views"
+    },
+    {
+     "title": "Vedantu revision notes: Controlling",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-8",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Financial and non-financial incentives",
+   "ch": 7,
+   "tip": "Memorise the lists, then match each incentive to a case; do not mix up bonus and profit sharing.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Directing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Financial & Non financial Incentives | Directing class 12 Business studies | part 3 | 6 marks fixed.",
+     "url": "https://www.youtube.com/watch?v=DhECZKF4_Z4",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "51,076 views"
+    },
+    {
+     "title": "Vedantu revision notes: Directing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-7",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Leadership: features and styles",
+   "ch": 7,
+   "tip": "Learn autocratic, democratic and laissez-faire with one suitable situation each for case questions.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Directing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "What Is Leadership - Directing | Class 12 Business Studies Chapter 7",
+     "url": "https://www.youtube.com/watch?v=n2ncqUV0iVI",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "200,512 views"
+    },
+    {
+     "title": "Vedantu revision notes: Directing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-7",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Controlling process",
+   "ch": 8,
+   "tip": "Remember the five steps in order, and practise the deviation analysis step with a small example.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Controlling",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Controlling Process - Controlling | Class 12 Business Studies Chapter 8",
+     "url": "https://www.youtube.com/watch?v=YQdzkQ_leR8",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "99,034 views"
+    },
+    {
+     "title": "Vedantu revision notes: Controlling",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-8",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Primary and secondary markets; methods of floatation",
+   "ch": 10,
+   "tip": "Compare the two markets in a table, then learn the floatation methods by their key feature.",
+   "resources": [
+    {
+     "title": "Financial Markets chapter (old NCERT text, hosted by CBSE)",
+     "url": "https://cbseacademic.nic.in/web_material/publication/BusinessStudiesXII_Chapter10_2023.pdf",
+     "source": "CBSE",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Still in the CBSE syllabus but dropped from the new NCERT book, so use this copy.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Business Studies Chapter 10 | Primary Market and Methods of Floatation (2022-23)",
+     "url": "https://www.youtube.com/watch?v=HCMMDaK0RTo",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "82,849 views"
+    },
+    {
+     "title": "NIOS lesson: Indian Financial Market",
+     "url": "https://www.nios.ac.in/media/documents/SrSec319NEW/319_Bus_Studies_Eng/319_Bus_Studies_Eng_Lesson18.pdf",
+     "source": "NIOS",
+     "type": "notes",
+     "lang": "en",
+     "why": "Clear free lesson on money market, capital market and stock exchange.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Training and development methods",
+   "ch": 6,
+   "tip": "Sort methods into on-the-job and off-the-job; do not treat training and development as the same.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Staffing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Training & development | Staffing Part 6. On the Job & Off the Job Training Methods | class 12 B.st.",
+     "url": "https://www.youtube.com/watch?v=_GnzJiM_1lg",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "42,738 views"
+    },
+    {
+     "title": "Vedantu revision notes: Staffing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-6",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Consumer redressal agencies and reliefs (CPA 2019)",
+   "ch": 12,
+   "tip": "Remember each commission with its money limit under the 2019 Act, plus the reliefs available.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Consumer Protection",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Consumer Protection Complete One Shot | Bussiness Studies Class 12 | CBSE Board Exam 2026-27",
+     "url": "https://www.youtube.com/watch?v=74XEx_8PZkM",
+     "source": "Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "150,833 views"
+    },
+    {
+     "title": "Vedantu revision notes: Consumer Protection",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-11",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Consumer rights",
+   "ch": 12,
+   "tip": "Learn all six rights with a short everyday example each; case questions ask which right is violated.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Consumer Protection",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 12 | Consumer protection | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=DPHmALm3tfk",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "362,305 views"
+    },
+    {
+     "title": "Vedantu revision notes: Consumer Protection",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-11",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Stock exchange: functions, trading and dematerialisation",
+   "ch": 10,
+   "tip": "Write the trading steps in order and know how demat accounts and depositories work.",
+   "resources": [
+    {
+     "title": "Financial Markets chapter (old NCERT text, hosted by CBSE)",
+     "url": "https://cbseacademic.nic.in/web_material/publication/BusinessStudiesXII_Chapter10_2023.pdf",
+     "source": "CBSE",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Still in the CBSE syllabus but dropped from the new NCERT book, so use this copy.",
+     "pick": "official"
+    },
+    {
+     "title": "Trading procedure in stock exchange in Most simple way | Financial market Class 12 B.st.  part 4",
+     "url": "https://www.youtube.com/watch?v=IKmfLeIugmg",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "100,904 views"
+    },
+    {
+     "title": "NIOS lesson: Indian Financial Market",
+     "url": "https://www.nios.ac.in/media/documents/SrSec319NEW/319_Bus_Studies_Eng/319_Bus_Studies_Eng_Lesson18.pdf",
+     "source": "NIOS",
+     "type": "notes",
+     "lang": "en",
+     "why": "Clear free lesson on money market, capital market and stock exchange.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Factors affecting working capital",
+   "ch": 9,
+   "tip": "Learn each factor with its direction, for example a longer credit cycle needs more working capital.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Financial Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Factors Affecting Working Capital - Financial Management | Class 12 Business Studies Chapter 9",
+     "url": "https://www.youtube.com/watch?v=bFns6n8TmII",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "60,452 views"
+    },
+    {
+     "title": "Vedantu revision notes: Financial Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-9",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Financial planning",
+   "ch": 9,
+   "tip": "Know it as estimating funds needed and their timing; link it to avoiding shortage and surplus.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Financial Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 9 | Financial management | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=Dh7XBCR-jII",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "607,178 views"
+    },
+    {
+     "title": "Vedantu revision notes: Financial Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-9",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Selection process and tests",
+   "ch": 6,
+   "tip": "Learn the steps in sequence and the types of tests; do not confuse selection with recruitment.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Staffing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Selection process | Easiest Explanation. Staffing Ch- 6 part 5 | Class 12 Business studies 2023- 24.",
+     "url": "https://www.youtube.com/watch?v=UIQULYj8R4k",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "51,434 views"
+    },
+    {
+     "title": "Vedantu revision notes: Staffing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-6",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Planning process",
+   "ch": 4,
+   "tip": "Memorise the steps from setting objectives to follow-up, and use them in case-based answers.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Planning",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 4 | Planning | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=4BZzSTP3cmM",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "762,612 views"
+    },
+    {
+     "title": "Vedantu revision notes: Planning",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-4",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Investment (capital budgeting) decision",
+   "ch": 9,
+   "tip": "Remember the factors such as cash flows, rate of return and risk; link it to fixed capital.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Financial Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "FINANCIAL MANAGEMENT class 12 ONE SHOT business studies | chapter 9",
+     "url": "https://www.youtube.com/watch?v=6cTXzApWrMw",
+     "source": "THE GAURAV JAIN",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "542,161 views"
+    },
+    {
+     "title": "Vedantu revision notes: Financial Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-9",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Motivation and Maslow's need hierarchy",
+   "ch": 7,
+   "tip": "Draw the pyramid in order and match each need with an example from the case.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Directing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Maslow’s Need Hierarchy Theory - Directing | Class 12 Business Studies Chapter 7",
+     "url": "https://www.youtube.com/watch?v=Dpo3lh40xuQ",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "237,104 views"
+    },
+    {
+     "title": "Vedantu revision notes: Directing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-7",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Directing: features and importance",
+   "ch": 7,
+   "tip": "Know the four elements of directing and that it initiates action at every level.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Directing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 7 | Directing | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=u7kbnt_Xlbo",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "555,092 views"
+    },
+    {
+     "title": "Vedantu revision notes: Directing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-7",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Factors affecting fixed capital",
+   "ch": 9,
+   "tip": "Learn the factors, such as scale of operations and technology; contrast them with working capital factors.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Financial Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Factors Affecting Capital Structure, Fixed capital & Working Capital | Financial management Part 4",
+     "url": "https://www.youtube.com/watch?v=BZFTE_qYXWs",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "81,037 views"
+    },
+    {
+     "title": "Vedantu revision notes: Financial Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-9",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Financing decision, capital structure and trading on equity",
+   "ch": 9,
+   "tip": "Practise the trading on equity numerical; know when debt is cheaper and when it is risky.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Financial Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "FINANCIAL MANAGEMENT class 12 ONE SHOT business studies | chapter 9",
+     "url": "https://www.youtube.com/watch?v=6cTXzApWrMw",
+     "source": "THE GAURAV JAIN",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "542,161 views"
+    },
+    {
+     "title": "Vedantu revision notes: Financial Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-9",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Communication: process, formal and informal",
+   "ch": 7,
+   "tip": "Learn the process elements in order, and contrast formal and informal networks with an example.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Directing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Difference Between Formal & Informal Communication - Directing | Class 12 Business Studies Chapter7",
+     "url": "https://www.youtube.com/watch?v=pI5n98Pt3Hk",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "79,769 views"
+    },
+    {
+     "title": "Vedantu revision notes: Directing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-7",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Consumer responsibilities",
+   "ch": 12,
+   "tip": "Link each responsibility to a right; short answers need a one-line reason for each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Consumer Protection",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "CONSUMER PROTECTION | ONE SHOT REVISION WITH ALL NCERT KEY WORDS CLASS 12 BUSINESS STUDIES BOARDS 26",
+     "url": "https://www.youtube.com/watch?v=u8Vvc_yujSw",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "99,960 views"
+    },
+    {
+     "title": "Vedantu revision notes: Consumer Protection",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-11",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Money market vs capital market",
+   "ch": 10,
+   "tip": "Prepare a difference table on maturity, instruments, risk and participants, with instruments of each.",
+   "resources": [
+    {
+     "title": "Financial Markets chapter (old NCERT text, hosted by CBSE)",
+     "url": "https://cbseacademic.nic.in/web_material/publication/BusinessStudiesXII_Chapter10_2023.pdf",
+     "source": "CBSE",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Still in the CBSE syllabus but dropped from the new NCERT book, so use this copy.",
+     "pick": "official"
+    },
+    {
+     "title": "Money Market vs Capital Market | Distinguish between Money Market and Capital Market",
+     "url": "https://www.youtube.com/watch?v=4PsHrkth6VU",
+     "source": "Padhaku Log",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "97,531 views"
+    },
+    {
+     "title": "NIOS lesson: Indian Financial Market",
+     "url": "https://www.nios.ac.in/media/documents/SrSec319NEW/319_Bus_Studies_Eng/319_Bus_Studies_Eng_Lesson18.pdf",
+     "source": "NIOS",
+     "type": "notes",
+     "lang": "en",
+     "why": "Clear free lesson on money market, capital market and stock exchange.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Coordination: nature and importance",
+   "ch": 1,
+   "tip": "Say coordination is the essence of management, not a separate function, and give its features.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Nature and Significance of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Coordination - Nature And Significance Of Management | Class 12 Business Studies Chapter 1",
+     "url": "https://www.youtube.com/watch?v=_MwFbtnsIXM",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "263,139 views"
+    },
+    {
+     "title": "Vedantu revision notes: Nature and Significance of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-1",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Dimensions of business environment",
+   "ch": 3,
+   "tip": "Name the five dimensions with an example each; case questions ask which dimension applies.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Business Environment",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 3 | Business Environment | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=t_GnXhYRHSc",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "603,194 views"
+    },
+    {
+     "title": "Vedantu revision notes: Business Environment",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-3",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Decentralisation",
+   "ch": 5,
+   "tip": "Compare it clearly with delegation; decentralisation is a policy at all levels, delegation is a process.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Organising",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "ORGANISING class 12 business studies ONE SHOT | Chapter 5 bst | Gaurav Jain",
+     "url": "https://www.youtube.com/watch?v=Jw-CV64VCDA",
+     "source": "THE GAURAV JAIN",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "598,000 views"
+    },
+    {
+     "title": "Vedantu revision notes: Organising",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-5",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Management as art, science and profession",
+   "ch": 1,
+   "tip": "Check each against its features; management is an art, a developing science and a semi-profession.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Nature and Significance of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Nature and Significance of management | Class 12 | Business Studies | Chapter 1 | Part 2",
+     "url": "https://www.youtube.com/watch?v=yDcn0pbvMnc",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "738,096 views"
+    },
+    {
+     "title": "Vedantu revision notes: Nature and Significance of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-1",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Marketing mix and product",
+   "ch": 11,
+   "tip": "Learn the four Ps with elements of each; product covers branding, packaging and labelling.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Marketing Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 11 | Marketing Management | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=QoPWBHk0VO8",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "530,601 views"
+    },
+    {
+     "title": "Vedantu revision notes: Marketing Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-10",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Organising: process and importance",
+   "ch": 5,
+   "tip": "Memorise the steps of the organising process in order, and the main importance points.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Organising",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 5 | Organising | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=XE411Z7u1mI",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "654,293 views"
+    },
+    {
+     "title": "Vedantu revision notes: Organising",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-5",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Fayol's principles of management",
+   "ch": 2,
+   "tip": "Learn all 14 with a one-word cue each, and match the principle to a case line.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Principles of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "14 Principles of Management Under 30 Minutes || Business Studies || Commerce Wallah By PW",
+     "url": "https://www.youtube.com/watch?v=u16hW_l82QY",
+     "source": "Commerce Wallah by PW",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "152,829 views"
+    },
+    {
+     "title": "Vedantu revision notes: Principles of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-2",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Business environment: features and importance",
+   "ch": 3,
+   "tip": "Learn the features and importance points, with a short example of how change affects a firm.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Business Environment",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 3 | Business Environment | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=t_GnXhYRHSc",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "603,194 views"
+    },
+    {
+     "title": "Vedantu revision notes: Business Environment",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-3",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Objectives of management",
+   "ch": 1,
+   "tip": "Group objectives into organisational, social and personal instead of just listing them.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Nature and Significance of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Objectives of Management - Nature & Significance Of Management | Class 12 Business Studies Chapter 1",
+     "url": "https://www.youtube.com/watch?v=pVr48RRO2_U",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "115,826 views"
+    },
+    {
+     "title": "Vedantu revision notes: Nature and Significance of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-1",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Functions of marketing",
+   "ch": 11,
+   "tip": "Know functions such as gathering market information, standardisation, grading and storage.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Marketing Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "MARKETING MANAGEMENT class 12 ONE SHOT | chapter 11 bst | Gaurav Jain",
+     "url": "https://www.youtube.com/watch?v=UKomyXJRBac",
+     "source": "THE GAURAV JAIN",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "392,299 views"
+    },
+    {
+     "title": "Vedantu revision notes: Marketing Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-10",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Branding, packaging and labelling",
+   "ch": 11,
+   "tip": "Know the levels of packaging, functions of labelling and qualities of a good brand name.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Marketing Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Product Mix | Branding, Packaging & labelling. Marketing Management Part 3 class 12 Business studies",
+     "url": "https://www.youtube.com/watch?v=xH09K3MN5ZM",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "49,481 views"
+    },
+    {
+     "title": "Vedantu revision notes: Marketing Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-10",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Physical distribution and channels",
+   "ch": 11,
+   "tip": "Learn the components of physical distribution and the channels with an example each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Marketing Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Channels of Distribution - Marketing | Class 12 Business Studies Chapter 10",
+     "url": "https://www.youtube.com/watch?v=fKv1TtzCkNs",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "92,304 views"
+    },
+    {
+     "title": "Vedantu revision notes: Marketing Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-10",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Promotion mix: advertising, personal selling, sales promotion, PR",
+   "ch": 11,
+   "tip": "Compare advertising with personal selling, and list sales promotion tools with examples.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Marketing Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Promotion Mix | Advertising Benefits & sales Promotion. Marketing Management part 6 | class 12 B.st.",
+     "url": "https://www.youtube.com/watch?v=g9T6pitgPUk",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "32,165 views"
+    },
+    {
+     "title": "Vedantu revision notes: Marketing Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-10",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Efficiency vs effectiveness",
+   "ch": 1,
+   "tip": "Effectiveness is doing the right task; efficiency is doing it at minimum cost.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Nature and Significance of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Difference Between Effectiveness & Efficiency | Class 12 Business Studies Chapter 1",
+     "url": "https://www.youtube.com/watch?v=4EVOc4Qgznk",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "152,363 views"
+    },
+    {
+     "title": "Vedantu revision notes: Nature and Significance of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-1",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Dividend decision",
+   "ch": 9,
+   "tip": "Learn the factors affecting dividend, such as earnings, cash flow and growth plans.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Financial Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Factors affecting Investment, Financing & dividend decision | Financial Management Part 2 100% ayega",
+     "url": "https://www.youtube.com/watch?v=2Yfn-LOJBQ8",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "115,142 views"
+    },
+    {
+     "title": "Vedantu revision notes: Financial Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-9",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Relationship between planning and controlling",
+   "ch": 8,
+   "tip": "Write both points: planning is pointless without controlling, and controlling needs plans.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Controlling",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Relationship Between Planning and Controlling - Controlling | Class 12 Business Studies Chapter 8",
+     "url": "https://www.youtube.com/watch?v=CeZmz86dxtk",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "43,440 views"
+    },
+    {
+     "title": "Vedantu revision notes: Controlling",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-8",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Barriers to communication and how to improve it",
+   "ch": 7,
+   "tip": "Group barriers as semantic, psychological, organisational and personal, and give a fix for each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Directing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Barriers to Effective Communication - Directing | Class 12 Business Studies Chapter 7",
+     "url": "https://www.youtube.com/watch?v=-pJYPnRJ878",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "169,192 views"
+    },
+    {
+     "title": "Vedantu revision notes: Directing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-7",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Consumer protection: importance and other items",
+   "ch": 12,
+   "tip": "Know the importance for consumers and for business, and the ways consumers can be protected.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Consumer Protection",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Consumer Protection | One Shot | Chapter 12 | Business Studies | Class 12",
+     "url": "https://www.youtube.com/watch?v=RmFTC5zldoI",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "461,695 views"
+    },
+    {
+     "title": "Vedantu revision notes: Consumer Protection",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-11",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Principles of management: nature and significance",
+   "ch": 2,
+   "tip": "Know the nature points and why principles are guidelines, not rigid rules, with examples.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Principles of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 2 | Principles of Management | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=cqpsZKPaf78",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "882,731 views"
+    },
+    {
+     "title": "Vedantu revision notes: Principles of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-2",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Techniques of scientific management",
+   "ch": 2,
+   "tip": "Learn techniques like time, motion, fatigue and method study with a one-line meaning each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Principles of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "All Techniques of Taylor | Work study class 12 business studies Board exam 2023. Easiest explanation",
+     "url": "https://www.youtube.com/watch?v=zo-q9RKcFN0",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "84,728 views"
+    },
+    {
+     "title": "Vedantu revision notes: Principles of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-2",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Functional and divisional structures",
+   "ch": 5,
+   "tip": "Make a table of merits, limits and suitable firms for each; case questions test suitability.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Organising",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Functional and Divisional Structure | Merits & demerits. Organising Part 3 Class 12 Business studies",
+     "url": "https://www.youtube.com/watch?v=xXZl7UTTCCU",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "72,368 views"
+    },
+    {
+     "title": "Vedantu revision notes: Organising",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-5",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Marketing philosophies",
+   "ch": 11,
+   "tip": "Learn the five concepts in order, from production to societal marketing, with a key idea each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Marketing Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Marketing Management Philosophies & Functions of marketing | Part 2 | Class 12 Business studies",
+     "url": "https://www.youtube.com/watch?v=5u6-N48jwhk",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "60,958 views"
+    },
+    {
+     "title": "Vedantu revision notes: Marketing Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-10",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Financial markets: meaning and functions",
+   "ch": 10,
+   "tip": "Learn the meaning, the functions, and the money and capital market split.",
+   "resources": [
+    {
+     "title": "Financial Markets chapter (old NCERT text, hosted by CBSE)",
+     "url": "https://cbseacademic.nic.in/web_material/publication/BusinessStudiesXII_Chapter10_2023.pdf",
+     "source": "CBSE",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Still in the CBSE syllabus but dropped from the new NCERT book, so use this copy.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 9 | Financial markets | Class 12 | Business Studies | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=XnND3bxiVtc",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "355,550 views"
+    },
+    {
+     "title": "NIOS lesson: Indian Financial Market",
+     "url": "https://www.nios.ac.in/media/documents/SrSec319NEW/319_Bus_Studies_Eng/319_Bus_Studies_Eng_Lesson18.pdf",
+     "source": "NIOS",
+     "type": "notes",
+     "lang": "en",
+     "why": "Clear free lesson on money market, capital market and stock exchange.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Staffing process",
+   "ch": 6,
+   "tip": "Learn the steps in order, and remember that staffing is a continuous function.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Staffing",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Chapter 6 | Staffing | Business Studies | Class 12 | Part 2",
+     "url": "https://www.youtube.com/watch?v=-h2RqXTshDI",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "386,427 views"
+    },
+    {
+     "title": "Vedantu revision notes: Staffing",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-6",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Management: meaning, features and importance",
+   "ch": 1,
+   "tip": "Know the features, and that management is goal-oriented and pervasive.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Nature and Significance of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Recharge Chapter 1 | Nature and Significance of Management | Class 12 | Boards 2025",
+     "url": "https://www.youtube.com/watch?v=cgpwHsJ_JdA",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "1,000,078 views"
+    },
+    {
+     "title": "Vedantu revision notes: Nature and Significance of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-1",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Formal and informal organisation",
+   "ch": 5,
+   "tip": "Contrast them in a table, and remember informal organisation exists within the formal one.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Organising",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Formal and Informal Organisation | Organising Part 4. Class 12 Business studies || Yodha Batch",
+     "url": "https://www.youtube.com/watch?v=k_TLnmDDqwU",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "51,230 views"
+    },
+    {
+     "title": "Vedantu revision notes: Organising",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-5",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Factors affecting price determination",
+   "ch": 11,
+   "tip": "Learn factors such as cost, demand and competition, and how each pushes the price.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Marketing Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Price Mix | Factors affecting Price | Marketing Management Part 4 | Class 12 business studies.",
+     "url": "https://www.youtube.com/watch?v=SqOqyfQ6tco",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "43,422 views"
+    },
+    {
+     "title": "Vedantu revision notes: Marketing Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-10",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Planning: features and importance",
+   "ch": 4,
+   "tip": "Know the features and importance, and that planning is pervasive and forward looking.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Planning",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Planning class 12 Business studies ONE SHOT chapter 4 | GAURAV JAIN",
+     "url": "https://www.youtube.com/watch?v=oF1GnDB-RYY",
+     "source": "THE GAURAV JAIN",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "555,475 views"
+    },
+    {
+     "title": "Vedantu revision notes: Planning",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-4",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Delegation of authority",
+   "ch": 5,
+   "tip": "Learn the three elements and how authority, responsibility and accountability differ.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Organising",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Delegation of Authority - Organising | Class 12 Business Studies Chapter 5",
+     "url": "https://www.youtube.com/watch?v=7o7ohgR9vsg",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "174,095 views"
+    },
+    {
+     "title": "Vedantu revision notes: Organising",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-5",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Levels of management",
+   "ch": 1,
+   "tip": "Make a table of top, middle and operational managers and their main functions.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Nature and Significance of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Nature and Significance of Management | Class 12 Business Studies Chapter 1| CBSE Board Exam 2026-27",
+     "url": "https://www.youtube.com/watch?v=sYd6QXLTmwQ",
+     "source": "Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "326,674 views"
+    },
+    {
+     "title": "Vedantu revision notes: Nature and Significance of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-1",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Demonetisation",
+   "ch": 3,
+   "tip": "Know its objectives and effects on business, and be ready to give three impact points.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Business Environment",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Demonetisation - Business Environment | Class 12 Business Studies Chapter 3",
+     "url": "https://www.youtube.com/watch?v=L-tCfWa-zjU",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "132,846 views"
+    },
+    {
+     "title": "Vedantu revision notes: Business Environment",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-3",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Principles of scientific management (Taylor)",
+   "ch": 2,
+   "tip": "Learn the five principles with a key phrase each, such as science, not rule of thumb.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Principles of Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "SCIENTIFIC PRINCIPLES OF MANAGEMENT class 12 Business studies ONE SHOT | chapter 2 bst",
+     "url": "https://www.youtube.com/watch?v=lDVWTsC8UHQ",
+     "source": "THE GAURAV JAIN",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "333,802 views"
+    },
+    {
+     "title": "Vedantu revision notes: Principles of Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-2",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Types of plans",
+   "ch": 4,
+   "tip": "Know single-use and standing plans, and the difference between objective, policy, procedure and rule.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Planning",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Types of Plan | Planning | Class 12th Business Studies| #shorts #cbseboard2023  #class12 #cbse",
+     "url": "https://www.youtube.com/watch?v=IxBjmrVMQb0",
+     "source": "Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "103,869 views"
+    },
+    {
+     "title": "Vedantu revision notes: Planning",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-4",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Limitations of planning",
+   "ch": 4,
+   "tip": "List the limitations briefly, and be ready to explain why planning is still needed.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Planning",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Limitations of Planning - Planning | Class 12 Business Studies Chapter 4",
+     "url": "https://www.youtube.com/watch?v=t8DeJisHel4",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "84,293 views"
+    },
+    {
+     "title": "Vedantu revision notes: Planning",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-4",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Marketing: meaning, features and other items",
+   "ch": 11,
+   "tip": "Learn the features and the difference between marketing and selling.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Marketing Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Marketing Management | One Shot | Chapter 11 | Business Studies | Class 12",
+     "url": "https://www.youtube.com/watch?v=OUxmwxA66Ss",
+     "source": "Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "675,253 views"
+    },
+    {
+     "title": "Vedantu revision notes: Marketing Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-10",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Financial management: other items",
+   "ch": 9,
+   "tip": "Know the objectives and role of financial management, and the three decisions.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Financial Management",
+     "url": "https://ncert.nic.in/textbook/pdf/lebs201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; most board questions come straight from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Financial Management Complete Chapter One Shot | Class 12 Business Studies | CBSE Board Exam 2026-27",
+     "url": "https://www.youtube.com/watch?v=9APayF5ZEuc",
+     "source": "Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson by students on this topic.",
+     "pick": "popular",
+     "popular": "309,245 views"
+    },
+    {
+     "title": "Vedantu revision notes: Financial Management",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-business-studies-notes-chapter-9",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Quick free chapter summary for last-minute revision.",
+     "pick": "popular"
+    }
+   ]
+  }
+ ],
+ "notes": "NCERT's current Part II has only Financial Management, Marketing and Consumer Protection (lebs201-203 / lhbs201-203). The Financial Markets chapter (our ch10) is still in the CBSE syllabus but not in the current NCERT book, so its textbook link is the CBSE-hosted copy of the old NCERT chapter (English only; no Hindi copy found); NIOS lesson 18 added as explainer. NCERT has no Exemplar for Business Studies, so none is linked. Vedantu chapter notes are the web explainer (commercial site, free to read); its numbering for Marketing and Consumer Protection is one lower (10 and 11), mapped correctly; no Vedantu page for Financial Markets. BYJU'S pages could not be verified and were left out. Hindi NCERT PDFs use a legacy font so text could not be read by tool; I only confirmed they are PDFs at the matching codes, assumed same chapter order as English. Videos were verified with YouTube oEmbed; view counts are the counts on the watch page at check time. Where no topic-specific popular video was found, a chapter revision video (Rajat Arora, Gaurav Jain, Next Toppers) is used. NSE and SEBI sites blocked automated fetches. All topic NCERT links are chapter-level, as NCERT publishes no topic PDFs.\n"
+}

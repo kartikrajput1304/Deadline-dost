@@ -1,0 +1,3044 @@
+{
+ "subject": "maths",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE Mathematics syllabus 2025-26 (cbseacademic.nic.in)",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Maths_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "en",
+   "pick": "official",
+   "why": "Official list of what is examined"
+  },
+  {
+   "title": "CBSE sample papers 2026-27 (Class 12, find Mathematics)",
+   "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "pick": "official",
+   "why": "Latest official sample paper and marking scheme for Mathematics"
+  },
+  {
+   "title": "CBSE Mathematics sample paper 2026-27 (PDF)",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Maths-SQP.pdf",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "pick": "official",
+   "why": "Practise the current paper pattern"
+  },
+  {
+   "title": "CBSE Mathematics marking scheme 2026-27 (PDF)",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Maths-MS.pdf",
+   "source": "CBSE",
+   "type": "marking-scheme",
+   "lang": "en",
+   "pick": "official",
+   "why": "See how steps are awarded marks"
+  },
+  {
+   "title": "CBSE Mathematics sample paper 2025-26 (Hindi)",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Maths-SQP_hi.pdf",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "hi",
+   "pick": "official",
+   "why": "Hindi-medium sample paper"
+  },
+  {
+   "title": "NCERT Mathematics Part I (Class 12) chapter downloads",
+   "url": "https://ncert.nic.in/textbook.php?lemh1=0-6",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "pick": "official",
+   "why": "Book page for Chapters 1 to 6"
+  },
+  {
+   "title": "NCERT Mathematics Part II (Class 12) chapter downloads",
+   "url": "https://ncert.nic.in/textbook.php?lemh2=0-7",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "pick": "official",
+   "why": "Book page for Chapters 7 to 13"
+  },
+  {
+   "title": "NCERT Exemplar problems (Class 12 Mathematics, English and Hindi)",
+   "url": "https://ncert.nic.in/exemplar-problems.php",
+   "source": "NCERT",
+   "type": "exemplar",
+   "lang": "both",
+   "pick": "official",
+   "why": "All exemplar chapters in one page"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 1: Relations and Functions",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 1: Relations and Functions (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 1: Relations and Functions",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep201.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Relations and Functions One Shot 2024-25 | Class 12 Maths NCERT Explanation with Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=zyFucmwc2gY",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,249,470 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 2: Inverse Trigonometric Functions",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 2: Inverse Trigonometric Functions (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 2: Inverse Trigonometric Functions",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep202.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Inverse Trigonometric Functions | Class 12th | Full Chapter/Questions/Solutions/Exercise 2.1/2.2",
+     "url": "https://www.youtube.com/watch?v=cinhIhVR8_4",
+     "source": "YouTube: Dear Sir",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,663,520 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 3: Matrices",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 3: Matrices (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 3: Matrices",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep203.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "MATRICES in ONE SHOT || Full Chapter || Class 12 BOARDS || PW",
+     "url": "https://www.youtube.com/watch?v=2zHpum8F5RA",
+     "source": "YouTube: 12th Hackers",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,688,160 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 4: Determinants",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 4: Determinants (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 4: Determinants",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep204.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Determinants Class 12 Maths One Shot | Chapter 4 | 2026-27 New NCERT - CBSE JEE",
+     "url": "https://www.youtube.com/watch?v=U4j8Pw4hV5U",
+     "source": "YouTube: LearnoHub - Class 11, 12",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,408,555 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep205.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Continuity & Differentiability One Shot 2024-25 Full NCERT with PYQs | Class 12th Maths Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=cnpv-t2DGiw",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "3,394,219 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 6: Applications of Derivatives",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 6: Applications of Derivatives (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 6: Applications of Derivatives",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep206.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Application of Derivatives One Shot Maths 2024-25 | Class 12th Maths CBSE Board with Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=fy4m6lZ9YwA",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,867,930 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 7: Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 7: Integrals (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 7: Integrals",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep207.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Class 12 Maths Chapter 7 Integration Introduction | NCERT Maths | Nexa Classes",
+     "url": "https://www.youtube.com/watch?v=uzYL22YRaDY",
+     "source": "YouTube: Nexa Classes-Deepak Antil",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "444,133 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 8: Application of the Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 8: Application of the Integrals (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 8: Application of the Integrals",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep208.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Application of Integrals One Shot 2024-25 | Class 12th Maths Full NCERT | by Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=lnR343-9vFY",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,533,222 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "9": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 9: Differential Equations",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 9: Differential Equations (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 9: Differential Equations",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep209.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "DIFFERENTIAL EQUATIONS in ONE SHOT || Full Chapters || Class 12 BOARDS || PW",
+     "url": "https://www.youtube.com/watch?v=EEudvNSWzXE",
+     "source": "YouTube: 12th Hackers",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "662,750 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "10": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep210.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Class 12 Chapter 10 Introduction | Vector Algebra Class12 | Chapter 10 Class 12 Introduction |Term2",
+     "url": "https://www.youtube.com/watch?v=boeDF2-IHEo",
+     "source": "YouTube: Nexa Classes-Deepak Antil",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,528,789 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "11": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 11: Three-dimensional Geometry",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 11: Three-dimensional Geometry (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 11: Three-dimensional Geometry",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep211.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Three Dimensional Geometry One Shot 2024-25 | Class 12th Maths 3D Geometry NCERT with Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=sNG2FVZi5d8",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,089,406 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "12": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 12: Linear Programming",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 12: Linear Programming (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 12: Linear Programming",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep212.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Linear Programming Problem (LPP) One Shot 2024-25 | Class 12 NCERT Maths Full Concept Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=0bVrrnAjAyw",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,816,132 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  "13": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 13: Probability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "NCERT Class 12 Maths Chapter 13: Probability (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhmh207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "pick": "official",
+     "why": "Official chapter text and exercises in Hindi medium"
+    },
+    {
+     "title": "NCERT Exemplar Chapter 13: Probability",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/mathematics/leep213.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "pick": "official",
+     "why": "Harder practice problems with answers"
+    },
+    {
+     "title": "Probability Class 12 Maths | NCERT Chapter 13 | CBSE JEE | One Shot |हिंदी में",
+     "url": "https://www.youtube.com/watch?v=vO9zVl0fXZA",
+     "source": "YouTube: LearnoHub - Class 11, 12",
+     "type": "video",
+     "lang": "both",
+     "pick": "popular",
+     "popular": "1,620,704 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "Order and degree of a differential equation",
+   "ch": 9,
+   "tip": "Clear radicals and fractions of derivatives first, then read the highest derivative; degree is undefined if it is stuck inside sin or log.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 9: Differential Equations",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "#1 Order and degree of Differential Equations, 12th Maths NCERT Chapter 9 Differential Equations",
+     "url": "https://www.youtube.com/watch?v=dInYKKPoYZk",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "83,522 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Differential Equations 02 | Order & Degree | CLASS 12 | JEE | RACE SERIES | Bhannat Maths",
+     "url": "https://www.youtube.com/watch?v=t4SzuLBi8SM",
+     "source": "YouTube: BHANNAT MATHS",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "55,676 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Standard integrals (trig, exponential, rational, algebraic)",
+   "ch": 7,
+   "tip": "Learn the formula table cold, then practise rewriting the integrand (split, divide, use identities) before integrating.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 7: Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Integration All Formulas class 12 maths for 2022 | समाकलन के सभी सूत्र कक्षा 12 | Samakalan sutra",
+     "url": "https://www.youtube.com/watch?v=FhrltOivigg",
+     "source": "YouTube: KUMAR HERO",
+     "type": "video",
+     "lang": "both",
+     "pick": "popular",
+     "popular": "1,591,034 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Integration Tricks Class 12 Maths 🔥 | How to Solve Integration Questions | Tricks For Integration 😱",
+     "url": "https://www.youtube.com/watch?v=NEsEjwt2vVo",
+     "source": "YouTube: All About Mathematics - Nitin Goyal",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,271,549 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Definite integrals and their properties",
+   "ch": 7,
+   "tip": "Try the symmetry properties (a+b-x, even/odd, 0 to 2a) before computing; they usually shrink the work to two lines.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 7: Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "6.. Properties of Definite Integrals | Integration | Class 12 Maths",
+     "url": "https://www.youtube.com/watch?v=yMAyao2BBAE",
+     "source": "YouTube: Apni Kaksha Official",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "355,807 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Class 12th Maths Chapter 7 | Some Properties of Definite Integrals | Example 28 to 34 | NCERT",
+     "url": "https://www.youtube.com/watch?v=DsP_Ng5UK3s",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "87,697 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Angle between vectors and dot product",
+   "ch": 10,
+   "tip": "Use cos(theta) = a.b / (|a||b|); keep arithmetic in components and check the sign of the dot product for acute or obtuse.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12th Maths Chapter 10 | Product of Two Vectors | Example 13 to 21 | NCERT",
+     "url": "https://www.youtube.com/watch?v=4_SJWMS0UVE",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "89,941 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Conditional probability",
+   "ch": 13,
+   "tip": "Write P(A|B) as P(A and B) over P(B); draw a small table or tree when the question is in words.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 13: Probability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "CONDITIONAL PROBABILITY | CBSE/ ISC MATHS CLASS XII 12th",
+     "url": "https://www.youtube.com/watch?v=_ZT1PCTJNb0",
+     "source": "YouTube: Neha Agrawal Mathematically Inclined",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "457,285 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Class 12th Maths Chapter 13 | Conditional Probability | Example 1 to 7 | NCERT",
+     "url": "https://www.youtube.com/watch?v=lAdTN8ZKlj4",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "184,905 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Independent events",
+   "ch": 13,
+   "tip": "Test with P(A and B) = P(A)P(B); do not confuse independent with mutually exclusive.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 13: Probability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Probability 01 : Basis of Probability | Conditional Probability | Independent Events | Class 12",
+     "url": "https://www.youtube.com/watch?v=NS7_Ym_WK6o",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "204,070 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Lec-12: Independent Events with example | Probability and Statistics",
+     "url": "https://www.youtube.com/watch?v=1MxZ1Z59tzc",
+     "source": "YouTube: Gate Smashers",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "115,355 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Equation of a line",
+   "ch": 11,
+   "tip": "Memorise both vector and Cartesian forms; convert between them using the point and direction ratios.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 11: Three-dimensional Geometry",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "EQUATIONS OF A STRAIGHT LINE IN SPACE / THREE DIMENSIONAL GEOMETRY CLASS XII 12th MATHS",
+     "url": "https://www.youtube.com/watch?v=YWiapEzQ56g",
+     "source": "YouTube: Neha Agrawal Mathematically Inclined",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "128,879 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "#3 Equation of a line in 3D, 12th Maths NCERT Chapter 11 Three Dimensional Geometry, 3D Geometry",
+     "url": "https://www.youtube.com/watch?v=p5ij-rUH3Wo",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "55,674 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Area of parallelogram and triangle; diagonals",
+   "ch": 10,
+   "tip": "Area is the magnitude of a cross product; for diagonals, take the cross product of the two diagonal vectors and halve it.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12 Chapter 10 Introduction | Vector Algebra Class12 | Chapter 10 Class 12 Introduction |Term2",
+     "url": "https://www.youtube.com/watch?v=boeDF2-IHEo",
+     "source": "YouTube: Nexa Classes-Deepak Antil",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,528,789 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Integration by parts and e^x(f + f') form",
+   "ch": 7,
+   "tip": "Pick u by ILATE; spot e^x[f(x)+f'(x)] early since it integrates straight to e^x f(x).",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 7: Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12th Maths Chapter 7 | Integration by Parts | Example 17 to 22 | NCERT",
+     "url": "https://www.youtube.com/watch?v=-cq2NvG_H5A",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "65,102 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Integration by partial fractions",
+   "ch": 7,
+   "tip": "Check the degree first (divide if top is not smaller), then match coefficients; practise repeated and quadratic factors.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 7: Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Integration Concept of Partial fractions in Integration, Class 12 Maths NCERT Chapter 7 Integration",
+     "url": "https://www.youtube.com/watch?v=I6FBk_AS6xg",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "211,431 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Indefinite Integration 05| Integration by Partial Fraction | Class 12th/CUET",
+     "url": "https://www.youtube.com/watch?v=yq_tL_7mVu0",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "118,418 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Linear differential equations (integrating factor)",
+   "ch": 9,
+   "tip": "Put it in dy/dx + Py = Q form first, find e^(integral P), and do not drop the constant at the end.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 9: Differential Equations",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12 Maths l Integrating Factor  method l Differential Equations | Ushank sir l Learn and Fun",
+     "url": "https://www.youtube.com/watch?v=4sjjBTcJJTE",
+     "source": "YouTube: Doubtnut Learn and Fun Commerce",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "16,455 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Planes and distance from a point",
+   "ch": 11,
+   "tip": "Write the plane as ax+by+cz+d=0 and use the point-to-plane distance formula; watch the sign of d.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 11: Three-dimensional Geometry",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "#14 Distance of a point from a Plane, Class 12 Maths NCERT Chapter 11 Three Dimensional Geometry",
+     "url": "https://www.youtube.com/watch?v=BeLNeM6fpkE",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "38,543 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Shortest distance (skew and parallel lines)",
+   "ch": 11,
+   "tip": "Skew lines use the scalar triple product over the cross product magnitude; parallel lines use a cross product with the connecting vector.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 11: Three-dimensional Geometry",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "#6 Shortest distance between two Lines, 12th Maths NCERT Chapter 11 Three Dimensional Geometry",
+     "url": "https://www.youtube.com/watch?v=qZkJMW_Cv1Y",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "98,858 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Class 12: Shortest Distance Between two Lines",
+     "url": "https://www.youtube.com/watch?v=BXzj9mJvTKQ",
+     "source": "YouTube: Learnoid Math",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "96,640 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Area between parabola, curves and lines",
+   "ch": 8,
+   "tip": "Sketch first, find intersection points, then integrate top minus bottom; split the region if the top curve changes.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 8: Application of the Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Application of Integrals 02 : Area Between Two Curves | Class 12 NCERT",
+     "url": "https://www.youtube.com/watch?v=vHGuQU-YQf4",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "45,657 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Binomial distribution",
+   "ch": 13,
+   "tip": "State n, p, q clearly, then use nCr p^r q^(n-r); 'at least one' is easiest as 1 minus P(0).",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 13: Probability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "BINOMIAL DISTRIBUTION IN 1 SHOT | Class12th | Maths | Maharashtra Board",
+     "url": "https://www.youtube.com/watch?v=9MnsCM2i5TY",
+     "source": "YouTube: PW Maharashtra",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "120,511 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Probability distribution, mean and variance",
+   "ch": 13,
+   "tip": "Build the table, check probabilities sum to 1, then compute mean = sum xP and variance = sum x^2 P minus mean squared.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 13: Probability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Random Variable/Probability Distribution/Mean and Variance Class 12th - Probability CBSE/ISC 2021",
+     "url": "https://www.youtube.com/watch?v=pCbFNf0NNhQ",
+     "source": "YouTube: Neha Agrawal Mathematically Inclined",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "639,991 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Foot of perpendicular and image of a point",
+   "ch": 11,
+   "tip": "Write the general point on the line, force the connecting vector to be perpendicular to the direction, solve for the parameter; the image doubles it.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 11: Three-dimensional Geometry",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Finding the Foot of a Perpendicular from a Point to a Line | Board Exam 2024 | Expected Question |",
+     "url": "https://www.youtube.com/watch?v=wzDlsFjwBhw",
+     "source": "YouTube: DeCode Maths with SAJAG JAIN",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "53,701 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Cross product",
+   "ch": 10,
+   "tip": "Use the determinant method and keep the order a x b; remember a x b = -(b x a), and magnitude uses sin(theta).",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "#8 Vector Cross Product, 12th Maths NCERT Chapter 10 Vector Algebra | Vector Cross Product |",
+     "url": "https://www.youtube.com/watch?v=Z2__XdOF914",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "66,039 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Class 12th Maths Chapter 10 | Vector (Cross) Product of Two Vectors | Example 22 to 25 | NCERT",
+     "url": "https://www.youtube.com/watch?v=xemn9BzU3j4",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "60,429 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Direction cosines and angles with axes",
+   "ch": 10,
+   "tip": "Direction cosines satisfy l^2+m^2+n^2=1; divide direction ratios by their root-sum-square to get them.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Maths Vector Algebra part 4 (Direction Angle, Direction cosine) CBSE class 12 Mathematics XII",
+     "url": "https://www.youtube.com/watch?v=kajf87jOrJE",
+     "source": "YouTube: LearnoHub - Class 11, 12",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "55,825 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Variable separable differential equations",
+   "ch": 9,
+   "tip": "Move all y terms with dy and x terms with dx, integrate both sides, and add one constant only.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 9: Differential Equations",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "DIFFERENTIAL EQUATIONS- VARIABLE SEPARABLE FORM/CBSE/ISC CLASS XII 12th/JEE/NDA/CETs",
+     "url": "https://www.youtube.com/watch?v=K3-3MCn8TmM",
+     "source": "YouTube: Neha Agrawal Mathematically Inclined",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "235,400 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Variable Separable | Differential Equations | Class 12 Maths | Lecture 2",
+     "url": "https://www.youtube.com/watch?v=zmHbfztdcig",
+     "source": "YouTube: Apni Kaksha Official",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "114,586 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Vector perpendicular to two vectors",
+   "ch": 10,
+   "tip": "Take the cross product of the two vectors, then divide by its magnitude if a unit vector is asked.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Find a unit vector perpendicular to both of the vectors a+b and a-b|Vector algebra|12|CBSE|BOARD|CET",
+     "url": "https://www.youtube.com/watch?v=aD0rs7xt-NI",
+     "source": "YouTube: Fountain of Mathematics",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "43,676 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Direction cosines and direction ratios",
+   "ch": 11,
+   "tip": "Direction ratios are any proportional set; direction cosines are the normalised ones, and reversing a line flips every sign.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 11: Three-dimensional Geometry",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "3D Geometry 01 : Direction COSINES, Direction Ratios, Equation of Line | Class 12 NCERT",
+     "url": "https://www.youtube.com/watch?v=usrmfRMDlig",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "146,711 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "#1 12th Maths NCERT Chapter 10 Vectors, Concept of direction ratios & direction cosines",
+     "url": "https://www.youtube.com/watch?v=MRwaKC3mzpI",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "137,940 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Homogeneous differential equations",
+   "ch": 9,
+   "tip": "Test that f(kx,ky) = k^n f(x,y), then substitute y = vx and separate variables.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 9: Differential Equations",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Homogeneous Differential Equations | Class 12 Maths | Lecture 3",
+     "url": "https://www.youtube.com/watch?v=VOA1zz36ka0",
+     "source": "YouTube: Apni Kaksha Official",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "158,697 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Class 12th Maths Chapter 9 | Homogeneous Differential Equations | Example 10 to 13 | NCERT",
+     "url": "https://www.youtube.com/watch?v=jL589zoA26I",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "81,652 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Basic probability (events, union, selections)",
+   "ch": 13,
+   "tip": "Count favourable over total carefully; for union use P(A)+P(B)-P(A and B), and use combinations for selections.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 13: Probability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12 Maths Chapter 13 Probability Introduction | Probability Basics | CBSE 2025",
+     "url": "https://www.youtube.com/watch?v=SgfNC0J3iH0",
+     "source": "YouTube: Nexa Classes-Deepak Antil",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "103,904 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Bayes' theorem and total probability",
+   "ch": 13,
+   "tip": "Name the causes as events, write P(E_i) and P(A|E_i) in a table, then divide the right term by the total.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 13: Probability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Probabilty 02 : Total Probability Theorem & Bayes Theorem | Class 12 NCERT",
+     "url": "https://www.youtube.com/watch?v=8JwL1htQiTI",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "296,830 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Area under a curve and from graphs",
+   "ch": 8,
+   "tip": "Sketch the region and decide whether to integrate along x or y; take absolute areas where the curve dips below the axis.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 8: Application of the Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Area Under Curve 01| Curve Sketching | Class 12th/CUET",
+     "url": "https://www.youtube.com/watch?v=lUAlTViLqT0",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "38,773 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Special matrices (idempotent, nilpotent) and Cayley-Hamilton",
+   "ch": 3,
+   "tip": "Test A squared directly for idempotent and nilpotent cases; Cayley-Hamilton is not core in the current syllabus, so treat it as extra.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 3: Matrices",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "MATRICES in ONE SHOT || Full Chapter || Class 12 BOARDS || PW",
+     "url": "https://www.youtube.com/watch?v=2zHpum8F5RA",
+     "source": "YouTube: 12th Hackers",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,688,160 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Properties and evaluation of determinants",
+   "ch": 4,
+   "tip": "Use row and column operations to create zeros before expanding; know which operations change the value and which do not.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 4: Determinants",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Determinants 02 : Properties of Determinants 01 | Class 12 NCERT",
+     "url": "https://www.youtube.com/watch?v=G3wDG32mSAo",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "188,803 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Adjoint, minors and cofactors",
+   "ch": 4,
+   "tip": "Mind the checkerboard sign pattern for cofactors, and transpose the cofactor matrix to get the adjoint.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 4: Determinants",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Determinants 04 : Minor, Cofactor, Adjoint and Inverse (Part -1) | Class 12th NCERT",
+     "url": "https://www.youtube.com/watch?v=MP7ek0EAswo",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "136,097 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Matrix construction, equality, transpose and basic operations",
+   "ch": 3,
+   "tip": "Build matrices from the rule for a_ij; equal matrices need equal order and equal entries, which gives the equations.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 3: Matrices",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "MATRICES in ONE SHOT || Full Chapter || Class 12 BOARDS || PW",
+     "url": "https://www.youtube.com/watch?v=2zHpum8F5RA",
+     "source": "YouTube: 12th Hackers",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,688,160 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Unit vectors, magnitude and position vectors",
+   "ch": 10,
+   "tip": "Divide by the magnitude for a unit vector; position vector of a point is just its coordinates, and AB = B minus A.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12 Chapter 10 Introduction | Vector Algebra Class12 | Chapter 10 Class 12 Introduction |Term2",
+     "url": "https://www.youtube.com/watch?v=boeDF2-IHEo",
+     "source": "YouTube: Nexa Classes-Deepak Antil",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,528,789 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Vector Algebra Class 12 Maths | NCERT Chapter 10 | CBSE JEE | One Shot |हिंदी में",
+     "url": "https://www.youtube.com/watch?v=NEj70xMyRIk",
+     "source": "YouTube: LearnoHub - Class 11, 12",
+     "type": "video",
+     "lang": "both",
+     "pick": "popular",
+     "popular": "1,765,603 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Continuity of functions",
+   "ch": 5,
+   "tip": "Check left limit, right limit and value at the point; for piecewise functions equate them to find the unknown constant.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Continuity & Differentiability One Shot 2024-25 Full NCERT with PYQs | Class 12th Maths Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=cnpv-t2DGiw",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "3,394,219 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Class 12 Ex 5.1 Q1 Math | Continuity | Chapter 5 | Q1 Ex 5.1 Class 12 Math | Ex 5.1 Q1 Class 12 Math",
+     "url": "https://www.youtube.com/watch?v=XKD1l4FH2so",
+     "source": "YouTube: Nexa Classes-Deepak Antil",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,955,028 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Matrix multiplication, powers and matrix equations",
+   "ch": 3,
+   "tip": "Check column count of the first equals row count of the second; for powers look for a pattern in A^2 and A^3.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 3: Matrices",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Multiplication of Matrices | Class 12 Maths Chapter 3 | Matrices",
+     "url": "https://www.youtube.com/watch?v=_wV9KM6NmJg",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "12,318 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Increasing, decreasing and monotonic functions",
+   "ch": 6,
+   "tip": "Find f'(x), solve for its sign on intervals, and state the interval clearly with the correct open or closed ends.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 6: Applications of Derivatives",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Application of Derivatives One Shot Maths | Increasing & Decreasing Functions Class 12  Ushank sir",
+     "url": "https://www.youtube.com/watch?v=a2uIfLrlg0A",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,416,675 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "INCREASING AND DECREASING FUNCTIONS FOR CBSE 2021 CLASS 12th",
+     "url": "https://www.youtube.com/watch?v=6fOo21TaGc4",
+     "source": "YouTube: Neha Agrawal Mathematically Inclined",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "636,724 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Corner point method and objective function",
+   "ch": 12,
+   "tip": "Evaluate Z at every corner of the feasible region and pick the largest or smallest; do not test points inside.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 12: Linear Programming",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Linear Programming Problem (LPP) One Shot 2024-25 | Class 12 NCERT Maths Full Concept Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=0bVrrnAjAyw",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,816,132 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Domain and range of inverse trig functions",
+   "ch": 2,
+   "tip": "Memorise the principal domains and ranges in a table; most mistakes come from mixing up sin, cos and tan ranges.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 2: Inverse Trigonometric Functions",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12th Maths | Inverse Trigonometric Functions(Basic Concepts, Domains & Ranges) | Example 1 & 2",
+     "url": "https://www.youtube.com/watch?v=RVkiXBw4zUg",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "174,494 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "#1 Inverse Trigonometric functions NCERT Class 12 Maths, Concept, Domain & Range of IVT",
+     "url": "https://www.youtube.com/watch?v=XTb2NEFkoAE",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "103,043 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "One-one, onto and bijective functions",
+   "ch": 1,
+   "tip": "For one-one assume f(x1)=f(x2) and show x1=x2; for onto solve y=f(x) for x and check it lies in the domain.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 1: Relations and Functions",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "One One (Injective) & Onto (Surjective) , Bijective Function | CBSE 12 Maths NCERT",
+     "url": "https://www.youtube.com/watch?v=Gc-g1Pc6xaM",
+     "source": "YouTube: Square Vision Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "22,166 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Principal values of inverse trig functions",
+   "ch": 2,
+   "tip": "Reduce the value to an angle inside the principal range before answering, for example sin inverse of -1/2.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 2: Inverse Trigonometric Functions",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Questions of Principal Value of Inverse Trigonometric Functions CBSE 2023",
+     "url": "https://www.youtube.com/watch?v=0jkDdQ0K9RI",
+     "source": "YouTube: TSM Classes",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "15,772 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Collinear and parallel vectors",
+   "ch": 10,
+   "tip": "Vectors are parallel if one is a scalar multiple of the other; three points are collinear if AB is a multiple of BC.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Collinear and Coplanar Vectors (Part 2) - Vector Algebra | Class 12 Maths Chapter 10 | LIVE",
+     "url": "https://www.youtube.com/watch?v=1unRovKBcHg",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "5,066 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Section formula, midpoint and median",
+   "ch": 10,
+   "tip": "Use (m b + n a)/(m+n) for internal division and the minus version for external; a median goes to the midpoint.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12 Chapter 10 Introduction | Vector Algebra Class12 | Chapter 10 Class 12 Introduction |Term2",
+     "url": "https://www.youtube.com/watch?v=boeDF2-IHEo",
+     "source": "YouTube: Nexa Classes-Deepak Antil",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,528,789 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Angle between lines and perpendicular lines",
+   "ch": 11,
+   "tip": "Use direction ratios, not points; lines are perpendicular when a1a2+b1b2+c1c2 = 0.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 11: Three-dimensional Geometry",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "#5 Angle between two Lines, 12th Maths NCERT Chapter 11 Three Dimensional Geometry, 3D Geometry",
+     "url": "https://www.youtube.com/watch?v=V6qE-aIHS8c",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "54,636 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Second order derivatives",
+   "ch": 5,
+   "tip": "Differentiate twice carefully with the product rule; for 'prove that' questions, substitute the derivatives back.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "12th Maths NCERT Second order Derivatives, Higher order Derivatives, continuity & differentiability",
+     "url": "https://www.youtube.com/watch?v=Ou3cE91K4LU",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "137,087 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Class 12th Maths Chapter 5 | Second Order Derivative | Examples 35 to 38 | NCERT",
+     "url": "https://www.youtube.com/watch?v=yx9dDcG2UKY",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "58,868 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Graphical solution of an LPP",
+   "ch": 12,
+   "tip": "Draw each inequality line, shade the correct side with a test point, and mark the common region neatly with labelled corners.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 12: Linear Programming",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "EX 12.1 Q1 TO Q10 SOLUTIONS OF LINEAR PROGRAMING NCERT CHAPTER 12 CLASS 12th",
+     "url": "https://www.youtube.com/watch?v=k5HLDY8ZxhM",
+     "source": "YouTube: Shivang Maths Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,693,517 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Equivalence relations",
+   "ch": 1,
+   "tip": "Prove reflexive, symmetric and transitive separately; a single counterexample is enough to show a property fails.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 1: Relations and Functions",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "EQUIVALENCE RELATIONS- REFLEXIVE, SYMMETRIC, TRANSITIVE (RELATIONS AND FUNCTIONS CLASS XII 12th)",
+     "url": "https://www.youtube.com/watch?v=WauEBdi1HHg",
+     "source": "YouTube: Neha Agrawal Mathematically Inclined",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "626,660 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "#7 Equivalence Class, 12th Maths NCERT Chapter 1 Relations & Functions, Equivalence Class in Maths",
+     "url": "https://www.youtube.com/watch?v=xiHMrKr81Yo",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "93,537 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Inverse of a matrix and singularity",
+   "ch": 4,
+   "tip": "Check |A| is not zero first; then A inverse = adj A / |A|, and verify by multiplying back.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 4: Determinants",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "How to find inverse of matrix using adjoint method | inverse of matrix class12 | #epselon | #Epselon",
+     "url": "https://www.youtube.com/watch?v=aYDDglDOk-8",
+     "source": "YouTube: Epselon",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "704,499 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Inverse Matrices using Elementary Transformations | Class 12 Maths Important Questions | Vedantu",
+     "url": "https://www.youtube.com/watch?v=q061E6QMCs8",
+     "source": "YouTube: Vedantu JEE Made Ejee",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "592,056 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Solving linear equations by matrix method",
+   "ch": 4,
+   "tip": "Write AX = B, find A inverse, then X = A inverse times B; decide consistency from the determinant.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 4: Determinants",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Matrices | Solving Linear Equations by Reduction & Inversion Method | Class 12 Maths",
+     "url": "https://www.youtube.com/watch?v=5zat0Ahu_Rc",
+     "source": "YouTube: Vectors Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "66,869 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Points on a line, distance and section formula",
+   "ch": 11,
+   "tip": "Plug the parameter into the line's general point, and use the 3D distance formula when a given distance fixes the parameter.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 11: Three-dimensional Geometry",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Three Dimensional Geometry One Shot 2024-25 | Class 12th Maths 3D Geometry NCERT with Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=sNG2FVZi5d8",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,089,406 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Rate of change and related rates",
+   "ch": 6,
+   "tip": "Write the relation between variables, differentiate with respect to t, then substitute the given values at the end.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 6: Applications of Derivatives",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "RATE CHANGE For 12th Boards | DEV SIR",
+     "url": "https://www.youtube.com/watch?v=xdDzioWPMUw",
+     "source": "YouTube: DEV SIR (MGD )",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "13,603 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Other applications of derivatives items",
+   "ch": 6,
+   "tip": "Practise tangents, normals and approximations too; they appear as short questions in the paper.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 6: Applications of Derivatives",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Application of Derivatives One Shot Maths 2024-25 | Class 12th Maths CBSE Board with Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=fy4m6lZ9YwA",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,867,930 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Integration by substitution",
+   "ch": 7,
+   "tip": "Choose u so that du already appears in the integrand; change limits too in definite integrals.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 7: Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "2. Integration by Substitution | Class 12 Maths NCERT | Lecture 2",
+     "url": "https://www.youtube.com/watch?v=lNIVQKa8kPc",
+     "source": "YouTube: Apni Kaksha Official",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "532,503 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "INTEGRATION BY SUBSTITUTION FOR TRIGONOMETRIC FUNCTIONS (INTEGRATION CLASS XII 12th)",
+     "url": "https://www.youtube.com/watch?v=jrFio2siOaI",
+     "source": "YouTube: Neha Agrawal Mathematically Inclined",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "339,833 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Area of an ellipse or its region",
+   "ch": 8,
+   "tip": "Use the standard ellipse equation, find the area in one quadrant and multiply by four where symmetric.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 8: Application of the Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Ncert Class 12 chapter 8 ||Example 2|| Find the area enclosed by the Ellipse|| x ^2/a^2+ y^2a^2||= 1",
+     "url": "https://www.youtube.com/watch?v=9H3cy2MOIzo",
+     "source": "YouTube: Easy Maths by Akash Sir",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "49,819 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Intersection and coplanarity of lines",
+   "ch": 11,
+   "tip": "Equate the general points of both lines to test intersection; coplanarity needs the scalar triple product to be zero.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 11: Three-dimensional Geometry",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "COPLANARITY OF 2 LINES/2 LINES LYING IN THE SAME PLANE/ 3-D GEOMETRY CBSE/ ISC CLASS XII 12th",
+     "url": "https://www.youtube.com/watch?v=kgP7UtMunXY",
+     "source": "YouTube: Neha Agrawal Mathematically Inclined",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "77,898 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Integrals with quadratics (completing the square)",
+   "ch": 7,
+   "tip": "Complete the square to reach the standard x^2 plus or minus a^2 form, then use the matching formula.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 7: Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12 Maths Chapter 7 Integration Introduction | NCERT Maths | Nexa Classes",
+     "url": "https://www.youtube.com/watch?v=uzYL22YRaDY",
+     "source": "YouTube: Nexa Classes-Deepak Antil",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "444,133 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Projection of a vector",
+   "ch": 10,
+   "tip": "Projection of a on b is a.b divided by |b|; the vector projection also multiplies by the unit vector of b.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12: Projection of a Vector on a line",
+     "url": "https://www.youtube.com/watch?v=qmZmuB553hY",
+     "source": "YouTube: Learnoid Math",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "47,203 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Perpendicular vectors and dot product",
+   "ch": 10,
+   "tip": "Perpendicular means dot product is zero; use it to solve for an unknown scalar in a given vector.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Dot product of vectors in 3D | Vector Algebra | Grade 12 | Math | Khan Academy",
+     "url": "https://www.youtube.com/watch?v=XK8iPlmKpWA",
+     "source": "YouTube: Khan Academy India - English",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "8,078 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Area under modulus curves",
+   "ch": 8,
+   "tip": "Break the modulus into pieces at the turning point, sketch each piece, and add the areas.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 8: Application of the Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Area Under Curve 01| Curve Sketching | Class 12th/CUET",
+     "url": "https://www.youtube.com/watch?v=lUAlTViLqT0",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "38,773 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Symmetric and skew-symmetric matrices",
+   "ch": 3,
+   "tip": "Check A transpose equals A or minus A; any square matrix is the sum of one symmetric and one skew part.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 3: Matrices",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Matrices L-2 | Transpose, Symmetric & Skew-Symmetric | Class 12 | JEE Maths | JEE 2021 | Vedantu",
+     "url": "https://www.youtube.com/watch?v=BgdEBTwOBY4",
+     "source": "YouTube: Vedantu JEE Made Ejee",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "281,396 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Symmetric and Skew Symmetric Matrix | Matrices | Class 12 Maths | #Epselon",
+     "url": "https://www.youtube.com/watch?v=IvI9-CeaBLc",
+     "source": "YouTube: Epselon",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "257,238 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Area of triangle and collinearity using determinants",
+   "ch": 4,
+   "tip": "Use the half-determinant formula and take the absolute value; area zero means the points are collinear.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 4: Determinants",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Area of triangle using Determinants| Determinants| Class 12th |Maths",
+     "url": "https://www.youtube.com/watch?v=3t1Uhn6mvI8",
+     "source": "YouTube: WINGS COMPETENT ACADEMY",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "57,163 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Differentiability and its relation to continuity",
+   "ch": 5,
+   "tip": "Compare left and right derivatives; differentiable implies continuous but not the reverse, as with |x|.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Continuity & Differentiability One Shot 2024-25 Full NCERT with PYQs | Class 12th Maths Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=cnpv-t2DGiw",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "3,394,219 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Continuity And Differentiability | Class 12th Chapter 5 |  l Concept/Questions/Answers/One Shot",
+     "url": "https://www.youtube.com/watch?v=E92AUxBzqNI",
+     "source": "YouTube: Dear Sir",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,806,661 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Implicit differentiation",
+   "ch": 5,
+   "tip": "Differentiate both sides term by term, attach dy/dx to every y term, then collect and solve.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "DIFFERENTIATION OF IMPLICIT FUNCTIONS- CONTINUITY AND DIFFERENTIABILITY PART 3 CLASS XII 12th CBSE",
+     "url": "https://www.youtube.com/watch?v=vP_cMPqxxto",
+     "source": "YouTube: Neha Agrawal Mathematically Inclined",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "204,095 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Differentiation 04 | Implicit & Infinite Differentiation | Class 12 | Aman Sir Math | Bhannat Maths",
+     "url": "https://www.youtube.com/watch?v=dw9EXXUq5mo",
+     "source": "YouTube: BHANNAT MATHS",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "115,375 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Graphs of inverse trigonometric functions",
+   "ch": 2,
+   "tip": "Sketch the principal branch and note its endpoints; graph questions are usually about range and symmetry.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 2: Inverse Trigonometric Functions",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "#2 Graphs of Inverse Trigonometric Functions NCERT Class 12 Maths, Class 12 Maths NCERT Chapter 2",
+     "url": "https://www.youtube.com/watch?v=npOOYpCyX4c",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "105,535 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Class 12th – Graph of Sin Inverse x | Trigonometric Function | Tutorials Point",
+     "url": "https://www.youtube.com/watch?v=vGTtkc_5BwA",
+     "source": "YouTube: TutorialsPoint",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "77,246 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Local maxima, minima and critical points",
+   "ch": 6,
+   "tip": "Solve f'(x)=0 for critical points, then use the second derivative test or the sign change of f'.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 6: Applications of Derivatives",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Application of Derivatives Tricks Class 12 Maths 🔥 | How to Solve🔥Maxima & Minima Word Problems 😱",
+     "url": "https://www.youtube.com/watch?v=ut5TKU5YrZ4",
+     "source": "YouTube: All About Mathematics - Nitin Goyal",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "88,755 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Derivatives of inverse trig and trig functions",
+   "ch": 5,
+   "tip": "Learn the inverse trig derivative formulas, and simplify with a substitution such as x = tan(theta) first.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Derivative of Inverse Trigonometric functions | 03 Marks | Derivatives | 12th Maths | Sci, Comm",
+     "url": "https://www.youtube.com/watch?v=rmYJO7QAxio",
+     "source": "YouTube: LearnOpediA",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "41,935 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Feasible region and linear inequalities",
+   "ch": 12,
+   "tip": "Convert each constraint to a line, include non-negativity constraints, and find where all shaded regions overlap.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 12: Linear Programming",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "class-12th math ls chapter-12 Linear programming ( unbounded feasible region )",
+     "url": "https://www.youtube.com/watch?v=gBAsigc4egE",
+     "source": "YouTube: Maths on Your tips",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "62,473 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Logarithmic differentiation",
+   "ch": 5,
+   "tip": "Take log of both sides when the variable is in the power or you have a long product, then differentiate implicitly.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Differentiation 03 | Logarithmic Differentiation | Class 12 | Aman Sir Maths | Bhannat Maths",
+     "url": "https://www.youtube.com/watch?v=BN38XySXniA",
+     "source": "YouTube: BHANNAT MATHS",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "158,990 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Class 12th Maths Chapter 5 | Logarithmic Differentiation | Examples 27 to 30 | NCERT",
+     "url": "https://www.youtube.com/watch?v=6X1V0YNJTQU",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "71,893 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Parametric differentiation and second derivative",
+   "ch": 5,
+   "tip": "Find dy/dx as (dy/dt)/(dx/dt), then differentiate that with respect to t and divide by dx/dt again.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Continuity & Differentiability One Shot 2024-25 Full NCERT with PYQs | Class 12th Maths Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=cnpv-t2DGiw",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "3,394,219 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "General and particular solutions",
+   "ch": 9,
+   "tip": "Integrate to get the general solution with a constant, then use the given condition for the particular solution.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 9: Differential Equations",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "#3 General and Particular Solutions of Differential Equations NCERT Example 2 to 3 Solved",
+     "url": "https://www.youtube.com/watch?v=DIpSAfBsn3s",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "61,106 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Optimisation word problems (area, volume, cost)",
+   "ch": 6,
+   "tip": "Write a one-variable function from the constraint, find the critical point, and confirm it is a max or min.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 6: Applications of Derivatives",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Application of Derivatives One Shot Maths 2024-25 | Class 12th Maths CBSE Board with Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=fy4m6lZ9YwA",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,867,930 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Chain rule and general derivatives",
+   "ch": 5,
+   "tip": "Peel functions from outside to inside, multiplying each derivative; this is the base skill for the whole chapter.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "12th Maths (NCERT) Differentiability, Chain rule, Derivative of composite functions, 5.3",
+     "url": "https://www.youtube.com/watch?v=KOUKzlHnOHc",
+     "source": "YouTube: Arvind Academy",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "125,912 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Other inverse trigonometric items",
+   "ch": 2,
+   "tip": "Revise the identities and sum and difference formulas for inverse trig; they appear in mixed short questions.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 2: Inverse Trigonometric Functions",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Inverse Trigonometric Functions | Class 12th | Full Chapter/Questions/Solutions/Exercise 2.1/2.2",
+     "url": "https://www.youtube.com/watch?v=cinhIhVR8_4",
+     "source": "YouTube: Dear Sir",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,663,520 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Multiple optimal solutions",
+   "ch": 12,
+   "tip": "If the objective line is parallel to a boundary edge, every point on that edge gives the same optimum.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 12: Linear Programming",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Ch 12 Linear Programming NCERT Solution I Ex 12.1 I New NCERT Solution I Class 12 Maths",
+     "url": "https://www.youtube.com/watch?v=vHpRLQnOVYU",
+     "source": "YouTube: A4S Hub Class12",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "338,324 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Simplifying inverse trig expressions and identities",
+   "ch": 2,
+   "tip": "Use substitutions like x = tan(theta) to reduce to a simple angle, keeping the principal range in mind.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 2: Inverse Trigonometric Functions",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Inverse Trigonometric Functions | Class 12th | Full Chapter/Questions/Solutions/Exercise 2.1/2.2",
+     "url": "https://www.youtube.com/watch?v=cinhIhVR8_4",
+     "source": "YouTube: Dear Sir",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,663,520 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Inverse Trigonometric Function 🔥 Super One Shot 2024-25 | Class12th Maths NCERT with Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=Oy-Z49idgVw",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,700,407 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Area of a triangle by integration",
+   "ch": 8,
+   "tip": "Find the equations of the sides, sketch, and integrate strips between lines over the correct limits.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 8: Application of the Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Q72 Class 12 Maths find the area of the triangle ABC  vertices A ( 2,5 ),B (4,7 ),C (6,2 )",
+     "url": "https://www.youtube.com/watch?v=JBGGg4XJ8BE",
+     "source": "YouTube: R B Classes",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "14,048 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Types and properties of relations",
+   "ch": 1,
+   "tip": "Know reflexive, symmetric, transitive, universal and empty relations, and practise counting relations on small sets.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 1: Relations and Functions",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12th Maths | Relations (Introduction) | Types of Relations | Chapter 1 : Relations & Functions",
+     "url": "https://www.youtube.com/watch?v=LJRue8C8XvQ",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "224,260 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Types of matrices (scalar, diagonal, identity)",
+   "ch": 3,
+   "tip": "Learn the definitions side by side; scalar is a special diagonal and identity is a special scalar.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 3: Matrices",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12th Maths | Matrices | Types of Matrices | Example 1 to 5 | Chapter 3 | NCERT",
+     "url": "https://www.youtube.com/watch?v=9jlWY6rrb6E",
+     "source": "YouTube: Ignited Minds",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "132,866 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Differentiation with respect to another function",
+   "ch": 5,
+   "tip": "Differentiate both functions with respect to x and divide the two derivatives.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 5: Continuity and Differentiability",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "DIFFERENTIATION OF ONE FUNCTION W.R.T ANOTHER (CONTINUITY AND DIFFERENTIABILITY PART-8 CBSE 12th)",
+     "url": "https://www.youtube.com/watch?v=tQMqklZe4R4",
+     "source": "YouTube: Neha Agrawal Mathematically Inclined",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "74,936 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Absolute maxima and minima",
+   "ch": 6,
+   "tip": "Compare the function's value at the critical points and at both ends of the closed interval.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 6: Applications of Derivatives",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Absolute Maxima & Minima in intervals| Application of Derivative |  Class 12",
+     "url": "https://www.youtube.com/watch?v=jaudfSXp7vo",
+     "source": "YouTube: Math Minded - DK Dinkar",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "26,385 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Growth, decay and cooling models",
+   "ch": 9,
+   "tip": "Set up dy/dt = ky from the words, solve, then use the two given data points to find k and the constant.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 9: Differential Equations",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "GROWTH & DECAY MODEL || Differential Equation | Class 12 Applied Maths | Part 2",
+     "url": "https://www.youtube.com/watch?v=fEDGxbqBHhg",
+     "source": "YouTube: GAUR CLASSES",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "24,540 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Inverse of a matrix (algebra properties)",
+   "ch": 3,
+   "tip": "Know (AB) inverse = B inverse times A inverse and the adjoint properties; they save time in proof-type questions.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 3: Matrices",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "How to find inverse of matrix using adjoint method | inverse of matrix class12 | #epselon | #Epselon",
+     "url": "https://www.youtube.com/watch?v=aYDDglDOk-8",
+     "source": "YouTube: Epselon",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "704,499 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    },
+    {
+     "title": "Finding Inverse of a Matrix using Elementary Operations | Class 12 Maths | Boards | Lecture 4",
+     "url": "https://www.youtube.com/watch?v=xT4EHnhPmes",
+     "source": "YouTube: Apni Kaksha Official",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "282,443 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Other vectors items",
+   "ch": 10,
+   "tip": "Practise mixed short questions on coplanar vectors and unit vector problems.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 10: Vectors",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Class 12 Chapter 10 Introduction | Vector Algebra Class12 | Chapter 10 Class 12 Introduction |Term2",
+     "url": "https://www.youtube.com/watch?v=boeDF2-IHEo",
+     "source": "YouTube: Nexa Classes-Deepak Antil",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,528,789 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Bounded, unbounded and empty feasible regions",
+   "ch": 12,
+   "tip": "For an unbounded region, check whether the open half-plane of the objective lies in the feasible region before claiming an optimum.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 12: Linear Programming",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "class-12th math ls chapter-12 Linear programming ( unbounded feasible region )",
+     "url": "https://www.youtube.com/watch?v=gBAsigc4egE",
+     "source": "YouTube: Maths on Your tips",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "62,473 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Other matrices items",
+   "ch": 3,
+   "tip": "Practise mixed short questions on operations, powers and transposes to build speed.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 3: Matrices",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "MATRICES in ONE SHOT || Full Chapter || Class 12 BOARDS || PW",
+     "url": "https://www.youtube.com/watch?v=2zHpum8F5RA",
+     "source": "YouTube: 12th Hackers",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "2,688,160 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  },
+  {
+   "name": "Area of a circle or its region",
+   "ch": 8,
+   "tip": "Use the circle equation with symmetry; the first-quadrant area times four is the quickest route.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Maths Chapter 8: Application of the Integrals",
+     "url": "https://ncert.nic.in/textbook/pdf/lemh202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "pick": "official",
+     "why": "Official chapter text and exercises"
+    },
+    {
+     "title": "Application of Integrals One Shot 2024-25 | Class 12th Maths Full NCERT | by Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=lnR343-9vFY",
+     "source": "YouTube: Science and Fun Education",
+     "type": "video",
+     "lang": "en",
+     "pick": "popular",
+     "popular": "1,533,222 views",
+     "why": "Free video lesson students watch a lot for this topic"
+    }
+   ]
+  }
+ ],
+ "notes": "Hindi medium: NCERT Hindi chapter PDFs (lhmh codes) and Hindi Exemplar (lhep) exist for all 13 chapters; Hindi CBSE sample paper listed is 2025-26 (2026-27 Hindi version not posted on CBSE page when checked). No site blocked automated checks. Videos were found by YouTube search and verified via oEmbed; view counts are copied as shown on the search results at check time and may change. Many popular videos are Hinglish. Topics using a whole-chapter video because no specific topic video passed our filters: Area of parallelogram and triangle; diagonals; Special matrices (idempotent, nilpotent) and Cayley-Hamilton; Matrix construction, equality, transpose and basic operations; Unit vectors, magnitude and position vectors; Continuity of functions; Corner point method and objective function; Section formula, midpoint and median; Points on a line, distance and section formula; Other applications of derivatives items; Integrals with quadratics (completing the square); Differentiability and its relation to continuity; Parametric differentiation and second derivative; Optimisation word problems (area, volume, cost); Other inverse trigonometric items; Simplifying inverse trig expressions and identities; Other vectors items; Other matrices items; Area of a circle or its region. Cayley-Hamilton is not in the current syllabus. Web explainer pages were not added: none could be verified as stable topic pages, so only official and video links are included. Chapter-level exemplar Hindi links were not added to chapter lists to stay within 5 items; Hindi exemplar is reachable via the NCERT exemplar page in general."
+}

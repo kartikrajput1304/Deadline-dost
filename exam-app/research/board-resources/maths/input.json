@@ -1,0 +1,921 @@
+{
+ "id": "maths",
+ "name": "Mathematics",
+ "code": "041",
+ "syllabus": {
+  "label": "CBSE Mathematics syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Maths_SrSec_2025-26.pdf"
+ },
+ "units": [
+  {
+   "id": "I",
+   "name": "Relations and Functions",
+   "ch": [
+    1,
+    2
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 8,
+    "2024": 8,
+    "2025": 8,
+    "2026": 8
+   }
+  },
+  {
+   "id": "II",
+   "name": "Algebra",
+   "ch": [
+    3,
+    4
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 10,
+    "2024": 10,
+    "2025": 10,
+    "2026": 10
+   }
+  },
+  {
+   "id": "III",
+   "name": "Calculus",
+   "ch": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "avg": {
+    "2022": 18,
+    "2023": 35,
+    "2024": 35,
+    "2025": 35,
+    "2026": 35
+   }
+  },
+  {
+   "id": "IV",
+   "name": "Vectors and Three-dimensional Geometry",
+   "ch": [
+    10,
+    11
+   ],
+   "avg": {
+    "2022": 14,
+    "2023": 14,
+    "2024": 14,
+    "2025": 14,
+    "2026": 14
+   }
+  },
+  {
+   "id": "V",
+   "name": "Linear Programming",
+   "ch": [
+    12
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 5,
+    "2024": 5,
+    "2025": 5,
+    "2026": 5
+   }
+  },
+  {
+   "id": "VI",
+   "name": "Probability",
+   "ch": [
+    13
+   ],
+   "avg": {
+    "2022": 8,
+    "2023": 8,
+    "2024": 8,
+    "2025": 8,
+    "2026": 8
+   }
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "I"
+   ],
+   "marks": 8
+  },
+  {
+   "units": [
+    "II"
+   ],
+   "marks": 10
+  },
+  {
+   "units": [
+    "III"
+   ],
+   "marks": 35
+  },
+  {
+   "units": [
+    "IV"
+   ],
+   "marks": 14
+  },
+  {
+   "units": [
+    "V"
+   ],
+   "marks": 5
+  },
+  {
+   "units": [
+    "VI"
+   ],
+   "marks": 8
+  }
+ ],
+ "chapters": {
+  "1": "Relations and Functions",
+  "2": "Inverse Trigonometric Functions",
+  "3": "Matrices",
+  "4": "Determinants",
+  "5": "Continuity and Differentiability",
+  "6": "Applications of Derivatives",
+  "7": "Integrals",
+  "8": "Application of the Integrals",
+  "9": "Differential Equations",
+  "10": "Vectors",
+  "11": "Three-dimensional Geometry",
+  "12": "Linear Programming",
+  "13": "Probability"
+ },
+ "chAvg": {
+  "0": {
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  },
+  "1": {
+   "2022": 0,
+   "2023": 5.4,
+   "2024": 5.4,
+   "2025": 5.2,
+   "2026": 4.4
+  },
+  "2": {
+   "2022": 0,
+   "2023": 2.6,
+   "2024": 2.6,
+   "2025": 2.8,
+   "2026": 3.6
+  },
+  "3": {
+   "2022": 0,
+   "2023": 4.2,
+   "2024": 4,
+   "2025": 4,
+   "2026": 3.8
+  },
+  "4": {
+   "2022": 0,
+   "2023": 5.8,
+   "2024": 6,
+   "2025": 6,
+   "2026": 6.2
+  },
+  "5": {
+   "2022": 0,
+   "2023": 5.4,
+   "2024": 7.6,
+   "2025": 7.8,
+   "2026": 7.6
+  },
+  "6": {
+   "2022": 0,
+   "2023": 8.6,
+   "2024": 8.4,
+   "2025": 9.2,
+   "2026": 7.8
+  },
+  "7": {
+   "2022": 8.8,
+   "2023": 11,
+   "2024": 9,
+   "2025": 7.7,
+   "2026": 8.8
+  },
+  "8": {
+   "2022": 3.8,
+   "2023": 5,
+   "2024": 5.2,
+   "2025": 5,
+   "2026": 5.4
+  },
+  "9": {
+   "2022": 5.4,
+   "2023": 5,
+   "2024": 4.8,
+   "2025": 5.3,
+   "2026": 5.4
+  },
+  "10": {
+   "2022": 5,
+   "2023": 5,
+   "2024": 6.2,
+   "2025": 6.3,
+   "2026": 5.8
+  },
+  "11": {
+   "2022": 9,
+   "2023": 9,
+   "2024": 7.8,
+   "2025": 7.7,
+   "2026": 8.2
+  },
+  "12": {
+   "2022": 0,
+   "2023": 5,
+   "2024": 5,
+   "2025": 5,
+   "2026": 5
+  },
+  "13": {
+   "2022": 8,
+   "2023": 8,
+   "2024": 8,
+   "2025": 8,
+   "2026": 8
+  }
+ },
+ "topics": [
+  {
+   "name": "Order and degree of a differential equation",
+   "ch": 9,
+   "years": 5,
+   "papers": 22,
+   "recent": 16,
+   "avg": 0.8
+  },
+  {
+   "name": "Standard integrals (trig, exponential, rational, algebraic)",
+   "ch": 7,
+   "years": 5,
+   "papers": 24,
+   "recent": 16,
+   "avg": 1.3
+  },
+  {
+   "name": "Definite integrals and their properties",
+   "ch": 7,
+   "years": 5,
+   "papers": 30,
+   "recent": 20,
+   "avg": 2.9
+  },
+  {
+   "name": "Angle between vectors and dot product",
+   "ch": 10,
+   "years": 5,
+   "papers": 17,
+   "recent": 12,
+   "avg": 1
+  },
+  {
+   "name": "Conditional probability",
+   "ch": 13,
+   "years": 5,
+   "papers": 21,
+   "recent": 14,
+   "avg": 1
+  },
+  {
+   "name": "Independent events",
+   "ch": 13,
+   "years": 5,
+   "papers": 17,
+   "recent": 11,
+   "avg": 0.7
+  },
+  {
+   "name": "Equation of a line",
+   "ch": 11,
+   "years": 5,
+   "papers": 15,
+   "recent": 11,
+   "avg": 1.3
+  },
+  {
+   "name": "Area of parallelogram and triangle; diagonals",
+   "ch": 10,
+   "years": 5,
+   "papers": 18,
+   "recent": 11,
+   "avg": 1.1
+  },
+  {
+   "name": "Integration by parts and e^x(f + f') form",
+   "ch": 7,
+   "years": 5,
+   "papers": 18,
+   "recent": 13,
+   "avg": 1.3
+  },
+  {
+   "name": "Integration by partial fractions",
+   "ch": 7,
+   "years": 5,
+   "papers": 21,
+   "recent": 14,
+   "avg": 1.9
+  },
+  {
+   "name": "Linear differential equations (integrating factor)",
+   "ch": 9,
+   "years": 5,
+   "papers": 23,
+   "recent": 16,
+   "avg": 1.3
+  },
+  {
+   "name": "Planes and distance from a point",
+   "ch": 11,
+   "years": 1,
+   "papers": 6,
+   "recent": 0,
+   "avg": 0
+  },
+  {
+   "name": "Shortest distance (skew and parallel lines)",
+   "ch": 11,
+   "years": 5,
+   "papers": 21,
+   "recent": 13,
+   "avg": 1.2
+  },
+  {
+   "name": "Area between parabola, curves and lines",
+   "ch": 8,
+   "years": 5,
+   "papers": 11,
+   "recent": 3,
+   "avg": 0.6
+  },
+  {
+   "name": "Binomial distribution",
+   "ch": 13,
+   "years": 3,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.5
+  },
+  {
+   "name": "Probability distribution, mean and variance",
+   "ch": 13,
+   "years": 5,
+   "papers": 22,
+   "recent": 14,
+   "avg": 1.9
+  },
+  {
+   "name": "Foot of perpendicular and image of a point",
+   "ch": 11,
+   "years": 5,
+   "papers": 12,
+   "recent": 11,
+   "avg": 1.6
+  },
+  {
+   "name": "Cross product",
+   "ch": 10,
+   "years": 5,
+   "papers": 14,
+   "recent": 8,
+   "avg": 0.5
+  },
+  {
+   "name": "Direction cosines and angles with axes",
+   "ch": 10,
+   "years": 4,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.1
+  },
+  {
+   "name": "Variable separable differential equations",
+   "ch": 9,
+   "years": 5,
+   "papers": 15,
+   "recent": 10,
+   "avg": 0.4
+  },
+  {
+   "name": "Vector perpendicular to two vectors",
+   "ch": 10,
+   "years": 5,
+   "papers": 12,
+   "recent": 8,
+   "avg": 0.6
+  },
+  {
+   "name": "Direction cosines and direction ratios",
+   "ch": 11,
+   "years": 5,
+   "papers": 14,
+   "recent": 10,
+   "avg": 0.8
+  },
+  {
+   "name": "Homogeneous differential equations",
+   "ch": 9,
+   "years": 5,
+   "papers": 21,
+   "recent": 15,
+   "avg": 1.4
+  },
+  {
+   "name": "Basic probability (events, union, selections)",
+   "ch": 13,
+   "years": 4,
+   "papers": 10,
+   "recent": 6,
+   "avg": 0.3
+  },
+  {
+   "name": "Bayes' theorem and total probability",
+   "ch": 13,
+   "years": 5,
+   "papers": 28,
+   "recent": 20,
+   "avg": 3.7
+  },
+  {
+   "name": "Area under a curve and from graphs",
+   "ch": 8,
+   "years": 5,
+   "papers": 21,
+   "recent": 18,
+   "avg": 2.7
+  },
+  {
+   "name": "Special matrices (idempotent, nilpotent) and Cayley-Hamilton",
+   "ch": 3,
+   "years": 3,
+   "papers": 6,
+   "recent": 6,
+   "avg": 0.3
+  },
+  {
+   "name": "Properties and evaluation of determinants",
+   "ch": 4,
+   "years": 4,
+   "papers": 16,
+   "recent": 13,
+   "avg": 0.8
+  },
+  {
+   "name": "Adjoint, minors and cofactors",
+   "ch": 4,
+   "years": 4,
+   "papers": 12,
+   "recent": 9,
+   "avg": 0.4
+  },
+  {
+   "name": "Matrix construction, equality, transpose and basic operations",
+   "ch": 3,
+   "years": 4,
+   "papers": 11,
+   "recent": 10,
+   "avg": 0.7
+  },
+  {
+   "name": "Unit vectors, magnitude and position vectors",
+   "ch": 10,
+   "years": 4,
+   "papers": 16,
+   "recent": 15,
+   "avg": 1
+  },
+  {
+   "name": "Continuity of functions",
+   "ch": 5,
+   "years": 4,
+   "papers": 18,
+   "recent": 15,
+   "avg": 1.2
+  },
+  {
+   "name": "Matrix multiplication, powers and matrix equations",
+   "ch": 3,
+   "years": 4,
+   "papers": 20,
+   "recent": 17,
+   "avg": 1.7
+  },
+  {
+   "name": "Increasing, decreasing and monotonic functions",
+   "ch": 6,
+   "years": 4,
+   "papers": 21,
+   "recent": 19,
+   "avg": 2.4
+  },
+  {
+   "name": "Corner point method and objective function",
+   "ch": 12,
+   "years": 4,
+   "papers": 20,
+   "recent": 17,
+   "avg": 2.5
+  },
+  {
+   "name": "Domain and range of inverse trig functions",
+   "ch": 2,
+   "years": 4,
+   "papers": 16,
+   "recent": 15,
+   "avg": 1
+  },
+  {
+   "name": "One-one, onto and bijective functions",
+   "ch": 1,
+   "years": 4,
+   "papers": 23,
+   "recent": 20,
+   "avg": 2.3
+  },
+  {
+   "name": "Principal values of inverse trig functions",
+   "ch": 2,
+   "years": 4,
+   "papers": 20,
+   "recent": 16,
+   "avg": 0.9
+  },
+  {
+   "name": "Collinear and parallel vectors",
+   "ch": 10,
+   "years": 4,
+   "papers": 7,
+   "recent": 7,
+   "avg": 0.5
+  },
+  {
+   "name": "Section formula, midpoint and median",
+   "ch": 10,
+   "years": 4,
+   "papers": 10,
+   "recent": 10,
+   "avg": 0.6
+  },
+  {
+   "name": "Angle between lines and perpendicular lines",
+   "ch": 11,
+   "years": 4,
+   "papers": 14,
+   "recent": 11,
+   "avg": 0.8
+  },
+  {
+   "name": "Second order derivatives",
+   "ch": 5,
+   "years": 4,
+   "papers": 13,
+   "recent": 9,
+   "avg": 0.7
+  },
+  {
+   "name": "Graphical solution of an LPP",
+   "ch": 12,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1.2
+  },
+  {
+   "name": "Equivalence relations",
+   "ch": 1,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1
+  },
+  {
+   "name": "Inverse of a matrix and singularity",
+   "ch": 4,
+   "years": 4,
+   "papers": 10,
+   "recent": 10,
+   "avg": 0.8
+  },
+  {
+   "name": "Solving linear equations by matrix method",
+   "ch": 4,
+   "years": 4,
+   "papers": 23,
+   "recent": 19,
+   "avg": 3.8
+  },
+  {
+   "name": "Points on a line, distance and section formula",
+   "ch": 11,
+   "years": 3,
+   "papers": 13,
+   "recent": 11,
+   "avg": 1
+  },
+  {
+   "name": "Rate of change and related rates",
+   "ch": 6,
+   "years": 4,
+   "papers": 22,
+   "recent": 19,
+   "avg": 2.4
+  },
+  {
+   "name": "Other applications of derivatives items",
+   "ch": 6,
+   "years": 2,
+   "papers": 3,
+   "recent": 2,
+   "avg": 0.2
+  },
+  {
+   "name": "Integration by substitution",
+   "ch": 7,
+   "years": 5,
+   "papers": 16,
+   "recent": 13,
+   "avg": 1.5
+  },
+  {
+   "name": "Area of an ellipse or its region",
+   "ch": 8,
+   "years": 4,
+   "papers": 8,
+   "recent": 6,
+   "avg": 1
+  },
+  {
+   "name": "Intersection and coplanarity of lines",
+   "ch": 11,
+   "years": 5,
+   "papers": 11,
+   "recent": 7,
+   "avg": 1.4
+  },
+  {
+   "name": "Integrals with quadratics (completing the square)",
+   "ch": 7,
+   "years": 4,
+   "papers": 9,
+   "recent": 5,
+   "avg": 0.2
+  },
+  {
+   "name": "Projection of a vector",
+   "ch": 10,
+   "years": 4,
+   "papers": 9,
+   "recent": 6,
+   "avg": 0.3
+  },
+  {
+   "name": "Perpendicular vectors and dot product",
+   "ch": 10,
+   "years": 1,
+   "papers": 1,
+   "recent": 0,
+   "avg": 0
+  },
+  {
+   "name": "Area under modulus curves",
+   "ch": 8,
+   "years": 3,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.6
+  },
+  {
+   "name": "Symmetric and skew-symmetric matrices",
+   "ch": 3,
+   "years": 4,
+   "papers": 12,
+   "recent": 11,
+   "avg": 0.7
+  },
+  {
+   "name": "Area of triangle and collinearity using determinants",
+   "ch": 4,
+   "years": 2,
+   "papers": 4,
+   "recent": 4,
+   "avg": 0.2
+  },
+  {
+   "name": "Differentiability and its relation to continuity",
+   "ch": 5,
+   "years": 4,
+   "papers": 14,
+   "recent": 12,
+   "avg": 0.9
+  },
+  {
+   "name": "Implicit differentiation",
+   "ch": 5,
+   "years": 4,
+   "papers": 14,
+   "recent": 12,
+   "avg": 1.1
+  },
+  {
+   "name": "Graphs of inverse trigonometric functions",
+   "ch": 2,
+   "years": 3,
+   "papers": 6,
+   "recent": 6,
+   "avg": 0.2
+  },
+  {
+   "name": "Local maxima, minima and critical points",
+   "ch": 6,
+   "years": 4,
+   "papers": 13,
+   "recent": 9,
+   "avg": 1
+  },
+  {
+   "name": "Derivatives of inverse trig and trig functions",
+   "ch": 5,
+   "years": 4,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.3
+  },
+  {
+   "name": "Feasible region and linear inequalities",
+   "ch": 12,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 0.8
+  },
+  {
+   "name": "Logarithmic differentiation",
+   "ch": 5,
+   "years": 4,
+   "papers": 14,
+   "recent": 12,
+   "avg": 1
+  },
+  {
+   "name": "Parametric differentiation and second derivative",
+   "ch": 5,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.5
+  },
+  {
+   "name": "General and particular solutions",
+   "ch": 9,
+   "years": 2,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.6
+  },
+  {
+   "name": "Optimisation word problems (area, volume, cost)",
+   "ch": 6,
+   "years": 4,
+   "papers": 17,
+   "recent": 14,
+   "avg": 2
+  },
+  {
+   "name": "Chain rule and general derivatives",
+   "ch": 5,
+   "years": 3,
+   "papers": 9,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "Other inverse trigonometric items",
+   "ch": 2,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Multiple optimal solutions",
+   "ch": 12,
+   "years": 4,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.3
+  },
+  {
+   "name": "Simplifying inverse trig expressions and identities",
+   "ch": 2,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.8
+  },
+  {
+   "name": "Area of a triangle by integration",
+   "ch": 8,
+   "years": 2,
+   "papers": 2,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Types and properties of relations",
+   "ch": 1,
+   "years": 4,
+   "papers": 15,
+   "recent": 12,
+   "avg": 1.8
+  },
+  {
+   "name": "Types of matrices (scalar, diagonal, identity)",
+   "ch": 3,
+   "years": 3,
+   "papers": 9,
+   "recent": 9,
+   "avg": 0.5
+  },
+  {
+   "name": "Differentiation with respect to another function",
+   "ch": 5,
+   "years": 4,
+   "papers": 8,
+   "recent": 8,
+   "avg": 0.7
+  },
+  {
+   "name": "Absolute maxima and minima",
+   "ch": 6,
+   "years": 3,
+   "papers": 5,
+   "recent": 5,
+   "avg": 0.5
+  },
+  {
+   "name": "Growth, decay and cooling models",
+   "ch": 9,
+   "years": 2,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0.6
+  },
+  {
+   "name": "Inverse of a matrix (algebra properties)",
+   "ch": 3,
+   "years": 3,
+   "papers": 5,
+   "recent": 3,
+   "avg": 0.2
+  },
+  {
+   "name": "Other vectors items",
+   "ch": 10,
+   "years": 2,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0.1
+  },
+  {
+   "name": "Bounded, unbounded and empty feasible regions",
+   "ch": 12,
+   "years": 1,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0.1
+  },
+  {
+   "name": "Other matrices items",
+   "ch": 3,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Area of a circle or its region",
+   "ch": 8,
+   "years": 1,
+   "papers": 2,
+   "recent": 2,
+   "avg": 0.2
+  }
+ ]
+}

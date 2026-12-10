@@ -1,0 +1,1502 @@
+[
+ {
+  "exam": "jeemain",
+  "key": "corr1",
+  "a": "2026-11-27",
+  "b": "2026-11-29",
+  "text": "Session 1 correction window: 27-29 Nov 2026 (closed)",
+  "status": "o",
+  "src": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261127653356155.pdf",
+  "quote": "27.11.2026 to 29.11.2026"
+ },
+ {
+  "exam": "jeemain",
+  "key": "admit1",
+  "a": "2027-01-13",
+  "b": "2027-01-13",
+  "text": "Session 1 admit card: 13 Jan 2027 (city slip 30 Dec 2026)",
+  "status": "o",
+  "src": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf",
+  "quote": "Downloading of Admit Cards from NTA website 13th January 2027"
+ },
+ {
+  "exam": "jeemain",
+  "key": "akey1",
+  "a": "",
+  "b": "",
+  "text": "Session 1 answer key and challenges: date to be announced on the NTA website",
+  "status": "e",
+  "src": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+  "quote": "Will be displayed on the NTA website"
+ },
+ {
+  "exam": "jeemain",
+  "key": "corr2",
+  "a": "2027-02-08",
+  "b": "2027-02-10",
+  "text": "Session 2 correction window: 8-10 Feb 2027 (bulletin schedule)",
+  "status": "r",
+  "src": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+  "quote": "08 February 2027 to 10 February 2027 (Up to 11:50PM)"
+ },
+ {
+  "exam": "jeemain",
+  "key": "admit2",
+  "a": "2027-03-25",
+  "b": "2027-03-25",
+  "text": "Session 2 admit card: 25 Mar 2027 (bulletin schedule; city slip 12 Mar)",
+  "status": "r",
+  "src": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+  "quote": "Downloading Admit Cards from the NTA website 25 March 2027"
+ },
+ {
+  "exam": "jeemain",
+  "key": "akey2",
+  "a": "",
+  "b": "",
+  "text": "Session 2 answer key and challenges: date to be announced on the NTA website",
+  "status": "e",
+  "src": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+  "quote": "Will be displayed on the NTA website"
+ },
+ {
+  "exam": "nda",
+  "key": "admit1",
+  "a": "",
+  "b": "",
+  "text": "NDA-I e-admit card: last working day of the week before the exam (date not announced)",
+  "status": "e",
+  "src": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+  "quote": "issued an e-Admit Card on the last working day of the preceding week"
+ },
+ {
+  "exam": "nda",
+  "key": "akey1",
+  "a": "",
+  "b": "",
+  "text": "NDA-I question paper / provisional key representations: open from the 3rd day to 6 PM of the 7th day of the exam date (exact dates not published)",
+  "status": "e",
+  "src": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+  "quote": "from the 3rd day of the Examination date to 06.00 P.M. of the 7th day"
+ },
+ {
+  "exam": "nda",
+  "key": "result1",
+  "a": "",
+  "b": "",
+  "text": "NDA-I written result: likely May 2027",
+  "status": "e",
+  "src": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+  "quote": "likely to be declared in the month of May, 2027"
+ },
+ {
+  "exam": "clat",
+  "key": "akey",
+  "a": "2026-12-09",
+  "b": "2026-12-11",
+  "text": "CLAT 2027 (held 6 Dec 2026): provisional answer key and objections 9-11 Dec 2026, 10 AM to 10 AM",
+  "status": "o",
+  "src": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_ece157d66e1043359e4da18427034d7e_44876.pdf",
+  "quote": "The portal will open at 10:00 AM on 9 December 2026 and will automatically close at 10:00 AM on 11 December 2026."
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-042",
+  "a": "2027-02-16",
+  "b": "2027-02-16",
+  "text": "Physics (042): 16 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "TUESDAY 16th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 042 / PHYSICS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-046",
+  "a": "2027-02-17",
+  "b": "2027-02-17",
+  "text": "Engineering Graphics (046): 17 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 17th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 046 / ENGINEERING GRAPHICS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-057",
+  "a": "2027-02-17",
+  "b": "2027-02-17",
+  "text": "Bharatanatyam - Dance (057): 17 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 17th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 057 / BHARATANATYAM - DANCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-058",
+  "a": "2027-02-17",
+  "b": "2027-02-17",
+  "text": "Kuchipudi - Dance (058): 17 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 17th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 058 / KUCHIPUDI - DANCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-059",
+  "a": "2027-02-17",
+  "b": "2027-02-17",
+  "text": "Odissi - Dance (059): 17 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 17th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 059 / ODISSI - DANCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-060",
+  "a": "2027-02-17",
+  "b": "2027-02-17",
+  "text": "Manipuri - Dance (060): 17 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 17th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 060 / MANIPURI - DANCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-061",
+  "a": "2027-02-17",
+  "b": "2027-02-17",
+  "text": "Kathakali - Dance (061): 17 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 17th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 061 / KATHAKALI - DANCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-807",
+  "a": "2027-02-17",
+  "b": "2027-02-17",
+  "text": "Beauty & Wellness (807): 17 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 17th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 807 / BEAUTY & WELLNESS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-816",
+  "a": "2027-02-17",
+  "b": "2027-02-17",
+  "text": "Horticulture (816): 17 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 17th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 816 / HORTICULTURE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-823",
+  "a": "2027-02-17",
+  "b": "2027-02-17",
+  "text": "Cost Accounting (823): 17 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 17th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 823 / COST ACCOUNTING"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-048",
+  "a": "2027-02-18",
+  "b": "2027-02-18",
+  "text": "Physical Education (048): 18 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 18th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 048 / PHYSICAL EDUCATION"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-045",
+  "a": "2027-02-19",
+  "b": "2027-02-19",
+  "text": "Biotechnology (045): 19 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 19th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 045 / BIOTECHNOLOGY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-066",
+  "a": "2027-02-19",
+  "b": "2027-02-19",
+  "text": "Entrepreneurship (066): 19 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 19th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 066 / ENTREPRENEURSHIP"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-825",
+  "a": "2027-02-19",
+  "b": "2027-02-19",
+  "text": "Shorthand (English) (825): 19 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 19th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 825 / SHORTHAND (ENGLISH)"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-826",
+  "a": "2027-02-19",
+  "b": "2027-02-19",
+  "text": "Shorthand (Hindi) (826): 19 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 19th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 826 / SHORTHAND (HINDI)"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-846",
+  "a": "2027-02-19",
+  "b": "2027-02-19",
+  "text": "Land Transportation Associate (846): 19 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 19th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 846 / LAND TRANSPORTATION ASSOCIATE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-819",
+  "a": "2027-02-20",
+  "b": "2027-02-20",
+  "text": "Electrical Technology (819): 20 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 20th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 819 / ELECTRICAL TECHNOLOGY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-835",
+  "a": "2027-02-20",
+  "b": "2027-02-20",
+  "text": "Mass Media Studies (835): 20 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 20th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 835 / MASS MEDIA STUDIES"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-848",
+  "a": "2027-02-20",
+  "b": "2027-02-20",
+  "text": "Design Thinking and Innovation (848): 20 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 20th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 848 / DESIGN THINKING AND INNOVATION"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-076",
+  "a": "2027-02-22",
+  "b": "2027-02-22",
+  "text": "National Cadet Corps (NCC) (076): 22 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 22nd FEBRUARY, 2027 / 10:30 AM-01:30 PM / 076 / NATIONAL CADET CORPS (NCC)"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-804",
+  "a": "2027-02-22",
+  "b": "2027-02-22",
+  "text": "Automotive (804): 22 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 22nd FEBRUARY, 2027 / 10:30 AM-01:30 PM / 804 / AUTOMOTIVE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-837",
+  "a": "2027-02-22",
+  "b": "2027-02-22",
+  "text": "Fashion Studies (837): 22 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 22nd FEBRUARY, 2027 / 10:30 AM-01:30 PM / 837 / FASHION STUDIES"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-055",
+  "a": "2027-02-23",
+  "b": "2027-02-23",
+  "text": "Accountancy (055): 23 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "TUESDAY 23rd FEBRUARY, 2027 / 10:30 AM-01:30 PM / 055 / ACCOUNTANCY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-049",
+  "a": "2027-02-24",
+  "b": "2027-02-24",
+  "text": "Painting (049): 24 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 24th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 049 / PAINTING"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-050",
+  "a": "2027-02-24",
+  "b": "2027-02-24",
+  "text": "Graphics (050): 24 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 24th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 050 / GRAPHICS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-051",
+  "a": "2027-02-24",
+  "b": "2027-02-24",
+  "text": "Sculpture (051): 24 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 24th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 051 / SCULPTURE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-052",
+  "a": "2027-02-24",
+  "b": "2027-02-24",
+  "text": "Applied Art (Commercial Art) (052): 24 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 24th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 052 / APPLIED ART (COMMERCIAL ART)"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-029",
+  "a": "2027-02-25",
+  "b": "2027-02-25",
+  "text": "Geography (029): 25 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 25th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 029 / GEOGRAPHY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-824",
+  "a": "2027-02-26",
+  "b": "2027-02-26",
+  "text": "Office Procedures & Practices (824): 26 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 26th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 824 / OFFICE PROCEDURES & PRACTICES"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-836",
+  "a": "2027-02-26",
+  "b": "2027-02-26",
+  "text": "Library & Information Science (836): 26 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 26th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 836 / LIBRARY & INFORMATION SCIENCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-842",
+  "a": "2027-02-26",
+  "b": "2027-02-26",
+  "text": "Early Childhood Care & Education (842): 26 Feb 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 26th FEBRUARY, 2027 / 10:30 AM-12:30 PM / 842 / EARLY CHILDHOOD CARE & EDUCATION"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-043",
+  "a": "2027-02-27",
+  "b": "2027-02-27",
+  "text": "Chemistry (043): 27 Feb 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 27th FEBRUARY, 2027 / 10:30 AM-01:30 PM / 043 / CHEMISTRY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-003",
+  "a": "2027-03-01",
+  "b": "2027-03-01",
+  "text": "Urdu Elective (003): 1 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 1st MARCH, 2027 / 10:30 AM-01:30 PM / 003 / URDU ELECTIVE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-022",
+  "a": "2027-03-01",
+  "b": "2027-03-01",
+  "text": "Sanskrit Elective (022): 1 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 1st MARCH, 2027 / 10:30 AM-01:30 PM / 022 / SANSKRIT ELECTIVE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-031",
+  "a": "2027-03-01",
+  "b": "2027-03-01",
+  "text": "Carnatic Music Vocal (031): 1 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 1st MARCH, 2027 / 10:30 AM-12:30 PM / 031 / CARNATIC MUSIC VOCAL"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-032",
+  "a": "2027-03-01",
+  "b": "2027-03-01",
+  "text": "Carnatic Music Mel Ins (032): 1 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 1st MARCH, 2027 / 10:30 AM-12:30 PM / 032 / CARNATIC MUSIC MEL INS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-033",
+  "a": "2027-03-01",
+  "b": "2027-03-01",
+  "text": "Carnatic Music Per Ins Mridangam (033): 1 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 1st MARCH, 2027 / 10:30 AM-12:30 PM / 033 / CARNATIC MUSIC PER INS MRIDANGAM"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-303",
+  "a": "2027-03-01",
+  "b": "2027-03-01",
+  "text": "Urdu Core (303): 1 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 1st MARCH, 2027 / 10:30 AM-01:30 PM / 303 / URDU CORE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-814",
+  "a": "2027-03-01",
+  "b": "2027-03-01",
+  "text": "Insurance (814): 1 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 1st MARCH, 2027 / 10:30 AM-01:30 PM / 814 / INSURANCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-818",
+  "a": "2027-03-01",
+  "b": "2027-03-01",
+  "text": "Geospatial Technology (818): 1 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 1st MARCH, 2027 / 10:30 AM-01:30 PM / 818 / GEOSPATIAL TECHNOLOGY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-834",
+  "a": "2027-03-01",
+  "b": "2027-03-01",
+  "text": "Food Nutrition & Dietetics (834): 1 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 1st MARCH, 2027 / 10:30 AM-01:30 PM / 834 / FOOD NUTRITION & DIETETICS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-037",
+  "a": "2027-03-02",
+  "b": "2027-03-02",
+  "text": "Psychology (037): 2 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "TUESDAY 2nd MARCH, 2027 / 10:30 AM-01:30 PM / 037 / PSYCHOLOGY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-104",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Punjabi (104): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 104 / PUNJABI"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-105",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Bengali (105): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 105 / BENGALI"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-106",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Tamil (106): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 106 / TAMIL"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-107",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Telugu (107): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 107 / TELUGU"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-108",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Sindhi (108): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 108 / SINDHI"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-109",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Marathi (109): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 109 / MARATHI"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-110",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Gujarati (110): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 110 / GUJARATI"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-111",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Manipuri (111): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 111 / MANIPURI"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-112",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Malayalam (112): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 112 / MALAYALAM"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-113",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Odia (113): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 113 / ODIA"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-114",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Assamese (114): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 114 / ASSAMESE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-115",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Kannada (115): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 115 / KANNADA"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-116",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Arabic (116): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 116 / ARABIC"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-117",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Tibetan (117): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 117 / TIBETAN"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-118",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "French (118): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 118 / FRENCH"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-120",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "German (120): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 120 / GERMAN"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-121",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Russian (121): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 121 / RUSSIAN"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-123",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Persian (123): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 123 / PERSIAN"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-124",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Nepali (124): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 124 / NEPALI"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-125",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Limboo (125): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 125 / LIMBOO"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-126",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Lepcha (126): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 126 / LEPCHA"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-189",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Telugu Telangana (189): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 189 / TELUGU TELANGANA"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-192",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Bodo (192): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 192 / BODO"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-193",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Tangkhul (193): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 193 / TANGKHUL"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-194",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Japanese (194): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 194 / JAPANESE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-195",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Bhutia (195): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 195 / BHUTIA"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-196",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Spanish (196): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 196 / SPANISH"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-197",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Kashmiri (197): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 197 / KASHMIRI"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-198",
+  "a": "2027-03-03",
+  "b": "2027-03-03",
+  "text": "Mizo (198): 3 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 3rd MARCH, 2027 / 10:30 AM-01:30 PM / 198 / MIZO"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-810",
+  "a": "2027-03-04",
+  "b": "2027-03-04",
+  "text": "Front Office Operations (810): 4 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 4th MARCH, 2027 / 10:30 AM-01:30 PM / 810 / FRONT OFFICE OPERATIONS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-841",
+  "a": "2027-03-04",
+  "b": "2027-03-04",
+  "text": "Yoga (841): 4 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 4th MARCH, 2027 / 10:30 AM-12:30 PM / 841 / YOGA"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-847",
+  "a": "2027-03-04",
+  "b": "2027-03-04",
+  "text": "Electronics & Hardware (847): 4 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 4th MARCH, 2027 / 10:30 AM-01:30 PM / 847 / ELECTRONICS & HARDWARE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-001",
+  "a": "2027-03-05",
+  "b": "2027-03-05",
+  "text": "English Elective (001): 5 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 5th MARCH, 2027 / 10:30 AM-01:30 PM / 001 / ENGLISH ELECTIVE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-301",
+  "a": "2027-03-05",
+  "b": "2027-03-05",
+  "text": "English Core (301): 5 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 5th MARCH, 2027 / 10:30 AM-01:30 PM / 301 / ENGLISH CORE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-809",
+  "a": "2027-03-06",
+  "b": "2027-03-06",
+  "text": "Food Production (809): 6 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 6th MARCH, 2027 / 10:30 AM-01:30 PM / 809 / FOOD PRODUCTION"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-813",
+  "a": "2027-03-06",
+  "b": "2027-03-06",
+  "text": "Health Care (813): 6 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 6th MARCH, 2027 / 10:30 AM-01:30 PM / 813 / HEALTH CARE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-830",
+  "a": "2027-03-06",
+  "b": "2027-03-06",
+  "text": "Design (830): 6 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 6th MARCH, 2027 / 10:30 AM-12:30 PM / 830 / DESIGN"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-806",
+  "a": "2027-03-08",
+  "b": "2027-03-08",
+  "text": "Tourism (806): 8 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 8th MARCH, 2027 / 10:30 AM-01:30 PM / 806 / TOURISM"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-827",
+  "a": "2027-03-08",
+  "b": "2027-03-08",
+  "text": "Air-Conditioning & Refrigeration (827): 8 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 8th MARCH, 2027 / 10:30 AM-01:30 PM / 827 / AIR-CONDITIONING & REFRIGERATION"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-041",
+  "a": "2027-03-09",
+  "b": "2027-03-09",
+  "text": "Mathematics (041): 9 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "TUESDAY 9th MARCH, 2027 / 10:30 AM-01:30 PM / 041 / MATHEMATICS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-241",
+  "a": "2027-03-09",
+  "b": "2027-03-09",
+  "text": "Applied Mathematics (241): 9 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "TUESDAY 9th MARCH, 2027 / 10:30 AM-01:30 PM / 241 / APPLIED MATHEMATICS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-064",
+  "a": "2027-03-11",
+  "b": "2027-03-11",
+  "text": "Home Science (064): 11 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 11th MARCH, 2027 / 10:30 AM-01:30 PM / 064 / HOME SCIENCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-817",
+  "a": "2027-03-12",
+  "b": "2027-03-12",
+  "text": "Typography & Computer Application (817): 12 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 12th MARCH, 2027 / 10:30 AM-01:30 PM / 817 / TYPOGRAPHY & COMPUTER APPLICATION"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-002",
+  "a": "2027-03-13",
+  "b": "2027-03-13",
+  "text": "Hindi Elective (002): 13 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 13th MARCH, 2027 / 10:30 AM-01:30 PM / 002 / HINDI ELECTIVE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-302",
+  "a": "2027-03-13",
+  "b": "2027-03-13",
+  "text": "Hindi Core (302): 13 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 13th MARCH, 2027 / 10:30 AM-01:30 PM / 302 / HINDI CORE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-034",
+  "a": "2027-03-15",
+  "b": "2027-03-15",
+  "text": "Hindustani Music Vocal (034): 15 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 15th MARCH, 2027 / 10:30 AM-12:30 PM / 034 / HINDUSTANI MUSIC VOCAL"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-035",
+  "a": "2027-03-15",
+  "b": "2027-03-15",
+  "text": "Hindustani Music Mel Ins (035): 15 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 15th MARCH, 2027 / 10:30 AM-12:30 PM / 035 / HINDUSTANI MUSIC MEL INS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-036",
+  "a": "2027-03-15",
+  "b": "2027-03-15",
+  "text": "Hindustani Music Per Ins (036): 15 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 15th MARCH, 2027 / 10:30 AM-12:30 PM / 036 / HINDUSTANI MUSIC PER INS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-030",
+  "a": "2027-03-16",
+  "b": "2027-03-16",
+  "text": "Economics (030): 16 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "TUESDAY 16th MARCH, 2027 / 10:30 AM-01:30 PM / 030 / ECONOMICS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-845",
+  "a": "2027-03-17",
+  "b": "2027-03-17",
+  "text": "Physical Activity Trainer (845): 17 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 17th MARCH, 2027 / 10:30 AM-12:30 PM / 845 / PHYSICAL ACTIVITY TRAINER"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-812",
+  "a": "2027-03-18",
+  "b": "2027-03-18",
+  "text": "Marketing (812): 18 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 18th MARCH, 2027 / 10:30 AM-01:30 PM / 812 / MARKETING"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-028",
+  "a": "2027-03-19",
+  "b": "2027-03-19",
+  "text": "Political Science (028): 19 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 19th MARCH, 2027 / 10:30 AM-01:30 PM / 028 / POLITICAL SCIENCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-843",
+  "a": "2027-03-20",
+  "b": "2027-03-20",
+  "text": "Artificial Intelligence (843): 20 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 20th MARCH, 2027 / 10:30 AM-12:30 PM / 843 / ARTIFICIAL INTELLIGENCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-073",
+  "a": "2027-03-22",
+  "b": "2027-03-22",
+  "text": "Knowledge Tradition & Practices of India (073): 22 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 22nd MARCH, 2027 / 10:30 AM-01:30 PM / 073 / KNOWLEDGE TRADITION & PRACTICES OF INDIA"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-188",
+  "a": "2027-03-22",
+  "b": "2027-03-22",
+  "text": "Bhoti (188): 22 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 22nd MARCH, 2027 / 10:30 AM-01:30 PM / 188 / BHOTI"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-191",
+  "a": "2027-03-22",
+  "b": "2027-03-22",
+  "text": "Kokborok (191): 22 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 22nd MARCH, 2027 / 10:30 AM-01:30 PM / 191 / KOKBOROK"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-811",
+  "a": "2027-03-22",
+  "b": "2027-03-22",
+  "text": "Banking (811): 22 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 22nd MARCH, 2027 / 10:30 AM-01:30 PM / 811 / BANKING"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-820",
+  "a": "2027-03-22",
+  "b": "2027-03-22",
+  "text": "Electronics Technology (820): 22 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 22nd MARCH, 2027 / 10:30 AM-01:30 PM / 820 / ELECTRONICS TECHNOLOGY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-056",
+  "a": "2027-03-24",
+  "b": "2027-03-24",
+  "text": "Kathak - Dance (056): 24 Mar 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 24th MARCH, 2027 / 10:30 AM-12:30 PM / 056 / KATHAK - DANCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-044",
+  "a": "2027-03-25",
+  "b": "2027-03-25",
+  "text": "Biology (044): 25 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 25th MARCH, 2027 / 10:30 AM-01:30 PM / 044 / BIOLOGY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-027",
+  "a": "2027-03-27",
+  "b": "2027-03-27",
+  "text": "History (027): 27 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "SATURDAY 27th MARCH, 2027 / 10:30 AM-01:30 PM / 027 / HISTORY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-805",
+  "a": "2027-03-29",
+  "b": "2027-03-29",
+  "text": "Financial Market Management (805): 29 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 29th MARCH, 2027 / 10:30 AM-01:30 PM / 805 / FINANCIAL MARKET MANAGEMENT"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-808",
+  "a": "2027-03-29",
+  "b": "2027-03-29",
+  "text": "Agriculture (808): 29 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 29th MARCH, 2027 / 10:30 AM-01:30 PM / 808 / AGRICULTURE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-828",
+  "a": "2027-03-29",
+  "b": "2027-03-29",
+  "text": "Medical Diagnostics (828): 29 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 29th MARCH, 2027 / 10:30 AM-01:30 PM / 828 / MEDICAL DIAGNOSTICS"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-831",
+  "a": "2027-03-29",
+  "b": "2027-03-29",
+  "text": "Salesmanship (831): 29 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "MONDAY 29th MARCH, 2027 / 10:30 AM-01:30 PM / 831 / SALESMANSHIP"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-039",
+  "a": "2027-03-30",
+  "b": "2027-03-30",
+  "text": "Sociology (039): 30 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "TUESDAY 30th MARCH, 2027 / 10:30 AM-01:30 PM / 039 / SOCIOLOGY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-065",
+  "a": "2027-03-31",
+  "b": "2027-03-31",
+  "text": "Informatics Practices (065): 31 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 31st MARCH, 2027 / 10:30 AM-01:30 PM / 065 / INFORMATICS PRACTICES"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-083",
+  "a": "2027-03-31",
+  "b": "2027-03-31",
+  "text": "Computer Science (083): 31 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 31st MARCH, 2027 / 10:30 AM-01:30 PM / 083 / COMPUTER SCIENCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-802",
+  "a": "2027-03-31",
+  "b": "2027-03-31",
+  "text": "Information Technology (802): 31 Mar 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 31st MARCH, 2027 / 10:30 AM-01:30 PM / 802 / INFORMATION TECHNOLOGY"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-054",
+  "a": "2027-04-01",
+  "b": "2027-04-01",
+  "text": "Business Studies (054): 1 Apr 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 1st APRIL, 2027 / 10:30 AM-01:30 PM / 054 / BUSINESS STUDIES"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-833",
+  "a": "2027-04-01",
+  "b": "2027-04-01",
+  "text": "Business Administration (833): 1 Apr 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 1st APRIL, 2027 / 10:30 AM-01:30 PM / 833 / BUSINESS ADMINISTRATION"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-322",
+  "a": "2027-04-06",
+  "b": "2027-04-06",
+  "text": "Sanskrit Core (322): 6 Apr 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "TUESDAY 6th APRIL, 2027 / 10:30 AM-01:30 PM / 322 / SANSKRIT CORE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-822",
+  "a": "2027-04-06",
+  "b": "2027-04-06",
+  "text": "Taxation (822): 6 Apr 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "TUESDAY 6th APRIL, 2027 / 10:30 AM-01:30 PM / 822 / TAXATION"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-821",
+  "a": "2027-04-07",
+  "b": "2027-04-07",
+  "text": "Multi-Media (821): 7 Apr 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 7th APRIL, 2027 / 10:30 AM-12:30 PM / 821 / MULTI-MEDIA"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-829",
+  "a": "2027-04-07",
+  "b": "2027-04-07",
+  "text": "Textile Design (829): 7 Apr 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 7th APRIL, 2027 / 10:30 AM-01:30 PM / 829 / TEXTILE DESIGN"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-844",
+  "a": "2027-04-07",
+  "b": "2027-04-07",
+  "text": "Data Science (844): 7 Apr 2027, 10:30 AM-12:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "WEDNESDAY 7th APRIL, 2027 / 10:30 AM-12:30 PM / 844 / DATA SCIENCE"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-074",
+  "a": "2027-04-08",
+  "b": "2027-04-08",
+  "text": "Legal Studies (074): 8 Apr 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "THURSDAY 8th APRIL, 2027 / 10:30 AM-01:30 PM / 074 / LEGAL STUDIES"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-801",
+  "a": "2027-04-09",
+  "b": "2027-04-09",
+  "text": "Retail (801): 9 Apr 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 9th APRIL, 2027 / 10:30 AM-01:30 PM / 801 / RETAIL"
+ },
+ {
+  "exam": "cbse12",
+  "key": "exam-803",
+  "a": "2027-04-09",
+  "b": "2027-04-09",
+  "text": "Web Application (803): 9 Apr 2027, 10:30 AM-1:30 PM",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
+  "quote": "FRIDAY 9th APRIL, 2027 / 10:30 AM-01:30 PM / 803 / WEB APPLICATION"
+ },
+ {
+  "exam": "cbse12",
+  "key": "prac",
+  "a": "2027-01-01",
+  "b": "2027-02-13",
+  "text": "Practicals, project work and internal assessment at school: 1 Jan - 13 Feb 2027 (except winter-bound schools)",
+  "status": "o",
+  "src": "https://www.cbse.gov.in/cbsenew/documents/Guidelines_SOP_Conduct_Practical_Examinations_07122026.pdf",
+  "quote": "01 January 2027 (Friday) to 13 February 2027 (Saturday)"
+ },
+ {
+  "exam": "viteee",
+  "key": "admit",
+  "a": "2027-04-25",
+  "b": "2027-04-30",
+  "text": "Admit card download: 25-30 Apr 2027 (tentative, after slot booking)",
+  "status": "r",
+  "src": "https://viteee.vit.ac.in/",
+  "quote": "April 25th - April 30th, 2027 Admit Card Download (Tentatively)"
+ },
+ {
+  "exam": "viteee",
+  "key": "result",
+  "a": "",
+  "b": "",
+  "text": "Result: 2nd week of May 2027 (tentative)",
+  "status": "e",
+  "src": "https://viteee.vit.ac.in/",
+  "quote": "2nd week of May, 2027 Result Declaration (Tentatively)"
+ },
+ {
+  "exam": "viteee",
+  "key": "counsel",
+  "a": "",
+  "b": "",
+  "text": "Online counselling: starts 2nd week of May 2027 (tentative)",
+  "status": "e",
+  "src": "https://viteee.vit.ac.in/",
+  "quote": "Starts 2nd week of May, 2027 Online Counselling (Tentatively)"
+ },
+ {
+  "exam": "nift",
+  "key": "corr",
+  "a": "2026-11-30",
+  "b": "2026-12-02",
+  "text": "Correction window (UG/PG regular and NLEA): 30 Nov - 2 Dec 2026 (closed)",
+  "status": "o",
+  "src": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611301540088775.pdf",
+  "quote": "30 November 2026 to 02 December 2026 (up to 11:50 P.M.)"
+ },
+ {
+  "exam": "nift",
+  "key": "admit",
+  "a": "2027-01-04",
+  "b": "2027-01-04",
+  "text": "Admit card: 4 Jan 2027 (advance city slip 21 Dec 2026)",
+  "status": "o",
+  "src": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/20261016429881227.pdf",
+  "quote": "Downloading of Admit Card 4th January 2027"
+ },
+ {
+  "exam": "nift",
+  "key": "akey",
+  "a": "",
+  "b": "",
+  "text": "Recorded responses and answer keys: to be announced on the website",
+  "status": "e",
+  "src": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/20261016429881227.pdf",
+  "quote": "To be announced later on website."
+ },
+ {
+  "exam": "nift",
+  "key": "result",
+  "a": "",
+  "b": "",
+  "text": "Stage 1 result on NTA and NIFT websites: to be notified",
+  "status": "e",
+  "src": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/20261016429881227.pdf",
+  "quote": "Declaration of Stage 1 result on NTA and NIFT websites To be notified"
+ },
+ {
+  "exam": "nid",
+  "key": "corr",
+  "a": "2026-12-01",
+  "b": "2026-12-03",
+  "text": "Window to edit application form: 1-3 Dec 2026 (closed)",
+  "status": "o",
+  "src": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf",
+  "quote": "4 pm, 01 December 2026 to 11:59 pm (midnight), 03 December 2026"
+ },
+ {
+  "exam": "nid",
+  "key": "admit",
+  "a": "2026-12-10",
+  "b": "2026-12-10",
+  "text": "DAT Prelims admit card: 10 Dec 2026, 4 pm",
+  "status": "o",
+  "src": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf",
+  "quote": "Download Admit Cards for DAT Prelims** 4 pm, 10 December 2026"
+ },
+ {
+  "exam": "nid",
+  "key": "corr2",
+  "a": "2027-02-16",
+  "b": "2027-02-28",
+  "text": "One-time window to edit category certificate: 16-28 Feb 2027",
+  "status": "o",
+  "src": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf",
+  "quote": "4 pm, 16 February 2027 to 11:59 pm (midnight) 28 February 2027"
+ },
+ {
+  "exam": "nid",
+  "key": "result",
+  "a": "2027-03-16",
+  "b": "2027-03-16",
+  "text": "DAT Prelims result: 16 Mar 2027, 4 pm",
+  "status": "o",
+  "src": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf",
+  "quote": "DAT Prelims Result 4 pm, 16 March 2027"
+ },
+ {
+  "exam": "nid",
+  "key": "recheck",
+  "a": "2027-03-16",
+  "b": "2027-03-17",
+  "text": "Re-totalling of DAT Prelims marks: 16-17 Mar 2027",
+  "status": "o",
+  "src": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf",
+  "quote": "4 pm, 16 March 2027 to 11:59 pm (midnight), 17 March 2027"
+ },
+ {
+  "exam": "nid",
+  "key": "admit2",
+  "a": "",
+  "b": "",
+  "text": "DAT Mains admit card: to be announced",
+  "status": "e",
+  "src": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf",
+  "quote": "Download Admit Card for DAT Mains Exam ** To be announced later"
+ },
+ {
+  "exam": "nid",
+  "key": "result2",
+  "a": "",
+  "b": "",
+  "text": "DAT Mains result: to be announced",
+  "status": "e",
+  "src": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf",
+  "quote": "DAT Mains Exam Result To be announced later"
+ },
+ {
+  "exam": "cafnd",
+  "key": "corr1",
+  "a": "2026-11-20",
+  "b": "2026-11-22",
+  "text": "Jan 2027 exam form correction window: 20-22 Nov 2026 (closed)",
+  "status": "o",
+  "src": "https://resource.cdn.icai.org/94423exam290926.pdf",
+  "quote": "Start Date 20-November-2026 (10:00 Hrs IST) End Date 22-November-2026 (23:59 Hrs IST)"
+ },
+ {
+  "exam": "nsp-pmsd",
+  "key": "schol",
+  "a": "2026-07-25",
+  "b": "2026-12-31",
+  "text": "Post Matric Scholarship for Students with Disabilities (NSP): student applications open till 31 Dec 2026",
+  "status": "o",
+  "src": "https://scholarships.gov.in/All-Scholarships",
+  "quote": "Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme) | Scheme Open from : 25-07-2026 | Student Application Open till : 31-12-2026"
+ },
+ {
+  "exam": "nsp-beedi",
+  "key": "schol",
+  "a": "2026-06-01",
+  "b": "2026-12-31",
+  "text": "Financial Assistance for Education to Wards of Beedi/Cine/IOMC/LSDM workers, Post Matric (NSP): student applications open till 31 Dec 2026",
+  "status": "o",
+  "src": "https://scholarships.gov.in/All-Scholarships",
+  "quote": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric (Welfare Based Scheme) | Scheme Open from : 01-06-2026 | Student Application Open till : 31-12-2026"
+ },
+ {
+  "exam": "inspireshe",
+  "key": "schol",
+  "a": "2026-12-14",
+  "b": "2026-12-14",
+  "text": "INSPIRE-SHE (2025 call) applications close 14 Dec 2026, 23:59 IST (this call is for students who passed Class XII in 2025)",
+  "status": "o",
+  "src": "https://online-inspire.gov.in/",
+  "quote": "has been extended till 14th December 2026 (23:59 hrs. IST). No further extension will be provided."
+ }
+]

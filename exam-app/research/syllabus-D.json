@@ -1,0 +1,358 @@
+[
+ {
+  "id": "chsl",
+  "year": "2026",
+  "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "Tier 1 CBT · 60 min · 100 Q · 200 marks · −0.5 | Tier 2 CBT · 2 h 15 min · Sec I 60 Q + Sec II 60 Q (3 marks each) + Computer 15 Q · −1",
+  "basis": "Class 12 pass (Combined Higher Secondary 10+2 level exam)",
+  "subjects": [
+   {
+    "n": "English Language",
+    "t": "Spot the error, fill in the blanks, synonyms/homonyms, antonyms, spellings, idioms & phrases, one-word substitution, sentence improvement, active/passive, direct/indirect, sentence shuffling, cloze, comprehension"
+   },
+   {
+    "n": "General Intelligence / Reasoning",
+    "t": "Verbal & non-verbal: semantic/symbolic/figural analogy & classification, series, Venn diagrams, space orientation, paper folding/punched hole, embedded figures, coding-decoding, critical/emotional/social intelligence"
+   },
+   {
+    "n": "Quantitative Aptitude / Mathematical Abilities",
+    "t": "Number system; percentage, ratio, averages, interest, profit & loss, partnership, mixture, time-distance, time-work; algebra; geometry; mensuration; trigonometry; charts (Tier 2 adds mean/median/mode, SD, probability)"
+   },
+   {
+    "n": "General Awareness",
+    "t": "Current events, everyday science, India & neighbours: history, culture, geography, economic scene, general policy, scientific research"
+   },
+   {
+    "n": "Computer Knowledge (Tier 2, qualifying)",
+    "t": "Computer basics (CPU, I/O, memory, ports), Windows & MS Office (Word, Excel, PowerPoint), internet & e-mail, e-banking, networking basics and cyber security"
+   }
+  ],
+  "note": "Tier 1 = 4 parts × 25 Q × 2 marks, 15-min sectional timers; Tier-I qualifying marks 30% UR / 25% OBC-EWS / 20% others (per search snippet of notice). Tier 2 Session I: Sec I Maths + Reasoning (1 h), Sec II English + GA (1 h), Sec III Computer (15 min, qualifying); −1 per wrong in Sec I–III. Session II (same day): qualifying skill test – DEO 15,000 or 8,000 key depressions/hr (15 min); LDC/JSA typing 35 wpm English / 30 wpm Hindi (10 min). Source: SSC Notice of CHSL Exam 2026 (apps 07.09–07.10.2026), paras 13.8–13.11; Tier-1 CBE notified for 03–31.12.2026 per SSC notice dated 23.11.2026 (search snippet, not opened)."
+ },
+ {
+  "id": "steno",
+  "year": "2026",
+  "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2026.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 2 h · 200 Q · 200 marks · −0.25 (GI&R 50, GA 50, English 100)",
+  "basis": "Class 12 pass; general/Class 10–12 level",
+  "subjects": [
+   {
+    "n": "General Intelligence & Reasoning",
+    "t": "Verbal & non-verbal: analogies, similarities/differences, space visualisation, problem solving, judgement, visual memory, classification, arithmetical reasoning, number & non-verbal series, abstract symbols"
+   },
+   {
+    "n": "General Awareness",
+    "t": "Current events, everyday science, India & neighbours: sports, history, culture, geography, economic scene, general polity incl. Indian Constitution, scientific research"
+   },
+   {
+    "n": "English Language & Comprehension",
+    "t": "Vocabulary, grammar, sentence structure, synonyms, antonyms, correct usage, plus writing ability"
+   }
+  ],
+  "note": "Sectional timers 30 + 30 + 60 min. Qualifying Skill Test in stenography: one 10-min dictation at 100 wpm (Grade C) / 80 wpm (Grade D) in English or Hindi, transcribed on computer (Grade C: 40 min Eng / 55 min Hindi; Grade D: 50 min Eng / 65 min Hindi). Source: SSC Notice of Stenographer Grade C & D Exam 2026 (dated 24.04.2026), paras 13–15. CBE was held Sept 2026 per SSC date notices (snippets)."
+ },
+ {
+  "id": "sscgd",
+  "year": "2026",
+  "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 60 min · 80 Q · 160 marks (2 each) · −0.25",
+  "basis": "Class 10 pass; Matriculation-level questions",
+  "subjects": [
+   {
+    "n": "General Intelligence & Reasoning (20 Q)",
+    "t": "Mostly non-verbal: analogies, similarities/differences, spatial visualisation & orientation, visual memory, observation, relationship concepts, arithmetical reasoning, figural classification, series, coding-decoding"
+   },
+   {
+    "n": "General Knowledge & General Awareness (20 Q)",
+    "t": "Current events, everyday science, India & neighbours: sports, history, culture, geography, economic scene, general polity, Indian Constitution, scientific research"
+   },
+   {
+    "n": "Elementary Mathematics (20 Q)",
+    "t": "Number system, whole numbers, decimals & fractions, fundamental operations, percentage, ratio & proportion, averages, interest, profit & loss, discount, mensuration, time & distance, time & work"
+   },
+   {
+    "n": "English / Hindi (20 Q)",
+    "t": "Basic understanding and basic comprehension of English or Hindi"
+   }
+  ],
+  "note": "CBE in English, Hindi + 13 regional languages; NCC bonus marks added. Later stages: PET (male 5 km in 24 min, female 1.6 km in 8.5 min; Ladakh region relaxed), PST, detailed medical exam, DV. Source: SSC Notice of Constable (GD) in CAPFs, SSF & Rifleman (GD) in Assam Rifles Exam 2026 (apps 01–31.12.2025), para 12. CBE was held 27.04–30.05.2026; result 12.10.2026 (SSC write-ups, snippets). SSC calendar 2026-27 lists Constable (GD) Exam 2027 advert in Sept 2026, but no 2027 notice was found in ssc.gov.in-restricted search – recheck."
+ },
+ {
+  "id": "sscmts",
+  "year": "2025",
+  "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 2 sessions × 45 min · 90 Q · 270 marks (3 each) · Session 1 no negative, Session 2 −1",
+  "basis": "Class 10 pass; GA up to Class 10 standard",
+  "subjects": [
+   {
+    "n": "Numerical & Mathematical Ability (S1, 20 Q)",
+    "t": "Integers, LCM/HCF, fractions, BODMAS, percentage, ratio & proportion, work & time, averages, simple interest, profit & loss, discount, area & perimeter, distance & time, lines & angles, simple graphs, square roots"
+   },
+   {
+    "n": "Reasoning Ability & Problem Solving (S1, 20 Q)",
+    "t": "Alpha-numeric series, coding-decoding, analogy, following directions, similarities & differences, jumbling, problem solving & analysis, non-verbal reasoning on diagrams, age calculations, calendar & clock"
+   },
+   {
+    "n": "General Awareness (S2, 25 Q)",
+    "t": "Social studies (history, geography, art & culture, civics, economics), general science and environmental studies up to Class 10"
+   },
+   {
+    "n": "English Language & Comprehension (S2, 25 Q)",
+    "t": "Basics of English: vocabulary, grammar, sentence structure, synonyms, antonyms, correct usage; a simple comprehension paragraph"
+   }
+  ],
+  "note": "Session I and II on same day, both mandatory. MTS: CBE only. Havaldar (CBIC & CBN): also PET (walk 1600 m in 15 min male / 1 km in 20 min female) and PST; shortlisted 1:7. Source: SSC Notice of MTS (Non-Technical) & Havaldar Exam 2025 (apps 26.06–24.07.2025), para 14; CBE held 04–20.02.2026. SSC calendar 2026-27 listed MTS & Havaldar Exam 2026 advert June 2026 (CBE Sep–Nov 2026), but no 2026 notice found in ssc.gov.in-restricted search – recheck."
+ },
+ {
+  "id": "sscsel",
+  "year": "2026",
+  "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_RHQ_2026_phase_xiv.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 60 min · 100 Q · 200 marks · −0.5 (4 parts × 25 Q)",
+  "basis": "Class 12 pass (Higher Secondary level paper); separate Matric and Graduate papers exist",
+  "subjects": [
+   {
+    "n": "General Intelligence",
+    "t": "Verbal & non-verbal: semantic/symbolic/figural analogy, Venn diagrams, space orientation, classification, inferences, punched hole/folding, series, embedded figures, word building, coding-decoding, numerical operations"
+   },
+   {
+    "n": "General Awareness",
+    "t": "Current affairs, everyday science, India & neighbours: history, culture, geography, economic scene, general polity, scientific research"
+   },
+   {
+    "n": "Quantitative Aptitude",
+    "t": "Arithmetic (percentage, ratio, averages, profit & loss, interest, partnership, mixture, time-distance, time-work), algebra, geometry, mensuration, trigonometry, statistical charts"
+   },
+   {
+    "n": "English Language",
+    "t": "Spot the error, fill in blanks, synonyms/homonyms, antonyms, spellings, idioms, one-word substitution, sentence improvement, voice, narration, shuffling, cloze, comprehension"
+   }
+  ],
+  "note": "15-min sectional timer per part; Hindi & English only. Post-specific qualifying skill tests (typing/data entry/computer proficiency) where the post's EQ requires. Source: SSC Selection Post Phase-XIV/2026 notice (uploaded 13.04.2026), para 15; CBE held 16–26.09.2026 (SSC write-up snippet)."
+ },
+ {
+  "id": "dpcons",
+  "year": "2025",
+  "url": "https://ssc.gov.in",
+  "urlVerified": false,
+  "status": "r",
+  "pattern": "CBT · 90 min · 100 Q · 100 marks · −0.25 (GK 50, Reasoning 25, Numerical 15, Computer 10)",
+  "basis": "Class 12 pass; Matriculation-level questions",
+  "subjects": [
+   {
+    "n": "General Knowledge / Current Affairs (50 Q)",
+    "t": "Current events, everyday science, India & neighbours: sports, history, culture, geography, Indian economy, general polity, Indian Constitution, scientific research"
+   },
+   {
+    "n": "Reasoning (25 Q)",
+    "t": "Mostly non-verbal: analogies, similarities/differences, spatial visualisation & orientation, visual memory, arithmetical reasoning, figural classification, number & non-verbal series, coding-decoding"
+   },
+   {
+    "n": "Numerical Ability (15 Q)",
+    "t": "Number system, whole numbers, decimals & fractions, fundamental operations, percentage, ratio & proportion, averages, interest, profit & loss, discount, mensuration, time & distance, time & work"
+   },
+   {
+    "n": "Computer Fundamentals (10 Q)",
+    "t": "MS Word basics & formatting, MS Excel (cells, functions, formulas), e-mail, internet, WWW, URL/HTTP/FTP, browsers, search engines, chat, video conferencing, e-banking"
+   }
+  ],
+  "note": "Later stages: PE&MT by Delhi Police (male 1600 m in 6 min for ≤30 yrs + long/high jump; age-wise), DV, medical. Content is from the official SSC Notice of Constable (Executive) M&F in Delhi Police Exam 2025 (dated 22.09.2025, para 12), but read via a copy hosted on Testbook's CDN – the ssc.gov.in PDF URL was not found, hence status r. CBE held 18.12.2025–06.01.2026; no 2026 notice found."
+ },
+ {
+  "id": "ntpc",
+  "year": "2026",
+  "url": "https://www.rrbcdg.gov.in",
+  "urlVerified": false,
+  "status": "r",
+  "pattern": "CBT 1 · 90 min · 100 Q · 100 marks · −1/3 | CBT 2 · 90 min · 120 Q · 120 marks · −1/3",
+  "basis": "Class 12 pass; general Class 10–12 level",
+  "subjects": [
+   {
+    "n": "Mathematics (CBT1 30 / CBT2 35)",
+    "t": "Number system, decimals & fractions, LCM/HCF, ratio, percentage, mensuration, time & work, speed & distance, SI/CI, profit & loss, algebra, geometry, trigonometry, elementary statistics"
+   },
+   {
+    "n": "General Intelligence & Reasoning (CBT1 30 / CBT2 35)",
+    "t": "Analogies, series, coding-decoding, mathematical operations, relationships, syllogism, jumbling, Venn diagrams, puzzles, data sufficiency, statement-conclusion/course of action, decision making, maps, graphs"
+   },
+   {
+    "n": "General Awareness (CBT1 40 / CBT2 50)",
+    "t": "Current affairs, history, geography, polity, economy, general science, computers, sports, government schemes, static GK, art & culture, science & technology, space & nuclear programme, environment, personalities"
+   }
+  ],
+  "note": "Latest UG cycle reported as CEN 07/2026 (Oliveboard/PW/Aglasem); previous CEN 07/2025 (apps 28.10–04.12.2025, CBT-1 May–June 2026, CBT-2 Sept 2026) had the same CBT 1 (100 Q) / CBT 2 (120 Q) structure per aggregator search results. Section split per Oliveboard (CEN 07/2026); CBT 1 is screening, merit on CBT 2. Typing Skill Test (CBTST) applied to Accounts Clerk cum Typist & Junior Clerk cum Typist under CEN 07/2025 (held Nov 2026), but PW/Aglasem/Staffnews report a Railway Board decision (Oct 2026) dispensing with it for CEN 07/2026 – verify. Then DV & medical. RRB official sites failed to load (TLS/403); Source: Oliveboard, PW, Staffnews."
+ },
+ {
+  "id": "rrbd",
+  "year": "2026",
+  "url": "https://www.rrbcdg.gov.in",
+  "urlVerified": false,
+  "status": "r",
+  "pattern": "CBT · 90 min · 100 Q · 100 marks · −1/3 (Sci 25, Maths 25, Reasoning 30, GA 20)",
+  "basis": "Class 10 pass / ITI / NAC; General Science at CBSE Class 10 level",
+  "subjects": [
+   {
+    "n": "Mathematics",
+    "t": "Number system, decimals & fractions, LCM/HCF, ratio & proportion, percentage, profit & loss, time & work, time & distance, SI/CI, algebra, geometry & trigonometry, elementary statistics"
+   },
+   {
+    "n": "General Intelligence & Reasoning",
+    "t": "Analogies, number & alphabet series, coding-decoding, syllogism, Venn diagrams, direction sense, classification, statement-arguments/assumptions"
+   },
+   {
+    "n": "General Science",
+    "t": "Physics, Chemistry and Life Sciences at CBSE Class 10 level"
+   },
+   {
+    "n": "General Awareness & Current Affairs",
+    "t": "Science & technology, sports, culture, personalities, economics, politics and other national & international current affairs"
+   }
+  ],
+  "note": "CEN 09/2025 (Level 1, published 31.01.2026; CBT held Aug 2026). Later: PET (male carry 35 kg 100 m in 2 min + 1000 m in 4 min 15 s; female 20 kg + 1000 m in 5 min 40 s), DV, medical. Section split & PET from Adda247, which does not cite CEN 09/2025 and says details follow previous rules. A search-engine summary of the official CEN 09/2025 PDF said '100 marks and 90 questions' (conflicts with 100 Q) – verify; it matched the 4 subjects, 90 min, −1/3, Class 10 CBSE science. rrbcdg.gov.in could not be opened (TLS error)."
+ },
+ {
+  "id": "rrbalp",
+  "year": "2026",
+  "url": "https://www.rrbcdg.gov.in",
+  "urlVerified": false,
+  "status": "r",
+  "pattern": "CBT 1 · 60 min · 75 Q · 75 marks · −1/3 | CBT 2 · 2 h 30 min · Part A 100 Q (90 min) + Part B 75 Q (60 min, qualifying 35%) · −1/3",
+  "basis": "Class 10 + ITI (NCVT/SCVT) or apprenticeship in listed trades, or Class 10 + 3-yr Engg diploma / Engg degree (Mech/Elec/Electronics/Auto)",
+  "subjects": [
+   {
+    "n": "Mathematics",
+    "t": "Number system, BODMAS, decimals, fractions, LCM/HCF, ratio & proportion, percentage, mensuration, time & work, time & distance, SI/CI, profit & loss, algebra, geometry & trigonometry, statistics, pipes & cisterns"
+   },
+   {
+    "n": "General Intelligence & Reasoning",
+    "t": "Analogies, alphabet & number series, coding-decoding, mathematical operations, relationships, syllogism, jumbling, Venn diagrams, data interpretation & sufficiency, decision making, classification, directions"
+   },
+   {
+    "n": "General Science (CBT 1)",
+    "t": "Physics, Chemistry and Life Sciences at Class 10 level"
+   },
+   {
+    "n": "Basic Science & Engineering (CBT 2 Part A)",
+    "t": "Engineering drawing, units & measurements, mass/weight/density, work-power-energy, speed & velocity, heat & temperature, basic electricity, levers & simple machines, occupational safety, environment, IT literacy"
+   },
+   {
+    "n": "Trade paper (CBT 2 Part B)",
+    "t": "Questions from DGT trade syllabus of the candidate's ITI trade/engineering branch (electrical, electronics, mechanical, automobile groups)"
+   }
+  ],
+  "note": "CEN 01/2026 (ALP, 11,127 posts; apps from 15.05.2026). CBT 1 screening only; merit via CBT 2 Part A (if Part B ≥35%) and CBAT (computer-based aptitude test, T-score ≥42 per battery, no negative marking), then DV & medical (A-1). Technician has a separate CEN – not covered. Read from the CEN text mirrored on docs.aglasem.com; rrbcdg.gov.in PDF failed (TLS)."
+ },
+ {
+  "id": "cisffire",
+  "year": "2024",
+  "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=Ma8bWODk-x8ObfQnehcgohQNwx0y1Fic6wfOUmFssWZeLRaR-nhbmIH7nriKvyJBEggsSzhSzOyxrk2yUuIIoshLU3AFcNuwDqpKr9-FU-A",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "OMR/CBT · 120 min · 100 Q · 100 marks · no negative marking (4 parts × 25 Q)",
+  "basis": "Class 12 pass with Science; questions of Class 12 (Science) standard; male, 18–23 yrs",
+  "subjects": [
+   {
+    "n": "General Intelligence & Reasoning",
+    "t": "Analogy, blood relations, directions, clocks & calendars, coding-decoding, number & alphabet series, arithmetical reasoning, non-verbal series, ranking, decision making, cubes & dice, embedded figures, mirror images"
+   },
+   {
+    "n": "General Knowledge & Awareness",
+    "t": "National & international current affairs, inventions & discoveries, awards, important days, abbreviations, books & authors, economy & budget, sports"
+   },
+   {
+    "n": "Elementary Mathematics",
+    "t": "Number system, HCF & LCM, simplification, decimals & fractions, percentage, ratio, profit & loss, SI/CI, average, ages, mixtures, time & work, time & distance, data interpretation"
+   },
+   {
+    "n": "English / Hindi",
+    "t": "English: grammar, tenses, articles, vocabulary, synonyms/antonyms, idioms, error correction, rearrangement, comprehension; or Hindi: sandhi, samas, muhavare, paryayvachi, vilom etc."
+   }
+  ],
+  "note": "Official CISF notice: Recruitment of Constable/Fire (Male)-2024 (apps 31.08–30.09.2024). Order: PET (5 km in 24 min) & PST (height 170 cm), DV, written OMR/CBT (qualifying 35% UR/EWS/ESM, 33% SC/ST/OBC), DME (~2× vacancies). Written exam held 30.11/01.12.2026 (CISF site). The notice gives only part names; topic lists are from PW (secondary). No newer Fire notification seen."
+ },
+ {
+  "id": "capfhc",
+  "year": "2024",
+  "url": "https://rectt.bsf.gov.in",
+  "urlVerified": false,
+  "status": "r",
+  "pattern": "CBT · 100 min · 100 Q · 100 marks (5 × 20) · negative marking not confirmed",
+  "basis": "Class 12 pass",
+  "subjects": [
+   {
+    "n": "Hindi / English Language",
+    "t": "Spot the error, fill in blanks, synonyms/antonyms, spellings, idioms, one-word substitution, sentence improvement, voice, narration, shuffling, cloze, comprehension"
+   },
+   {
+    "n": "General Intelligence",
+    "t": "Analogies, classification, series, Venn diagrams, space orientation, punched hole/pattern folding, embedded figures, critical thinking, coding-decoding, word building"
+   },
+   {
+    "n": "Numerical Aptitude",
+    "t": "Number system, arithmetic operations, algebra, geometry, mensuration, trigonometry, statistical charts"
+   },
+   {
+    "n": "Clerical Aptitude",
+    "t": "Alphabetical filing, attention to detail, data checking, comparison, spelling checks, error spotting"
+   },
+   {
+    "n": "Basic Computer Knowledge",
+    "t": "Computer fundamentals, OS & Windows basics, abbreviations, MS Word & Excel, shortcut keys, internet & communication"
+   }
+  ],
+  "note": "Latest cycle found: CAPF HC (Ministerial) & ASI (Steno) 2024 conducted by BSF for all CAPFs/AR (1,526 posts; apps 09.06–08.07.2024); CBT reportedly from Sept 2026. Stages: PST/PET (male 1.6 km in 6:30, female 800 m in 4:45), CBT, qualifying typing test (HCM 35 wpm Eng / 30 wpm Hindi), DV, medical. Source: Testbook, FreeJobAlert; rectt.bsf.gov.in returned 403."
+ },
+ {
+  "id": "bsfro",
+  "year": "2025",
+  "url": "https://rectt.bsf.gov.in",
+  "urlVerified": false,
+  "status": "r",
+  "pattern": "CBT · 2 h · 100 Q · 200 marks · −0.25 (Physics 40, Maths 20, Chemistry 20, English & GK 20)",
+  "basis": "Class 12 with PCM (60%) or Class 10 + ITI in relevant trade",
+  "subjects": [
+   {
+    "n": "Physics",
+    "t": "Class 11–12 (10+2) level Physics as per CBSE/state boards"
+   },
+   {
+    "n": "Mathematics",
+    "t": "Class 11–12 (10+2) level Mathematics"
+   },
+   {
+    "n": "Chemistry",
+    "t": "Class 11–12 (10+2) level Chemistry"
+   },
+   {
+    "n": "English & General Awareness",
+    "t": "Comprehension, grammar, current affairs, history, geography, general science"
+   }
+  ],
+  "note": "BSF HC (RO/RM) 2025: 1,121 posts (RO 910, RM 211); apps 24.08–23.09.2025. Stages: PST/PET (male 1.6 km in 6:30, long & high jump), CBT (reported 02.11.2026), DV, dictation & paragraph reading for RO, medical. Adda247 has internal inconsistencies (dictation marks); ITBP RO/RM not checked. Source: Adda247, Scroll; rectt.bsf.gov.in returned 403."
+ },
+ {
+  "id": "gds",
+  "year": "2026",
+  "url": "https://indiapost.gov.in/gdsonlineengagement",
+  "urlVerified": true,
+  "status": "r",
+  "pattern": "No written exam · system-generated merit list on Class 10 marks (percentage to 4 decimals) · DV",
+  "basis": "Class 10 pass with Maths & English; local language studied up to Class 10",
+  "subjects": [
+   {
+    "n": "No exam",
+    "t": "Merit from Class 10 board marks only; grades/CGPA converted ×9.5; ties broken by older DOB then category/gender order. Also needs computer & cycling knowledge and adequate means of livelihood"
+   }
+  ],
+  "note": "Confirmed: Notification No. 17-12/2026-GDS dated 20.08.2026, GDS Online Engagement Schedule-II July-2026 (para 8 Selection Criteria); age 18–40. The official portal page loaded (lists Schedule-II, List-I of shortlisted candidates published) but the notification PDF text was read via a copy on careerpower.in, hence status r. Old site indiapostgdsonline.gov.in says it is no longer active."
+ }
+]

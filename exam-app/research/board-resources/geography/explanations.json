@@ -1,0 +1,2583 @@
+{
+ "subject": "geography",
+ "written": "9 Dec 2026",
+ "topics": [
+  {
+   "name": "Factors of world population distribution",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "population distribution",
+     "meaning": "The way people are spread over the earth's surface, with some places crowded and others almost empty."
+    },
+    {
+     "term": "density of population",
+     "meaning": "The number of people living on each square kilometre of land."
+    }
+   ],
+   "explain": "People are not spread evenly. About 90 per cent of the world lives on about 10 per cent of the land. Three groups of factors explain this. Geographical factors: fresh water, flat land, a comfortable climate and fertile soil attract people. So river valleys and plains are crowded, while mountains, deserts and polar areas are thinly settled. Economic factors: minerals, cities and industries give jobs, so workers move there. The Katanga-Zambia copper belt and the Kobe-Osaka region of Japan are examples. Social and cultural factors: religious places draw people, while unrest pushes them away. Governments may also offer rewards to people who settle in empty areas. In an answer, link every factor to a named place.",
+   "remember": [
+    "Group the factors as geographical, economic and social-cultural, with one named place for each.",
+    "Density = population ÷ area, in persons per sq km.",
+    "The sample paper asks you to match Thar, Mediterranean, Katanga-Zambia and Kobe-Osaka with their factors."
+   ],
+   "example": "Region X has 1,50,000 people on 100 sq km. Density = 1,50,000 ÷ 100 = 1,500 persons per sq km, which is very crowded.",
+   "video": {
+    "title": "The World Population - Distribution, Density and Growth | Class 12 | Geography",
+    "url": "https://www.youtube.com/watch?v=pTKO4MeQ2tk",
+    "source": "Padhaku Vimaan"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Approaches to human development",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "human development",
+     "meaning": "Development that widens people's choices and improves their lives; the idea was put forward by Mahbub-ul-Haq."
+    },
+    {
+     "term": "capability",
+     "meaning": "What a person is able to do or be, such as staying healthy or getting educated."
+    }
+   ],
+   "explain": "Experts look at human development in four ways. The income approach links it to earning: more income means more freedom to choose. The welfare approach sees people as receivers of benefits, so the government should spend more on education, health and social needs. The basic needs approach was first suggested by the International Labour Organisation. It lists six needs: health, education, food, water supply, sanitation and housing. It pays little attention to people's own choices. The capability approach is linked to Amartya Sen. It says the key is to build people's abilities in health, education and access to resources. Each approach stresses something different, so learn one line for each.",
+   "remember": [
+    "Four approaches: income, welfare, basic needs, capability.",
+    "Basic needs: ILO, six needs. Capability: Amartya Sen.",
+    "In the welfare approach people are passive receivers, not participants."
+   ],
+   "example": "",
+   "video": {
+    "title": "Approaches to Human Development - Human Development | Class 12 Geography Chapter 3 (2023-24)",
+    "url": "https://www.youtube.com/watch?v=LMhDd11joP4",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Population growth, change and most populous countries",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "crude birth rate",
+     "meaning": "Live births in a year for every 1,000 people of the area."
+    },
+    {
+     "term": "natural growth",
+     "meaning": "The gap between births and deaths in a place between two dates."
+    },
+    {
+     "term": "migration",
+     "meaning": "Movement of people from one place to another, which changes the numbers in both places."
+    }
+   ],
+   "explain": "Population growth is the change in the number of people in a place between two dates. It can be positive or negative. It is positive when births exceed deaths, or when people move in permanently. It is negative when deaths exceed births, or when people move out. Natural growth is births minus deaths. Actual growth also adds people who moved in and takes away people who moved out. So three things change the total: births, deaths and migration. The crude birth rate is live births in a year divided by the mid-year population, times 1,000. The crude death rate is found the same way using deaths. The ten most populous countries hold about 60 per cent of the world's people, and six of them are in Asia.",
+   "remember": [
+    "Natural growth = births − deaths. Actual growth adds immigrants and subtracts emigrants.",
+    "CBR = (B ÷ P) × 1000, where P is the mid-year population.",
+    "Learn the ten most populous countries from Fig. 2.1 of the chapter."
+   ],
+   "example": "A town has 400 live births in a year and a mid-year population of 20,000. CBR = 400 ÷ 20,000 × 1000 = 20 per thousand.",
+   "video": {
+    "title": "The World Population - Distribution, Density and Growth | Class 12 | Geography",
+    "url": "https://www.youtube.com/watch?v=pTKO4MeQ2tk",
+    "source": "Padhaku Vimaan"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy102.pdf"
+   ],
+   "check": true,
+   "check_why": "The list of the ten most populous countries is in a figure, not in the running text, and changes with new data. Check the current list before the PDF is used."
+  },
+  {
+   "name": "Dairy, mixed farming, market gardening, Mediterranean",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "mixed farming",
+     "meaning": "Farming where crops and animals are raised together on the same farm, with equal care for both."
+    },
+    {
+     "term": "viticulture",
+     "meaning": "The growing of grapes."
+    },
+    {
+     "term": "truck farming",
+     "meaning": "Growing only vegetables, near enough to a city that a truck can reach the market overnight."
+    }
+   ],
+   "explain": "These are four kinds of commercial farming in developed regions. Dairy farming is the most advanced way of keeping milk animals. It needs a lot of capital, careful breeding and health care, and it is done near towns that buy fresh milk. The main regions are north-western Europe, Canada, and south-eastern Australia with New Zealand and Tasmania. Mixed farming gives equal weight to crops and animals and uses crop rotation. Mediterranean agriculture is specialised: citrus fruits, grapes, olives and figs, with valuable fruit and vegetables grown in winter for European and North American markets. Market gardening grows vegetables, fruits and flowers on small farms for city markets. The Netherlands is known for tulips.",
+   "remember": [
+    "Mediterranean farming: citrus, grapes (viticulture), olives, figs; fruit and vegetables grown in winter for European and North American markets.",
+    "Market gardening is near cities; truck farming means vegetables only.",
+    "Dairy has three main regions: north-western Europe, Canada, and Australia-New Zealand."
+   ],
+   "example": "Map link: the syllabus lists mixed farming areas (Fig. 4.14) for the world map.",
+   "video": {
+    "title": "Dairy Farming - Primary Activities | Class 12 Geography Chapter 4 (2023-24)",
+    "url": "https://www.youtube.com/watch?v=WXr1rE-2Irg",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Human Development Index and country groups",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "HDI",
+     "meaning": "A score from 0 to 1 that ranks countries on health, education and access to resources."
+    },
+    {
+     "term": "life expectancy at birth",
+     "meaning": "The number of years a newborn baby is expected to live."
+    },
+    {
+     "term": "purchasing power",
+     "meaning": "How much a person's money can actually buy, measured here in US dollars."
+    }
+   ],
+   "explain": "The Human Development Index ranks countries on how well they do in three areas: health, education and access to resources. Each country gets a score between 0 and 1, and a score close to 1 means a high level of human development. Health is judged by life expectancy at birth. Education is judged by how many adults can read and write, and by school enrolment. Access to resources is judged by purchasing power. Each of the three dimensions carries a weight of one third, and the HDI adds them up. Countries are then placed in groups from very high to low human development. The HDI shows what has been achieved, but it is not fully reliable, because it does not show how fairly benefits are shared.",
+   "remember": [
+    "HDI = health + education + resources, each weighted 1/3; score from 0 to 1.",
+    "Health: life expectancy. Education: literacy and enrolment. Resources: purchasing power.",
+    "Weakness: HDI does not show how fairly benefits are shared."
+   ],
+   "example": "",
+   "video": {
+    "title": "Human Development Index in India - Human Development | Class 12 Geography (2025-26)",
+    "url": "https://www.youtube.com/watch?v=ZkQMNpvGQBM",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy103.pdf"
+   ],
+   "check": true,
+   "check_why": "The part of the chapter that lists the country groups and score ranges is image-only in the PDF, so group names and cut-offs were not verified. Check the current Human Development Report."
+  },
+  {
+   "name": "Communication and the digital divide",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "ICT",
+     "meaning": "Information and communication technology, such as phones, satellites and the internet."
+    },
+    {
+     "term": "cyberspace",
+     "meaning": "The electronic world of computer networks, where people exchange information without moving."
+    },
+    {
+     "term": "digital divide",
+     "meaning": "The gap between people or places that have good access to ICT and those that do not."
+    }
+   ],
+   "explain": "Communication means sending words, messages, facts and ideas. Telephones, satellites, optic fibre cables and the internet have made it very fast. With satellites, a message costs the same to send 500 km or 5,000 km, so distance no longer matters. Optic fibre cables carry large amounts of data quickly, securely and almost without error. Cyberspace is the electronic world of computer networks, such as the internet and the World Wide Web, where people talk, trade and learn without travelling. Modern communication, even more than transport, has turned the idea of a global village into reality. But the benefits are uneven. Developed countries have moved ahead, while many developing countries lag behind. This gap is the digital divide, which is taught in Chapter 6, Tertiary and Quaternary Activities. It also exists inside countries: big cities have better connections than remote rural areas.",
+   "remember": [
+    "Digital divide (Chapter 6): unequal access to ICT between countries and inside a country (city versus rural).",
+    "Satellite communication cost does not depend on distance.",
+    "Modern communication, more than transport, made the global village a reality."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th - Tertiary and Quaternary Activities | The Digital Divide  | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=ZvHI8awvFMk",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Migration: push and pull factors",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "place of origin",
+     "meaning": "The place a migrant leaves."
+    },
+    {
+     "term": "place of destination",
+     "meaning": "The place a migrant moves to."
+    },
+    {
+     "term": "immigrant and emigrant",
+     "meaning": "An immigrant moves into a place; an emigrant moves out of one. The same person is both."
+    }
+   ],
+   "explain": "People migrate to get a better economic and social life. Migration can be permanent, temporary or seasonal. It can go from rural to rural, rural to urban, urban to urban, or urban to rural areas. The place of origin loses population, while the place of destination gains it. Two sets of factors explain why people move. Push factors make the place of origin less attractive. Examples are unemployment, poor living conditions, political turmoil, an unpleasant climate, natural disasters, epidemics and backwardness. Pull factors make the destination more attractive. Examples are better jobs, better living conditions, peace, safety of life and property, and a pleasant climate. Migration is also seen as a natural effort to balance people and resources.",
+   "remember": [
+    "Push factors act on the origin; pull factors act on the destination.",
+    "Migration can be permanent, temporary or seasonal.",
+    "Give two push and two pull examples in a 3-mark answer."
+   ],
+   "example": "",
+   "video": {
+    "title": "Migration - The World Population: Distribution Density & Growth | Unit 2 Class 12 Geography 2023-24",
+    "url": "https://www.youtube.com/watch?v=XQQEChPaT-s",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Phases of population growth in India",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "decadal growth rate",
+     "meaning": "The change in population over ten years, shown as a percentage of the population at the start."
+    },
+    {
+     "term": "stagnant",
+     "meaning": "Not growing or changing much."
+    }
+   ],
+   "explain": "India's population growth over the last century is divided into four phases. Phase I, 1901 to 1921, is the stagnant phase. Growth was very low, and was even negative in 1911-1921, because birth and death rates were both high. Phase II, 1921 to 1951, is steady growth. Better health and sanitation lowered the death rate, and better transport and communication helped food and other basic goods reach people, while the birth rate stayed high. Phase III, 1951 to 1981, is the population explosion. The death rate fell fast but fertility stayed high, so annual growth reached as much as 2.2 per cent. Phase IV, from 1981 onwards, still has high growth, but the rate is slowing. Birth rates are falling, as people marry later and women are better educated.",
+   "remember": [
+    "Phases: 1901-21 stagnant; 1921-51 steady; 1951-81 explosion; after 1981 slowing.",
+    "Cause of Phase III: death rate fell quickly while fertility stayed high.",
+    "The 1911-1921 decade recorded negative growth."
+   ],
+   "example": "How it is asked: 'Explain the phases of population growth in India with reasons' (5 marks). Give each phase, its years and one cause.",
+   "video": {
+    "title": "Growth of Population Class 12 - Population | Class 12 Geography (2025-26)",
+    "url": "https://www.youtube.com/watch?v=hzjGZ6D1oMk",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Linguistic composition of India",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "language family",
+     "meaning": "A group of languages that share a common origin."
+    },
+    {
+     "term": "dialect",
+     "meaning": "A local variety of a language."
+    },
+    {
+     "term": "scheduled languages",
+     "meaning": "The main languages named in an official list; the chapter counts about 22 of them."
+    }
+   ],
+   "explain": "India has great language diversity. A survey by Grierson, made between 1903 and 1928, counted 179 languages and 544 dialects. Today there are about 22 scheduled languages and many non-scheduled ones. Among the scheduled languages, Hindi speakers form the largest share. Sanskrit, Bodo and Manipuri have the fewest speakers (2011). The main Indian languages fall into four language families: Austric, Dravidian, Sino-Tibetan and Indo-European (Aryan). Indo-European is the largest, with about 73 per cent of speakers. Within it, the Indo-Aryan languages are spoken across north, west and east India, and NCERT's own exercise calls the largest group Indo-Aryan. Language regions do not have sharp borders. They merge and overlap in the frontier zones. Dravidian languages are spoken in Tamil Nadu, Karnataka, Kerala and nearby areas, and Sino-Tibetan languages mainly in the Himalayan and north-eastern parts.",
+   "remember": [
+    "Four families: Austric, Dravidian, Sino-Tibetan, Indo-European (Aryan); Indo-European, mainly its Indo-Aryan languages, is largest (73 per cent).",
+    "Among scheduled languages, Hindi has the highest share of speakers.",
+    "Grierson's survey: 179 languages and 544 dialects."
+   ],
+   "example": "",
+   "video": {
+    "title": "Linguistic Composition and Classification - Population | Class 12 Geography (2025-26)",
+    "url": "https://www.youtube.com/watch?v=uXMfr_9EfY0",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Common property resources",
+   "ch": 11,
+   "terms": [
+    {
+     "term": "common property resource (CPR)",
+     "meaning": "A community's natural resource that every member may use, but nobody owns privately."
+    },
+    {
+     "term": "fodder",
+     "meaning": "Food for farm animals, such as grass and leaves."
+    }
+   ],
+   "explain": "Land can be private or common. Private land belongs to a person or a group of persons. Common property resources, or CPRs, are owned by the state but are meant for the use of the community. Examples are community forests, village pastures, village water bodies and other public spaces. Every member has a right to use them and also a duty to look after them, but nobody holds property rights over them. CPRs give fodder for animals and fuel for homes, along with minor forest products such as fruits, nuts, fibre and medicinal plants. They matter most for landless and marginal farmers, who live partly on income from livestock. Women gain too, since they do most of the collecting of fuel and fodder. Pasture land owned by the village panchayat counts as a CPR.",
+   "remember": [
+    "CPR = owned by the state for community use; everyone may use it, nobody has property rights.",
+    "Examples: community forests, village pastures, village ponds.",
+    "CPRs help the landless, marginal farmers and women the most."
+   ],
+   "example": "",
+   "video": {
+    "title": "Common Property Resources | Types of Land  | Land Resources and Agriculture | Class 12 Geography",
+    "url": "https://www.youtube.com/watch?v=8HX6DWE-XRM",
+    "source": "Lucky Education"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Sea ports of India as gateways",
+   "ch": 16,
+   "terms": [
+    {
+     "term": "hinterland",
+     "meaning": "The inland area that a port serves, supplying it with exports and receiving its imports."
+    },
+    {
+     "term": "natural harbour",
+     "meaning": "A sheltered water area, formed by nature, where ships can anchor safely."
+    }
+   ],
+   "explain": "Ports are the gateways of India's trade, because most trade by volume goes by sea. India has 12 major ports and about 200 minor ones. The central government controls major ports. State governments control minor ports. The west coast has more ports than the east coast. Kandla (Deendayal Port) at the head of the Gulf of Kuchchh serves the north-west. Mumbai, a natural harbour, is the country's biggest port. Jawaharlal Nehru Port at Nhava Sheva was built to relieve Mumbai and is the largest container port. Marmagao, New Mangalore and Cochin lie on the west coast. Chennai, Tuticorin, Visakhapatnam, Paradwip and Kolkata with Haldia lie on the east. Each port has its own hinterland, and these often overlap.",
+   "remember": [
+    "12 major ports under the Centre; about 200 minor ports under states.",
+    "Paradwip has the deepest harbour and ships iron ore; Visakhapatnam is a land-locked harbour.",
+    "Map ports: Kandla, Mumbai, Marmagao, Kochi, Mangalore (west); Tuticorin, Chennai, Vishakhapatnam, Paradwip, Haldia (east)."
+   ],
+   "example": "Map link: India political map items include these ten seaports. Practise them coast by coast, west first, then east.",
+   "video": {
+    "title": "Sea Ports As Gateways of International Trade |  Class 12 Geography",
+    "url": "https://www.youtube.com/watch?v=rPk_K7i_gxc",
+    "source": "Digraj Singh Rajput"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy208.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Indian Railways and Konkan Railway",
+   "ch": 15,
+   "terms": [
+    {
+     "term": "gauge",
+     "meaning": "The distance between the two rails of a track."
+    },
+    {
+     "term": "railway zone",
+     "meaning": "A region into which the railway network is divided for easier management."
+    }
+   ],
+   "explain": "The first Indian railway line opened in 1853 and ran 34 km from Bombay to Thane. Indian Railways is the biggest government-run enterprise in India and has 17 zones. Tracks come in three gauges. Broad gauge is 1.676 m, metre gauge is 1 m, and narrow gauge is 0.762 m or 0.610 m, mostly in hilly areas. Metre and narrow lines are being converted to broad gauge. The Konkan Railway opened in 1998 along the western coast. It is 760 km long and runs from Roha in Maharashtra to Mangalore in Karnataka. It crosses 146 rivers and streams, with nearly 2,000 bridges and 91 tunnels. Maharashtra, Goa and Karnataka share it.",
+   "remember": [
+    "Gauges: broad 1.676 m, metre 1 m, narrow 0.762 m or 0.610 m.",
+    "Konkan Railway: 1998, 760 km, Roha to Mangalore; Maharashtra, Goa, Karnataka.",
+    "First train in 1853 ran from Bombay to Thane, 34 km."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th- Geography | Transport and Communication | Full Chapter Explanation | Book 2 | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=kINtbSdyTFc",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy207.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Migration in India: causes and consequences",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "remittance",
+     "meaning": "Money a migrant sends home to family members."
+    },
+    {
+     "term": "informal sector",
+     "meaning": "Work without fixed contracts or protection, usually with low wages."
+    },
+    {
+     "term": "rural-urban migration",
+     "meaning": "Movement of people from villages to towns and cities."
+    }
+   ],
+   "explain": "In India the main migration stream is from villages to cities. The causes are a high demand for labour in cities, few jobs in rural areas, and uneven development between urban and rural areas. Poor people often skip small towns and go straight to the mega cities. Migrants send money home. In the chapter's case study, a welder's remittances paid for food, health care, school and even land, and his family's living standard improved. But there are costs. Unskilled migrants usually find low-paid jobs in the informal sector. Families are often left behind, so the stream is dominated by men. Many migrants end up in slums. Migration also adds to urban growth, along with natural increase.",
+   "remember": [
+    "Causes: city job demand, few rural jobs, uneven urban-rural development.",
+    "Gains: remittances raise family living standards.",
+    "Costs: low wages, family separation, slums."
+   ],
+   "example": "",
+   "video": {
+    "title": "Migration: Types, Causes and Consequences - Introduction | Class 12 Geography (2025-26)",
+    "url": "https://www.youtube.com/watch?v=6qQt6qd0xSI",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy209.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy201.pdf"
+   ],
+   "check": true,
+   "check_why": "Not covered in Chapter 9 (legy201). Its content comes from legy209's Rural-Urban Migration and Slums sections; move it to Chapter 17."
+  },
+  {
+   "name": "Tertiary activities and services",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "tertiary activity",
+     "meaning": "A service activity, such as trade, transport, teaching or medicine, that does not make goods directly."
+    },
+    {
+     "term": "low-order service",
+     "meaning": "A common, everyday service, such as a grocery shop or laundry, found almost everywhere."
+    }
+   ],
+   "explain": "Tertiary activities are services. They bring in income by providing skills, not by growing or making goods. Examples are teachers, doctors, lawyers, drivers, plumbers and shopkeepers. They include production of services and also exchange: trade, transport and communication. As a country develops, more people work in services. In a developed economy, most workers are in tertiary jobs. The chapter groups tertiary activities into trade and commerce, transport, communication and services. Services come at different levels. Low-order services, like grocers and laundries, are found everywhere. High-order services, such as those of accountants, consultants and doctors, are more specialised. Governments or companies supervise many services, for example roads, fire fighting, education and customer care.",
+   "remember": [
+    "Tertiary = services; output is measured indirectly, through wages and salaries, not goods.",
+    "Low-order services are common; high-order services are specialised.",
+    "Developed economies employ most workers in the service sector."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th | Geography | Tertiary & Quaternary Activities | Full Chapter Explanation | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=g5sTfwMKht4",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Urbanisation trends and urban schemes",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "urbanisation",
+     "meaning": "A rise in the share of a country's people who live in towns and cities."
+    },
+    {
+     "term": "Smart Cities Mission",
+     "meaning": "A government mission to build model cities with good infrastructure, a clean environment and smart solutions."
+    }
+   ],
+   "explain": "The level of urbanisation is the percentage of urban population in the total population. In 2011 India's level was 31.16 per cent, which is low compared with developed countries. The urban population grew eleven times during the twentieth century. New towns and larger cities drove this growth. But in the last two decades, urbanisation has grown at a slower rate. Almost every state and Union Territory has seen a rise in urban population. This points to better urban development and also to more rural-urban migration. The chapter gives one urban scheme: the Smart Cities Mission. It aims to give cities basic infrastructure, a clean, sustainable environment and a decent quality of life for citizens. Each model city is meant to guide other aspiring cities.",
+   "remember": [
+    "Urbanisation level in 2011: 31.16 per cent.",
+    "Urban population rose eleven-fold in the twentieth century, but the growth rate has slowed.",
+    "Smart Cities Mission: infrastructure, clean environment, quality of life."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Geography Chapter 4 | Urbanisation In India - Human Settlements (2025-26)",
+    "url": "https://www.youtube.com/watch?v=ji0NT4XyPaA",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy202.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Nature-human relationship: determinism, possibilism, neo-determinism",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "environmental determinism",
+     "meaning": "The idea that nature controls human life, strongest where technology is very low."
+    },
+    {
+     "term": "possibilism",
+     "meaning": "The idea that nature offers possibilities and humans choose how to use them."
+    },
+    {
+     "term": "neo-determinism",
+     "meaning": "A middle path, also called stop and go determinism, between determinism and possibilism."
+    }
+   ],
+   "explain": "Human geography studies how people and the physical environment affect each other. In early times, technology was low, so people adapted to nature and feared and worshipped it. This is environmental determinism. As technology grew, people used nature's resources to create things and changed the landscape. Earlier scholars called this possibilism: nature gives opportunities and humans use them. Griffith Taylor proposed neo-determinism, or stop and go determinism. Think of a traffic light. Red is stop, amber is get set, and green is go. Humans can progress only when nature permits, and they must not damage the environment. Free runs have caused global warming, ozone layer depletion and land degradation. Neo-determinism balances the two extreme ideas.",
+   "remember": [
+    "Determinism: nature rules. Possibilism: humans choose. Neo-determinism: a middle path (Griffith Taylor).",
+    "Use the traffic-light picture: red stop, amber get set, green go.",
+    "Technology loosens the hold of the environment on people."
+   ],
+   "example": "How it is asked: 'Explain neo-determinism with the help of an example.' Write the traffic-light idea and one environmental harm of a free run.",
+   "video": {
+    "title": "Class 12 Geography: Possibilism vs Determinism | Neo-Determinism Explained with Examples",
+    "url": "https://www.youtube.com/watch?v=jGrXaNlJXow",
+    "source": "Next Toppers - 12th Humanities"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Problems of Indian agriculture",
+   "ch": 11,
+   "terms": [
+    {
+     "term": "fragmentation of holdings",
+     "meaning": "Splitting of farmland into many small plots as it is divided among heirs."
+    },
+    {
+     "term": "underemployment",
+     "meaning": "A situation where people are not working to their full capacity, for example during idle seasons."
+    },
+    {
+     "term": "salinisation",
+     "meaning": "Build-up of salts in the soil, which makes it less fertile."
+    }
+   ],
+   "explain": "Indian agriculture faces many problems. Many are region specific, but some are common. First, farmers depend on an erratic monsoon, since only about a third of cultivated land is irrigated. Second, yields are low compared with the US, Russia and Japan, and drylands do worse. Third, modern inputs are costly, so small farmers borrow and fall into debt. Fourth, land reforms were not carried out well, which kept land unequally shared. Fifth, farms are small and fragmented. Sixth, many farmers grow food for their own use and do not commercialise. Seventh, there is large seasonal underemployment, from four to eight months in unirrigated areas. Finally, land degrades through salinisation, alkalisation and waterlogging.",
+   "remember": [
+    "Group the problems as physical, financial, institutional and land-related, and learn two points per group.",
+    "Irrigation covers about 33 per cent of cultivated land.",
+    "In irrigated areas the main degradation is salinisation."
+   ],
+   "example": "",
+   "video": {
+    "title": "Problems of Indian Agriculture  - Land Resources and Agriculture | Class 12 Geography",
+    "url": "https://www.youtube.com/watch?v=giaUDZRU8vM",
+    "source": "Lucky Education"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Mineral belts and distribution of minerals",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "metallic mineral",
+     "meaning": "A mineral that gives a metal, such as iron ore, copper or bauxite."
+    },
+    {
+     "term": "ferrous",
+     "meaning": "Containing iron."
+    }
+   ],
+   "explain": "Most of India's metallic minerals lie in the old rocks of the peninsular plateau. The huge alluvial plain of the north has no minerals of economic use. Minerals are concentrated in three broad belts. The north-eastern plateau belt covers Chhotanagpur in Jharkhand, the Odisha plateau, West Bengal and some of Chhattisgarh. It has the widest variety of minerals, including iron ore, coal, manganese, bauxite and mica. The south-western belt covers Karnataka, Goa and the Tamil Nadu uplands and Kerala. It has iron ore and bauxite but almost no coal apart from Neyveli lignite, a soft brown coal. The north-western belt runs along the Aravali in Rajasthan and Gujarat, with copper and zinc. The Himalayan belt also has copper, lead and zinc. Most major minerals lie east of a line from Mangaluru to Kanpur.",
+   "remember": [
+    "Three belts: north-eastern plateau, south-western plateau, north-western (Aravali).",
+    "Over 97 per cent of coal lies in the Damodar, Sone, Mahanadi and Godavari valleys.",
+    "Petroleum is in sedimentary basins: Assam, Gujarat and Mumbai High."
+   ],
+   "example": "Map link: the syllabus lists iron, manganese, copper, bauxite and coal mines, and oil refineries, to locate on the India map. Learn each with its state.",
+   "video": {
+    "title": "Class 12th - Geography - Mineral and Energy Resources | Distribution of Minerals in India | Digraj",
+    "url": "https://www.youtube.com/watch?v=0UyL1it0WkM",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Factors of industrial location",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "raw material",
+     "meaning": "The natural or farm material that a factory turns into goods."
+    },
+    {
+     "term": "agglomeration economies",
+     "meaning": "Savings an industry gets from being near other linked industries."
+    },
+    {
+     "term": "market",
+     "meaning": "People who want a product and can pay for it."
+    }
+   ],
+   "explain": "Industries try to maximise profit by keeping costs low, so they are placed where costs are least. Several factors work together. Access to market is the most important, because a market needs people with both demand and buying power. Raw material: industries such as steel, sugar and cement use cheap, bulky materials that lose much of their weight during processing, so they are set up near the source. Perishable farm produce and milk are also processed close to where they come from. Labour supply still matters for skilled work. Energy: power-hungry industries, such as aluminium, are near energy sources. Transport and communication must move materials and goods quickly and cheaply. Government policy sets up industries in chosen areas to spread development. Agglomeration economies arise when industries gain from being near a leader industry and each other.",
+   "remember": [
+    "Market access is the most important location factor.",
+    "Bulky, weight-losing raw materials pull industry to the source, as with steel, sugar and cement.",
+    "Power-hungry industries, like aluminium, locate near energy supply."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th | Geography | Secondary Activities | Full Chapter Explanation | Digraj Singh Rajput",
+    "url": "https://www.youtube.com/watch?v=BsUTqdNvuyE",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Classification of industries (footloose, ownership, raw material)",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "footloose industry",
+     "meaning": "An industry that can be set up in many places because it is not tied to a particular raw material."
+    },
+    {
+     "term": "basic industry",
+     "meaning": "An industry whose products become raw materials for other industries."
+    }
+   ],
+   "explain": "Manufacturing industries are classified on four bases: size, raw materials, output and ownership. By size they are household or cottage, small-scale and large-scale. By raw material they are agro-based, mineral-based, chemical-based, forest-based and animal-based. By output, basic industries make goods that other industries use, while consumer goods industries make goods that people use directly. By ownership there are three kinds. Public sector industries are owned and run by governments. Private sector industries are owned by individuals. Joint sector industries are run by joint stock companies or by the public and private sectors together. Footloose industries do not depend on a specific raw material. They use components from anywhere, produce in small quantities and often pollute little.",
+   "remember": [
+    "Four bases: size, raw material, output, ownership.",
+    "Ownership: public, private, joint sector.",
+    "Footloose industries need good road access, not a specific raw material."
+   ],
+   "example": "",
+   "video": {
+    "title": "Classification of Manufacturing Industries - Secondary Activities |Class 12 Geography Ch 5 (2023-24)",
+    "url": "https://www.youtube.com/watch?v=8xNkkrb6HY4",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Pipelines",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "pipeline",
+     "meaning": "A line of pipes that carries liquids or gases over long distances."
+    },
+    {
+     "term": "slurry",
+     "meaning": "A mixture of a solid and water that can flow, such as ground coal in water."
+    }
+   ],
+   "explain": "Pipelines move liquids and gases, such as water, oil and natural gas, in an unbroken flow. They can also carry liquefied coal. In New Zealand even milk reaches factories from farms by pipeline. They are one of the newer forms of land transport. In the United States a dense pipeline network joins oil-producing areas to consuming areas. The famous Big Inch carries petroleum from Gulf of Mexico oil wells to the north-east. Roughly 17 per cent of US freight, measured in tonne-km, goes by pipeline. In Europe, Russia, West Asia and India, pipelines connect oil wells to refineries, ports and domestic markets. Central Asian Turkmenistan has extended pipelines to Iran and to parts of China.",
+   "remember": [
+    "Pipelines move liquids, gases and even liquefied coal.",
+    "Big Inch: Gulf of Mexico oil wells to the north-eastern United States.",
+    "Pipelines carry only goods, not passengers."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th | Geography | Transport and Communication | Pipelines | Digraj Sir | Social School",
+    "url": "https://www.youtube.com/watch?v=GvRUnmqWFPs",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Types, benefits and problems of international trade",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "bilateral trade",
+     "meaning": "Trade between two countries under an agreement between them."
+    },
+    {
+     "term": "multilateral trade",
+     "meaning": "Trade between one country and many other countries."
+    },
+    {
+     "term": "trade liberalisation",
+     "meaning": "Opening an economy to trade by lowering barriers such as tariffs."
+    }
+   ],
+   "explain": "International trade means countries exchanging goods and services across borders. It comes in two types. Bilateral trade is between two countries that agree to trade specified goods. Multilateral trade is conducted with many countries, and a country may give some partners the Most Favoured Nation status. Trade benefits countries when it leads to regional specialisation, higher production, a better standard of living, wider availability of goods and services, equal prices and wages, and the spread of knowledge and culture. But it has problems. It can make countries depend on others, leave development uneven, lead to exploitation, and breed rivalry that can cause wars. Heavy trading also uses up resources fast and harms the environment.",
+   "remember": [
+    "Types: bilateral (two countries) and multilateral (many countries).",
+    "Benefits: specialisation, higher production, better living standard, spread of knowledge.",
+    "Problems: dependence, exploitation, rivalry, resource depletion."
+   ],
+   "example": "",
+   "video": {
+    "title": "Basics of International Trade | International Trade | Class 12 Geography 2023-24",
+    "url": "https://www.youtube.com/watch?v=yGyi_94ot74",
+    "source": "Digraj Singh Rajput"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Indira Gandhi Canal command area",
+   "ch": 14,
+   "terms": [
+    {
+     "term": "command area",
+     "meaning": "The land that a canal system can supply with irrigation water."
+    },
+    {
+     "term": "waterlogging",
+     "meaning": "Soil so full of water that crops cannot grow properly."
+    }
+   ],
+   "explain": "The Indira Gandhi Canal, once called the Rajasthan Canal, is one of India's largest canal systems. Kanwar Sain conceived it in 1948, and the project was launched on 31 March 1958. It starts at the Harike barrage in Punjab and runs through the Thar Desert, parallel to the Pakistan border. Its planned length is 9,060 km, and it serves a culturable command area of 19.63 lakh hectares. It was built in two stages. Irrigation has greened the land, reduced wind erosion and raised cropping intensity. Gram, bajra and jowar gave way to wheat, cotton, groundnut and rice. But intensive irrigation caused waterlogging and soil salinity. Seven measures for sustainability are suggested, and five of them aim to restore ecological balance.",
+   "remember": [
+    "Source: Harike barrage, Punjab; launched 31 March 1958; planned length 9,060 km.",
+    "Positive: greening, less wind erosion, more crops. Negative: waterlogging, salinity.",
+    "Eco-development, such as afforestation, is the most crucial need for sustainability."
+   ],
+   "example": "How it is asked: 'Suggest measures for sustainable development of the Indira Gandhi Canal command area' (5 marks).",
+   "video": {
+    "title": "Case Study: Indira Gandhi Canal Command Area | Class 12 Geography Chapter 9 (2025-26)",
+    "url": "https://www.youtube.com/watch?v=sB3x55HMAJc",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy206.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Road network and transport in India",
+   "ch": 15,
+   "terms": [
+    {
+     "term": "metalled road",
+     "meaning": "A road with a hard, made-up surface, unlike a simple dirt track."
+    },
+    {
+     "term": "National Highway",
+     "meaning": "A main road built and kept up by the Central Government for movement between states."
+    }
+   ],
+   "explain": "India has about 62.16 lakh km of roads, among the largest networks in the world. For building and upkeep, roads are grouped as National Highways, State Highways, major district roads and rural roads. About 85 per cent of passengers and 70 per cent of freight go by road, and roads suit shorter trips. National Highways are about 2 per cent of the length but carry about 40 per cent of road traffic. State Highways are kept up by the states and join state capitals with district headquarters. District roads link district headquarters to other important places. Rural roads make up about 80 per cent of the length. They connect villages, and many were built under the Pradhan Mantri Gram Sadak Yojana. Their density is low in hilly, plateau and forest areas. The old Grand Trunk Road now runs from Amritsar to Kolkata.",
+   "remember": [
+    "Four classes: National Highways, State Highways, district roads, rural roads.",
+    "Roads carry about 85 per cent of passengers and 70 per cent of freight.",
+    "National Highways: 2 per cent of length, 40 per cent of road traffic."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th- Geography | Transport and Communication | Full Chapter Explanation | Book 2 | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=kINtbSdyTFc",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy207.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Map work: world map (5 marks)",
+   "ch": 18,
+   "terms": [
+    {
+     "term": "outline map",
+     "meaning": "A blank map that shows only borders and coastlines, with no names."
+    },
+    {
+     "term": "terminal station",
+     "meaning": "The end point of a railway line."
+    },
+    {
+     "term": "identify",
+     "meaning": "To name a marked feature correctly from a clue, without drawing it yourself."
+    }
+   ],
+   "explain": "This section carries 5 marks. In the 2026-27 sample paper, the question shows a political map of the world with seven features marked A to G. You must identify any five from short clues and write their names. Each correct name earns 1 mark. The Class XII syllabus names the kinds of places that can be asked. They are the areas of subsistence gathering, nomadic herding, commercial livestock rearing, extensive commercial grain farming and mixed farming; the end stations of the Trans-Siberian, Trans-Canadian and Trans-Australian railways; major sea ports and airports of each continent; and the inland waterways the syllabus names: the Suez and Panama Canals, the Rhine waterways and the St. Lawrence Seaway. To practise, use the NCERT farming figures and the transport chapter's maps. Say each name aloud, then place it on a blank map from memory.",
+   "remember": [
+    "Identify any five of seven marked features; 1 mark each.",
+    "Items come from the Class XII syllabus list: farming areas, railway ends, ports, airports, canals, waterways.",
+    "Practise on blank maps; write each name beside its letter, correctly spelt."
+   ],
+   "example": "Sample paper clues and marking-scheme answers: nomadic herding area = northern part of Eurasia; Canadian seaport = Vancouver; Asian seaport = Kolkata; airport in Australia = Darwin; man-made canal = Panama Canal.",
+   "video": {
+    "title": "Class 12 Geography - Complete MAPS In One Shot | Tricks For Board Exam",
+    "url": "https://www.youtube.com/watch?v=BWsJYdY14VM",
+    "source": "Humanities Wallah - Class 12th"
+   },
+   "based_on": [
+    "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Geography_SrSec_2025-26.pdf",
+    "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-SQP.pdf",
+    "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-MS.pdf"
+   ],
+   "check": true,
+   "check_why": "Syllabus list for world map has oddities: Wellington is listed under Australian airports and Colon under South American ports, and the chapter 7/8 row for inland waterways is unclear. The explanation avoids repeating them; the editor should check against the printed syllabus."
+  },
+  {
+   "name": "Map work: India map (5 marks)",
+   "ch": 19,
+   "terms": [
+    {
+     "term": "political outline map",
+     "meaning": "A blank map of India that shows only state boundaries and coastlines."
+    },
+    {
+     "term": "locate and label",
+     "meaning": "To mark the right place on the map and write its name next to the mark."
+    },
+    {
+     "term": "symbol",
+     "meaning": "A small agreed sign, such as a dot or star, used to show a feature on a map."
+    }
+   ],
+   "explain": "This section carries 5 marks. In the 2026-27 sample paper, you get seven items and must locate and label any five on a political outline map of India, using suitable symbols. The syllabus names the kinds of items. They are the states with the highest and lowest population density (2011); the leading producing states of rice, wheat, cotton, jute, sugarcane, tea and coffee; iron ore, manganese, copper, bauxite and coal mines; oil refineries; ten sea ports; and ten international airports. The sample paper asked for a state, a port, a coal mine, an iron ore mine, a refinery, another state and an airport. To practise, learn each item with its state, then mark them on a blank map. Use a small mark for a point feature and write the name; follow your teacher's symbol convention.",
+   "remember": [
+    "Locate and label any five of seven; 1 mark each.",
+    "Items: density states, crop states, mines, refineries, sea ports, international airports.",
+    "Learn every place together with its state, then draw it on a blank map."
+   ],
+   "example": "Sample paper items: Arunachal Pradesh, Paradwip, Neyveli, Bailadila iron-ore mines, Jamnagar, Uttar Pradesh, Thiruvananthapuram. Marking scheme: any five, 1 mark each.",
+   "video": {
+    "title": "Class 12 Geography - Complete MAPS In One Shot | Tricks For Board Exam",
+    "url": "https://www.youtube.com/watch?v=BWsJYdY14VM",
+    "source": "Humanities Wallah - Class 12th"
+   },
+   "based_on": [
+    "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Geography_SrSec_2025-26.pdf",
+    "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-SQP.pdf",
+    "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-MS.pdf"
+   ],
+   "check": true,
+   "check_why": "The exact marking convention for symbols (for example how to mark a state versus a point) is not stated in the sample paper or marking scheme. Confirm with the CBSE instructions or a teacher."
+  },
+  {
+   "name": "Trade services: retail, wholesale, marketing centres",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "retail trade",
+     "meaning": "Selling goods directly to the people who will use them."
+    },
+    {
+     "term": "wholesale trade",
+     "meaning": "Selling goods in bulk to shops and other dealers, not to the final user."
+    },
+    {
+     "term": "periodic market",
+     "meaning": "A market held only on certain days, which moves from place to place."
+    }
+   ],
+   "explain": "Trade means buying and selling goods made elsewhere, for profit. Towns and cities where this happens are trading centres, and they are of two kinds. Rural marketing centres serve nearby villages. They have mandis and some shops, but few specialised services. Periodic markets are held weekly or twice a week and move from place to place, so shopkeepers stay busy while a wide area is served. Urban marketing centres offer ordinary goods and many specialised goods and services. Retail trading is selling to consumers, mostly in shops. Non-store retail includes peddling, handcarts, vending machines and the internet. Wholesale trading is bulk business through intermediaries, and wholesalers often give credit to retailers. Chain stores and departmental stores are larger retail forms.",
+   "remember": [
+    "Retail sells to consumers; wholesale sells in bulk to retailers.",
+    "Periodic markets are held on fixed days and move between places.",
+    "Rural centres offer basic services; urban centres offer specialised ones."
+   ],
+   "example": "",
+   "video": {
+    "title": "Retail Trading and Wholesale Trading - Tertiary and Quaternary Activities | Class 12 Geography Ch 6",
+    "url": "https://www.youtube.com/watch?v=CdKpwaNxqcs",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Bharmaur tribal region",
+   "ch": 14,
+   "terms": [
+    {
+     "term": "tribal sub-plan",
+     "meaning": "A government plan to develop areas where scheduled tribes live."
+    },
+    {
+     "term": "transhumance",
+     "meaning": "Seasonal movement of herders with animals between mountain and plain pastures."
+    }
+   ],
+   "explain": "Bharmaur is a notified tribal area in Chamba district of Himachal Pradesh. It has the Bharmaur and Holi tehsils and is home to the Gaddi tribe, who follow transhumance and speak Gaddiali. The region is surrounded by mountains: the Pir Panjal in the north and the Dhauladhar in the south. The river Ravi and its tributaries cut it into four divisions: Holi, Khani, Kugti and Tundah. Winters are freezing with snow. It is one of the most backward areas of the state. The tribal sub-plan of the Fifth Five Year Plan made it an Integrated Tribal Development Project area. The plan improved roads, schools, health care, water and electricity. Female literacy went up from 1.88 per cent (1971) to 65 per cent (2011).",
+   "remember": [
+    "ITDP: Integrated Tribal Development Project; Bharmaur was one of five in Himachal Pradesh.",
+    "Gaddis practise transhumance; now only about one-tenth of households do.",
+    "Female literacy: 1.88 per cent (1971) to 65 per cent (2011)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th - Integrated Tribal Development Project in Bharmour Region | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=sE3lHeGnB2s",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy206.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Cottage, small-scale and large-scale manufacturing",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "cottage industry",
+     "meaning": "The smallest manufacturing unit, run at home by a family with simple tools."
+    },
+    {
+     "term": "assembly line",
+     "meaning": "A production line where each worker or machine does one step in turn."
+    }
+   ],
+   "explain": "Manufacturing is classified by size, using capital, number of workers and volume of production. Household or cottage industries are the smallest. Artisans make daily-use goods at home with local materials, simple tools and family help. Products are used at home, sold locally or bartered. Small-scale manufacturing takes place in a workshop outside the home. It relies on local raw material, basic machines run by power, and semi-skilled workers. It gives employment and raises local buying power, so India, China, Indonesia and Brazil promote it. Large-scale manufacturing needs a large market, many raw materials, much energy, specialised workers, advanced technology, assembly-line production and large capital. It took shape over about two centuries, first in the UK, the north-east of the USA and Europe.",
+   "remember": [
+    "Cottage: home, family labour, simple tools. Small-scale: workshop, simple machines, semi-skilled labour.",
+    "Size is judged by capital invested, number of workers and volume of production.",
+    "Large-scale: assembly line, big capital, big market; it began in the UK, north-eastern USA, Europe."
+   ],
+   "example": "",
+   "video": {
+    "title": "Classification of Manufacturing Industries - Secondary Activities |Class 12 Geography Ch 5 (2023-24)",
+    "url": "https://www.youtube.com/watch?v=8xNkkrb6HY4",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "National Waterways",
+   "ch": 15,
+   "terms": [
+    {
+     "term": "inland waterway",
+     "meaning": "A river, canal, backwater or creek used to carry goods or people."
+    },
+    {
+     "term": "navigable",
+     "meaning": "Deep and wide enough for boats or ships to travel on safely."
+    }
+   ],
+   "explain": "Waterways are the cheapest transport and suit heavy, bulky goods. India has about 14,500 km of navigable waterways, but they carry only about 1 per cent of transport. Rivers lost ground to railways and roads, and water was diverted for irrigation. To develop them, the Inland Waterways Authority came up in 1986. The National Waterways Act, 2016 declared 111 national waterways, including the five declared earlier. NW-1 is the Ganga from Prayagraj to Haldia, 1,620 km. NW-2 is the Brahmaputra from Sadiya to Dhubri, 891 km. NW-3 is the West Coast Canal from Kottapuram to Kollam, 205 km. NW-4 covers stretches of the Godavari and Krishna with canals from Kakinada to Puducherry. NW-5 covers the Brahmani, Matai and Mahanadi delta channels with East Coast canals.",
+   "remember": [
+    "NW-1: Ganga, Prayagraj-Haldia, 1,620 km. NW-2: Brahmaputra, Sadiya-Dhubri, 891 km.",
+    "NW-3: Kottapuram-Kollam, 205 km (West Coast Canal).",
+    "National Waterways Act 2016 declared 111 national waterways."
+   ],
+   "example": "",
+   "video": {
+    "title": "National Waterways of India | Map & Tricks | By Dewashish Sir",
+    "url": "https://www.youtube.com/watch?v=fRha1mItdMc",
+    "source": "Current Affairs Updated"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy207.pdf"
+   ],
+   "check": true,
+   "check_why": "The waterways table is garbled in the PDF extract. NW-2 to NW-5 specifications were matched from the exercise question and the table text; verify the NW numbers against the printed book."
+  },
+  {
+   "name": "Trans-continental railways and rail transport",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "trans-continental railway",
+     "meaning": "A railway that runs across a continent and links its two ends."
+    },
+    {
+     "term": "rail head",
+     "meaning": "A major station from which several railway lines spread out."
+    }
+   ],
+   "explain": "Railways carry bulky goods and passengers over long distances. In the nineteenth century they were the most popular and quickest way to travel, and in the USA they opened up the interior to commercial grain farming, mining and manufacturing. Trans-continental railways run across a continent and link its two ends. The Trans-Siberian runs from St. Petersburg to Vladivostok. At 9,332 km, it is the world's longest double-tracked and electrified trans-continental railway. The Trans-Canadian runs from Halifax to Vancouver, 7,050 km. The Union and Pacific line joins New York and San Francisco. The Australian Trans-Continental runs from Perth to Sydney. The Orient Express runs from Paris to Istanbul. In South America, one trans-continental line joins Buenos Aires and Valparaiso across the Andes.",
+   "remember": [
+    "Trans-Siberian: St. Petersburg to Vladivostok, 9,332 km; longest double-tracked, electrified trans-continental line.",
+    "Trans-Canadian: Halifax to Vancouver; Trans-Australian: Perth to Sydney.",
+    "Map work: syllabus lists the terminal stations of the Trans-Siberian, Trans-Canadian, Trans-Australian lines."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th | Geography | Transport and Communication | Trans-Continental Railways | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=Rfr_IBKevt8",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Road transport",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "highway",
+     "meaning": "A metalled road that links distant places, built for fast, unbroken traffic."
+    },
+    {
+     "term": "traffic congestion",
+     "meaning": "Slow, jammed traffic when roads cannot cope with the number of vehicles."
+    }
+   ],
+   "explain": "Road transport is cheaper than rail over short distances. It gives door-to-door service, so freight by road is gaining importance. Roads are vital for trade and tourism. Quality differs greatly: developed countries have good roads everywhere, while many developing countries do not. The world has only about 15 million km of motorable roads, and North America holds 33 per cent of them. Highways are built with separate lanes, bridges and flyovers for uninterrupted traffic. Famous highways include the Trans-Canadian Highway from Vancouver to St. John's, the Alaskan Highway from Edmonton to Anchorage, the Pan-American Highway, the Stuart Highway from Darwin to Melbourne, and in India the Golden Quadrilateral. Cities suffer from traffic congestion, especially at rush hour.",
+   "remember": [
+    "Road transport is best for short distances and door-to-door delivery.",
+    "North America has the highest road density and most vehicles.",
+    "Stuart Highway links Darwin and Melbourne; Alaskan Highway links Edmonton and Anchorage."
+   ],
+   "example": "",
+   "video": {
+    "title": "Transport and Communication - Full Revision | Class 12 Geography Chapter 7 (2023-24)",
+    "url": "https://www.youtube.com/watch?v=uKTK3fIMYkk",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Border Roads Organisation",
+   "ch": 15,
+   "terms": [
+    {
+     "term": "border road",
+     "meaning": "A road laid along an international boundary, important for defence and for linking remote areas."
+    },
+    {
+     "term": "snow clearance",
+     "meaning": "Removing snow from roads so that traffic can move in high mountain regions."
+    }
+   ],
+   "explain": "The Border Roads Organisation, or BRO, was set up in May 1960. Its job is to speed up economic development and strengthen defence preparedness by building strategic roads along the northern and north-eastern boundary. It is a major construction agency. Border roads link remote areas with major cities and support defence. The BRO built the road joining Chandigarh, Manali and Leh, which runs at an average height of about 4,270 m. It also clears snow in high mountain areas. The Atal Tunnel, built by the BRO, is 9.02 km long in the Pir Panjal range at 3,000 m. It links Manali with the Lahaul-Spiti valley all year, whereas the valley used to be cut off for about six months of each year.",
+   "remember": [
+    "BRO was established in May 1960.",
+    "Chandigarh-Manali-Leh road runs at an average altitude of about 4,270 m.",
+    "Atal Tunnel: 9.02 km, Pir Panjal, links Manali with Lahaul-Spiti all year."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th - Transport and Communication | Border Roads | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=nlbwj-sIRqM",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "National highways: Golden Quadrilateral, corridors, Bharatmala",
+   "ch": 15,
+   "terms": [
+    {
+     "term": "National Highway",
+     "meaning": "A main road built and maintained by the Central Government for inter-state and defence movement."
+    },
+    {
+     "term": "economic corridor",
+     "meaning": "A major road route planned to carry freight and boost trade along its length."
+    }
+   ],
+   "explain": "National Highways are the main roads, built and kept up by the Central Government. They link state capitals, big cities, ports and railway junctions. They are only about 2 per cent of road length but carry about 40 per cent of road traffic. The National Highways Authority of India, set up in 1995, looks after them. The Golden Quadrilateral is a 5,846 km, 4 or 6 lane corridor joining Delhi, Mumbai, Chennai and Kolkata. The North-South corridor joins Srinagar and Kanniyakumari, 4,076 km long. The East-West corridor joins Silchar in Assam and Porbandar in Gujarat, 3,640 km long. Bharatmala Pariyojana plans about 26,000 km of economic corridors, with ring roads, bypasses and elevated corridors to ease city traffic.",
+   "remember": [
+    "GQ: Delhi-Mumbai-Chennai-Kolkata, 5,846 km. N-S: Srinagar-Kanniyakumari. E-W: Silchar-Porbandar.",
+    "NHAI was operationalised in 1995.",
+    "National Highways: 2 per cent of length, 40 per cent of road traffic."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th- Geography | Transport and Communication | Full Chapter Explanation | Book 2 | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=kINtbSdyTFc",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy207.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Waterways, shipping canals and sea routes",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "sea route",
+     "meaning": "A path across the ocean that ships regularly follow."
+    },
+    {
+     "term": "shipping canal",
+     "meaning": "A man-made waterway that links two seas or oceans and shortens ship journeys."
+    }
+   ],
+   "explain": "Water transport needs no route construction, and it is cheap because water has little friction. Ports are needed at both ends. Important sea routes include the North Atlantic route, also called the Big Trunk Route, which carries about a quarter of the world's foreign trade. Others are the South Atlantic, the Cape of Good Hope, the Mediterranean-Indian Ocean, and the North and South Pacific routes. The Suez Canal links the Mediterranean and Red Seas, between Port Said and Port Suez. It was built in 1869 and shortens trips between Europe and Asia. The Panama Canal joins the Atlantic and Pacific oceans through the Isthmus of Panama, from Panama City to Colon. Inland waterways include the Rhine, the Volga, the Danube, the Great Lakes-St. Lawrence Seaway and the Mississippi.",
+   "remember": [
+    "Suez: Mediterranean-Red Sea, 1869. Panama: Atlantic-Pacific, between Panama City and Colon.",
+    "North Atlantic route is the Big Trunk Route, about one-fourth of the world's foreign trade.",
+    "Syllabus map items: Suez Canal, Panama Canal, Rhine waterways, St. Lawrence Seaway."
+   ],
+   "example": "Sample paper 2026-27 shows a canal on a map and asks which two water bodies it connects and why it matters in trade.",
+   "video": {
+    "title": "Class 12th | Geography | Transport and Communication | Sea Routes | Digraj Sir | Social School",
+    "url": "https://www.youtube.com/watch?v=xuDJVkC9UlU",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Water pollution and Namami Gange",
+   "ch": 12,
+   "terms": [
+    {
+     "term": "effluent",
+     "meaning": "Liquid waste released by factories or homes into rivers or drains."
+    },
+    {
+     "term": "water-borne disease",
+     "meaning": "A disease, such as diarrhoea or hepatitis, caused by drinking contaminated water."
+    }
+   ],
+   "explain": "Water is polluted when unwanted substances such as microbes, chemicals and wastes make it unfit for use. Industries are the biggest source. Farm run-off with fertiliser and pesticide, and household sewage, add to it. In plains, rivers are used heavily and drains from fields, homes and factories flow into them. The Central Pollution Control Board monitors rivers at 507 stations. Organic and bacterial contamination is the main problem. The Yamuna is the most polluted river between Delhi and Etawah. Laws such as the Water Act, 1974 and the Environment Protection Act, 1986 were not well enforced. The Namami Gange Programme aims to clean the Ganga with sewage treatment, monitoring of industrial effluents, riverfront development, afforestation, Ganga Grams and public awareness.",
+   "remember": [
+    "Industry is the largest source of water pollution; main problem in rivers is organic and bacterial pollution.",
+    "Namami Gange: sewage treatment, effluent monitoring, riverfront, afforestation, Ganga Grams, awareness.",
+    "Yamuna is the most polluted between Delhi and Etawah."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th- Geographical Perspective on Selected Issues and Problems| Full Chapter | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=aU4-0KQeHUU",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy204.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy209.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Land degradation",
+   "ch": 11,
+   "terms": [
+    {
+     "term": "land degradation",
+     "meaning": "A temporary or permanent fall in the land's ability to produce crops."
+    },
+    {
+     "term": "alkalisation",
+     "meaning": "Build-up of alkaline salts in the soil that harms crops."
+    },
+    {
+     "term": "wasteland",
+     "meaning": "Land that is barren or unused and cannot easily be farmed."
+    }
+   ],
+   "explain": "Land degradation is a lasting or temporary fall in the productive capacity of land. If land is used again and again without care for its fertility, it degrades. Causes include soil erosion, waterlogging, salinisation and alkalisation. In irrigated areas, salinisation, alkalisation and waterlogging are serious. Heavy use of insecticides and pesticides builds toxic levels in the soil, and growing crops again and again with little rest ends natural fertilisation. Rainfed areas face water and wind erosion. Unchecked degradation can turn land into wasteland. Some wastelands, such as gullied land, desert sands and barren rock, come mainly from natural causes. Others, such as degraded forests, pastures and mining wastelands, come mainly from human action. A third group, such as waterlogged, marshy, saline and alkaline land, comes from both natural and human causes. Watershed management and community care of common land help.",
+   "remember": [
+    "Main forms: soil erosion, waterlogging, salinisation, alkalisation.",
+    "Irrigated areas: salinisation is the main form of degradation.",
+    "Wastelands: natural (gullies, sands, barren rock), mixed (waterlogged, saline), human-made (degraded forests, pastures, mines)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th |Geographical Perspective on Selected Issues & Problems| Land Degradation |Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=iLkaC2oz5TY",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy209.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Planning, target-area and sustainable development",
+   "ch": 14,
+   "terms": [
+    {
+     "term": "sectoral planning",
+     "meaning": "Planning for each sector of the economy, such as farming, power or transport."
+    },
+    {
+     "term": "target area planning",
+     "meaning": "Special plans for areas that stay backward, such as hill or drought-prone areas."
+    },
+    {
+     "term": "sustainable development",
+     "meaning": "Development that meets present needs without reducing what future generations can have."
+    }
+   ],
+   "explain": "There are two approaches to planning. Sectoral planning develops sectors such as agriculture, power and transport. Regional planning reduces differences between areas, because development is uneven over space. Target area planning gives special attention to backward areas, and target group planning to groups such as small and marginal farmers. Examples of area programmes are the Command Area Development, Drought Prone Area, Desert Development and Hill Area Development programmes. On 1 January 2015 the Planning Commission was replaced by NITI Aayog. The idea of sustainable development grew from concern about the environment. The Brundtland Commission's 1987 report, Our Common Future, defines it as development that meets present needs without harming future generations. It covers ecological, social and economic aspects.",
+   "remember": [
+    "Sectoral versus regional planning; target-area versus target-group programmes.",
+    "NITI Aayog replaced the Planning Commission on 1 January 2015.",
+    "Sustainable development: Brundtland report 'Our Common Future', 1987."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th | Planning & Sustainable Development in Indian Context | Full Chapter | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=I_6GkYajCE0",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy206.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Tourism and medical tourism",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "tourism",
+     "meaning": "Travel for recreation rather than business."
+    },
+    {
+     "term": "medical tourism",
+     "meaning": "Travelling abroad for medical treatment, often combined with a holiday."
+    },
+    {
+     "term": "outsourcing",
+     "meaning": "Handing a job to an outside firm to cut cost and raise efficiency."
+    }
+   ],
+   "explain": "Tourism is travel for recreation. It is the world's largest tertiary activity in jobs and revenue. It supports local jobs in hotels, transport and shops, and it grows infrastructure and craft industries. What attracts tourists? Climate: warm, sunny beaches in the Mediterranean, or snow for skiing. Landscape: mountains, lakes and coasts. History and art: castles, palaces and historic towns. Culture and economy: local customs and cheap services; home-stays, such as heritage homes in Goa and Coorg, are growing. Many tourist regions are seasonal. Medical tourism combines medical treatment with international travel. India has emerged as a leading country for it, and its world-class hospitals serve patients from abroad. Thailand, Singapore and Malaysia also benefit.",
+   "remember": [
+    "Tourism attractions: climate, landscape, history and art, culture and low costs.",
+    "Medical tourism: treatment plus travel; India is a leading destination.",
+    "Tourism is the world's largest tertiary activity."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th Tertiary and Quaternary Activities|Medical Services for Overseas Patients in India|Digraj",
+    "url": "https://www.youtube.com/watch?v=GLVj0kvCPXY",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "High-technology and modern manufacturing",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "high technology",
+     "meaning": "The latest generation of manufacturing, based on intensive research and development."
+    },
+    {
+     "term": "technopolis",
+     "meaning": "A regionally concentrated, self-sustained and highly specialised high-tech industrial area."
+    },
+    {
+     "term": "automation",
+     "meaning": "Production run by machines without human thinking during the process."
+    }
+   ],
+   "explain": "High-tech manufacturing applies intensive research and development to make advanced products. White-collar professionals form a large share of workers, and they outnumber production workers. Robots on assembly lines, computer-aided design, electronic controls and new chemicals and drugs are examples. High-tech landscapes have low, spaced-out buildings, not huge factories. Business parks for start-ups are part of regional plans. Technopolies are high-tech areas that are regionally concentrated, self-sustained and highly specialised. Two examples: Silicon Valley, close to San Francisco, and Silicon Forest, close to Seattle. Modern large-scale manufacturing also relies on specialised methods, complex machines, automation and innovation. It is unevenly spread and covers under 10 per cent of the world's land.",
+   "remember": [
+    "High-tech = research and development plus white-collar workers.",
+    "Examples of technopolies: Silicon Valley, Silicon Forest.",
+    "Modern manufacturing occupies under 10 per cent of the earth's land."
+   ],
+   "example": "",
+   "video": {
+    "title": "Concept of High Technology Industry - Secondary Activities | Class 12 Geography Ch 5 | CBSE 2024-25",
+    "url": "https://www.youtube.com/watch?v=qBIpvJcfb-A",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Communication networks in India",
+   "ch": 15,
+   "terms": [
+    {
+     "term": "INSAT",
+     "meaning": "India's multi-purpose satellite system for telecommunication, weather observation and other data."
+    },
+    {
+     "term": "IRS",
+     "meaning": "Indian Remote Sensing satellite system that collects data on natural resources."
+    }
+   ],
+   "explain": "Humans once used drums, smoke, runners and animals to send messages. The post office, telegraph, printing press, telephone and satellites made communication faster. The internet is the most advanced personal communication system. It gives email, information and e-commerce at low cost. Mass communication includes radio and television. Radio broadcasting began in India in 1923 with the Radio Club of Bombay. It became the Indian Broadcasting System in 1930, All India Radio in 1936 and Akashvani in 1957. Television began in the capital in 1959. In 1976 it became separate from AIR as Doordarshan. Indian satellites are grouped into INSAT, set up in 1983, and the Indian Remote Sensing system, which began in 1988. India has its own launch vehicle, the PSLV. The National Remote Sensing Centre is at Hyderabad.",
+   "remember": [
+    "Radio: 1923 Radio Club of Bombay; AIR 1936; Akashvani 1957.",
+    "Television began in 1959; Doordarshan separate from AIR in 1976.",
+    "Two satellite systems: INSAT (1983) and IRS (1988)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Transport and Communication | Communication Network | Class 12 Geography | Digraj Singh Rajput",
+    "url": "https://www.youtube.com/watch?v=8uxQdSsaVZc",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy207.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Air and noise pollution",
+   "ch": 17,
+   "terms": [
+    {
+     "term": "pollutant",
+     "meaning": "A substance that harms air, water or land."
+    },
+    {
+     "term": "smog",
+     "meaning": "Smoky fog over a city, caused by air pollution."
+    },
+    {
+     "term": "decibel",
+     "meaning": "The unit used to measure the loudness of sound."
+    }
+   ],
+   "explain": "Air pollution means adding dust, fumes, gas, smoke or vapour to the air in harmful amounts. The main sources are burning fossil fuels, mining and industry. They release oxides of sulphur and nitrogen, hydrocarbons, carbon monoxide, lead and asbestos. Air pollution causes breathing, nerve and circulatory diseases. It also causes urban smog and acid rain. Noise pollution is unbearable or uncomfortable sound. It comes from factories, construction, vehicles, aircraft, sirens and loudspeakers. Loudness is measured in decibels. The biggest nuisance is traffic noise. Noise depends on the place, and it falls as you move away from the source such as an industrial area, a busy road or an airport. It is a hazard in many big Indian cities.",
+   "remember": [
+    "Main air pollution sources: fossil fuel burning, mining, industry.",
+    "Effects: respiratory, nervous and circulatory diseases, smog, acid rain.",
+    "Noise is measured in decibels (dB); traffic noise is the biggest nuisance."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th | Geographical Perspective on Selected Issues and Problems | Air Pollution | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=o5ZNs4yYzpA",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy209.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Growth vs development; meaning of human development",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "growth",
+     "meaning": "A change in size or amount over time; it can be positive or negative."
+    },
+    {
+     "term": "economic growth",
+     "meaning": "A rise in a country's income or output over time."
+    },
+    {
+     "term": "human development",
+     "meaning": "Development that gives people more choices and better lives, with people at its centre."
+    }
+   ],
+   "explain": "Growth and development both describe change over time, but they are not the same. Growth is a change in size or amount. It can be positive (an increase) or negative (a decrease). Development is a change in quality, and it is always positive. Development needs positive growth, but positive growth does not always bring development. For example, if a city's population doubles from one lakh to two lakhs while its housing and basic services stay the same, the city has grown but not developed. For a long time a country's development was judged only by its economic growth. In the late 1980s and early 1990s, the South Asian economists Mahbub-ul-Haq and Amartya Sen put people at the centre. Dr Haq described human development as development that widens people's choices and improves their lives. A meaningful life is long, healthy and has a purpose. Sen saw greater freedom as the main aim of development.",
+   "remember": [
+    "Human development: Mahbub-ul-Haq's idea; people are central; choices and freedoms grow.",
+    "Growth: change in amount, positive or negative. Development: change in quality, always positive.",
+    "Mahbub-ul-Haq and Amartya Sen are the two economists to name."
+   ],
+   "example": "",
+   "video": {
+    "title": "Human Development | Geography | Class 12",
+    "url": "https://www.youtube.com/watch?v=Bm5ODFQsXzI",
+    "source": "Padhaku Vimaan"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy103.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy206.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Importance of transport and communication; air transport",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "transport network",
+     "meaning": "Places (nodes) joined together by routes (links) to form a pattern."
+    },
+    {
+     "term": "inter-continental air route",
+     "meaning": "A regular flight path between continents."
+    }
+   ],
+   "explain": "Resources, industries and markets are rarely in the same place. Transport, communication and trade connect producers with consumers. High living standards depend on them. Transport also helps defence and promotes unity among scattered people. In a well-managed system the modes of transport support each other. Air transport is the fastest but costly mode. It is preferred for long journeys and for valuable cargo. It reaches inaccessible areas and overcomes mountains, snow fields and deserts. It also has strategic value. Today any place on earth can be reached within 35 hours. Dense inter-continental air routes lie over eastern USA, western Europe and south-east Asia. The USA alone has 60 per cent of the world's airways. Africa, Asiatic Russia and South America lack air services.",
+   "remember": [
+    "Air transport: fastest, costly, best for valuable and perishable cargo and for reaching remote areas.",
+    "The USA has 60 per cent of the world's airways.",
+    "Air routes are dense over eastern USA, western Europe and south-east Asia."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th | Geography | Transport and Communications | Full Chapter Explanation | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=aoM7ZaixSSA",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Non-conventional energy and nuclear power",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "non-conventional energy",
+     "meaning": "Renewable energy such as solar, wind, geothermal, tidal and bio-energy."
+    },
+    {
+     "term": "nuclear energy",
+     "meaning": "Energy from uranium and thorium, used to make electricity."
+    },
+    {
+     "term": "monazite",
+     "meaning": "A sand mineral that is a source of thorium."
+    }
+   ],
+   "explain": "Coal, petroleum, natural gas and nuclear fuels are exhaustible. Sustainable energy comes from renewable sources: solar, wind, hydro, geothermal and biomass. They are spread more evenly and are friendlier to the environment. Nuclear power uses uranium, found in the Dharwar rocks, and thorium from monazite in the beach sands of Kerala and Tamil Nadu. The Atomic Energy Commission was set up in 1948. An Atomic Energy Institute set up at Trombay in 1954 was renamed the Bhabha Atomic Research Centre (BARC) in 1967. Nuclear plants are at Tarapur, Rawatbhata, Kalpakkam, Narora, Kaiga and Kakrapara. Solar potential is high in Gujarat and Rajasthan. Wind energy suits Rajasthan, Gujarat, Maharashtra and Karnataka. Geothermal energy is used at Manikaran in Himachal Pradesh. The west coast has tidal potential. Okhla in Delhi converts waste to energy.",
+   "remember": [
+    "Nuclear minerals: uranium and thorium (monazite, Kerala and Tamil Nadu coast).",
+    "Plants: Tarapur, Rawatbhata, Kalpakkam, Narora, Kaiga, Kakrapara.",
+    "Geothermal plant: Manikaran, Himachal Pradesh."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th - Geography-Mineral and Energy Resources | Non Conventional Energy Resources| Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=_WRycoSksVw",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Quaternary and quinary activities, outsourcing",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "quaternary activity",
+     "meaning": "A knowledge-based service involving research, development and the handling of information."
+    },
+    {
+     "term": "quinary activity",
+     "meaning": "The highest level of decision making by top executives and policy makers."
+    },
+    {
+     "term": "off-shoring",
+     "meaning": "Outsourcing work to another country."
+    }
+   ],
+   "explain": "Some services are knowledge oriented, and they form the quaternary and quinary sectors. Quaternary activities centre on collecting, producing and spreading information, and on research and development. They are not tied to resources or to a local market. Many jobs in advanced economies are in this knowledge sector. Quinary activities are at the top: senior executives, government officials, research scientists and legal or financial consultants take the key decisions. They are called gold collar professions. Outsourcing means handing work to an outside firm to raise efficiency and cut costs. When the work goes overseas it is called off-shoring. It has created call centres in India, China, the Philippines and elsewhere. Knowledge process outsourcing, or KPO, needs highly skilled workers, unlike BPO.",
+   "remember": [
+    "Quaternary = information and research; quinary = top decision makers (gold collar).",
+    "Outsourcing cuts costs; off-shoring moves work overseas.",
+    "KPO needs highly skilled workers and differs from BPO."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th - Tertiary and Quaternary Activities | Quaternary Activities | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=8oIkgB3JJsk",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Pipelines in India",
+   "ch": 15,
+   "terms": [
+    {
+     "term": "cross-country pipeline",
+     "meaning": "A pipeline that carries oil or gas over a long distance between regions."
+    },
+    {
+     "term": "gas grid",
+     "meaning": "A linked network of gas pipelines joining gas sources and users."
+    }
+   ],
+   "explain": "Pipelines are a convenient, efficient way to carry liquids and gases across long distances, and solids too once turned into slurry. In India, Oil India Limited was formed in 1959 for exploring, producing and transporting crude oil and natural gas. It built Asia's first cross-country pipeline, 1,157 km long, from the Naharkatiya oilfield in Assam to the Barauni refinery in Bihar. Later, in 1966, it was extended to Kanpur. GAIL (India) Ltd. was formed in 1984 to transport, process and sell natural gas. Its 1,700 km Hazira-Vijaipur-Jagdishpur pipeline joined the Mumbai High and Bassein gas fields to fertiliser, power and industrial centres in the west and north. India's gas pipelines grew from 1,700 km to 18,500 km, with a national gas grid planned.",
+   "remember": [
+    "First cross-country pipeline: Naharkatiya (Assam) to Barauni (Bihar), 1,157 km, built by OIL.",
+    "GAIL formed in 1984; HVJ pipeline is 1,700 km.",
+    "Pipelines can also carry solids as slurry."
+   ],
+   "example": "",
+   "video": {
+    "title": "Oil and Gas Pipelines - Transport and Communication | Class 12 Geography Chapter 7 | CBSE 2025-26",
+    "url": "https://www.youtube.com/watch?v=kgp2wWT4dAM",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy207.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Conservation of mineral resources",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "exhaustible resource",
+     "meaning": "A resource that cannot be replaced once it is used up."
+    },
+    {
+     "term": "scrap recycling",
+     "meaning": "Reusing old metal to make new metal."
+    }
+   ],
+   "explain": "Minerals are exhaustible. They take a very long time to form and cannot be replaced when needed. They are also unevenly spread, and good quality minerals are usually less in quantity than poor ones. For sustainable development we must protect them for future generations. Traditional use of resources makes much waste and harms the environment. Several steps help. Alternative energy, such as solar, wind, wave and geothermal power, can replace exhaustible fuels. Recycling scrap metals is important for copper, lead and zinc, where India's reserves are small. Using substitutes for scarce metals reduces their use. Exports of strategic and scarce minerals should be cut so that reserves last longer.",
+   "remember": [
+    "Minerals are exhaustible and unevenly distributed.",
+    "Conservation steps: recycle scrap, use substitutes, use alternative energy, limit exports.",
+    "Recycling matters most for copper, lead and zinc."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th - Geography-Mineral and Energy Resources | Conservation of Mineral Resources | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=8GGswMcILTs",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Water pollution and other environmental problems",
+   "ch": 17,
+   "terms": [
+    {
+     "term": "pollution",
+     "meaning": "Harm to the environment caused when human activities release waste, either as substances or as energy such as noise."
+    },
+    {
+     "term": "polluter pays",
+     "meaning": "The principle that those who cause pollution should pay to put it right."
+    }
+   ],
+   "explain": "Pollution comes from the release of waste substances and energy by human activity. It is classified as air, water, land and noise pollution. Water gets polluted by industrial, agricultural and cultural activities such as pilgrimages, fairs and tourism. Industry is the most significant contributor. Leather, pulp and paper, textile and chemical industries are major polluters. Fertilisers and pesticides run into rivers and seep into groundwater. Polluted water spreads diarrhoea, intestinal worms and hepatitis. About a quarter of communicable diseases in India are water-borne. Stretches of the Ganga below Kanpur and Varanasi, and the Yamuna from Delhi to its meeting with the Chambal, are badly polluted. Land pollution comes from garbage, untreated waste and chemical residues. The Daurala case shows how the polluter-pays idea and community effort can restore ecology.",
+   "remember": [
+    "Four types: air, water, land, noise pollution.",
+    "Industry is the largest source of water pollution; about one-fourth of communicable diseases are water-borne.",
+    "Daurala (near Meerut) is the 'polluter pays' case study."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th- Geographical Perspective on Selected Issues and Problems| Full Chapter | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=aU4-0KQeHUU",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy209.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Composition and direction of India's trade",
+   "ch": 16,
+   "terms": [
+    {
+     "term": "balance of trade",
+     "meaning": "The gap between the value of a country's exports and imports."
+    },
+    {
+     "term": "composition of trade",
+     "meaning": "The kinds of goods a country exports and imports."
+    },
+    {
+     "term": "direction of trade",
+     "meaning": "The countries and regions with which a country trades."
+    }
+   ],
+   "explain": "India's trade has changed a great deal. India's share in world trade is only about one per cent, yet it matters. Imports have stayed higher than exports. In exports, the share of farm products and manufactured goods has fallen, while petroleum products and other commodities have risen. Manufactured goods still made up 67.8 per cent of exports in 2021-22. Imports once meant foodgrains and capital goods. After the 1970s foodgrain imports stopped because of the Green Revolution. The 1973 energy crisis pushed up petroleum prices, and fertiliser and petroleum imports grew. Today edible oil, machinery, chemicals, pearls and stones, gold and silver are big imports. India trades with most regions. Most trade moves by sea and air, a little by land to Nepal, Bhutan, Bangladesh and Pakistan.",
+   "remember": [
+    "Manufactured goods were 67.8 per cent of exports in 2021-22.",
+    "Imports exceed exports, so the trade balance is negative.",
+    "India's share of world trade is about one per cent."
+   ],
+   "example": "",
+   "video": {
+    "title": "International Trade  Changing Pattern of the Composition of India’s Exports | Class 12 Geography",
+    "url": "https://www.youtube.com/watch?v=v7RPR9biyZc",
+    "source": "Digraj Singh Rajput"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy208.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Types of rural settlements",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "settlement",
+     "meaning": "A cluster of dwellings where people live."
+    },
+    {
+     "term": "hamlet",
+     "meaning": "A small unit of houses separated from the main village, with a local name."
+    }
+   ],
+   "explain": "Rural settlements are classified by the built-up area and the distance between houses. There are four types. Clustered settlements are compact groups of houses, found on fertile alluvial plains and in the north-east. Water scarcity in Rajasthan and defence needs in Bundelkhand and Nagaland also cause clustering. Semi-clustered settlements form when people cluster in a small part of a dispersed area, or when part of a compact village moves away, as in the Gujarat plain. Hamleted settlements split into several units with local names such as para, palli or dhani. They are common in the middle and lower Ganga plain and Chhattisgarh. Dispersed settlements are isolated huts or small hamlets on hills and in jungles, as in Meghalaya, Uttarakhand, Himachal Pradesh and Kerala.",
+   "remember": [
+    "Four types: clustered, semi-clustered, hamleted, dispersed.",
+    "Causes: physical features, cultural and ethnic factors, security.",
+    "Dispersed settlements appear in hilly and forested land."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Geography Chapter 4 | Types of Rural Settlement - Human Settlements (2025-26)",
+    "url": "https://www.youtube.com/watch?v=L4KmUsR0Xt0",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy202.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Water resources: availability, groundwater and use",
+   "ch": 12,
+   "terms": [
+    {
+     "term": "surface water",
+     "meaning": "Water in rivers, lakes, ponds and tanks."
+    },
+    {
+     "term": "groundwater",
+     "meaning": "Water stored below the ground that wells and tubewells can reach."
+    },
+    {
+     "term": "utilisable water",
+     "meaning": "The part of water that can actually be put to use."
+    }
+   ],
+   "explain": "India has just 2.45 per cent of the world's land area and over 17 per cent of its people, but only about 4 per cent of its water. Yearly rainfall and snow bring about 4,000 cubic km of water. The available surface and replenishable groundwater is 1,869 cubic km. Because of terrain and other limits, the usable amount is only 1,122 cubic km. Surface water is in rivers, lakes, ponds and tanks. The Ganga, Brahmaputra and Barak basins cover a third of the area but hold 60 per cent of surface water. Replenishable groundwater is about 432 cubic km. Groundwater use is very high in Punjab, Haryana, Rajasthan and Tamil Nadu, and low in Chhattisgarh, Odisha and Kerala. Agriculture takes 89 per cent of surface water and 92 per cent of groundwater used.",
+   "remember": [
+    "Utilisable water: 1,122 cubic km, out of 1,869 cubic km available.",
+    "Agriculture uses most water: 89 per cent surface, 92 per cent groundwater.",
+    "Groundwater use is highest in Punjab, Haryana, Rajasthan, Tamil Nadu."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Geography Chapter 6 | Water Resources Full Chapter Explanation (2022-23)",
+    "url": "https://www.youtube.com/watch?v=kcP38lUPYZg",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Plantation agriculture",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "plantation",
+     "meaning": "A large estate that grows one cash crop for sale, with heavy capital and managed scientifically."
+    },
+    {
+     "term": "monoculture",
+     "meaning": "Growing just one crop."
+    }
+   ],
+   "explain": "Plantation agriculture was brought by Europeans to their tropical colonies. It is profit-oriented and large scale. Its main features are large estates, heavy capital, managerial and technical support, scientific methods, single-crop specialisation, cheap labour and a good transport system linking estates to factories and export markets. Typical plantation crops include tea, coffee, cocoa and rubber, as well as cotton, oil palm, sugarcane, bananas and pineapples. In west Africa the French started cocoa and coffee estates, while the British started tea gardens in India and Sri Lanka, rubber in Malaysia, and sugarcane and bananas in the West Indies. Spanish and Americans invested in coconut and sugarcane in the Philippines. Today most plantations belong to governments or nationals of those countries.",
+   "remember": [
+    "Features: large estates, heavy capital, single crop, cheap labour, good transport.",
+    "Crops: tea, coffee, cocoa, rubber, plus cotton, oil palm, sugarcane, bananas.",
+    "Introduced by Europeans in tropical colonies."
+   ],
+   "example": "",
+   "video": {
+    "title": "Plantation Agriculture - Primary Activities | Class 12 Geography Chapter 4 (2023-24)",
+    "url": "https://www.youtube.com/watch?v=IJnqpCvAzRo",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Distribution and density of population in India",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "physiological density",
+     "meaning": "Total population divided by net cultivated area."
+    },
+    {
+     "term": "agricultural density",
+     "meaning": "Farm population divided by net cultivable area."
+    }
+   ],
+   "explain": "India's population was 1,210 million in 2011. The pattern is highly uneven. Uttar Pradesh has the largest share, followed by Maharashtra, Bihar and West Bengal. The national density was 382 persons per sq km in 2011, up from 117 in 1951. Density ranges from 17 in Arunachal Pradesh to 11,297 in Delhi. Among states, Bihar (1,102) and West Bengal (1,029) are very dense. The north Indian plains, deltas and coastal plains are crowded because of water, terrain and climate and an early history of settlement. The Himalayas and north-eastern hills have low density. Irrigation, minerals and transport have raised density in some formerly empty areas. Physiological and agricultural density show the pressure of people on cultivable land.",
+   "remember": [
+    "Density 2011: 382 persons per sq km; lowest Arunachal Pradesh (17); Delhi highest (11,297).",
+    "Highest density among states in the chapter: Bihar (1,102).",
+    "Dense: plains, deltas, coasts. Thin: Himalayas, north-east hills, deserts."
+   ],
+   "example": "Map link: the syllabus asks for the states with the highest and lowest population density (2011) on the India map.",
+   "video": {
+    "title": "Population: Distribution, Density, Growth and Composition - Full Chapter | Class 12 Geography Ch 1",
+    "url": "https://www.youtube.com/watch?v=zNnAbPw0SqQ",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Hunting and gathering",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "gathering",
+     "meaning": "Collecting edible plants and other forest products from the wild."
+    },
+    {
+     "term": "poaching",
+     "meaning": "Illegal hunting of wild animals."
+    }
+   ],
+   "explain": "Hunting and gathering are the oldest economic activities. Early humans lived on animals they hunted and plants they gathered. People in very cold and very hot climates survived by hunting. Early hunters used simple tools such as stones, twigs and arrows, so few animals were killed. Poaching has now made many species endangered or extinct, and hunting is banned in India. Gathering is done in harsh climates by primitive societies, with little capital and low technology. The yield per person is low and there is little surplus. Gathering is found in high-latitude areas such as northern Canada, northern Eurasia and southern Chile, and in low-latitude areas such as the Amazon Basin, tropical Africa and interior south-east Asia. Gathering has little future, because synthetic products replace its goods.",
+   "remember": [
+    "Gathering areas: high latitudes (northern Canada, northern Eurasia, southern Chile); low latitudes (Amazon, tropical Africa, northern Australia, interior south-east Asia).",
+    "Low capital, low technology, low yield, little or no surplus.",
+    "Syllabus map item: areas of subsistence gathering (Fig. 4.2)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Hunting and Gathering - Primary Activities | Class 12 Geography Chapter 4 (2023-24)",
+    "url": "https://www.youtube.com/watch?v=eMAKM3PmCU0",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Urban settlements: evolution and functional classification of towns",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "urban settlement",
+     "meaning": "A compact, larger settlement whose people do non-farm work such as industry, trade and administration."
+    },
+    {
+     "term": "garrison town",
+     "meaning": "A town that grew as a military base."
+    }
+   ],
+   "explain": "Urban settlements are compact and large, and their people do non-farm work. By origin, Indian towns are ancient, medieval or modern. Ancient towns, such as Varanasi, Prayagraj, Patna and Madurai, are more than 2,000 years old and were religious or cultural centres. Medieval towns, such as Delhi, Hyderabad, Jaipur, Lucknow, Agra and Nagpur, grew as headquarters of kingdoms. Modern towns were developed by Europeans, such as Surat and Daman, and Mumbai, Chennai and Kolkata. Towns are also classified by function: administrative (Chandigarh), industrial (Jamshedpur), transport (Kandla), commercial (Kolkata), mining (Raniganj), garrison or cantonment (Ambala), educational (Roorkee), religious (Varanasi) and tourist (Shimla). Big cities become multi-functional.",
+   "remember": [
+    "By origin: ancient, medieval, modern.",
+    "By function: administrative, industrial, transport, commercial, mining, garrison, educational, religious, tourist.",
+    "Large cities become multi-functional, not one-function."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Geography Chapter 4 | Functional Classification of Towns - Human Settlements (2025-26)",
+    "url": "https://www.youtube.com/watch?v=GU670zHrp74",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy202.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Nomadic herding and commercial livestock rearing",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "pastoral nomadism",
+     "meaning": "A way of life where herders move with their animals in search of pasture and water."
+    },
+    {
+     "term": "ranch",
+     "meaning": "A large fenced livestock farm divided into parcels for grazing."
+    },
+    {
+     "term": "transhumance",
+     "meaning": "Seasonal movement between plains and mountain pastures."
+    }
+   ],
+   "explain": "In nomadic herding, herders get food, clothes, shelter, tools and transport from their animals. They move with their livestock in search of pasture and water. The main regions are North Africa to Central China, the Eurasian tundra and parts of south-west Africa and Madagascar. Transhumance is the seasonal move between plain and mountain pastures, as done by Gujjars, Bakarwals, Gaddis and Bhotiyas. Commercial livestock rearing is organised and capital intensive. It is done on permanent fenced ranches, with only one type of animal such as sheep or cattle. The number of animals is kept within the pasture's carrying capacity. Meat, wool and hides are processed and exported. New Zealand, Australia, Argentina, Uruguay and the USA are leading regions.",
+   "remember": [
+    "Nomadic herding: subsistence, moving; commercial rearing: ranches, scientific, for export.",
+    "Transhumance: Gujjars, Bakarwals, Gaddis, Bhotiyas in the Himalayas.",
+    "Map items: areas of nomadic herding (Fig. 4.4) and commercial livestock rearing (Fig. 4.6)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Primary Activities - Full Chapter Explanation | Class 12 Geography Chapter 5 | 2022-23",
+    "url": "https://www.youtube.com/watch?v=M-_Z5Xl9HTM",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Dryland, rainfed and irrigated farming",
+   "ch": 11,
+   "terms": [
+    {
+     "term": "irrigation",
+     "meaning": "Supplying water to crops by artificial means."
+    },
+    {
+     "term": "protective irrigation",
+     "meaning": "Irrigation that gives extra water to guard crops against shortage of rain."
+    },
+    {
+     "term": "barani",
+     "meaning": "Another name for rainfed farming."
+    }
+   ],
+   "explain": "On the basis of the main source of moisture, farming is irrigated or rainfed (barani). Irrigation can be protective or productive. Protective irrigation gives extra water in addition to rain, to guard crops against a shortage, and so spreads moisture over the largest possible area. Productive irrigation gives enough water for high yields, so more water per unit of land is used. Rainfed farming is of two kinds. Dryland farming is mostly in regions with less than 75 cm of annual rainfall. Hardy crops that resist drought, such as ragi, bajra, moong, gram and guar, are grown, along with soil-moisture conservation and rainwater harvesting. In wetland farming, rainfall in the rainy season is more than the soil needs, so crops that need plenty of water, such as rice, jute and sugarcane, are grown. Floods and erosion are risks.",
+   "remember": [
+    "Irrigated farming: protective or productive. Rainfed farming: dryland or wetland.",
+    "Dryland: under about 75 cm rain; ragi, bajra, moong, gram, guar.",
+    "Wetland: rice, jute, sugarcane; flood and erosion risks."
+   ],
+   "example": "",
+   "video": {
+    "title": "Types of Farming - Rainfed and Irrigated Farming - Class 12 Geography",
+    "url": "https://www.youtube.com/watch?v=hzrVQdfzG18",
+    "source": "Lucky Education"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Mining: methods and conditions",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "ore",
+     "meaning": "A rock from which a metal can be extracted."
+    },
+    {
+     "term": "open-cast mining",
+     "meaning": "Surface mining, done by digging down from the top; also called strip mining."
+    },
+    {
+     "term": "shaft mining",
+     "meaning": "Underground mining through vertical shafts and galleries."
+    }
+   ],
+   "explain": "Mining profit depends on two kinds of factors. Physical factors are the size, grade and mode of occurrence of the deposit. Economic factors are the demand for the mineral, the technology used, the capital for infrastructure, and labour and transport costs. There are two methods. Surface or open-cast mining is the easiest and cheapest way to take minerals near the surface. The overhead cost is low and the output is large and fast. When the ore is deep, underground or shaft mining is used. Vertical shafts are sunk, and galleries spread from them. It needs special lifts, drills, haulage vehicles and ventilation. It is risky because of poisonous gases, fires, floods and cave-ins. Developed countries are leaving mining, and developing countries are taking it up.",
+   "remember": [
+    "Mining factors: physical (size, grade, occurrence) and economic (demand, technology, capital, labour, transport).",
+    "Open-cast is cheap and fast; shaft mining is for deep ore and is risky.",
+    "Developing countries are becoming more important in mining."
+   ],
+   "example": "",
+   "video": {
+    "title": "Mining - Primary Activities | Class 12 Geography Chapter 1 (2023-24)",
+    "url": "https://www.youtube.com/watch?v=L9zqJteBfMM",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Conventional energy: coal, petroleum, refineries",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "fossil fuel",
+     "meaning": "Fuel formed from buried plants and animals, such as coal, petroleum and natural gas."
+    },
+    {
+     "term": "refinery",
+     "meaning": "A plant that cleans and separates crude oil into useful products."
+    },
+    {
+     "term": "lignite",
+     "meaning": "A brown, soft form of coal."
+    }
+   ],
+   "explain": "Coal, petroleum and natural gas are conventional energy sources, and they are exhaustible. Coal is used for thermal power and for smelting iron ore. About 80 per cent of India's coal is bituminous and non-coking. The most important Gondwana coalfields lie in the Damodar valley: Raniganj, Jharia, Bokaro, Giridih and Karanpura. Jharia is the largest field, followed by Raniganj. The Godavari, Mahanadi and Sone valleys also have coal. Lignite occurs in Tamil Nadu. Petroleum is found in tertiary sedimentary rocks. The Oil and Natural Gas Commission started in 1956. Oil fields are in Assam (Digboi, Naharkatiya, Moran), Gujarat and Mumbai High, which began producing in 1976. Crude oil must be refined. Refineries are field-based, such as Digboi, or market-based, such as Barauni. Natural gas is found with petroleum.",
+   "remember": [
+    "Jharia is the largest coalfield, then Raniganj; the main Gondwana coalfields are in the Damodar valley.",
+    "Oil: Assam, Gujarat, Mumbai High; refinery types: field-based (Digboi), market-based (Barauni).",
+    "Map items: coal mines Jharia, Bokaro, Raniganj, Neyveli; refineries Mathura, Jamnagar, Barauni."
+   ],
+   "example": "",
+   "video": {
+    "title": "Mineral and Energy Resources | Geography | Digraj Singh Rajput | Social School",
+    "url": "https://www.youtube.com/watch?v=00uADKQd1KQ",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy205.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "World Trade Organization",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "tariff",
+     "meaning": "A tax on imported goods."
+    },
+    {
+     "term": "GATT",
+     "meaning": "General Agreement on Tariffs and Trade, formed in 1948 to reduce trade barriers."
+    }
+   ],
+   "explain": "GATT was formed in 1948 by some countries to reduce tariffs and other trade barriers. In 1994 members decided on a permanent body to promote free and fair trade, and from 1 January 1995 GATT became the World Trade Organisation. It is the sole international body that deals with global trade rules between nations. It sets the rules, and it settles disputes between members. Its scope includes services like telecommunication and banking, and intellectual property rights. Its headquarters are in Geneva, Switzerland. India is a founder member, and 166 countries were members in December 2024. Critics say free trade does not make ordinary people richer, widens the gap between rich and poor, and ignores health, workers' rights, child labour and the environment.",
+   "remember": [
+    "GATT 1948 became WTO on 1 January 1995; headquarters in Geneva.",
+    "WTO sets trade rules, settles disputes, covers services and intellectual property.",
+    "India is a founder member."
+   ],
+   "example": "",
+   "video": {
+    "title": "World Trade Organization | International Trade| Class 12 Geography 2023-24",
+    "url": "https://www.youtube.com/watch?v=SI3n7-wYKPk",
+    "source": "Digraj Singh Rajput"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Bases of international trade",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "comparative advantage",
+     "meaning": "A country's ability to make a good while giving up less of other goods than another country would."
+    },
+    {
+     "term": "specialisation",
+     "meaning": "Focusing on producing particular goods or services."
+    }
+   ],
+   "explain": "International trade exists because countries specialise in what they produce best, and this brings benefits for all partners. Several bases decide what and how much is traded. First, differences in national resources: geology, relief, soil and climate vary, so countries have different minerals, crops and animals. Second, population factors: culture creates special crafts, a large population often trades mostly inside its own borders, and the standard of living decides demand for imports. Third, the stage of economic development: farm countries trade farm goods for manufactures, while industrial countries sell machinery and buy food and raw materials. Fourth, foreign investment helps developing countries build mining and heavy industry. Fifth, transport: better rail, sea and air transport and refrigeration expanded trade.",
+   "remember": [
+    "Five bases: resources, population, stage of development, foreign investment, transport.",
+    "Trade rests on specialisation, comparative advantage, and goods that can be moved.",
+    "Better transport and refrigeration widened trade."
+   ],
+   "example": "",
+   "video": {
+    "title": "Basics of International Trade | International Trade | Class 12 Geography 2023-24",
+    "url": "https://www.youtube.com/watch?v=yGyi_94ot74",
+    "source": "Digraj Singh Rajput"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Watershed management case studies",
+   "ch": 12,
+   "terms": [
+    {
+     "term": "watershed management",
+     "meaning": "Careful management and conservation of surface and groundwater, such as preventing run-off and recharging wells."
+    },
+    {
+     "term": "percolation tank",
+     "meaning": "A tank built to let water soak into the ground and recharge groundwater."
+    }
+   ],
+   "explain": "Watershed management means managing and saving surface and groundwater. It stops run-off, stores water and recharges groundwater through percolation tanks and recharge wells. In a wider sense it includes the wise use of land, water, plants, animals and people in a watershed, and it succeeds only with community participation. Haryali is a central project run by gram panchayats. In Ralegan Siddhi, Ahmadnagar, Maharashtra, villagers repaired a leaking tank, banned open grazing and water-hungry sugarcane, and worked as a community. Water became adequate. In Jhabua, Madhya Pradesh, watershed programmes with community care of common land cut degradation. Andhra Pradesh's Neeru-Meeru programme and the Arvary Pani Sansad of Alwar built johads and check dams. Tamil Nadu made rooftop harvesting compulsory.",
+   "remember": [
+    "Watershed management needs people's participation to succeed.",
+    "Case studies: Ralegan Siddhi (Maharashtra) and Jhabua (Madhya Pradesh).",
+    "Programmes: Haryali, Neeru-Meeru, Arvary Pani Sansad."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Geography Chapter 6 | Watershed Management - Water Resources (2025-26)",
+    "url": "https://www.youtube.com/watch?v=xkPtS_K11J0",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy204.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy209.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Types of ports and airports",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "hinterland",
+     "meaning": "The inland area served by a port."
+    },
+    {
+     "term": "entrepot",
+     "meaning": "A port where goods from many countries are collected for re-export."
+    }
+   ],
+   "explain": "Ports are classified in three ways. By cargo, industrial ports handle bulk goods such as grain, ore and oil. Commercial ports handle packaged and manufactured goods and passengers. Comprehensive ports handle both bulk and general cargo, and most great ports are of this kind. By location, inland ports lie away from the coast on a river or canal, such as Manchester or Kolkata. Out ports are built away from the parent port for large ships. By function, oil ports handle oil. Ports of call, such as Aden and Singapore, began as stops for refuelling. Packet stations carry passengers and mail across short water gaps, such as Dover and Calais. Entrepot ports re-export goods, such as Singapore, and naval ports serve warships. Airports are nodes of the air network, often in industrialised countries.",
+   "remember": [
+    "By cargo: industrial, commercial, comprehensive. By location: inland, out ports.",
+    "By function: oil, ports of call, packet stations, entrepot, naval ports.",
+    "Map items: major world sea ports and airports from the syllabus list."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th | Geography | Transport and Communications | Full Chapter Explanation | Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=aoM7ZaixSSA",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy108.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Demographic transition theory",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "demographic transition",
+     "meaning": "A shift over time from many births and deaths to few births and deaths as a society develops."
+    },
+    {
+     "term": "fertility",
+     "meaning": "The level of births among women in a population."
+    }
+   ],
+   "explain": "Demographic transition theory describes and predicts the future population of an area. It says that a population shifts from many births and many deaths to few births and few deaths as a society moves from rural, farming and unlettered to urban, industrial and literate. The changes come in stages, called the demographic cycle. In the first stage, fertility and mortality are both high, so growth is slow. Epidemics and uncertain food keep deaths high. Most people farm, and large families are an asset. In the second stage, fertility stays high at first and then falls. Mortality drops because of better sanitation and health. The gap between births and deaths makes the net addition to population large. In the last stage, both fall, and population is stable or grows slowly.",
+   "remember": [
+    "Stage I: high births, high deaths, slow growth.",
+    "Stage II: deaths fall first, so growth is rapid; fertility falls later.",
+    "Stage III: low births and low deaths; population stable or slowly growing."
+   ],
+   "example": "",
+   "video": {
+    "title": "Demographic Transition - The World Population | Unit 2 Class 12 Geography (2023-24)",
+    "url": "https://www.youtube.com/watch?v=FmFJbQlwj-A",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Water conservation and rainwater harvesting",
+   "ch": 12,
+   "terms": [
+    {
+     "term": "rainwater harvesting",
+     "meaning": "Catching and storing rain for later use or to recharge groundwater."
+    },
+    {
+     "term": "recycling of water",
+     "meaning": "Treating and using water again."
+    }
+   ],
+   "explain": "Fresh water is getting scarcer while demand rises, so we must save and manage it well. Ways to conserve include preventing pollution, watershed development, rainwater harvesting, recycling and reuse of water, and the conjunctive use of different water sources. Rainwater harvesting captures rain and stores it, or sends it to recharge groundwater. It is low cost and friendly to nature. It can be done on rooftops and open spaces. It raises the water table, improves groundwater quality, and reduces floods and soil erosion. In Rajasthan, people build a kund or tanka, a covered underground tank, near homes. Recycling reuses water, for example bath water for gardening. National schemes include the Pradhan Mantri Krishi Sinchayee Yojana, the National Water Policy 2012 and Jal Kranti Abhiyan.",
+   "remember": [
+    "Rainwater harvesting: low cost, raises groundwater, cuts floods and erosion.",
+    "Rajasthan structure: kund or tanka, a covered underground tank.",
+    "Other measures: recycling and reuse, watershed development, preventing pollution."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Geography Chapter 6 | Rainwater Harvesting - Water Resources (2025-26)",
+    "url": "https://www.youtube.com/watch?v=r3h01QzKTkY",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy204.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Pillars of human development",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "equity",
+     "meaning": "Equal access to opportunities for everyone."
+    },
+    {
+     "term": "empowerment",
+     "meaning": "Having the power to make choices, which grows with freedom and capability."
+    }
+   ],
+   "explain": "The idea of human development rests on four pillars: equity, sustainability, productivity and empowerment. Equity means equal access to opportunities, whatever a person's gender, race, income or caste. Often this does not happen. Sustainability means that opportunities continue. Each generation must leave the same opportunities to the next, so every environmental, financial and human resource must be used with the future in mind. Productivity here means human labour productivity. It must be enriched by building people's capabilities, since people are the real wealth of nations. Empowerment means having the power to make choices. It comes from more freedom and capability, and it needs good governance and people-oriented policies. The empowerment of disadvantaged groups is especially important.",
+   "remember": [
+    "Four pillars: equity, sustainability, productivity, empowerment.",
+    "Equity: equal opportunity irrespective of gender, race, income or caste.",
+    "Sustainability: each generation must pass on the same opportunities."
+   ],
+   "example": "",
+   "video": {
+    "title": "The Four Pillars of Human Development - Human Development | Class 12 Geography Chapter 3 (2023-24)",
+    "url": "https://www.youtube.com/watch?v=5B5JX1C0Kuw",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Nature, scope and approaches of human geography",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "human geography",
+     "meaning": "The study of how human societies and the earth's surface are related to each other."
+    },
+    {
+     "term": "areal differentiation",
+     "meaning": "Studying what makes each region unique and different from others."
+    },
+    {
+     "term": "quantitative revolution",
+     "meaning": "A phase of using computers and statistics to find mappable patterns of human activity."
+    }
+   ],
+   "explain": "Human geography studies the relationship between the natural world and the human world. Ratzel called it a synthetic study of human societies and the earth's surface. Semple stressed the changing relationship between humans and the earth. It is inter-disciplinary, so it links with other social sciences. Its main fields are social, urban, political, population, settlement and economic geography. Each field has sub-fields, such as cultural geography, electoral geography and the geography of agriculture. Its approaches developed in stages. First came exploration and description in the early colonial period. Then came regional analysis in the later colonial period. From the 1930s through the inter-war years the focus was areal differentiation. From the late 1950s to the late 1960s it was spatial organisation, or the quantitative revolution. In the 1970s humanistic, radical and behavioural schools appeared, and post-modernism followed in the 1990s.",
+   "remember": [
+    "Stages: exploration, regional analysis, areal differentiation, spatial organisation, humanistic-radical-behavioural schools, post-modernism.",
+    "Quantitative revolution: late 1950s to late 1960s.",
+    "Human geography is inter-disciplinary: it has sub-fields linked to other social sciences."
+   ],
+   "example": "",
+   "video": {
+    "title": "Human Geography: Nature And Scope Full Chapter |Class 12 Geography Chapter 1 | CBSE NCERT (2022-23)",
+    "url": "https://www.youtube.com/watch?v=lsp7oXb7b7w",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Adolescents, youth and skill policy",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "adolescent",
+     "meaning": "A young person aged 10 to 19 years."
+    },
+    {
+     "term": "skill development",
+     "meaning": "Training people in job skills so they can earn and contribute."
+    }
+   ],
+   "explain": "India's adolescents, aged 10 to 19, were about 20.9 per cent of the population in 2011. Of them, 52.7 per cent were male and 47.3 per cent female. They are a youthful population with great potential, but they are vulnerable if not guided well. Their challenges include early marriage, illiteracy, especially among girls, school dropouts, poor nutrition, high maternal mortality among adolescent mothers, HIV and AIDS, disability, drug abuse, alcoholism and juvenile delinquency. The government has taken steps. The National Youth Policy of 2014 aims to empower youth to reach their full potential, and it defines youth as people aged 15 to 29. The National Policy for Skill Development and Entrepreneurship, 2015, provides an umbrella for all skilling activities and links skilling with demand.",
+   "remember": [
+    "Adolescents: ages 10-19, 20.9 per cent of India's population (2011).",
+    "National Youth Policy 2014 defines youth as ages 15-29.",
+    "National Policy for Skill Development and Entrepreneurship: 2015."
+   ],
+   "example": "",
+   "video": {
+    "title": "Population: Distribution, Density, Growth and Composition - Full Chapter | Class 12 Geography Ch 1",
+    "url": "https://www.youtube.com/watch?v=zNnAbPw0SqQ",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Land use categories and changes",
+   "ch": 11,
+   "terms": [
+    {
+     "term": "net sown area",
+     "meaning": "The physical area of land where crops are sown and then harvested."
+    },
+    {
+     "term": "current fallow",
+     "meaning": "Land left uncultivated for one year or less, to rest."
+    },
+    {
+     "term": "culturable wasteland",
+     "meaning": "Land left fallow for more than five years that can be brought back into use."
+    }
+   ],
+   "explain": "Land revenue records show nine land-use categories: forests; barren and wasteland; land put to non-agricultural uses; permanent pastures and grazing lands; miscellaneous tree crops and groves; culturable wasteland; current fallow; fallow other than current fallow; and net area sown. They add up to the reporting area, which differs a little from the geographical area fixed by the Survey of India. Between 1950-51 and 2019-20 five categories increased: forests, non-agricultural use, pastures, current fallow and net sown area. Non-agricultural use rose fastest, as industry, services and settlements expanded. The forest share rose because more area was demarcated, not because forest cover grew. Barren land, culturable wasteland, tree crops and older fallow declined, as pressure on land increased.",
+   "remember": [
+    "Nine categories add up to the reporting area, not the geographical area.",
+    "Fastest increase: land under non-agricultural uses.",
+    "Forest share rose because of more demarcated area, not more actual forest."
+   ],
+   "example": "",
+   "video": {
+    "title": "Land Use Categories  - Land Resources and Agriculture | Class 12 Geography",
+    "url": "https://www.youtube.com/watch?v=SJu9Xhwki9w",
+    "source": "Lucky Education"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Balance of trade",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "exports",
+     "meaning": "Goods and services a country sells to other countries."
+    },
+    {
+     "term": "imports",
+     "meaning": "Goods and services a country buys from other countries."
+    }
+   ],
+   "explain": "Balance of trade records the value of the goods and services a country imports and exports. If imports are worth more than exports, the balance is negative, or unfavourable. If exports are worth more than imports, the balance is positive, or favourable. A negative balance means the country pays more for what it buys than it earns from what it sells. In the long run this can use up its financial reserves. Balance of trade and balance of payments both have serious effects on a country's economy. For India, the value of imports has stayed higher than the value of exports over the years, so its trade balance has been negative. Table 8.1 in Chapter 8 of the other textbook, India: People and Economy, shows this.",
+   "remember": [
+    "Exports > imports: favourable (positive) balance. Imports > exports: unfavourable (negative).",
+    "A long negative balance can drain financial reserves.",
+    "India's imports have been higher than its exports."
+   ],
+   "example": "A country exports goods worth 80 units and imports goods worth 100 units. Balance of trade = 80 − 100 = −20, which is unfavourable.",
+   "video": {
+    "title": "Balance of Trade | International Trade | Class 12 Geography 2023-24",
+    "url": "https://www.youtube.com/watch?v=wC4fuH_Os40",
+    "source": "Digraj Singh Rajput"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy108.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy208.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Subsistence, grain and co-operative farming",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "shifting cultivation",
+     "meaning": "Clearing a forest patch by fire, farming it a few years, then moving on; also called slash and burn."
+    },
+    {
+     "term": "subsistence agriculture",
+     "meaning": "Farming in which almost all that is grown is eaten by the farming family or area."
+    },
+    {
+     "term": "collective farming",
+     "meaning": "Farming based on social ownership and shared labour, such as the Kolkhoz in the former Soviet Union."
+    }
+   ],
+   "explain": "Subsistence agriculture is of two kinds. Primitive subsistence, or shifting cultivation, clears forest with fire, farms small patches with simple tools for three to five years, then moves. It has local names: jhuming, milpa and ladang. Intensive subsistence agriculture is found in crowded monsoon Asia. It is dominated by wet paddy, or by wheat, soyabean, barley and sorghum where rice is not possible. Extensive commercial grain farming is mechanised, covers large farms and gives high yield per person but low per acre. It occurs on the Eurasian steppes, Canadian and American Prairies, Argentine Pampas, South African Velds, Australian Downs and New Zealand's Canterbury Plains. In co-operative farming farmers pool resources voluntarily, as in Denmark. Collective farming means social ownership.",
+   "remember": [
+    "Shifting cultivation names: jhuming (India), milpa (Central America), ladang (Indonesia, Malaysia).",
+    "Commercial grain farming areas: steppes, Prairies, Pampas, Velds, Downs, Canterbury Plains.",
+    "Co-operative farming succeeded in Denmark; collective farming is the Kolkhoz."
+   ],
+   "example": "Map link: the syllabus asks for the major areas of extensive commercial grain farming of the world (Fig. 4.12).",
+   "video": {
+    "title": "Agriculture: Subsistence Agriculture - Primary Activities | Class 12 Geography Chapter 4 (2023-24)",
+    "url": "https://www.youtube.com/watch?v=xJoRwhZ4q-8",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Free trade and dumping",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "free trade",
+     "meaning": "Trade with barriers such as tariffs brought down, so goods from everywhere compete freely."
+    },
+    {
+     "term": "dumping",
+     "meaning": "Selling a good in two countries at prices that differ for reasons unrelated to cost."
+    }
+   ],
+   "explain": "Free trade, or trade liberalisation, means opening economies to trade by bringing down barriers like tariffs. Goods and services from anywhere then compete with local products. Supporters see benefits. But globalisation with free trade can hurt developing countries when the conditions imposed on them are unfair. The chapter argues that free trade should do more than open markets to rich countries; countries should also be free to shield their home markets from foreign goods. Dumping means selling the same commodity in two countries at prices that differ for reasons other than cost. Dumped goods are cheap, and they can harm local producers, so countries need to be careful. It is a growing concern in trade between nations.",
+   "remember": [
+    "Free trade = lower trade barriers such as tariffs.",
+    "Dumping = selling at different prices in two countries for reasons not linked to cost.",
+    "Dumping can harm domestic producers."
+   ],
+   "example": "",
+   "video": {
+    "title": "Case For Free Trade | International Trade  | Class 12 Geography 2023-24",
+    "url": "https://www.youtube.com/watch?v=HCkqcZ8Not4",
+    "source": "Digraj Singh Rajput"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Unreadable or outside the chapter list",
+   "ch": 0,
+   "terms": [],
+   "explain": "This heading is not a topic in the current chapter list, so there is nothing to explain here; please check the CBSE syllabus.",
+   "remember": [],
+   "example": "",
+   "video": null,
+   "based_on": [],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Gender and human development",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "gender",
+     "meaning": "The social roles and differences linked to being male, female or transgender, not only biological ones."
+    },
+    {
+     "term": "equity",
+     "meaning": "Equal access to opportunities for all."
+    }
+   ],
+   "explain": "Equity, one of the pillars of human development, means equal opportunity regardless of gender. Often it is missing. In India many women and people from backward groups drop out of school, so their choices are limited. If a community does not stress girls' schooling, young women lose career choices and other chances later. The chapter on Indian population explains that society treats male, female and transgender differences as natural. In reality, social roles reinforce them, and they become the basis of discrimination. Girls and women face denial of education, jobs, political representation and equal pay. Leaving out over half the population is a serious handicap for development. The government's Beti Bachao Beti Padhao campaign tackles child sex ratio decline and discrimination.",
+   "remember": [
+    "Equity means equal access to opportunity, whatever the gender.",
+    "Beti Bachao Beti Padhao: campaign against gender discrimination and the falling child sex ratio.",
+    "Education is the main way to widen girls' choices."
+   ],
+   "example": "",
+   "video": {
+    "title": "Human Development Class 12 Geography One Shot | Rapid Revision 2024-25",
+    "url": "https://www.youtube.com/watch?v=BtPo8Mu5O4g",
+    "source": "The Twin Bros - Humanities Ka Ghar"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy103.pdf",
+    "https://ncert.nic.in/textbook/pdf/legy201.pdf"
+   ],
+   "check": true,
+   "check_why": "The chapter's own section on gender and human development is not in the readable PDF text. This entry combines the equity pillar from chapter 3 with the gender part of the India population chapter. Check against the printed book."
+  },
+  {
+   "name": "Urban waste disposal",
+   "ch": 17,
+   "terms": [
+    {
+     "term": "solid waste",
+     "meaning": "Old and used items thrown away, such as metal, glass, plastic and ash."
+    },
+    {
+     "term": "landfill",
+     "meaning": "Low-lying land used for dumping solid waste."
+    }
+   ],
+   "explain": "Cities are crowded, with poor facilities, and they produce large amounts of solid waste. This waste comes from homes and from industry or commerce. Household waste goes to public land or to contractors' sites. Industrial waste is collected and sent to low-lying landfill areas. Huge amounts of ash and debris come from industries, thermal power plants and building work. In big cities like Mumbai, Kolkata, Chennai and Bengaluru, about 90 per cent of solid waste is collected and disposed of. In most other cities, 30 to 50 per cent is left uncollected, piling up on streets and open land. This creates smell, and flies and rodents spread typhoid, diarrhoea, malaria and cholera. Untreated waste ferments and releases methane. It should be used to produce energy and compost.",
+   "remember": [
+    "Waste sources: households and industrial or commercial establishments.",
+    "Problems: uncollected waste, disease, bad smell, methane.",
+    "Solution: treat waste as a resource for energy and compost."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th |Geographical Perspective on Selected Issues & Problems| Urban Waste Disposal| Digraj Sir",
+    "url": "https://www.youtube.com/watch?v=Gu2J7gXiaoM",
+    "source": "Social School by Unacademy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy209.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Crops and cropping in India",
+   "ch": 11,
+   "terms": [
+    {
+     "term": "kharif",
+     "meaning": "The crop season of the south-west monsoon, from June to September."
+    },
+    {
+     "term": "rabi",
+     "meaning": "The winter crop season, from October-November to March-April."
+    },
+    {
+     "term": "zaid",
+     "meaning": "A short summer season after the rabi harvest."
+    }
+   ],
+   "explain": "India has three crop seasons in the north: kharif, rabi and zaid. Kharif crops, for example rice, cotton, jute, jowar, bajra and tur, are sown with the monsoon. Rabi crops such as wheat, gram and mustard grow in winter. Zaid crops include vegetables, fruits and fodder. Foodgrains are cereals and pulses. Rice and wheat are fine grains, and jowar, bajra, maize and ragi are coarse grains. Oilseeds include groundnut, mustard, soyabean and sunflower. Cotton and jute are fibre crops. Sugarcane, tea and coffee are further key crops. In the chapter, leading producers are West Bengal, Uttar Pradesh and Punjab for rice, and Uttar Pradesh for wheat and sugarcane. West Bengal leads in jute, Assam in tea and Karnataka in coffee.",
+   "remember": [
+    "Seasons: kharif (June-September), rabi (October-March), zaid (April-June).",
+    "Cereals: fine (rice, wheat) and coarse (jowar, bajra, maize, ragi).",
+    "Leading states: rice West Bengal, jute West Bengal, tea Assam, coffee Karnataka, sugarcane Uttar Pradesh."
+   ],
+   "example": "Map link: the syllabus asks for the leading producing states of rice, wheat, cotton, jute, sugarcane, tea and coffee on the India map.",
+   "video": {
+    "title": "Major Crops of India - Rabi, Kharif, Zaid crops | Indian Agriculture, Geography",
+    "url": "https://www.youtube.com/watch?v=IrwRM244lPQ",
+    "source": "Amit Sengupta"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy203.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Slums",
+   "ch": 17,
+   "terms": [
+    {
+     "term": "slum",
+     "meaning": "A crowded residential area of poor housing without basic facilities such as clean water and toilets."
+    },
+    {
+     "term": "informal sector",
+     "meaning": "Low-paid, unorganised work without secure contracts."
+    }
+   ],
+   "explain": "Slums are places people live in only because they have no better choice. Houses are broken down, hygiene is poor, ventilation is bad and basic services such as drinking water, light and toilets are missing. Slums are crowded, with open defecation, poor drainage and narrow lanes. They hold people who migrated from rural areas for work but could not afford proper housing. Slum people mostly work in low-paid, risky, unorganised jobs. They are often undernourished and prone to disease. They cannot afford proper schooling for their children. Such poverty exposes them to drug abuse, alcoholism and crime, and ends in social exclusion. Dharavi in Mumbai is described as Asia's largest slum. The Swachh Bharat Mission is part of an urban renewal effort to improve slum life.",
+   "remember": [
+    "Slums: poor housing, no basic amenities, overcrowding.",
+    "Slum dwellers work in low-paid, risky, unorganised jobs.",
+    "Dharavi (Mumbai) is the case study."
+   ],
+   "example": "",
+   "video": {
+    "title": "Problems of Slums | Class 12 Geography Chapter 9 | CBSE 2025-26",
+    "url": "https://www.youtube.com/watch?v=QjyCyyH-Cxc",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy209.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Occupational and rural-urban composition",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "main worker",
+     "meaning": "A person who works for at least 183 days, about six months, in a year."
+    },
+    {
+     "term": "marginal worker",
+     "meaning": "A person who works fewer than 183 days in a year."
+    },
+    {
+     "term": "occupational composition",
+     "meaning": "The share of workers in different kinds of work."
+    }
+   ],
+   "explain": "In 2011 about 68.8 per cent of India's people lived in villages, and 31.16 per cent lived in towns. The rural share is not the same in every state. Himachal Pradesh and Bihar have a very high share. The urban share is growing faster than the rural one. By economic status, people are put into three groups: main workers, marginal workers and non-workers. Only about 39.8 per cent of people work, so many depend on others. The Census divides workers into four categories: cultivators, agricultural labourers, household industry workers and other workers. About 54.6 per cent are cultivators or agricultural labourers, 3.8 per cent are in household industry and 41.6 per cent are other workers. The farm share has fallen from 58.2 per cent in 2001 to 54.6 per cent. Male workers outnumber female workers in all three sectors.",
+   "remember": [
+    "Census 2011 occupational categories: cultivators, agricultural labourers, household industry workers, other workers.",
+    "Main worker: 183 days or more; marginal: fewer than 183 days.",
+    "Primary sector share of workers is falling (58.2 to 54.6 per cent, 2001 to 2011)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Occupational Structure - Population Composition | Chapter 3 Class 12 Geography (2022-23)",
+    "url": "https://www.youtube.com/watch?v=uYX_wi8di-I",
+    "source": "Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/legy201.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  }
+ ]
+}

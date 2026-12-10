@@ -1,0 +1,1082 @@
+{
+ "id": "chemistry",
+ "name": "Chemistry",
+ "code": "043",
+ "syllabus": {
+  "label": "CBSE Chemistry syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Chemistry_SrSec_2025-26.pdf"
+ },
+ "units": [
+  {
+   "id": "1",
+   "name": "Solutions",
+   "ch": [
+    1
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 7,
+    "2024": 7,
+    "2025": 7.2,
+    "2026": 7
+   }
+  },
+  {
+   "id": "2",
+   "name": "Electrochemistry",
+   "ch": [
+    2
+   ],
+   "avg": {
+    "2022": 5,
+    "2023": 9,
+    "2024": 9,
+    "2025": 9,
+    "2026": 9
+   }
+  },
+  {
+   "id": "3",
+   "name": "Chemical Kinetics",
+   "ch": [
+    3
+   ],
+   "avg": {
+    "2022": 5,
+    "2023": 7,
+    "2024": 7,
+    "2025": 7,
+    "2026": 7
+   }
+  },
+  {
+   "id": "4",
+   "name": "d and f Block Elements",
+   "ch": [
+    4
+   ],
+   "avg": {
+    "2022": 6,
+    "2023": 7.2,
+    "2024": 7,
+    "2025": 6.8,
+    "2026": 7
+   }
+  },
+  {
+   "id": "5",
+   "name": "Coordination Compounds",
+   "ch": [
+    5
+   ],
+   "avg": {
+    "2022": 3,
+    "2023": 6.8,
+    "2024": 7,
+    "2025": 7,
+    "2026": 7
+   }
+  },
+  {
+   "id": "6",
+   "name": "Haloalkanes and Haloarenes",
+   "ch": [
+    6
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 6.2,
+    "2024": 5.8,
+    "2025": 6,
+    "2026": 6
+   }
+  },
+  {
+   "id": "7",
+   "name": "Alcohols, Phenols and Ethers",
+   "ch": [
+    7
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 5.6,
+    "2024": 5.6,
+    "2025": 6.2,
+    "2026": 6
+   }
+  },
+  {
+   "id": "8",
+   "name": "Aldehydes, Ketones and Carboxylic Acids",
+   "ch": [
+    8
+   ],
+   "avg": {
+    "2022": 7.6,
+    "2023": 8.2,
+    "2024": 8.4,
+    "2025": 8,
+    "2026": 8
+   }
+  },
+  {
+   "id": "9",
+   "name": "Amines",
+   "ch": [
+    9
+   ],
+   "avg": {
+    "2022": 5.4,
+    "2023": 6,
+    "2024": 5.4,
+    "2025": 5.7,
+    "2026": 5.4
+   }
+  },
+  {
+   "id": "10",
+   "name": "Biomolecules",
+   "ch": [
+    10
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 7,
+    "2024": 7,
+    "2025": 7,
+    "2026": 7
+   }
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "1"
+   ],
+   "marks": 7
+  },
+  {
+   "units": [
+    "2"
+   ],
+   "marks": 9
+  },
+  {
+   "units": [
+    "3"
+   ],
+   "marks": 7
+  },
+  {
+   "units": [
+    "4"
+   ],
+   "marks": 7
+  },
+  {
+   "units": [
+    "5"
+   ],
+   "marks": 7
+  },
+  {
+   "units": [
+    "6"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "7"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "8"
+   ],
+   "marks": 8
+  },
+  {
+   "units": [
+    "9"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "10"
+   ],
+   "marks": 7
+  }
+ ],
+ "chapters": {
+  "1": "Solutions",
+  "2": "Electrochemistry",
+  "3": "Chemical Kinetics",
+  "4": "d and f Block Elements",
+  "5": "Coordination Compounds",
+  "6": "Haloalkanes and Haloarenes",
+  "7": "Alcohols, Phenols and Ethers",
+  "8": "Aldehydes, Ketones and Carboxylic Acids",
+  "9": "Amines",
+  "10": "Biomolecules"
+ },
+ "chAvg": {
+  "0": {
+   "2022": 3,
+   "2023": 0,
+   "2024": 0.8,
+   "2025": 0.2,
+   "2026": 0.6
+  },
+  "1": {
+   "2022": 0,
+   "2023": 7,
+   "2024": 7,
+   "2025": 7.2,
+   "2026": 7
+  },
+  "2": {
+   "2022": 5,
+   "2023": 9,
+   "2024": 9,
+   "2025": 9,
+   "2026": 9
+  },
+  "3": {
+   "2022": 5,
+   "2023": 7,
+   "2024": 7,
+   "2025": 7,
+   "2026": 7
+  },
+  "4": {
+   "2022": 6,
+   "2023": 7.2,
+   "2024": 7,
+   "2025": 6.8,
+   "2026": 7
+  },
+  "5": {
+   "2022": 3,
+   "2023": 6.8,
+   "2024": 7,
+   "2025": 7,
+   "2026": 7
+  },
+  "6": {
+   "2022": 0,
+   "2023": 6.2,
+   "2024": 5.8,
+   "2025": 6,
+   "2026": 6
+  },
+  "7": {
+   "2022": 0,
+   "2023": 5.6,
+   "2024": 5.6,
+   "2025": 6.2,
+   "2026": 6
+  },
+  "8": {
+   "2022": 7.6,
+   "2023": 8.2,
+   "2024": 8.4,
+   "2025": 8,
+   "2026": 8
+  },
+  "9": {
+   "2022": 5.4,
+   "2023": 6,
+   "2024": 5.4,
+   "2025": 5.7,
+   "2026": 5.4
+  },
+  "10": {
+   "2022": 0,
+   "2023": 7,
+   "2024": 7,
+   "2025": 7,
+   "2026": 7
+  }
+ },
+ "topics": [
+  {
+   "name": "Organic conversions and reaction sequences",
+   "ch": 8,
+   "years": 5,
+   "papers": 13,
+   "recent": 8,
+   "avg": 0.9
+  },
+  {
+   "name": "Rate of reaction and rate constant",
+   "ch": 3,
+   "years": 3,
+   "papers": 6,
+   "recent": 4,
+   "avg": 0.3
+  },
+  {
+   "name": "Kohlrausch's law and limiting molar conductivity",
+   "ch": 2,
+   "years": 5,
+   "papers": 9,
+   "recent": 6,
+   "avg": 0.8
+  },
+  {
+   "name": "Valence bond theory: hybridisation and magnetism",
+   "ch": 5,
+   "years": 5,
+   "papers": 13,
+   "recent": 11,
+   "avg": 1.1
+  },
+  {
+   "name": "IUPAC nomenclature of complexes",
+   "ch": 5,
+   "years": 5,
+   "papers": 16,
+   "recent": 9,
+   "avg": 0.9
+  },
+  {
+   "name": "Nernst equation and cell potential",
+   "ch": 2,
+   "years": 5,
+   "papers": 22,
+   "recent": 16,
+   "avg": 2.5
+  },
+  {
+   "name": "Other aldehyde, ketone and carboxylic acid items",
+   "ch": 8,
+   "years": 4,
+   "papers": 10,
+   "recent": 6,
+   "avg": 1.4
+  },
+  {
+   "name": "Chemical tests to distinguish carbonyl compounds",
+   "ch": 8,
+   "years": 5,
+   "papers": 13,
+   "recent": 9,
+   "avg": 1.3
+  },
+  {
+   "name": "First order reactions: rate constant, half-life, integrated rate law",
+   "ch": 3,
+   "years": 5,
+   "papers": 24,
+   "recent": 15,
+   "avg": 1.6
+  },
+  {
+   "name": "Surface chemistry: adsorption and colloids (not in 2025-26 syllabus)",
+   "ch": 0,
+   "years": 1,
+   "papers": 6,
+   "recent": 0,
+   "avg": 0
+  },
+  {
+   "name": "Electrode potentials, enthalpies and atomic radii",
+   "ch": 4,
+   "years": 3,
+   "papers": 6,
+   "recent": 3,
+   "avg": 0.1
+  },
+  {
+   "name": "Named reactions of carbonyl compounds",
+   "ch": 8,
+   "years": 5,
+   "papers": 8,
+   "recent": 6,
+   "avg": 0.9
+  },
+  {
+   "name": "Acidity of carboxylic acids",
+   "ch": 8,
+   "years": 4,
+   "papers": 12,
+   "recent": 7,
+   "avg": 0.5
+  },
+  {
+   "name": "General properties of d-block and transition elements",
+   "ch": 4,
+   "years": 5,
+   "papers": 19,
+   "recent": 12,
+   "avg": 2.1
+  },
+  {
+   "name": "Amine conversions and reaction sequences",
+   "ch": 9,
+   "years": 4,
+   "papers": 10,
+   "recent": 6,
+   "avg": 0.7
+  },
+  {
+   "name": "Reactivity and physical properties of carbonyls",
+   "ch": 8,
+   "years": 5,
+   "papers": 6,
+   "recent": 3,
+   "avg": 0.2
+  },
+  {
+   "name": "Carboxylic acids: reactions and reactivity",
+   "ch": 8,
+   "years": 5,
+   "papers": 10,
+   "recent": 6,
+   "avg": 0.9
+  },
+  {
+   "name": "Other amine items",
+   "ch": 9,
+   "years": 3,
+   "papers": 6,
+   "recent": 2,
+   "avg": 0.4
+  },
+  {
+   "name": "Crystal field theory, splitting and colour",
+   "ch": 5,
+   "years": 5,
+   "papers": 11,
+   "recent": 8,
+   "avg": 1
+  },
+  {
+   "name": "Identification of unknown carbonyl compounds",
+   "ch": 8,
+   "years": 5,
+   "papers": 12,
+   "recent": 8,
+   "avg": 0.7
+  },
+  {
+   "name": "Classification and naming of amines",
+   "ch": 9,
+   "years": 3,
+   "papers": 4,
+   "recent": 2,
+   "avg": 0.1
+  },
+  {
+   "name": "Conductivity and molar conductivity",
+   "ch": 2,
+   "years": 5,
+   "papers": 19,
+   "recent": 13,
+   "avg": 2
+  },
+  {
+   "name": "Finding order from rate data and graphs",
+   "ch": 3,
+   "years": 4,
+   "papers": 10,
+   "recent": 7,
+   "avg": 0.7
+  },
+  {
+   "name": "Lanthanoids and actinoids (f-block)",
+   "ch": 4,
+   "years": 4,
+   "papers": 15,
+   "recent": 11,
+   "avg": 0.6
+  },
+  {
+   "name": "Other coordination compound items",
+   "ch": 5,
+   "years": 4,
+   "papers": 9,
+   "recent": 6,
+   "avg": 1.2
+  },
+  {
+   "name": "Lanthanoid contraction",
+   "ch": 4,
+   "years": 5,
+   "papers": 12,
+   "recent": 9,
+   "avg": 0.3
+  },
+  {
+   "name": "Basicity of amines",
+   "ch": 9,
+   "years": 5,
+   "papers": 18,
+   "recent": 14,
+   "avg": 1
+  },
+  {
+   "name": "Hell-Volhard-Zelinsky halogenation",
+   "ch": 8,
+   "years": 3,
+   "papers": 4,
+   "recent": 2,
+   "avg": 0
+  },
+  {
+   "name": "Colligative properties (general)",
+   "ch": 1,
+   "years": 4,
+   "papers": 9,
+   "recent": 8,
+   "avg": 1.3
+  },
+  {
+   "name": "Henry's law and solubility of gases",
+   "ch": 1,
+   "years": 4,
+   "papers": 10,
+   "recent": 9,
+   "avg": 0.6
+  },
+  {
+   "name": "Galvanic cells, electrode potentials and EMF",
+   "ch": 2,
+   "years": 4,
+   "papers": 9,
+   "recent": 5,
+   "avg": 0.4
+  },
+  {
+   "name": "Gibbs energy, cell EMF and equilibrium constant",
+   "ch": 2,
+   "years": 4,
+   "papers": 11,
+   "recent": 7,
+   "avg": 0.9
+  },
+  {
+   "name": "Catalyst and factors affecting rate",
+   "ch": 3,
+   "years": 3,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.2
+  },
+  {
+   "name": "Rate law, order of reaction and units of k",
+   "ch": 3,
+   "years": 5,
+   "papers": 13,
+   "recent": 9,
+   "avg": 0.8
+  },
+  {
+   "name": "Isomerism in coordination compounds",
+   "ch": 5,
+   "years": 4,
+   "papers": 18,
+   "recent": 14,
+   "avg": 1.1
+  },
+  {
+   "name": "Named reactions of haloalkanes (Finkelstein, Swarts, Wurtz, Grignard)",
+   "ch": 6,
+   "years": 3,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.1
+  },
+  {
+   "name": "Lucas test and oxidation of alcohols",
+   "ch": 7,
+   "years": 4,
+   "papers": 9,
+   "recent": 7,
+   "avg": 0.3
+  },
+  {
+   "name": "Hofmann bromamide degradation",
+   "ch": 9,
+   "years": 3,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.2
+  },
+  {
+   "name": "Classification of carbohydrates; di- and polysaccharides",
+   "ch": 10,
+   "years": 4,
+   "papers": 12,
+   "recent": 9,
+   "avg": 0.8
+  },
+  {
+   "name": "Proteins: peptide bond, structure and denaturation",
+   "ch": 10,
+   "years": 4,
+   "papers": 12,
+   "recent": 12,
+   "avg": 0.7
+  },
+  {
+   "name": "Reactions of aniline",
+   "ch": 9,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.5
+  },
+  {
+   "name": "Molecularity, elementary steps and mechanism",
+   "ch": 3,
+   "years": 4,
+   "papers": 12,
+   "recent": 10,
+   "avg": 1
+  },
+  {
+   "name": "KMnO4, K2Cr2O7 and Mn/Cr chemistry",
+   "ch": 4,
+   "years": 5,
+   "papers": 18,
+   "recent": 16,
+   "avg": 2.7
+  },
+  {
+   "name": "Other haloalkane preparation and reaction items",
+   "ch": 6,
+   "years": 4,
+   "papers": 15,
+   "recent": 12,
+   "avg": 1.9
+  },
+  {
+   "name": "Acidity of alcohols and phenols",
+   "ch": 7,
+   "years": 4,
+   "papers": 15,
+   "recent": 12,
+   "avg": 0.8
+  },
+  {
+   "name": "Dehydration, hydration and mechanisms of alcohol reactions",
+   "ch": 7,
+   "years": 4,
+   "papers": 12,
+   "recent": 12,
+   "avg": 1
+  },
+  {
+   "name": "Gabriel synthesis and ammonolysis of alkyl halides",
+   "ch": 9,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.3
+  },
+  {
+   "name": "Mixed biomolecule questions (several classes together)",
+   "ch": 10,
+   "years": 4,
+   "papers": 17,
+   "recent": 14,
+   "avg": 1.6
+  },
+  {
+   "name": "Raoult's law, ideal solutions and vapour pressure",
+   "ch": 1,
+   "years": 4,
+   "papers": 10,
+   "recent": 9,
+   "avg": 1.2
+  },
+  {
+   "name": "Phenols: preparation, electrophilic substitution and named reactions",
+   "ch": 7,
+   "years": 4,
+   "papers": 20,
+   "recent": 16,
+   "avg": 2.1
+  },
+  {
+   "name": "Pseudo first order reactions",
+   "ch": 3,
+   "years": 4,
+   "papers": 8,
+   "recent": 5,
+   "avg": 0.3
+  },
+  {
+   "name": "Werner's theory and primary/secondary valency",
+   "ch": 5,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.9
+  },
+  {
+   "name": "Definition of transition elements and group 12",
+   "ch": 4,
+   "years": 3,
+   "papers": 8,
+   "recent": 5,
+   "avg": 0.2
+  },
+  {
+   "name": "Reduction reactions of carbonyls (Rosenmund, Clemmensen, Wolff-Kishner)",
+   "ch": 8,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.4
+  },
+  {
+   "name": "Electrolysis and Faraday's laws",
+   "ch": 2,
+   "years": 5,
+   "papers": 16,
+   "recent": 13,
+   "avg": 0.9
+  },
+  {
+   "name": "Hinsberg, carbylamine and other amine tests",
+   "ch": 9,
+   "years": 5,
+   "papers": 14,
+   "recent": 10,
+   "avg": 1.4
+  },
+  {
+   "name": "Nucleophilic addition reactions of carbonyls",
+   "ch": 8,
+   "years": 5,
+   "papers": 9,
+   "recent": 6,
+   "avg": 0.2
+  },
+  {
+   "name": "Chelate effect and stability of complexes",
+   "ch": 5,
+   "years": 5,
+   "papers": 10,
+   "recent": 7,
+   "avg": 0.2
+  },
+  {
+   "name": "Elimination reactions of haloalkanes",
+   "ch": 6,
+   "years": 1,
+   "papers": 2,
+   "recent": 2,
+   "avg": 0.2
+  },
+  {
+   "name": "Ligands, coordination number and oxidation state",
+   "ch": 5,
+   "years": 4,
+   "papers": 11,
+   "recent": 10,
+   "avg": 0.6
+  },
+  {
+   "name": "Nucleophilic substitution: SN1, SN2 and ambident nucleophiles",
+   "ch": 6,
+   "years": 4,
+   "papers": 20,
+   "recent": 17,
+   "avg": 2.1
+  },
+  {
+   "name": "Williamson ether synthesis",
+   "ch": 7,
+   "years": 3,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.3
+  },
+  {
+   "name": "Aldol condensation",
+   "ch": 8,
+   "years": 4,
+   "papers": 8,
+   "recent": 6,
+   "avg": 0.3
+  },
+  {
+   "name": "Colour, magnetic and catalytic properties and compounds",
+   "ch": 4,
+   "years": 3,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.4
+  },
+  {
+   "name": "Batteries and commercial cells",
+   "ch": 2,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.8
+  },
+  {
+   "name": "Fuel cells",
+   "ch": 2,
+   "years": 4,
+   "papers": 11,
+   "recent": 10,
+   "avg": 0.5
+  },
+  {
+   "name": "Nucleic acids: DNA, RNA, nucleosides and nucleotides",
+   "ch": 10,
+   "years": 4,
+   "papers": 12,
+   "recent": 10,
+   "avg": 0.8
+  },
+  {
+   "name": "Ethers: cleavage with HI and reactions",
+   "ch": 7,
+   "years": 4,
+   "papers": 10,
+   "recent": 7,
+   "avg": 0.6
+  },
+  {
+   "name": "Arrhenius equation, activation energy and temperature effect",
+   "ch": 3,
+   "years": 4,
+   "papers": 16,
+   "recent": 14,
+   "avg": 1.7
+  },
+  {
+   "name": "Depression in freezing point",
+   "ch": 1,
+   "years": 4,
+   "papers": 12,
+   "recent": 11,
+   "avg": 0.9
+  },
+  {
+   "name": "Structure of glucose: cyclic form, anomers, optical activity",
+   "ch": 10,
+   "years": 4,
+   "papers": 14,
+   "recent": 13,
+   "avg": 1.1
+  },
+  {
+   "name": "Diazonium salts: stability and reactions",
+   "ch": 9,
+   "years": 4,
+   "papers": 9,
+   "recent": 7,
+   "avg": 0.4
+  },
+  {
+   "name": "Chirality and optical isomerism",
+   "ch": 6,
+   "years": 4,
+   "papers": 9,
+   "recent": 9,
+   "avg": 0.5
+  },
+  {
+   "name": "Vitamins and hormones",
+   "ch": 10,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 0.7
+  },
+  {
+   "name": "Non-ideal solutions, deviations and azeotropes",
+   "ch": 1,
+   "years": 4,
+   "papers": 15,
+   "recent": 12,
+   "avg": 0.9
+  },
+  {
+   "name": "Osmosis and osmotic pressure",
+   "ch": 1,
+   "years": 4,
+   "papers": 11,
+   "recent": 10,
+   "avg": 0.8
+  },
+  {
+   "name": "Oxidation states of transition metals",
+   "ch": 4,
+   "years": 4,
+   "papers": 6,
+   "recent": 4,
+   "avg": 0.4
+  },
+  {
+   "name": "Grignard reagent with carbonyls, CO2 and nitriles",
+   "ch": 8,
+   "years": 4,
+   "papers": 4,
+   "recent": 4,
+   "avg": 0.3
+  },
+  {
+   "name": "Corrosion and its prevention",
+   "ch": 2,
+   "years": 2,
+   "papers": 3,
+   "recent": 2,
+   "avg": 0.1
+  },
+  {
+   "name": "Van't Hoff factor and abnormal molar mass",
+   "ch": 1,
+   "years": 4,
+   "papers": 12,
+   "recent": 10,
+   "avg": 0.9
+  },
+  {
+   "name": "Reactions of glucose",
+   "ch": 10,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 0.9
+  },
+  {
+   "name": "Zero order reactions",
+   "ch": 3,
+   "years": 3,
+   "papers": 6,
+   "recent": 6,
+   "avg": 0.4
+  },
+  {
+   "name": "Preparation of amines by reduction",
+   "ch": 9,
+   "years": 3,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.2
+  },
+  {
+   "name": "Elevation of boiling point",
+   "ch": 1,
+   "years": 4,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.4
+  },
+  {
+   "name": "Physical properties of haloalkanes and haloarenes",
+   "ch": 6,
+   "years": 3,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.3
+  },
+  {
+   "name": "Alcohol conversions, reagents and other reactions",
+   "ch": 7,
+   "years": 4,
+   "papers": 6,
+   "recent": 3,
+   "avg": 0.5
+  },
+  {
+   "name": "Haloarenes: reactivity and substitution",
+   "ch": 6,
+   "years": 3,
+   "papers": 4,
+   "recent": 4,
+   "avg": 0.5
+  },
+  {
+   "name": "Unreadable reaction scheme (chapter unknown)",
+   "ch": 0,
+   "years": 3,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0.4
+  },
+  {
+   "name": "Physical properties: boiling point, solubility, hydrogen bonding",
+   "ch": 7,
+   "years": 3,
+   "papers": 4,
+   "recent": 4,
+   "avg": 0.2
+  },
+  {
+   "name": "Cannizzaro reaction",
+   "ch": 8,
+   "years": 2,
+   "papers": 3,
+   "recent": 2,
+   "avg": 0.1
+  },
+  {
+   "name": "Electronic configuration of d-block elements",
+   "ch": 4,
+   "years": 3,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0.1
+  },
+  {
+   "name": "Nomenclature, classification and isomers of halogen compounds",
+   "ch": 6,
+   "years": 3,
+   "papers": 4,
+   "recent": 2,
+   "avg": 0.2
+  },
+  {
+   "name": "Polyhalogen compounds (chloroform, DDT, freons)",
+   "ch": 6,
+   "years": 3,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.1
+  },
+  {
+   "name": "Amino acids",
+   "ch": 10,
+   "years": 2,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.4
+  },
+  {
+   "name": "Physical properties of amines",
+   "ch": 9,
+   "years": 2,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.4
+  },
+  {
+   "name": "Concentration terms",
+   "ch": 1,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Other electrochemistry items",
+   "ch": 2,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0.1
+  }
+ ]
+}

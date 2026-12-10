@@ -1,0 +1,833 @@
+{
+ "id": "maths",
+ "name": "Mathematics",
+ "board": "CBSE",
+ "cls": 12,
+ "code": "041",
+ "stream": "Science",
+ "max": 80,
+ "checked": "8 Dec 2026",
+ "syllabus": {
+  "label": "CBSE Mathematics syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Maths_SrSec_2025-26.pdf"
+ },
+ "pages": {
+  "qp": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+  "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme.html"
+ },
+ "units": [
+  {
+   "id": "I",
+   "name": "Relations and Functions",
+   "ch": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "II",
+   "name": "Algebra",
+   "ch": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "III",
+   "name": "Calculus",
+   "ch": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "IV",
+   "name": "Vectors and Three-dimensional Geometry",
+   "ch": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "V",
+   "name": "Linear Programming",
+   "ch": [
+    12
+   ]
+  },
+  {
+   "id": "VI",
+   "name": "Probability",
+   "ch": [
+    13
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "I"
+   ],
+   "marks": 8
+  },
+  {
+   "units": [
+    "II"
+   ],
+   "marks": 10
+  },
+  {
+   "units": [
+    "III"
+   ],
+   "marks": 35
+  },
+  {
+   "units": [
+    "IV"
+   ],
+   "marks": 14
+  },
+  {
+   "units": [
+    "V"
+   ],
+   "marks": 5
+  },
+  {
+   "units": [
+    "VI"
+   ],
+   "marks": 8
+  }
+ ],
+ "chapters": {
+  "1": "Relations and Functions",
+  "2": "Inverse Trigonometric Functions",
+  "3": "Matrices",
+  "4": "Determinants",
+  "5": "Continuity and Differentiability",
+  "6": "Applications of Derivatives",
+  "7": "Integrals",
+  "8": "Application of the Integrals",
+  "9": "Differential Equations",
+  "10": "Vectors",
+  "11": "Three-dimensional Geometry",
+  "12": "Linear Programming",
+  "13": "Probability"
+ },
+ "years": {
+  "2022": {
+   "max": 40,
+   "note": "40-mark Term II paper (reduced syllabus), 14 questions; not used for the ranking"
+  },
+  "2023": {
+   "max": 80
+  },
+  "2024": {
+   "max": 80
+  },
+  "2025": {
+   "max": 80
+  },
+  "2026": {
+   "max": 80
+  }
+ },
+ "rankFrom": 2023,
+ "files": {
+  "2022": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Math.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Math.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/MATHS.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Maths.zip"
+  },
+  "2023": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/MATHEMATICS.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Math_XII.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Mathematics.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Mathematices_%20Applied_Mathe.zip"
+  },
+  "2024": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/MATHEMATICS.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Mathematics.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Mathematics.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Mathematics.zip"
+  },
+  "2025": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/MATHEMATICS.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Math.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Mathematics.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/MATHEMATICS.zip"
+  },
+  "2026": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Mathematics.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Mathematics.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/MATHEMATICS.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/MATHEMATICS.zip"
+  }
+ },
+ "families": [
+  [
+   [
+    1
+   ],
+   "equivalence",
+   "Equivalence relations"
+  ],
+  [
+   [
+    1
+   ],
+   "reflexive|symmetric|transitive|relation|domain",
+   "Types and properties of relations"
+  ],
+  [
+   [
+    1
+   ],
+   "one.?one|onto|bijec|injective|surjective|function",
+   "One-one, onto and bijective functions"
+  ],
+  [
+   [
+    1
+   ],
+   ".",
+   "Other relations and functions items"
+  ],
+  [
+   [
+    2
+   ],
+   "graph|figure|option",
+   "Graphs of inverse trigonometric functions"
+  ],
+  [
+   [
+    2
+   ],
+   "principal ?value|branch",
+   "Principal values of inverse trig functions"
+  ],
+  [
+   [
+    2
+   ],
+   "domain|range",
+   "Domain and range of inverse trig functions"
+  ],
+  [
+   [
+    2
+   ],
+   "simplif|composite|identity|evaluation|inverse ?tan ?expression",
+   "Simplifying inverse trig expressions and identities"
+  ],
+  [
+   [
+    2
+   ],
+   ".",
+   "Other inverse trigonometric items"
+  ],
+  [
+   [
+    3
+   ],
+   "idempotent|nilpotent|rotation|cayley",
+   "Special matrices (idempotent, nilpotent) and Cayley-Hamilton"
+  ],
+  [
+   [
+    3
+   ],
+   "skew|symmetric",
+   "Symmetric and skew-symmetric matrices"
+  ],
+  [
+   [
+    3
+   ],
+   "inverse",
+   "Inverse of a matrix (algebra properties)"
+  ],
+  [
+   [
+    3
+   ],
+   "scalar ?matrix|diagonal|identity ?matrix|types ?of ?matrices|nilpotent",
+   "Types of matrices (scalar, diagonal, identity)"
+  ],
+  [
+   [
+    3
+   ],
+   "multiplication|product|order ?of|polynomial|power|equation|identity|algebra|functional|trig ?matrix|series|square",
+   "Matrix multiplication, powers and matrix equations"
+  ],
+  [
+   [
+    3
+   ],
+   "construction|construct|equality|equal|counting|order|addition|transpose|word ?problem|system",
+   "Matrix construction, equality, transpose and basic operations"
+  ],
+  [
+   [
+    3
+   ],
+   ".",
+   "Other matrices items"
+  ],
+  [
+   [
+    4
+   ],
+   "linear ?equation|system|solv|price|cost|word ?problem|matrix ?method",
+   "Solving linear equations by matrix method"
+  ],
+  [
+   [
+    4
+   ],
+   "area ?of ?triangle|collinear",
+   "Area of triangle and collinearity using determinants"
+  ],
+  [
+   [
+    4
+   ],
+   "adjoint|adj|cofactor|minor",
+   "Adjoint, minors and cofactors"
+  ],
+  [
+   [
+    4
+   ],
+   "inverse|singular|non.?singular",
+   "Inverse of a matrix and singularity"
+  ],
+  [
+   [
+    4
+   ],
+   "determinant|matrix ?polynomial",
+   "Properties and evaluation of determinants"
+  ],
+  [
+   [
+    4
+   ],
+   ".",
+   "Other determinants items"
+  ],
+  [
+   [
+    5
+   ],
+   "logarithmic|tower|power ?functions",
+   "Logarithmic differentiation"
+  ],
+  [
+   [
+    5
+   ],
+   "implicit",
+   "Implicit differentiation"
+  ],
+  [
+   [
+    5
+   ],
+   "parametric",
+   "Parametric differentiation and second derivative"
+  ],
+  [
+   [
+    5
+   ],
+   "second",
+   "Second order derivatives"
+  ],
+  [
+   [
+    5
+   ],
+   "inverse ?trig|trig ?quotient|log ?sec|log ?tan",
+   "Derivatives of inverse trig and trig functions"
+  ],
+  [
+   [
+    5
+   ],
+   "w ?r ?t|wrt|with ?respect|differentiation ?w",
+   "Differentiation with respect to another function"
+  ],
+  [
+   [
+    5
+   ],
+   "differentiab|continuous ?vs|venn",
+   "Differentiability and its relation to continuity"
+  ],
+  [
+   [
+    5
+   ],
+   "continuity|discontinu",
+   "Continuity of functions"
+  ],
+  [
+   [
+    5
+   ],
+   "chain|composite|derivative|differentiation|even ?function|modulus",
+   "Chain rule and general derivatives"
+  ],
+  [
+   [
+    5
+   ],
+   ".",
+   "Other continuity and differentiability items"
+  ],
+  [
+   [
+    6
+   ],
+   "related ?rate|rate ?of|rate ?of ?change|rate ?of ?growth|rate ?of ?decrease|rate ?of ?change ?of ?slope",
+   "Rate of change and related rates"
+  ],
+  [
+   [
+    6
+   ],
+   "optimi[sz]ation|maximum ?volume|maximisation|word ?problem",
+   "Optimisation word problems (area, volume, cost)"
+  ],
+  [
+   [
+    6
+   ],
+   "increasing|decreasing|monoton",
+   "Increasing, decreasing and monotonic functions"
+  ],
+  [
+   [
+    6
+   ],
+   "absolute",
+   "Absolute maxima and minima"
+  ],
+  [
+   [
+    6
+   ],
+   "maxim|minim|extrem|critical|inflexion|slope",
+   "Local maxima, minima and critical points"
+  ],
+  [
+   [
+    6
+   ],
+   ".",
+   "Other applications of derivatives items"
+  ],
+  [
+   [
+    7
+   ],
+   "partial ?fraction",
+   "Integration by partial fractions"
+  ],
+  [
+   [
+    7
+   ],
+   "by ?parts|e ?x ?f|e ?x\\(f|f ?f|f ?prime",
+   "Integration by parts and e^x(f + f') form"
+  ],
+  [
+   [
+    7
+   ],
+   "completing|root ?of ?quadratic|quadratic ?denominator|linear ?over ?root|root ?of ?1",
+   "Integrals with quadratics (completing the square)"
+  ],
+  [
+   [
+    7
+   ],
+   "definite|king|reflection|odd ?function|propert.* ?of ?definite",
+   "Definite integrals and their properties"
+  ],
+  [
+   [
+    7
+   ],
+   "substitution",
+   "Integration by substitution"
+  ],
+  [
+   [
+    7
+   ],
+   "trig|exponential|inverse ?trig|log|rational|algebraic|basic|simple|antiderivative|derivative|initial ?condition|integral|integration",
+   "Standard integrals (trig, exponential, rational, algebraic)"
+  ],
+  [
+   [
+    7
+   ],
+   ".",
+   "Other integrals items"
+  ],
+  [
+   [
+    8
+   ],
+   "ellipse",
+   "Area of an ellipse or its region"
+  ],
+  [
+   [
+    8
+   ],
+   "circle",
+   "Area of a circle or its region"
+  ],
+  [
+   [
+    8
+   ],
+   "parabola|between.*line|between ?curve|bounded ?by ?curves|between ?line|curve ?and ?line",
+   "Area between parabola, curves and lines"
+  ],
+  [
+   [
+    8
+   ],
+   "modulus",
+   "Area under modulus curves"
+  ],
+  [
+   [
+    8
+   ],
+   "triangle",
+   "Area of a triangle by integration"
+  ],
+  [
+   [
+    8
+   ],
+   "under|using ?integration|first ?quadrant|graph|figure|sketch|ratio|area",
+   "Area under a curve and from graphs"
+  ],
+  [
+   [
+    8
+   ],
+   ".",
+   "Other application of integrals items"
+  ],
+  [
+   [
+    9
+   ],
+   "order|degree|type ?of ?de",
+   "Order and degree of a differential equation"
+  ],
+  [
+   [
+    9
+   ],
+   "linear|integrating ?factor",
+   "Linear differential equations (integrating factor)"
+  ],
+  [
+   [
+    9
+   ],
+   "homogeneous",
+   "Homogeneous differential equations"
+  ],
+  [
+   [
+    9
+   ],
+   "variable ?separable",
+   "Variable separable differential equations"
+  ],
+  [
+   [
+    9
+   ],
+   "growth|cooling|camphor",
+   "Growth, decay and cooling models"
+  ],
+  [
+   [
+    9
+   ],
+   "particular|general ?solution",
+   "General and particular solutions"
+  ],
+  [
+   [
+    9
+   ],
+   ".",
+   "Other differential equations items"
+  ],
+  [
+   [
+    10
+   ],
+   "section ?formula|midpoint|median",
+   "Section formula, midpoint and median"
+  ],
+  [
+   [
+    10
+   ],
+   "parallelogram|area ?of ?triangle|triangle|diagonal",
+   "Area of parallelogram and triangle; diagonals"
+  ],
+  [
+   [
+    10
+   ],
+   "projection",
+   "Projection of a vector"
+  ],
+  [
+   [
+    10
+   ],
+   "direction ?cosines|direction ?angles|equal ?angles|angle ?with ?axes|equally ?inclined",
+   "Direction cosines and angles with axes"
+  ],
+  [
+   [
+    10
+   ],
+   "collinear|parallel",
+   "Collinear and parallel vectors"
+  ],
+  [
+   [
+    10
+   ],
+   "perpendicular ?to ?(two|vectors)|perpendicular ?vector|vector ?perpendicular|unit ?vector ?perpendicular",
+   "Vector perpendicular to two vectors"
+  ],
+  [
+   [
+    10
+   ],
+   "cross",
+   "Cross product"
+  ],
+  [
+   [
+    10
+   ],
+   "perpendicular|mutually",
+   "Perpendicular vectors and dot product"
+  ],
+  [
+   [
+    10
+   ],
+   "angle|dot|scalar ?product",
+   "Angle between vectors and dot product"
+  ],
+  [
+   [
+    10
+   ],
+   "unit ?vector|magnitude|position ?vector|vector ?from|vector ?sum|vector ?of ?given|scalar ?multiple|addition|coordinates",
+   "Unit vectors, magnitude and position vectors"
+  ],
+  [
+   [
+    10
+   ],
+   ".",
+   "Other vectors items"
+  ],
+  [
+   [
+    11
+   ],
+   "skew|shortest ?distance",
+   "Shortest distance (skew and parallel lines)"
+  ],
+  [
+   [
+    11
+   ],
+   "distance ?between ?parallel|parallel ?or ?intersecting",
+   "Shortest distance (skew and parallel lines)"
+  ],
+  [
+   [
+    11
+   ],
+   "foot ?of ?perpendicular|image ?of",
+   "Foot of perpendicular and image of a point"
+  ],
+  [
+   [
+    11
+   ],
+   "plane|point ?to ?plane",
+   "Planes and distance from a point"
+  ],
+  [
+   [
+    11
+   ],
+   "direction ?cosines|direction ?ratios|direction ?angles|angle ?with ?axis|from ?axis",
+   "Direction cosines and direction ratios"
+  ],
+  [
+   [
+    11
+   ],
+   "angle ?between|perpendicular ?line|line ?perpendicular",
+   "Angle between lines and perpendicular lines"
+  ],
+  [
+   [
+    11
+   ],
+   "intersect|coplanar|meets",
+   "Intersection and coplanarity of lines"
+  ],
+  [
+   [
+    11
+   ],
+   "points? ?on|distance ?of ?point|distance ?point|section ?formula|collinear",
+   "Points on a line, distance and section formula"
+  ],
+  [
+   [
+    11
+   ],
+   "equation|through|parallel|vector ?equation|rhombus|diagonals|metro|pool|equations",
+   "Equation of a line"
+  ],
+  [
+   [
+    11
+   ],
+   ".",
+   "Other three-dimensional geometry items"
+  ],
+  [
+   [
+    12
+   ],
+   "multiple ?optimal|two ?corners|optimal ?on ?segment|optimal ?at ?two|optimal ?points",
+   "Multiple optimal solutions"
+  ],
+  [
+   [
+    12
+   ],
+   "unbounded|empty|bounded",
+   "Bounded, unbounded and empty feasible regions"
+  ],
+  [
+   [
+    12
+   ],
+   "corner|optimal|maxim|minim|objective|maximise",
+   "Corner point method and objective function"
+  ],
+  [
+   [
+    12
+   ],
+   "feasible|inequation|half ?plane|figure|constraints|inequalit",
+   "Feasible region and linear inequalities"
+  ],
+  [
+   [
+    12
+   ],
+   "lpp|graphical",
+   "Graphical solution of an LPP"
+  ],
+  [
+   [
+    12
+   ],
+   ".",
+   "Other linear programming items"
+  ],
+  [
+   [
+    13
+   ],
+   "bayes|posterior",
+   "Bayes' theorem and total probability"
+  ],
+  [
+   [
+    13
+   ],
+   "total ?probability",
+   "Bayes' theorem and total probability"
+  ],
+  [
+   [
+    13
+   ],
+   "conditional",
+   "Conditional probability"
+  ],
+  [
+   [
+    13
+   ],
+   "binomial|mean ?of ?binomial",
+   "Binomial distribution"
+  ],
+  [
+   [
+    13
+   ],
+   "distribution|mean|expectation|jackpot",
+   "Probability distribution, mean and variance"
+  ],
+  [
+   [
+    13
+   ],
+   "independent|mutually ?exclusive|contradiction",
+   "Independent events"
+  ],
+  [
+   [
+    13
+   ],
+   "venn|without ?replacement|boxes|coin|at ?least|union|winning|probability",
+   "Basic probability (events, union, selections)"
+  ],
+  [
+   [
+    13
+   ],
+   ".",
+   "Other probability items"
+  ]
+ ]
+}

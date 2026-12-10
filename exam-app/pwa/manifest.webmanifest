@@ -6,7 +6,7 @@
   "start_url": "./#exams",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#f7f4ec",
   "theme_color": "#f7f4ec",
   "lang": "en-IN",

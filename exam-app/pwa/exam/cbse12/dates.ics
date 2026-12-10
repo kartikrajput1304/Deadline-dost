@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CBSE Class 12 Board Exam 2027 dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cbse12-exam-exam-20270216@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270410
+SUMMARY:CBSE Class 12 Board Exam 2027: exam (Reported)
+DESCRIPTION:Theory papers 16 Feb – 9 Apr 2027 (date sheet released 6 Nov
+  2026)\; Physics on 16 Feb. Reported date: confirm on the official websit
+ e. https://www.cbse.gov.in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBSE Class 12 Board Exam 2027: exam (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBSE Class 12 Board Exam 2027: exam (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

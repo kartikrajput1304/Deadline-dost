@@ -11,7 +11,8 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const RES = path.join(HERE, "..", "research", "boards");
 const OUT = path.join(HERE, "..", "pwa", "boards");
 const COLS = ["year", "exam", "paper_code", "source", "q_no", "section", "marks", "type", "chapter", "concept", "gist", "nature", "choice", "or_chapter", "or_concept", "flag"];
-const TYPES = { MCQ: "MCQ", AR: "Assertion–reason", VSA: "Very short (2)", SA: "Short (3)", LA: "Long (5)", CASE: "Case-based" };
+// Labels carry no mark values: a "short answer" is 3 marks in Physics but 3 or 4 in Accountancy. Marks show separately.
+const TYPES = { MCQ: "MCQ", AR: "Assertion–reason", VSA: "Very short answer", SA: "Short answer", LA: "Long answer", CASE: "Case-based" };
 const GIST_MAX = 160;
 
 const norm = s => String(s || "").toLowerCase().replace(/[^a-z0-9 ]/g, "").trim();
@@ -56,7 +57,8 @@ function build(id) {
   for (const p of papers.values()) {
     const max = (meta.years[p.y] || {}).max;
     if (p.exam === "main" && p.total !== max) errs.push(`${p.y} ${p.code}: marks add up to ${p.total}, expected ${max}`);
-    if (p.exam === "compartment" && ![35, 70].includes(p.total)) errs.push(`${p.y} ${p.code} (compartment): marks add up to ${p.total}`);
+    // A compartment paper is the full paper (meta.max) or, in reduced-syllabus years, that year's main-paper total.
+    if (p.exam === "compartment" && ![max, meta.max].includes(p.total)) errs.push(`${p.y} ${p.code} (compartment): marks add up to ${p.total}, expected ${max} or ${meta.max}`);
   }
   for (const y of Object.keys(meta.years)) {
     if (![...papers.values()].some(p => p.y === +y && p.exam === "main")) errs.push(`${y}: no main paper tabulated`);

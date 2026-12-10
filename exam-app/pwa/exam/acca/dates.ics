@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACCA (global accountancy) dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:acca-form1-formopens-20261110@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:ACCA (global accountancy): form opens (Official)
+DESCRIPTION:Mar 2027 session entry: 10 Nov 2026 – 1 Feb 2027 (late till 
+ 8 Feb). Official date: confirm on the official website. https://www.accag
+ lobal.com/in/en/qualifications/glance/acca/minimum-entrance.html Via Dead
+ line Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:acca-form1-formcloses-20270201@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:ACCA (global accountancy): form closes (Official)
+DESCRIPTION:Mar 2027 session entry: 10 Nov 2026 – 1 Feb 2027 (late till 
+ 8 Feb). Official date: confirm on the official website. https://www.accag
+ lobal.com/in/en/qualifications/glance/acca/minimum-entrance.html Via Dead
+ line Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACCA (global accountancy): form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACCA (global accountancy): form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acca-exam1-exam-20270301@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270306
+SUMMARY:ACCA (global accountancy): exam (Official)
+DESCRIPTION:Mar 2027 session: 1–5 Mar 2027 (Applied Knowledge exams are 
+ on demand). Official date: confirm on the official website. https://www.a
+ ccaglobal.com/in/en/qualifications/glance/acca/minimum-entrance.html Via 
+ Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACCA (global accountancy): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACCA (global accountancy): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

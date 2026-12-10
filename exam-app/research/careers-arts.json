@@ -1,0 +1,708 @@
+[
+ {
+  "id": "mhlaw5",
+  "type": "college",
+  "name": "MH CET Law - 5-year LLB at Maharashtra law colleges",
+  "institutes": [
+   {
+    "name": "Govt and private law colleges in Maharashtra (via CAP)",
+    "feeTotal": "not found",
+    "year": "not found",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://law.careers360.com/articles/mh-cet-5-year-llb"
+   }
+  ],
+  "successRate": "not found (Careers360 lists 210 Maharashtra colleges accepting MH CET Law, no 5-year seat count)",
+  "after": "Enrol with Bar Council and practise; litigation, corporate law firms, legal jobs in companies, judiciary exams, LLM",
+  "bestPaths": "Top corporate law firms and in-house legal roles usually pay most; litigation pays slowly at first",
+  "flow": [
+   {
+    "stage": "BA LLB / BBA LLB (5 years)",
+    "salary": "fees not found"
+   },
+   {
+    "stage": "first job (junior advocate / associate)",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "State CET Cell Maharashtra",
+    "url": "https://cetcell.mahacet.org/",
+    "official": true
+   },
+   {
+    "title": "Careers360 MH CET 5-year LLB",
+    "url": "https://law.careers360.com/articles/mh-cet-5-year-llb",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No fee or placement data verified."
+ },
+ {
+  "id": "lawcet",
+  "type": "college",
+  "name": "AP / TS LAWCET - 5-year LLB at state law colleges",
+  "institutes": [
+   {
+    "name": "Telangana law colleges (5-year LLB intake)",
+    "feeTotal": "not found",
+    "year": "2026",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://law.careers360.com/articles/ts-lawcet-2026"
+   }
+  ],
+  "successRate": "TS LAWCET 2026: 61,420 registered across all streams; about 2,880 seats in 5-year LLB (Careers360, page gives conflicting 2,580). AP LAWCET 2026: 19,197 of 23,996 qualified (all streams, reported).",
+  "after": "Practise as advocate, judiciary exams (civil judge), legal jobs, LLM",
+  "bestPaths": "Judiciary and corporate legal roles",
+  "flow": [
+   {
+    "stage": "LLB (5 years)",
+    "salary": "fees not found"
+   },
+   {
+    "stage": "first job (junior advocate)",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "TG LAWCET 2026 official",
+    "url": "https://lawcet.tgche.ac.in/",
+    "official": true
+   },
+   {
+    "title": "Careers360 TS LAWCET 2026",
+    "url": "https://law.careers360.com/articles/ts-lawcet-2026",
+    "official": false
+   },
+   {
+    "title": "Careers360 AP LAWCET 2026 news",
+    "url": "https://news.careers360.com/ap-lawcet-2026-exam-date-may-4-registration-begins-for-llb-llm-admissions-in-andhra-pradesh-cets-apsche-ap-gov-in/amp",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Seat numbers inconsistent on Careers360; AP qualified figure from a search snippet, not a page I opened."
+ },
+ {
+  "id": "slat",
+  "type": "college",
+  "name": "SLAT - BA/BBA/BCom LLB at Symbiosis Law Schools",
+  "institutes": [
+   {
+    "name": "Symbiosis Law School Pune / Noida / Hyderabad / Nagpur",
+    "feeTotal": "not found",
+    "year": "2027 intake",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://law.careers360.com/articles/slat-2027"
+   }
+  ],
+  "successRate": "About 1,380 seats in total (Pune 600, Noida 300, Hyderabad 240, Nagpur 240 - Careers360); applicants not found",
+  "after": "Corporate law firms, in-house legal, litigation, LLM in India or abroad",
+  "bestPaths": "Corporate law firm jobs through campus placements",
+  "flow": [
+   {
+    "stage": "BA LLB / BBA LLB (5 years)",
+    "salary": "fees not found"
+   },
+   {
+    "stage": "first job (law firm associate)",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SLAT official",
+    "url": "https://www.slat-test.org/",
+    "official": true
+   },
+   {
+    "title": "Careers360 SLAT 2027",
+    "url": "https://law.careers360.com/articles/slat-2027",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Fees and placements not verified."
+ },
+ {
+  "id": "nlat",
+  "type": "college",
+  "name": "NMIMS NLAT - BA LLB / BBA LLB (Hons) at NMIMS",
+  "institutes": [
+   {
+    "name": "Kirit P. Mehta School of Law, NMIMS Mumbai",
+    "feeTotal": "approx Rs 4,00,000 per year (2026-27 fee, NMIMS handbook; 2027 fee to be told at admission); other campuses about Rs 1.25 - 3 lakh per year",
+    "year": "2026-27",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf"
+   }
+  ],
+  "successRate": "not found",
+  "after": "Law firms, corporate legal, litigation, LLM",
+  "bestPaths": "Corporate law firms",
+  "flow": [
+   {
+    "stage": "BA LLB / BBA LLB (5 years)",
+    "salary": "fees approx Rs 4 lakh/yr at Mumbai (2026-27)"
+   },
+   {
+    "stage": "first job (associate)",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "NMIMS NPAT/NCET/MST/NLAT 2027 handbook",
+    "url": "https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Fee table columns are misaligned in the PDF text, so per-campus fees other than Mumbai are approximate. No placement data."
+ },
+ {
+  "id": "klee",
+  "type": "college",
+  "name": "KLEE - 5-year LLB at Kerala law colleges",
+  "institutes": [
+   {
+    "name": "Govt and self-financing law colleges, Kerala",
+    "feeTotal": "not found",
+    "year": "2026",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://law.careers360.com/articles/klee-2026"
+   }
+  ],
+  "successRate": "About 3,120 seats in 5-year LLB (Careers360); applicants not found",
+  "after": "Practise as advocate, Kerala judicial service, legal jobs, LLM",
+  "bestPaths": "Judiciary and corporate legal roles",
+  "flow": [
+   {
+    "stage": "LLB (5 years)",
+    "salary": "fees not found"
+   },
+   {
+    "stage": "first job (junior advocate)",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "CEE Kerala",
+    "url": "https://cee.kerala.gov.in/",
+    "official": true
+   },
+   {
+    "title": "Careers360 KLEE 2026",
+    "url": "https://law.careers360.com/articles/klee-2026",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Seat count and fees from Careers360 only."
+ },
+ {
+  "id": "jmi",
+  "type": "college",
+  "name": "JMI Entrance - BA (Hons)/BFA/BA LLB at Jamia Millia Islamia",
+  "institutes": [
+   {
+    "name": "Jamia Millia Islamia, New Delhi",
+    "feeTotal": "not found (prospectus says no fee hike for 2026-27; amounts not read)",
+    "year": "2026-27 prospectus",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://jmi.ac.in/upload/publication/pr2_English_2026February20.pdf"
+   }
+  ],
+  "successRate": "not found",
+  "after": "MA/MSW at JMI or other universities, UPSC/state exams, teaching, media jobs, law practice (BA LLB), design and art jobs (BFA)",
+  "bestPaths": "BA LLB (law firms, judiciary) and BFA Applied Art (advertising/design) lead to job markets most directly",
+  "flow": [
+   {
+    "stage": "BA (Hons)/BFA (3-4 years) or BA LLB (5 years)",
+    "salary": "fees: not found"
+   },
+   {
+    "stage": "first job",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "JMI Prospectus 2026-27 - Entrance Tests and Admission Schedule",
+    "url": "https://admission.jmi.ac.in/application/assets/pdfFile/notices/UniversityNotices/2026-27/University_Entrance_Test_Dates_2026_2027.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "No fee or placement figures were verified."
+ },
+ {
+  "id": "amu",
+  "type": "college",
+  "name": "AMU Admission Test - BA (Hons) / BA LLB at Aligarh Muslim University",
+  "institutes": [
+   {
+    "name": "Aligarh Muslim University",
+    "feeTotal": "not found",
+    "year": "2026-27",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://law.careers360.com/articles/amu-ba-llb"
+   }
+  ],
+  "successRate": "BA LLB: 240 seats (120 Aligarh, 60 Malappuram, 60 Murshidabad) per Careers360. Number of applicants not found.",
+  "after": "MA, LLM, civil services, law practice, teaching",
+  "bestPaths": "BA LLB, then law practice or the judiciary",
+  "flow": [
+   {
+    "stage": "BA (Hons) 3-4 years / BA LLB 5 years",
+    "salary": "fees: not found"
+   },
+   {
+    "stage": "first job",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360 - AMU BA LLB 2026",
+    "url": "https://law.careers360.com/articles/amu-ba-llb",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Seat count is from a news site. Fees and placements not found."
+ },
+ {
+  "id": "set",
+  "type": "college",
+  "name": "SET - BA Mass Communication at SCMC Pune",
+  "institutes": [
+   {
+    "name": "Symbiosis Centre for Media and Communication (SCMC), Pune",
+    "feeTotal": "unverified - aggregators conflict (Careers360 ~Rs 3.66 lakh for 2025 vs Collegedunia ~Rs 14 lakh total); the official fee PDF is linked from set-test.org/scmc-pune but was not read",
+    "year": "2026",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.set-test.org/scmc-pune"
+   }
+  ],
+  "successRate": "not found",
+  "after": "Journalism, advertising, PR, digital content, film/TV production, or MA/MBA",
+  "bestPaths": "Advertising/brand communication and digital marketing roles tend to pay more than print journalism (general observation, not sourced)",
+  "flow": [
+   {
+    "stage": "BA Mass Communication (4-yr Hons, exit after 3 years allowed)",
+    "salary": "fees: unverified"
+   },
+   {
+    "stage": "first media job",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SET - SCMC Pune page",
+    "url": "https://www.set-test.org/scmc-pune",
+    "official": true
+   },
+   {
+    "title": "Careers360 SCMC Pune admission",
+    "url": "https://www.careers360.com/colleges/symbiosis-centre-for-media-and-communication-pune/admission",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Fees conflict across aggregators. Seats (120 per Collegedunia) unverified."
+ },
+ {
+  "id": "christ",
+  "type": "college",
+  "name": "CHRIST Entrance Test - BA Journalism/Media/English/Psychology at CHRIST University",
+  "institutes": [
+   {
+    "name": "CHRIST (Deemed to be University), Bengaluru Central Campus",
+    "feeTotal": "not found",
+    "year": "2027 cycle",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027"
+   }
+  ],
+  "successRate": "not found",
+  "after": "Media and content jobs, counselling/psychology MA/MSc, English MA, corporate communication",
+  "bestPaths": "not found",
+  "flow": [
+   {
+    "stage": "BA (3-4 years)",
+    "salary": "fees: not found"
+   },
+   {
+    "stage": "first job",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "CHRIST Selection Process 2027 - Important Dates",
+    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "No fee or placement data verified."
+ },
+ {
+  "id": "xet",
+  "type": "college",
+  "name": "XET - BA (MCJ)/BMM at St Xavier's College Mumbai",
+  "institutes": [
+   {
+    "name": "St. Xavier's College, Mumbai",
+    "feeTotal": "not found (only the application + XET fee of Rs 3000 in 2026 is verified)",
+    "year": "2026-27",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://xaviers.edu/files/admission%202026/xet/notices/BAMCJ%20%28BMM%29%20BCom%20MS%20%28BMS%29%20Admission%20Notice%202026.pdf"
+   }
+  ],
+  "successRate": "not found",
+  "after": "Advertising, journalism, PR, film/content, or MA/MBA",
+  "bestPaths": "not found",
+  "flow": [
+   {
+    "stage": "BA MCJ/BMM (3 years, 4 with Honours)",
+    "salary": "fees: not found"
+   },
+   {
+    "stage": "first job",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "XET 2026 admission notice",
+    "url": "https://xaviers.edu/files/admission%202026/xet/notices/BAMCJ%20%28BMM%29%20BCom%20MS%20%28BMS%29%20Admission%20Notice%202026.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "Course fee and placements not found."
+ },
+ {
+  "id": "sxcmc",
+  "type": "college",
+  "name": "St Xavier's Kolkata - BSc Mass Communication & Videography",
+  "institutes": [
+   {
+    "name": "St. Xavier's College (Autonomous), Kolkata",
+    "feeTotal": "not found (application fee Rs 1500 in 2026)",
+    "year": "2026-27",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://admissions.sxccal.edu/ug2026/"
+   }
+  ],
+  "successRate": "not found",
+  "after": "Video production, journalism, content creation, or MA in media",
+  "bestPaths": "not found",
+  "flow": [
+   {
+    "stage": "BSc Mass Communication & Videography",
+    "salary": "fees: not found"
+   },
+   {
+    "stage": "first job",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SXC Kolkata UG admission 2026-27",
+    "url": "https://admissions.sxccal.edu/ug2026/infoBABSC.htm",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "Course fee and placements not found."
+ },
+ {
+  "id": "ipucet",
+  "type": "college",
+  "name": "IPU CET - BA (JMC) at GGSIPU-affiliated colleges",
+  "institutes": [
+   {
+    "name": "GGSIPU affiliated institutes (Delhi)",
+    "feeTotal": "not found",
+    "year": "2026-27",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://ipu.ac.in/adm2026/adm2026undergraduate.php"
+   }
+  ],
+  "successRate": "not found",
+  "after": "Reporting, video/digital media, PR, advertising, or MA",
+  "bestPaths": "not found",
+  "flow": [
+   {
+    "stage": "BA (JMC) (3 years)",
+    "salary": "fees: not found"
+   },
+   {
+    "stage": "first job",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "GGSIPU UG brochure 2026-27",
+    "url": "https://ipu.ac.in/adm2026/adm2026undergraduate.php",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "Seat count, fee and placements not verified."
+ },
+ {
+  "id": "aaccet",
+  "type": "college",
+  "name": "MAH-AAC-CET - BFA at Maharashtra art colleges",
+  "institutes": [
+   {
+    "name": "Maharashtra BFA colleges (CAP by CET Cell)",
+    "feeTotal": "not found",
+    "year": "2026-27",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://cetcell.mahacet.org"
+   }
+  ],
+  "successRate": "not found",
+  "after": "Work as illustrators, graphic/visual designers, art directors in ad agencies, animators, art teachers; or do MFA",
+  "bestPaths": "Applied Art (advertising, branding, digital design) usually pays best; portfolio matters more than marks",
+  "flow": [
+   {
+    "stage": "BFA (4 years)",
+    "salary": "fees vary by college: not found"
+   },
+   {
+    "stage": "first job (junior designer/illustrator)",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "CET Cell 2027 tentative CET schedule (Marathi press release, 16 Nov 2026)",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
+    "official": true
+   },
+   {
+    "title": "Careers360: MAH AAC CET 2026 registration (fee, eligibility)",
+    "url": "https://news.careers360.com/mah-aac-cet-2026-registration-begins-for-bfa-admission-apply-by-march-3-offline-exam-on-april-10-eligibility-application-fee",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No official fee or placement data found for the BFA colleges. Application fee 2026 (Rs 1,900 general / Rs 1,400 reserved) is from Careers360 only."
+ },
+ {
+  "id": "ashoka",
+  "type": "college",
+  "name": "Ashoka Aptitude Assessment - BA/BSc (Hons) at Ashoka University",
+  "institutes": [
+   {
+    "name": "Ashoka University, Sonipat",
+    "feeTotal": "Year 1 (Aug 2027 intake): Rs 13,55,400 incl. tuition Rs 11,22,000 + residence Rs 2,28,000 + services Rs 5,400; fees rise ~5-8%/yr (official)",
+    "year": "2027 intake",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.ashoka.edu.in/undergraduate-fee-structure/"
+   }
+  ],
+  "successRate": "not found",
+  "after": "Jobs in consulting, research, policy, media, finance, startups; many go for master's in India/abroad",
+  "bestPaths": "Economics/CS majors into consulting, finance and tech tend to pay most (not sourced)",
+  "flow": [
+   {
+    "stage": "BA/BSc (Hons) (3-4 years)",
+    "salary": "fees approx Rs 13.6 lakh in year 1 (official)"
+   },
+   {
+    "stage": "first job",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Ashoka UG fee structure, Aug 2027 intake",
+    "url": "https://www.ashoka.edu.in/undergraduate-fee-structure/",
+    "official": true
+   },
+   {
+    "title": "Ashoka UG admissions timeline",
+    "url": "https://www.ashoka.edu.in/undergraduate-admissions-timelines",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Placement figures not checked. Application fee amount not found. Also one-time refundable deposits (Rs 50,000 admission fee + Rs 85,000 security) seen only in a search snippet of the fee page - not confirmed."
+ },
+ {
+  "id": "flamefeat",
+  "type": "college",
+  "name": "FEAT - BA/BSc/BBA at FLAME University",
+  "institutes": [
+   {
+    "name": "FLAME University, Pune",
+    "feeTotal": "Incoming class of 2027, total incl. lodging & boarding: Rs 11,95,000 (Y1), 12,50,000 (Y2), 13,00,000 (Y3), 13,60,000 (Y4 optional) (official)",
+    "year": "2027 intake",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.flame.edu.in/admissions/ug/fees"
+   }
+  ],
+  "successRate": "not found",
+  "after": "Jobs in marketing, finance, consulting, media; or master's/MBA",
+  "bestPaths": "BBA and economics/finance tracks into corporate roles (not sourced)",
+  "flow": [
+   {
+    "stage": "UG degree (3 years, optional 4th Hons year)",
+    "salary": "fees approx Rs 12 lakh per year incl. hostel (official)"
+   },
+   {
+    "stage": "first job",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "FLAME UG fees",
+    "url": "https://www.flame.edu.in/admissions/ug/fees",
+    "official": true
+   },
+   {
+    "title": "FLAME UG admission procedure (FEAT pattern, Rs 2,000 fee)",
+    "url": "https://www.flame.edu.in/admissions/ug/admission-procedure",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Placement figures not checked."
+ },
+ {
+  "id": "apunet",
+  "type": "college",
+  "name": "Azim Premji University NET - BA/BSc Honours",
+  "institutes": [
+   {
+    "name": "Azim Premji University (Bengaluru / Bhopal)",
+    "feeTotal": "Tuition 4 years Rs 15,16,100 (2027 batch, tentative) + hostel Rs 80,000/yr (official)",
+    "year": "2027 intake",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://azimpremjiuniversity.edu.in/undergraduate/fees-financial-aid"
+   }
+  ],
+  "successRate": "not found",
+  "after": "Development sector, education, research, media, public policy; or master's",
+  "bestPaths": "Economics/PPE then master's or policy/research roles (not sourced)",
+  "flow": [
+   {
+    "stage": "BA/BSc Honours (4 years)",
+    "salary": "tuition approx Rs 3.6-3.9 lakh/yr (official); need-based aid for limited students"
+   },
+   {
+    "stage": "first job",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "APU UG fees & financial aid",
+    "url": "https://azimpremjiuniversity.edu.in/undergraduate/fees-financial-aid",
+    "official": true
+   },
+   {
+    "title": "APU UG application process (NET pattern, Rs 500 fee)",
+    "url": "https://azimpremjiuniversity.edu.in/undergraduate/application-process-and-timelines",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Placement data not checked; share of students on aid not stated."
+ }
+]

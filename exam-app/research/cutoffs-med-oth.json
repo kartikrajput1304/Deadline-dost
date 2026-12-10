@@ -1,0 +1,643 @@
+[
+ {
+  "id": "neet",
+  "name": "NEET-UG",
+  "published": true,
+  "kind": "qualifying",
+  "what": "Minimum score (by category percentile) needed to 'qualify' NEET-UG and be eligible for counselling. Qualifying does not mean getting an MBBS seat; seats go by All India Rank.",
+  "unit": "marks out of 720 (score range at the qualifying percentile)",
+  "years": [
+   {
+    "year": 2022,
+    "values": {
+     "UR/EWS (50th pct)": "715-117",
+     "OBC (40th pct)": "116-93",
+     "SC (40th pct)": "116-93",
+     "ST (40th pct)": "116-93",
+     "UR/EWS-PwD": "116-105",
+     "OBC-PwD": "104-93",
+     "SC-PwD": "104-93",
+     "ST-PwD": "104-93"
+    },
+    "note": "Percentiles per row not printed in the source table; 50th/40th/45th are the standard NTA rule.",
+    "src": "https://www.pw.live/neet/exams/last-5-years-neet-cut-off-trends",
+    "s": "r"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "UR/EWS (50th pct)": "720-137",
+     "OBC/SC/ST (40th pct)": "136-107",
+     "UR/EWS-PwD": "136-121",
+     "OBC-PwD": "120-107",
+     "ST-PwD": "120-108"
+    },
+    "note": "SC-PwD row not shown in source.",
+    "src": "https://www.pw.live/neet/exams/last-5-years-neet-cut-off-trends",
+    "s": "r"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "UR/EWS (50th pct)": "720-162",
+     "OBC/SC/ST (40th pct)": "161-127",
+     "UR/EWS-PwD": "161-144",
+     "SC/OBC-PwD": "143-127",
+     "ST-PwD": "142-127"
+    },
+    "note": "Revised result (after the 2024 answer-key revision). The pre-revision figure 720-164 for UR/EWS is still quoted by some news sites (e.g. Careers360 news); use the revised one.",
+    "src": "https://www.pw.live/neet/exams/last-5-years-neet-cut-off-trends",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "UR/EWS (50th pct)": "686-144",
+     "OBC/SC/ST (40th pct)": "143-113",
+     "UR/EWS-PwD (45th pct)": "143-127",
+     "OBC/SC/ST-PwD (40th pct)": "126-113"
+    },
+    "note": "",
+    "src": "https://medicine.careers360.com/articles/neet-cut-off",
+    "s": "r"
+   },
+   {
+    "year": 2026,
+    "values": {
+     "UR/EWS (50th pct)": "715-213",
+     "OBC (40th pct)": "212-177",
+     "SC (40th pct)": "212-177",
+     "ST (40th pct)": "212-177",
+     "UR/EWS-PwD (45th pct)": "212-194",
+     "OBC-PwD (40th pct)": "193-177",
+     "SC-PwD (40th pct)": "193-177",
+     "ST-PwD (40th pct)": "191-177"
+    },
+    "note": "Re-NEET 2026 (re-exam held 21 June 2026 after the paper-leak controversy). Article text gives ST-PwD as 191-178 but its table says 191-177.",
+    "src": "https://news.careers360.com/neet-ug-2026-cut-offs-rise-category-wise-cut-offs-general-obc-sc-st-mcc-counselling",
+    "s": "r"
+   }
+  ],
+  "ranks": {
+   "what": "AIIMS New Delhi MBBS, General (Open) category, All India closing rank (MCC). Round not stated by source.",
+   "unit": "NEET All India Rank",
+   "years": [
+    {
+     "year": 2022,
+     "values": {
+      "AIIMS Delhi MBBS GEN": "55"
+     },
+     "note": "Other pages quote 61 for 2022; sources disagree.",
+     "src": "https://medicine.careers360.com/articles/aiims-delhi-mbbs-cut-off",
+     "s": "r"
+    },
+    {
+     "year": 2023,
+     "values": {
+      "AIIMS Delhi MBBS GEN": "57"
+     },
+     "note": "",
+     "src": "https://medicine.careers360.com/articles/aiims-delhi-mbbs-cut-off",
+     "s": "r"
+    },
+    {
+     "year": 2024,
+     "values": {
+      "AIIMS Delhi MBBS GEN": "47"
+     },
+     "note": "",
+     "src": "https://medicine.careers360.com/articles/aiims-delhi-mbbs-cut-off",
+     "s": "r"
+    }
+   ],
+   "notes": "2025: source lists 47 without a category label and Shiksha (not fetched) gives 48, so left out. 2026 not found. No 'typical government college' closing rank collected."
+  },
+  "notes": "NTA site (neet.nta.nic.in) returned 403 to our fetcher, so all figures are from education sites, not the NTA notice. Verify against NTA result press release before display.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "aiimsnur",
+  "name": "AIIMS B.Sc Nursing / Paramedical",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "AIIMS B.Sc (Hons) Nursing 'cut-off overall rank' per category, as listed by Careers360. The page calls it the last rank admitted, but the size of the numbers (1,380 to 21,648 for ~600-700 seats) suggests it may be the overall rank of the last candidate qualified/shortlisted. Treat as 'roughly how far down the list you can be'.",
+  "unit": "overall rank (AIIMS B.Sc Nursing entrance)",
+  "years": [
+   {
+    "year": 2022,
+    "values": {
+     "UR": "1380",
+     "EWS": "1376",
+     "OBC": "1987",
+     "SC": "2761",
+     "ST": "2725",
+     "OBC-PwD": "5443"
+    },
+    "note": "",
+    "src": "https://medicine.careers360.com/articles/aiims-bsc-nursing-cut-off",
+    "s": "r"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "UR": "4361",
+     "EWS": "4359",
+     "OBC": "6139",
+     "SC": "8425",
+     "ST": "8221",
+     "OBC-PwD": "4522",
+     "SC-PwD": "6146"
+    },
+    "note": "",
+    "src": "https://medicine.careers360.com/articles/aiims-bsc-nursing-cut-off",
+    "s": "r"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "UR": "6391",
+     "EWS": "6387",
+     "OBC": "9851",
+     "SC": "13963",
+     "ST": "13926",
+     "EWS-PwD": "5496",
+     "OBC-PwD": "3931",
+     "SC-PwD": "7728"
+    },
+    "note": "",
+    "src": "https://medicine.careers360.com/articles/aiims-bsc-nursing-cut-off",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "UR": "16016",
+     "EWS": "15999",
+     "OBC": "20575",
+     "SC": "26164",
+     "ST": "26007",
+     "UR-PwD": "8858",
+     "EWS-PwD": "13030",
+     "OBC-PwD": "20189",
+     "SC-PwD": "23565"
+    },
+    "note": "",
+    "src": "https://medicine.careers360.com/articles/aiims-bsc-nursing-cut-off",
+    "s": "r"
+   },
+   {
+    "year": 2026,
+    "values": {
+     "UR": "21648",
+     "EWS": "21638",
+     "OBC": "26041",
+     "SC": "27532",
+     "ST": "27531",
+     "UR-PwD": "20626",
+     "EWS-PwD": "18487",
+     "OBC-PwD": "25915",
+     "SC-PwD": "19384",
+     "ST-PwD": "20505"
+    },
+    "note": "",
+    "src": "https://medicine.careers360.com/articles/aiims-bsc-nursing-cut-off",
+    "s": "r"
+   }
+  ],
+  "notes": "Paramedical courses (B.Sc Paramedical / Allied) not researched. Official aiimsexams.ac.in result PDFs not fetched. Meaning of the rank (admission vs qualification) is ambiguous - verify before showing.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "statenur",
+  "name": "State nursing / paramedical tests",
+  "published": null,
+  "kind": "closing-rank",
+  "what": "Each state runs its own test/counselling; there is no single national cut-off.",
+  "unit": "",
+  "years": [],
+  "notes": "Not researched: web search budget ran out. No figures recorded. Would need per-state sources (e.g. state CET cells).",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "pharm",
+  "name": "Pharmacy (via state CETs)",
+  "published": null,
+  "kind": "closing-score",
+  "what": "B.Pharm admission is via state CETs (MHT CET, EAPCET, WBJEE, etc.); cut-offs are college- and state-specific.",
+  "unit": "",
+  "years": [],
+  "notes": "Not researched: web search budget ran out. No figures recorded.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "clat",
+  "name": "CLAT",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "Last CLAT All India Rank admitted to the 5-year BA LLB in the General (unreserved, all-India) category at NLSIU Bengaluru and NALSAR Hyderabad.",
+  "unit": "CLAT UG All India Rank",
+  "years": [
+   {
+    "year": 2022,
+    "values": {
+     "NLSIU Bengaluru GEN": "85",
+     "NALSAR Hyderabad GEN": "162"
+    },
+    "note": "CLAT 2022 (May 2022 exam). Source table heading 'CLAT cut-off 2022 for integrated LLB programme'; round not stated. Some pages give 83/172 but those appear to be 2021 figures.",
+    "src": "https://news.careers360.com/clat-2023-previous-year-cut-offs-for-all-national-law-universities",
+    "s": "r"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "NLSIU Bengaluru GEN": "114",
+     "NALSAR Hyderabad GEN": "177"
+    },
+    "note": "CLAT 2023 (Dec 2022 exam). Round not specified by source.",
+    "src": "https://law.careers360.com/articles/nlu-cutoff",
+    "s": "r"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "NLSIU Bengaluru GEN": "102",
+     "NALSAR Hyderabad GEN": "167"
+    },
+    "note": "CLAT 2024 (Dec 2023 exam). Round not specified by source.",
+    "src": "https://law.careers360.com/articles/nlu-cutoff",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "NLSIU Bengaluru GEN": "112",
+     "NALSAR Hyderabad GEN": "159"
+    },
+    "note": "CLAT 2025 (Dec 2024 exam). Source calls it the final cut-off (three rounds).",
+    "src": "https://law.careers360.com/articles/nlu-cutoff",
+    "s": "r"
+   },
+   {
+    "year": 2026,
+    "values": {
+     "NLSIU Bengaluru GEN": "108",
+     "NALSAR Hyderabad GEN": "168"
+    },
+    "note": "CLAT 2026 (Dec 2025 exam). NALSAR 168 is round 5 (final); NLSIU 108 is rounds 2-3 (no General value shown for rounds 4-5). Round 1 was 101 (NLSIU) / 148 (NALSAR).",
+    "src": "https://law.careers360.com/articles/nlu-cutoff",
+    "s": "r"
+   }
+  ],
+  "notes": "Year = CLAT edition (CLAT 2026 was held Dec 2025 for 2026 admissions). CLAT 2027 (Dec 2026) closing ranks not out yet. Official consortiumofnlus.ac.in allotment lists not fetched.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "ailet",
+  "name": "AILET",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "Last AILET rank admitted to BA LLB (Hons) at NLU Delhi, General category, by merit-list round.",
+  "unit": "AILET All India Rank (marks in brackets where given)",
+  "years": [
+   {
+    "year": 2022,
+    "values": {
+     "GEN round 1": "72 (89.5 marks)",
+     "GEN round 2": "81 (88.25 marks)"
+    },
+    "note": "AILET 2022 (May 2022 exam). Later rounds not listed. Testbook reports a conflicting AIR 142 / 83.50 marks.",
+    "src": "https://law.careers360.com/articles/ailet-cutoff",
+    "s": "r"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "GEN round 1": "62 (72.75 marks)",
+     "GEN round 2": "74 (71.75 marks)"
+    },
+    "note": "AILET 2023 (Dec 2022 exam). Later rounds not listed.",
+    "src": "https://law.careers360.com/articles/ailet-cutoff",
+    "s": "r"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "GEN round 1": "62",
+     "GEN round 2": "65",
+     "GEN round 4": "66",
+     "GEN round 6 (after FN/OCI/PIO seat conversion)": "70"
+    },
+    "note": "AILET 2024 (Dec 2023 exam).",
+    "src": "https://law.careers360.com/articles/ailet-cutoff",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "GEN round 1": "53",
+     "GEN round 3": "60",
+     "GEN final (round 6)": "61"
+    },
+    "note": "AILET 2025 (Dec 2024 exam).",
+    "src": "https://law.careers360.com/articles/ailet-cutoff",
+    "s": "r"
+   },
+   {
+    "year": 2026,
+    "values": {
+     "GEN round 1": "60",
+     "GEN round 2": "70"
+    },
+    "note": "AILET 2026 (Dec 2025 exam). Round 3 '71' is marked on the page as expected/unclear and a later 4th list (~78) is reported elsewhere, so final closing rank is not confirmed. UG intake reported as 123 seats for 2026-27.",
+    "src": "https://law.careers360.com/articles/ailet-cutoff",
+    "s": "r"
+   }
+  ],
+  "notes": "Year = AILET edition. Official NLU Delhi merit lists not fetched.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "ipmat",
+  "name": "IPMAT (IIM Indore and IIM Rohtak)",
+  "published": true,
+  "kind": "qualifying",
+  "what": "IIM Indore minimum section-wise marks needed to be shortlisted for the Personal Interview. You must clear every section.",
+  "unit": "marks per section (whole paper out of 360)",
+  "years": [
+   {
+    "year": 2022,
+    "values": {
+     "GEN": "QA-SA 20, QA-MCQ 43, VA 112",
+     "EWS": "QA-SA 8, QA-MCQ 29, VA 86",
+     "OBC": "QA-SA 8, QA-MCQ 21, VA 70",
+     "SC": "QA-SA 4, QA-MCQ 14, VA 50",
+     "ST": "QA-SA 4, QA-MCQ 8, VA 34",
+     "PwD": "QA-SA 4, QA-MCQ 8, VA 34"
+    },
+    "note": "Toprankers lists GEN VA as 70 (likely the OBC value); a search summary of the same adda247 data gave SC/ST QA-MCQ the other way round. Verify.",
+    "src": "https://www.adda247.com/blog/ipmat-indore-cutoff.html",
+    "s": "r"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "GEN": "QA-SA 12, QA-MCQ 39, VA 125, Total 176",
+     "EWS": "QA-SA 4, QA-MCQ 26, VA 98, Total 128",
+     "OBC": "QA-SA 4, QA-MCQ 23, VA 91, Total 118",
+     "SC": "QA-SA 4, QA-MCQ 15, VA 69, Total 88",
+     "ST": "QA-SA 4, QA-MCQ 5, VA 43, Total 52",
+     "PwD": "QA-SA 4, QA-MCQ 5, VA 43, Total 52"
+    },
+    "note": "GEN sectional values match Career Launcher.",
+    "src": "https://www.adda247.com/blog/ipmat-indore-cutoff.html",
+    "s": "r"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "GEN": "QA-SA 24, QA-MCQ 35, VA 113",
+     "EWS": "QA-SA 16, QA-MCQ 26, VA 89",
+     "OBC": "QA-SA 12, QA-MCQ 23, VA 78",
+     "SC": "QA-SA 12, QA-MCQ 18, VA 60",
+     "ST": "QA-SA 8, QA-MCQ 13, VA 40",
+     "PwD": "QA-SA 8, QA-MCQ 13, VA 40"
+    },
+    "note": "Career Launcher gives same GEN values and 824 PI shortlisted. Collegedunia gives GEN QA-SA 25 (conflict).",
+    "src": "https://www.adda247.com/blog/ipmat-indore-cutoff.html",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "GEN": "QA-SA 24, QA-MCQ 28, VA 112",
+     "EWS": "QA-SA 16, QA-MCQ 18, VA 87",
+     "OBC": "QA-SA 12, QA-MCQ 15, VA 78",
+     "SC": "QA-SA 12, QA-MCQ 10, VA 65",
+     "ST": "QA-SA 8, QA-MCQ 6, VA 48",
+     "PwD": "QA-SA 5, QA-MCQ 5, VA 47"
+    },
+    "note": "Career Launcher gives same GEN values and 818 PI shortlisted.",
+    "src": "https://www.adda247.com/blog/ipmat-indore-cutoff.html",
+    "s": "r"
+   },
+   {
+    "year": 2026,
+    "values": {
+     "GEN": "QA-SA 28, QA-MCQ 27, VA 111",
+     "EWS": "QA-SA 16, QA-MCQ 17, VA 79",
+     "OBC": "QA-SA 16, QA-MCQ 14, VA 70",
+     "SC": "QA-SA 12, QA-MCQ 10, VA 58",
+     "ST": "QA-SA 8, QA-MCQ 8, VA 49",
+     "PwD": "QA-SA 4, QA-MCQ 3, VA 30"
+    },
+    "note": "838 shortlisted for PI per source. Source is a coaching-institute blog.",
+    "src": "https://www.careerlauncher.com/blogs/ipm/iim-indore-ipmat-cutoff/",
+    "s": "r"
+   }
+  ],
+  "notes": "Overall/total cut-off is only given for 2023; IIM Indore mainly publishes sectional minimums. IIM Rohtak (IPMAT Rohtak) not researched. Official iimidr.ac.in notices not fetched.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "jipmat",
+  "name": "JIPMAT",
+  "published": true,
+  "kind": "closing-score",
+  "what": "IIM Bodh Gaya and IIM Jammu each publish their own merit/offer lists with cut-off JIPMAT scores.",
+  "unit": "JIPMAT marks",
+  "years": [
+   {
+    "year": 2023,
+    "values": {
+     "IIM Bodh Gaya GEN (overall)": "354"
+    },
+    "note": "List/round not stated by source; sectional figures on the same page (DI 88 / QA 37 / VA 69) are unclear minimums vs scores.",
+    "src": "https://www.pw.live/ipmat/exams/jipmat-cut-off-2025",
+    "s": "r"
+   }
+  ],
+  "notes": "Very patchy. Other pages quote GEN figures 342, 338, 316, 313, 292 for IIM Bodh Gaya without a year or list number, so they are not recorded. No dated IIM Jammu figure found (PW's 2024 Jammu 50/50/50 looks like a copy of its 2025 'expected' table). 2022, 2024, 2025, 2026 missing.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "uceed",
+  "name": "UCEED",
+  "published": true,
+  "kind": "qualifying",
+  "what": "Minimum Part A marks to get a UCEED rank (Part B is only evaluated for those above it). Open cut-off = mean + half the SD of all Part A marks; OBC-NCL/EWS = 0.9x, SC/ST/PwD = 0.5x of Open.",
+  "unit": "Part A marks",
+  "years": [
+   {
+    "year": 2023,
+    "values": {
+     "Open": "69.89",
+     "OBC-NCL/EWS": "62.90",
+     "SC/ST": "34.95",
+     "PwD": "34.95"
+    },
+    "note": "The source table heads this 'UCEED 2024', but another Careers360 page lists 69.89 as 2023, and it matches the 2023 mean 57.63 + SD 24.52/2; 2024's published mean/SD gives 55.42. Recorded as 2023.",
+    "src": "https://design.careers360.com/articles/uceed-cutoff-2025",
+    "s": "r"
+   },
+   {
+    "year": 2024,
+    "values": {
+     "Open": "55.43",
+     "OBC-NCL (relaxed)": "49.89"
+    },
+    "note": "Another Careers360 page prints 55.42 (General) and 49.88 (EWS). SC/ST not found.",
+    "src": "https://design.careers360.com/articles/uceed-2026-cutoff-for-obc",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "Open": "74.35",
+     "OBC-NCL (relaxed)": "66.92"
+    },
+    "note": "SC/ST value (37.18) seen only in a search summary, not recorded.",
+    "src": "https://design.careers360.com/articles/uceed-2026-cutoff-for-obc",
+    "s": "r"
+   }
+  ],
+  "notes": "2026: only mean 70.86 and SD 25.77 (one table says 25.69) found on fetched pages; the Open cut-off (~83.74/83.75) appeared only in search summaries, so not recorded. 2022: a blog gives 85.05 Open (mean 69.54, SD 31.02) but the page 404'd, so not recorded. uceed.iitb.ac.in has no archive of past cut-offs.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "nid",
+  "name": "NID DAT",
+  "published": true,
+  "kind": "qualifying",
+  "what": "Score of the last candidate shortlisted from the B.Des Prelims to the Mains (studio test), by category.",
+  "unit": "Prelims score (scale not stated by source)",
+  "years": [
+   {
+    "year": 2024,
+    "values": {
+     "GEN": "58.50 (rank 253)",
+     "EWS": "50.00 (rank 257)",
+     "OBC": "43.00 (rank 153)",
+     "SC": "29.00 (rank 120)",
+     "ST": "43.75 (rank 181)"
+    },
+    "note": "Admission year 2024 (prelims Dec 2023).",
+    "src": "https://design.careers360.com/articles/nid-prelims-cutoff",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "GEN": "59",
+     "EWS": "46",
+     "OBC": "51",
+     "SC": "46",
+     "ST": "38"
+    },
+    "note": "Admission year 2025.",
+    "src": "https://design.careers360.com/articles/nid-prelims-cutoff",
+    "s": "r"
+   }
+  ],
+  "notes": "2022, 2023, 2026 not found (only 'expected' ranges for 2026). The source page itself says that under the revised process no cut-off is released after prelims, which conflicts with its own tables. Official admissions.nid.edu notices not fetched.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "nift",
+  "name": "NIFT Entrance",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "Closing Common Merit Rank for B.Des Fashion Design at NIFT Delhi, General (All India) category, by counselling round.",
+  "unit": "NIFT rank",
+  "years": [
+   {
+    "year": 2024,
+    "values": {
+     "GEN round 1": "104",
+     "GEN round 5": "160"
+    },
+    "note": "",
+    "src": "https://www.careers360.com/colleges/national-institute-of-fashion-technology-delhi/cut-off",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "values": {
+     "GEN round 1": "86",
+     "GEN round 2": "92"
+    },
+    "note": "Later rounds not listed, so final closing rank unknown.",
+    "src": "https://www.careers360.com/colleges/national-institute-of-fashion-technology-delhi/cut-off",
+    "s": "r"
+   },
+   {
+    "year": 2026,
+    "values": {
+     "GEN round 1": "128",
+     "GEN round 2": "136"
+    },
+    "note": "Rounds 3/spot not listed, so final closing rank unknown.",
+    "src": "https://www.careers360.com/colleges/national-institute-of-fashion-technology-delhi/cut-off",
+    "s": "r"
+   }
+  ],
+  "notes": "The same page gives 2022 (83) and 2023 (112) but says its trend figures come partly from 'student inputs and predictive models', so they are not recorded. Each NIFT campus and course has its own closing rank; this is one example. Official NIFT round-wise PDFs not fetched.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "nchm",
+  "name": "NCHM JEE",
+  "published": true,
+  "kind": "closing-rank",
+  "what": "Closing All India Rank for B.Sc Hospitality & Hotel Administration at IHM Pusa, New Delhi (top IHM), Open category, by counselling round.",
+  "unit": "NCHM JEE All India Rank",
+  "years": [
+   {
+    "year": 2026,
+    "values": {
+     "Open round 1": "300",
+     "Open round 2": "370",
+     "GEN-EWS round 1": "1499",
+     "GEN-EWS round 2": "2206"
+    },
+    "note": "Later rounds not listed, so final closing rank unknown.",
+    "src": "https://www.careers360.com/hospitality/articles/nchm-jee-cutoff",
+    "s": "r"
+   }
+  ],
+  "notes": "2022 (282) appears on a Careers360 college page that says it uses predictive models, so not recorded. 2023-2025 figures (~348, ~422, 387) seen only in search summaries, not recorded. No evidence found either way on a minimum qualifying mark. Official nchmcounselling.nic.in PDFs not fetched.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "ncet",
+  "name": "NCET (ITEP)",
+  "published": null,
+  "kind": "closing-score",
+  "what": "",
+  "unit": "",
+  "years": [],
+  "notes": "Not researched: web search budget ran out. No figures recorded.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "cafnd",
+  "name": "ICAI CA Foundation",
+  "published": null,
+  "kind": "pass-criteria",
+  "what": "Pass criteria per ICAI plus the overall pass percentage of each sitting.",
+  "unit": "% marks / % of candidates passing",
+  "years": [],
+  "notes": "Not completed: web search budget ran out and icai.org pages fetched did not carry pass percentages. Confirmed only that the September 2026 Foundation result was declared on 06-11-2026 (https://www.icai.org/category/announcements). Pass criteria and per-sitting pass % not recorded because no fetched source stated them.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "igrua",
+  "name": "IGRUA pilot training",
+  "published": null,
+  "kind": "selection",
+  "what": "",
+  "unit": "",
+  "years": [],
+  "notes": "Not researched: web search budget ran out. No figures recorded.",
+  "checked": "2026-12-08"
+ }
+]

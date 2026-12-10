@@ -1,0 +1,2623 @@
+{
+ "subject": "physics",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE Physics syllabus 2025-26",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Physics_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "en",
+   "why": "Official list of chapters, marks and practical work.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class XII sample papers and marking schemes 2025-26",
+   "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "both",
+   "why": "Physics sample paper and marking scheme in English and Hindi; use the marking scheme to learn how marks are given.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Physics Part I textbook page",
+   "url": "https://ncert.nic.in/textbook.php?leph1=0-8",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Chapters 1 to 8 of the textbook.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Physics Part II textbook page",
+   "url": "https://ncert.nic.in/textbook.php?leph2=0-6",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Chapters 9 to 14 of the textbook.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Hindi-medium Bhautiki Part I",
+   "url": "https://ncert.nic.in/textbook.php?lhph1=0-8",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi-medium book, chapters 1 to 8.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Hindi-medium Bhautiki Part II",
+   "url": "https://ncert.nic.in/textbook.php?lhph2=0-6",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi-medium book, chapters 9 to 14.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Exemplar problems",
+   "url": "https://ncert.nic.in/exemplar-problems.php",
+   "source": "NCERT",
+   "type": "exemplar",
+   "lang": "both",
+   "why": "Index of exemplar books including Class 12 Physics.",
+   "pick": "official"
+  },
+  {
+   "title": "PhET physics simulations",
+   "url": "https://phet.colorado.edu/en/simulations/filter?subjects=physics",
+   "source": "PhET",
+   "type": "interactive",
+   "lang": "en",
+   "why": "Free interactive simulations for many Class 12 topics.",
+   "pick": "official"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 1: Electric Charges & Fields (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 1: Electric Charges & Fields (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 1",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep101.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 2: Electrostatic Potential & Capacitance (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 2: Electrostatic Potential & Capacitance (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 2",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep102.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 3: Current Electricity (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 3: Current Electricity (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 3",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep103.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 4: Moving Charges & Magnetism (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 4: Moving Charges & Magnetism (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 4",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep104.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 5: Magnetism & Matter (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 5: Magnetism & Matter (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 5",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep105.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 6: Electromagnetic Induction (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 6: Electromagnetic Induction (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 6",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep106.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 7: Alternating Current (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 7: Alternating Current (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 7",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep107.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 8: Electromagnetic Waves (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 8: Electromagnetic Waves (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 8",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep108.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "9": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 9: Ray Optics & Optical Instruments (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 9: Ray Optics & Optical Instruments (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 9",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep109.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "10": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 10: Wave Optics (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 10: Wave Optics (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 10",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep110.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "11": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 11: Dual Nature of Radiation & Matter (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 11: Dual Nature of Radiation & Matter (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 11",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep111.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "12": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 12: Atoms (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 12: Atoms (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 12",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep112.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "13": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 13: Nuclei (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 13: Nuclei (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 13",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep113.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  },
+  "14": {
+   "resources": [
+    {
+     "title": "NCERT Physics Class 12, Chapter 14: Semiconductor Electronics (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions come from here.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Bhautiki Class 12, Chapter 14: Semiconductor Electronics (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhph206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Same chapter in Hindi medium.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Physics Class 12, Chapter 14",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/physics/leep114.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Harder practice problems with answers, good for competency questions.",
+     "pick": "official"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "Energy bands; conductors, insulators, semiconductors",
+   "ch": 14,
+   "tip": "Draw valence and conduction bands with the gap for each type; remember typical gap values and how temperature affects each.",
+   "resources": [
+    {
+     "title": "NCERT chapter 14: Semiconductor Electronics",
+     "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Conductors, insulators, and semiconductors | Class 12 (India) | Physics | Khan Academy",
+     "url": "https://www.youtube.com/watch?v=y865nLVyQsY",
+     "source": "Khan Academy India - English",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "official",
+     "popular": "185,413 views"
+    }
+   ]
+  },
+  {
+   "name": "Rutherford alpha-scattering, distance of closest approach",
+   "ch": 12,
+   "tip": "Practise r0 = kQq/(KE) numericals and be ready to explain what the scattering results proved about the nucleus.",
+   "resources": [
+    {
+     "title": "NCERT chapter 12: Atoms",
+     "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Rutherford alpha particle scattering experiment ||3D Animated explanation in hinglish || Physics12th",
+     "url": "https://www.youtube.com/watch?v=fLFXDdnJN5U",
+     "source": "Visual Learning",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,067,274 views"
+    },
+    {
+     "title": "PhET: Rutherford Scattering",
+     "url": "https://phet.colorado.edu/en/simulations/rutherford-scattering",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Photoelectric effect / Einstein equation, graphs",
+   "ch": 11,
+   "tip": "Learn the three graph types (current vs voltage, KE vs frequency, current vs intensity) and read slope and intercepts correctly.",
+   "resources": [
+    {
+     "title": "NCERT chapter 11: Dual Nature of Radiation & Matter",
+     "url": "https://ncert.nic.in/textbook/pdf/leph203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Photoelectric effect || Dual Nature of matter|| Animated explanation in Hinglish||Physics 12th class",
+     "url": "https://www.youtube.com/watch?v=SgXW4foFGpw",
+     "source": "Visual Learning",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "882,729 views"
+    },
+    {
+     "title": "PhET: Photoelectric Effect",
+     "url": "https://phet.colorado.edu/en/simulations/photoelectric",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Rectifiers (half/full wave)",
+   "ch": 14,
+   "tip": "Practise drawing circuit, input and output waveforms together; know which diodes conduct in each half cycle.",
+   "resources": [
+    {
+     "title": "NCERT chapter 14: Semiconductor Electronics",
+     "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "5. Half wave and Full wave Rectifiers | Semiconductor Electronics | 12th Physics #neet",
+     "url": "https://www.youtube.com/watch?v=X51Y1dYt42I",
+     "source": "PHYSICS with Umesh Rajoria",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "423,348 views"
+    }
+   ]
+  },
+  {
+   "name": "Refraction at a spherical surface",
+   "ch": 9,
+   "tip": "Fix the sign convention first; then plug into n2/v - n1/u = (n2-n1)/R carefully with signs.",
+   "resources": [
+    {
+     "title": "NCERT chapter 9: Ray Optics & Optical Instruments",
+     "url": "https://ncert.nic.in/textbook/pdf/leph201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Ray Optics 15 : Refraction from Spherical Surfaces - Formula - Derivation and Numericals JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=SZm0KLuRpKI",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "2,434,983 views"
+    },
+    {
+     "title": "PhET: Bending Light",
+     "url": "https://phet.colorado.edu/en/simulations/bending-light",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Fission, fusion, Q-value",
+   "ch": 13,
+   "tip": "Q-value is mass defect times 931.5 MeV; compare products and reactants, and do not mix up fission with fusion examples.",
+   "resources": [
+    {
+     "title": "NCERT chapter 13: Nuclei",
+     "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Nuclei 07 : Nuclear Fusion - Fusion Reaction in Sun : Difference Between Fission and Fusion JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=ADQ6656Uew8",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,250,191 views"
+    },
+    {
+     "title": "PhET: Nuclear Fission",
+     "url": "https://phet.colorado.edu/en/simulations/nuclear-fission",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Total internal reflection / critical angle",
+   "ch": 9,
+   "tip": "Remember both conditions: denser to rarer and angle above critical; link sin C = 1/n to optical fibres and diamonds.",
+   "resources": [
+    {
+     "title": "NCERT chapter 9: Ray Optics & Optical Instruments",
+     "url": "https://ncert.nic.in/textbook/pdf/leph201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Total Internal Reflection and Critical Angle",
+     "url": "https://www.youtube.com/watch?v=zA8UfR-Eekk",
+     "source": "Najam Academy",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "564,770 views"
+    },
+    {
+     "title": "PhET: Bending Light",
+     "url": "https://phet.colorado.edu/en/simulations/bending-light",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Single-slit diffraction",
+   "ch": 10,
+   "tip": "Know central maximum width 2*lambda*D/a and how it differs from double-slit fringe width; sketch the intensity pattern.",
+   "resources": [
+    {
+     "title": "NCERT chapter 10: Wave Optics",
+     "url": "https://ncert.nic.in/textbook/pdf/leph202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "40.Chapter - 10 | Wave Optics | Diffraction From Single Slit | Physics Baba 2.O",
+     "url": "https://www.youtube.com/watch?v=pMB7AwE2s5E",
+     "source": "Rankplus",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "256,775 views"
+    },
+    {
+     "title": "PhET: Wave Interference",
+     "url": "https://phet.colorado.edu/en/simulations/wave-interference",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Lenses: lens maker, thin lens, combinations",
+   "ch": 9,
+   "tip": "Use the sign convention every time; for combinations add powers, and remember focal length changes in a different medium.",
+   "resources": [
+    {
+     "title": "NCERT chapter 9: Ray Optics & Optical Instruments",
+     "url": "https://ncert.nic.in/textbook/pdf/leph201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Ray Optics 18 : Lens Maker's Formula - Derivtion and All Types of Numericals JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=KYHt5Dxza5Y",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "2,669,244 views"
+    },
+    {
+     "title": "PhET: Geometric Optics",
+     "url": "https://phet.colorado.edu/en/simulations/geometric-optics",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Optoelectronic devices (LED, solar cell, photodiode)",
+   "ch": 14,
+   "tip": "Remember the bias of each device (LED forward, photodiode reverse, solar cell none) and that energy gap decides the colour.",
+   "resources": [
+    {
+     "title": "NCERT chapter 14: Semiconductor Electronics",
+     "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Photodiodes (working & why it's reverse biased) | Class 12 | Semiconductors | Physics | Khan Academy",
+     "url": "https://www.youtube.com/watch?v=KgKcbW77txY",
+     "source": "Khan Academy India - English",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "official",
+     "popular": "336,725 views"
+    }
+   ]
+  },
+  {
+   "name": "Interference / Young's double slit (fringes, intensity)",
+   "ch": 10,
+   "tip": "Practise fringe width = lambda*D/d and the intensity ratio from slit-width or amplitude ratio.",
+   "resources": [
+    {
+     "title": "NCERT chapter 10: Wave Optics",
+     "url": "https://ncert.nic.in/textbook/pdf/leph202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Young's double slit experiment || 3D animated explanation || HINDI || Physics 12th class ||",
+     "url": "https://www.youtube.com/watch?v=O2klAr6Mmek",
+     "source": "Visual Learning",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "601,505 views"
+    },
+    {
+     "title": "PhET: Wave Interference",
+     "url": "https://phet.colorado.edu/en/simulations/wave-interference",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Prism: deviation, minimum deviation",
+   "ch": 9,
+   "tip": "Know the refractive index formula at minimum deviation and that the ray passes symmetrically; plot deviation vs incidence angle.",
+   "resources": [
+    {
+     "title": "NCERT chapter 9: Ray Optics & Optical Instruments",
+     "url": "https://ncert.nic.in/textbook/pdf/leph201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Angle Of Deviation in PRISM : MInimum Deviation Condition : Class 10,12 CBSE ICSE ISC",
+     "url": "https://www.youtube.com/watch?v=Few1Uip06nc",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,301,880 views"
+    },
+    {
+     "title": "PhET: Bending Light",
+     "url": "https://phet.colorado.edu/en/simulations/bending-light",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "p-n junction: formation, biasing, I-V",
+   "ch": 14,
+   "tip": "Explain depletion layer and barrier potential in your own words; draw forward and reverse I-V curves with the knee voltage.",
+   "resources": [
+    {
+     "title": "NCERT chapter 14: Semiconductor Electronics",
+     "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "The PN junction | Semiconductors | Class 12 | Physics | Khan Academy",
+     "url": "https://www.youtube.com/watch?v=JRf2VuwBVvs",
+     "source": "Khan Academy India - English",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "official",
+     "popular": "337,248 views"
+    }
+   ]
+  },
+  {
+   "name": "EM wave properties",
+   "ch": 8,
+   "tip": "Remember E and B are perpendicular, in phase, with E/B = c; know that waves carry energy and momentum but no charge.",
+   "resources": [
+    {
+     "title": "NCERT chapter 8: Electromagnetic Waves",
+     "url": "https://ncert.nic.in/textbook/pdf/leph108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Class 12 Physics | Electromagnetic Waves in One Shot Revision | NCERT EMW Short Explanation",
+     "url": "https://www.youtube.com/watch?v=Q3btxX6p_Kg",
+     "source": "Class 12 PCMB",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,149,057 views"
+    }
+   ]
+  },
+  {
+   "name": "EM spectrum: identify waves, uses, order",
+   "ch": 8,
+   "tip": "Memorise the order by wavelength with one use and source each; questions often ask which wave suits a given purpose.",
+   "resources": [
+    {
+     "title": "NCERT chapter 8: Electromagnetic Waves",
+     "url": "https://ncert.nic.in/textbook/pdf/leph108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "32. Electromagnetic Spectrum | E M Waves| CBSE | NCERT |Physics Baba 2.0",
+     "url": "https://www.youtube.com/watch?v=imQ0q4aVYns",
+     "source": "Rankplus",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "190,386 views"
+    }
+   ]
+  },
+  {
+   "name": "Microscope & telescope",
+   "ch": 9,
+   "tip": "Learn magnifying power formulas for normal adjustment and near-point image, and draw the ray diagrams neatly.",
+   "resources": [
+    {
+     "title": "NCERT chapter 9: Ray Optics & Optical Instruments",
+     "url": "https://ncert.nic.in/textbook/pdf/leph201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Optical Instrument Revision | Simple Microscope, Compund Microscope & Astonomical Telescope Revision",
+     "url": "https://www.youtube.com/watch?v=c4u_L2I192g",
+     "source": "Abhishek Sahu",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,125,766 views"
+    }
+   ]
+  },
+  {
+   "name": "Bohr model: radius, energy, angular momentum",
+   "ch": 12,
+   "tip": "Know the three postulates and how r goes as n squared and E as -13.6/n squared eV; practise ratio questions.",
+   "resources": [
+    {
+     "title": "NCERT chapter 12: Atoms",
+     "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Bohr's Model Of An Atom|| Animated explanation in Hinglish || Atom and Nuclei || Physics 12th class",
+     "url": "https://www.youtube.com/watch?v=Mxow_MvhZX0",
+     "source": "Visual Learning",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "766,247 views"
+    },
+    {
+     "title": "PhET: Models of the Hydrogen Atom",
+     "url": "https://phet.colorado.edu/en/simulations/models-of-the-hydrogen-atom",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Binding energy per nucleon, mass defect",
+   "ch": 13,
+   "tip": "Be able to sketch the BE per nucleon curve and explain why fission and fusion both release energy.",
+   "resources": [
+    {
+     "title": "NCERT chapter 13: Nuclei",
+     "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "21. Binding energy per nucleon, Nuclear fission and fusion | Pledge 2023 | Nuclei | CBSE | NCERT",
+     "url": "https://www.youtube.com/watch?v=0hTBCqO9oDI",
+     "source": "Rankplus",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "70,504 views"
+    }
+   ]
+  },
+  {
+   "name": "de Broglie wavelength",
+   "ch": 11,
+   "tip": "Use lambda = h/p and the shortcut for electrons accelerated through V volts; compare particles of equal energy or momentum.",
+   "resources": [
+    {
+     "title": "NCERT chapter 11: Dual Nature of Radiation & Matter",
+     "url": "https://ncert.nic.in/textbook/pdf/leph203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "De Broglie Hypothesis | De Broglie Wavelength",
+     "url": "https://www.youtube.com/watch?v=jXZJpgIwE5s",
+     "source": "Najam Academy",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "388,288 views"
+    },
+    {
+     "title": "PhET: Davisson-Germer: Electron Diffraction",
+     "url": "https://phet.colorado.edu/en/simulations/davisson-germer",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Intrinsic & doped semiconductors, carrier concentration",
+   "ch": 14,
+   "tip": "Remember ne*nh = ni squared and that doping keeps the crystal neutral; compare n-type and p-type majority carriers.",
+   "resources": [
+    {
+     "title": "NCERT chapter 14: Semiconductor Electronics",
+     "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Semiconductors 03 : Intrinsic Semiconductors - Concept Of electron + Hole Conduction",
+     "url": "https://www.youtube.com/watch?v=UjIPFuuBtek",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Isotopes isobars",
+   "ch": 13,
+   "tip": "Same Z means isotopes, same A means isobars, same N means isotones; write the symbol with A and Z each time.",
+   "resources": [
+    {
+     "title": "NCERT chapter 13: Nuclei",
+     "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Isotopes, Isobars and Isotones || 3D Animated explanation || class 12th physics || Atoms and nuclei",
+     "url": "https://www.youtube.com/watch?v=ZAKtoS-dzKg",
+     "source": "Visual Learning",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "37,863 views"
+    }
+   ]
+  },
+  {
+   "name": "Hydrogen spectrum (series, lines)",
+   "ch": 12,
+   "tip": "Memorise which series lie in which region and use the Rydberg formula to find longest and shortest wavelengths.",
+   "resources": [
+    {
+     "title": "NCERT chapter 12: Atoms",
+     "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "51. Hydrogen Spectrum | Chapter 12 Atom | Physics Baba 2.0",
+     "url": "https://www.youtube.com/watch?v=uD8cIajSeXk",
+     "source": "Rankplus",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "338,741 views"
+    },
+    {
+     "title": "PhET: Models of the Hydrogen Atom",
+     "url": "https://phet.colorado.edu/en/simulations/models-of-the-hydrogen-atom",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Huygens' principle (wavefronts)",
+   "ch": 10,
+   "tip": "Be able to draw refraction and reflection using wavefronts and derive Snell's law from them.",
+   "resources": [
+    {
+     "title": "NCERT chapter 10: Wave Optics",
+     "url": "https://ncert.nic.in/textbook/pdf/leph202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Huygens principle and Wavefront || Animated Hindi explanation ||Wave optics || 12th class || physics",
+     "url": "https://www.youtube.com/watch?v=qQsaJZ0F7tQ",
+     "source": "Visual Learning",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "486,778 views"
+    }
+   ]
+  },
+  {
+   "name": "Photon energy and momentum",
+   "ch": 11,
+   "tip": "Photon energy E = hc/lambda (use 1240 eV nm) and p = h/lambda; remember photons have no rest mass.",
+   "resources": [
+    {
+     "title": "NCERT chapter 11: Dual Nature of Radiation & Matter",
+     "url": "https://ncert.nic.in/textbook/pdf/leph203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Dual Nature of Light - Modern Physics (Part-3)| Formulae and Concept REVISION in 8 min | JEE Physics",
+     "url": "https://www.youtube.com/watch?v=0zoR_saMAQY",
+     "source": "Eduniti - Physics by Mohit Goenka_IITKGP",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "753,212 views"
+    }
+   ]
+  },
+  {
+   "name": "Electric dipole: field, potential, torque, PE",
+   "ch": 1,
+   "tip": "Know axial versus equatorial field formulas and directions; torque is pE sin(theta), and PE is -pE cos(theta).",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: Electric Charges & Fields",
+     "url": "https://ncert.nic.in/textbook/pdf/leph101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Electric Charges and Fields 10 | Torque on an Electric dipole Placed in a Uniform Electric Field II",
+     "url": "https://www.youtube.com/watch?v=3_fZm5URyDY",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "3,594,119 views"
+    },
+    {
+     "title": "PhET: Charges and Fields",
+     "url": "https://phet.colorado.edu/en/simulations/charges-and-fields",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Resistivity and its temperature dependence",
+   "ch": 3,
+   "tip": "Contrast metals, semiconductors and alloys on how resistivity changes with temperature, and explain why.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Current Electricity",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Temperature Dependence of Resistivity - Current Electricity | Class 12 Physics Chapter 3 | CBSE",
+     "url": "https://www.youtube.com/watch?v=9S8YHG2K8Bk",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "15,759 views"
+    },
+    {
+     "title": "PhET: Resistance in a Wire",
+     "url": "https://phet.colorado.edu/en/simulations/resistance-in-a-wire",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Cells: emf, internal resistance, combinations",
+   "ch": 3,
+   "tip": "Terminal voltage is E minus Ir on discharge; for series and parallel cell groups, find the effective emf and r carefully.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Current Electricity",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Current Electricity 10 : Cells, EMF , Internal Resistance and Terminal Voltage JEE MAINS/NEET",
+     "url": "https://www.youtube.com/watch?v=hxkEZBKd3eA",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "3,776,985 views"
+    },
+    {
+     "title": "PhET: Battery-Resistor Circuit",
+     "url": "https://phet.colorado.edu/en/simulations/battery-resistor-circuit",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Drift velocity, current density, I = neAv_d",
+   "ch": 3,
+   "tip": "Derive v_d = eE*tau/m and link it to I = neAv_d; note how drift velocity is tiny compared with thermal speed.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Current Electricity",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Relation between Current and drift velocity | 12th Physics Handwritten Notes #cbse",
+     "url": "https://www.youtube.com/watch?v=vzH-SgtoQB8",
+     "source": "PHYSICS with Umesh Rajoria",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "400,914 views"
+    },
+    {
+     "title": "PhET: Resistance in a Wire",
+     "url": "https://phet.colorado.edu/en/simulations/resistance-in-a-wire",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Magnetic materials (dia/para/ferro), bar magnet",
+   "ch": 5,
+   "tip": "Make a table of susceptibility, permeability and examples for the three types; know hysteresis and Curie temperature.",
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Magnetism & Matter",
+     "url": "https://ncert.nic.in/textbook/pdf/leph105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Magnetic Materials | Dia-Para and Ferromagnetism | Susceptibility | Hysteresis Curve | JEE Physics",
+     "url": "https://www.youtube.com/watch?v=63cwdYXNlYE",
+     "source": "Eduniti - Physics by Mohit Goenka_IITKGP",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "861,865 views"
+    },
+    {
+     "title": "PhET: Magnet and Compass",
+     "url": "https://phet.colorado.edu/en/simulations/magnet-and-compass",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "AC generator, emf in a rotating coil",
+   "ch": 6,
+   "tip": "Derive e = NBA*omega*sin(omega t), label the parts of the diagram, and know peak emf depends on N, B, A and omega.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: Electromagnetic Induction",
+     "url": "https://ncert.nic.in/textbook/pdf/leph106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "18. AC Generator | EMI Class 12th physics | Physics Handwritten Notes #cbse",
+     "url": "https://www.youtube.com/watch?v=7n_lMKqwWz8",
+     "source": "PHYSICS with Umesh Rajoria",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "595,736 views"
+    },
+    {
+     "title": "PhET: Generator",
+     "url": "https://phet.colorado.edu/en/simulations/generator",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Faraday's law, motional emf, flux",
+   "ch": 6,
+   "tip": "Practise flux calculations with angle and motional emf e = Blv; direction comes from Lenz's law, not the formula.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: Electromagnetic Induction",
+     "url": "https://ncert.nic.in/textbook/pdf/leph106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "6. Motional EMF in a conductor( EMI ) | 12th physics | physics handwritten notes #cbse",
+     "url": "https://www.youtube.com/watch?v=oV5Rkv1XXeM",
+     "source": "PHYSICS with Umesh Rajoria",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "356,342 views"
+    },
+    {
+     "title": "PhET: Faraday's Electromagnetic Lab",
+     "url": "https://phet.colorado.edu/en/simulations/faradays-law",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Displacement current",
+   "ch": 8,
+   "tip": "Know why Ampere's law needed Maxwell's correction (a capacitor being charged) and that Id = e0 dPhiE/dt.",
+   "resources": [
+    {
+     "title": "NCERT chapter 8: Electromagnetic Waves",
+     "url": "https://ncert.nic.in/textbook/pdf/leph108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Displacement current & Ampere Maxwell's law | Electromagnetic waves | Physics | Khan Academy",
+     "url": "https://www.youtube.com/watch?v=t-W6_fn_1bI",
+     "source": "Khan Academy India - English",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "official",
+     "popular": "262,971 views"
+    }
+   ]
+  },
+  {
+   "name": "Mirror formula, magnification",
+   "ch": 9,
+   "tip": "Apply sign convention consistently; negative magnification means a real inverted image.",
+   "resources": [
+    {
+     "title": "NCERT chapter 9: Ray Optics & Optical Instruments",
+     "url": "https://ncert.nic.in/textbook/pdf/leph201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Ray Optics 07 : Magnification - Magnification & Mirror's Formula Best Numericals JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=P2pLDPj-DWk",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,948,682 views"
+    },
+    {
+     "title": "PhET: Geometric Optics",
+     "url": "https://phet.colorado.edu/en/simulations/geometric-optics",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Nuclear size and density",
+   "ch": 13,
+   "tip": "Use R = R0 A^(1/3); remember nuclear density is the same for every nucleus, around 10^17 kg/m^3.",
+   "resources": [
+    {
+     "title": "NCERT chapter 13: Nuclei",
+     "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Nuclear size and density | Nuclei | Physics | Khan Academy",
+     "url": "https://www.youtube.com/watch?v=vjfWsQK0wo4",
+     "source": "Khan Academy India - English",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "official",
+     "popular": "22,616 views"
+    }
+   ]
+  },
+  {
+   "name": "Charged particle in a magnetic field (path, radius, cyclotron)",
+   "ch": 4,
+   "tip": "Use r = mv/qB and the helix when velocity has two components; cyclotron frequency does not depend on speed.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: Moving Charges & Magnetism",
+     "url": "https://ncert.nic.in/textbook/pdf/leph104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Path of charged particle in magnetic field | Moving charges & magnetism | Physics | Khan Academy",
+     "url": "https://www.youtube.com/watch?v=1kPLBKFVT5U",
+     "source": "Khan Academy India - English",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "official",
+     "popular": "102,891 views"
+    }
+   ]
+  },
+  {
+   "name": "Electrostatic potential, equipotentials, E-V relation",
+   "ch": 2,
+   "tip": "E equals minus the gradient of V; field lines are perpendicular to equipotentials; work on an equipotential is zero.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Electrostatic Potential & Capacitance",
+     "url": "https://ncert.nic.in/textbook/pdf/leph102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Electrostatic Potential and  Capacitance 06 : Equipotential Surfaces JEE MAINS/NEET",
+     "url": "https://www.youtube.com/watch?v=6XTrWlzp59k",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,855,474 views"
+    },
+    {
+     "title": "PhET: Charges and Fields",
+     "url": "https://phet.colorado.edu/en/simulations/charges-and-fields",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "AC circuits: reactance, series LCR, phasors, resonance, power",
+   "ch": 7,
+   "tip": "Draw the phasor diagram, get Z and phase angle, and remember power factor cos(phi), with resonance at 1/sqrt(LC).",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Alternating Current",
+     "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "65. RLC Circuit | Pledge 2023| Alternating Currents | CBSE | NCERT | PB 2.0 |",
+     "url": "https://www.youtube.com/watch?v=88i2its2w4g",
+     "source": "Rankplus",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "195,073 views"
+    },
+    {
+     "title": "PhET: Circuit Construction Kit: AC",
+     "url": "https://phet.colorado.edu/en/simulations/circuit-construction-kit-ac",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Self / mutual inductance",
+   "ch": 6,
+   "tip": "Know definitions, units and formulas for a solenoid; mutual inductance of coaxial coils is a common derivation.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: Electromagnetic Induction",
+     "url": "https://ncert.nic.in/textbook/pdf/leph106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "ElectroMagnetic Induction 08 II Mutual Inductance : Mutual Inductance of co-axial Solenoids JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=93Lhxg5R-Wk",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,659,197 views"
+    },
+    {
+     "title": "PhET: Faraday's Electromagnetic Lab",
+     "url": "https://phet.colorado.edu/en/simulations/faradays-law",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Coulomb's law, superposition, field of charge distributions",
+   "ch": 1,
+   "tip": "Add forces as vectors, not numbers; use symmetry to cancel components in ring and arrangement problems.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: Electric Charges & Fields",
+     "url": "https://ncert.nic.in/textbook/pdf/leph101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Electric Charges and Fields 02 || Coulomb's Law and Force Between Multiple Charges JEE MAINS/NEET",
+     "url": "https://www.youtube.com/watch?v=jJLS3PudXM8",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "18,313,541 views"
+    },
+    {
+     "title": "PhET: Coulomb's Law",
+     "url": "https://phet.colorado.edu/en/simulations/coulombs-law",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Biot-Savart law (loop, wire, current element)",
+   "ch": 4,
+   "tip": "Learn the field at the centre and on the axis of a circular loop and the right-hand rule for direction.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: Moving Charges & Magnetism",
+     "url": "https://ncert.nic.in/textbook/pdf/leph104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Biot-Savart Law|| Magnetic Effects of Current and Magnetism|| Animated hindi explanation || Physics",
+     "url": "https://www.youtube.com/watch?v=UIk-h_u3uac",
+     "source": "Visual Learning",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "433,104 views"
+    }
+   ]
+  },
+  {
+   "name": "Force between parallel currents",
+   "ch": 4,
+   "tip": "Same direction attract, opposite repel; force per unit length is mu0*I1*I2/(2*pi*d), which defines the ampere.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: Moving Charges & Magnetism",
+     "url": "https://ncert.nic.in/textbook/pdf/leph104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Moving Charges n Magnetism 13 : Force Between Parallel infinite Current Carrying Conductor JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=eYqqfT9ZBJ0",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,600,650 views"
+    }
+   ]
+  },
+  {
+   "name": "Kirchhoff's rules (network problems)",
+   "ch": 3,
+   "tip": "Choose loop directions first, apply the sign rule consistently, and check that currents at every junction balance.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Current Electricity",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Kirchoff's Law | Physics | Class 12th Boards",
+     "url": "https://www.youtube.com/watch?v=uZADT4tuwQw",
+     "source": "NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,608,690 views"
+    },
+    {
+     "title": "PhET: Circuit Construction Kit: DC",
+     "url": "https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Ampere's circuital law (wire, solenoid)",
+   "ch": 4,
+   "tip": "Pick an Amperian loop that matches symmetry; solenoid field is mu0*n*I inside and about zero outside.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: Moving Charges & Magnetism",
+     "url": "https://ncert.nic.in/textbook/pdf/leph104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Moving Charges n Magnetism 04 :Ampere's Circuital Law :Magnetic Field due to Infinte wire n Cylinder",
+     "url": "https://www.youtube.com/watch?v=vX_kd5XiEN8",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "3,750,627 views"
+    }
+   ]
+  },
+  {
+   "name": "AC: rms/peak values, waveforms",
+   "ch": 7,
+   "tip": "Irms = I0/sqrt(2); remember meters read rms and that the average over a full cycle is zero.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Alternating Current",
+     "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Root mean square (RMS) Value of Alternating Current | 12th Physics #cbse",
+     "url": "https://www.youtube.com/watch?v=8UYepIzvhnU",
+     "source": "PHYSICS with Umesh Rajoria",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "201,923 views"
+    }
+   ]
+  },
+  {
+   "name": "Current loop / magnetic dipole: moment, torque",
+   "ch": 4,
+   "tip": "Magnetic moment m = NIA; torque is mB sin(theta); compare with the electric dipole formulas.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: Moving Charges & Magnetism",
+     "url": "https://ncert.nic.in/textbook/pdf/leph104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Moving Charges n Magnetism 15 :Torque on a Current Loop in Uniform Magnetic Field JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=xruHpCkSSoY",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,923,327 views"
+    },
+    {
+     "title": "PhET: Magnet and Compass",
+     "url": "https://phet.colorado.edu/en/simulations/magnet-and-compass",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Gauss's law (sheet, shell, line, flux)",
+   "ch": 1,
+   "tip": "Choose the Gaussian surface by symmetry and learn the standard results for sheet, shell and line charge.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: Electric Charges & Fields",
+     "url": "https://ncert.nic.in/textbook/pdf/leph101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "8. Application of Gauss Law  | Pledge 2023 | Electrostatics | CBSE | NCERT | Physics Baba 2.0",
+     "url": "https://www.youtube.com/watch?v=kGlLqHj-6OU",
+     "source": "Rankplus",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "543,004 views"
+    },
+    {
+     "title": "PhET: Charges and Fields",
+     "url": "https://phet.colorado.edu/en/simulations/charges-and-fields",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Capacitors: energy, dielectric, combinations",
+   "ch": 2,
+   "tip": "Know what changes (C, V, Q, E, U) when a dielectric is inserted with the battery connected and disconnected.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Electrostatic Potential & Capacitance",
+     "url": "https://ncert.nic.in/textbook/pdf/leph102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Electrostatic Potential n Capacitance 13 : Effect of Dielectric in Capacitors  JEE MAINS/NEET",
+     "url": "https://www.youtube.com/watch?v=hXXpS4JlDwk",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "3,100,544 views"
+    },
+    {
+     "title": "PhET: Capacitor Lab: Basics",
+     "url": "https://phet.colorado.edu/en/simulations/capacitor-lab-basics",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Moving coil galvanometer; conversion to ammeter/voltmeter",
+   "ch": 4,
+   "tip": "Shunt in parallel for an ammeter and a large series resistance for a voltmeter; practise the resistance formulas.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: Moving Charges & Magnetism",
+     "url": "https://ncert.nic.in/textbook/pdf/leph104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Moving Coil Galvanometer | Conversion to Ammeter & Voltmeter | Concept/PYQs | IIT JEE | Eduniti",
+     "url": "https://www.youtube.com/watch?v=YfksXXBHd_A",
+     "source": "Eduniti - Physics by Mohit Goenka_IITKGP",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "568,865 views"
+    }
+   ]
+  },
+  {
+   "name": "Electric power and heating",
+   "ch": 3,
+   "tip": "Use P = V squared over R for bulbs on the same supply; watch units when computing kWh.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Current Electricity",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Current Electricity 13 : Electrical Power and Energy I Which BULB Glows Brighter ?JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=14v7NeWkTF8",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "2,448,155 views"
+    },
+    {
+     "title": "PhET: Circuit Construction Kit: DC",
+     "url": "https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Refraction at a plane surface, apparent depth",
+   "ch": 9,
+   "tip": "Apparent depth = real depth over n for near-normal viewing; know the shift formula for a glass slab.",
+   "resources": [
+    {
+     "title": "NCERT chapter 9: Ray Optics & Optical Instruments",
+     "url": "https://ncert.nic.in/textbook/pdf/leph201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Ray Optics 11 : Real Depth and Apparent Depth - Complete Concept with Best Numericals JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=rUi_chxd_qE",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "2,403,578 views"
+    },
+    {
+     "title": "PhET: Bending Light",
+     "url": "https://phet.colorado.edu/en/simulations/bending-light",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Potential energy of a system of charges",
+   "ch": 2,
+   "tip": "Sum over all pairs once and include signs; the result is the work needed to assemble the charges.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Electrostatic Potential & Capacitance",
+     "url": "https://ncert.nic.in/textbook/pdf/leph102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Potential energy of a system of charges | 12th | Physics handwritten notes #cbse",
+     "url": "https://www.youtube.com/watch?v=DBXYGQHZg5Y",
+     "source": "PHYSICS with Umesh Rajoria",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "134,944 views"
+    }
+   ]
+  },
+  {
+   "name": "Lenz's law",
+   "ch": 6,
+   "tip": "Induced current always opposes the change in flux; use it to find direction, and link it to conservation of energy.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: Electromagnetic Induction",
+     "url": "https://ncert.nic.in/textbook/pdf/leph106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "4. Lenz's Law | Electromagnetic induction | CBSE 12th | Physics #cbse",
+     "url": "https://www.youtube.com/watch?v=uzeNVnP_W6o",
+     "source": "PHYSICS with Umesh Rajoria",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "602,605 views"
+    },
+    {
+     "title": "PhET: Faraday's Electromagnetic Lab",
+     "url": "https://phet.colorado.edu/en/simulations/faradays-law",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Nuclear force, PE vs separation",
+   "ch": 13,
+   "tip": "Know the key features: short range, charge independent, strongly attractive, and the PE curve minimum near 0.8 fm.",
+   "resources": [
+    {
+     "title": "NCERT chapter 13: Nuclei",
+     "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Nuclear Force Class 12 Term 2 Exam 2022, Meaning, Properties & Graph, cbse",
+     "url": "https://www.youtube.com/watch?v=AwJ5YKNuGrU",
+     "source": "Mandeep Education Academy",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "73,071 views"
+    }
+   ]
+  },
+  {
+   "name": "Resistor combinations",
+   "ch": 3,
+   "tip": "Redraw the circuit step by step; use symmetry for tricky networks and check with the series and parallel rules.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Current Electricity",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Current Electricity 09 : Symmetry Rule : Combination of Resistor -4 : Most Complex Circuits JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=cUhVJ5of918",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "3,244,682 views"
+    },
+    {
+     "title": "PhET: Circuit Construction Kit: DC",
+     "url": "https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Force on a current-carrying conductor",
+   "ch": 4,
+   "tip": "Use F = I L x B with the right-hand rule; the force is zero when the wire is parallel to the field.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: Moving Charges & Magnetism",
+     "url": "https://ncert.nic.in/textbook/pdf/leph104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Moving Charges n Magnetism 12 : Force on a Current Carrying Conductor in Magnetic Field JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=sUvtNPHMz7k",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "1,939,802 views"
+    }
+   ]
+  },
+  {
+   "name": "Wheatstone bridge / meter bridge",
+   "ch": 3,
+   "tip": "At balance P/Q = R/S; for the meter bridge use the length ratio and know the likely error sources.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Current Electricity",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Wheatstone Bridge & its Logic | Current Electricity | Class 12 | Physics | Khan Academy",
+     "url": "https://www.youtube.com/watch?v=-gcBVaCIKhE",
+     "source": "Khan Academy India - English",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "official",
+     "popular": "558,355 views"
+    },
+    {
+     "title": "PhET: Circuit Construction Kit: DC",
+     "url": "https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Transformer",
+   "ch": 7,
+   "tip": "Vs/Vp = Ns/Np = Ip/Is for an ideal case; list real-life energy losses and how each is reduced.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Alternating Current",
+     "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "What is Transformer, Transformer working Principle || Transformer in hindi class 12th Physics",
+     "url": "https://www.youtube.com/watch?v=Xoy-3tQaKx8",
+     "source": "Abhishek Sahu",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Charge moving in a uniform electric field",
+   "ch": 1,
+   "tip": "Treat it like projectile motion with constant acceleration qE/m; find deflection and angle after leaving the plates.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: Electric Charges & Fields",
+     "url": "https://ncert.nic.in/textbook/pdf/leph101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Electric Charges and Fields 07 | Electric Field 4 : Motion of a Charge Particle in an Electric Field",
+     "url": "https://www.youtube.com/watch?v=O4iiJB_z6Gk",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "3,376,356 views"
+    }
+   ]
+  },
+  {
+   "name": "Magnetic field straight wire direction",
+   "ch": 4,
+   "tip": "Use the right-hand thumb rule and be able to find the field direction at points around and between wires.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: Moving Charges & Magnetism",
+     "url": "https://ncert.nic.in/textbook/pdf/leph104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Magnetic field due to current carrying straight wire | 12th Physics handwritten notes #cbse",
+     "url": "https://www.youtube.com/watch?v=pfemkkJ7QqA",
+     "source": "PHYSICS with Umesh Rajoria",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular"
+    },
+    {
+     "title": "PhET: Magnet and Compass",
+     "url": "https://phet.colorado.edu/en/simulations/magnet-and-compass",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Isotopes isobars isotones",
+   "ch": 13,
+   "tip": "Compare Z, A and N across the species and name the relationship; neutron count is A minus Z.",
+   "resources": [
+    {
+     "title": "NCERT chapter 13: Nuclei",
+     "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Isotopes, Isobars and Isotones || 3D Animated explanation || class 12th physics || Atoms and nuclei",
+     "url": "https://www.youtube.com/watch?v=ZAKtoS-dzKg",
+     "source": "Visual Learning",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "37,863 views"
+    }
+   ]
+  },
+  {
+   "name": "Nuclear mass of alpha particle",
+   "ch": 13,
+   "tip": "Use mass number times amu (1 u = 931.5 MeV/c squared); an alpha particle is a helium nucleus with 2 protons and 2 neutrons.",
+   "resources": [
+    {
+     "title": "NCERT chapter 13: Nuclei",
+     "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Nuclear Radius and Nuclear Density | Nuclei | Mass Energy Relation | 12 Physics #cbse #umeshrajoria",
+     "url": "https://www.youtube.com/watch?v=E-c5Fw13-ZY",
+     "source": "PHYSICS with Umesh Rajoria",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "14,788 views"
+    }
+   ]
+  },
+  {
+   "name": "X-ray production",
+   "ch": 0,
+   "tip": "Know the tube parts, the continuous and characteristic spectra, and the cut-off wavelength 12400/V angstrom.",
+   "resources": [
+    {
+     "title": "NCERT chapter 11: Dual Nature of Radiation & Matter",
+     "url": "https://ncert.nic.in/textbook/pdf/leph203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "X Rays - Modern Physics (Part-6) | Formulae and Concept REVISION in 13 min | JEE Physics",
+     "url": "https://www.youtube.com/watch?v=dSHXdzX7NX0",
+     "source": "Eduniti - Physics by Mohit Goenka_IITKGP",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "520,855 views"
+    }
+   ]
+  },
+  {
+   "name": "Nuclear composition isotopes isotones",
+   "ch": 13,
+   "tip": "Write A, Z and N for each nucleus and compare them to spot isotopes, isobars and isotones.",
+   "resources": [
+    {
+     "title": "NCERT chapter 13: Nuclei",
+     "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Isotopes, Isobars and Isotones || 3D Animated explanation || class 12th physics || Atoms and nuclei",
+     "url": "https://www.youtube.com/watch?v=ZAKtoS-dzKg",
+     "source": "Visual Learning",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "37,863 views"
+    }
+   ]
+  },
+  {
+   "name": "Ohm law circuit potential difference",
+   "ch": 3,
+   "tip": "Apply V = IR on each part of the circuit and track potential drops around loops.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Current Electricity",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Current Electricity 05 : Ohm's Law  (Scalar and Vector Form ) and Current Density JEE MAINS/NEET",
+     "url": "https://www.youtube.com/watch?v=svbuh5td5qg",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "2,416,047 views"
+    },
+    {
+     "title": "PhET: Ohm's Law",
+     "url": "https://phet.colorado.edu/en/simulations/ohms-law",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Current due to revolving charge",
+   "ch": 3,
+   "tip": "A revolving charge acts like a current I = q times frequency; use this to find the magnetic moment of an electron orbit.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Current Electricity",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Chapter 3 Class 12 Physics || Current Electricity in 30 minute || Class 12 CBSE JEE NEET",
+     "url": "https://www.youtube.com/watch?v=S9hU_GjfNFQ",
+     "source": "Abhishek Sahu",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "512,756 views"
+    }
+   ]
+  },
+  {
+   "name": "Ammeter voltmeter resistance measurement",
+   "ch": 3,
+   "tip": "An ideal ammeter has zero resistance and an ideal voltmeter infinite; a real meter changes the reading, so find the error.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Current Electricity",
+     "url": "https://ncert.nic.in/textbook/pdf/leph103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Current Electricity 16 :  Conversion Of Galvanometer to Ammeter & Voltmeter JEE /NEET",
+     "url": "https://www.youtube.com/watch?v=pJZ73CR2oR8",
+     "source": "Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "2,574,611 views"
+    },
+    {
+     "title": "PhET: Circuit Construction Kit: DC",
+     "url": "https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Ohm law limitations",
+   "ch": 2,
+   "tip": "Know examples where V and I are not proportional (diode, thermistor, vacuum tubes) and what 'ohmic' means.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Electrostatic Potential & Capacitance",
+     "url": "https://ncert.nic.in/textbook/pdf/leph102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Limitations of Ohm's Law - Current Electricity | Class 12 Physics Chapter 3 | CBSE",
+     "url": "https://www.youtube.com/watch?v=jRrCflSpczo",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "popular",
+     "popular": "19,140 views"
+    },
+    {
+     "title": "PhET: Ohm's Law",
+     "url": "https://phet.colorado.edu/en/simulations/ohms-law",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Beta decay neutron",
+   "ch": 13,
+   "tip": "Beta minus: a neutron becomes a proton plus electron plus antineutrino; check mass number and atomic number change.",
+   "resources": [
+    {
+     "title": "NCERT chapter 13: Nuclei",
+     "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "Read the matching section in the textbook first.",
+     "pick": "official"
+    },
+    {
+     "title": "Beta decay | Physics | Khan Academy",
+     "url": "https://www.youtube.com/watch?v=iGr6atucsBw",
+     "source": "Khan Academy",
+     "type": "video",
+     "lang": "en",
+     "why": "Free video lesson on this topic that many Class 12 students watch.",
+     "pick": "official"
+    },
+    {
+     "title": "PhET: Beta Decay",
+     "url": "https://phet.colorado.edu/en/simulations/beta-decay",
+     "source": "PhET",
+     "type": "interactive",
+     "lang": "en",
+     "why": "Free simulation to try this idea by changing the values yourself.",
+     "pick": "official"
+    }
+   ]
+  }
+ ],
+ "notes": "All NCERT chapter PDFs (English, Hindi) and exemplar chapters were downloaded and their titles checked; CBSE syllabus, SQP page (has physics SQP and MS) and PhET pages return 200 (PhET sim pages show the right sim title). NCERT textbook.php book pages load dynamically so only the status was checked. Khan Academy website gave a bot challenge, so no Khan Academy web pages are linked (Khan Academy India videos verified via YouTube oEmbed). View counts are as shown in YouTube search results on 9 Dec 2026 and change over time. Input topic 'X-ray production' has ch 0 and is linked to chapter 11 as the nearest chapter. 'Current due to revolving charge' uses a chapter overview video and 'Beta decay neutron' uses a non-India Khan Academy video because specific Class 12 lessons were weak. Web explainer pages (BYJU'S, Toppr etc.) were not added since they could not be checked reliably. Hindi-medium NCERT chapters exist for all 14 chapters; the student-favourite videos are mostly Hinglish/English."
+}

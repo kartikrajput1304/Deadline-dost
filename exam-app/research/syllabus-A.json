@@ -1,0 +1,374 @@
+[
+  {
+    "id": "jeemain",
+    "year": "2027",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "CBT · 3 h · 75 Q (25 each in Maths, Physics, Chemistry: 20 MCQ Sec A + 5 numerical Sec B) · 300 marks · +4/−1 (MCQ and numerical)",
+    "basis": "NTA JEE (Main) 2027 syllabus, NCERT Class 11–12 PCM level",
+    "subjects": [
+      {
+        "n": "Mathematics",
+        "t": "Sets, relations & functions; complex numbers & quadratics; matrices & determinants; P&C; binomial theorem; sequences & series; limits, continuity, differentiability"
+      },
+      {
+        "n": "Mathematics (contd.)",
+        "t": "Integral calculus; differential equations; coordinate geometry; 3D geometry; vector algebra; statistics & probability; trigonometry"
+      },
+      {
+        "n": "Physics",
+        "t": "Units & measurement; kinematics; laws of motion; work-energy-power; rotational motion; gravitation; properties of solids & liquids; thermodynamics; kinetic theory; oscillations & waves"
+      },
+      {
+        "n": "Physics (contd.)",
+        "t": "Electrostatics; current electricity; magnetic effects & magnetism; EMI & AC; EM waves; optics; dual nature; atoms & nuclei; electronic devices; experimental skills"
+      },
+      {
+        "n": "Chemistry",
+        "t": "Basic concepts; atomic structure; bonding; thermodynamics; solutions; equilibrium; redox & electrochemistry; kinetics; periodicity; p-, d- & f-block; coordination compounds"
+      },
+      {
+        "n": "Chemistry (contd.)",
+        "t": "Purification & characterisation of organic compounds; basic organic principles; hydrocarbons; halogen, oxygen & nitrogen compounds; biomolecules; practical chemistry"
+      }
+    ],
+    "note": "Official JEE (Main) 2027 syllabus PDF (Oct 2026) and Information Bulletin 2027 (https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf) opened and read. Session 2 on 2–7 April 2027 per bulletin. Numerical answers to be rounded to nearest integer per bulletin."
+  },
+  {
+    "id": "jeep2",
+    "year": "2027",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "2A B.Arch: Maths + Aptitude CBT, Drawing on paper (A4) · 3 h · 77 Q · 400 marks | 2B B.Planning: all CBT · 3 h · 100 Q · 400 marks · +4/−1 (Drawing: 2 Q out of 100) · 2A + 2B together: 3 h 30 min",
+    "basis": "NTA JEE (Main) 2027 syllabus: Maths (same as Paper 1) + Aptitude + Drawing/Planning",
+    "subjects": [
+      {
+        "n": "Mathematics (Part I)",
+        "t": "Same 14 units as Paper 1 – algebra, calculus, coordinate & 3D geometry, vectors, statistics & probability, trigonometry; 20 MCQ + 5 numerical, 100 marks"
+      },
+      {
+        "n": "Aptitude Test (Part II)",
+        "t": "Awareness of buildings, materials, textures; visualising 3D objects from 2D drawings; analytical reasoning; 3D perception, scale & proportion; 2D/3D compositions, plans & elevations; 200 marks"
+      },
+      {
+        "n": "Drawing Test (Part III, B.Arch)",
+        "t": "Sketching scenes & activities from memory – urbanscape (public spaces, markets, festivals, monuments), landscape and rural life; 2 questions, 100 marks, on A4 drawing sheet"
+      },
+      {
+        "n": "Planning (Part III, B.Planning)",
+        "t": "General awareness (cities, development issues, govt programmes); social sciences (nationalism, economy, federalism, urbanisation); thinking skills (map reading, charts, basic statistics); 25 MCQ"
+      }
+    ],
+    "note": "Same official JEE (Main) 2027 syllabus PDF and Information Bulletin as jeemain. Bulletin gives 2A 50 Aptitude Q and 2B 50 Aptitude + 25 Planning Q; total 2B = 100 Q."
+  },
+  {
+    "id": "jeeadv",
+    "year": "2026",
+    "url": "https://jeeadv.ac.in",
+    "urlVerified": false,
+    "status": "o",
+    "pattern": "CBT · 2 compulsory papers × 3 h (Paper 1 & Paper 2), each with Physics, Chemistry, Maths · question count & marking scheme not pre-announced (given in exam instructions; negative marking for some questions)",
+    "basis": "JEE (Advanced) 2026 syllabus (unchanged from 2025), PCM Class 11–12",
+    "subjects": [
+      {
+        "n": "Physics",
+        "t": "General (units, dimensions, errors, experiments); mechanics; thermal physics; electricity & magnetism; electromagnetic waves; optics; modern physics"
+      },
+      {
+        "n": "Chemistry",
+        "t": "Physical: atomic structure, bonding, thermodynamics, equilibrium, electrochemistry, kinetics, solutions, surface chem; Inorganic: periodicity, H, s/p/d/f-block, coordination, metallurgy, qualitative analysis"
+      },
+      {
+        "n": "Chemistry (organic)",
+        "t": "Basic principles & stereochemistry; alkanes, alkenes, alkynes, benzene; phenols, alkyl halides, alcohols, ethers, aldehydes/ketones, acids, amines; biomolecules; polymers; everyday chemistry; practical organic"
+      },
+      {
+        "n": "Mathematics",
+        "t": "Sets, relations & functions; algebra; matrices; probability & statistics; trigonometry; analytical geometry (2D & 3D); differential calculus; integral calculus; vectors"
+      }
+    ],
+    "note": "2027 cycle (organised by IIT Delhi): jeeadv.ac.in syllabus & brochure pages say 'Coming soon' as of 6 Dec 2026. 2026 data read from official PDFs jeeadv.ac.in/documents/jee-advanced-2026-syllabus.pdf and IBEnglish_2026_1.pdf, which now 404 on the live site; read via Wayback Machine copies."
+  },
+  {
+    "id": "neet",
+    "year": "2026",
+    "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Pen & paper (OMR) · 3 h (180 min) · 180 compulsory MCQs (Physics 45, Chemistry 45, Biology 90) · 720 marks · +4/−1",
+    "basis": "NMC-notified NEET (UG) syllabus (Physics, Chemistry, Biology)",
+    "subjects": [
+      {
+        "n": "Physics",
+        "t": "Physics & measurement; kinematics; laws of motion; work-energy-power; rotational motion; gravitation; solids & liquids; thermodynamics; kinetic theory; oscillations & waves"
+      },
+      {
+        "n": "Physics (contd.)",
+        "t": "Electrostatics; current electricity; magnetic effects & magnetism; EMI & AC; EM waves; optics; dual nature; atoms & nuclei; electronic devices; experimental skills"
+      },
+      {
+        "n": "Chemistry",
+        "t": "Basic concepts; atomic structure; bonding; thermodynamics; solutions; equilibrium; redox & electrochemistry; kinetics; periodicity; p-, d- & f-block; coordination compounds"
+      },
+      {
+        "n": "Chemistry (contd.)",
+        "t": "Purification of organic compounds; basic organic principles; hydrocarbons; halogen, oxygen & nitrogen compounds; biomolecules; practical chemistry"
+      },
+      {
+        "n": "Biology",
+        "t": "Diversity in living world; structural organisation; cell structure & function; plant physiology; human physiology; reproduction"
+      },
+      {
+        "n": "Biology (contd.)",
+        "t": "Genetics & evolution; biology & human welfare; biotechnology & its applications; ecology & environment"
+      }
+    ],
+    "note": "NEET (UG) 2027 bulletin not yet released (6 Dec 2026). Pattern from official NEET (UG) 2026 Information Bulletin (180 Q in 180 min per NMC letter of 05.12.2025). Syllabus PDF linked on neet.nta.nic.in (uploaded Jan 2026) is headed 'NEET (UG) - 2025'; bulletin says NMC syllabus for 2026."
+  },
+  {
+    "id": "cuet",
+    "year": "2026",
+    "url": "https://cuet.nta.nic.in/cuetug-2026-syllabus/",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "CBT · 60 min per test · 50 compulsory MCQs per test · up to 5 subjects (languages, domain, General Aptitude) · +5/−1",
+    "basis": "Domain subjects as per NCERT Class 12 syllabus; 37 tests (13 languages, 23 domain, 1 General Aptitude)",
+    "subjects": [
+      {
+        "n": "Physics (322)",
+        "t": "Electrostatics; current electricity; magnetic effects & magnetism; EMI & AC; EM waves; optics; dual nature; atoms & nuclei; electronic devices (Class 12 NCERT)"
+      },
+      {
+        "n": "Chemistry",
+        "t": "Solutions; electrochemistry; chemical kinetics; d- & f-block; coordination compounds; haloalkanes & haloarenes; alcohols, phenols, ethers; aldehydes, ketones, acids; amines; biomolecules"
+      },
+      {
+        "n": "Mathematics / Applied Maths",
+        "t": "Sec A1 (matrices, calculus, integration, DEs, probability distributions, LPP); B1 Maths (functions, algebra, calculus, vectors & 3D, LPP, probability) or B2 Applied Maths (stats, finance etc.)"
+      },
+      {
+        "n": "Biology",
+        "t": "Reproduction; genetics & evolution; biology & human welfare; biotechnology & applications; ecology & environment"
+      },
+      {
+        "n": "English (101)",
+        "t": "Reading comprehension (factual, narrative, literary passages); verbal ability; rearranging parts; matching; choosing correct word; synonyms & antonyms; vocabulary"
+      },
+      {
+        "n": "General Aptitude Test (501)",
+        "t": "General knowledge & current affairs; general mental ability; numerical ability; quantitative reasoning; logical & analytical reasoning; general science & environment literacy"
+      }
+    ],
+    "note": "CUET (UG) 2027 bulletin not yet released. 2026 Information Bulletin (https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf) and subject syllabus PDFs (Dec 2025) read on the official site."
+  },
+  {
+    "id": "jipmat",
+    "year": "2026",
+    "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/20260416666062493.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "CBT · 150 min · 100 MCQs (QA 33, DILR 33, VARC 34) · 400 marks · +4/−1",
+    "basis": "Aptitude test; Quantitative Aptitude up to Class 10 Mathematics",
+    "subjects": [
+      {
+        "n": "Quantitative Aptitude",
+        "t": "Understanding and application of concepts up to Class 10 Mathematics"
+      },
+      {
+        "n": "Data Interpretation & Logical Reasoning",
+        "t": "Interpreting given datasets; reasoning ability"
+      },
+      {
+        "n": "Verbal Ability & Reading Comprehension",
+        "t": "Basic understanding of English language; comprehending, interpreting and inferring from passages"
+      }
+    ],
+    "note": "JIPMAT 2027 not announced yet. From official JIPMAT-2026 Information Bulletin on exams.nta.nic.in/jipmat/. NOTE: the given homepage exams.nta.ac.in/JIPMAT returns 404; working page is https://exams.nta.nic.in/jipmat/."
+  },
+  {
+    "id": "nift",
+    "year": "2027",
+    "url": "https://nift.ac.in/sites/default/files/2026-10/Information%20Bulletin%20-NIFTEE%202027%20-16.10.2026.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "B.Des: GAT Sec-A CBT 120 min 100 Q + CAT pen-paper 180 min 3 Q | B.FTech: GAT Sec-A 120 min 100 Q + Sec-B 60 min 50 Q (CBT) · GAT +1/−0.25 · exam 10 Jan 2027",
+    "basis": "NIFTEE 2027 bulletin & Admission Prospectus 2027; aptitude-based (no PCM syllabus)",
+    "subjects": [
+      {
+        "n": "GAT Section A (B.Des & B.FTech)",
+        "t": "Communication ability & English comprehension (40), quantitative ability (20), analytical & logical ability (15), general knowledge & current affairs (25)"
+      },
+      {
+        "n": "GAT Section B (B.FTech only)",
+        "t": "Quantitative ability (15), analytical & logical ability (15), case study (20)"
+      },
+      {
+        "n": "Creative Ability Test (B.Des)",
+        "t": "Intuitive ability, power of observation, concept development and design ability; creative use of colour and illustration skills"
+      },
+      {
+        "n": "Situation Test (B.Des shortlist)",
+        "t": "Hands-on test of material handling and innovative ability using a given set of materials; weightage GAT 30%, CAT 50%, Situation Test 20%"
+      }
+    ],
+    "note": "Official NIFTEE 2027 Information Bulletin and Admission Prospectus 2027 (nift.ac.in, 16 Oct 2026) read. B.FTech merit: GAT Sec-A 30% + Sec-B 70%. NOTE: given homepage exams.nta.ac.in/NIFT returns 404; NTA page is https://exams.nta.nic.in/niftee/ (per public notice)."
+  },
+  {
+    "id": "nchm",
+    "year": "2026",
+    "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2025/12/20260102470139941.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "CBT · 120 min · 120 MCQs · +4/−1",
+    "basis": "Aptitude test; section list only (no detailed syllabus in bulletin)",
+    "subjects": [
+      {
+        "n": "Numerical Ability & Analytical Aptitude",
+        "t": "15 questions"
+      },
+      {
+        "n": "Reasoning & Logical Deduction",
+        "t": "15 questions"
+      },
+      {
+        "n": "General Knowledge & Current Affairs",
+        "t": "15 questions"
+      },
+      {
+        "n": "English Language",
+        "t": "45 questions"
+      },
+      {
+        "n": "Aptitude for Service Sector",
+        "t": "30 questions"
+      }
+    ],
+    "note": "NCHM JEE 2027 not announced yet. From official NCHM JEE-2026 Information Bulletin (section counts read from raw PDF text; the layout version was jumbled). NOTE: given homepage exams.nta.ac.in/NCHM returns 404; working page is https://exams.nta.nic.in/nchm-jee/."
+  },
+  {
+    "id": "ncet",
+    "year": "2026",
+    "url": "https://exams.nta.nic.in/ncet-2026-syllabus/",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "CBT · 180 min · 181 MCQs, attempt 160 (2 languages 23/20 each, 3 domain subjects 28/25 each, General Test 28/25, Teaching Aptitude 23/20) · +4/−1",
+    "basis": "NCET 2026 bulletin & syllabus: 2 languages, 3 of 26 domain subjects, General Test, Teaching Aptitude",
+    "subjects": [
+      {
+        "n": "Languages (2)",
+        "t": "Each paper 23 Q, attempt 20; e.g. English: reading comprehension (factual, narrative, literary), verbal ability, vocabulary"
+      },
+      {
+        "n": "Domain subjects (3)",
+        "t": "Each paper 28 Q, attempt 25; e.g. Physics: electrostatics, current electricity, magnetism, EMI & AC, EM waves, optics, dual nature, atoms & nuclei, electronic devices"
+      },
+      {
+        "n": "General Test",
+        "t": "28 Q, attempt 25; GK & current affairs, mental ability, numerical ability, quantitative reasoning, logical & analytical reasoning, general science & environment"
+      },
+      {
+        "n": "Teaching Aptitude",
+        "t": "23 Q, attempt 20; education system, learner diversity, teaching-learning, assessment, classroom management, teacher role, NEP-2020 & initiatives, ICT, educational thinkers"
+      }
+    ],
+    "note": "NCET 2027 not announced yet. Official NCET-2026 syllabus page + subject PDFs read; official Information Bulletin (https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/02/202603061783155582.pdf) is a scanned image – pages 15–17 & 33 viewed as images for mode, scheme, 180 min and +4/−1. Given homepage exams.nta.ac.in/NCET 404s; working: https://exams.nta.nic.in/ncet/."
+  },
+  {
+    "id": "bitsat",
+    "year": "2026",
+    "url": "https://admissions.bits-pilani.ac.in/FD/downloads/BITSAT-2026_Brochure.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "CBT · 3 h · 130 MCQs (Physics 30, Chemistry 30, English 10, Logical Reasoning 20, Maths/Biology 40) + 12 optional extra Q if all 130 answered · +3/−1",
+    "basis": "BITSAT-2026 syllabus (brochure: refer NCERT textbooks for contents)",
+    "subjects": [
+      {
+        "n": "Physics",
+        "t": "Units; kinematics; Newton's laws; impulse & momentum; work & energy; rotation; gravitation; solids & fluids; oscillations; waves; heat; electrostatics; current; magnetism; EMI; optics; modern physics; devices"
+      },
+      {
+        "n": "Chemistry",
+        "t": "States of matter; atomic structure; periodicity & bonding; thermodynamics; equilibria; electrochemistry; kinetics; s/p/d/f-block; organic chemistry & stereochemistry; O & N compounds; practical chemistry"
+      },
+      {
+        "n": "English Proficiency",
+        "t": "Grammar; vocabulary; reading comprehension; composition"
+      },
+      {
+        "n": "Logical Reasoning",
+        "t": "Verbal reasoning (analogy, classification, series, logical deduction, chart logic); non-verbal reasoning (pattern perception etc.)"
+      },
+      {
+        "n": "Mathematics",
+        "t": "Algebra; trigonometry; 2D & 3D coordinate geometry; differential & integral calculus; differential equations; probability; vectors; statistics; linear programming; mathematical modelling"
+      },
+      {
+        "n": "Biology (B.Pharm etc.)",
+        "t": "Diversity of life; cell & biomolecules; genetics & evolution; plant & human physiology; reproduction & development; ecology; biology & human welfare; biotechnology"
+      }
+    ],
+    "note": "BITSAT 2027 not yet announced (site still shows 2026). Read official BITSAT-2026 brochure and syllabus (admissions.bits-pilani.ac.in/FD/downloads/BITSAT_Syllabus.pdf). bitsadmission.com redirects to admissions.bits-pilani.ac.in. Two sessions in 2026."
+  },
+  {
+    "id": "nata",
+    "year": "2026",
+    "url": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Part A offline drawing 90 min, 3 Q, 80 marks + Part B computer-based adaptive 90 min, 50 Q (42 MCQ + 8 NCQ), 120 marks · total 200 marks",
+    "basis": "Aptitude test for B.Arch (Council of Architecture); no PCM syllabus",
+    "subjects": [
+      {
+        "n": "Part A – Drawing & Composition",
+        "t": "A1 composition & colour (25); A2 sketching & composition in black and white (25); A3 3D composition with provided kit (30)"
+      },
+      {
+        "n": "Part B – MCQ/NCQ",
+        "t": "Visual reasoning; logical derivation; GK, architecture & design; language interpretation; design sensitivity & thinking; numerical ability (basic maths & geometry)"
+      }
+    ],
+    "note": "NATA 2027 brochure not yet released (nata.in still shows 2026). Read official NATA Brochure 2026. Brochure does not state negative marking."
+  },
+  {
+    "id": "uceed",
+    "year": "2027",
+    "url": "https://www.uceed.iitb.ac.in/2027/question-paper.html",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "3 h · 300 marks · Part A CBT 2 h, 57 Q (14 NAT +4/0, 15 MSQ +4 partial/−1, 28 MCQ +3/−0.71) · Part B 1 h, 2 Q (sketching 50, design aptitude 50) drawn in answer booklet",
+    "basis": "UCEED 2027 syllabus (design aptitude; no PCM syllabus)",
+    "subjects": [
+      {
+        "n": "Part A",
+        "t": "Visualisation & spatial reasoning; practical & scientific knowledge; observation & design sensitivity; environment & society; analytical & logical reasoning; language; creativity"
+      },
+      {
+        "n": "Part B",
+        "t": "Drawing (products, people or scenes with proportion, line quality, composition, perspective, shading); design aptitude (responding to problems with ingenuity and empathy)"
+      }
+    ],
+    "note": "Official UCEED 2027 site pages (syllabus.html and question-paper.html) read. Information Brochure: https://www.uceed.iitb.ac.in/2027/assets/downloads/docs/UCEED2027_Information_Brochure.pdf (link seen, not opened)."
+  },
+  {
+    "id": "nid",
+    "year": "2027",
+    "url": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "DAT Prelims: pen & paper, English, 20 Dec 2026, duration on admit card, question count & marks not published · DAT Mains: Studio Sensitivity Test + In-Person Sensitivity Test (details & weightage TBA)",
+    "basis": "Design aptitude; NID publishes no formal syllabus",
+    "subjects": [
+      {
+        "n": "DAT Prelims",
+        "t": "Paper-and-pen test; questions may involve text and visuals; used only for shortlisting (2.5× seats) – score not carried into final merit"
+      },
+      {
+        "n": "DAT Mains",
+        "t": "Studio Sensitivity Test and In-Person Sensitivity Test; final merit based on DAT Mains with weightages to be announced"
+      }
+    ],
+    "note": "Official NID B.Des / M.Des (Integrated Pathway) Admissions Handbook 2027-28 read. No topic syllabus. Official sample paper (DAT Prelims B.Des 2025) shows objective items on visual puzzles, GK, environment and design awareness."
+  }
+]

@@ -1,0 +1,646 @@
+{
+ "id": "accountancy",
+ "name": "Accountancy",
+ "board": "CBSE",
+ "cls": 12,
+ "code": "055",
+ "stream": "Commerce",
+ "max": 80,
+ "checked": "8 Dec 2026",
+ "syllabus": {
+  "label": "CBSE Accountancy syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Accountancy_SrSec_2025-26.pdf"
+ },
+ "pages": {
+  "qp": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+  "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme.html"
+ },
+ "units": [
+  {
+   "id": "1",
+   "name": "Accounting for Partnership Firms (Part A)",
+   "ch": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "2",
+   "name": "Accounting for Companies (Part A)",
+   "ch": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "3",
+   "name": "Analysis of Financial Statements (Part B, default option: Financial Statement Analysis)",
+   "ch": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "4",
+   "name": "Cash Flow Statement (Part B, default option: Financial Statement Analysis)",
+   "ch": [
+    12
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "1"
+   ],
+   "marks": 36
+  },
+  {
+   "units": [
+    "2"
+   ],
+   "marks": 24
+  },
+  {
+   "units": [
+    "3"
+   ],
+   "marks": 12
+  },
+  {
+   "units": [
+    "4"
+   ],
+   "marks": 8
+  }
+ ],
+ "chapters": {
+  "1": "Partnership: features, Partnership Deed, provisions of the Indian Partnership Act 1932 in absence of deed, fixed vs fluctuating capital, Profit and Loss Appropriation Account, guarantee of profits, past adjustments",
+  "2": "Goodwill: meaning, nature, factors, methods of valuation (average profit, super profit, capitalisation)",
+  "3": "Reconstitution: change in profit sharing ratio among existing partners (sacrificing ratio, gaining ratio, revaluation, reserves)",
+  "4": "Admission of a partner",
+  "5": "Retirement and death of a partner",
+  "6": "Dissolution of a partnership firm",
+  "7": "Accounting for Share Capital",
+  "8": "Accounting for Debentures",
+  "9": "Financial statements of a company (Statement of Profit and Loss and Balance Sheet in Schedule III form)",
+  "10": "Financial Statement Analysis: meaning, significance, tools (comparative statements, common size statements, ratio analysis, cash flow analysis)",
+  "11": "Accounting Ratios: liquidity, solvency, activity and profitability ratios",
+  "12": "Cash Flow Statement (AS 3 Revised, indirect method only)"
+ },
+ "years": {
+  "2022": {
+   "max": 40,
+   "note": "40-mark Term II paper (reduced syllabus), 12 questions; not used for the ranking"
+  },
+  "2023": {
+   "max": 80
+  },
+  "2024": {
+   "max": 80
+  },
+  "2025": {
+   "max": 80
+  },
+  "2026": {
+   "max": 80
+  }
+ },
+ "rankFrom": 2023,
+ "files": {
+  "2022": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Accountancy.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Accountancy.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/ACCOUNTANCY.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Accountancy.zip"
+  },
+  "2023": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/ACCOUNTANCY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Accountancy.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Accountancy.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Accountancy.zip"
+  },
+  "2024": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/ACCOUNTANCY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Accountancy.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Accountancy.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Accountancy.zip"
+  },
+  "2025": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/ACCOUNTANCY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Accountancy_055.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Accountancy.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/ACCOUNTANCY.zip"
+  },
+  "2026": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Accountancy.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Accountancy.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/ACCOUNTANCY.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/ACCOUNTNACY.zip"
+  }
+ },
+ "families": [
+  [
+   [
+    0
+   ],
+   "unreadable",
+   "Unreadable item (chapter unknown)"
+  ],
+  [
+   [
+    0
+   ],
+   ".",
+   "Not-for-profit organisations (2022 only; not in 2025-26 syllabus)"
+  ],
+  [
+   [
+    1
+   ],
+   "guarantee",
+   "Guarantee of profit to a partner"
+  ],
+  [
+   [
+    1
+   ],
+   "drawings",
+   "Interest on drawings"
+  ],
+  [
+   [
+    1
+   ],
+   "past ?adjust|rectif|omitted|error",
+   "Past adjustments and rectification of omitted items"
+  ],
+  [
+   [
+    1
+   ],
+   "loan",
+   "Interest on partner's loan"
+  ],
+  [
+   [
+    1
+   ],
+   "interest ?on ?capital",
+   "Interest on capital"
+  ],
+  [
+   [
+    1
+   ],
+   "appropriation|net ?profit|current ?account|salary|commission",
+   "Profit and Loss Appropriation Account"
+  ],
+  [
+   [
+    1
+   ],
+   "fixed|fluctuating|opening ?capital",
+   "Fixed vs fluctuating capital"
+  ],
+  [
+   [
+    1
+   ],
+   ".",
+   "Partnership basics: deed, features, Act provisions"
+  ],
+  [
+   [
+    2
+   ],
+   "super ?profit|normal ?rate|capital ?employed",
+   "Goodwill: super profit method"
+  ],
+  [
+   [
+    2
+   ],
+   "capitalis",
+   "Goodwill: capitalisation method"
+  ],
+  [
+   [
+    2
+   ],
+   "average ?profit",
+   "Goodwill: average profit method"
+  ],
+  [
+   [
+    2
+   ],
+   ".",
+   "Goodwill: meaning, nature, factors and other valuation"
+  ],
+  [
+   [
+    3
+   ],
+   "goodwill",
+   "Change in ratio: goodwill adjustment"
+  ],
+  [
+   [
+    3
+   ],
+   "revaluation|unrecorded",
+   "Change in ratio: revaluation"
+  ],
+  [
+   [
+    3
+   ],
+   "reserve|p ?l|pl\\b|accumulated|debit|loss|profit ?and ?loss|workmen|fund",
+   "Change in ratio: reserves and accumulated profits or losses"
+  ],
+  [
+   [
+    3
+   ],
+   "gain|sacrific|new ?profit|new ?ratio",
+   "Sacrificing and gaining ratio"
+  ],
+  [
+   [
+    3
+   ],
+   ".",
+   "Other reconstitution items"
+  ],
+  [
+   [
+    4
+   ],
+   "new ?profit|new ?ratio|sacrific|share ?acquired|admission ?of ?new ?partner ?share",
+   "Admission: new and sacrificing ratio"
+  ],
+  [
+   [
+    4
+   ],
+   "goodwill|premium",
+   "Admission: goodwill and premium"
+  ],
+  [
+   [
+    4
+   ],
+   "revaluation|provision|machinery|reserve|fluctuation|workmen",
+   "Admission: revaluation and reserves"
+  ],
+  [
+   [
+    4
+   ],
+   "capital",
+   "Admission: capital of new partner and capital adjustment"
+  ],
+  [
+   [
+    4
+   ],
+   ".",
+   "Admission: journal entries and other items"
+  ],
+  [
+   [
+    5
+   ],
+   "death|deceased|executor|till ?date|up ?to ?death",
+   "Death of a partner: profit share and executor's account"
+  ],
+  [
+   [
+    5
+   ],
+   "gaining|new ?ratio",
+   "Retirement: gaining and new ratio"
+  ],
+  [
+   [
+    5
+   ],
+   "goodwill",
+   "Retirement: goodwill"
+  ],
+  [
+   [
+    5
+   ],
+   "revaluation|workmen|reserve|accumulated",
+   "Retirement: revaluation and reserves"
+  ],
+  [
+   [
+    5
+   ],
+   ".",
+   "Retirement: capital accounts, settlement and entries"
+  ],
+  [
+   [
+    6
+   ],
+   "order ?of ?payment|compulsory|by ?agreement|dissolution ?of ?partnership|dissolution ?of ?firm|meaning",
+   "Dissolution: modes and order of settlement"
+  ],
+  [
+   [
+    6
+   ],
+   ".",
+   "Dissolution: realisation account and journal entries"
+  ],
+  [
+   [
+    7
+   ],
+   "forfeit|reissue|capital ?reserve ?on ?reissue|minimum ?reissue",
+   "Forfeiture and reissue of shares"
+  ],
+  [
+   [
+    7
+   ],
+   "pro ??rata|prorata",
+   "Pro-rata allotment and over-subscription"
+  ],
+  [
+   [
+    7
+   ],
+   "balance ?sheet|presentation|reserve ?capital|subscribed|paid ??up|types ?of ?share",
+   "Share capital in the balance sheet; types of capital"
+  ],
+  [
+   [
+    7
+   ],
+   "premium",
+   "Securities premium and its uses"
+  ],
+  [
+   [
+    7
+   ],
+   "private ?placement|vendor|purchase ?of ?business|capital ?reserve|net ?assets|business ?purchase",
+   "Shares for consideration other than cash; private placement"
+  ],
+  [
+   [
+    7
+   ],
+   ".",
+   "Issue of shares: other items"
+  ],
+  [
+   [
+    8
+   ],
+   "interest ?on ?debentures",
+   "Interest on debentures"
+  ],
+  [
+   [
+    8
+   ],
+   "loss ?on ?issue|discount|write",
+   "Loss on issue of debentures and its write-off"
+  ],
+  [
+   [
+    8
+   ],
+   "purchase|vendor|non ??cash|assets|machinery|consideration",
+   "Debentures issued for consideration other than cash"
+  ],
+  [
+   [
+    8
+   ],
+   "collateral",
+   "Debentures as collateral security"
+  ],
+  [
+   [
+    8
+   ],
+   "bearer|secured|unsecured|zero ?coupon|redeemable|features|types",
+   "Types and features of debentures"
+  ],
+  [
+   [
+    8
+   ],
+   ".",
+   "Issue of debentures: journal entries"
+  ],
+  [
+   [
+    9
+   ],
+   ".",
+   "Schedule III: classification of items"
+  ],
+  [
+   [
+    10
+   ],
+   "comparative",
+   "Comparative statements"
+  ],
+  [
+   [
+    10
+   ],
+   "common ?size",
+   "Common size statements"
+  ],
+  [
+   [
+    10
+   ],
+   ".",
+   "Financial analysis: tools, objectives and limitations"
+  ],
+  [
+   [
+    11
+   ],
+   "quick|acid",
+   "Liquidity ratios: quick ratio"
+  ],
+  [
+   [
+    11
+   ],
+   "current ?ratio|current ?assets|working ?capital",
+   "Liquidity ratios: current ratio"
+  ],
+  [
+   [
+    11
+   ],
+   "debt ?equity|solvency|proprietary|interest ?coverage|total ?assets ?to ?debt",
+   "Solvency ratios"
+  ],
+  [
+   [
+    11
+   ],
+   "turnover|activity",
+   "Activity (turnover) ratios"
+  ],
+  [
+   [
+    11
+   ],
+   "return|profit|operating|gross",
+   "Profitability ratios"
+  ],
+  [
+   [
+    11
+   ],
+   ".",
+   "Ratio analysis: other items"
+  ],
+  [
+   [
+    12
+   ],
+   "operating ?cash|operating ?activit|operating ?profit|working ?capital|operating ?cash ?outflow",
+   "Cash flow from operating activities"
+  ],
+  [
+   [
+    12
+   ],
+   "investing|financing",
+   "Cash flow from investing and financing activities"
+  ],
+  [
+   [
+    12
+   ],
+   "classif|identif|interest|dividend|inflow|outflow|types ?of ?activit|items",
+   "Classifying activities and cash flows"
+  ],
+  [
+   [
+    12
+   ],
+   "cash ?equivalent|non ??cash|not ?affecting",
+   "Cash equivalents and non-cash transactions"
+  ],
+  [
+   [
+    12
+   ],
+   ".",
+   "Cash flow statement: meaning, objective, preparation"
+  ],
+  [
+   [
+    13
+   ],
+   "cod|mnemonic|block|sequential",
+   "CAS: codification of accounts"
+  ],
+  [
+   [
+    13
+   ],
+   "security|secrecy|vault|internal ?control|audit|password",
+   "CAS: security features and internal control"
+  ],
+  [
+   [
+    13
+   ],
+   "generic|tailored|specific|type|software",
+   "CAS: types of accounting software"
+  ],
+  [
+   [
+    13
+   ],
+   "feature|advantage|limitation|pillar|component",
+   "CAS: features, components, advantages and limitations"
+  ],
+  [
+   [
+    13
+   ],
+   ".",
+   "CAS: other overview items"
+  ],
+  [
+   [
+    14
+   ],
+   "chart|legend|plot|radar|pie",
+   "Spreadsheet: charts"
+  ],
+  [
+   [
+    14
+   ],
+   "pmt|pv|present ?value|function|vlookup|lookup|if\\b|sum|ipmt|accrint|derived ?value|array",
+   "Spreadsheet: functions (PMT, PV, LOOKUP, IF)"
+  ],
+  [
+   [
+    14
+   ],
+   "error|name",
+   "Spreadsheet: error values"
+  ],
+  [
+   [
+    14
+   ],
+   ".",
+   "Spreadsheet: other items (references, formatting, databases)"
+  ],
+  [
+   [
+    15
+   ],
+   "voucher",
+   "Using CAS: vouchers"
+  ],
+  [
+   [
+    15
+   ],
+   "group|ledger|chart ?of ?accounts",
+   "Using CAS: account groups and ledgers"
+  ],
+  [
+   [
+    15
+   ],
+   "payroll",
+   "Using CAS: payroll"
+  ],
+  [
+   [
+    15
+   ],
+   ".",
+   "Using CAS: other items"
+  ]
+ ]
+}

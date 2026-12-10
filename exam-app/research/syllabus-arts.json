@@ -1,0 +1,418 @@
+[
+  {
+    "id": "mhlaw5",
+    "year": "2027",
+    "url": "https://law.careers360.com/articles/mh-cet-5-year-llb",
+    "urlVerified": true,
+    "status": "r",
+    "pattern": "Online · 2 h · 120 MCQs × 1 mark · no negative marking",
+    "basis": "Aptitude, reasoning, English and GK; Class 10-12 level maths",
+    "subjects": [
+      {
+        "n": "Legal Aptitude & Legal Reasoning (32)",
+        "t": "Constitution; torts; criminal law basics; legal terms and maxims; landmark judgements; contracts"
+      },
+      {
+        "n": "General Knowledge & Current Affairs (24)",
+        "t": "History; polity; economics; science and tech; sports; national and international news"
+      },
+      {
+        "n": "Logical & Analytical Reasoning (32)",
+        "t": "Inferences; assumptions; patterns; deductions; analogies; seating arrangement; blood relations"
+      },
+      {
+        "n": "English (24)",
+        "t": "Synonyms and antonyms; errors; idioms; one-word substitution; sentence completion; tenses and voice"
+      },
+      {
+        "n": "Basic Mathematics (8)",
+        "t": "Profit and loss; time and work; speed and distance; algebra; averages; Venn diagrams"
+      }
+    ],
+    "note": "From Careers360; official CET Cell syllabus PDF (https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf) not read."
+  },
+  {
+    "id": "lawcet",
+    "year": "2026",
+    "url": "https://law.careers360.com/articles/ts-lawcet-2026",
+    "urlVerified": true,
+    "status": "r",
+    "pattern": "Online · 90 min · 120 MCQs × 1 mark · no negative marking · English/Telugu (TS also Urdu)",
+    "basis": "GK, current affairs and aptitude for law; Class 12 level",
+    "subjects": [
+      {
+        "n": "Part A: General Knowledge & Mental Ability (30)",
+        "t": "Polity; economics; arts and culture; science and tech; reasoning; number series; blood relations"
+      },
+      {
+        "n": "Part B: Current Affairs (30)",
+        "t": "National and international events; legal news; sports; business"
+      },
+      {
+        "n": "Part C: Aptitude for the Study of Law (60)",
+        "t": "Constitution; fundamental rights; legal history; important judgments; basics of laws"
+      }
+    ],
+    "note": "TS LAWCET pattern from Careers360. AP LAWCET is also 120 MCQs in 90 min with no negative marking (search summary), section split for AP assumed similar but not verified. Qualifying mark 35% (none for SC/ST) is from a search summary, not verified."
+  },
+  {
+    "id": "slat",
+    "year": "2027",
+    "url": "https://www.slat-test.org/",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Online CBT · 1 h · 60 MCQs · no negative marking · 5 sections (12 Q each)",
+    "basis": "Aptitude and reasoning; Class 12 reading level",
+    "subjects": [
+      {
+        "n": "Logical Reasoning (12)",
+        "t": "Puzzles; inferences and conclusions; patterns; directions; sequences"
+      },
+      {
+        "n": "Legal Reasoning (12)",
+        "t": "Legal principles; fundamental rights; basic legal terms"
+      },
+      {
+        "n": "Analytical Reasoning (12)",
+        "t": "Basic arithmetic; number patterns; data"
+      },
+      {
+        "n": "Reading Comprehension (12)",
+        "t": "Passages; vocabulary; grammar"
+      },
+      {
+        "n": "General Knowledge (12)",
+        "t": "History; polity; economics; current affairs; sports; environment; awards; legal news"
+      }
+    ],
+    "note": "60 Q / 1 h / no negative marking from the official page; 12-per-section split and topics from https://law.careers360.com/articles/slat-2027. Per-section split (12 Q each) and seat counts are from Careers360, not the official site. Official site (checked 8 Dec 2026): fee Rs 2,550 per test + Rs 1,000 per programme."
+  },
+  {
+    "id": "nlat",
+    "year": "2027",
+    "url": "https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Online CBT · 120 min · 150 MCQs × 1 mark · no negative marking · up to 2 retakes, best score counts",
+    "basis": "Aptitude, reasoning, English and GK",
+    "subjects": [
+      {
+        "n": "Verbal Reasoning (30)",
+        "t": "English usage; reading"
+      },
+      {
+        "n": "General Knowledge (30)",
+        "t": "Current affairs; static GK"
+      },
+      {
+        "n": "Quantitative Reasoning (30)",
+        "t": "Arithmetic; basic maths"
+      },
+      {
+        "n": "Logical Reasoning (30)",
+        "t": "Puzzles; arrangements; deductions"
+      },
+      {
+        "n": "Legal Reasoning (30)",
+        "t": "Legal principles applied to facts"
+      }
+    ],
+    "note": "Section counts and timing from the official 2027 handbook; topic lines are generic, handbook does not list topics."
+  },
+  {
+    "id": "klee",
+    "year": "2026",
+    "url": "https://law.careers360.com/articles/klee-2026",
+    "urlVerified": true,
+    "status": "r",
+    "pattern": "Online · 2 h · 120 MCQs × 3 marks (360) · −1 per wrong answer",
+    "basis": "English, GK, maths/mental ability and legal aptitude; Class 12 level",
+    "subjects": [
+      {
+        "n": "General English",
+        "t": "Grammar; vocabulary; comprehension"
+      },
+      {
+        "n": "General Knowledge",
+        "t": "Current affairs; static GK"
+      },
+      {
+        "n": "Arithmetic & Mental Ability",
+        "t": "Basic maths; reasoning"
+      },
+      {
+        "n": "Aptitude for Legal Studies",
+        "t": "Legal principles; legal awareness"
+      }
+    ],
+    "note": "Careers360 gives no per-section question split; topic lines are generic. Not checked against the CEE prospectus."
+  },
+  {
+    "id": "jmi",
+    "year": "2026",
+    "url": "https://admission.jmi.ac.in/application/assets/pdfFile/notices/UniversityNotices/2026-27/University_Entrance_Test_Dates_2026_2027.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Pen-and-paper, programme-wise tests; most BA (Hons) tests 1 h 30 min (e.g. 9:00-10:30); BFA tests 3 h (2-5 PM); BA LLB 2 h (12-2 PM); no. of questions/marking not verified",
+    "basis": "Class 12 level; subject aptitude + general awareness; BFA includes art aptitude",
+    "subjects": [
+      {
+        "n": "BA (Hons) programmes",
+        "t": "Subject-related questions; general awareness; English (details not verified)"
+      },
+      {
+        "n": "BFA",
+        "t": "Drawing/art aptitude (details not verified)"
+      },
+      {
+        "n": "BA LLB",
+        "t": "Legal aptitude; reasoning; English; GK (details not verified)"
+      }
+    ],
+    "note": "Only test timings were read, from this official 2026-27 'Entrance Tests and Admission Schedule' PDF; section content is unverified. The note there says '45 minutes for General Knowledge and Current Affairs and 60 minutes for each program' for the Arabic/Persian group. Section content and marks were not read (the syllabus is in the prospectus). The url field (2025-26 prospectus) was not opened."
+  },
+  {
+    "id": "amu",
+    "year": "2026",
+    "url": "https://law.careers360.com/articles/amu-ba-llb",
+    "urlVerified": true,
+    "status": "r",
+    "pattern": "BA LLB: offline pen-and-paper · 2 h · 100 MCQs × 1 mark · negative marking not verified",
+    "basis": "Class 12 level aptitude",
+    "subjects": [
+      {
+        "n": "English proficiency (40)",
+        "t": "Grammar; vocabulary; comprehension"
+      },
+      {
+        "n": "Current affairs / GK with legal focus (40)",
+        "t": "Current events; general knowledge; basic legal awareness"
+      },
+      {
+        "n": "Reasoning and aptitude (20)",
+        "t": "Logical reasoning; analytical aptitude"
+      }
+    ],
+    "note": "BA LLB pattern from Careers360 (news site), not the official AMU guide. BA (Hons) test pattern not found."
+  },
+  {
+    "id": "set",
+    "year": "2026",
+    "url": "https://www.set-test.org/structure",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "CBT · 60 min · 60 MCQs × 1 mark · no negative marking",
+    "basis": "General aptitude, Class 12 level",
+    "subjects": [
+      {
+        "n": "General English (16)",
+        "t": "Grammar; vocabulary; reading comprehension"
+      },
+      {
+        "n": "Quantitative (16)",
+        "t": "Arithmetic; basic maths; data"
+      },
+      {
+        "n": "General Awareness (16)",
+        "t": "Current affairs; static GK"
+      },
+      {
+        "n": "Analytical & Logical Reasoning (12)",
+        "t": "Puzzles; series; logical reasoning"
+      }
+    ],
+    "note": "Official SET 2026 structure page. No 2027 version yet. SCMC then holds a personal interview (PI)."
+  },
+  {
+    "id": "christ",
+    "year": "2026",
+    "url": "https://christuniversity.in/uploads/userfiles/file/ADMISSIONS/NEW/BCC/CHRIST-CUET%20UG%20GUEIDLINES%20&%20TEST%20PATTERN%20-%202026.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Online test · 90 min (unless stated otherwise) · 120 marks · negative marking not stated; then skill assessment, micro presentation, interview",
+    "basis": "English, GK and reasoning plus programme-specific section",
+    "subjects": [
+      {
+        "n": "English + General Knowledge (40 + 20)",
+        "t": "English usage and comprehension; general knowledge"
+      },
+      {
+        "n": "Current Affairs (10)",
+        "t": "Recent national and world events"
+      },
+      {
+        "n": "Reasoning (20)",
+        "t": "Logical and analytical reasoning"
+      },
+      {
+        "n": "Programme specific (30)",
+        "t": "Journalism-Media / English Hons / Liberal Arts / Political Science as applied for; BSc Psychology has a Psychology section (30) with English 30 + GK 30"
+      }
+    ],
+    "note": "Official 2026 'UG Guidelines & Test Pattern' PDF (BA group). Number of questions not stated in the PDF."
+  },
+  {
+    "id": "xet",
+    "year": "2026",
+    "url": "https://xaviers.edu/files/admission%202026/xet/notices/BAMCJ%20%28BMM%29%20BCom%20MS%20%28BMS%29%20Admission%20Notice%202026.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "2 h · 100 marks · English only · no negative marking · no calculator; merit = 60% XET + 40% Class 12",
+    "basis": "Media awareness, English, reasoning; Economics & DI at Class 12 level",
+    "subjects": [
+      {
+        "n": "General Knowledge, Media awareness & Current Affairs (30%)",
+        "t": "GK; media awareness; current affairs"
+      },
+      {
+        "n": "Economics & Data Interpretation (20%)",
+        "t": "Class 12 economics; data interpretation"
+      },
+      {
+        "n": "English Language & Comprehension (20%)",
+        "t": "Grammar; comprehension"
+      },
+      {
+        "n": "Creative Thinking & Logical Reasoning (30%)",
+        "t": "Critical analysis; creative thinking; logical reasoning"
+      }
+    ],
+    "note": "Official XET 2026 notice. Number of questions not stated."
+  },
+  {
+    "id": "sxcmc",
+    "year": "2026",
+    "url": "https://admissions.sxccal.edu/ug2026/infoBABSC.htm",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Offline · 2 h · MCQ 50 marks + long questions 50 marks; selection = test + board marks",
+    "basis": "Media literacy, English and writing",
+    "subjects": [
+      {
+        "n": "MCQ (50)",
+        "t": "Cinema, media and current affairs; reasoning; audio/visual literacy; English"
+      },
+      {
+        "n": "Long questions (50)",
+        "t": "Creative, essay and review writing; opinion pieces on socio-economic and political topics"
+      }
+    ],
+    "note": "Official 2026-27 admissions page. Weightage of test vs board marks not stated."
+  },
+  {
+    "id": "ipucet",
+    "year": "2026",
+    "url": "https://ipu.ac.in/adm2026/adm2026undergraduate.php",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Offline OMR · 150 min · 100 MCQs × 4 marks (400) · −1 per wrong answer",
+    "basis": "Class 12 level aptitude",
+    "subjects": [
+      {
+        "n": "BA (JMC) CET sections",
+        "t": "not verified (section list for this CET not read)"
+      }
+    ],
+    "note": "General CET rules from official Brochure 2026-27 Chapter 4 (ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch04.pdf). BJMC-specific sections not read."
+  },
+  {
+    "id": "aaccet",
+    "year": "2026",
+    "url": "https://news.careers360.com/mah-aac-cet-2026-registration-begins-for-bfa-admission-apply-by-march-3-offline-exam-on-april-10-eligibility-application-fee",
+    "urlVerified": true,
+    "status": "r",
+    "pattern": "Offline, pen-and-paper · 4 papers · 190 marks · 2026 exam ran 10 AM - 5 PM (official notice)",
+    "basis": "Drawing skill and art awareness; no school-subject syllabus",
+    "subjects": [
+      {
+        "n": "Design (practical, 50 marks)",
+        "t": "Design composition"
+      },
+      {
+        "n": "Object Drawing (practical, 50 marks)",
+        "t": "Drawing objects from observation"
+      },
+      {
+        "n": "Memory Drawing (practical, 50 marks)",
+        "t": "Drawing a scene from memory"
+      },
+      {
+        "n": "General Knowledge (40 MCQs, 40 marks)",
+        "t": "Art and general awareness"
+      }
+    ],
+    "note": "Pattern from Careers360 2026/2027 articles (not an official CET Cell document). Exam timing 10:00 AM - 5:00 PM from official 'Final Date of MAH-AAC-CET 2026' notice (https://cetcell.mahacet.org/wp-content/uploads/2023/12/AAC-CET-Final-Exam-Date-Notice.pdf). Per-paper durations unverified (Careers360 figures are inconsistent)."
+  },
+  {
+    "id": "ashoka",
+    "year": "2027",
+    "url": "https://www.ashoka.edu.in/undergraduate-programme-holistic-admissions-and-process/",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "In person at test centre · 90 min · 40 MCQs · no negative marking · no calculators · plus On-the-Spot Essay",
+    "basis": "Aptitude; no subject syllabus",
+    "subjects": [
+      {
+        "n": "Ashoka Aptitude Assessment (40)",
+        "t": "Logical reasoning; quantitative reasoning; critical thinking"
+      },
+      {
+        "n": "On-the-Spot Essay",
+        "t": "Short written essay"
+      }
+    ],
+    "note": "Read the official holistic admissions page. Question split between sections not given. SAT/ACT/CUET/JEE scores optional."
+  },
+  {
+    "id": "flamefeat",
+    "year": "2027",
+    "url": "https://www.flame.edu.in/admissions/ug/admission-procedure",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Online · 120 min · 100 MCQs · 140 marks · plus 20-min essay and online interview",
+    "basis": "Aptitude; Class 12 reading level",
+    "subjects": [
+      {
+        "n": "Verbal Ability (40 Q, 50 marks)",
+        "t": "English usage; reading"
+      },
+      {
+        "n": "Reasoning Ability (20 Q, 40 marks)",
+        "t": "Logical reasoning"
+      },
+      {
+        "n": "Quantitative Ability (20 Q, 30 marks)",
+        "t": "Basic maths"
+      },
+      {
+        "n": "General Knowledge (20 Q, 20 marks)",
+        "t": "Current affairs; general awareness"
+      }
+    ],
+    "note": "Official admission procedure page. Negative marking not stated."
+  },
+  {
+    "id": "apunet",
+    "year": "2027",
+    "url": "https://azimpremjiuniversity.edu.in/undergraduate/application-process-and-timelines",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Online at centres · 3 h · 60 MCQs · no negative marking",
+    "basis": "Reading, quantitative and domain aptitude",
+    "subjects": [
+      {
+        "n": "Reading Comprehension (20)",
+        "t": "Passages, common to all majors"
+      },
+      {
+        "n": "Quantitative Reasoning (20)",
+        "t": "Basic maths and data, common to all majors"
+      },
+      {
+        "n": "Domain-specific (20)",
+        "t": "Questions related to chosen major; Hindi Studies adds a descriptive essay"
+      }
+    ],
+    "note": "Official application process page. Marks per question not stated."
+  }
+]

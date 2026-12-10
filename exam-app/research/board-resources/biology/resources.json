@@ -1,0 +1,3097 @@
+{
+ "subject": "biology",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE Biology (044) syllabus 2025-26",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Biology_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "both",
+   "why": "Official list of chapters and marks.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class 12 sample papers and marking schemes 2025-26 (Biology row)",
+   "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "both",
+   "why": "Find the Biology row for the sample paper and marking scheme.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Biology sample question paper 2025-26 (PDF)",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Biology-SQP.pdf",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "Practise in the exact board paper format.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Biology marking scheme 2025-26 (PDF)",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Biology-MS.pdf",
+   "source": "CBSE",
+   "type": "marking-scheme",
+   "lang": "en",
+   "why": "See how answers are marked and how much detail is needed.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Class 12 Biology textbook, all chapters",
+   "url": "https://ncert.nic.in/textbook.php?lebo1=0-13",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Download any chapter from the official book page.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Class 12 Biology textbook in Hindi, all chapters",
+   "url": "https://ncert.nic.in/textbook.php?lhbo1=0-13",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi-medium book page.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Exemplar problems (pick Biology, Class XII)",
+   "url": "https://ncert.nic.in/exemplar-problems.php?ln=en",
+   "source": "NCERT",
+   "type": "exemplar",
+   "lang": "en",
+   "why": "Official source of extra practice questions.",
+   "pick": "official"
+  },
+  {
+   "title": "NIOS Senior Secondary Biology (314) study material",
+   "url": "https://nios.ac.in/online-course-material/sr-secondary-courses/biology-(314).aspx",
+   "source": "NIOS",
+   "type": "notes",
+   "lang": "both",
+   "why": "Free second explanation of the same topics.",
+   "pick": "official"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 1: Sexual Reproduction in Flowering Plants (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 1 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Sexual Reproduction in Flowering Plants",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep402.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "SEXUAL REPRODUCTION IN FLOWERING PLANTS in 50 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=KC6-_8jajc4",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "5,202,308 views"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 2: Human Reproduction (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 2 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Human Reproduction",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep403.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Human Reproduction One Shot In 15 Mins | NEET 2026 | Seep Pahuja  ",
+     "url": "https://www.youtube.com/watch?v=Y8bmwBBxXfs",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "616,515 views"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 3: Reproductive Health (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 3 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Reproductive Health",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep404.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Reproductive Health Class 12 Biology Full Chapter 3 | Class 12 Biology New NCERT 2026-27 CBSE NEET",
+     "url": "https://www.youtube.com/watch?v=CEsHQExeEQo",
+     "source": "YouTube - LearnoHub - Class 11, 12",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "2,060,656 views"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4: Principles of Inheritance and Variation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Principles of Inheritance and Variation",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep405.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "PRINCIPLES OF INHERITANCE AND VARIATION in 46 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=j2m4hkOJR2M",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "5,286,664 views"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 5: Molecular Basis of Inheritance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 5 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Molecular Basis of Inheritance",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep406.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Molecular Basis of Inheritance One Shot in 30 Minutes | Seep Pahuja | NEET 2026",
+     "url": "https://www.youtube.com/watch?v=s8n5xgJZhWg",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,227,809 views"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 6: Evolution (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 6 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Evolution",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep407.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "🧬 Evolution One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=oaasBpYZsSk",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,217,726 views"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7: Human Health and Diseases (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Human Health and Diseases",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep408.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "🧬 Human Health & Diseases One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=idwKgk_-gBM",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,019,977 views"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 8: Microbes in Human Welfare (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 8 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Microbes in Human Welfare",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep410.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "MICROBES IN HUMAN WELFARE in 37 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=8FhTO63szck",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "2,015,697 views"
+    }
+   ]
+  },
+  "9": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 9: Biotechnology - Principles and Processes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo109.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 9 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo109.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Biotechnology - Principles and Processes",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep411.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "🧪 Biotechnology Principles and Processes One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=k2kUPCPWGD0",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,194,373 views"
+    }
+   ]
+  },
+  "10": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Biotechnology and its Applications",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep412.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "🧬 Biotechnology & Its Applications One Shot in 10 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=05PqRq3Y2Qw",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "676,106 views"
+    }
+   ]
+  },
+  "11": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 11: Organisms and Populations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo111.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 11 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo111.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Organisms and Populations",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep413.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "ORGANISMS AND POPULATION in 58 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=7qF6ezrNz1c",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "2,039,997 views"
+    }
+   ]
+  },
+  "12": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 12: Ecosystem (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 12 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Ecosystem",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep414.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Ecosystem in 38 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=Ze4HTUo_wSs",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,769,008 views"
+    }
+   ]
+  },
+  "13": {
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 13: Biodiversity and its Conservation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Class 12 Biology, Chapter 13 (Hindi medium PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhbo113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Biology Class 12: Biodiversity and its Conservation",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/biology/leep415.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra practice questions; written for the older syllabus so skip anything not in the current chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "BIODIVERSITY AND CONSERVATION in 48 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=d46krlK-pdU",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,803,559 views"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "Common human diseases and pathogens",
+   "ch": 7,
+   "tip": "Make a table of disease, pathogen, vector and symptom for typhoid, pneumonia, malaria, amoebiasis, ringworm. Matching questions come straight from this table.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7: Human Health and Diseases (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "🧬 Human Health & Diseases One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=idwKgk_-gBM",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,019,977 views"
+    }
+   ]
+  },
+  {
+   "name": "Microbes in household and industrial products",
+   "ch": 8,
+   "tip": "Learn which microbe gives which product (curd, bread, cheese, wine, antibiotics, enzymes). Do not mix up scientific names.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 8: Microbes in Human Welfare (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "MICROBES IN HUMAN WELFARE in 37 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=8FhTO63szck",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "2,015,697 views"
+    }
+   ]
+  },
+  {
+   "name": "HIV and AIDS",
+   "ch": 7,
+   "tip": "Know the order of events in the HIV life cycle and why reverse transcriptase matters. Draw the macrophage and helper T-cell sequence.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7: Human Health and Diseases (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "HIV and AIDS Explained in a Simple Way in Hindi | HIV Mechanism of Action |  Mini Jankaari Series",
+     "url": "https://www.youtube.com/watch?v=y2zrgfS_fps",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "621,440 views"
+    }
+   ]
+  },
+  {
+   "name": "Drug and alcohol abuse",
+   "ch": 7,
+   "tip": "Focus on the named drugs, their plant source and effect on the body. Remember the warning signs and prevention points.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7: Human Health and Diseases (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Biology Chapter 8 | Adolescence and Drug & Alcohol Abuse - Human Health and Disease 2022-23",
+     "url": "https://www.youtube.com/watch?v=B-sCzrrSpmk",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "82,952 views"
+    }
+   ]
+  },
+  {
+   "name": "Biogas",
+   "ch": 8,
+   "tip": "Remember the microbes (methanogens) and the gas mix. Be able to draw and label a simple biogas plant.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 8: Microbes in Human Welfare (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Biogas (Gobar Gas) - Microbes in Human Welfare | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=GQNs3ukUmmM",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "212,687 views"
+    },
+    {
+     "title": "Biogas - BYJU'S Biology explainer",
+     "url": "https://byjus.com/biology/biogas/",
+     "source": "BYJU'S",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short written explanation to revise from after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Organisms and their environment",
+   "ch": 11,
+   "tip": "Separate the types of adaptation: morphological, physiological, behavioural. Give one example each, and know conformers versus regulators.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 11: Organisms and Populations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo111.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "ORGANISMS AND POPULATION in 58 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=7qF6ezrNz1c",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "2,039,997 views"
+    }
+   ]
+  },
+  {
+   "name": "Latitudinal gradient and patterns of diversity",
+   "ch": 13,
+   "tip": "Explain why diversity falls from equator to poles in three reasons. A one-line example for each reason scores marks.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 13: Biodiversity and its Conservation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Patterns of Biodiversity - Biodiversity and Conservation | Class 12 Biology NCERT/NEET (2022-23)",
+     "url": "https://www.youtube.com/watch?v=sm1br_WBbRc",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "108,495 views"
+    }
+   ]
+  },
+  {
+   "name": "Species interactions",
+   "ch": 11,
+   "tip": "Build a +/-/0 table for mutualism, competition, predation, parasitism, commensalism, amensalism. Pair each with an NCERT example.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 11: Organisms and Populations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo111.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Organism and Population - Population Interaction | 4 Marks in 10 Mins | NEET 2023 | Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=snmvvpbjO4k",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "262,759 views"
+    }
+   ]
+  },
+  {
+   "name": "Malaria and Plasmodium",
+   "ch": 7,
+   "tip": "Draw the Plasmodium life cycle with human and mosquito stages, and note which stage is infective at each step.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7: Human Health and Diseases (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Life Cycle of Plasmodium | Malaria Parasite | CLASS XII | NEET",
+     "url": "https://www.youtube.com/watch?v=BEA_exDwvXg",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "750,063 views"
+    }
+   ]
+  },
+  {
+   "name": "Vaccination and types of immunity",
+   "ch": 7,
+   "tip": "Contrast active and passive, innate and acquired immunity with examples. Do not confuse vaccine with antiserum.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7: Human Health and Diseases (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Innate Immunity and Acquired immunity | Adaptive Immunity | Immune System | Don't Memorise",
+     "url": "https://www.youtube.com/watch?v=xRmwUjW7Nwo",
+     "source": "YouTube - Sri Chaitanya Academy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "324,061 views"
+    }
+   ]
+  },
+  {
+   "name": "Gel electrophoresis",
+   "ch": 9,
+   "tip": "Remember DNA moves to the anode, smaller pieces travel farther, and ethidium bromide with UV shows bands.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 9: Biotechnology - Principles and Processes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo109.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "What is Gel Electrophoresis | Don't Memorise",
+     "url": "https://www.youtube.com/watch?v=4OJAzQsZnbo",
+     "source": "YouTube - Sri Chaitanya Academy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "405,400 views"
+    }
+   ]
+  },
+  {
+   "name": "Species richness and ecosystem stability",
+   "ch": 13,
+   "tip": "Know David Tilman's finding and the rivet popper hypothesis. Be ready to state both in two lines.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 13: Biodiversity and its Conservation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Biodiversity and Conservation Class 12 Biology | NCERT Chapter 13 | Session 2026-27 CBSE NEET",
+     "url": "https://www.youtube.com/watch?v=HICoS7grDyg",
+     "source": "YouTube - LearnoHub - Class 11, 12",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "948,974 views"
+    }
+   ]
+  },
+  {
+   "name": "Causes of biodiversity loss",
+   "ch": 13,
+   "tip": "Memorise the four causes: habitat loss, over-exploitation, alien species, co-extinctions, each with one example.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 13: Biodiversity and its Conservation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Causes of Biodiversity Losses - Biodiversity and Conservation | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=BmOJAVHxOYQ",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "157,228 views"
+    }
+   ]
+  },
+  {
+   "name": "Bt crops and Bt toxin",
+   "ch": 10,
+   "tip": "Explain why Bt toxin is harmless to the plant but kills the insect: it activates only in the alkaline gut.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Biotechnology in Agriculture | Bt Crops, GM Plants, RNAi | Class 12  NEET | Neela Bakore Tutorials",
+     "url": "https://www.youtube.com/watch?v=VsYax7b09GU",
+     "source": "YouTube - Neela Bakore Tutorials",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "331,092 views"
+    },
+    {
+     "title": "Bt crops and Bt toxin - BYJU'S Biology explainer",
+     "url": "https://byjus.com/biology/bt-cotton/",
+     "source": "BYJU'S",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short written explanation to revise from after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Steps of recombinant DNA technology",
+   "ch": 9,
+   "tip": "Write the steps in order: isolate DNA, cut, amplify, insert, transfer to host, obtain product. Order questions are common.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 9: Biotechnology - Principles and Processes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo109.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Processes of Recombinant DNA Technology - Biotechnology Principles and Processes | Class 12 Biology",
+     "url": "https://www.youtube.com/watch?v=bpx3WqWL0lo",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "593,178 views"
+    }
+   ]
+  },
+  {
+   "name": "RNA interference",
+   "ch": 10,
+   "tip": "Explain how dsRNA silences mRNA, and the nematode tobacco root case. Know why it protects the plant.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Super 10 | RNA Interference (RNAi) | Applications of Biotechnology | NEET 2026 | Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=DIhXBN_31v4",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "334,722 views"
+    }
+   ]
+  },
+  {
+   "name": "Biocontrol agents",
+   "ch": 8,
+   "tip": "Learn the named agents: ladybird, dragonflies, Bacillus thuringiensis, Trichoderma, baculovirus. State the pest each controls.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 8: Microbes in Human Welfare (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Biology 10 | Biocontrol Agents - Microbes in Human Welfare (2022-23)",
+     "url": "https://www.youtube.com/watch?v=wAzlgmXIeRc",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "111,135 views"
+    }
+   ]
+  },
+  {
+   "name": "Biofertilisers",
+   "ch": 8,
+   "tip": "Match organism to role: Rhizobium, Azospirillum, cyanobacteria, mycorrhiza. Be clear about nitrogen versus phosphorus uptake.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 8: Microbes in Human Welfare (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Biology Chapter 10 | Microbes as Biofertilizer - Microbes in Human Welfare (2022-23)",
+     "url": "https://www.youtube.com/watch?v=lFEVpk9Tw_Q",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "151,759 views"
+    }
+   ]
+  },
+  {
+   "name": "Population attributes and growth",
+   "ch": 11,
+   "tip": "Practise the birth, death, immigration, emigration equation. Compare the J-shaped and logistic curves.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 11: Organisms and Populations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo111.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "🌿 Organism & Population One Shot in 20 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=i9jZp40Fr74",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "580,234 views"
+    }
+   ]
+  },
+  {
+   "name": "Species-area relationship",
+   "ch": 13,
+   "tip": "Write the log-log equation and say what Z means. Be ready to sketch the graph.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 13: Biodiversity and its Conservation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Biodiversity And Conservation Class 12 One Shot 🔥 | NCERT + PYQs | Biology Chapter 13",
+     "url": "https://www.youtube.com/watch?v=XLRxoLcyhuw",
+     "source": "YouTube - NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,053,109 views"
+    }
+   ]
+  },
+  {
+   "name": "Recombinant insulin",
+   "ch": 10,
+   "tip": "Know that insulin has A and B chains made separately in E. coli then joined, and why C peptide is removed.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Genetically Engineered Insulin | Humulin | rDNA Technology in Medicine |  12th & NEET | Neela Bakore",
+     "url": "https://www.youtube.com/watch?v=X_sWBKqH1J4",
+     "source": "YouTube - Neela Bakore Tutorials",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "227,039 views"
+    }
+   ]
+  },
+  {
+   "name": "Lymphoid organs",
+   "ch": 7,
+   "tip": "Sort primary (bone marrow, thymus) from secondary organs (spleen, lymph nodes, MALT) and say where cells mature.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7: Human Health and Diseases (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Lymphoid Organ - Human Health and Disease | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=7nWU51QMdG0",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "155,137 views"
+    }
+   ]
+  },
+  {
+   "name": "PCR",
+   "ch": 9,
+   "tip": "Remember the three cycle steps and their purpose. Know why Taq polymerase is used and how copies double each cycle.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 9: Biotechnology - Principles and Processes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo109.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Polymerase Chain Reaction - Biotechnology Principles and Processes | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=nmm0RsOnafo",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "463,851 views"
+    }
+   ]
+  },
+  {
+   "name": "Cloning vectors and selectable markers",
+   "ch": 9,
+   "tip": "Learn the parts of pBR322: ori, ampR, tetR, rop, and how insertional inactivation or blue-white screening picks recombinants.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 9: Biotechnology - Principles and Processes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo109.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Cloning Vectors - Biotechnology Principles and Processes | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=2tibTiBstG4",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "630,774 views"
+    }
+   ]
+  },
+  {
+   "name": "Sewage treatment",
+   "ch": 8,
+   "tip": "Separate primary and secondary treatment, and know BOD and the role of flocs and activated sludge.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 8: Microbes in Human Welfare (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Sewage Treatment - Microbes in Human Welfare | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=6TPZr24lvw4",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "473,668 views"
+    },
+    {
+     "title": "Sewage treatment - BYJU'S Biology explainer",
+     "url": "https://byjus.com/biology/sewage-treatment/",
+     "source": "BYJU'S",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short written explanation to revise from after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Immune system, antibodies and lymphocytes",
+   "ch": 7,
+   "tip": "Draw an antibody with its four chains. Contrast B-cell and T-cell roles and primary versus secondary response.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7: Human Health and Diseases (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Immunity - Human Health and Disease | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=wvPf5JgsOCQ",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "230,676 views"
+    }
+   ]
+  },
+  {
+   "name": "Value and levels of biodiversity",
+   "ch": 13,
+   "tip": "Learn genetic, species and ecological diversity with examples, and the number of species figures.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 13: Biodiversity and its Conservation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "biodiversity, it's types, alpha, beta, gamma diversity, importance & loss of biodiversity",
+     "url": "https://www.youtube.com/watch?v=ewJlmPSV_XE",
+     "source": "YouTube - INFO ADDA",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,072,746 views"
+    }
+   ]
+  },
+  {
+   "name": "Gene therapy and ADA deficiency",
+   "ch": 10,
+   "tip": "Explain how ADA gene delivery works and why a permanent cure needs early embryonic cells.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Gene Therapy - Biotechnology and Its Applications | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=pGulJErppHY",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "277,590 views"
+    }
+   ]
+  },
+  {
+   "name": "Competent cells and gene transfer",
+   "ch": 9,
+   "tip": "Know the calcium chloride heat shock, microinjection, gene gun and disarmed Ti plasmid. Match each method to its host.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 9: Biotechnology - Principles and Processes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo109.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Biology Chapter 11 | Competent Host - Biotechnology Principles and Processes (2022-23)",
+     "url": "https://www.youtube.com/watch?v=taH7d5Mv6Jk",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "126,569 views"
+    }
+   ]
+  },
+  {
+   "name": "Biodiversity hotspots",
+   "ch": 13,
+   "tip": "Remember the three criteria and the Indian hotspots: Western Ghats-Sri Lanka, Indo-Burma, Himalaya. Mark them on a map.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 13: Biodiversity and its Conservation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "🌱 Biodiversity & Conservation One Shot in 10 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=LfTBFa82G-E",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "463,383 views"
+    },
+    {
+     "title": "Biodiversity hotspots - BYJU'S Biology explainer",
+     "url": "https://byjus.com/biology/biodiversity-hotspots/",
+     "source": "BYJU'S",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short written explanation to revise from after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Cancer",
+   "ch": 7,
+   "tip": "Learn contact inhibition, benign versus malignant, oncogenes and metastasis. Know detection and treatment methods in brief.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7: Human Health and Diseases (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "What is Cancer - Human Health and Disease | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=MT-heNCs3Rg",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "281,714 views"
+    },
+    {
+     "title": "Cancer - BYJU'S Biology explainer",
+     "url": "https://byjus.com/biology/cancer/",
+     "source": "BYJU'S",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short written explanation to revise from after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Bioreactors",
+   "ch": 9,
+   "tip": "Compare stirred-tank and sparged types and name what the stirrer, sparger and probes do.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 9: Biotechnology - Principles and Processes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo109.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "🧪 Biotechnology Principles and Processes One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=k2kUPCPWGD0",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,194,373 views"
+    }
+   ]
+  },
+  {
+   "name": "Restriction enzymes and DNA ligase",
+   "ch": 9,
+   "tip": "Explain palindromic sequence and sticky ends, and how EcoRI is named. Remember the ligase joins fragments.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 9: Biotechnology - Principles and Processes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo109.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Tools of Recombinant DNA Technology- Biotechnology Principles & Processes | Class 12 Biology 2022-23",
+     "url": "https://www.youtube.com/watch?v=hV6CNMjdbSc",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "362,995 views"
+    }
+   ]
+  },
+  {
+   "name": "Linkage and recombination",
+   "ch": 4,
+   "tip": "Remember that tightly linked genes show few recombinants and map distance equals recombination percentage. Practise one numerical.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4: Principles of Inheritance and Variation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Linkage and recombination simplified",
+     "url": "https://www.youtube.com/watch?v=tGSNMD6kpzM",
+     "source": "YouTube - Let's Crack NEET UG",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "373,958 views"
+    }
+   ]
+  },
+  {
+   "name": "Transcription and RNA processing",
+   "ch": 5,
+   "tip": "Know the template and coding strand, the promoter and terminator, then splicing, capping and tailing in eukaryotes.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 5: Molecular Basis of Inheritance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Transcription- Molecular Basis of Inheritance | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=SV4PPHNup8M",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "335,402 views"
+    }
+   ]
+  },
+  {
+   "name": "DNA fingerprinting and Human Genome Project",
+   "ch": 5,
+   "tip": "Note VNTRs as the basis of fingerprinting. For HGP learn the goals, the sequencing methods and the key numbers.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 5: Molecular Basis of Inheritance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "DNA Fingerprinting | Class 12 | Molecular Basis of Inheritance",
+     "url": "https://www.youtube.com/watch?v=hiJ5HUfXy4o",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,083,190 views"
+    }
+   ]
+  },
+  {
+   "name": "Natural selection and industrial melanism",
+   "ch": 6,
+   "tip": "Use the peppered moth story to show selection in action. Know stabilising, directional and disruptive types.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 6: Evolution (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Biology Chapter 7 | Types of Natural Selection - Evolution (2022-23)",
+     "url": "https://www.youtube.com/watch?v=2HgzPySfdxg",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "152,777 views"
+    }
+   ]
+  },
+  {
+   "name": "Anther, microsporogenesis and pollen grain",
+   "ch": 1,
+   "tip": "Label a T.S. of anther including the tapetum layers. Remember the pollen wall layers and their chemistry.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 1: Sexual Reproduction in Flowering Plants (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Structure of Anther - Sexual Reproduction in Flowering Plants | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=PBwurbfNZLM",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "272,569 views"
+    }
+   ]
+  },
+  {
+   "name": "Contraceptive methods",
+   "ch": 3,
+   "tip": "Group methods as natural, barrier, IUDs, oral pills and surgical. Be sure of how each one works.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 3: Reproductive Health (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Reproductive Health Class 12 Biology Full Chapter 3 | Class 12 Biology New NCERT 2026-27 CBSE NEET",
+     "url": "https://www.youtube.com/watch?v=CEsHQExeEQo",
+     "source": "YouTube - LearnoHub - Class 11, 12",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "2,060,656 views"
+    },
+    {
+     "title": "Contraceptive methods - BYJU'S Biology explainer",
+     "url": "https://byjus.com/biology/contraception/",
+     "source": "BYJU'S",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short written explanation to revise from after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Reproductive hormones",
+   "ch": 2,
+   "tip": "Make a table of FSH, LH, oestrogen, progesterone, hCG, relaxin and testosterone with source and action.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 2: Human Reproduction (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Menstrual Cycle | Human Reproduction | Class 12 | NEET BIOLOGY",
+     "url": "https://www.youtube.com/watch?v=rMyA8oPvWr8",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "812,911 views"
+    }
+   ]
+  },
+  {
+   "name": "GEAC, biopiracy and patents",
+   "ch": 10,
+   "tip": "Define GEAC, biopiracy and patent with the Basmati and turmeric cases. Short definition questions are common.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Biotechnology And Its Applications in 45 Minutes | Class 12th Zoology | Mind Map Series",
+     "url": "https://www.youtube.com/watch?v=l5i-F7Usr50",
+     "source": "YouTube - NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "611,240 views"
+    }
+   ]
+  },
+  {
+   "name": "Seed and fruit structure",
+   "ch": 1,
+   "tip": "Draw dicot and monocot seeds and label them. Know what each floral part becomes after fertilisation.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 1: Sexual Reproduction in Flowering Plants (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "SEXUAL REPRODUCTION IN FLOWERING PLANTS in 50 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=KC6-_8jajc4",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "5,202,308 views"
+    }
+   ]
+  },
+  {
+   "name": "Sex determination",
+   "ch": 4,
+   "tip": "Compare XX-XY, XX-XO and ZZ-ZW systems, and note that the male parent decides sex in humans.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4: Principles of Inheritance and Variation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Sex Determination - Principles of Inheritance and Variation | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=-cpGmgWjvkQ",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "387,638 views"
+    }
+   ]
+  },
+  {
+   "name": "Fertilisation, implantation and early embryo",
+   "ch": 2,
+   "tip": "Place events in order: fertilisation, cleavage, morula, blastocyst, implantation. Know trophoblast and inner cell mass roles.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 2: Human Reproduction (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "L10: Fertilization and Implantation | Complete NCERT Review for Boards | Pre-medical - NEET/AIIMS",
+     "url": "https://www.youtube.com/watch?v=OEAMKUHvLiE",
+     "source": "YouTube - Let's Crack NEET UG",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "650,459 views"
+    }
+   ]
+  },
+  {
+   "name": "Pollen-pistil interaction and double fertilisation",
+   "ch": 1,
+   "tip": "Draw the path of the pollen tube and say what triple fusion gives (endosperm, 3n).",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 1: Sexual Reproduction in Flowering Plants (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Double Fertilisation | Sexual Reproduction in Plants | Class 12 | NEET Biology",
+     "url": "https://www.youtube.com/watch?v=1sN3fYi42EA",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "374,510 views"
+    }
+   ]
+  },
+  {
+   "name": "Ecological pyramids",
+   "ch": 12,
+   "tip": "Know which pyramids can be inverted (biomass in sea, number in tree) and why energy is always upright.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 12: Ecosystem (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Ecological pyramids: pyramid of energy, biomass and number explained.",
+     "url": "https://www.youtube.com/watch?v=LzKUH3v6STA",
+     "source": "YouTube - Let's Crack NEET UG",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "190,031 views"
+    }
+   ]
+  },
+  {
+   "name": "Pedigree analysis",
+   "ch": 4,
+   "tip": "Practise reading symbols and deciding dominant, recessive, autosomal or X-linked. Start by checking if the trait skips a generation.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4: Principles of Inheritance and Variation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Tricks to Solve Pedigree Analysis | NEET 2025 | Seep Pahuja | Unacademy NEET",
+     "url": "https://www.youtube.com/watch?v=pMTNA6rwOsI",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "790,951 views"
+    },
+    {
+     "title": "Pedigree analysis - BYJU'S Biology explainer",
+     "url": "https://byjus.com/biology/pedigree-analysis/",
+     "source": "BYJU'S",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short written explanation to revise from after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Human evolution",
+   "ch": 6,
+   "tip": "Memorise the sequence of Dryopithecus to Homo sapiens with brain size and approximate time. Tables are asked often.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 6: Evolution (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Evolution of MAN | Short tricks | CLASS 12 | NEET BIOLOGY",
+     "url": "https://www.youtube.com/watch?v=X5SOuiuoL6o",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "428,899 views"
+    }
+   ]
+  },
+  {
+   "name": "Assisted reproductive technologies",
+   "ch": 3,
+   "tip": "Learn IVF, ZIFT, GIFT, ICSI and AI and where fertilisation happens in each. Do not mix up the abbreviations.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 3: Reproductive Health (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Reproductive Health in 44 Minutes | Class 12th Zoology | Mind Map Series",
+     "url": "https://www.youtube.com/watch?v=xORnM38PNUc",
+     "source": "YouTube - NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,446,686 views"
+    }
+   ]
+  },
+  {
+   "name": "Lac operon",
+   "ch": 5,
+   "tip": "Draw the operon with and without lactose. Say what the repressor, inducer and regulator gene do.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 5: Molecular Basis of Inheritance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "The Lac Operon | Class 12 Genetics | Molecular Basis of Inheritance",
+     "url": "https://www.youtube.com/watch?v=QvjBmTpcL14",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "993,596 views"
+    },
+    {
+     "title": "Lac operon - BYJU'S Biology explainer",
+     "url": "https://byjus.com/biology/lac-operon/",
+     "source": "BYJU'S",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short written explanation to revise from after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "DNA replication",
+   "ch": 5,
+   "tip": "Know the enzymes, leading and lagging strands and the semi-conservative proof by Meselson and Stahl.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 5: Molecular Basis of Inheritance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "DNA Replication | Molecular Basis of Inheritance | Class 12 Genetics",
+     "url": "https://www.youtube.com/watch?v=ttJV8nKPayg",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "2,088,918 views"
+    },
+    {
+     "title": "DNA replication - BYJU'S Biology explainer",
+     "url": "https://byjus.com/biology/dna-replication/",
+     "source": "BYJU'S",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short written explanation to revise from after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Dihybrid cross and independent assortment",
+   "ch": 4,
+   "tip": "Draw the 16-box Punnett square for 9:3:3:1 and state the law of independent assortment clearly.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4: Principles of Inheritance and Variation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Law of Independent Assortment - Principles of Inheritance and Variation | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=kjTxUMU0QfY",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "506,022 views"
+    }
+   ]
+  },
+  {
+   "name": "Pollination and outbreeding devices",
+   "ch": 1,
+   "tip": "Contrast autogamy, geitonogamy and xenogamy, and list devices that prevent self-pollination.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 1: Sexual Reproduction in Flowering Plants (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Pollination - Sexual Reproduction in Flowering Plants | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=JKr0F47fZXM",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "344,334 views"
+    }
+   ]
+  },
+  {
+   "name": "Menstrual cycle and hormones",
+   "ch": 2,
+   "tip": "Study the standard graph: day of ovulation, hormone peaks and phases. Be able to redraw it.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 2: Human Reproduction (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Menstrual Cycle | Human Reproduction | Class 12 | NEET BIOLOGY",
+     "url": "https://www.youtube.com/watch?v=rMyA8oPvWr8",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "812,911 views"
+    },
+    {
+     "title": "Menstrual cycle and hormones - BYJU'S Biology explainer",
+     "url": "https://byjus.com/biology/menstrual-cycle/",
+     "source": "BYJU'S",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short written explanation to revise from after the video.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "GM plants and vectors",
+   "ch": 10,
+   "tip": "List aims of genetic modification such as pest resistance, longer shelf life and better nutrition. Mention golden rice.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Biotechnology in Agriculture | Bt Crops, GM Plants, RNAi | Class 12  NEET | Neela Bakore Tutorials",
+     "url": "https://www.youtube.com/watch?v=VsYax7b09GU",
+     "source": "YouTube - Neela Bakore Tutorials",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "331,092 views"
+    }
+   ]
+  },
+  {
+   "name": "Isolation of DNA",
+   "ch": 9,
+   "tip": "Name the enzyme used for each cell type: lysozyme, cellulase, chitinase. Know why cold ethanol precipitates DNA.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 9: Biotechnology - Principles and Processes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo109.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "DNA Isolation Practical Class 12",
+     "url": "https://www.youtube.com/watch?v=n6tBFjJTTlA",
+     "source": "YouTube - Manocha Academy",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "475,431 views"
+    }
+   ]
+  },
+  {
+   "name": "Allergy and autoimmunity",
+   "ch": 7,
+   "tip": "Know IgE, mast cells and histamine for allergy. Give rheumatoid arthritis as the autoimmune example.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 7: Human Health and Diseases (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Allergy - Human Health and Disease | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=wxFh9pSq7Zs",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "100,837 views"
+    }
+   ]
+  },
+  {
+   "name": "Adaptive radiation, homology and convergent evolution",
+   "ch": 6,
+   "tip": "Separate homologous (same origin) from analogous organs (same function). Give two examples each plus Darwin's finches.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 6: Evolution (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Biology Chapter 7 | Homologous and Analogous Organs - Evolution (2022-23)",
+     "url": "https://www.youtube.com/watch?v=nN4aqsIi3uY",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "149,465 views"
+    }
+   ]
+  },
+  {
+   "name": "Male reproductive system and spermatogenesis",
+   "ch": 2,
+   "tip": "Label the T.S. of testis and trace the stages from spermatogonia to sperm with hormones involved.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 2: Human Reproduction (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Super 10 Series | Spermatogenesis & Hormonal Control | Human Reproduction | Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=0U1zgW-qrXI",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "364,813 views"
+    }
+   ]
+  },
+  {
+   "name": "Incomplete dominance, codominance, pleiotropy and polygenic inheritance",
+   "ch": 4,
+   "tip": "Contrast snapdragon 1:2:1 and ABO codominance, and give pleiotropy (phenylketonuria) and skin colour as polygenic.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4: Principles of Inheritance and Variation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Incomplete Dominance - Principles of Inheritance and Variation | Class 12 (2022-23)",
+     "url": "https://www.youtube.com/watch?v=BAodvx5wOfU",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "277,083 views"
+    }
+   ]
+  },
+  {
+   "name": "Molecular diagnosis",
+   "ch": 10,
+   "tip": "Know ELISA and PCR as early detection tools, and what antigen-antibody binding shows.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "ELISA Test Class 12 | Molecular Diagnosis | Antigen Antibody Reaction | NEET & Board | Neela Bakore",
+     "url": "https://www.youtube.com/watch?v=dxZQQKeP5Y4",
+     "source": "YouTube - Neela Bakore Tutorials",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "189,942 views"
+    }
+   ]
+  },
+  {
+   "name": "DNA and RNA structure and packaging",
+   "ch": 5,
+   "tip": "Remember Chargaff's rules, base-pair distances and helix pitch. Describe nucleosome and histone octamer packing.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 5: Molecular Basis of Inheritance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Structure of DNA - Molecular Basis of Inheritance | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=OkbfqTfcvm8",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "596,152 views"
+    }
+   ]
+  },
+  {
+   "name": "Theories of evolution",
+   "ch": 6,
+   "tip": "Contrast Lamarck and Darwin with giraffe examples, and add mutation theory (de Vries).",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 6: Evolution (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "🧬 Evolution One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=oaasBpYZsSk",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,217,726 views"
+    }
+   ]
+  },
+  {
+   "name": "Translation and tRNA",
+   "ch": 5,
+   "tip": "Draw the cloverleaf tRNA and show initiation, elongation and termination with the ribosome sites.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 5: Molecular Basis of Inheritance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Translation | Class 12 | Molecular Basis of Inheritance",
+     "url": "https://www.youtube.com/watch?v=0NQMc_XP4ck",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,243,834 views"
+    }
+   ]
+  },
+  {
+   "name": "Ovary, oogenesis and ovum",
+   "ch": 2,
+   "tip": "Remember oogenesis starts before birth and pauses at prophase I. Be able to draw a mature Graafian follicle.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 2: Human Reproduction (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Super 10 | Oogenesis | Human Reproduction | NEET 2026 | Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=bq12A3DZUgQ",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "474,305 views"
+    }
+   ]
+  },
+  {
+   "name": "Genetic code and mutation",
+   "ch": 5,
+   "tip": "Learn that the code is triplet, degenerate and universal. Point and frameshift mutations are asked often.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 5: Molecular Basis of Inheritance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Genetic Code - Molecular Basis of Inheritance | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=7yydhu-qjtY",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "463,291 views"
+    }
+   ]
+  },
+  {
+   "name": "Productivity and standing crop",
+   "ch": 12,
+   "tip": "Separate GPP, NPP and standing crop, and be able to write NPP = GPP minus respiration.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 12: Ecosystem (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Biology Chapter 14  | Productivity - Ecosystem (2022-23)",
+     "url": "https://www.youtube.com/watch?v=aAdz8M62J_8",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "144,588 views"
+    }
+   ]
+  },
+  {
+   "name": "Microbial bioactive molecules",
+   "ch": 8,
+   "tip": "Match product to microbe: cyclosporin A, statins, streptokinase, penicillin. Know each use.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 8: Microbes in Human Welfare (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Microbes in Human Welfare Class 12 One Shot 🔥 | NCERT + PYQs | Biology Chapter 10 by Aarushi Ma'am",
+     "url": "https://www.youtube.com/watch?v=ka_rvqVnlNo",
+     "source": "YouTube - NCERT Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,112,261 views"
+    }
+   ]
+  },
+  {
+   "name": "Embryo development and structure",
+   "ch": 1,
+   "tip": "Know the stages from zygote to heart-shaped embryo and the parts of monocot versus dicot embryo.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 1: Sexual Reproduction in Flowering Plants (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Development of Embryo in Dicot - Sexual Reproduction in Flowering Plants | Class 12 Biology 2022-23",
+     "url": "https://www.youtube.com/watch?v=PPbe355HdPE",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "217,518 views"
+    }
+   ]
+  },
+  {
+   "name": "MTP and amniocentesis",
+   "ch": 3,
+   "tip": "Remember the MTP legal limits and the ban on sex determination through amniocentesis.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 3: Reproductive Health (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Medical Termination of Pregnancy - Reproductive Health | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=6Kd-6bYZOlk",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "178,883 views"
+    }
+   ]
+  },
+  {
+   "name": "Decomposition",
+   "ch": 12,
+   "tip": "Order the steps: fragmentation, leaching, catabolism, humification, mineralisation. Know what slows decay.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 12: Ecosystem (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Biology Chapter 14 | Decomposition - Ecosystem (2022-23)",
+     "url": "https://www.youtube.com/watch?v=OWh0xdhnBlQ",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "109,690 views"
+    }
+   ]
+  },
+  {
+   "name": "Mendelian and sex-linked disorders",
+   "ch": 4,
+   "tip": "Make a table of haemophilia, colour blindness, sickle cell, thalassaemia and phenylketonuria with inheritance type.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4: Principles of Inheritance and Variation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Genetic Disorders पूरी Life में नहीं भूलेगा🔥 | Easiest Tricks | Neet 2022",
+     "url": "https://www.youtube.com/watch?v=3Oxor010CYc",
+     "source": "YouTube - KV eDUCATION",
+     "type": "video",
+     "lang": "hi",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "245,647 views"
+    }
+   ]
+  },
+  {
+   "name": "Monohybrid cross, test cross and Mendel's laws",
+   "ch": 4,
+   "tip": "Do the 3:1 and 1:1 test-cross problems and state dominance, segregation and independent assortment clearly.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4: Principles of Inheritance and Variation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Mendel's Law of Inheritance | 3 Mendelian Law of Inheritance | ABT Gurukul",
+     "url": "https://www.youtube.com/watch?v=z481uPMkfZI",
+     "source": "YouTube - ABT Gurukul",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,060,238 views"
+    }
+   ]
+  },
+  {
+   "name": "Chromosomal disorders",
+   "ch": 4,
+   "tip": "Match Down, Turner and Klinefelter syndromes to their karyotype and symptoms.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4: Principles of Inheritance and Variation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Down Syndrome Klinefelter Syndrome Turner Syndrome & Holandric Genes | NEET Class 12 | Neela Bakore",
+     "url": "https://www.youtube.com/watch?v=tnqO-mqfg8w",
+     "source": "YouTube - Neela Bakore Tutorials",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "249,203 views"
+    }
+   ]
+  },
+  {
+   "name": "Ovule, megasporogenesis and embryo sac",
+   "ch": 1,
+   "tip": "Draw the 7-celled, 8-nucleate embryo sac and label the egg apparatus, antipodals and central cell.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 1: Sexual Reproduction in Flowering Plants (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Megasporogenesis - Sexual Reproduction in Flowering Plants | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=9Yb4iXDXR6M",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "210,123 views"
+    }
+   ]
+  },
+  {
+   "name": "Placenta, pregnancy and parturition",
+   "ch": 2,
+   "tip": "Know the placenta's functions and hormones, and the signals that trigger labour.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 2: Human Reproduction (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Development Of Placenta",
+     "url": "https://www.youtube.com/watch?v=X7AEtPT1kU0",
+     "source": "YouTube - PoWer Of KnOwledge Academy",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "203,315 views"
+    }
+   ]
+  },
+  {
+   "name": "Outside Class 12 chapter list",
+   "ch": 0,
+   "tip": "These marks fall outside the thirteen chapters; check the syllabus and sample paper to see where they fit.",
+   "resources": [
+    {
+     "title": "CBSE Biology (044) syllabus 2025-26",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Biology_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "both",
+     "why": "Official list of chapters and marks.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Biology sample question paper 2025-26 (PDF)",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Biology-SQP.pdf",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Practise in the exact board paper format.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Evidences and trees of evolution",
+   "ch": 6,
+   "tip": "List fossil, comparative anatomy and molecular evidence, plus the idea of branching descent shown in a tree.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 6: Evolution (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Evolution detailed ONESHOT 🔥",
+     "url": "https://www.youtube.com/watch?v=vkr2YJkki7Q",
+     "source": "YouTube - Avi Didi",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "266,368 views"
+    }
+   ]
+  },
+  {
+   "name": "Apomixis, polyembryony and parthenocarpy",
+   "ch": 1,
+   "tip": "Give a one-line definition and example for each term, and say why apomixis is useful in hybrid seeds.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 1: Sexual Reproduction in Flowering Plants (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Polyembryony - Sexual Reproduction in Flowering | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=DC28Dg570ic",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "124,559 views"
+    }
+   ]
+  },
+  {
+   "name": "Genetic material experiments",
+   "ch": 5,
+   "tip": "Learn Griffith, Avery and Hershey-Chase in order, and why radioactive phosphorus and sulphur were used.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 5: Molecular Basis of Inheritance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Hershey and Chase Experiment | Class 12 | NEET Biology",
+     "url": "https://www.youtube.com/watch?v=-ppDRRjYKeA",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "579,596 views"
+    }
+   ]
+  },
+  {
+   "name": "Transgenic animals",
+   "ch": 10,
+   "tip": "Know uses such as alpha-1 antitrypsin, Rosie the cow, and vaccine safety testing. Mention ethical concerns.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Transgenic Animals Class 12 | GMO Animals, Cyclosporin A, Alpha-1 Antitrypsin | NEET | Neela Bakore",
+     "url": "https://www.youtube.com/watch?v=Fu9tX0RzCN4",
+     "source": "YouTube - Neela Bakore Tutorials",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "203,079 views"
+    }
+   ]
+  },
+  {
+   "name": "Ecosystem structure and pond ecosystem",
+   "ch": 12,
+   "tip": "Know the biotic and abiotic parts and the pond's producers, consumers and decomposers. Stratification questions are common.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 12: Ecosystem (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Ecosystem in 38 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=Ze4HTUo_wSs",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,769,008 views"
+    }
+   ]
+  },
+  {
+   "name": "Origin of life and Miller experiment",
+   "ch": 6,
+   "tip": "Describe the gas mix and result of the Miller-Urey set-up, and the chemical evolution idea.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 6: Evolution (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Miller's Experiment | Class 12 | Evolution",
+     "url": "https://www.youtube.com/watch?v=HqFYg2QHEVY",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "361,108 views"
+    }
+   ]
+  },
+  {
+   "name": "Hardy-Weinberg principle",
+   "ch": 6,
+   "tip": "Memorise p squared plus 2pq plus q squared equals one, and the five factors that disturb equilibrium.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 6: Evolution (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Hardy-Weinberg Principle | Class XII Evolution #neet #biology #study",
+     "url": "https://www.youtube.com/watch?v=VNuthqvuGWY",
+     "source": "YouTube - Biology at Ease",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "505,242 views"
+    }
+   ]
+  },
+  {
+   "name": "ABO blood groups and multiple alleles",
+   "ch": 4,
+   "tip": "Write genotypes for all four groups and solve a parent-child blood group puzzle using I-A, I-B and i.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 4: Principles of Inheritance and Variation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Multiple Alleles - Principles of Inheritance and Variation | Class 12 (2022-23)",
+     "url": "https://www.youtube.com/watch?v=mjAeM_6E6d4",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "294,495 views"
+    }
+   ]
+  },
+  {
+   "name": "Food chains and energy flow",
+   "ch": 12,
+   "tip": "Apply the 10 percent law, and tell grazing from detritus food chains.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 12: Ecosystem (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "🌿 Ecosystem One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=N9KJNAcP4n8",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "529,164 views"
+    }
+   ]
+  },
+  {
+   "name": "Female reproductive system",
+   "ch": 2,
+   "tip": "Label the sagittal view and know the structure of the ovary, fallopian tube and uterus layers.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 2: Human Reproduction (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Female Reproductive System | Infinity Learn NEET",
+     "url": "https://www.youtube.com/watch?v=-5SOvWaW_OY",
+     "source": "YouTube - Sri Chaitanya Academy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "2,076,942 views"
+    }
+   ]
+  },
+  {
+   "name": "Plant tissue culture and somatic hybridisation",
+   "ch": 10,
+   "tip": "Learn totipotency, explant, callus and protoplast fusion. Know how micropropagation helps produce virus-free plants.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Plant Tissue Culture - Strategies for Enhancement in Food Production | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=bC0a1IfNM6c",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "314,679 views"
+    }
+   ]
+  },
+  {
+   "name": "Sexually transmitted infections",
+   "ch": 3,
+   "tip": "Name the pathogen for each STI and prevention measures. Remember hepatitis-B and HIV can also spread by blood.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 3: Reproductive Health (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Sexually Transmitted Diseases (STDs) - Reproductive Health | Class 12 Biology (2022-23)",
+     "url": "https://www.youtube.com/watch?v=pPhueo1BTew",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "199,928 views"
+    }
+   ]
+  },
+  {
+   "name": "Other biotechnology applications items",
+   "ch": 10,
+   "tip": "Revise the chapter headings once: agriculture, medicine, ethics. Short factual questions can come from any part.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 10: Biotechnology and its Applications (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "🧬 Biotechnology & Its Applications One Shot in 10 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+     "url": "https://www.youtube.com/watch?v=05PqRq3Y2Qw",
+     "source": "YouTube - Unacademy NEET",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "676,106 views"
+    }
+   ]
+  },
+  {
+   "name": "Conservation of biodiversity",
+   "ch": 13,
+   "tip": "Contrast in situ and ex situ methods with examples: national parks, sacred groves, seed banks, zoos.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 13: Biodiversity and its Conservation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "BIODIVERSITY AND CONSERVATION in 48 Minutes | Full Chapter Revision | Class 12th NEET",
+     "url": "https://www.youtube.com/watch?v=d46krlK-pdU",
+     "source": "YouTube - Competition Wallah",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "1,803,559 views"
+    }
+   ]
+  },
+  {
+   "name": "Other biodiversity items",
+   "ch": 12,
+   "tip": "Revise the whole chapter once, as scattered short questions come from different sections.",
+   "resources": [
+    {
+     "title": "NCERT Class 12 Biology, Chapter 12: Ecosystem (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lebo112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on.",
+     "pick": "official"
+    },
+    {
+     "title": "Biodiversity and Conservation Class 12 Biology | NCERT Chapter 13 | Session 2026-27 CBSE NEET",
+     "url": "https://www.youtube.com/watch?v=HICoS7grDyg",
+     "source": "YouTube - LearnoHub - Class 11, 12",
+     "type": "video",
+     "lang": "en",
+     "why": "Free lesson on this topic from a channel many Class 12 students use.",
+     "pick": "popular",
+     "popular": "948,974 views"
+    }
+   ]
+  }
+ ],
+ "notes": "Khan Academy pages (khanacademy.org) returned a client challenge to automated fetches, so none were linked. epathshala.nic.in did not respond. NCERT, CBSE, NIOS pages loaded. Hindi-medium NCERT chapters exist for all 13 chapters (lhbo101 to lhbo113 return PDFs; chapters 3, 5, 8, 11 sampled to confirm numbering). NCERT chapter PDFs 1, 2 and 9 are scanned images so their titles could not be read as text; they were matched by file order. NCERT Exemplar Biology Class XII follows the older 16-chapter book, so chapters were matched by title and the questions may include removed content. Many Magnet Brains videos date from 2022-23 and follow the older book; check against the new NCERT. Video view counts are as shown in YouTube search results on 9 Dec 2026. Hindi video options are limited; most popular videos are English or Hinglish. The topics named Other ... items and Outside Class 12 chapter list only have chapter-level or general resources. BYJU'S explainers were added for 10 topics only; BYJU'S pages were checked by status and keyword count since titles were not machine readable."
+}

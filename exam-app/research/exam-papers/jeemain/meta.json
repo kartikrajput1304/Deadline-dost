@@ -1,0 +1,15 @@
+{
+ "id": "jeemain",
+ "name": "JEE Main (B.E./B.Tech)",
+ "checked": "8 Dec 2026",
+ "domains": [
+  "s3waas.gov.in",
+  "nta.nic.in",
+  "nta.ac.in"
+ ],
+ "page": "https://jeemain.nta.nic.in/question-papers-2025/",
+ "note": "One shift per exam day is analysed: 11 of the 20 official shift papers for 2025–2026 (4 April 2025 Shift 1 is left out because most of its question images are missing from the official PDF). Older years are no longer on the official site.",
+ "skipPapers": [
+  "2025|4 Apr S1"
+ ]
+}

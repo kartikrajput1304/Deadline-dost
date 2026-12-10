@@ -1,0 +1,183 @@
+[
+  {
+    "id": "cseet",
+    "year": "2027",
+    "url": "https://news.careers360.com/icsi-cseet-2026-revamps-exam-pattern-revised-new-syllabus-schedule-out-icsi-edu-3-sessions-a-year-offline-mode-foundation-final",
+    "urlVerified": false,
+    "status": "r",
+    "pattern": "Offline, centre-based · 4 papers × 100 marks, one per day · Papers 1–3 subjective (3 h each) · Paper 4 OMR (2 h), no negative marking · Pass: 40% each paper + 50% aggregate in one sitting · Sessions Feb, Jun, Oct",
+    "basis": "ICSI restructured CSEET (effective June 2026 session)",
+    "subjects": [
+      {"n": "Business Communication", "t": "Subjective paper, 100 marks, 3 h"},
+      {"n": "Fundamentals of Accounting", "t": "Subjective paper, 100 marks, 3 h"},
+      {"n": "Economic and Business Environment", "t": "Subjective paper, 100 marks, 3 h"},
+      {"n": "Business Laws and Management", "t": "OMR paper, 2 h: Business Laws 60 + Business Management 40 marks"}
+    ],
+    "note": "icsi.edu syllabus PDF (https://www.icsi.edu/media/webmodules/Restructured_Syllabus_CSEET_with_Cover.pdf) returned 404; facts from Careers360 and PW (https://www.pw.live/cs/exams/restructured-cseet-faqs). Number of OMR questions not found. Old remote MCQ format ended Jan 2026."
+  },
+  {
+    "id": "cmafnd",
+    "year": "2027",
+    "url": "https://www.careers360.com/commerce/articles/cma-foundation-exam-pattern",
+    "urlVerified": false,
+    "status": "r",
+    "pattern": "Offline (pen and paper) · MCQ · 4 papers × 100 marks · 50 Q per paper, 2 marks each · 2 papers per 2-hour session · No negative marking · Syllabus 2022",
+    "basis": "ICMAI Syllabus 2022, Foundation level",
+    "subjects": [
+      {"n": "Paper 1", "t": "Fundamentals of Business Laws and Business Communication"},
+      {"n": "Paper 2", "t": "Fundamentals of Financial and Cost Accounting"},
+      {"n": "Paper 3", "t": "Fundamentals of Business Mathematics and Statistics"},
+      {"n": "Paper 4", "t": "Fundamentals of Business Economics and Management"}
+    ],
+    "note": "icmai.in pages could not be opened. Pass criteria not found."
+  },
+  {
+    "id": "acca",
+    "year": "2027",
+    "url": "https://www.accaglobal.com/in/en/qualifications/glance/acca/minimum-entrance.html",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "No entrance test · Entry by 12th marks (English and Maths/Accounts among 5 subjects; 65% in at least 2, over 50% in others) · Applied Knowledge exams on demand (CBT); other exams in Mar/Jun/Sep/Dec sessions",
+    "basis": "ACCA qualification structure",
+    "subjects": [
+      {"n": "Applied Knowledge", "t": "BT, MA, FA – on-demand computer-based exams"},
+      {"n": "Applied Skills", "t": "Session exams (Mar 2027 fee GBP 160 standard)"},
+      {"n": "Strategic Professional", "t": "Includes SBL and Options papers"}
+    ],
+    "note": "Entry rule, Mar 2027 dates (https://www.accaglobal.com/in/en/student/getting-started/important-dates.html) and fees (https://www.accaglobal.com/in/en/qualifications/accountancy-career/fees/fees-charges.html) from official pages. Paper-level syllabus not researched. No minimum entry for FIA route."
+  },
+  {
+    "id": "acet",
+    "year": "2026",
+    "url": "https://www.careers360.com/commerce/exams/acet",
+    "urlVerified": false,
+    "status": "r",
+    "pattern": "Online, home-based · 3 h · 70 Q (45 × 1 mark, 20 × 2, 5 × 3) · 100 marks · Pass 50/100 (pass/fail result) · Negative marking not mentioned",
+    "basis": "IAI ACET",
+    "subjects": [
+      {"n": "Mathematics", "t": "Section of the test"},
+      {"n": "Statistics", "t": "Section of the test"},
+      {"n": "Data Interpretation", "t": "Section of the test"},
+      {"n": "English", "t": "Section of the test"},
+      {"n": "Logical Reasoning", "t": "Section of the test"}
+    ],
+    "note": "actuariesindia.org could not be opened (certificate error). Topic-level syllabus not obtained."
+  },
+  {
+    "id": "npat",
+    "year": "2027",
+    "url": "https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "CBT at test centres · 100 min · 120 Q · 120 marks · No negative marking · Up to 3 attempts (1 + 2 retakes), best score counts",
+    "basis": "NMIMS UG entrance handout 2027-28",
+    "subjects": [
+      {"n": "Quantitative Reasoning", "t": "60 questions, 60 marks"},
+      {"n": "Logical Reasoning", "t": "40 questions, 40 marks"},
+      {"n": "Verbal Reasoning", "t": "20 questions, 20 marks"}
+    ],
+    "note": "Handout gives section names only, no topic-level syllabus. Application fee Rs 2,000 for 1 school, up to Rs 8,000 for 7; same again per retake."
+  },
+  {
+    "id": "set",
+    "year": "2026",
+    "url": "https://www.set-test.org/index.php/structure",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "CBT · 60 min · 60 Q · 60 marks · No negative marking · Up to 2 tests, higher score counts · Then institute rounds (e.g. online interview)",
+    "basis": "SET 2026 test structure (2027 not yet published)",
+    "subjects": [
+      {"n": "General English", "t": "16 questions"},
+      {"n": "Quantitative", "t": "16 questions"},
+      {"n": "General Awareness", "t": "16 questions"},
+      {"n": "Analytical & Logical Reasoning", "t": "12 questions"}
+    ],
+    "note": "2026 fee Rs 2,250 per test + taxes, plus Rs 1,000 per programme. Pattern may change for 2027."
+  },
+  {
+    "id": "christ",
+    "year": "2027",
+    "url": "https://christuniversity.in/uploads/userfiles/file/ADMISSIONS/2027/BCC/CHRIST-CUET%20GUIDELINES%20&%20TEST%20PATTERN%20-%202027-UG-III.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Online entrance test (90 min) · 120 marks · +1 / −0.25 · then venue-based Skill Assessment (10-min writing), Micro Presentation (90 s) and Personal Interview (10 min)",
+    "basis": "CHRIST 2027 UG test pattern (Bangalore Central Campus)",
+    "subjects": [
+      {"n": "BBA: English + GK", "t": "English 25 + GK 20 = 45 marks"},
+      {"n": "BBA: Accounting, Reasoning", "t": "Fundamental Accounting 10; Reasoning 25"},
+      {"n": "BBA: Maths + Data", "t": "Mathematics 20 + Data Analysis & Interpretation 20 = 40"},
+      {"n": "B.Com: English + GK, Reasoning", "t": "English 20 + GK 20 = 40; Reasoning 20"},
+      {"n": "B.Com: Accounting, Maths + Data", "t": "Fundamental Accounting 20; Mathematics 20 + DAI 20 = 40"}
+    ],
+    "note": "Selection stages from https://christuniversity.in/uploads/userfiles/file/ADMISSIONS/2027/BCC/1%20BCC%20UG%20ET%20DETAILS%202027-NEW-I.pdf. Question count not stated separately."
+  },
+  {
+    "id": "ugat",
+    "year": "2026",
+    "url": "https://www.aima.in/content/testing-and-assessment/ugat/information-to-candidates-for-ugat",
+    "urlVerified": true,
+    "status": "r",
+    "pattern": "Paper-based test (official) · BBA section split, question count and negative marking not verified · Careers360 (BHM version): 3 h, MCQ, 180 marks",
+    "basis": "AIMA UGAT",
+    "subjects": [
+      {"n": "Reported sections (BHM version)", "t": "English 40, Numerical 30, Reasoning 30, GK 30, Scientific Aptitude 25, Service Aptitude 25 (Careers360, internally inconsistent)"}
+    ],
+    "note": "Only mode (PBT) is from the official page. Section data from https://www.careers360.com/hospitality/articles/aima-ugat, unverified."
+  },
+  {
+    "id": "iimbdbe",
+    "year": "2026",
+    "url": "https://dbe.iimb.ac.in/admission-process-document-2026-29/",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Own computer-based IIMB DBE test, OR CUET-UG General Test (Section III only), OR JEE Main score · Selection only on test performance · Question count/duration not published",
+    "basis": "IIMB BBA DBE admission document 2026-29",
+    "subjects": [
+      {"n": "IIMB DBE test", "t": "Pattern not published; sample papers linked on https://dbe.iimb.ac.in/admissions/"}
+    ],
+    "note": "2026 cut-offs (general): 50% in IIMB test, 70th percentile CUET GAT, 50th percentile JEE Main. 2027 cycle not yet announced."
+  },
+  {
+    "id": "iimkbms",
+    "year": "2027",
+    "url": "https://iimk.ac.in/academic-programmes/BMS/bms-aptitude-test-format",
+    "urlVerified": false,
+    "status": "r",
+    "pattern": "CBT · 120 min · 100 MCQ · +3 / −1",
+    "basis": "IIMK BMS Aptitude Test (format page may reflect 2025)",
+    "subjects": [
+      {"n": "Verbal Ability", "t": "Section of the test"},
+      {"n": "Quantitative Ability", "t": "Section of the test"}
+    ],
+    "note": "Format page seen only as search snippet. Test date 11 Apr 2027 from official key-dates page."
+  },
+  {
+    "id": "ipucet",
+    "year": "2026",
+    "url": "https://www.careers360.com/mba/articles/ggsipu-cet-bba",
+    "urlVerified": true,
+    "status": "r",
+    "pattern": "100 MCQ · 400 marks · +4 / −1 · duration reported inconsistently (150 min vs 3 h)",
+    "basis": "GGSIPU CET (BBA), as reported",
+    "subjects": [
+      {"n": "Sections", "t": "Not verified"}
+    ],
+    "note": "Unverified secondary data; check the IPU CET notice when 2027 brochure is out."
+  },
+  {
+    "id": "mahbba",
+    "year": "2027",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
+    "urlVerified": true,
+    "status": "o",
+    "pattern": "Online CBT · 120 min · 100 Q × 1 mark · No negative marking",
+    "basis": "Maharashtra CET Cell syllabus 2027-28 for BHMCT/BCA/BBA/BMS/BBM CET",
+    "subjects": [
+      {"n": "English", "t": "30 questions"},
+      {"n": "Reasoning (verbal + arithmetic)", "t": "30 questions"},
+      {"n": "General Knowledge", "t": "20 questions"},
+      {"n": "Computer Basics", "t": "20 questions"}
+    ],
+    "note": "A 2026 news piece said 90 min with 40/30/15/15 split; the official 2027 document governs."
+  }
+]

@@ -1,7 +1,10 @@
 /* Deadline Dost service worker: offline app shell, fresh date feed, background checks. */
-const VERSION = "ea-v21";
+const VERSION = "ea-v32";
 try { importScripts("data.js"); } catch {} // exam names for background notifications
-const SHELL = ["./", "index.html", "data.js", "syllabus.js", "careers.js", "cutoffs.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png", "icons/upi-qr.jpg"];
+// The "boot" feature modules (MODS.boot in index.html) load right after first paint, so they are precached with the shell.
+// Guide/Study modules and their data files (mods/*.js) are cached by the fetch handler below the first time they load.
+const SHELL = ["./", "index.html", "data.js", "syllabus.js", "careers.js", "cutoffs.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png", "icons/upi-qr.jpg",
+  "mods/kit.js", "mods/facts-data.js", "mods/apply.js", "mods/exam-tools.js", "mods/paths-guide.js", "mods/today.js", "mods/examday.js"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -18,7 +21,7 @@ self.addEventListener("fetch", e => {
   if (e.request.method !== "GET" || url.origin !== location.origin || url.pathname.startsWith("/api/")) return; // live server answers, never cached
   // The static exam pages, About page, sitemap and robots.txt are for search and sharing: always fetched fresh,
   // so an old copy can never show an out-of-date exam date.
-  if (/^\/(exam|about)\//.test(url.pathname) || /^\/(sitemap\.xml|robots\.txt)$/.test(url.pathname)) return;
+  if (/^\/(exam|about|widget|sd)\//.test(url.pathname) || /^\/(sitemap\.xml|robots\.txt|llms\.txt)$/.test(url.pathname)) return;
   if (url.pathname.endsWith("/updates.json")) {
     // Network first, so new dates show at once; fall back to the last copy offline.
     e.respondWith(fetch(e.request).then(r => {
@@ -27,10 +30,11 @@ self.addEventListener("fetch", e => {
     }).catch(() => caches.match("updates.json").then(r => r || new Response("offline", { status: 503 })))); // no saved copy: the page falls back to its own
     return;
   }
-  // App files: cache first, refresh in the background.
+  // App files: cache first, refresh in the background. boards/*.js and guides/*.js (topic explanations) are
+  // not precached: each is stored here the first time a student opens that subject, so it works offline after.
   e.respondWith(caches.match(e.request, { ignoreSearch: true }).then(hit => {
     const net = fetch(e.request).then(r => {
-      // Pages opened with a query (e.g. the payment return ?voice=back&razorpay_...) are not stored: no payment ids in the cache.
+      // Pages opened with a query are not stored in the cache.
       if (r.ok && !url.search) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(e.request, copy)); }
       return r;
     }).catch(() => hit || caches.match("index.html"));

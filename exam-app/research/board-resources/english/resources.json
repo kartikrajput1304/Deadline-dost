@@ -1,0 +1,2240 @@
+{
+ "subject": "english",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE English Core syllabus 2025-26",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/English_core_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "en",
+   "why": "Official sections, texts and marks.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class XII sample question paper 2026-27: English Core",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-SQP.pdf",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "Practise on the latest board pattern.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class XII marking scheme 2026-27: English Core",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+   "source": "CBSE",
+   "type": "marking-scheme",
+   "lang": "en",
+   "why": "See how writing tasks and answers are marked.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE sample papers and marking schemes page (Class XII 2026-27)",
+   "url": "https://cbseacademic.nic.in/sqp_classxii_2026-27.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "All subjects' sample papers in one place.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT book page: Flamingo (English Core)",
+   "url": "https://ncert.nic.in/textbook.php?lefl1=0-13",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "All Flamingo prose and poems as chapter PDFs.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT book page: Vistas (English Core)",
+   "url": "https://ncert.nic.in/textbook.php?levt1=0-6",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "All six Vistas chapters as PDFs.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE competency focused practice questions: English Class XII",
+   "url": "https://cbseacademic.nic.in/web_material/Manuals/English_12Vol2.pdf",
+   "source": "CBSE",
+   "type": "question-bank",
+   "lang": "en",
+   "why": "Official practice questions for reading and literature.",
+   "pick": "official"
+  },
+  {
+   "title": "Dear Sir (YouTube channel)",
+   "url": "https://www.youtube.com/@DearSir",
+   "source": "YouTube - Dear Sir",
+   "type": "video",
+   "lang": "both",
+   "why": "Popular English Core channel with lesson and writing videos.",
+   "pick": "popular"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "resources": [
+    {
+     "title": "CBSE Class XII sample question paper 2026-27: English Core",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-SQP.pdf",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "See the latest reading passage patterns and question types.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE competency focused practice questions: English Class XII",
+     "url": "https://cbseacademic.nic.in/web_material/Manuals/English_12Vol2.pdf",
+     "source": "CBSE",
+     "type": "question-bank",
+     "lang": "en",
+     "why": "Official practice questions including reading.",
+     "pick": "official"
+    },
+    {
+     "title": "UNSEEN PASSAGE | CLASS 12TH | COMPREHENSION PASSAGE | SCORE FULL MARKS | TRICKS & EXPLAINATION",
+     "url": "https://www.youtube.com/watch?v=ahWZva6cvo8",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Class 12 specific unseen passage method and practice from a hugely popular channel.",
+     "pick": "popular",
+     "popular": "19,15,904 views"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "CBSE Class XII sample question paper 2026-27: English Core",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-SQP.pdf",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Shows how case-based passages with data are asked.",
+     "pick": "official"
+    },
+    {
+     "title": "Case Based Factual Passage Class 9/10/11/12 | Factual Passage | Unseen Passage | English Grammar",
+     "url": "https://www.youtube.com/watch?v=w3BsNxj_QBs",
+     "source": "YouTube - Shikha Shokeen",
+     "type": "video",
+     "lang": "both",
+     "why": "Short, clear lesson on handling factual case-based passages with data.",
+     "pick": "popular",
+     "popular": "1,06,335 views"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official notice format and what earns each mark.",
+     "pick": "official"
+    },
+    {
+     "title": "Notice writing | Notice writing class 12 | Notice format class 12 | BOARDS ",
+     "url": "https://www.youtube.com/watch?v=ARGcGtngxvw",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Class 12 notice format with examples, in Hinglish.",
+     "pick": "popular",
+     "popular": "4,74,505 views"
+    },
+    {
+     "title": "Notice Writing: format rules and examples (Vedantu)",
+     "url": "https://www.vedantu.com/english/notice-writing",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Format and sample notices; check the box and word limit against the CBSE marking scheme.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official marks for format, content and accuracy.",
+     "pick": "official"
+    },
+    {
+     "title": "Invitation Writing | Invitation And Replies | Class 12 | Invitation/Reply | Format/Formal/Informal",
+     "url": "https://www.youtube.com/watch?v=gn0D0DSPyUk",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Formal and informal invitations plus replies explained with examples.",
+     "pick": "popular",
+     "popular": "80,04,863 views"
+    },
+    {
+     "title": "Invitation letters: format, types and examples (Vedantu)",
+     "url": "https://www.vedantu.com/english/invitation-letter",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Formal and informal invitation layouts with examples.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official layout and marking for letters.",
+     "pick": "official"
+    },
+    {
+     "title": "Job Application Class 12 | Job Application Format | Resume Format/Writing | Job Application Letter",
+     "url": "https://www.youtube.com/watch?v=3Dz4Ey4ZXb4",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Job application and bio-data format with examples.",
+     "pick": "popular",
+     "popular": "68,54,328 views"
+    },
+    {
+     "title": "Letter to the Editor in 5 mins🔥Super cool hacks✅ Score full marks😱 Board Exams 2024",
+     "url": "https://www.youtube.com/watch?v=BI2yCNUpyEM",
+     "source": "YouTube - CREATIVE LEARNING 2.0",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick letter to the editor method in a few minutes.",
+     "pick": "popular",
+     "popular": "18,12,313 views"
+    },
+    {
+     "title": "Job application letter format with samples (Vedantu)",
+     "url": "https://www.vedantu.com/english/job-application-letter-format",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Layout and samples for the job application plus bio-data.",
+     "pick": "popular"
+    },
+    {
+     "title": "Letter to the editor: format and examples (Vedantu)",
+     "url": "https://www.vedantu.com/english/letter-to-editor-format-examples",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Layout and sample letters to the editor.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official format and marks for articles and reports.",
+     "pick": "official"
+    },
+    {
+     "title": "Article Writing | Article Writing Format | Article Writing Class 12 | Writing Section Boards 2025",
+     "url": "https://www.youtube.com/watch?v=Mhj5fSzepSM",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Article writing format with tips for Class 12 boards.",
+     "pick": "popular",
+     "popular": "20,09,273 views"
+    },
+    {
+     "title": "Report writing class 12 English Grammar | oneshot | By dear sir with Important Questions",
+     "url": "https://www.youtube.com/watch?v=JKMXEMITE6E",
+     "source": "YouTube - Dear Sir Oneshots",
+     "type": "video",
+     "lang": "both",
+     "why": "Report writing format with sample questions.",
+     "pick": "popular",
+     "popular": "7,03,335 views"
+    },
+    {
+     "title": "Report writing for Class 12: format, tips and examples (Vedantu)",
+     "url": "https://www.vedantu.com/cbse/class-12-report-writing-format-with-examples",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Report structure and examples.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: The Last Lesson (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Last Lesson | Class 12th English Chapter 1 | Full Explanation/Summary/Long Questions Answers",
+     "url": "https://www.youtube.com/watch?v=G9EEwMHSo7Y",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "66,51,940 views"
+    },
+    {
+     "title": "The last lesson Class 12 | Animated | Full ( हिंदी में ) Explained |Flamingo book by Alphonse Daudet",
+     "url": "https://www.youtube.com/watch?v=-Fg8FgQY3_s",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "97,11,014 views"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Lost Spring (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Lost Spring Class 12 Chapter 2 | Full Summary/Long & Short Answers | One Shot Explanation | English",
+     "url": "https://www.youtube.com/watch?v=wcmk4H05le4",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "50,90,086 views"
+    },
+    {
+     "title": "Lost spring Class 12 | Full ( हिंदी में ) Explained | Lost Spring Class 12 in Hindi One Shot",
+     "url": "https://www.youtube.com/watch?v=yRXlL2hog4o",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "40,72,945 views"
+    }
+   ]
+  },
+  "9": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Deep Water (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Deep Water | Class 12 Chapter 3 | Flamingo/English Summary/Questions/Answers/In Hindi/Notes",
+     "url": "https://www.youtube.com/watch?v=Yw2YlZDNpb0",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "43,01,071 views"
+    },
+    {
+     "title": "Deep Water Class 12 in Hindi | Animated | Full ( हिंदी में ) Explained | Class 12 Deep Water",
+     "url": "https://www.youtube.com/watch?v=aovIogkMVzY",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "51,96,070 views"
+    }
+   ]
+  },
+  "10": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: The Rattrap (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Rattrap Class 12 In English | Summary/Questions And Answers/One Shot | Chapter 4 | Rattrap Movie",
+     "url": "https://www.youtube.com/watch?v=XwoE0vR8qes",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "36,98,638 views"
+    },
+    {
+     "title": "The Rattrap Class 12 in Hindi | Animated | Full ( हिंदी में ) Explained | Class 12 The Rattrap",
+     "url": "https://www.youtube.com/watch?v=LSJGQKInU-g",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "60,84,148 views"
+    }
+   ]
+  },
+  "11": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Indigo (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "CLASS 12TH INDIGO CHAPTER 5 | MOST IMPORTANT QUESTIONS | SHORT /LONG/COMPETENCY BASED QUESTIONS",
+     "url": "https://www.youtube.com/watch?v=jiQn2mAdZKY",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "13,93,915 views"
+    },
+    {
+     "title": "Indigo Class 12 in Hindi | Full ( हिंदी में ) Explained | Indigo Class 12 | Flamingo-CH5",
+     "url": "https://www.youtube.com/watch?v=vywndJSXmH4",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "77,10,265 views"
+    }
+   ]
+  },
+  "12": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Poets and Pancakes (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Poets And Pancakes Class 12 | CBSE English Chapter 6 | Full Summary/Questions And Answers/In Hindi",
+     "url": "https://www.youtube.com/watch?v=-_QUxyfoAhU",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "33,41,619 views"
+    },
+    {
+     "title": "Poets And Pancakes Class 12 | Animated Full Explanation | poets and pancakes class 12 in english",
+     "url": "https://www.youtube.com/watch?v=Ub2JElp3DT8",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "41,00,977 views"
+    }
+   ]
+  },
+  "13": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: The Interview (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Interview | Class 12 English Flamingo | Detailed Explanation | 2026 By Dear Sir | ",
+     "url": "https://www.youtube.com/watch?v=WhOigJNWSRM",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "9,19,452 views"
+    },
+    {
+     "title": "The Interview Class 12 | Full ( हिंदी में ) Explained | the interview class 12 English | Flamingo",
+     "url": "https://www.youtube.com/watch?v=efmmQaMHP4w",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "33,05,523 views"
+    }
+   ]
+  },
+  "14": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Going Places (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Going Places Class 12 | Full Explanation | With PYQ  by Dear Sir",
+     "url": "https://www.youtube.com/watch?v=wK7bu5YTRgM",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "7,90,977 views"
+    },
+    {
+     "title": "Going Places | Class 12 | Full ( हिंदी में ) Explained | Flamingo Book",
+     "url": "https://www.youtube.com/watch?v=FFzVY1deotE",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "44,78,696 views"
+    }
+   ]
+  },
+  "15": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: My Mother at Sixty-Six (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl111.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th Poem 1 |My Mother At Sixty Six |Summary Under 10 Min | By Dear Sir|",
+     "url": "https://www.youtube.com/watch?v=IuId7ae4-2s",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Line-by-line explanation of the poem; one of the most-watched for this poem.",
+     "pick": "popular",
+     "popular": "11,35,035 views"
+    },
+    {
+     "title": "My mother at sixty six class 12 | Animated | Full (हिन्दी में) Explained | My mother at 66 in Hindi",
+     "url": "https://www.youtube.com/watch?v=P59o-P-51ZU",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "57,13,093 views"
+    }
+   ]
+  },
+  "16": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Keeping Quiet (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Keeping Quiet | Summary  Under 10 Minutes | Class 12 English Flamingo CBSE 2026. |By Dear Sir |",
+     "url": "https://www.youtube.com/watch?v=SvuP2JJw6tE",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Line-by-line explanation of the poem; one of the most-watched for this poem.",
+     "pick": "popular",
+     "popular": "9,21,368 views"
+    },
+    {
+     "title": "Keeping Quiet Class 12 | Animation | Full Explanation In Hindi | keeping quiet central idea",
+     "url": "https://www.youtube.com/watch?v=IR7TPBs-clo",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "30,51,687 views"
+    }
+   ]
+  },
+  "17": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: A Thing of Beauty (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th Poem 3 A Thing Of Beauty  DETAILED EXPLANATION By Dear Sir WITH  PYQ",
+     "url": "https://www.youtube.com/watch?v=-m29uGoRzfo",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Line-by-line explanation of the poem; one of the most-watched for this poem.",
+     "pick": "popular",
+     "popular": "8,80,195 views"
+    },
+    {
+     "title": "A Thing Of Beauty Class 12 | Animated | Full (हिंदी में) Explained | a thing of beauty explanation",
+     "url": "https://www.youtube.com/watch?v=AF3RhK-dWh8",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "38,62,020 views"
+    }
+   ]
+  },
+  "18": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: A Roadside Stand (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl114.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "A Roadside Stand Class 12 English | Full Explanation, Summary & Theme | Flamingo Poem By Dear Sir ",
+     "url": "https://www.youtube.com/watch?v=JY8tT8_MZJs",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Line-by-line explanation of the poem; one of the most-watched for this poem.",
+     "pick": "popular",
+     "popular": "5,17,154 views"
+    },
+    {
+     "title": "A Roadside Stand Class 12 | Full ( हिंदी में ) Explained | Animated | Flamingo By Educational Bhaiya",
+     "url": "https://www.youtube.com/watch?v=ZVYQu4V8Cvw",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "45,79,002 views"
+    }
+   ]
+  },
+  "19": {
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Aunt Jennifer's Tigers (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl115.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Aunt Jennifer's Tigers - Explanation | Class 12 English Flamingo Poem 6 (2022-23)",
+     "url": "https://www.youtube.com/watch?v=IcK3TUGLElw",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Line-by-line explanation of the poem; one of the most-watched for this poem.",
+     "pick": "popular",
+     "popular": "11,40,322 views"
+    },
+    {
+     "title": "Aunts Jenifer’s tiger class 12 | Animated | Full (हिंदी में) Explained | aunt jennifer's tigers ",
+     "url": "https://www.youtube.com/watch?v=G4UE2EfXP-o",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "12,81,932 views"
+    }
+   ]
+  },
+  "20": {
+   "resources": [
+    {
+     "title": "NCERT Vistas: The Third Level (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 English | The Third Level Summary in 10 Min| By Dear Sir |",
+     "url": "https://www.youtube.com/watch?v=i5j49K4u_ic",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "15,98,341 views"
+    },
+    {
+     "title": "The Third level Class 12 | Animated | Full (हिन्दी में) Explained | Third Level Class 12 in Hindi",
+     "url": "https://www.youtube.com/watch?v=UAYdy-eDWjk",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "65,42,448 views"
+    }
+   ]
+  },
+  "21": {
+   "resources": [
+    {
+     "title": "NCERT Vistas: The Tiger King (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Tiger King Class 12 | Full Summary in 10 Minutes | Chapter Explanation | By Dear Sir |",
+     "url": "https://www.youtube.com/watch?v=zgAPfPNBYTc",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "9,23,025 views"
+    },
+    {
+     "title": "the tiger king class 12 | Animated | Full ( हिंदी में ) Explained | the tiger king class 12 in hindi",
+     "url": "https://www.youtube.com/watch?v=CPU-EF2dgG8",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "58,01,665 views"
+    }
+   ]
+  },
+  "22": {
+   "resources": [
+    {
+     "title": "NCERT Vistas: Journey to the End of the Earth (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th Chapter 3 Vistas A Journey To The End Of Earth  DETAILED  Explanation By Dear Sir",
+     "url": "https://www.youtube.com/watch?v=t6Kv1onPqH0",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "13,53,948 views"
+    },
+    {
+     "title": "Journey To The End Of The Earth Class 12 | Animation | Full (हिंदी में) Explained ",
+     "url": "https://www.youtube.com/watch?v=qhW7cHRkQgQ",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "28,76,263 views"
+    }
+   ]
+  },
+  "23": {
+   "resources": [
+    {
+     "title": "NCERT Vistas: The Enemy (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Enemy  Class 12 English Vistas  by Dear Sir  Full Chapter Explanation & Summary  With PYQ ",
+     "url": "https://www.youtube.com/watch?v=kuzPX-r5qxw",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "8,74,100 views"
+    },
+    {
+     "title": "The Enemy Class 12 in Hindi | Full ( हिंदी में ) Explained | The enemy Class 12",
+     "url": "https://www.youtube.com/watch?v=osCC4HRiy6Q",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "48,74,010 views"
+    }
+   ]
+  },
+  "24": {
+   "resources": [
+    {
+     "title": "NCERT Vistas: On the Face of It (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "On The Face of It Class 12 English | Summary, Theme, Q&A | CBSE Board Exam 2026| By Dear Sir |",
+     "url": "https://www.youtube.com/watch?v=v_wgZ16JJ5M",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Summary and answers for this lesson; one of the most-watched.",
+     "pick": "popular",
+     "popular": "6,72,509 views"
+    },
+    {
+     "title": "On The Face Of It | on the face of it class 12 | Full ( हिंदी में ) Explained | Animated Video",
+     "url": "https://www.youtube.com/watch?v=m9wkPx__Luw",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "38,71,230 views"
+    }
+   ]
+  },
+  "25": {
+   "resources": [
+    {
+     "title": "NCERT Vistas: Memories of Childhood - The Cutting of My Long Hair (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Memories of Childhood | Class 12 English | Full Explanation in Hindi | by Dear Sir ",
+     "url": "https://www.youtube.com/watch?v=j2-2mC1sHh0",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "5,41,392 views"
+    },
+    {
+     "title": "Memories of childhood | Class 12 | Full ( हिंदी में ) Explained | Vistas",
+     "url": "https://www.youtube.com/watch?v=APj9aZsWsqY",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "45,08,450 views"
+    }
+   ]
+  },
+  "26": {
+   "resources": [
+    {
+     "title": "NCERT Vistas: Memories of Childhood - We Too are Human Beings (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "We too are human beings class 12 | Memories of Childhood | Part 2 Animated video",
+     "url": "https://www.youtube.com/watch?v=0PS_EUfXcZQ",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "3,62,782 views"
+    },
+    {
+     "title": "Memories of childhood | Class 12 | Full ( हिंदी में ) Explained | Part 2",
+     "url": "https://www.youtube.com/watch?v=MW8dY-opyyw",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "25,21,135 views"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "Unseen passage (discursive/factual)",
+   "ch": 1,
+   "tip": "Read the questions first, then the passage; answer in your own words from the text and watch vocabulary-in-context questions.",
+   "resources": [
+    {
+     "title": "CBSE Class XII sample question paper 2026-27: English Core",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-SQP.pdf",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "See the latest reading passage patterns and question types.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE competency focused practice questions: English Class XII",
+     "url": "https://cbseacademic.nic.in/web_material/Manuals/English_12Vol2.pdf",
+     "source": "CBSE",
+     "type": "question-bank",
+     "lang": "en",
+     "why": "Official practice questions including reading.",
+     "pick": "official"
+    },
+    {
+     "title": "UNSEEN PASSAGE | CLASS 12TH | COMPREHENSION PASSAGE | SCORE FULL MARKS | TRICKS & EXPLAINATION",
+     "url": "https://www.youtube.com/watch?v=ahWZva6cvo8",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched Class 12 lessons for this format.",
+     "pick": "popular",
+     "popular": "19,15,904 views"
+    }
+   ]
+  },
+  {
+   "name": "Case-based passage with data, chart or table",
+   "ch": 2,
+   "tip": "Read the chart or table first, note the units and trend, and quote exact numbers from it in your answers.",
+   "resources": [
+    {
+     "title": "CBSE Class XII sample question paper 2026-27: English Core",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-SQP.pdf",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Shows how case-based passages with data are asked.",
+     "pick": "official"
+    },
+    {
+     "title": "Case Based Factual Passage Class 9/10/11/12 | Factual Passage | Unseen Passage | English Grammar",
+     "url": "https://www.youtube.com/watch?v=w3BsNxj_QBs",
+     "source": "YouTube - Shikha Shokeen",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched Class 12 lessons for this format.",
+     "pick": "popular",
+     "popular": "1,06,335 views"
+    }
+   ]
+  },
+  {
+   "name": "Invitation (formal/informal)",
+   "ch": 4,
+   "tip": "Keep it within 50 words and include date, time and venue; a formal invitation avoids contractions and uses the third person.",
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official marks for format, content and accuracy.",
+     "pick": "official"
+    },
+    {
+     "title": "Invitation Writing | Invitation And Replies | Class 12 | Invitation/Reply | Format/Formal/Informal",
+     "url": "https://www.youtube.com/watch?v=gn0D0DSPyUk",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched Class 12 lessons for this format.",
+     "pick": "popular",
+     "popular": "80,04,863 views"
+    },
+    {
+     "title": "Invitation letters: format, types and examples (Vedantu)",
+     "url": "https://www.vedantu.com/english/invitation-letter",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Formal and informal invitation layouts with examples.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Job application with bio-data",
+   "ch": 5,
+   "tip": "Use sender and receiver addresses, subject line and 'Yours faithfully'; add a neat bio-data with education and skills.",
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official layout and marking for letters.",
+     "pick": "official"
+    },
+    {
+     "title": "Job Application Class 12 | Job Application Format | Resume Format/Writing | Job Application Letter",
+     "url": "https://www.youtube.com/watch?v=3Dz4Ey4ZXb4",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched Class 12 lessons for this format.",
+     "pick": "popular",
+     "popular": "68,54,328 views"
+    },
+    {
+     "title": "Job application letter format with samples (Vedantu)",
+     "url": "https://www.vedantu.com/english/job-application-letter-format",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Layout and samples for the job application plus bio-data.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Report writing",
+   "ch": 6,
+   "tip": "Give headline, by-line, place and date, then who, what, when, where and why in the past tense and passive voice.",
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official format and marks for articles and reports.",
+     "pick": "official"
+    },
+    {
+     "title": "Report writing class 12 English Grammar | oneshot | By dear sir with Important Questions",
+     "url": "https://www.youtube.com/watch?v=JKMXEMITE6E",
+     "source": "YouTube - Dear Sir Oneshots",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched Class 12 lessons for this format.",
+     "pick": "popular",
+     "popular": "7,03,335 views"
+    },
+    {
+     "title": "Report writing for Class 12: format, tips and examples (Vedantu)",
+     "url": "https://www.vedantu.com/cbse/class-12-report-writing-format-with-examples",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Report structure and examples.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "The Rattrap: short/long answer",
+   "ch": 10,
+   "tip": "Explain the rattrap metaphor, the peddler's two stages of change, and what Edla's kindness does for him.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: The Rattrap (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Rattrap Class 12 In English | Summary/Questions And Answers/One Shot | Chapter 4 | Rattrap Movie",
+     "url": "https://www.youtube.com/watch?v=XwoE0vR8qes",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "36,98,638 views"
+    }
+   ]
+  },
+  {
+   "name": "Indigo: short/long answer",
+   "ch": 11,
+   "tip": "Describe how Gandhi's method worked in Champaran step by step; note Rajkumar Shukla's persistence and the idea of self-reliance.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Indigo (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "CLASS 12TH INDIGO CHAPTER 5 | MOST IMPORTANT QUESTIONS | SHORT /LONG/COMPETENCY BASED QUESTIONS",
+     "url": "https://www.youtube.com/watch?v=jiQn2mAdZKY",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "13,93,915 views"
+    }
+   ]
+  },
+  {
+   "name": "Invitation with reply (acceptance/declining)",
+   "ch": 4,
+   "tip": "The reply must acknowledge the invitation, say yes or no clearly and give a reason; match the formal or informal tone.",
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official marks for format, content and accuracy.",
+     "pick": "official"
+    },
+    {
+     "title": "Invitation & Reply Class 12 | Invitation Writing Class 12 | Formal/Informal Invitation Format ",
+     "url": "https://www.youtube.com/watch?v=0juZ78dUv8c",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched Class 12 lessons for this format.",
+     "pick": "popular",
+     "popular": "6,10,162 views"
+    },
+    {
+     "title": "Invitation letters: format, types and examples (Vedantu)",
+     "url": "https://www.vedantu.com/english/invitation-letter",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Formal and informal invitation layouts with examples.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Aunt Jennifer's Tigers: short/long answer",
+   "ch": 19,
+   "tip": "Contrast the fearless tigers with Aunt Jennifer's fearful hands and the rings; link to the theme of women's freedom.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Aunt Jennifer's Tigers (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl115.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Aunt Jennifer's Tigers - Explanation | Class 12 English Flamingo Poem 6 (2022-23)",
+     "url": "https://www.youtube.com/watch?v=IcK3TUGLElw",
+     "source": "YouTube - Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Line-by-line explanation of the poem; one of the most-watched for this poem.",
+     "pick": "popular",
+     "popular": "11,40,322 views"
+    }
+   ]
+  },
+  {
+   "name": "A Thing of Beauty: short/long answer",
+   "ch": 17,
+   "tip": "List the things of beauty Keats names and how they chase away gloom; explain 'joy for ever' in your own words.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: A Thing of Beauty (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th Poem 3 A Thing Of Beauty  DETAILED EXPLANATION By Dear Sir WITH  PYQ",
+     "url": "https://www.youtube.com/watch?v=-m29uGoRzfo",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Line-by-line explanation of the poem; one of the most-watched for this poem.",
+     "pick": "popular",
+     "popular": "8,80,195 views"
+    }
+   ]
+  },
+  {
+   "name": "Notice",
+   "ch": 3,
+   "tip": "Draw the box, add issuer, the word NOTICE, date and signatory; stay within 50 words with event, date, time and venue.",
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official notice format and what earns each mark.",
+     "pick": "official"
+    },
+    {
+     "title": "Notice writing | Notice writing class 12 | Notice format class 12 | BOARDS ",
+     "url": "https://www.youtube.com/watch?v=ARGcGtngxvw",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched Class 12 lessons for this format.",
+     "pick": "popular",
+     "popular": "4,74,505 views"
+    },
+    {
+     "title": "Notice Writing: format rules and examples (Vedantu)",
+     "url": "https://www.vedantu.com/english/notice-writing",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Format and sample notices; check the box and word limit against the CBSE marking scheme.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Letter to the editor",
+   "ch": 5,
+   "tip": "Use address, date, editor's address, subject and 'Dear Sir'; state the problem, causes and suggestions in three short paragraphs.",
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official layout and marking for letters.",
+     "pick": "official"
+    },
+    {
+     "title": "Letter to the Editor in 5 mins🔥Super cool hacks✅ Score full marks😱 Board Exams 2024",
+     "url": "https://www.youtube.com/watch?v=BI2yCNUpyEM",
+     "source": "YouTube - CREATIVE LEARNING 2.0",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched Class 12 lessons for this format.",
+     "pick": "popular",
+     "popular": "18,12,313 views"
+    },
+    {
+     "title": "Letter to the editor: format and examples (Vedantu)",
+     "url": "https://www.vedantu.com/english/letter-to-editor-format-examples",
+     "source": "vedantu.com",
+     "type": "notes",
+     "lang": "en",
+     "why": "Layout and sample letters to the editor.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Article writing",
+   "ch": 6,
+   "tip": "Give a title and by-line, a hook opening, two body paragraphs with examples, and a clear closing thought within the word limit.",
+   "resources": [
+    {
+     "title": "CBSE Class XII English Core marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishCore-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "Shows the official format and marks for articles and reports.",
+     "pick": "official"
+    },
+    {
+     "title": "Article Writing | Article Writing Format | Article Writing Class 12 | Writing Section Boards 2025",
+     "url": "https://www.youtube.com/watch?v=Mhj5fSzepSM",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "One of the most-watched Class 12 lessons for this format.",
+     "pick": "popular",
+     "popular": "20,09,273 views"
+    }
+   ]
+  },
+  {
+   "name": "My Mother at Sixty-Six: extract-based questions",
+   "ch": 15,
+   "tip": "Name the figure of speech (simile, imagery), what it shows about the mother, and the poet's feeling.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: My Mother at Sixty-Six (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl111.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "My mother at sixty six class 12 | Animated | Full (हिन्दी में) Explained | My mother at 66 in Hindi",
+     "url": "https://www.youtube.com/watch?v=P59o-P-51ZU",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "57,13,093 views"
+    }
+   ]
+  },
+  {
+   "name": "Keeping Quiet: extract-based questions",
+   "ch": 16,
+   "tip": "State what the stillness in the lines means and quote the image that carries the message.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Keeping Quiet (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Keeping Quiet Class 12 | Animation | Full Explanation In Hindi | keeping quiet central idea",
+     "url": "https://www.youtube.com/watch?v=IR7TPBs-clo",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "30,51,687 views"
+    }
+   ]
+  },
+  {
+   "name": "Memories of Childhood - We Too are Human Beings: short/long answer",
+   "ch": 26,
+   "tip": "Explain how Bama meets caste discrimination and what her brother's advice changes in her; give one or two incidents.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: Memories of Childhood - We Too are Human Beings (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "We too are human beings class 12 | Memories of Childhood | Part 2 Animated video",
+     "url": "https://www.youtube.com/watch?v=0PS_EUfXcZQ",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "3,62,782 views"
+    }
+   ]
+  },
+  {
+   "name": "On the Face of It: extract-based questions",
+   "ch": 24,
+   "tip": "Identify the speaker (Derry or Mr Lamb) and the attitude to the world and to the face that the lines show.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: On the Face of It (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "On The Face Of It | on the face of it class 12 | Full ( हिंदी में ) Explained | Animated Video",
+     "url": "https://www.youtube.com/watch?v=m9wkPx__Luw",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "38,71,230 views"
+    }
+   ]
+  },
+  {
+   "name": "Poets and Pancakes: short/long answer",
+   "ch": 12,
+   "tip": "Remember the Gemini Studios scenes in order and what each tells about the film world and its people; humour needs examples.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Poets and Pancakes (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Poets And Pancakes Class 12 | CBSE English Chapter 6 | Full Summary/Questions And Answers/In Hindi",
+     "url": "https://www.youtube.com/watch?v=-_QUxyfoAhU",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "33,41,619 views"
+    }
+   ]
+  },
+  {
+   "name": "The Interview: short/long answer",
+   "ch": 13,
+   "tip": "Keep both views on interviews ready, for and against, and the points made by the writer in the interview with Umberto Eco.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: The Interview (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Interview | Class 12 English Flamingo | Detailed Explanation | 2026 By Dear Sir | ",
+     "url": "https://www.youtube.com/watch?v=WhOigJNWSRM",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "9,19,452 views"
+    }
+   ]
+  },
+  {
+   "name": "The Last Lesson: short/long answer",
+   "ch": 7,
+   "tip": "Show how M. Hamel and the villagers change on the last day, and why the order to teach only German hurts so much.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: The Last Lesson (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Last Lesson | Class 12th English Chapter 1 | Full Explanation/Summary/Long Questions Answers",
+     "url": "https://www.youtube.com/watch?v=G9EEwMHSo7Y",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "66,51,940 views"
+    }
+   ]
+  },
+  {
+   "name": "The Tiger King: short/long answer",
+   "ch": 21,
+   "tip": "Follow the Maharaja's prophecy and his tiger count; end with the irony of how the prophecy comes true.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: The Tiger King (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Tiger King Class 12 | Full Summary in 10 Minutes | Chapter Explanation | By Dear Sir |",
+     "url": "https://www.youtube.com/watch?v=zgAPfPNBYTc",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "9,23,025 views"
+    }
+   ]
+  },
+  {
+   "name": "The Enemy: short/long answer",
+   "ch": 23,
+   "tip": "Explain Dr Sadao's conflict between duty to country and duty as a doctor, and the part Hana plays.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: The Enemy (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Enemy  Class 12 English Vistas  by Dear Sir  Full Chapter Explanation & Summary  With PYQ ",
+     "url": "https://www.youtube.com/watch?v=kuzPX-r5qxw",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "8,74,100 views"
+    }
+   ]
+  },
+  {
+   "name": "Journey to the End of the Earth: short/long answer",
+   "ch": 22,
+   "tip": "Cover the Antarctic facts, the writer's visit and the climate message about the past and the future in your own words.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: Journey to the End of the Earth (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th Chapter 3 Vistas A Journey To The End Of Earth  DETAILED  Explanation By Dear Sir",
+     "url": "https://www.youtube.com/watch?v=t6Kv1onPqH0",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "13,53,948 views"
+    }
+   ]
+  },
+  {
+   "name": "My Mother at Sixty-Six: short/long answer",
+   "ch": 15,
+   "tip": "Explain the contrast between the mother's pale face and the young trees, and the poet's fear and final reassuring smile.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: My Mother at Sixty-Six (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl111.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th Poem 1 |My Mother At Sixty Six |Summary Under 10 Min | By Dear Sir|",
+     "url": "https://www.youtube.com/watch?v=IuId7ae4-2s",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Line-by-line explanation of the poem; one of the most-watched for this poem.",
+     "pick": "popular",
+     "popular": "11,35,035 views"
+    }
+   ]
+  },
+  {
+   "name": "A Roadside Stand: short/long answer",
+   "ch": 18,
+   "tip": "Show the contrast between the poor farmers' hopes and the indifference of passing city drivers; mention the poet's sympathy.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: A Roadside Stand (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl114.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "A Roadside Stand Class 12 English | Full Explanation, Summary & Theme | Flamingo Poem By Dear Sir ",
+     "url": "https://www.youtube.com/watch?v=JY8tT8_MZJs",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Line-by-line explanation of the poem; one of the most-watched for this poem.",
+     "pick": "popular",
+     "popular": "5,17,154 views"
+    }
+   ]
+  },
+  {
+   "name": "The Third Level: short/long answer",
+   "ch": 20,
+   "tip": "Narrate Charley's discovery of the third level and the reasons he wants to escape; mention the clues that support the story.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: The Third Level (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 English | The Third Level Summary in 10 Min| By Dear Sir |",
+     "url": "https://www.youtube.com/watch?v=i5j49K4u_ic",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "15,98,341 views"
+    }
+   ]
+  },
+  {
+   "name": "On the Face of It: short/long answer",
+   "ch": 24,
+   "tip": "Contrast Derry and Mr Lamb: both are hurt in different ways; explain what Mr Lamb teaches him about the world.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: On the Face of It (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "On The Face of It Class 12 English | Summary, Theme, Q&A | CBSE Board Exam 2026| By Dear Sir |",
+     "url": "https://www.youtube.com/watch?v=v_wgZ16JJ5M",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Summary and answers for this lesson; one of the most-watched.",
+     "pick": "popular",
+     "popular": "6,72,509 views"
+    }
+   ]
+  },
+  {
+   "name": "Lost Spring: short/long answer",
+   "ch": 8,
+   "tip": "Contrast Saheb the ragpicker and Mukesh the bangle maker; link each to poverty, tradition and the lost chance of schooling.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Lost Spring (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Lost Spring Class 12 Chapter 2 | Full Summary/Long & Short Answers | One Shot Explanation | English",
+     "url": "https://www.youtube.com/watch?v=wcmk4H05le4",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "50,90,086 views"
+    }
+   ]
+  },
+  {
+   "name": "Memories of Childhood - The Cutting of My Long Hair: short/long answer",
+   "ch": 25,
+   "tip": "Describe Zitkala-Sa's resistance and the loss she feels when her hair is cut; mention how the school treats her.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: Memories of Childhood - The Cutting of My Long Hair (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Memories of Childhood | Class 12 English | Full Explanation in Hindi | by Dear Sir ",
+     "url": "https://www.youtube.com/watch?v=j2-2mC1sHh0",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "5,41,392 views"
+    }
+   ]
+  },
+  {
+   "name": "Keeping Quiet: short/long answer",
+   "ch": 16,
+   "tip": "Link the stillness the poet asks for to brotherhood, no war and a sense of self; note the central message.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Keeping Quiet (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl112.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Keeping Quiet | Summary  Under 10 Minutes | Class 12 English Flamingo CBSE 2026. |By Dear Sir |",
+     "url": "https://www.youtube.com/watch?v=SvuP2JJw6tE",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Line-by-line explanation of the poem; one of the most-watched for this poem.",
+     "pick": "popular",
+     "popular": "9,21,368 views"
+    }
+   ]
+  },
+  {
+   "name": "Going Places: short/long answer",
+   "ch": 14,
+   "tip": "Contrast Sophie's dreams with her real life and the role of Jansie and Geoff; end with what the story says about aspirations.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Going Places (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Going Places Class 12 | Full Explanation | With PYQ  by Dear Sir",
+     "url": "https://www.youtube.com/watch?v=wK7bu5YTRgM",
+     "source": "YouTube - Dear Sir English ",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "7,90,977 views"
+    }
+   ]
+  },
+  {
+   "name": "Deep Water: short/long answer",
+   "ch": 9,
+   "tip": "Trace the author's fear of water from childhood to the lesson he learns; answer with cause, effort and result.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Deep Water (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Deep Water | Class 12 Chapter 3 | Flamingo/English Summary/Questions/Answers/In Hindi/Notes",
+     "url": "https://www.youtube.com/watch?v=Yw2YlZDNpb0",
+     "source": "YouTube - Dear Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Detailed lesson with summary and exam questions; one of the most-watched for this chapter.",
+     "pick": "popular",
+     "popular": "43,01,071 views"
+    }
+   ]
+  },
+  {
+   "name": "A Thing of Beauty: extract-based questions",
+   "ch": 17,
+   "tip": "Identify the image and explain how it removes sadness or brings joy, with the poetic device if asked.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: A Thing of Beauty (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl113.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "A Thing Of Beauty Class 12 | Animated | Full (हिंदी में) Explained | a thing of beauty explanation",
+     "url": "https://www.youtube.com/watch?v=AF3RhK-dWh8",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "38,62,020 views"
+    }
+   ]
+  },
+  {
+   "name": "Journey to the End of the Earth: extract-based questions",
+   "ch": 22,
+   "tip": "Pick the fact or idea in the extract (past, present, climate) and tie it to the writer's concern.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: Journey to the End of the Earth (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Journey To The End Of The Earth Class 12 | Animation | Full (हिंदी में) Explained ",
+     "url": "https://www.youtube.com/watch?v=qhW7cHRkQgQ",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "28,76,263 views"
+    }
+   ]
+  },
+  {
+   "name": "The Tiger King: extract-based questions",
+   "ch": 21,
+   "tip": "Look for irony and exaggeration in the extract and say what it shows about the Maharaja's pride.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: The Tiger King (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "the tiger king class 12 | Animated | Full ( हिंदी में ) Explained | the tiger king class 12 in hindi",
+     "url": "https://www.youtube.com/watch?v=CPU-EF2dgG8",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "58,01,665 views"
+    }
+   ]
+  },
+  {
+   "name": "Poets and Pancakes: extract-based questions",
+   "ch": 12,
+   "tip": "Read the extract slowly for its humour or irony; say what the writer is making fun of and how.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Poets and Pancakes (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Poets And Pancakes Class 12 | Animated Full Explanation | poets and pancakes class 12 in english",
+     "url": "https://www.youtube.com/watch?v=Ub2JElp3DT8",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "41,00,977 views"
+    }
+   ]
+  },
+  {
+   "name": "The Interview: extract-based questions",
+   "ch": 12,
+   "tip": "Name the speaker, then give the view on interviews in that extract in one or two clear sentences.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: The Interview (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Interview Class 12 | Full ( हिंदी में ) Explained | the interview class 12 English | Flamingo",
+     "url": "https://www.youtube.com/watch?v=efmmQaMHP4w",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "33,05,523 views"
+    }
+   ]
+  },
+  {
+   "name": "A Roadside Stand: extract-based questions",
+   "ch": 18,
+   "tip": "Say who is speaking, what the stand owners hope for and what tone (sympathy, irony) the lines carry.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: A Roadside Stand (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl114.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "A Roadside Stand Class 12 | Full ( हिंदी में ) Explained | Animated | Flamingo By Educational Bhaiya",
+     "url": "https://www.youtube.com/watch?v=ZVYQu4V8Cvw",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "45,79,002 views"
+    }
+   ]
+  },
+  {
+   "name": "The Enemy: extract-based questions",
+   "ch": 23,
+   "tip": "Name who speaks and what duty or fear drives them; link it to the idea of humanity beyond war.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: The Enemy (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Enemy Class 12 in Hindi | Full ( हिंदी में ) Explained | The enemy Class 12",
+     "url": "https://www.youtube.com/watch?v=osCC4HRiy6Q",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "48,74,010 views"
+    }
+   ]
+  },
+  {
+   "name": "Memories of Childhood - The Cutting of My Long Hair: extract-based questions",
+   "ch": 25,
+   "tip": "Name the feeling (defiance, helplessness) in the extract and what it shows about her culture being taken away.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: Memories of Childhood - The Cutting of My Long Hair (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Memories of childhood | Class 12 | Full ( हिंदी में ) Explained | Vistas",
+     "url": "https://www.youtube.com/watch?v=APj9aZsWsqY",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "45,08,450 views"
+    }
+   ]
+  },
+  {
+   "name": "The Rattrap: extract-based questions",
+   "ch": 10,
+   "tip": "For extracts, say who speaks, what the rattrap idea means in that line, and how it shapes the peddler.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: The Rattrap (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Rattrap Class 12 in Hindi | Animated | Full ( हिंदी में ) Explained | Class 12 The Rattrap",
+     "url": "https://www.youtube.com/watch?v=LSJGQKInU-g",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "60,84,148 views"
+    }
+   ]
+  },
+  {
+   "name": "Aunt Jennifer's Tigers: extract-based questions",
+   "ch": 18,
+   "tip": "Spot the symbol (tigers, wedding band) and explain what it says about Aunt Jennifer's inner wish and her situation.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Aunt Jennifer's Tigers (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl115.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Aunts Jenifer’s tiger class 12 | Animated | Full (हिंदी में) Explained | aunt jennifer's tigers ",
+     "url": "https://www.youtube.com/watch?v=G4UE2EfXP-o",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "12,81,932 views"
+    }
+   ]
+  },
+  {
+   "name": "Memories of Childhood - We Too are Human Beings: extract-based questions",
+   "ch": 26,
+   "tip": "Say what the incident shows about caste and how the narrator responds to it.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: Memories of Childhood - We Too are Human Beings (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Memories of childhood | Class 12 | Full ( हिंदी में ) Explained | Part 2",
+     "url": "https://www.youtube.com/watch?v=MW8dY-opyyw",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "25,21,135 views"
+    }
+   ]
+  },
+  {
+   "name": "The Third Level: extract-based questions",
+   "ch": 20,
+   "tip": "Identify the speaker, what is being described, and what the lines reveal about the wish to escape present worries.",
+   "resources": [
+    {
+     "title": "NCERT Vistas: The Third Level (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/levt101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "The Third level Class 12 | Animated | Full (हिन्दी में) Explained | Third Level Class 12 in Hindi",
+     "url": "https://www.youtube.com/watch?v=UAYdy-eDWjk",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "65,42,448 views"
+    }
+   ]
+  },
+  {
+   "name": "Indigo: extract-based questions",
+   "ch": 11,
+   "tip": "In extracts, identify the speaker and which of Gandhi's qualities (courage, fairness, practical help) the lines show.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Indigo (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Indigo Class 12 in Hindi | Full ( हिंदी में ) Explained | Indigo Class 12 | Flamingo-CH5",
+     "url": "https://www.youtube.com/watch?v=vywndJSXmH4",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "77,10,265 views"
+    }
+   ]
+  },
+  {
+   "name": "Going Places: extract-based questions",
+   "ch": 14,
+   "tip": "For extracts, say what Sophie hopes for and why it is only a daydream at that moment.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Going Places (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Going Places | Class 12 | Full ( हिंदी में ) Explained | Flamingo Book",
+     "url": "https://www.youtube.com/watch?v=FFzVY1deotE",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "44,78,696 views"
+    }
+   ]
+  },
+  {
+   "name": "Lost Spring: extract-based questions",
+   "ch": 8,
+   "tip": "Pin each extract to Saheb, Mukesh or the narrator, and state the point about childhood or poverty it makes.",
+   "resources": [
+    {
+     "title": "NCERT Flamingo: Lost Spring (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/lefl102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter itself, free from NCERT.",
+     "pick": "official"
+    },
+    {
+     "title": "Lost spring Class 12 | Full ( हिंदी में ) Explained | Lost Spring Class 12 in Hindi One Shot",
+     "url": "https://www.youtube.com/watch?v=yRXlL2hog4o",
+     "source": "YouTube - Educational Bhaiya",
+     "type": "video",
+     "lang": "both",
+     "why": "Very popular animated Hindi/Hinglish retelling that is easy to follow on a phone.",
+     "pick": "popular",
+     "popular": "40,72,945 views"
+    }
+   ]
+  }
+ ],
+ "notes": "English medium only: Flamingo and Vistas are English texts, so there is no Hindi-medium NCERT chapter; videos by Educational Bhaiya and others explain in Hindi/Hinglish. Only NCERT's own chapter PDFs are linked for literature; no copies of full poems or stories elsewhere. The 'popular' videos are as seen in YouTube search on 9 Dec 2026; view counts will change. Videos are by Dear Sir, Educational Bhaiya, Sunlike Study, Magnet Brains, Next Toppers and similar channels. Flamingo chapter PDFs: lefl101-108 prose, lefl111-115 poems (lefl109/110 are not PDFs). Chapters 25 and 26 share one NCERT PDF (levt106, Memories of Childhood). Topic 'ch' numbers copied from input; a few input rows point at a different chapter than the lesson named (Poets and Pancakes extract-based and The Interview extract-based are listed as ch 12; Aunt Jennifer's Tigers extract-based is listed as ch 18); resources follow the lesson name. Writing-skill topics have no NCERT PDF: they use the CBSE 2026-27 marking scheme for official format plus Vedantu pages (third party, free to read). No web explainer found for Article Writing, Unseen passage or Case-based passage. Some CBSE marking scheme formats (for example the notice box) were seen in the marking scheme search summary, not read line by line by us; editor should check before quoting."
+}

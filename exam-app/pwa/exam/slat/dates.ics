@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SLAT (Symbiosis) dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:slat-form-formopens-20260821@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:SLAT (Symbiosis): form opens (Reported)
+DESCRIPTION:Registration: 21 Aug – 4 Dec 2026 (closed). Reported date: c
+ onfirm on the official website. https://www.slat-test.org Via Deadline Do
+ st.
+END:VEVENT
+BEGIN:VEVENT
+UID:slat-form-formcloses-20261204@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:SLAT (Symbiosis): form closes (Reported)
+DESCRIPTION:Registration: 21 Aug – 4 Dec 2026 (closed). Reported date: c
+ onfirm on the official website. https://www.slat-test.org Via Deadline Do
+ st.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SLAT (Symbiosis): form closes (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SLAT (Symbiosis): form closes (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slat-exam1-exam-20261219@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:SLAT (Symbiosis): exam (Official)
+DESCRIPTION:SLAT 01: 19 Dec 2026. Official date: confirm on the official w
+ ebsite. https://www.slat-test.org Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SLAT (Symbiosis): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SLAT (Symbiosis): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slat-exam2-exam-20261226@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:SLAT (Symbiosis): exam (Official)
+DESCRIPTION:SLAT 02: 26 Dec 2026 (result 12 Jan 2027). Official date: conf
+ irm on the official website. https://www.slat-test.org Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SLAT (Symbiosis): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SLAT (Symbiosis): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

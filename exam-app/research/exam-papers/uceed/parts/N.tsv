@@ -1,0 +1,385 @@
+year	paper	source	q_no	subject	section	marks	neg	type	chapter	concept	gist	nature	flag
+2021	UCEED	text	1	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Geometry: area	Area of a larger square formed by extending edges of four rotated planks	numerical	
+2021	UCEED	text	2	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Pigeonhole principle	Fewest gloves to draw to guarantee a same-colour pair from a kit	reasoning	
+2021	UCEED	text	3	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Calendar logic	Find which April date is hit by a hole through a stack of month pages	reasoning	
+2021	UCEED	text	4	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting shapes	Count all triangles in a line figure	numerical	
+2021	UCEED	text	5	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Geometry: area	Area of a triangle on circle centres given area of a similar one	numerical	
+2021	UCEED	text	6	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Counting paths (Fibonacci)	Ways a virus can reach house 13 with steps of one or two	numerical	
+2021	UCEED	text	7	Design Aptitude	Part A NAT	4	0	NUM	UD-2	Volume and buoyancy	Final water level after removing floating and sunk objects from a tank	numerical	
+2021	UCEED	text	8	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Path/graph puzzles	Fewest straight lines to cover all dots from circle to triangle	reasoning	
+2021	UCEED	text	9	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Fonts/typography	Count distinct fonts among a set of words	numerical	
+2021	UCEED	text	10	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Surface counting of solids	Count surfaces of a solid from several views	numerical	
+2021	UCEED	text	11	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Arithmetic word problem	Total fruit count from ratio conditions on apples and oranges	numerical	
+2021	UCEED	text	12	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Surface counting of solids	Count surfaces of a convex solid shown in four views	numerical	
+2021	UCEED	text	13	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Arithmetic word problem	Find the year of a daughter's 60th birthday from age and price clues	numerical	
+2021	UCEED	text	14	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Geometry: area	Area of the red region among circles inside an equilateral triangle	numerical	
+2021	UCEED	text	15	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Geometry: area	Area of larger square outside a smaller tilted square inscribed in it	numerical	
+2021	UCEED	text	16	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Digit sum puzzle	Sum of all digits shown by a digital clock over one hour	numerical	
+2021	UCEED	text	17	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Geometry: perimeter	Perimeter of a rhombus inscribed in a rectangle inside a circle	numerical	
+2021	UCEED	text	18	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting shapes	Count leaf types occurring exactly once ignoring colour and size	numerical	
+2021	UCEED	text	19	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-1	Rotation and reflection	Pick options that are rotations of a given figure	diagram/graph	
+2021	UCEED	text	20	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-6	Reading comprehension	Pick statements implied by a quotation on technology and nature	conceptual	
+2021	UCEED	text	21	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-1	Jigsaw and tiling	Choose four jigsaw pieces that combine into a square	diagram/graph	
+2021	UCEED	text	22	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-5	Seating arrangement logic	Deduce which statement must be true for eight friends' plots	reasoning	
+2021	UCEED	text	23	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-1	Folding shapes	Identify letter shapes that result from a single fold and rotation	diagram/graph	
+2021	UCEED	text	24	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-5	Relative speed on a track	Statements about when three walkers at different speeds meet	reasoning	
+2021	UCEED	text	25	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-4	Public health communication	Judge a COVID-19 poster for inclusivity and message completeness	conceptual	
+2021	UCEED	text	26	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-1	Spinning toy patterns	Pattern seen when a two-sided paper toy spins like a fan	diagram/graph	
+2021	UCEED	text	27	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-1	Cube nets	Which nets fold into the shown cube	diagram/graph	
+2021	UCEED	text	28	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-2	Materials and heat conduction	Why a pressure cooker base uses copper or steel	conceptual	
+2021	UCEED	text	29	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-1	Jigsaw and tiling	Identify rep-tiles that split into smaller copies of themselves	diagram/graph	
+2021	UCEED	text	30	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-1	Orthographic views	Objects matching a given top and front view	diagram/graph	
+2021	UCEED	text	31	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-3	Animation frames	Statements about frame rate and loop duration of an animated GIF	reasoning	
+2021	UCEED	text	32	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-1	Overlay of transparent layers	Spot options where stacked semi-transparent squiggles look different	diagram/graph	
+2021	UCEED	text	33	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-5	Route and direction puzzle	Follow a series of turns on a street map and test statements	reasoning	
+2021	UCEED	text	34	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-5	Venn diagram logic	Which sets of categories fit a given Venn diagram	reasoning	
+2021	UCEED	text	35	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-1	Surface counting of solids	Surfaces after removing a second pyramid from a cube	numerical	
+2021	UCEED	text	36	Design Aptitude	Part A MSQ	4	0.19	MCQM	UD-1	Cross-sections of solids	Possible planar cross-section shapes of an octahedron	conceptual	
+2021	UCEED	text	37	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Jigsaw and tiling	Pieces to complete most black rows without rotation	diagram/graph	
+2021	UCEED	text	38	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Logos and brands	Pick the correct logo	diagram/graph	
+2021	UCEED	text	39	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-4	Indian history	Match symbols to historical Indian empires	recall	
+2021	UCEED	text	40	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Shadows and light	Shadow-puppet screen result of a changed arrangement	diagram/graph	
+2021	UCEED	text	41	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Observation of objects	Identify the erased handle of a mug drawing	diagram/graph	
+2021	UCEED	text	42	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Letter/figure sequence	Next element in a letter sequence	reasoning	
+2021	UCEED	text	43	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Motion and tracks	Tell front from rear tyre tracks of a bicycle	reasoning	
+2021	UCEED	text	44	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Perspective illusion	Flat artwork that looks like a ladder when folded	diagram/graph	
+2021	UCEED	text	45	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Race track stagger	Correct starting positions on a multi-lane track	reasoning	
+2021	UCEED	text	46	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Surface area counting	Compare green and white surface areas of two chequered cubes	reasoning	
+2021	UCEED	text	47	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Shadows and light	Identify an L-shaped sculpture from its top views and shadows	diagram/graph	
+2021	UCEED	image	48	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Visual puzzle (stem not read)	Image-only stem; options not readable in extracted text	diagram/graph	image-only stem not readable; chapter guessed
+2021	UCEED	text	49	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Animation poses	Weakest pose judged by mirroring and silhouette	reasoning	
+2021	UCEED	text	50	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Clock angles	Time until clock hands are again opposite after 6 pm	numerical	
+2021	UCEED	text	51	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Container capacity	Which kettle holds most water on level ground	diagram/graph	
+2021	UCEED	image	52	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Visual puzzle (stem not read)	Image-only stem not readable in extracted text	diagram/graph	image-only stem not readable; chapter guessed
+2021	UCEED	text	53	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Aircraft landing observation	Pick the correct picture of a plane landing smoothly	diagram/graph	
+2021	UCEED	text	54	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Dissection of shapes	Next shape in a series of dissections into regular polygons	diagram/graph	
+2021	UCEED	text	55	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	3D rotation about axes	View of an object after three successive axis rotations	diagram/graph	
+2021	UCEED	text	56	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Motion graphs	Graph of x-position against time for a car on a curve	diagram/graph	
+2021	UCEED	text	57	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Geometry: area	Approximate percent of a large triangle left empty by five small ones	numerical	
+2021	UCEED	text	58	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Cube nets	Which cube development would not open into the shown one	diagram/graph	
+2021	UCEED	text	59	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Animation principles	Name the principle shown by a bouncing ball frame	recall	
+2021	UCEED	text	60	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Topology of loops	Result of cutting two joined paper loops along a line	reasoning	
+2021	UCEED	text	61	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Intersecting solids	View of two intersecting mirrored pyramids from a direction	diagram/graph	
+2021	UCEED	text	62	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Reflections	Reflection of the word WARD on a mirror cylinder	diagram/graph	
+2021	UCEED	text	63	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-6	Letters in words	Which letter is never used in day and month names	reasoning	
+2021	UCEED	text	64	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Rotation and reflection	Pick the reflection of a given figure	diagram/graph	
+2021	UCEED	text	65	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Geometry: area	Ratio of shaded area to a square with overlapping white squares	numerical	
+2021	UCEED	image	66	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Visual puzzle (stem not read)	Image-only stem not readable in extracted text	diagram/graph	image-only stem not readable; chapter guessed
+2021	UCEED	text	67	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Ordering logic	Who wins a slow cycle race given overtaking events	reasoning	
+2021	UCEED	text	68	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Logos and brands	Select the correct logo	diagram/graph	
+2021	UCEED	text	69	Drawing & Design	Part B	60	0	DRAW	UB-1	Sketching a scene	Pencil sketch of a room with sunlight, a cat, tea, newspaper and potted plants	conceptual	
+2022	UCEED	text	1	Design Aptitude	Part A NAT	4		NUM	UD-1	Surface counting of solids	Surfaces of a pyramid after triangular through-cuts	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	2	Design Aptitude	Part A NAT	4		NUM	UD-5	Counting paths	Number of directed paths from A to B without revisiting a node	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	image	3	Design Aptitude	Part A NAT	4		NUM	UD-1	Visual puzzle (stem not read)	Image-only stem; key suggests a six-digit assembled answer	numerical	image-only stem not readable; chapter guessed; marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	4	Design Aptitude	Part A NAT	4		NUM	UD-3	Jigsaw and sequence	Order nine book spines so the treasure map is complete	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	5	Design Aptitude	Part A NAT	4		NUM	UD-5	Algorithm tracing	Final value of x after running a short step-by-step loop	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	6	Design Aptitude	Part A NAT	4		NUM	UD-3	Counting unique items	Count distinct faces in a morphing animation	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	7	Design Aptitude	Part A NAT	4		NUM	UD-1	Geometry: area	Black area in a rhombus-based figure with given diagonal	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	8	Design Aptitude	Part A NAT	4		NUM	UD-1	Geometry: area	Fraction of a square covered by blue region from circle and semicircle	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	9	Design Aptitude	Part A NAT	4		NUM	UD-5	Set counting	People reading exactly one of two publications from survey data	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	10	Design Aptitude	Part A NAT	4		NUM	UD-6	Letterform completion	Order parts that complete seven partial letters of a word	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	11	Design Aptitude	Part A NAT	4		NUM	UD-1	Geometry: perimeter	Perimeter of a square after a square notch is cut out	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	12	Design Aptitude	Part A NAT	4		NUM	UD-5	Arithmetic word problem	Sum of two present ages from age relations	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	13	Design Aptitude	Part A NAT	4		NUM	UD-5	Minimum moves puzzle	Fewest marble transfers between tubes to move red marble	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	14	Design Aptitude	Part A NAT	4		NUM	UD-3	Counting shapes	Count right-angled triangles in a figure	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	15	Design Aptitude	Part A NAT	4		NUM	UD-2	Balance and moments	Weight of red fish in a balanced hanging sculpture	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	16	Design Aptitude	Part A NAT	4		NUM	UD-2	Gears and belts	Speed of last gear in a gear and belt train	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	17	Design Aptitude	Part A NAT	4		NUM	UD-1	Counting faces of solids	Number of squares in a solid built from pentagons, squares, triangles	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	18	Design Aptitude	Part A NAT	4		NUM	UD-1	Geometry: circles	Circumference of inscribed circle in hexagon given triangle's incircle	numerical	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	19	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Pattern and printing blocks	Printing blocks that can produce a repeated pattern	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	20	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Fitting shapes	Plugs that fit a socket with four holes	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	21	Design Aptitude	Part A MSQ	4		MCQM	UD-5	Graphs of equations	Parts of the graph of a given equation	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	22	Design Aptitude	Part A MSQ	4		MCQM	UD-5	Eulerian path puzzles	Figures drawable without lifting the pen or overlapping	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	23	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Through-cutouts of solids	Cutouts a solid shown in two views can pass through	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	24	Design Aptitude	Part A MSQ	4		MCQM	UD-2	Stability of structures	Step-stool forms that stay stable under a person on top	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	25	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Jigsaw and tiling	Tiles that make a seamless pattern like a given one	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	26	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Views of solids	Other view of a painted solid seen from two directions	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	27	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Knots and topology	Which strands form a knot when pulled	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	28	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Jigsaw and tiling	Pieces that tile a figure four times with rotation and flip	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	29	Design Aptitude	Part A MSQ	4		MCQM	UD-2	Liquid and tilting	Side view of a tilted glass container with block and water	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	30	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Assembly of solids	Which cubes cannot be formed from four given solid pieces	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	31	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Jigsaw and tiling	Patterns made with a given ceramic tile	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	32	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Jigsaw and tiling	Shapes made using all four given pieces with flips	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	33	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Jigsaw and tiling	Pieces that complete a puzzle board with six given ones	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	34	Design Aptitude	Part A MSQ	4		MCQM	UD-2	Stability and rocking	Which chairs rock to and fro	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	35	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Rotation and reflection	Options that are simple rotations of a figure	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	36	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Cube nets	Cubes that result from folding a given development	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	37	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Back view reasoning	Back side of a paper with three attached clips	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	image	38	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Visual puzzle (stem not read)	Image-only stem not readable in extracted text	diagram/graph	image-only stem not readable; chapter guessed; marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	39	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Animation transformations	Result of flipping an animation of revolving circles twice	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	40	Design Aptitude	Part A MCQ	3		MCQ1	UD-5	Logical sequence of choices	Correct selection sequence for app preferences	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	41	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Viewpoint and scene	Illustration of a person from a spider's point of view	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	42	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Rotation and reflection	Correct mirror image of a figure	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	43	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Shadows and light	Shadow of a sphere under parallel light	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	44	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Stencil letterforms	Which stencil design would not paint the word pedagogy	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	45	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Light and shade	Lighting for trekkers under overhead sunlight	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	46	Design Aptitude	Part A MCQ	3		MCQ1	UD-5	Odd one out	Pick the odd figure out	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	47	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Cube nets	Net that folds into a cube given two views and opposite faces	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	image	48	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Visual puzzle (stem not read)	Image-only stem not readable in extracted text	diagram/graph	image-only stem not readable; chapter guessed; marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	49	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Map shapes	Spot the map that was scaled rather than altered	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	50	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Views of arranged objects	Photo of objects on a plate after rotating the plate	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	51	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Views of solids	Object matching two shown views	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	52	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Pattern completion	Missing central part of a triangle-based image	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	53	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Rotation and reflection	Figure after mirroring along several axes	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	image	54	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Visual puzzle (stem not read)	Image-only stem not readable in extracted text	diagram/graph	image-only stem not readable; chapter guessed; marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	55	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Paper folding	Page order of a folded A4 zine booklet	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	56	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Observation of scenes	Reassemble nine slices of a study room image	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	image	57	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Visual puzzle (stem not read)	Image-only stem not readable in extracted text	diagram/graph	image-only stem not readable; chapter guessed; marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	58	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Fonts/typography	Fill a blank with a letter in the same font	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	59	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Paper folding	Look of a folded paper fan after two colour dips	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	60	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Anamorphic art and top view	Top-view plan behind a street painting	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	61	Design Aptitude	Part A MCQ	3		MCQ1	UD-5	Constraint puzzle	Number of cards addable while keeping side sums equal	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	62	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Viewpoint and scene	Illustration of a footballer from behind	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	63	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Silhouettes	Correct silhouette of a coloured dragon	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	64	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Counting and trajectories	Fly path crossing the most glasses	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	65	Design Aptitude	Part A MCQ	3		MCQ1	UD-6	Language decoding	Match Vietnamese country names to English	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	66	Design Aptitude	Part A MCQ	3		MCQ1	UD-5	Data and graphs	Graph of a cricket team's final score from run and wicket rules	diagram/graph	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	67	Design Aptitude	Part A MCQ	3		MCQ1	UD-2	Wheels and motion	Wheel and road profile giving the bumpiest ride	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	68	Design Aptitude	Part A MCQ	3		MCQ1	UD-2	Intermittent motion mechanism	Movement of a driven wheel engaged by a pin	reasoning	marks from section totals; negative marking not printed in this PDF
+2022	UCEED	text	69	Drawing & Design	Part B	60		DRAW	UB-1	Sketching a scene	Pencil sketch of a canteen scene with a rat from the owner's view	conceptual	marks from section totals; negative marking not printed in this PDF
+2023	UCEED	text	1	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting shapes	Occurrences of a shape sequence in a grid in any direction	numerical	
+2023	UCEED	text	2	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Geometry: length	Longest of four paths on a grid using pi as a fraction	numerical	
+2023	UCEED	text	3	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Packing shapes	Most stars that fit inside a boundary touching it with points	numerical	
+2023	UCEED	text	4	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Number sequence game	Fewest dice throws to land exactly on 100	numerical	
+2023	UCEED	text	5	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting objects	Count human figures in a picture	numerical	
+2023	UCEED	text	6	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Geometry: area	Shaded area inside nested hexagons from the largest hexagon's area	numerical	
+2023	UCEED	text	7	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Surface counting of solids	Surfaces after a tetrahedron and cone cut through a sphere	numerical	
+2023	UCEED	text	8	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Speed and distance	Average speed on the second leg of a cycling trip	numerical	
+2023	UCEED	text	9	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Spot the difference	Count differences between two images	numerical	
+2023	UCEED	text	10	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting objects	Count cats in an image	numerical	
+2023	UCEED	text	11	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Relative speed	Time for a person in one train to see the other pass	numerical	
+2023	UCEED	text	12	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Volume of revolution	Volume of a block turned from a given blade profile	numerical	
+2023	UCEED	text	13	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Volume and mould	Dimension X of a star-shaped jelly mould from liquid volume	numerical	
+2023	UCEED	image	14	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Visual puzzle (stem not read)	Image-only stem not readable in extracted text	numerical	image-only stem not readable; chapter guessed
+2023	UCEED	text	15	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Probability	Chance of total four when three marked dice are thrown	numerical	
+2023	UCEED	text	16	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting unique items	Count distinct characters in a figure	numerical	
+2023	UCEED	text	17	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Observation of objects	Count open containers among cardboard objects	numerical	
+2023	UCEED	text	18	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Flipping solids	Fewest flips of a tetrahedron to reach the finish line	numerical	
+2023	UCEED	text	19	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Assembly of solids	Options built using all four building blocks	diagram/graph	
+2023	UCEED	text	20	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Colour mixing (CMYK)	Which ink percentages give the stated colours	conceptual	
+2023	UCEED	text	21	Design Aptitude	Part A MSQ	4	1	MCQM	UD-4	Data chart reading	Statements on sportspersons and women's share by state from a chart	reasoning	
+2023	UCEED	text	22	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Linkages and hinges	Mechanisms that allow relative motion between links	reasoning	
+2023	UCEED	text	23	Design Aptitude	Part A MSQ	4	1	MCQM	UD-3	Observation of patterns	Sticker rows where monkeys of the same species sit together	diagram/graph	
+2023	UCEED	text	24	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Mechanisms	Connections that wave a toy fish's tail	reasoning	
+2023	UCEED	text	25	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Camera viewpoint	Camera spots on a plan giving a given photograph	diagram/graph	
+2023	UCEED	text	26	Design Aptitude	Part A MSQ	4	1	MCQM	UD-6	Letters and words	Mixed-case spellings correctly read as a given word	reasoning	
+2023	UCEED	text	27	Design Aptitude	Part A MSQ	4	1	MCQM	UD-3	Fonts/typography	Words from the same font family as a given set	diagram/graph	
+2023	UCEED	text	28	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Jigsaw and tiling	Pieces usable four times to form a square	diagram/graph	
+2023	UCEED	text	29	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Sections of solids	Correct pictures of a broken coconut	diagram/graph	
+2023	UCEED	text	30	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Linked rings topology	Statements on how black and white rings link in a chain	reasoning	
+2023	UCEED	text	31	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Product design and fit	Refill bottle configurations that let all liquid be used	reasoning	
+2023	UCEED	text	32	Design Aptitude	Part A MSQ	4	1	MCQM	UD-4	Accessibility and ramps	False statements on wheelchair ramps from a diagram	reasoning	
+2023	UCEED	text	33	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Mechanisms	Dustbin designs whose lids open	reasoning	
+2023	UCEED	text	34	Design Aptitude	Part A MSQ	4	1	MCQM	UD-5	Calendar sequence	Which socks pair is worn the most across the training period	reasoning	
+2023	UCEED	text	35	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Unfolding solids	Correct unfolded pieces of a box cut along two planes	diagram/graph	
+2023	UCEED	text	36	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Stability of structures	Tables that do not tilt under a small push	reasoning	
+2023	UCEED	text	37	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Viewpoint reasoning	Window position allowing a view of a train engine on a curve	diagram/graph	
+2023	UCEED	text	38	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Moulds and solids	Mould that can make a given cake	diagram/graph	
+2023	UCEED	text	39	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Paper folding	Folded paper resembling a given sheet	diagram/graph	
+2023	UCEED	text	40	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Rubik's cube moves	Cube state after a sequence of face turns	diagram/graph	
+2023	UCEED	text	41	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Cube nets	Net that folds into a cube with given six faces	diagram/graph	
+2023	UCEED	image	42	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Visual puzzle (question stem)	Question stem has no extractable text	diagram/graph	stem has no extractable text; chapter guessed
+2023	UCEED	text	43	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Prints and reliefs	Footprint left by a shoe sole with raised areas	diagram/graph	
+2023	UCEED	image	44	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Visual puzzle (stem not read)	Image-only stem not readable in extracted text	diagram/graph	image-only stem not readable; chapter guessed
+2023	UCEED	text	45	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Solids of revolution	3D form after revolving a curve and cloning it twice	diagram/graph	
+2023	UCEED	text	46	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Eclipses	Which arrangement shows a lunar eclipse	diagram/graph	
+2023	UCEED	text	47	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Forces and steering	Paddling directions that turn a boat right	reasoning	
+2023	UCEED	text	48	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Shadows and light	Sunshade pattern on a structure with sun at 45 degrees	diagram/graph	
+2023	UCEED	text	49	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Cube nets	Net that folds into a shown solid	diagram/graph	
+2023	UCEED	text	50	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Product feasibility	Feasible remote control with battery cover design	reasoning	
+2023	UCEED	text	51	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Usability and ergonomics	Keyboard layout with shortest finger travel	reasoning	
+2023	UCEED	image	52	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Visual puzzle (stem not read)	Image-only stem not readable in extracted text	diagram/graph	image-only stem not readable; chapter guessed
+2023	UCEED	text	53	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Sections of solids	Correct order of sectional views of a vase	diagram/graph	
+2023	UCEED	text	54	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Following instructions	Shape made by following an instruction image	diagram/graph	
+2023	UCEED	text	55	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Paper folding	Dye pattern on a cushion after two fold-and-dye rounds	diagram/graph	
+2023	UCEED	text	56	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Animation observation	List animals appearing in an animated GIF	recall	
+2023	UCEED	text	57	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Observation of patterns	Find the exact pattern within a red square	diagram/graph	
+2023	UCEED	text	58	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-7	Creative association	Match music loops to newspaper layout moods	reasoning	
+2023	UCEED	text	59	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Prints and reliefs	Print made by a transparent roller stamp	diagram/graph	
+2023	UCEED	text	60	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Odd one out	Pick the odd one	reasoning	
+2023	UCEED	text	61	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-6	Decoding names	Decode visual line patterns into names	reasoning	
+2023	UCEED	text	62	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Views of solids	Side view of a spring	diagram/graph	
+2023	UCEED	text	63	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Function of objects	Identify the function of shown objects	recall	
+2023	UCEED	text	64	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Comparison logic	Richest and poorest among four people from money clues	reasoning	
+2023	UCEED	image	65	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Visual puzzle (stem not read)	Image-only stem not readable in extracted text	diagram/graph	image-only stem not readable; chapter guessed
+2023	UCEED	text	66	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Assembly of solids	Top view of four interlocked 3D blocks	diagram/graph	
+2023	UCEED	text	67	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Levers and force	Betel nut cutter needing the least force	reasoning	
+2023	UCEED	image	68	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Visual puzzle (word options)	Image-only stem; options are four animal words	diagram/graph	stem image-only; options RAM MOTH BAT SNAKE only
+2023	UCEED	text	69	Drawing & Design	Part B	60	0	DRAW	UB-1	Sketching a scene	Pencil sketch of a dance exam with a cat tumbling things, from floor level	conceptual	
+2024	UCEED	text	1	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Strip rearrangement	Most complete circles from rearranging strips without rotation	numerical	
+2024	UCEED	text	2	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting shapes	Total triangles in a figure	numerical	
+2024	UCEED	text	3	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Jigsaw and tiling	Four-digit number formed by assembling ten puzzle pieces	numerical	
+2024	UCEED	text	4	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Surface counting of solids	Total surfaces of a symmetric solid from a perspective view	numerical	
+2024	UCEED	text	5	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Surface counting of solids	Total surfaces of pieces after cutting along three planes	numerical	
+2024	UCEED	text	6	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting objects	Count matched left-right shoe pairs	numerical	
+2024	UCEED	text	7	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Polyhedra counting	Vertices of a football made of pentagons and hexagons	numerical	
+2024	UCEED	text	8	Design Aptitude	Part A NAT	4	0	NUM	UD-2	Vehicle turning geometry	Path radius of a wheel from other wheel's radius and spacing	numerical	
+2024	UCEED	text	9	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Geometry: area	Area of one triangle of six around a circle with given circumference	numerical	
+2024	UCEED	text	10	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Arithmetic word problem	Volume of each plank for a stack of exact total height	numerical	
+2024	UCEED	text	11	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Stacking and packing	Max nested cups that fit in a box	numerical	
+2024	UCEED	text	12	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Geometry: spheres	Largest sphere fitting inside a tetrahedron with four corner spheres	numerical	
+2024	UCEED	text	13	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Dice stacking	Largest visible sum over a stack of ten dice	numerical	
+2024	UCEED	text	14	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Path puzzle	Fewest tiles needed for a path under placement rules	numerical	
+2024	UCEED	text	15	Design Aptitude	Part A MSQ	4	1	MCQM	UD-3	Observation of patterns	Options with stars not present in an image	diagram/graph	
+2024	UCEED	text	16	Design Aptitude	Part A MSQ	4	1	MCQM	UD-5	Letters and positions	Check letter combinations placed on clock positions	reasoning	
+2024	UCEED	text	17	Design Aptitude	Part A MSQ	4	1	MCQM	UD-3	Observation of patterns	Options holding exact fragments of an image	diagram/graph	
+2024	UCEED	text	18	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Pumps and mechanisms	Handpump sections showing correct working principle	reasoning	
+2024	UCEED	text	19	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Structures and collapse	Which structures collapse completely	reasoning	
+2024	UCEED	text	20	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Views of solids	Options showing the same object as two given views	diagram/graph	
+2024	UCEED	text	21	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Colour theory	Correct statements on pigment colour mixing	conceptual	
+2024	UCEED	text	22	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Circular motion	True statements about spheres revolving at different speeds	reasoning	
+2024	UCEED	text	23	Design Aptitude	Part A MSQ	4	1	MCQM	UD-4	Tree growth rings	Compare growth of two trees from cross-sections	reasoning	
+2024	UCEED	text	24	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Unwrapped surfaces	Hollow sphere intersected by a smaller solid from its unwrapped surface	diagram/graph	
+2024	UCEED	text	25	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Perspective view	Relative distances of rings in a one-point perspective view	reasoning	
+2024	UCEED	text	26	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Prints and reliefs	Prints possible from a given stamp	diagram/graph	
+2024	UCEED	text	27	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Jigsaw and tiling	Tiles that make a seamless pattern like a given one	diagram/graph	
+2024	UCEED	text	28	Design Aptitude	Part A MSQ	4	1	MCQM	UD-5	Venn diagram logic	Category sets fitting a given Venn diagram	reasoning	
+2024	UCEED	text	29	Design Aptitude	Part A MSQ	4	1	MCQM	UD-3	Observation of patterns	Options that are part of a continuous strip	diagram/graph	
+2024	UCEED	text	30	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Rotation and reflection	Image after a flip and a 180 degree rotation	diagram/graph	
+2024	UCEED	text	31	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Animation key frames	Key frames representing an animation	diagram/graph	
+2024	UCEED	text	32	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Figure sequence	Replace the question mark in a figure series	reasoning	
+2024	UCEED	text	33	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Silhouettes	Collection of parts that makes a pen silhouette	diagram/graph	
+2024	UCEED	text	34	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Pattern completion	Replace three circled gaps with matching pieces	diagram/graph	
+2024	UCEED	text	35	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Pattern construction	Basic building block of a made pattern	diagram/graph	
+2024	UCEED	text	36	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Data and graphs	Option matching the data in a pie chart	diagram/graph	
+2024	UCEED	text	37	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Photography basics	How shutter speed controls exposure	recall	
+2024	UCEED	text	38	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Paper folding	Unfolded fold lines of a two-colour folded sheet	diagram/graph	
+2024	UCEED	text	39	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Animation lip sync	Sentence spoken by an animated character from mouth shapes	diagram/graph	
+2024	UCEED	text	40	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Shadows and light	Top-view shadows of a cube, prism and pyramid in a row	diagram/graph	
+2024	UCEED	text	41	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Motion and elasticity	Movement of an elastic rod on a moving ball	reasoning	
+2024	UCEED	text	42	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Figure sequence	Replace the question mark in a figure series	reasoning	
+2024	UCEED	text	43	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Figure sequence	Replace the question mark in a figure series	reasoning	
+2024	UCEED	text	44	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Figure sequence	Replace the question mark in a figure series	reasoning	
+2024	UCEED	text	45	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-6	Letters and words	Code word from jumbled shredded strips	reasoning	
+2024	UCEED	text	46	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Figure sequence	Replace the question mark in a figure series	reasoning	
+2024	UCEED	text	47	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Inclined planes and effort	Trolley needing least effort with no friction	reasoning	
+2024	UCEED	text	48	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Bicycle gears and mechanics	Way to hold a geared bike on an incline with pedals	conceptual	
+2024	UCEED	text	49	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Views of solids	Option that represents the shown solid	diagram/graph	
+2024	UCEED	text	50	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Cube nets	Unwrapped cube matching two shown views	diagram/graph	
+2024	UCEED	text	51	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Direction logic	Final heading of a ship with faulty steering	reasoning	
+2024	UCEED	text	52	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Unwrapped surfaces	Unwrapped cone surface cut by a spiral blade	diagram/graph	
+2024	UCEED	text	53	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Rotating discs	Line pattern of back disc seen through cutouts	diagram/graph	
+2024	UCEED	text	54	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Fonts/typography	Option sharing the visual grammar of given letters	diagram/graph	
+2024	UCEED	text	55	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Paper folding	Cuts shown on an unfolded irregular folded paper	diagram/graph	
+2024	UCEED	text	56	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Figure sequence	Replace the question mark in a figure series	reasoning	
+2024	UCEED	text	57	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Animation frames	Missing frames of a worm's crawl	diagram/graph	
+2024	UCEED	text	58	Drawing & Design	Part B	50	0	DRAW	UB-1	Sketching a scene	Pencil sketch of a garage clean-up with guitar playing, from the friend's view	conceptual	printed as Q.1/Q.2 in the paper; numbered 58/59 per instructions
+2024	UCEED	text	59	Drawing & Design	Part B	50	0	DRAW	UB-2	Product design	Design and sketch a child's lunch box for Indian food, with labelled features	conceptual	printed as Q.1/Q.2 in the paper; numbered 58/59 per instructions
+2025	UCEED	text	1	Design Aptitude	Part A NAT	4		NUM	UD-5	Percentage mixture	Percent of black paint after mixing two buckets	numerical	neg not printed readably; left blank
+2025	UCEED	text	2	Design Aptitude	Part A NAT	4		NUM	UD-6	Letters and words	Words with a repeated letter after replacing one letter	numerical	neg not printed readably; left blank
+2025	UCEED	text	3	Design Aptitude	Part A NAT	4		NUM	UD-5	Magic square	Row sum of a four by four magic square	numerical	neg not printed readably; left blank
+2025	UCEED	text	4	Design Aptitude	Part A NAT	4		NUM	UD-5	Elimination in a circle	Sum of the last two people left under a counting rule	numerical	neg not printed readably; left blank
+2025	UCEED	text	5	Design Aptitude	Part A NAT	4		NUM	UD-1	Polyhedra counting	Vertices plus edges of a chamfered, notched cube	numerical	neg not printed readably; left blank
+2025	UCEED	text	6	Design Aptitude	Part A NAT	4		NUM	UD-5	Maximum regions by cuts	Greatest pieces from four straight cuts of a circle	numerical	neg not printed readably; left blank
+2025	UCEED	text	7	Design Aptitude	Part A NAT	4		NUM	UD-3	Counting shapes	Highest occurrence count of any shape in a figure	numerical	neg not printed readably; left blank
+2025	UCEED	text	8	Design Aptitude	Part A NAT	4		NUM	UD-1	Geometry: length	Maximum end-to-end length of a chain of rings	numerical	neg not printed readably; left blank
+2025	UCEED	text	9	Design Aptitude	Part A NAT	4		NUM	UD-2	Unit conversion	Sum of mixed typographic and metric lengths in pixels	numerical	neg not printed readably; left blank
+2025	UCEED	text	10	Design Aptitude	Part A NAT	4		NUM	UD-5	Number puzzle	Number replacing a question mark	numerical	neg not printed readably; left blank
+2025	UCEED	text	11	Design Aptitude	Part A NAT	4		NUM	UD-5	Number properties	Three-digit number from given digits divisible by each digit	numerical	neg not printed readably; left blank
+2025	UCEED	text	12	Design Aptitude	Part A NAT	4		NUM	UD-1	Cubes and spheres	Cubes not touching corner spheres in a three by three by three block	numerical	neg not printed readably; left blank
+2025	UCEED	text	13	Design Aptitude	Part A NAT	4		NUM	UD-1	Rotation and reflection	Count shapes flipped (not rotated) in a second image	numerical	neg not printed readably; left blank
+2025	UCEED	text	14	Design Aptitude	Part A NAT	4		NUM	UD-3	Counting unique items	Count distinct pen patterns in a figure	numerical	neg not printed readably; left blank
+2025	UCEED	text	15	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Jigsaw and tiling	Options rearrangeable into a given image	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	16	Design Aptitude	Part A MSQ	4		MCQM	UD-4	Geography of India	States crossed by the Tropic of Cancer	recall	neg not printed readably; left blank
+2025	UCEED	text	17	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Topology of loops	True statements about a twisted paper strip	reasoning	neg not printed readably; left blank
+2025	UCEED	text	18	Design Aptitude	Part A MSQ	4		MCQM	UD-2	Everyday mechanics	Correct statements on clockwise turning direction	conceptual	neg not printed readably; left blank
+2025	UCEED	text	19	Design Aptitude	Part A MSQ	4		MCQM	UD-2	Gears	Direction relations among gears in a train	reasoning	neg not printed readably; left blank
+2025	UCEED	text	20	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Jigsaw and tiling	Options that do not match given jigsaw pieces	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	21	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Views of solids	Top view of a solid from two given views	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	22	Design Aptitude	Part A MSQ	4		MCQM	UD-4	Design history in India	Consultants who called the lota a symbol of indigenous design	recall	neg not printed readably; left blank
+2025	UCEED	text	23	Design Aptitude	Part A MSQ	4		MCQM	UD-4	Indian history	True statements about two figures from silhouettes	recall	neg not printed readably; left blank
+2025	UCEED	text	24	Design Aptitude	Part A MSQ	4		MCQM	UD-4	Geography of India	States where a treasure could lie inside a map triangle	reasoning	neg not printed readably; left blank
+2025	UCEED	text	25	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Wire forms	Shapes made from a single wire	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	26	Design Aptitude	Part A MSQ	4		MCQM	UD-5	Letter sequence	Option replacing a question mark in a word pattern	reasoning	neg not printed readably; left blank
+2025	UCEED	text	27	Design Aptitude	Part A MSQ	4		MCQM	UD-3	Observation of shapes	Options whose shapes do not match given outlines	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	28	Design Aptitude	Part A MSQ	4		MCQM	UD-2	Photography basics	Ways to blur background by changing depth of field	conceptual	neg not printed readably; left blank
+2025	UCEED	text	29	Design Aptitude	Part A MSQ	4		MCQM	UD-1	Solids of revolution	Solids made by revolving a quadrilateral about an edge	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	30	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Geometry: solids	Edge of largest cube inside a sphere of given radius	numerical	neg not printed readably; left blank
+2025	UCEED	text	31	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Counting shapes	Total triangles in a figure	numerical	neg not printed readably; left blank
+2025	UCEED	text	32	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Rotation and reflection	Image after a 45 degree anticlockwise rotation	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	33	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Logos and brands	Correct India Post logo	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	34	Design Aptitude	Part A MCQ	3		MCQ1	UD-5	Number sequence	Next number in a given series	numerical	neg not printed readably; left blank
+2025	UCEED	text	35	Design Aptitude	Part A MCQ	3		MCQ1	UD-6	Words and palindromes	Odd pair among word pairs	reasoning	neg not printed readably; left blank
+2025	UCEED	text	36	Design Aptitude	Part A MCQ	3		MCQ1	UD-5	Figure sequence	Replace the question mark in a figure series	reasoning	neg not printed readably; left blank
+2025	UCEED	text	37	Design Aptitude	Part A MCQ	3		MCQ1	UD-4	Indian textile traditions	Match weaving traditions to Indian states	recall	neg not printed readably; left blank
+2025	UCEED	text	38	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Fonts/typography	Count fonts used in a sentence	numerical	neg not printed readably; left blank
+2025	UCEED	text	39	Design Aptitude	Part A MCQ	3		MCQ1	UD-4	Indian culture and festivals	Complete facts about the Hornbill Festival	recall	neg not printed readably; left blank
+2025	UCEED	text	40	Design Aptitude	Part A MCQ	3		MCQ1	UD-2	Crafts and processes	Use of the lost wax process	recall	neg not printed readably; left blank
+2025	UCEED	text	41	Design Aptitude	Part A MCQ	3		MCQ1	UD-2	Practical problem solving	Method to hang a frame level with given tools	reasoning	neg not printed readably; left blank
+2025	UCEED	text	42	Design Aptitude	Part A MCQ	3		MCQ1	UD-2	Classification	Odd one among snakes	reasoning	neg not printed readably; left blank
+2025	UCEED	text	43	Design Aptitude	Part A MCQ	3		MCQ1	UD-2	Manufacturing processes	Odd one among finishing and machining processes	reasoning	neg not printed readably; left blank
+2025	UCEED	text	44	Design Aptitude	Part A MCQ	3		MCQ1	UD-5	Number sequence	Next number in a given series	numerical	neg not printed readably; left blank
+2025	UCEED	text	45	Design Aptitude	Part A MCQ	3		MCQ1	UD-4	Art movements	Art movement of the artist who defaced the Mona Lisa	recall	neg not printed readably; left blank
+2025	UCEED	text	46	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Observation of nature	Match fruits to their leaves	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	47	Design Aptitude	Part A MCQ	3		MCQ1	UD-4	Geography of India	Identify four numbered rivers on a map	recall	neg not printed readably; left blank
+2025	UCEED	text	48	Design Aptitude	Part A MCQ	3		MCQ1	UD-3	Animation sequence	Frame order giving a correct running man pattern	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	49	Design Aptitude	Part A MCQ	3		MCQ1	UD-2	Materials	Hardest wood among options	recall	neg not printed readably; left blank
+2025	UCEED	text	50	Design Aptitude	Part A MCQ	3		MCQ1	UD-2	Colour codes	Meaning of a hex colour code	recall	neg not printed readably; left blank
+2025	UCEED	text	51	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Rotation and reflection	Image after flipping about a vertical axis	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	52	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Overlay of cutouts	Image from rotating one cut disc above another	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	53	Design Aptitude	Part A MCQ	3		MCQ1	UD-5	Ratio puzzle	Which team of animals overpowers the dog from strength ratios	reasoning	neg not printed readably; left blank
+2025	UCEED	text	54	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Motion and tracing	Path traced by hour hand tip while the clock moves sideways	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	55	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Rotation and reflection	Word TRANSFORM after reflections about two axes	diagram/graph	neg not printed readably; left blank
+2025	UCEED	text	56	Design Aptitude	Part A MCQ	3		MCQ1	UD-1	Extrusions of shapes	Count shapes giving more than eight surfaces when extruded	numerical	neg not printed readably; left blank
+2025	UCEED	text	57	Design Aptitude	Part A MCQ	3		MCQ1	UD-5	Counting paths	Unique flight paths without revisiting a station	reasoning	neg not printed readably; left blank
+2025	UCEED	text	58	Drawing & Design	Part B	50		DRAW	UB-1	Sketching a scene	Pencil sketch of a busy railway platform focusing on family	conceptual	printed as Q.1/Q.2 in the paper; numbered 58/59 per instructions; neg left blank
+2025	UCEED	text	59	Drawing & Design	Part B	50		DRAW	UB-2	Product design	Design a portable seat that fits a bag, shown packed and open	conceptual	printed as Q.1/Q.2 in the paper; numbered 58/59 per instructions; neg left blank
+2026	UCEED	text	1	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting shapes	Occurrences of the most used black shape in a composition	numerical	
+2026	UCEED	text	2	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Geometry: area	Total shaded area of semicircles from given equal lengths	numerical	
+2026	UCEED	text	3	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting shapes	Triangle-circle difference divided by rectangle count	numerical	
+2026	UCEED	text	4	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Surface counting of solids	Surfaces a wax cube gets as a hot metal cube moves along a path	numerical	
+2026	UCEED	text	5	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Odd one out	Number on the one pot not belonging to the group	numerical	
+2026	UCEED	text	6	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting unique items	Count different capsule patterns	numerical	
+2026	UCEED	text	7	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting objects	Total letters used in a letter composition	numerical	
+2026	UCEED	text	8	Design Aptitude	Part A NAT	4	0	NUM	UD-3	Counting objects	Count sharpened pencils with erasers in an image	numerical	
+2026	UCEED	text	9	Design Aptitude	Part A NAT	4	0	NUM	UD-2	Product function	Count usable kettles for storing and pouring hot water	numerical	
+2026	UCEED	text	10	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Jigsaw and tiling	Three-digit number from eight triangular puzzle pieces	numerical	
+2026	UCEED	text	11	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Paper folding	Raised semicircular rings after cutting arcs and folding	numerical	
+2026	UCEED	text	12	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Aspect ratio arithmetic	Blank area on one side after rotating a phone screen image	numerical	
+2026	UCEED	text	13	Design Aptitude	Part A NAT	4	0	NUM	UD-5	Number puzzle	Number replacing a question mark	numerical	
+2026	UCEED	text	14	Design Aptitude	Part A NAT	4	0	NUM	UD-1	Packing and volume	Water needed to fill voids among marbles in a tank	numerical	
+2026	UCEED	text	15	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Views of solids	Objects that look like a given image from above	diagram/graph	
+2026	UCEED	text	16	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Jigsaw and tiling	Combinations of cut-out shapes forming a composition	diagram/graph	
+2026	UCEED	text	17	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Pattern transformation	Possible patterns after halving, rotating and keeping shapes	diagram/graph	
+2026	UCEED	text	18	Design Aptitude	Part A MSQ	4	1	MCQM	UD-1	Rotational symmetry	True statements about patterns under 60 and 120 degree turns	reasoning	
+2026	UCEED	text	19	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Gears and pulleys	Directions of gears and weight in a gear-belt-shaft system	reasoning	
+2026	UCEED	text	20	Design Aptitude	Part A MSQ	4	1	MCQM	UD-4	Indian textiles and crafts	True statements about six named Indian crafts	recall	
+2026	UCEED	text	21	Design Aptitude	Part A MSQ	4	1	MCQM	UD-4	Indian art	Paintings by M. F. Hussain among options	recall	
+2026	UCEED	text	22	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Film and photo equipment	Which brands make cinema cameras	recall	
+2026	UCEED	text	23	Design Aptitude	Part A MSQ	4	1	MCQM	UD-4	Cities and culture	Indian cities named UNESCO Creative Cities	recall	
+2026	UCEED	text	24	Design Aptitude	Part A MSQ	4	1	MCQM	UD-4	Civic knowledge	Meaning of vehicle number plate colour codes	recall	
+2026	UCEED	text	25	Design Aptitude	Part A MSQ	4	1	MCQM	UD-2	Photography basics	Match photographs to lens aperture settings	reasoning	
+2026	UCEED	text	26	Design Aptitude	Part A MSQ	4	1	MCQM	UD-3	Calligraphy and nibs	Images producible by a given nib type	diagram/graph	
+2026	UCEED	text	27	Design Aptitude	Part A MSQ	4	1	MCQM	UD-3	Composition in photography	Photographs following the rule of thirds	diagram/graph	
+2026	UCEED	text	28	Design Aptitude	Part A MSQ	4	1	MCQM	UD-3	Observation of patterns	Options that are part of a continuous strip	diagram/graph	
+2026	UCEED	text	29	Design Aptitude	Part A MSQ	4	1	MCQM	UD-6	Letters and words	Words formable from letters in a composition	reasoning	
+2026	UCEED	text	30	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-4	Road safety markings	Correct statement on longitudinal road markings	recall	
+2026	UCEED	text	31	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-6	Poetry and text	Match a depicted line to a poem line	reasoning	
+2026	UCEED	text	32	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Colour and light	Light sequence making shapes appear or vanish in a room	reasoning	
+2026	UCEED	text	33	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Figure sequence	Option replacing a question mark	reasoning	
+2026	UCEED	text	34	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Fonts/typography	Letterbox written in a different font	diagram/graph	
+2026	UCEED	text	35	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-4	Cinema and awards	First Indian to receive an Academy Award	recall	
+2026	UCEED	text	36	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Animation frames	Correct frames of a clock pendulum movement	diagram/graph	
+2026	UCEED	text	37	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Animal tracks	Match animals to their footprints	diagram/graph	
+2026	UCEED	text	38	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Paper folding	Final image after folding a printed transparent circular sheet	diagram/graph	
+2026	UCEED	text	39	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Logos and brands	Correct ChatGPT logo	diagram/graph	
+2026	UCEED	text	40	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Rotation and cutting	Correct set of discs cut from a HOME disc and rotated	diagram/graph	
+2026	UCEED	text	41	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Jigsaw and tiling	Piece that cannot fit into the final image of a four-piece puzzle	diagram/graph	
+2026	UCEED	text	42	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Counting shapes	Count triangles eaten from a triangular chocolate	numerical	
+2026	UCEED	text	43	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Sun position and shadows	Match shaded spheres to times of day	reasoning	
+2026	UCEED	text	44	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Maze solving	Which parent finds its baby through a maze	reasoning	
+2026	UCEED	text	45	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Counting objects	Count capital T letters in an image	numerical	
+2026	UCEED	text	46	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-5	Code decoding	Decode a binary-like pattern to a word from given examples	reasoning	
+2026	UCEED	text	47	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-1	Jigsaw and tiling	Piece completing a black figure into a square	diagram/graph	
+2026	UCEED	text	48	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-4	Indian art history	Match cave paintings to sites in India	recall	
+2026	UCEED	text	49	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Fonts/typography	Word whose letters share one font	diagram/graph	
+2026	UCEED	text	50	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Optics and refraction	Pattern of a lined cylinder seen through a water glass	reasoning	
+2026	UCEED	text	51	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Linkages and mechanisms	Linkage that makes two toy cars collide	reasoning	
+2026	UCEED	text	52	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Counting objects	Total musical instruments in an image	numerical	
+2026	UCEED	text	53	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Logos and brands	Order of letter e from four brand logos	diagram/graph	
+2026	UCEED	text	54	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-3	Animation key frames	Correct order of a flying bird's key frames	diagram/graph	
+2026	UCEED	text	55	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-4	Indian crafts	Name of a lost-wax metal craft	recall	
+2026	UCEED	text	56	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Levers	Effort-fulcrum-load order for tweezers and nutcracker	reasoning	
+2026	UCEED	text	57	Design Aptitude	Part A MCQ	3	0.71	MCQ1	UD-2	Plumbing and hygiene	Main purpose of water in a toilet bowl	recall	
+2026	UCEED	text	58	Drawing & Design	Part B	50	0	DRAW	UB-1	Sketching a scene	Pencil sketch of a boy and dog in a park from the dog's view	conceptual	
+2026	UCEED	text	59	Drawing & Design	Part B	50	0	DRAW	UB-2	Product design	Design a compact portable toiletry organizer shown open and packed	conceptual	

@@ -1,0 +1,982 @@
+{
+ "id": "polsci",
+ "name": "Political Science",
+ "code": "028",
+ "syllabus": {
+  "label": "CBSE Political Science syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/PoliticalScience_SrSec_2025-26.pdf"
+ },
+ "units": [
+  {
+   "id": "A1",
+   "name": "Part A (Contemporary World Politics) Chapter 1: The End of Bipolarity",
+   "ch": [
+    1
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 8,
+    "2024": 4,
+    "2025": 6,
+    "2026": 6.8
+   }
+  },
+  {
+   "id": "A2",
+   "name": "Part A (Contemporary World Politics) Chapter 2: Contemporary Centres of Power",
+   "ch": [
+    2
+   ],
+   "avg": {
+    "2022": 6.8,
+    "2023": 7,
+    "2024": 5.4,
+    "2025": 5,
+    "2026": 5.2
+   }
+  },
+  {
+   "id": "A3",
+   "name": "Part A (Contemporary World Politics) Chapter 3: Contemporary South Asia",
+   "ch": [
+    3
+   ],
+   "avg": {
+    "2022": 5.6,
+    "2023": 5.8,
+    "2024": 7.4,
+    "2025": 6,
+    "2026": 6
+   }
+  },
+  {
+   "id": "A4",
+   "name": "Part A (Contemporary World Politics) Chapter 4: International Organizations",
+   "ch": [
+    4
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 5.4,
+    "2024": 6,
+    "2025": 6,
+    "2026": 5.2
+   }
+  },
+  {
+   "id": "A5",
+   "name": "Part A (Contemporary World Politics) Chapter 5: Security in the Contemporary World",
+   "ch": [
+    5
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 4.8,
+    "2024": 6,
+    "2025": 6,
+    "2026": 6
+   }
+  },
+  {
+   "id": "A6",
+   "name": "Part A (Contemporary World Politics) Chapter 6: Environment and Natural Resources",
+   "ch": [
+    6
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 5.4,
+    "2024": 6,
+    "2025": 6,
+    "2026": 6
+   }
+  },
+  {
+   "id": "A7",
+   "name": "Part A (Contemporary World Politics) Chapter 7: Globalisation",
+   "ch": [
+    7
+   ],
+   "avg": {
+    "2022": 6.4,
+    "2023": 4.6,
+    "2024": 4,
+    "2025": 4,
+    "2026": 4
+   }
+  },
+  {
+   "id": "B1",
+   "name": "Part B (Politics in India since Independence) Chapter 1: Challenges of Nation-Building",
+   "ch": [
+    8
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 4,
+    "2024": 6.6,
+    "2025": 6.2,
+    "2026": 6
+   }
+  },
+  {
+   "id": "B2",
+   "name": "Part B (Politics in India since Independence) Chapter 2: Era of One-Party Dominance",
+   "ch": [
+    9
+   ],
+   "avg": {
+    "2022": 1.6,
+    "2023": 2.4,
+    "2024": 3,
+    "2025": 4,
+    "2026": 4
+   }
+  },
+  {
+   "id": "B3",
+   "name": "Part B (Politics in India since Independence) Chapter 3: Politics of Planned Development",
+   "ch": [
+    10
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 3.8,
+    "2024": 2,
+    "2025": 2,
+    "2026": 2
+   }
+  },
+  {
+   "id": "B4",
+   "name": "Part B (Politics in India since Independence) Chapter 4: India's External Relations",
+   "ch": [
+    11
+   ],
+   "avg": {
+    "2022": 1.2,
+    "2023": 6.2,
+    "2024": 7.2,
+    "2025": 6.8,
+    "2026": 7.2
+   }
+  },
+  {
+   "id": "B5",
+   "name": "Part B (Politics in India since Independence) Chapter 5: Challenges to and Restoration of the Congress System",
+   "ch": [
+    12
+   ],
+   "avg": {
+    "2022": 4.4,
+    "2023": 3.2,
+    "2024": 4,
+    "2025": 4,
+    "2026": 3.6
+   }
+  },
+  {
+   "id": "B6",
+   "name": "Part B (Politics in India since Independence) Chapter 6: The Crisis of Democratic Order",
+   "ch": [
+    13
+   ],
+   "avg": {
+    "2022": 5.6,
+    "2023": 5.8,
+    "2024": 4,
+    "2025": 4,
+    "2026": 4
+   }
+  },
+  {
+   "id": "B7",
+   "name": "Part B (Politics in India since Independence) Chapter 7: Regional Aspirations",
+   "ch": [
+    14
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 5.4,
+    "2024": 6.4,
+    "2025": 6,
+    "2026": 6
+   }
+  },
+  {
+   "id": "B8",
+   "name": "Part B (Politics in India since Independence) Chapter 8: Recent Developments in Indian Politics",
+   "ch": [
+    15
+   ],
+   "avg": {
+    "2022": 8.4,
+    "2023": 8.2,
+    "2024": 8,
+    "2025": 7.8,
+    "2026": 8
+   }
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "A1"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A2"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A3"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A4"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A5"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A6"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "A7"
+   ],
+   "marks": 4
+  },
+  {
+   "units": [
+    "B1"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "B2"
+   ],
+   "marks": 4
+  },
+  {
+   "units": [
+    "B3"
+   ],
+   "marks": 2
+  },
+  {
+   "units": [
+    "B4"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "B5"
+   ],
+   "marks": 4
+  },
+  {
+   "units": [
+    "B6"
+   ],
+   "marks": 4
+  },
+  {
+   "units": [
+    "B7"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "B8"
+   ],
+   "marks": 8
+  }
+ ],
+ "chapters": {
+  "1": "The End of Bipolarity",
+  "2": "Contemporary Centres of Power",
+  "3": "Contemporary South Asia",
+  "4": "International Organizations",
+  "5": "Security in the Contemporary World",
+  "6": "Environment and Natural Resources",
+  "7": "Globalisation",
+  "8": "Challenges of Nation-Building",
+  "9": "Era of One-Party Dominance",
+  "10": "Politics of Planned Development",
+  "11": "India's External Relations",
+  "12": "Challenges to and Restoration of the Congress System",
+  "13": "The Crisis of Democratic Order",
+  "14": "Regional Aspirations",
+  "15": "Recent Developments in Indian Politics"
+ },
+ "chAvg": {
+  "0": {
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0.2,
+   "2026": 0
+  },
+  "1": {
+   "2022": 0,
+   "2023": 8,
+   "2024": 4,
+   "2025": 6,
+   "2026": 6.8
+  },
+  "2": {
+   "2022": 6.8,
+   "2023": 7,
+   "2024": 5.4,
+   "2025": 5,
+   "2026": 5.2
+  },
+  "3": {
+   "2022": 5.6,
+   "2023": 5.8,
+   "2024": 7.4,
+   "2025": 6,
+   "2026": 6
+  },
+  "4": {
+   "2022": 0,
+   "2023": 5.4,
+   "2024": 6,
+   "2025": 6,
+   "2026": 5.2
+  },
+  "5": {
+   "2022": 0,
+   "2023": 4.8,
+   "2024": 6,
+   "2025": 6,
+   "2026": 6
+  },
+  "6": {
+   "2022": 0,
+   "2023": 5.4,
+   "2024": 6,
+   "2025": 6,
+   "2026": 6
+  },
+  "7": {
+   "2022": 6.4,
+   "2023": 4.6,
+   "2024": 4,
+   "2025": 4,
+   "2026": 4
+  },
+  "8": {
+   "2022": 0,
+   "2023": 4,
+   "2024": 6.6,
+   "2025": 6.2,
+   "2026": 6
+  },
+  "9": {
+   "2022": 1.6,
+   "2023": 2.4,
+   "2024": 3,
+   "2025": 4,
+   "2026": 4
+  },
+  "10": {
+   "2022": 0,
+   "2023": 3.8,
+   "2024": 2,
+   "2025": 2,
+   "2026": 2
+  },
+  "11": {
+   "2022": 1.2,
+   "2023": 6.2,
+   "2024": 7.2,
+   "2025": 6.8,
+   "2026": 7.2
+  },
+  "12": {
+   "2022": 4.4,
+   "2023": 3.2,
+   "2024": 4,
+   "2025": 4,
+   "2026": 3.6
+  },
+  "13": {
+   "2022": 5.6,
+   "2023": 5.8,
+   "2024": 4,
+   "2025": 4,
+   "2026": 4
+  },
+  "14": {
+   "2022": 0,
+   "2023": 5.4,
+   "2024": 6.4,
+   "2025": 6,
+   "2026": 6
+  },
+  "15": {
+   "2022": 8.4,
+   "2023": 8.2,
+   "2024": 8,
+   "2025": 7.8,
+   "2026": 8
+  }
+ },
+ "topics": [
+  {
+   "name": "ASEAN",
+   "ch": 2,
+   "years": 5,
+   "papers": 20,
+   "recent": 11,
+   "avg": 1
+  },
+  {
+   "name": "European Union",
+   "ch": 2,
+   "years": 5,
+   "papers": 21,
+   "recent": 12,
+   "avg": 2
+  },
+  {
+   "name": "Political consequences: globalisation and the state",
+   "ch": 7,
+   "years": 5,
+   "papers": 10,
+   "recent": 5,
+   "avg": 0.6
+  },
+  {
+   "name": "Resistance to globalisation",
+   "ch": 7,
+   "years": 4,
+   "papers": 8,
+   "recent": 4,
+   "avg": 0.2
+  },
+  {
+   "name": "Economic consequences of globalisation and India",
+   "ch": 7,
+   "years": 5,
+   "papers": 15,
+   "recent": 10,
+   "avg": 0.8
+  },
+  {
+   "name": "Rise of the BJP and communalism",
+   "ch": 15,
+   "years": 4,
+   "papers": 7,
+   "recent": 3,
+   "avg": 0.2
+  },
+  {
+   "name": "Emergency of 1975: causes, excesses and lessons",
+   "ch": 13,
+   "years": 5,
+   "papers": 20,
+   "recent": 13,
+   "avg": 2.2
+  },
+  {
+   "name": "Coalition governments since 1989 and NDA/UPA governments",
+   "ch": 15,
+   "years": 5,
+   "papers": 29,
+   "recent": 20,
+   "avg": 3.4
+  },
+  {
+   "name": "Map question: Indian states and events (several chapters)",
+   "ch": 15,
+   "years": 5,
+   "papers": 31,
+   "recent": 21,
+   "avg": 4
+  },
+  {
+   "name": "Pakistan and Bangladesh: democracy and military rule",
+   "ch": 3,
+   "years": 5,
+   "papers": 18,
+   "recent": 14,
+   "avg": 2.3
+  },
+  {
+   "name": "South Asia: democracy and conflicts",
+   "ch": 3,
+   "years": 5,
+   "papers": 18,
+   "recent": 11,
+   "avg": 0.9
+  },
+  {
+   "name": "Indira Gandhi and the 1971 restoration",
+   "ch": 12,
+   "years": 4,
+   "papers": 7,
+   "recent": 4,
+   "avg": 0.2
+  },
+  {
+   "name": "Congress split of 1969 and the Syndicate",
+   "ch": 12,
+   "years": 4,
+   "papers": 12,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "Cultural consequences of globalisation",
+   "ch": 7,
+   "years": 4,
+   "papers": 8,
+   "recent": 4,
+   "avg": 0.8
+  },
+  {
+   "name": "1967 elections, non-Congressism and defections",
+   "ch": 12,
+   "years": 5,
+   "papers": 8,
+   "recent": 5,
+   "avg": 0.4
+  },
+  {
+   "name": "Mandal Commission and the rise of OBCs",
+   "ch": 15,
+   "years": 5,
+   "papers": 14,
+   "recent": 10,
+   "avg": 1.2
+  },
+  {
+   "name": "India-Pakistan wars and relations",
+   "ch": 11,
+   "years": 3,
+   "papers": 4,
+   "recent": 2,
+   "avg": 0.1
+  },
+  {
+   "name": "Meaning and causes of globalisation",
+   "ch": 7,
+   "years": 5,
+   "papers": 17,
+   "recent": 13,
+   "avg": 1.8
+  },
+  {
+   "name": "Rise of the Chinese economy",
+   "ch": 2,
+   "years": 5,
+   "papers": 18,
+   "recent": 11,
+   "avg": 1.9
+  },
+  {
+   "name": "Janata government and the 1977 elections",
+   "ch": 13,
+   "years": 5,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1
+  },
+  {
+   "name": "Congress dominance and its nature",
+   "ch": 9,
+   "years": 5,
+   "papers": 11,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "Other centres of power (Japan, South Korea, Israel and others)",
+   "ch": 2,
+   "years": 5,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.6
+  },
+  {
+   "name": "Nepal, Bhutan and Maldives",
+   "ch": 3,
+   "years": 5,
+   "papers": 13,
+   "recent": 9,
+   "avg": 0.7
+  },
+  {
+   "name": "Sri Lanka: ethnic conflict and democracy",
+   "ch": 3,
+   "years": 5,
+   "papers": 10,
+   "recent": 6,
+   "avg": 1.1
+  },
+  {
+   "name": "Soviet system and the disintegration of the USSR",
+   "ch": 1,
+   "years": 4,
+   "papers": 19,
+   "recent": 16,
+   "avg": 3.2
+  },
+  {
+   "name": "Arab Spring and US-led wars in West Asia",
+   "ch": 1,
+   "years": 1,
+   "papers": 4,
+   "recent": 4,
+   "avg": 0.6
+  },
+  {
+   "name": "UN Security Council and the veto",
+   "ch": 4,
+   "years": 4,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.7
+  },
+  {
+   "name": "Traditional security: balance of power, alliances, deterrence",
+   "ch": 5,
+   "years": 4,
+   "papers": 21,
+   "recent": 18,
+   "avg": 3.1
+  },
+  {
+   "name": "Earth Summit, sustainable development and climate",
+   "ch": 6,
+   "years": 4,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "The North-East: autonomy, secession and outsiders",
+   "ch": 14,
+   "years": 4,
+   "papers": 15,
+   "recent": 13,
+   "avg": 1.7
+  },
+  {
+   "name": "First and Second Five Year Plans",
+   "ch": 10,
+   "years": 4,
+   "papers": 17,
+   "recent": 14,
+   "avg": 1.2
+  },
+  {
+   "name": "Background: JP movement, railway strike and agitations",
+   "ch": 13,
+   "years": 5,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.9
+  },
+  {
+   "name": "Jammu and Kashmir",
+   "ch": 14,
+   "years": 3,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.1
+  },
+  {
+   "name": "Indian politics after 1990 and after 2014",
+   "ch": 15,
+   "years": 5,
+   "papers": 18,
+   "recent": 14,
+   "avg": 2.2
+  },
+  {
+   "name": "UN: organs, objectives and relevance",
+   "ch": 4,
+   "years": 4,
+   "papers": 19,
+   "recent": 17,
+   "avg": 2.4
+  },
+  {
+   "name": "UN agencies and other international organisations",
+   "ch": 4,
+   "years": 3,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.8
+  },
+  {
+   "name": "Resource geopolitics and indigenous peoples",
+   "ch": 6,
+   "years": 4,
+   "papers": 8,
+   "recent": 8,
+   "avg": 1
+  },
+  {
+   "name": "India's relations with other countries",
+   "ch": 11,
+   "years": 5,
+   "papers": 10,
+   "recent": 8,
+   "avg": 1.7
+  },
+  {
+   "name": "Challenges of nation-building after independence",
+   "ch": 8,
+   "years": 4,
+   "papers": 12,
+   "recent": 9,
+   "avg": 1.4
+  },
+  {
+   "name": "Integration of princely states",
+   "ch": 8,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1.3
+  },
+  {
+   "name": "First general elections",
+   "ch": 9,
+   "years": 5,
+   "papers": 11,
+   "recent": 8,
+   "avg": 0.9
+  },
+  {
+   "name": "Challenges of the 1960s: succession and crises",
+   "ch": 12,
+   "years": 5,
+   "papers": 10,
+   "recent": 8,
+   "avg": 1
+  },
+  {
+   "name": "BRICS and other groupings",
+   "ch": 4,
+   "years": 1,
+   "papers": 2,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "India's nuclear policy",
+   "ch": 11,
+   "years": 3,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.7
+  },
+  {
+   "name": "Punjab crisis and the Punjab Accord",
+   "ch": 14,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.9
+  },
+  {
+   "name": "India-China relations and the 1962 war",
+   "ch": 11,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1.5
+  },
+  {
+   "name": "Planning Commission and NITI Aayog",
+   "ch": 10,
+   "years": 4,
+   "papers": 14,
+   "recent": 13,
+   "avg": 1.1
+  },
+  {
+   "name": "Non-traditional security and human security",
+   "ch": 5,
+   "years": 4,
+   "papers": 18,
+   "recent": 15,
+   "avg": 2
+  },
+  {
+   "name": "India and its South Asian neighbours",
+   "ch": 3,
+   "years": 2,
+   "papers": 3,
+   "recent": 2,
+   "avg": 0.4
+  },
+  {
+   "name": "Non-alignment and Nehru's foreign policy",
+   "ch": 11,
+   "years": 4,
+   "papers": 17,
+   "recent": 13,
+   "avg": 2.6
+  },
+  {
+   "name": "Environmental concerns in world politics",
+   "ch": 6,
+   "years": 4,
+   "papers": 15,
+   "recent": 11,
+   "avg": 2.1
+  },
+  {
+   "name": "Opposition parties in the era of one-party dominance",
+   "ch": 9,
+   "years": 4,
+   "papers": 13,
+   "recent": 10,
+   "avg": 1.4
+  },
+  {
+   "name": "UN reform and India's claim to a permanent UNSC seat",
+   "ch": 4,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1.7
+  },
+  {
+   "name": "Development models and planned development debates",
+   "ch": 10,
+   "years": 2,
+   "papers": 2,
+   "recent": 2,
+   "avg": 0.1
+  },
+  {
+   "name": "Arms control, disarmament and confidence building",
+   "ch": 5,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.3
+  },
+  {
+   "name": "Regional aspirations and Indian democracy",
+   "ch": 14,
+   "years": 4,
+   "papers": 15,
+   "recent": 14,
+   "avg": 2.6
+  },
+  {
+   "name": "Partition: two-nation theory and its consequences",
+   "ch": 8,
+   "years": 4,
+   "papers": 13,
+   "recent": 11,
+   "avg": 1.4
+  },
+  {
+   "name": "Growing consensus among parties",
+   "ch": 15,
+   "years": 4,
+   "papers": 9,
+   "recent": 7,
+   "avg": 0.6
+  },
+  {
+   "name": "Shock therapy and its consequences",
+   "ch": 1,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.8
+  },
+  {
+   "name": "Reorganisation of states on linguistic lines",
+   "ch": 8,
+   "years": 3,
+   "papers": 6,
+   "recent": 4,
+   "avg": 0.9
+  },
+  {
+   "name": "SAARC and regional cooperation",
+   "ch": 3,
+   "years": 4,
+   "papers": 8,
+   "recent": 7,
+   "avg": 1
+  },
+  {
+   "name": "India's relations with Russia",
+   "ch": 1,
+   "years": 3,
+   "papers": 4,
+   "recent": 4,
+   "avg": 0.7
+  },
+  {
+   "name": "Common but differentiated responsibilities, Kyoto and India's stand",
+   "ch": 6,
+   "years": 3,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1.5
+  },
+  {
+   "name": "End of bipolarity: chronology and consequences",
+   "ch": 1,
+   "years": 3,
+   "papers": 12,
+   "recent": 9,
+   "avg": 1
+  },
+  {
+   "name": "India's security strategy",
+   "ch": 5,
+   "years": 3,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.3
+  },
+  {
+   "name": "Global commons and common property resources",
+   "ch": 6,
+   "years": 4,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.4
+  },
+  {
+   "name": "Outside the 2025-26 chapter list",
+   "ch": 0,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0
+  }
+ ]
+}

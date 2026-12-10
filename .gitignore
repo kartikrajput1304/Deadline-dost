@@ -1,2 +1,8 @@
 .claude/
 *.log
+
+# Downloaded source PDFs (exam papers, board resources): kept on this computer only, not in the repo
+exam-app/research/**/*.pdf
+/*.pdf
+# Social post drafts
+insta-post/

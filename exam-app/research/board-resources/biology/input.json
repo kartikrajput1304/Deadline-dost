@@ -1,0 +1,974 @@
+{
+ "id": "biology",
+ "name": "Biology",
+ "code": "044",
+ "syllabus": {
+  "label": "CBSE Biology syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Biology_SrSec_2025-26.pdf"
+ },
+ "units": [
+  {
+   "id": "VI",
+   "name": "Reproduction",
+   "ch": [
+    1,
+    2,
+    3
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 17,
+    "2024": 16.2,
+    "2025": 16.4,
+    "2026": 16
+   }
+  },
+  {
+   "id": "VII",
+   "name": "Genetics and Evolution",
+   "ch": [
+    4,
+    5,
+    6
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 20.3,
+    "2024": 20,
+    "2025": 20.1,
+    "2026": 20
+   }
+  },
+  {
+   "id": "VIII",
+   "name": "Biology and Human Welfare",
+   "ch": [
+    7,
+    8
+   ],
+   "avg": {
+    "2022": 13.4,
+    "2023": 12,
+    "2024": 12.2,
+    "2025": 11.6,
+    "2026": 12
+   }
+  },
+  {
+   "id": "IX",
+   "name": "Biotechnology and its Applications",
+   "ch": [
+    9,
+    10
+   ],
+   "avg": {
+    "2022": 11.6,
+    "2023": 10.7,
+    "2024": 11.8,
+    "2025": 12,
+    "2026": 12
+   }
+  },
+  {
+   "id": "X",
+   "name": "Ecology and Environment",
+   "ch": [
+    11,
+    12,
+    13
+   ],
+   "avg": {
+    "2022": 10,
+    "2023": 10,
+    "2024": 9.8,
+    "2025": 10,
+    "2026": 10
+   }
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "VI"
+   ],
+   "marks": 16
+  },
+  {
+   "units": [
+    "VII"
+   ],
+   "marks": 20
+  },
+  {
+   "units": [
+    "VIII"
+   ],
+   "marks": 12
+  },
+  {
+   "units": [
+    "IX"
+   ],
+   "marks": 12
+  },
+  {
+   "units": [
+    "X"
+   ],
+   "marks": 10
+  }
+ ],
+ "chapters": {
+  "1": "Sexual Reproduction in Flowering Plants",
+  "2": "Human Reproduction",
+  "3": "Reproductive Health",
+  "4": "Principles of Inheritance and Variation",
+  "5": "Molecular Basis of Inheritance",
+  "6": "Evolution",
+  "7": "Human Health and Diseases",
+  "8": "Microbes in Human Welfare",
+  "9": "Biotechnology - Principles and Processes",
+  "10": "Biotechnology and its Applications",
+  "11": "Organisms and Populations",
+  "12": "Ecosystem",
+  "13": "Biodiversity and its Conservation"
+ },
+ "chAvg": {
+  "0": {
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  },
+  "1": {
+   "2022": 0,
+   "2023": 7,
+   "2024": 7.4,
+   "2025": 8.5,
+   "2026": 7.8
+  },
+  "2": {
+   "2022": 0,
+   "2023": 6,
+   "2024": 4.6,
+   "2025": 4.7,
+   "2026": 5.8
+  },
+  "3": {
+   "2022": 0,
+   "2023": 4,
+   "2024": 4.2,
+   "2025": 3.2,
+   "2026": 2.4
+  },
+  "4": {
+   "2022": 0,
+   "2023": 6,
+   "2024": 7.4,
+   "2025": 7.2,
+   "2026": 6.8
+  },
+  "5": {
+   "2022": 0,
+   "2023": 10,
+   "2024": 8.4,
+   "2025": 7.7,
+   "2026": 8.6
+  },
+  "6": {
+   "2022": 0,
+   "2023": 4.3,
+   "2024": 4.2,
+   "2025": 5.2,
+   "2026": 4.6
+  },
+  "7": {
+   "2022": 7.8,
+   "2023": 8.7,
+   "2024": 9.2,
+   "2025": 8.3,
+   "2026": 8.6
+  },
+  "8": {
+   "2022": 5.6,
+   "2023": 3.3,
+   "2024": 3,
+   "2025": 3.3,
+   "2026": 3.4
+  },
+  "9": {
+   "2022": 6,
+   "2023": 8,
+   "2024": 7.2,
+   "2025": 4.5,
+   "2026": 7.4
+  },
+  "10": {
+   "2022": 5.6,
+   "2023": 2.7,
+   "2024": 4.6,
+   "2025": 7.5,
+   "2026": 4.6
+  },
+  "11": {
+   "2022": 3.2,
+   "2023": 3.7,
+   "2024": 4.2,
+   "2025": 4,
+   "2026": 3.6
+  },
+  "12": {
+   "2022": 0,
+   "2023": 2,
+   "2024": 2.2,
+   "2025": 1.3,
+   "2026": 3
+  },
+  "13": {
+   "2022": 6.8,
+   "2023": 4.3,
+   "2024": 3.4,
+   "2025": 4.7,
+   "2026": 3.4
+  }
+ },
+ "topics": [
+  {
+   "name": "Common human diseases and pathogens",
+   "ch": 7,
+   "years": 5,
+   "papers": 15,
+   "recent": 8,
+   "avg": 0.7
+  },
+  {
+   "name": "Microbes in household and industrial products",
+   "ch": 8,
+   "years": 5,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.5
+  },
+  {
+   "name": "HIV and AIDS",
+   "ch": 7,
+   "years": 4,
+   "papers": 9,
+   "recent": 5,
+   "avg": 0.8
+  },
+  {
+   "name": "Drug and alcohol abuse",
+   "ch": 7,
+   "years": 5,
+   "papers": 21,
+   "recent": 14,
+   "avg": 1.9
+  },
+  {
+   "name": "Biogas",
+   "ch": 8,
+   "years": 4,
+   "papers": 10,
+   "recent": 4,
+   "avg": 0.4
+  },
+  {
+   "name": "Organisms and their environment",
+   "ch": 11,
+   "years": 2,
+   "papers": 4,
+   "recent": 1,
+   "avg": 0.1
+  },
+  {
+   "name": "Latitudinal gradient and patterns of diversity",
+   "ch": 13,
+   "years": 5,
+   "papers": 13,
+   "recent": 7,
+   "avg": 1.2
+  },
+  {
+   "name": "Species interactions",
+   "ch": 11,
+   "years": 5,
+   "papers": 21,
+   "recent": 13,
+   "avg": 1.8
+  },
+  {
+   "name": "Malaria and Plasmodium",
+   "ch": 7,
+   "years": 5,
+   "papers": 12,
+   "recent": 10,
+   "avg": 1.5
+  },
+  {
+   "name": "Vaccination and types of immunity",
+   "ch": 7,
+   "years": 5,
+   "papers": 8,
+   "recent": 5,
+   "avg": 0.8
+  },
+  {
+   "name": "Gel electrophoresis",
+   "ch": 9,
+   "years": 5,
+   "papers": 12,
+   "recent": 7,
+   "avg": 0.9
+  },
+  {
+   "name": "Species richness and ecosystem stability",
+   "ch": 13,
+   "years": 2,
+   "papers": 4,
+   "recent": 1,
+   "avg": 0.1
+  },
+  {
+   "name": "Causes of biodiversity loss",
+   "ch": 13,
+   "years": 5,
+   "papers": 14,
+   "recent": 9,
+   "avg": 1.1
+  },
+  {
+   "name": "Bt crops and Bt toxin",
+   "ch": 10,
+   "years": 5,
+   "papers": 14,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "Steps of recombinant DNA technology",
+   "ch": 9,
+   "years": 5,
+   "papers": 9,
+   "recent": 8,
+   "avg": 1.1
+  },
+  {
+   "name": "RNA interference",
+   "ch": 10,
+   "years": 5,
+   "papers": 10,
+   "recent": 6,
+   "avg": 0.7
+  },
+  {
+   "name": "Biocontrol agents",
+   "ch": 8,
+   "years": 4,
+   "papers": 8,
+   "recent": 5,
+   "avg": 0.3
+  },
+  {
+   "name": "Biofertilisers",
+   "ch": 8,
+   "years": 4,
+   "papers": 8,
+   "recent": 3,
+   "avg": 0.1
+  },
+  {
+   "name": "Population attributes and growth",
+   "ch": 11,
+   "years": 5,
+   "papers": 21,
+   "recent": 14,
+   "avg": 2.1
+  },
+  {
+   "name": "Species-area relationship",
+   "ch": 13,
+   "years": 3,
+   "papers": 7,
+   "recent": 4,
+   "avg": 0.3
+  },
+  {
+   "name": "Recombinant insulin",
+   "ch": 10,
+   "years": 5,
+   "papers": 6,
+   "recent": 3,
+   "avg": 0.4
+  },
+  {
+   "name": "Lymphoid organs",
+   "ch": 7,
+   "years": 4,
+   "papers": 7,
+   "recent": 2,
+   "avg": 0.2
+  },
+  {
+   "name": "PCR",
+   "ch": 9,
+   "years": 5,
+   "papers": 15,
+   "recent": 9,
+   "avg": 0.8
+  },
+  {
+   "name": "Cloning vectors and selectable markers",
+   "ch": 9,
+   "years": 5,
+   "papers": 19,
+   "recent": 12,
+   "avg": 1.8
+  },
+  {
+   "name": "Sewage treatment",
+   "ch": 8,
+   "years": 5,
+   "papers": 19,
+   "recent": 13,
+   "avg": 1.5
+  },
+  {
+   "name": "Immune system, antibodies and lymphocytes",
+   "ch": 7,
+   "years": 5,
+   "papers": 16,
+   "recent": 14,
+   "avg": 1.8
+  },
+  {
+   "name": "Value and levels of biodiversity",
+   "ch": 13,
+   "years": 3,
+   "papers": 7,
+   "recent": 4,
+   "avg": 0.5
+  },
+  {
+   "name": "Gene therapy and ADA deficiency",
+   "ch": 10,
+   "years": 5,
+   "papers": 7,
+   "recent": 2,
+   "avg": 0.2
+  },
+  {
+   "name": "Competent cells and gene transfer",
+   "ch": 9,
+   "years": 5,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.2
+  },
+  {
+   "name": "Biodiversity hotspots",
+   "ch": 13,
+   "years": 5,
+   "papers": 6,
+   "recent": 2,
+   "avg": 0.3
+  },
+  {
+   "name": "Cancer",
+   "ch": 7,
+   "years": 5,
+   "papers": 9,
+   "recent": 6,
+   "avg": 0.6
+  },
+  {
+   "name": "Bioreactors",
+   "ch": 9,
+   "years": 4,
+   "papers": 6,
+   "recent": 4,
+   "avg": 0.4
+  },
+  {
+   "name": "Restriction enzymes and DNA ligase",
+   "ch": 9,
+   "years": 5,
+   "papers": 14,
+   "recent": 11,
+   "avg": 1.3
+  },
+  {
+   "name": "Linkage and recombination",
+   "ch": 4,
+   "years": 4,
+   "papers": 9,
+   "recent": 8,
+   "avg": 0.6
+  },
+  {
+   "name": "Transcription and RNA processing",
+   "ch": 5,
+   "years": 4,
+   "papers": 18,
+   "recent": 15,
+   "avg": 2
+  },
+  {
+   "name": "DNA fingerprinting and Human Genome Project",
+   "ch": 5,
+   "years": 4,
+   "papers": 13,
+   "recent": 12,
+   "avg": 1
+  },
+  {
+   "name": "Natural selection and industrial melanism",
+   "ch": 6,
+   "years": 4,
+   "papers": 12,
+   "recent": 10,
+   "avg": 0.9
+  },
+  {
+   "name": "Anther, microsporogenesis and pollen grain",
+   "ch": 1,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1.2
+  },
+  {
+   "name": "Contraceptive methods",
+   "ch": 3,
+   "years": 4,
+   "papers": 17,
+   "recent": 14,
+   "avg": 1.5
+  },
+  {
+   "name": "Reproductive hormones",
+   "ch": 2,
+   "years": 2,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0.4
+  },
+  {
+   "name": "GEAC, biopiracy and patents",
+   "ch": 10,
+   "years": 4,
+   "papers": 6,
+   "recent": 6,
+   "avg": 0.4
+  },
+  {
+   "name": "Seed and fruit structure",
+   "ch": 1,
+   "years": 4,
+   "papers": 13,
+   "recent": 11,
+   "avg": 0.9
+  },
+  {
+   "name": "Sex determination",
+   "ch": 4,
+   "years": 4,
+   "papers": 9,
+   "recent": 7,
+   "avg": 0.6
+  },
+  {
+   "name": "Fertilisation, implantation and early embryo",
+   "ch": 2,
+   "years": 4,
+   "papers": 6,
+   "recent": 6,
+   "avg": 0.7
+  },
+  {
+   "name": "Pollen-pistil interaction and double fertilisation",
+   "ch": 1,
+   "years": 4,
+   "papers": 12,
+   "recent": 9,
+   "avg": 1.7
+  },
+  {
+   "name": "Ecological pyramids",
+   "ch": 12,
+   "years": 4,
+   "papers": 14,
+   "recent": 12,
+   "avg": 0.8
+  },
+  {
+   "name": "Pedigree analysis",
+   "ch": 4,
+   "years": 4,
+   "papers": 11,
+   "recent": 8,
+   "avg": 0.9
+  },
+  {
+   "name": "Human evolution",
+   "ch": 6,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.8
+  },
+  {
+   "name": "Assisted reproductive technologies",
+   "ch": 3,
+   "years": 4,
+   "papers": 13,
+   "recent": 10,
+   "avg": 1.1
+  },
+  {
+   "name": "Lac operon",
+   "ch": 5,
+   "years": 4,
+   "papers": 10,
+   "recent": 7,
+   "avg": 0.7
+  },
+  {
+   "name": "DNA replication",
+   "ch": 5,
+   "years": 4,
+   "papers": 11,
+   "recent": 10,
+   "avg": 1.1
+  },
+  {
+   "name": "Dihybrid cross and independent assortment",
+   "ch": 4,
+   "years": 4,
+   "papers": 8,
+   "recent": 6,
+   "avg": 0.3
+  },
+  {
+   "name": "Pollination and outbreeding devices",
+   "ch": 1,
+   "years": 4,
+   "papers": 16,
+   "recent": 15,
+   "avg": 2.2
+  },
+  {
+   "name": "Menstrual cycle and hormones",
+   "ch": 2,
+   "years": 4,
+   "papers": 12,
+   "recent": 11,
+   "avg": 0.5
+  },
+  {
+   "name": "GM plants and vectors",
+   "ch": 10,
+   "years": 5,
+   "papers": 9,
+   "recent": 5,
+   "avg": 0.5
+  },
+  {
+   "name": "Isolation of DNA",
+   "ch": 9,
+   "years": 5,
+   "papers": 6,
+   "recent": 3,
+   "avg": 0.2
+  },
+  {
+   "name": "Allergy and autoimmunity",
+   "ch": 7,
+   "years": 5,
+   "papers": 9,
+   "recent": 6,
+   "avg": 0.3
+  },
+  {
+   "name": "Adaptive radiation, homology and convergent evolution",
+   "ch": 6,
+   "years": 4,
+   "papers": 10,
+   "recent": 9,
+   "avg": 0.8
+  },
+  {
+   "name": "Male reproductive system and spermatogenesis",
+   "ch": 2,
+   "years": 4,
+   "papers": 12,
+   "recent": 9,
+   "avg": 1.4
+  },
+  {
+   "name": "Incomplete dominance, codominance, pleiotropy and polygenic inheritance",
+   "ch": 4,
+   "years": 4,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.4
+  },
+  {
+   "name": "Molecular diagnosis",
+   "ch": 10,
+   "years": 4,
+   "papers": 4,
+   "recent": 4,
+   "avg": 0.1
+  },
+  {
+   "name": "DNA and RNA structure and packaging",
+   "ch": 5,
+   "years": 4,
+   "papers": 14,
+   "recent": 13,
+   "avg": 1.2
+  },
+  {
+   "name": "Theories of evolution",
+   "ch": 6,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.5
+  },
+  {
+   "name": "Translation and tRNA",
+   "ch": 5,
+   "years": 4,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.9
+  },
+  {
+   "name": "Ovary, oogenesis and ovum",
+   "ch": 2,
+   "years": 4,
+   "papers": 10,
+   "recent": 7,
+   "avg": 0.7
+  },
+  {
+   "name": "Genetic code and mutation",
+   "ch": 5,
+   "years": 4,
+   "papers": 12,
+   "recent": 9,
+   "avg": 0.8
+  },
+  {
+   "name": "Productivity and standing crop",
+   "ch": 12,
+   "years": 4,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.3
+  },
+  {
+   "name": "Microbial bioactive molecules",
+   "ch": 8,
+   "years": 4,
+   "papers": 9,
+   "recent": 8,
+   "avg": 0.4
+  },
+  {
+   "name": "Embryo development and structure",
+   "ch": 1,
+   "years": 4,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.4
+  },
+  {
+   "name": "MTP and amniocentesis",
+   "ch": 3,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.7
+  },
+  {
+   "name": "Decomposition",
+   "ch": 12,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.4
+  },
+  {
+   "name": "Mendelian and sex-linked disorders",
+   "ch": 4,
+   "years": 4,
+   "papers": 11,
+   "recent": 10,
+   "avg": 1.2
+  },
+  {
+   "name": "Monohybrid cross, test cross and Mendel's laws",
+   "ch": 4,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 1.1
+  },
+  {
+   "name": "Chromosomal disorders",
+   "ch": 4,
+   "years": 4,
+   "papers": 12,
+   "recent": 10,
+   "avg": 1
+  },
+  {
+   "name": "Ovule, megasporogenesis and embryo sac",
+   "ch": 1,
+   "years": 4,
+   "papers": 10,
+   "recent": 7,
+   "avg": 0.9
+  },
+  {
+   "name": "Placenta, pregnancy and parturition",
+   "ch": 2,
+   "years": 4,
+   "papers": 10,
+   "recent": 9,
+   "avg": 1.2
+  },
+  {
+   "name": "Outside Class 12 chapter list",
+   "ch": 0,
+   "years": 1,
+   "papers": 1,
+   "recent": 0,
+   "avg": 0
+  },
+  {
+   "name": "Evidences and trees of evolution",
+   "ch": 6,
+   "years": 3,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.7
+  },
+  {
+   "name": "Apomixis, polyembryony and parthenocarpy",
+   "ch": 1,
+   "years": 4,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.5
+  },
+  {
+   "name": "Genetic material experiments",
+   "ch": 5,
+   "years": 4,
+   "papers": 8,
+   "recent": 5,
+   "avg": 0.8
+  },
+  {
+   "name": "Transgenic animals",
+   "ch": 10,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 1.3
+  },
+  {
+   "name": "Ecosystem structure and pond ecosystem",
+   "ch": 12,
+   "years": 2,
+   "papers": 5,
+   "recent": 3,
+   "avg": 0.3
+  },
+  {
+   "name": "Origin of life and Miller experiment",
+   "ch": 6,
+   "years": 2,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.4
+  },
+  {
+   "name": "Hardy-Weinberg principle",
+   "ch": 6,
+   "years": 3,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.6
+  },
+  {
+   "name": "ABO blood groups and multiple alleles",
+   "ch": 4,
+   "years": 3,
+   "papers": 9,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "Food chains and energy flow",
+   "ch": 12,
+   "years": 3,
+   "papers": 5,
+   "recent": 5,
+   "avg": 0.4
+  },
+  {
+   "name": "Female reproductive system",
+   "ch": 2,
+   "years": 2,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.3
+  },
+  {
+   "name": "Plant tissue culture and somatic hybridisation",
+   "ch": 10,
+   "years": 2,
+   "papers": 7,
+   "recent": 7,
+   "avg": 0.6
+  },
+  {
+   "name": "Sexually transmitted infections",
+   "ch": 3,
+   "years": 1,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0
+  },
+  {
+   "name": "Other biotechnology applications items",
+   "ch": 10,
+   "years": 1,
+   "papers": 2,
+   "recent": 2,
+   "avg": 0.2
+  },
+  {
+   "name": "Conservation of biodiversity",
+   "ch": 13,
+   "years": 2,
+   "papers": 6,
+   "recent": 6,
+   "avg": 0.6
+  },
+  {
+   "name": "Other biodiversity items",
+   "ch": 12,
+   "years": 1,
+   "papers": 1,
+   "recent": 0,
+   "avg": 0
+  }
+ ]
+}

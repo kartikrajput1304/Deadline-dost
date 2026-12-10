@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JEE Main Paper 2 (B.Arch/B.Plan) dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jeep2-form1-formopens-20261024@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:JEE Main Paper 2 (B.Arch/B.Plan): form opens (Reported)
+DESCRIPTION:Same as JEE Main Session 1. Reported date: confirm on the offi
+ cial website. https://jeemain.nta.nic.in Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:jeep2-form1-formcloses-20261122@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:JEE Main Paper 2 (B.Arch/B.Plan): form closes (Reported)
+DESCRIPTION:Same as JEE Main Session 1. Reported date: confirm on the offi
+ cial website. https://jeemain.nta.nic.in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main Paper 2 (B.Arch/B.Plan): form closes (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main Paper 2 (B.Arch/B.Plan): form closes (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jeep2-exam1-exam-20270120@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270131
+SUMMARY:JEE Main Paper 2 (B.Arch/B.Plan): exam (Reported)
+DESCRIPTION:With Session 1 (Jan 2027). Reported date: confirm on the offic
+ ial website. https://jeemain.nta.nic.in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main Paper 2 (B.Arch/B.Plan): exam (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JEE Main Paper 2 (B.Arch/B.Plan): exam (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,910 @@
+year	exam	paper_code	source	q_no	section	marks	type	chapter	concept	gist	nature	choice	or_chapter	or_concept	flag
+2022	main	56/2/1	text	1	A	2	VSA	8	Aldehyde conversions	Any two of: propanal to propane, ethanal to but-2-enal (aldol), ethanoic acid to ethanamide	derivation	N			Attempt any two of three; not an OR
+2022	main	56/2/1	text	2	A	2	VSA	3	Rate of reaction	N2+3H2 to 2NH3; given rate of NH3 formation 3.6e-4, find reaction rate and rate of H2 disappearance	numerical	N			
+2022	main	56/2/1	text	3	A	2	VSA	2	Kohlrausch law	State Kohlrausch law; find degree of dissociation of acetic acid from molar conductivities 48 and 400	numerical	N			
+2022	main	56/2/1	text	4	B	3	SA	5	Hybridisation and magnetic behaviour	Hybridisation and magnetism of [NiCl4]2-, [Co(NH3)6]3+, [FeF6]3-	conceptual	Y	5	IUPAC name and ligand types	OR: IUPAC name of [Co(NH3)4(H2O)Cl]Cl2; ambidentate vs bidentate ligand; stability of [Fe(NH3)6]3+ vs [Fe(ox)3]3-
+2022	main	56/2/1	text	5	B	3	SA	2	Nernst equation	emf of Zn/Zn2+ (0.01 M) and Ag+ (0.001 M)/Ag using given E0 values and logs	numerical	N			
+2022	main	56/2/1	text	6	B	3	SA	8	Aldehyde and ketone reactions	Major products of three reactions (one at 273-283 K); structures partly unreadable	derivation	Y	8	Aldehyde ketone distinction	OR: why propanal oxidises easier than propanone; distinguish acetophenone and benzophenone; 2,4-DNP derivative of propanone. Part (a) reactant structures not readable in text
+2022	main	56/2/1	text	7	B	3	SA	3	First order half life	First order reaction 75% decomposed in 30 min; find t1/2	numerical	N			
+2022	main	56/2/1	text	8	B	3	SA	0	Lyophobic and lyophilic sols	Three differences between lyophobic and lyophilic sols	recall	Y	0	Colloids and adsorption	OR: three parts incl. Brownian motion cause and why physisorption falls with temperature. Colloids/surface chemistry not in the chapter list so chapter 0; OR part (i) unreadable
+2022	main	56/2/1	text	9	B	3	SA	4	Transition metal E0 values	First row E0 data: why Mn2+/Mn very negative, irregularity, why Cu2+/Cu positive	conceptual	N			
+2022	main	56/2/1	text	10	B	3	SA	8	Named reactions aldehydes	Equations for Rosenmund, Etard and Stephen reactions	recall	Y	8	Acid strength and ketone distinction	OR: stronger acid in two pairs with reason; distinguish pentan-2-one from pentan-3-one. 
+2022	main	56/2/1	text	11	B	3	SA	4	Transition element properties	Catalytic activity, why Zn Cd Hg not transition, Zr and Hf similar radii	conceptual	N			
+2022	main	56/2/1	text	12	C	5	CASE	9	Amines properties and reactions	Passage on amines: Friedel-Crafts with aniline, pKb order, Hinsberg test, products A and B	conceptual	Y	9	Amine conversions	OR: benzoic acid to aniline; aniline to p-bromoaniline. 
+2022	main	56/4/1	text	1	A	2	VSA	8	Ranking carbonyl compounds	Any two of: HCN reactivity order, acidic strength order of substituted acids, boiling point order of ethanol, ethanal, ethanoic acid	conceptual	N			Attempt any two of three; not an OR
+2022	main	56/4/1	text	2	A	2	VSA	2	Kohlrausch law	How to get limiting molar conductivity of a weak electrolyte; state related law	conceptual	N			
+2022	main	56/4/1	text	3	A	2	VSA	8	Carboxylic acid and aldehyde reactivity	Why benzoic acid fails Friedel-Crafts; why aldehydes oxidise more easily than ketones	conceptual	N			Attempt any two of two parts
+2022	main	56/4/1	text	4	B	3	SA	9	Amine properties	Why ethylamine dissolves but aniline does not; m-nitroaniline on nitration; amines as nucleophiles	conceptual	Y	9	Amine conversions	OR: nitrobenzene to aniline; ethanamide to methanamine; ethanenitrile to ethanamine
+2022	main	56/4/1	text	5	B	3	SA	5	Crystal field theory	d5 configuration for weak field; why [Fe(CN)6]3- and 4- differ in magnetism; ions from [Co(NH3)6]Cl2	conceptual	Y	5	Spin only moment and IUPAC name	OR: spin only moment of [CoF6]3-; IUPAC name of [CrCl2(H2O)4]Cl; stability of [Fe(H2O)6]3+ vs [Fe(ox)3]3-
+2022	main	56/4/1	text	6	B	3	SA	4	Transition metal properties	Colourless ion among Ti4+, Cr3+, V3+; Mn2+ vs Fe2+ oxidation; highest oxidation state in oxides and fluorides	conceptual	N			
+2022	main	56/4/1	text	7	B	3	SA	8	Identify carbonyl compound	C2H4O compound gives iodoform test and cyanohydrin; identify it and write equations	derivation	N			Formula partly unreadable; inferred ethanal
+2022	main	56/4/1	text	8	B	3	SA	0	Adsorption isotherm	Figure of Freundlich plot: equation, slope, intercept meaning	conceptual	N			Surface chemistry not in chapter list so chapter 0; figure not visible in text
+2022	main	56/4/1	text	9	B	3	SA	9	Amine reactions	Ethanamine with acetyl chloride; aniline with bromine water; carbylamine reaction	derivation	Y	9	Amine nomenclature and named reactions	OR: IUPAC name of N-methyl diethylamine; Gabriel phthalimide synthesis; Hoffmann bromamide degradation
+2022	main	56/4/1	text	10	B	3	SA	2	Nernst equation	Write Nernst equation and emf of Cr/Cr3+ (0.1 M) and Fe2+ (0.01 M)/Fe cell at 298 K	numerical	N			
+2022	main	56/4/1	text	11	B	3	SA	4	Transition element properties	Silver as transition element; E0 of Mn and Zn; why transition metals form alloys	conceptual	Y	4	Enthalpy of atomisation trends	OR: figure-based: lowest atomisation enthalpy in 3d series, why 4d and 5d are higher, why values are high
+2022	main	56/4/1	text	12	C	5	CASE	3	Order of reaction and half life	Passage on rate law: overall order from fractional exponents, temperature effect, define rate, time for 30% first order completion	numerical	Y	3	First order integrated rate	OR: time for 5 g to become 3 g with k=1e-3 per s
+2022	compartment	56/6/1	text	1	A	2	VSA	2	Conductivity measurement and galvanic cell	Any two of: why AC for resistance of electrolyte, Kohlrausch law, representing Mg-Cu galvanic cell	conceptual	N			Attempt any two of three; part (b) read from Hindi text
+2022	compartment	56/6/1	text	2	A	2	VSA	3	Order and half life	Order of reaction with half life independent of concentration; one difference between order and molecularity	recall	N			Both parts compulsory
+2022	compartment	56/6/1	text	3	A	2	VSA	8	Acid strength and IUPAC naming	Rank chloroacetic acids by acidity; IUPAC name of CH3COCH2COCH3	conceptual	N			Both parts listed; text shows 2x1=2
+2022	compartment	56/6/1	text	4	B	3	SA	3	Reaction order from graph	Concentration vs time plot: order, slope, units of k	conceptual	Y	3	First order half life	OR: first order takes 24 min for 50% decomposition; time for 25%. Graph not visible in text
+2022	compartment	56/6/1	text	5	B	3	SA	4	Lanthanoids and d-block	Common lanthanoid oxidation state; size trend in series; unpaired electrons in V3+ and Ti3+	conceptual	Y	4	Ce3+ magnetic moment and Cu	OR: spin only moment of Ce3+; why Cu is transition element; Sc3+ colourless vs Ti3+ coloured
+2022	compartment	56/6/1	text	6	B	3	SA	0	Coagulation and colloids	Figure-based: define the depicted process, use for lyophobic sol coagulation, define coagulation	recall	Y	0	Adsorption and colloid definitions	OR: define adsorption, lyophobic sol, multimolecular colloid. Surface chemistry not in chapter list so chapter 0; figure not visible
+2022	compartment	56/6/1	text	7	B	3	SA	2	Molar conductivity	Acetic acid 0.001 M with kappa 3.905e-5; find molar conductivity and degree of dissociation using 390.5	numerical	N			
+2022	compartment	56/6/1	text	8	B	3	SA	9	Amines classification and reaction	Pick primary amine among three; complete a reaction (partly unreadable)	conceptual	N			Part (b) reaction not readable; marks 1+2
+2022	compartment	56/6/1	text	9	B	3	SA	5	Coordination compound features	Hybridisation, shape, magnetism of [CoF6]3-; formula of pentaamminechloridocobalt(III) chloride	conceptual	N			
+2022	compartment	56/6/1	text	10	B	3	SA	4	Transition element properties	Variable oxidation states; E0 Cu2+/Cu positive; Cr2+ strong reductant	conceptual	Y	4	Lanthanoid contraction	OR: define lanthanoid contraction and two consequences
+2022	compartment	56/6/1	text	11	B	3	SA	9	Amine basicity and synthesis	Gabriel synthesis for aromatic amines; aniline weaker than alkylamines; order of basic strength of ethylamines	conceptual	N			
+2022	compartment	56/6/1	text	12	C	5	CASE	8	Aldehydes ketones carboxylic acids	Passage: aldol condensation candidate, test for propanal vs propanone, reagent for allyl alcohol to acrolein, identify A-D from C3H8O alcohol	conceptual	Y	8	Clemmensen and HVZ reactions	OR: Clemmensen reduction; HVZ reaction
+2023	main	56/1/1	text	1	A	1	MCQ	1	Colligative property of macromolecules	Which colligative property is used to find molar mass of polymers and proteins	recall	N			
+2023	main	56/1/1	text	2	A	1	MCQ	1	Henry's law applications	Low blood oxygen at high altitude is due to low atmospheric pressure	conceptual	N			
+2023	main	56/1/1	text	3	A	1	MCQ	2	Galvanic cell representation	Correct cell notation for Zn + 2Ag+ reaction	recall	N			
+2023	main	56/1/1	text	4	A	1	MCQ	2	Gibbs energy and cell emf	Signs of delta G and Ecell for spontaneous reaction	conceptual	N			
+2023	main	56/1/1	text	5	A	1	MCQ	3	Catalyst effect	Which quantity changes with catalyst: H, G, Ea or S	conceptual	N			
+2023	main	56/1/1	text	6	A	1	MCQ	3	Order of reaction	Order of H2 + Cl2 to 2HCl photochemical reaction	recall	N			
+2023	main	56/1/1	text	7	A	1	MCQ	4	Lanthanoid oxidation state	Most common stable oxidation state of lanthanoids	recall	N			
+2023	main	56/1/1	text	8	A	1	MCQ	5	Isomerism in coordination compounds	[Co(SO4)(NH3)5]Br and [Co(Br)(NH3)5]SO4 show which isomerism	recall	N			
+2023	main	56/1/1	text	9	A	1	MCQ	6	Swarts reaction	Best method to prepare alkyl fluoride	recall	N			
+2023	main	56/1/1	text	10	A	1	MCQ	7	Lucas test reactivity	Order of reactivity of alcohols with HCl and ZnCl2	recall	N			
+2023	main	56/1/1	text	11	A	1	MCQ	9	Hoffmann bromamide degradation	Product of CH3CONH2 with NaOH and Br2	recall	N			
+2023	main	56/1/1	text	12	A	1	MCQ	9	Basicity of amines	Least basic among dimethylamine, ammonia, aniline, trimethylamine	conceptual	N			
+2023	main	56/1/1	text	13	A	1	MCQ	10	Glycosidic linkage in starch	Linkage joining glucose units in amylose	recall	N			
+2023	main	56/1/1	text	14	A	1	MCQ	10	Protein structure	Alpha helix is a feature of which biomolecule	recall	N			
+2023	main	56/1/1	text	15	A	1	AR	9	Directing effect of amino group	A: NH2 is o,p-directing; R: aniline cannot undergo Friedel-Crafts	conceptual	N			
+2023	main	56/1/1	text	16	A	1	AR	9	Acetylation of aniline	A: acetylation gives monosubstituted product; R: NHCOCH3 activates more than NH2	conceptual	N			
+2023	main	56/1/1	text	17	A	1	AR	3	Molecularity	A: H2 + Br2 molecularity appears 2; R: two molecules in elementary reaction	conceptual	N			
+2023	main	56/1/1	text	18	A	1	AR	5	Crystal field splitting tetrahedral	A: low spin tetrahedral complexes rare; R: splitting energy less than pairing energy	conceptual	N			
+2023	main	56/1/1	text	19	B	2	VSA	1	Henry's law	State Henry's law and give one application	recall	N			Question text mostly garbled; read from marking scheme
+2023	main	56/1/1	text	20	B	2	VSA	2	Strong and weak electrolyte graph	Molar conductivity of electrolytes A and B on 25-fold dilution; identify strong one with graph	conceptual	Y	2	Conductivity from resistance	OR: conductivity of 0.05 M NaOH column with resistance 5.55e3 ohm, diameter 1 cm, length 50 cm. Numbers for part (a) partly unreadable
+2023	main	56/1/1	text	21	B	2	VSA	4	Redox equations of oxidants	Complete equations: permanganate with nitrite in acid; dichromate in acid with electrons	derivation	N			
+2023	main	56/1/1	text	22	B	2	VSA	6	Reactions of alcohols and haloalkanes	Propan-2-ol with PCl5 then AgCN; 1-chloropropane with alcoholic KOH then HBr; identify products	derivation	N			also 7
+2023	main	56/1/1	text	23	B	2	VSA	7	Acidity and boiling point of alcohols	Phenol stronger acid than alcohol; boiling point falls with branching	conceptual	Y	7	Dehydration mechanism and Reimer-Tiemann	OR: mechanism of ethanol dehydration at 443 K; Reimer-Tiemann equation
+2023	main	56/1/1	text	24	B	2	VSA	9	Carbylamine and Gabriel synthesis	Explain briefly carbylamine reaction and Gabriel phthalimide synthesis	recall	N			
+2023	main	56/1/1	text	25	B	2	VSA	10	Glucose structure and peptide bond	Reaction proving straight chain in glucose; linkage in proteins	recall	N			
+2023	main	56/1/1	text	26	C	3	SA	1	Raoult's law and vapour pressure	Ideal vs non-ideal solutions; vapour pressure of water with 30 g urea in 846 g water, P0 23.8 mm	numerical	N			also conceptual part
+2023	main	56/1/1	text	27	C	3	SA	6	Haloalkane reactions	Products: methyl chloride with NaI acetone; hydrolysis of trinitrochlorobenzene; n-butyl chloride with alcoholic KOH	derivation	N			
+2023	main	56/1/1	text	28	C	3	SA	7	Alcohol phenol conversions	Any three of: phenol to picric acid, propanone to 2-methylpropan-2-ol, phenol to anisole, propene to propan-1-ol	derivation	N			Attempt any three of four; not an OR
+2023	main	56/1/1	text	29	C	3	SA	8	Carboxylic acid reactivity	Benzoic acid meta directing; bisulphite for purification; acids lack carbonyl reactions	conceptual	Y	8	Identify C3H8O isomers	OR: C3H8O alcohol oxidised by Cu at 573 K, iodoform positive, deduce A, B, C
+2023	main	56/1/1	text	30	C	3	SA	10	Disaccharide hydrolysis	Hydrolysis products of lactose and maltose; structural difference between starch and cellulose	recall	N			
+2023	main	56/1/1	text	31	D	4	CASE	3	Rate of reaction and rate law	Case on rate: average rate, two factors, zero order behaviour and unit of k	conceptual	Y	3	Order and pseudo first order	OR: order of rate=k[P]^1/2[Q]; define pseudo first order with example
+2023	main	56/1/1	text	32	D	4	CASE	5	Primary and secondary valency	Case on Werner theory: formula of PtCl2.2NH3, secondary valency of [Co(en)3]3+, formula and IUPAC name	conceptual	Y	5	Hybridisation of [Ni(CN)4]2-	OR: hybridisation and magnetic behaviour of [Ni(CN)4]2-
+2023	main	56/1/1	text	33	E	5	LA	2	Kohlrausch law and Gibbs energy	Limiting molar conductivity expression; maximum work and log Kc for Ni with Ag+ using E0	numerical	Y	2	Faraday law and Nernst equation	OR: Faraday first law, charge for Cu2+ to Cu; emf of Mg-Cu cell at 0.1 M each
+2023	main	56/1/1	text	34	E	5	LA	4	Transition element properties	Five reasons: Mn +7 state, catalysis, Cr2+ vs Mn3+, Zn atomisation enthalpy, Cu+ instability	conceptual	N			
+2023	main	56/1/1	text	35	E	5	LA	8	Carbonyl compound reactions	Conversions (ethanal to but-2-enal, propanoic acid to chloro acid); identify alkene C5H10 from ozonolysis and tests	derivation	Y	8	Distinguishing tests and identify A to D	OR: distinguish pairs by tests; oxime of acetone; identify A-D from CH3COOH sequence
+2022	main	56/1/1	image	1	A	2	VSA	3	Rate of reaction	Define rate of reaction; two factors affecting it	recall	N			
+2022	main	56/1/1	image	2	A	2	VSA	9	Amine property ordering	Any two of: basic strength order of ethylamines, water solubility order, pKb order of aniline, ethylamine, ammonia	conceptual	N			Attempt any two of three; not an OR
+2022	main	56/1/1	image	3	A	2	VSA	2	Nernst equation	Nernst equation for Zn + Cu2+ cell; effect of raising Cu2+ or Zn2+ concentration on Ecell	conceptual	N			
+2022	main	56/1/1	image	4	B	3	SA	4	3d ion stability colour oxidising power	From Ti4+, V3+, Cr3+, Mn3+ pick most stable, strong oxidant, colourless ion with reasons	conceptual	N			
+2022	main	56/1/1	image	5	B	3	SA	5	CFT VBT and naming	d4 configuration if delta0 < P; hybridisation and magnetism of [Ni(CN)4]2-; formula of dichloridobis(en)cobalt(III)	conceptual	Y	5	Werner theory NiCl2.6H2O	OR: NiCl2.6H2O gives 2 mol AgCl; structural formula, secondary valency of Ni, IUPAC name
+2022	main	56/1/1	image	6	B	3	SA	3	First order integrated rate	First order 50% complete in 40 min; time for 90%	numerical	N			
+2022	main	56/1/1	image	7	B	3	SA	9	Amine named reactions	Illustrate Gabriel synthesis, carbylamine, Hoffmann bromamide with examples	derivation	Y	9	Amine reaction sequences	OR: identify A, B, C in two sequences (KCN/LiAlH4/HNO2 and NH3/LiAlH4/benzenesulfonyl chloride)
+2022	main	56/1/1	image	8	B	3	SA	4	Transition and lanthanoid properties	Why atomisation enthalpies high; lanthanoid separation difficult; E0 Cu positive	conceptual	Y	4	Transition elements definition	OR: define transition elements, which d-block not transition, why coloured compounds
+2022	main	56/1/1	image	9	B	3	SA	8	Identify C5H10O ketone	C5H10O gives DNP, iodoform, oxidises to ethanoic and propanoic acids; structure and products	derivation	N			
+2022	main	56/1/1	image	10	B	3	SA	0	Physisorption and chemisorption	Three differences between physisorption and chemisorption	recall	Y	0	Colloid definitions	OR: define lyophilic sol, macromolecular colloid, coagulation with examples. Surface chemistry not in chapter list so chapter 0
+2022	main	56/1/1	image	11	B	3	SA	2	Gibbs energy and conductivity	E0cell from delta G = -300 kJ for Zn/Ag+ cell; limiting molar conductivity of MgCl2 from ion values	numerical	N			Parts (a) and (b) marked 2+1 and both compulsory; (a) and (b) are not an OR
+2022	main	56/1/1	image	12	C	5	CASE	8	Carbonyl compounds passage	Passage: reactivity order to nucleophilic addition, ethanal vs propanone test, why acids lack addition, Cannizzaro product or ethylbenzene and Rosenmund products	conceptual	Y	8	Oxidation and Rosenmund reduction	OR: oxidation of ethylbenzene with KMnO4; Rosenmund reduction of benzoyl chloride. part (d) first option: acidity of alpha hydrogen and Cannizzaro of benzaldehyde
+2022	main	56/3/1	image	1	A	2	VSA	8	Reagents for carbonyl conversions	Any two: benzoyl chloride to benzaldehyde, ethanal to 3-hydroxybutanal, ethanoic acid to chloroacetic acid	recall	N			Attempt any two of three; not an OR
+2022	main	56/3/1	image	2	A	2	VSA	2	Conductivity and electrolysis	Why molar conductivity of acetic acid rises fast on dilution vs sodium acetate; effect of external potential above E0cell	conceptual	N			
+2022	main	56/3/1	image	3	A	2	VSA	9	Identify amine from C3H7NO	C3H7NO with Br2/KOH gives B; B with CHCl3/KOH and benzenesulfonyl chloride; structures A-D	derivation	N			
+2022	main	56/3/1	image	4	B	3	SA	4	Transition metal properties	Cu2+ coloured vs Zn2+ white; Mn3+/Mn2+ E0 more positive than Cr3+/Cr2+; alloy formation	conceptual	N			
+2022	main	56/3/1	image	5	B	3	SA	2	Gibbs energy and equilibrium constant	delta G and log Kc for Ni with Ag+ given E0cell 1.05 V	numerical	Y	2	Nernst equation	OR: emf of Fe/Fe2+ (0.001 M) and H+ (0.01 M)/H2 cell with E0 0.44 V
+2022	main	56/3/1	image	6	B	3	SA	5	VBT hybridisation naming ions	Hybridisation and magnetism of [CoF6]3-; IUPAC name of [CoBr2(en)2]+; ions from [Co(NH3)6]Cl2	conceptual	N			
+2022	main	56/3/1	image	7	B	3	SA	0	Adsorption and colloids	Differentiate adsorption/absorption, lyophobic/lyophilic, multimolecular/macromolecular colloids	recall	Y	0	Zeta potential and coagulation	OR: define zeta potential and coagulation; why AgNO3 added to KI gives negative sol. Surface chemistry not in chapter list so chapter 0
+2022	main	56/3/1	image	8	B	3	SA	4	Transition metal definition	Define transition metals; why Zn Cd Hg excluded; variability of oxidation states vs p-block	conceptual	N			
+2022	main	56/3/1	image	9	B	3	SA	8	Reactions of carbonyl compounds	Propanone with CH3MgBr; ethanal with excess ethanol and acid; Cannizzaro of methanal	derivation	Y	8	Acyl chloride and carboxylate reactions	OR: acetyl chloride with dimethylcadmium; Clemmensen of propanal; decarboxylation of sodium cyclohexanecarboxylate
+2022	main	56/3/1	image	10	B	3	SA	9	Amine reactivity reasons	Ammonolysis not good for pure primary amines; aniline fails Friedel-Crafts; m-nitroaniline on nitration	conceptual	N			
+2022	main	56/3/1	image	11	B	3	SA	8	Carboxylic acid strength and carbonyl tests	Stronger of FCH2COOH vs CH3COOH; boiling point order; test for benzaldehyde vs acetophenone	conceptual	Y	8	Nucleophilic addition and Fehling reagent	OR: faster nucleophilic addition acetaldehyde vs propanone; Fehling reagent composition; semicarbazone of ethanal
+2022	main	56/3/1	image	12	C	5	CASE	3	Rate law and order	Passage on rate law: temperature effect on k, order from rate=k[A]^2[B]^1/2, order vs molecularity, time for 6 g to 2 g	numerical	Y	3	Radioactive decay half life	OR: 14C half life 6930 y, sample with 75% 14C; find age
+2022	main	56/5/1	image	1	A	2	VSA	3	Rate constant units and rate law	Any two: order from unit L/mol/s, effect of tripling A in second order, integrated zero order equation	recall	N			Attempt any two of three; not an OR
+2022	main	56/5/1	image	2	A	2	VSA	8	Ranking carbonyl compounds and acids	Order of nucleophilic addition reactivity of ethanal, propanone, propanal, butanone; acid strength of substituted benzoic acids	conceptual	N			Both parts compulsory
+2022	main	56/5/1	image	3	A	2	VSA	8	Named reactions of carbonyls	Explain Wolff-Kishner reduction and Cannizzaro reaction	recall	N			Both parts compulsory
+2022	main	56/5/1	image	4	B	3	SA	3	First order graph	Plot of log[R]0/[R] vs time: order, slope, relation between k and t1/2	conceptual	N			
+2022	main	56/5/1	image	5	B	3	SA	5	Coordination compound basics	IUPAC name of K2[PdCl4]; d5 configuration for strong field; homoleptic complexes	conceptual	Y	5	Chelate effect and spectrochemical series	OR: why chelates are more stable; spectrochemical series; weak vs strong field ligand
+2022	main	56/5/1	image	6	B	3	SA	0	Coagulation and electrophoresis	Define coagulation, Hardy-Schulze rule, electrophoresis	recall	Y	0	Physisorption vs chemisorption	OR: three differences between physisorption and chemisorption. Surface chemistry not in chapter list so chapter 0
+2022	main	56/5/1	image	7	B	3	SA	4	Lanthanoid contraction and oxidation states	Two consequences of lanthanoid contraction; 3d element with most oxidation states and reason	recall	N			Parts (a) 2 marks and (b) 1 mark, both compulsory
+2022	main	56/5/1	image	8	B	3	SA	4	Transition metal properties	Cu does not displace H2; paramagnetism of transition metals; Zn Cd Hg soft	conceptual	N			
+2022	main	56/5/1	image	9	B	3	SA	9	Amine basicity and properties	pKb of aniline vs methylamine; Friedel-Crafts failure; boiling points of primary vs tertiary amines	conceptual	Y	9	Basic strength and Hinsberg reagent	OR: basic strength order of methylamines; Hinsberg reagent; role of pyridine in acylation
+2022	main	56/5/1	image	10	B	3	SA	9	Identify aniline and carbylamine	A reduced with Fe/HCl gives C6H7N (B); carbylamine test gives C; identify and write reactions	derivation	N			
+2022	main	56/5/1	image	11	B	3	SA	8	Carbonyl reactions and naming	DIBAL-H on CH3CN then NH2OH; IUPAC name of 3-bromobenzaldehyde; test for phenol vs benzoic acid	derivation	Y	8	Carbonyl conversions	OR: benzoic acid to benzaldehyde; propan-1-ol to 2-bromopropanoic acid; acetaldehyde to but-2-enal
+2022	main	56/5/1	image	12	C	5	CASE	2	Galvanic cell and conductivity	Passage on Zn-Ag cell: anode or cathode, salt bridge removal, electrolytic behaviour, Ecell=0 and conductivity dilution	conceptual	Y	2	Conductivity from molar conductivity	OR: conductivity of 1.5 M solution with molar conductivity 138.9. Figure of Zn-Ag cell with salt bridge present
+2023	main	56/2/1	text	1	A	1	MCQ	6	Elimination dehydrohalogenation	alcoholic KOH converts alkyl halide to alkene; classify reaction type	recall	N			
+2023	main	56/2/1	text	2	A	1	MCQ	5	Oxidation state in complexes	oxidation state of Fe in Fe(CO)5	numerical	N			
+2023	main	56/2/1	text	3	A	1	MCQ	9	Basicity of amines	pick strongest base among four given amines	conceptual	N			structures not readable in text
+2023	main	56/2/1	text	4	A	1	MCQ	3	Integrated first order rate law	slope of ln[R] versus time plot for first order reaction	recall	N			
+2023	main	56/2/1	text	5	A	1	MCQ	10	Protein structure	alpha-helix is a structural feature of which biomolecule	recall	N			
+2023	main	56/2/1	text	6	A	1	MCQ	6	SN1 SN2 mechanism	reaction type in which racemisation occurs	conceptual	N			
+2023	main	56/2/1	text	7	A	1	MCQ	1	Henry's law	how Henry's constant KH varies with temperature	conceptual	N			
+2023	main	56/2/1	text	8	A	1	MCQ	2	Molar conductivity vs concentration	KCl solution of given concentrations with highest molar conductivity	conceptual	N			
+2023	main	56/2/1	text	9	A	1	MCQ	7	Williamson ether synthesis	which of two ether-forming reactions with alkoxide and halide is feasible	conceptual	N			
+2023	main	56/2/1	text	10	A	1	MCQ	8	Nucleophilic addition reactivity	most reactive carbonyl among HCHO, CH3CHO, acetone, butanone	conceptual	N			
+2023	main	56/2/1	text	11	A	1	MCQ	8	Aldol condensation	which compound does not undergo aldol condensation	conceptual	N			
+2023	main	56/2/1	text	12	A	1	MCQ	3	Rate of reaction expression	rate expression in terms of d[B]/dt for 3A to 2B	conceptual	N			
+2023	main	56/2/1	text	13	A	1	MCQ	4	Catalytic activity of transition metals	property responsible for catalytic activity of d-block metals	recall	N			
+2023	main	56/2/1	text	14	A	1	MCQ	5	Naming coordination compounds	formula of dichloridobis(ethane-1,2-diamine)platinum(IV) nitrate	recall	N			
+2023	main	56/2/1	text	15	A	1	AR	1	Colligative properties	osmotic pressure colligative; proportional to molality	conceptual	N			
+2023	main	56/2/1	text	16	A	1	AR	2	Conductivity and dilution	conductivity decreases on dilution because fewer ions per volume	conceptual	N			
+2023	main	56/2/1	text	17	A	1	AR	4	Transition element definition	copper non-transition element because d orbitals completely filled	conceptual	N			
+2023	main	56/2/1	text	18	A	1	AR	6	Nucleophilic substitution haloalkanes	iodoethane substitutes more easily than chloroethane; C-I bond enthalpy lower	conceptual	N			
+2023	main	56/2/1	text	19	B	2	VSA	1	Raoult's law ideal solution	vapour pressure of equimolar mix of liquids with 120 and 160 mm Hg	numerical	N			
+2023	main	56/2/1	text	20	B	2	VSA	2	Mercury cell and conductance	reasons: mercury cell constant potential; DC not used for conductance	conceptual	Y	2	Fuel cell	OR: define fuel cell with example and advantages
+2023	main	56/2/1	text	21	B	2	VSA	3	Order of reaction	second order rate when concentration tripled; define pseudo first order with example	conceptual	N			two 1-mark parts (a),(b) not OR
+2023	main	56/2/1	text	22	B	2	VSA	5	IUPAC naming of complexes	names of [Co(NH3)5(ONO)]2+ and K2[NiCl4]	recall	Y	5	Chelate and heteroleptic complexes	OR: chelate complex and heteroleptic complex with examples
+2023	main	56/2/1	text	23	B	2	VSA	7	Named reactions phenol	equations for Reimer-Tiemann reaction and acetylation of salicylic acid	derivation	N			
+2023	main	56/2/1	text	24	B	2	VSA	8	Organic conversions	CH3CN to acetone; second conversion in two steps	derivation	N			part (b) structure not readable
+2023	main	56/2/1	text	25	B	2	VSA	10	DNA vs RNA	two differences between DNA and RNA	recall	N			
+2023	main	56/2/1	text	26	C	3	SA	7	Ether formation mechanism	mechanism of ethanol to diethyl ether at 413 K; why o-nitrophenol steam volatile	derivation	Y	7	Reactions of anisole phenol tert-alcohol	OR: anisole with CH3Cl/AlCl3, phenol oxidation, tert-butanol over Cu
+2023	main	56/2/1	text	27	C	3	SA	6	Haloalkane short concepts	any 3 of 4: C5H10 isomer, SN2 order, p-dichlorobenzene melting point, Grignard products	conceptual	N			internal choice any 3 of 4 (a)-(d)
+2023	main	56/2/1	text	28	C	3	SA	3	Arrhenius equation	first order 50% complete 30 min at 300 K and 10 min at 320 K; find Ea	numerical	N			
+2023	main	56/2/1	text	29	C	3	SA	1	Depression in freezing point	19.5 g fluoroacetic acid in 500 g water, dTf 1 K; degree of dissociation	numerical	N			
+2023	main	56/2/1	text	30	C	3	SA	5	Isomerism in complexes	geometrical isomers of [Co(en)2Cl2]2+ and optical inactivity; hybridisation and magnetism of [CoF6]3-	conceptual	N			
+2023	main	56/2/1	text	31	D	4	CASE	8	Carbonyl compounds case	acetal formation, acid vs phenol strength, Grignard reactivity order, propanal vs propanone test	conceptual	Y	8	Aldehyde reactions Tollens semicarbazide	OR (c): products with Tollens reagent and semicarbazide
+2023	main	56/2/1	text	32	D	4	CASE	10	Carbohydrates proteins vitamins	glucose pentaacetate, vitamin C storage, peptide linkage and denaturation	recall	Y	10	Anomers glycosidic linkage	OR (c): define anomers and glycosidic linkage
+2023	main	56/2/1	text	33	E	5	LA	4	d-block properties and KMnO4	reasons on Mn3+/Cr3+ E, Sc3+/Ti3+ colour, actinoid oxidation states; KMnO4 from MnO2	conceptual	Y	4	Alloys lanthanoids actinoids ionic equation	OR: alloys, Ce4+, lanthanoid vs actinoid, ionic equation
+2023	main	56/2/1	text	34	E	5	LA	9	Amines reasons and tests	nitration of aniline, basicity of 2 vs 3 amine, ammonolysis; carbylamine and Gabriel	conceptual	Y	9	Diazonium conversions Friedel-Crafts boiling point	OR: structures A,B,C, aniline Friedel-Crafts, boiling point order
+2023	main	56/2/1	text	35	E	5	LA	2	Molar conductivity and Gibbs energy	methanoic acid conductivity to molar conductivity and alpha; delta rG and log Kc for Ni/Ag cell	numerical	N			(a) 3 marks (b) 2 marks
+2023	main	56/3/1	text	1	A	1	MCQ	6	Optical isomerism enantiomers	which property is not same for enantiomers	conceptual	N			
+2023	main	56/3/1	text	2	A	1	MCQ	7	Aspirin synthesis	aspirin is obtained by acetylation of which compound	recall	N			
+2023	main	56/3/1	text	3	A	1	MCQ	8	Nucleophilic addition reactivity	order of reactivity of HCHO, CH3CHO, acetone	conceptual	N			
+2023	main	56/3/1	text	4	A	1	MCQ	9	Basicity of amines	pick strongest base among options	conceptual	N			options not readable
+2023	main	56/3/1	text	5	A	1	MCQ	10	Hydrolysis of carbohydrates	which carbohydrate gives only glucose on hydrolysis	recall	N			
+2023	main	56/3/1	text	6	A	1	MCQ	10	Vitamins	which vitamin is water soluble	recall	N			
+2023	main	56/3/1	text	7	A	1	MCQ	3	Order and units of rate	reaction order whose rate and rate constant units are same	conceptual	N			
+2023	main	56/3/1	text	8	A	1	MCQ	2	Kohlrausch law strong electrolyte	equality holding for molar conductivity as concentration approaches zero	recall	N			
+2023	main	56/3/1	text	9	A	1	MCQ	1	Azeotropes deviation from Raoult's law	azeotrope with boiling point higher than both liquids shows which deviation	conceptual	N			options partly unreadable
+2023	main	56/3/1	text	10	A	1	MCQ	1	Osmotic pressure molar mass	colligative property used to find molar mass of proteins	recall	N			
+2023	main	56/3/1	text	11	A	1	MCQ	4	Oxidation states of transition metals	configuration showing highest oxidation state	conceptual	N			
+2023	main	56/3/1	text	12	A	1	MCQ	5	Werner coordination theory ionisation	number of ions from [Ni(NH3)6]Cl2 in solution	numerical	N			
+2023	main	56/3/1	text	13	A	1	MCQ	5	Ligands	which species cannot act as ligand among CO, NH4+, NH3, H2O	conceptual	N			
+2023	main	56/3/1	text	14	A	1	MCQ	5	Stability of coordination complexes	most stable complex among oxalate, cyanide, carbonyl, aqua species	conceptual	N			
+2023	main	56/3/1	text	15	A	1	AR	3	Order and molecularity	order and molecularity always same; complex reactions slowest step	conceptual	N			
+2023	main	56/3/1	text	16	A	1	AR	2	Electrolysis of NaCl aqueous	chlorine at anode instead of oxygen; overpotential	conceptual	N			
+2023	main	56/3/1	text	17	A	1	AR	6	Nucleophilic substitution haloalkanes	iodoethane substitutes easier than chloroethane; bond energy statement	conceptual	N			
+2023	main	56/3/1	text	18	A	1	AR	4	Transition element definition	zinc not regarded as transition element; d orbitals completely filled	conceptual	N			
+2023	main	56/3/1	text	19	B	2	VSA	8	Grignard and phenol reactions	products of methanal with isopropyl MgBr and of phenol with conc HNO3; structures and names	derivation	N			also 7
+2023	main	56/3/1	text	20	B	2	VSA	3	Rate of reaction	NO2 rises 5e-3 mol/L in 10 s; rate of formation and N2O5 consumption	numerical	N			
+2023	main	56/3/1	text	21	B	2	VSA	2	Fuel cell	define fuel cell with two advantages; better coating metal for iron corrosion using E values	conceptual	Y	2	Corrosion prevention E values	OR: choose better coating of iron from E values of X and Y
+2023	main	56/3/1	text	22	B	2	VSA	10	Carbohydrates storage and polysaccharides	storage of carbohydrates in animals; starch vs cellulose structure	recall	Y	10	Peptide glycosidic nucleoside nucleotide	OR: peptide vs glycosidic linkage; nucleoside vs nucleotide
+2023	main	56/3/1	text	23	B	2	VSA	8	Reactivity of carbonyl compounds	carboxylic carbon less electrophilic; propanal vs propanone reactivity with HCN	conceptual	N			
+2023	main	56/3/1	text	24	B	2	VSA	9	Named reactions amines	equations for carbylamine reaction and Gabriel phthalimide synthesis	derivation	N			
+2023	main	56/3/1	text	25	B	2	VSA	1	Solubility of gases and colligative	aquatic animals prefer cold water; salt clears snow on roads	conceptual	N			
+2023	main	56/3/1	text	26	C	3	SA	7	Reaction mechanism of alcohols and phenol	mechanism of an alcohol/phenol reaction (equation unreadable)	derivation	Y	7	Phenol from cumene	reaction in part (a) not readable; OR: preparation of phenol from cumene
+2023	main	56/3/1	text	27	C	3	SA	9	Amines reaction sequences	structures A, B, C in two reaction sequences from nitrile and bromide	derivation	Y	9	Amine conversions	OR: aniline to p-bromoaniline, ethanoic acid to methanamine, butanenitrile to butylamine
+2023	main	56/3/1	text	28	C	3	SA	1	Abnormal molar mass association	0.3 g acetic acid in 30 g benzene gives 0.45 K depression; percent dimerisation	numerical	N			
+2023	main	56/3/1	text	29	C	3	SA	3	Arrhenius equation temperature effect	rate doubles from 27 to 37 C; find Ea	numerical	N			
+2023	main	56/3/1	text	30	C	3	SA	10	Glucose reactions	products of D-glucose with HI, conc HNO3, bromine water, HCN; any three	derivation	N			internal choice any 3 of 4
+2023	main	56/3/1	text	31	D	4	CASE	6	Haloalkane SN1 SN2 case	reaction of bromobenzene with Mg, faster SN1 pairs, preparation of iodobutane, products of two reactions	conceptual	Y	6	Finkelstein and alkene preparations	part (i) not readable; (iii) has OR
+2023	main	56/3/1	text	32	D	4	CASE	5	Coordination compounds case	ionisation isomer, secondary valency of Ni, VBT geometry and magnetism, low spin tetrahedral reasons	conceptual	Y	5	VBT inner outer orbital complexes	part (ii) name of isomer not readable; (iii) has OR
+2023	main	56/3/1	text	33	E	5	LA	4	d-block properties and KMnO4	complex formation, Mn E values, Cu+ unstable, KMnO4 from pyrolusite	conceptual	Y	4	Identify metals and misch metal	OR: only one oxidation state metal, strong reductant, balance equations, misch metal
+2023	main	56/3/1	text	34	E	5	LA	8	Carbonyl compound structures and named reactions	structures of C5H10O isomers by tests, Wolff-Kishner, HVZ	derivation	Y	8	Benzoic acid conversions and acidity order	OR: convert to benzoic acid, order acid strength and carbonyl reactivity
+2023	main	56/3/1	text	35	E	5	LA	2	Nernst equation and Kohlrausch law	emf of Zn/H+ cell at 25 C; Kohlrausch law and conductivity on dilution	numerical	N			(a) 3 marks (b) 2 marks
+2023	main	56/4/1	text	1	A	1	MCQ	1	Van't Hoff factor association	van't Hoff factor for a solute that completely tetramerises in organic solvent	numerical	N			
+2023	main	56/4/1	text	2	A	1	MCQ	3	Half-life of zero order reaction	expression for half-life of a zero order reaction	recall	N			
+2023	main	56/4/1	text	3	A	1	MCQ	10	Glucose structure anomers	identify structure of alpha-D-glucose from options	recall	N			structures not readable
+2023	main	56/4/1	text	4	A	1	MCQ	4	Group 12 elements not transition	Zn, Cd, Hg ions with full d orbitals are not transition metals	conceptual	N			
+2023	main	56/4/1	text	5	A	1	MCQ	5	Isomerism in coordination compounds	[Co(NH3)5NO3]SO4 and [Co(NH3)5SO4]NO3 show which isomerism	conceptual	N			
+2023	main	56/4/1	text	6	A	1	MCQ	6	Elimination Saytzeff rule	main product of 1-phenyl-2-chloropropane with alcoholic KOH	conceptual	N			
+2023	main	56/4/1	text	7	A	1	MCQ	7	Cleavage of ethers with HI	product of diethyl ether heated with excess HI	recall	N			
+2023	main	56/4/1	text	8	A	1	MCQ	9	Reduction of nitriles	ethanenitrile reduced with Na and alcohol gives which amine	recall	N			
+2023	main	56/4/1	text	9	A	1	MCQ	2	Faraday's laws	Faradays needed to reduce 1 mol MnO4- to Mn2+	numerical	N			
+2023	main	56/4/1	text	10	A	1	MCQ	3	Order from rate data	concentration four times gives rate sixteen times; find order	numerical	N			
+2023	main	56/4/1	text	11	A	1	MCQ	10	Hydrolysis of carbohydrates	which carbohydrate gives only glucose on hydrolysis	recall	N			
+2023	main	56/4/1	text	12	A	1	MCQ	10	Vitamins deficiency diseases	deficiency of which vitamin causes pernicious anaemia	recall	N			
+2023	main	56/4/1	text	13	A	1	MCQ	8	Aldol condensation	name of reaction of benzaldehyde with acetone giving benzalacetone	recall	N			
+2023	main	56/4/1	text	14	A	1	MCQ	5	Oxidation state in complexes	complex whose central atom is in +3 state	numerical	N			
+2023	main	56/4/1	text	15	A	1	AR	1	Depression in freezing point	NaCl in water lowers freezing point; vapour pressure lowering reason	conceptual	N			
+2023	main	56/4/1	text	16	A	1	AR	2	Molar conductivity of weak electrolytes	sharp fall of molar conductivity on dilution for weak electrolyte	conceptual	N			
+2023	main	56/4/1	text	17	A	1	AR	4	Lanthanoid contraction	Zr and Hf have almost identical radii	conceptual	N			
+2023	main	56/4/1	text	18	A	1	AR	9	Protection of amino group aniline	acetylation allows monobromination of aniline	conceptual	N			
+2023	main	56/4/1	text	19	B	2	VSA	6	Dehydrohalogenation alkene structures	alkyl halide C6H13Cl gives two alkenes both hydrogenating to 2,3-dimethylbutane; give structures	derivation	N			
+2023	main	56/4/1	text	20	B	2	VSA	1	Azeotropes deviation from Raoult's law	type of deviation by ethanol-acetone mixture	conceptual	Y	1	Azeotrope definition and types	part (a) wording damaged; OR: define azeotrope and type formed by negative deviation
+2023	main	56/4/1	text	21	B	2	VSA	2	Batteries and cells	name cell used in Apollo, automobiles, hearing aids, and non-steady transistors cell	recall	N			
+2023	main	56/4/1	text	22	B	2	VSA	3	Arrhenius equation	log k = 23.6 - 2e4/T for N2O5 first order; find Ea	numerical	N			
+2023	main	56/4/1	text	23	B	2	VSA	7	Mechanism hydration of alkene	mechanism of acid catalysed hydration of ethene to ethanol	derivation	N			
+2023	main	56/4/1	text	24	B	2	VSA	8	Reactions of carbonyl compounds	products of reaction with NaOH and semicarbazide	derivation	Y	8	Organic conversions benzoic acid	part (a) reactant structures not readable; OR: toluene to benzoic acid, benzaldehyde to 1-phenylethanol
+2023	main	56/4/1	text	25	B	2	VSA	5	IUPAC naming of complexes	names of [Co(NH3)4Cl(NO2)]Cl and [PtCl2(en)2]2+	recall	N			
+2023	main	56/4/1	text	26	C	3	SA	7	Alcohols and phenols reactions	hydroboration-oxidation, a product, why p-nitrophenol more acidic than phenol	conceptual	Y	7	Phenol reactions and Williamson elimination	OR: phenol with conc HNO3, Reimer-Tiemann, CH3ONa with tert-butyl bromide
+2023	main	56/4/1	text	27	C	3	SA	6	Haloalkane reactivity reasons	benzyl chloride SN1, racemic butan-2-ol inactive, chloroform storage	conceptual	N			
+2023	main	56/4/1	text	28	C	3	SA	5	Coordination compounds short concepts	any 3 of 4: hybridisation of [Fe(CN)6]3-, isomers of [PtCl2(en)2]2+, magnetism of Ni complexes, ambidentate isomerism	conceptual	N			internal choice any 3 of 4
+2023	main	56/4/1	text	29	C	3	SA	1	Abnormal molar mass association	benzoic acid dimer in benzene, 6.1 g in 100 mL, 6.5 atm at 27 C; percent association	numerical	N			
+2023	main	56/4/1	text	30	C	3	SA	3	First order rate constant from pressure	total pressure data for decomposition of C2H5Cl at constant volume; find k	numerical	N			
+2023	main	56/4/1	text	31	D	4	CASE	10	Carbohydrates and proteins case	glycosidic vs peptide linkage, essential amino acids, secondary structure forces	recall	Y	10	Denaturation of proteins	OR (iii): define denaturation with example
+2023	main	56/4/1	text	32	D	4	CASE	9	Amines case	pKb order, nitration of aniline, structures from reactions of amine, complete reactions	conceptual	Y	9	Amine reactions	choice present in one sub-part; text partly unreadable
+2023	main	56/4/1	text	33	E	5	LA	2	Nernst equation and conductivity	emf of Al/Ni cell at 298 K; why Lambda0 of weak electrolyte cannot be extrapolated	numerical	Y	2	Molar conductivity of NH4Cl and half-cell potential	OR: conductivity and alpha of 0.1 M NH4Cl; half-cell potential
+2023	main	56/4/1	text	34	E	5	LA	4	d-block properties and KMnO4	Zn2+ vs Ni2+ colour, Cr2+ reductant, catalysis, MnO4- oxidising action	conceptual	Y	4	Oxometal anions K2Cr2O7 pH lanthanoids	OR: five short recall parts on oxometal anions, pH on dichromate, Cu+, Ce4+, anomalous configuration
+2023	main	56/4/1	text	35	E	5	LA	8	Carbonyl compounds short parts	DNP hydrazone of benzaldehyde, stronger acid, Rosenmund, acidity of alpha-H, test benzaldehyde vs benzoic acid	conceptual	N			five 1-mark parts, no OR
+2023	main	56/5/1	text	1	A	1	MCQ	6	Chirality chiral centre	molecule whose chiral centre is correctly marked with asterisk	conceptual	N			
+2023	main	56/5/1	text	2	A	1	MCQ	7	Oxidation of alcohols	which alcohol will not undergo oxidation (tertiary alcohol)	conceptual	N			
+2023	main	56/5/1	text	3	A	1	MCQ	2	Electrochemical cell EMF	voltaic cell from Fe2+/Fe and Sn couples; which is oxidised and cell voltage	numerical	N			
+2023	main	56/5/1	text	4	A	1	MCQ	2	Electrolysis of brine	two half reactions most likely during electrolysis of concentrated brine	conceptual	N			
+2023	main	56/5/1	text	5	A	1	MCQ	4	Catalytic activity of transition metals	property enabling transition metals to act as catalysts	recall	N			
+2023	main	56/5/1	text	6	A	1	MCQ	4	Structure of dichromate ion	which Cr-O bonds are equivalent in length in dichromate	conceptual	N			
+2023	main	56/5/1	text	7	A	1	MCQ	1	Raoult's law deviations	1 mol A and 2 mol B give total pressure 40 torr (pure 45 and 30); type of solution	numerical	N			
+2023	main	56/5/1	text	8	A	1	MCQ	9	Reduction of nitrobenzene	which reagent is poor choice for reducing nitrobenzene to aniline	recall	N			
+2023	main	56/5/1	text	9	A	1	MCQ	1	Molal elevation constant	effect of doubling molality on Kb	conceptual	N			
+2023	main	56/5/1	text	10	A	1	MCQ	10	Sucrose hydrolysis inversion	hydrolysis of sucrose is called what	recall	N			
+2023	main	56/5/1	text	11	A	1	MCQ	8	Acidic strength of acids	compound with lowest pKa among options	conceptual	N			options not readable; chapter 8 or 7 uncertain
+2023	main	56/5/1	text	12	A	1	MCQ	2	Fuel cells	cell used in Apollo space programme	recall	N			
+2023	main	56/5/1	text	13	A	1	MCQ	3	Order from initial rate data	orders with respect to A and B from three experiments	numerical	N			
+2023	main	56/5/1	text	14	A	1	MCQ	5	Magnetic moment of complexes	spin-only magnetic moment of [NiCl4]2-	numerical	N			
+2023	main	56/5/1	text	15	A	1	AR	10	Peptide bonds and proteins	proteins as polymers of amino acids; tetrapeptide with 4 peptide bonds	conceptual	N			
+2023	main	56/5/1	text	16	A	1	AR	3	Zero order reaction units	units of rate constant and rate same for zero order	conceptual	N			
+2023	main	56/5/1	text	17	A	1	AR	8	Hell-Volhard-Zelinsky halogenation	acetic acid but not formic acid halogenated with red P and Cl2	conceptual	N			
+2023	main	56/5/1	text	18	A	1	AR	5	Isomerism in complexes	trans [CrCl2(ox)2]3- shows optical isomerism	conceptual	N			
+2023	main	56/5/1	text	19	B	2	VSA	2	Gibbs energy and Faraday's law	signs of E and delta G for spontaneous reaction; Faraday's first law	recall	Y	2	Nernst equation emf of cell	OR: emf of a cell at 298 K given E cell 0.44 V
+2023	main	56/5/1	text	20	B	2	VSA	3	Temperature effect on rate constant	effect of rising temperature on k and Ea	conceptual	N			
+2023	main	56/5/1	text	21	B	2	VSA	5	Ligands and linkage isomers	species that cannot be ligand; IUPAC name of linkage isomer of nitro cobalt complex	recall	N			two 1-mark parts
+2023	main	56/5/1	text	22	B	2	VSA	6	Physical properties of dichlorobenzenes	ortho has higher boiling point but para higher melting point	conceptual	N			
+2023	main	56/5/1	text	23	B	2	VSA	7	Phenol vs cyclohexanol	why phenol more acidic; one test to distinguish	conceptual	N			
+2023	main	56/5/1	text	24	B	2	VSA	9	Aniline properties and conversions	zwitterion of sulphanilic acid, control of NH2 activation	conceptual	Y	9	Amine conversions	OR: complete a reaction; bromoethane to propanamine
+2023	main	56/5/1	text	25	B	2	VSA	10	Glucose reactions	glucose with HCN; which group is confirmed	recall	N			
+2023	main	56/5/1	text	26	C	3	SA	3	Rate of reaction and half-life	rate of reaction from N2O5 disappearance; derive t99% = 2 t90%	derivation	N			(a) 1 mark (b) 2 marks
+2023	main	56/5/1	text	27	C	3	SA	5	Crystal field theory and Ni complexes	d5 ion configuration with strong field ligand; Ni(CO)4 and [Ni(CN)4]2- diamagnetic	conceptual	N			(a) 1 mark (b) 2 marks
+2023	main	56/5/1	text	28	C	3	SA	9	Sandmeyer reaction and basicity	Sandmeyer equation; (CH3)2NH more basic than (CH3)3N	conceptual	N			(a) 1 mark (b) 2 marks
+2023	main	56/5/1	text	29	C	3	SA	10	Biomolecules reasons	any 3 of 4: glucose pentaacetate and NH2OH, amino acids as salts, water soluble vitamins, DNA complementary strands	conceptual	N			internal choice any 3 of 4
+2023	main	56/5/1	text	30	C	3	SA	7	Phenols and alcohols	C-O bond length in phenol, boiling point order, phenol from anisole	conceptual	Y	7	Mechanism and hydroboration oxidation	OR: mechanism of a reaction (not readable); hydroboration oxidation example
+2023	main	56/5/1	text	31	D	4	CASE	6	Nucleophilic substitution solvent case	racemisation in SN1, polarity of ethanol, SN2 reactivity pairs	conceptual	Y	6	SN1 reactivity order	OR (c): increasing SN1 reactivity of two sets of bromoalkanes
+2023	main	56/5/1	text	32	D	4	CASE	2	Conductivity of KCl case	conductivity fall with dilution, degree of dissociation from Lambda0 150, HCl vs KCl molar conductivity	numerical	Y	2	Conductivity of acetic acid vs KCl	OR (c): similarity and difference using CH3COOH instead of KCl
+2023	main	56/5/1	text	33	E	5	LA	1	Colligative properties	NaCl vs glucose boiling point, mass of X lowering vapour pressure to 90%, Tb elevation by MgCl2	numerical	Y	1	Van't Hoff factor osmotic pressure sulphur formula	OR: van't Hoff factor of ethanoic acid, osmotic pressure of K2SO4, formula of sulphur
+2023	main	56/5/1	text	34	E	5	LA	8	Aldehydes ketones reactions	Cannizzaro reaction, boiling points vs acids, identify C5H8O2 compound from tests	derivation	Y	8	Tests alpha hydrogen ester identification	OR: test ethanal vs ethanoic acid, acidity of alpha-H, identify ester A, B and C
+2023	main	56/5/1	text	35	E	5	LA	4	Lanthanoids actinoids and d-block trends	actinoid chemistry complicated, disproportionation reaction, melting points of 3d metals graph	conceptual	N			
+2023	compartment	56/C/1	text	1	A	1	MCQ	7	Acidity of phenols	compound more acidic than phenol among nitrophenol, ethanol, cresol, methoxyphenol	conceptual	N			
+2023	compartment	56/C/1	text	2	A	1	MCQ	6	Finkelstein reaction halogen exchange	identify halogen exchange reaction with NaI in dry acetone	recall	N			
+2023	compartment	56/C/1	text	3	A	1	MCQ	4	Lanthanoid oxidation states	most common oxidation state of lanthanoids	recall	N			
+2023	compartment	56/C/1	text	4	A	1	MCQ	3	Order of reaction rate change	second order reaction, concentration halved; effect on rate	numerical	N			
+2023	compartment	56/C/1	text	5	A	1	MCQ	2	Strong vs weak electrolytes dilution	molar conductivity of X rises 25 times, Y 1.5 times; which is stronger electrolyte	conceptual	N			
+2023	compartment	56/C/1	text	6	A	1	MCQ	3	Units of rate constant	unit of rate constant for zero order reaction	recall	N			
+2023	compartment	56/C/1	text	7	A	1	MCQ	9	Basic strength of amines	decreasing order of basic strength of three given amine compounds	conceptual	N			structures not readable
+2023	compartment	56/C/1	text	8	A	1	MCQ	5	Isomerism in coordination compounds	isomerism shown by [Co(NH3)5Br]SO4 and its pair	conceptual	N			
+2023	compartment	56/C/1	text	9	A	1	MCQ	8	Major product of reaction	major product among ethanal, propanol, ethanol, propanal from a reaction	conceptual	N			reaction not readable; chapter uncertain
+2023	compartment	56/C/1	text	10	A	1	MCQ	8	Distinguishing tests carbonyls	test to distinguish pentan-2-one from pentan-3-one (iodoform)	recall	N			
+2023	compartment	56/C/1	text	11	A	1	MCQ	9	Hoffmann bromamide degradation	identify the Hoffmann bromamide degradation reaction	recall	N			
+2023	compartment	56/C/1	text	12	A	1	MCQ	3	Molecularity of steps	H2O2 decomposition with iodide in two steps; molecularity of each step	conceptual	N			
+2023	compartment	56/C/1	text	13	A	1	MCQ	5	Oxidation state in complexes	oxidation state of central metal in [Co(NH3)4(H2O)2]Cl3	numerical	N			
+2023	compartment	56/C/1	text	14	A	1	MCQ	2	Galvanic to electrolytic cell	condition when galvanic cell acts as electrolytic cell	conceptual	N			
+2023	compartment	56/C/1	text	15	A	1	AR	7	Nitration of phenol	phenol gives 2,4,6-trinitrophenol; OH group meta-directing claim	conceptual	N			
+2023	compartment	56/C/1	text	16	A	1	AR	10	Optical activity of glucose	D(+)-glucose is dextrorotatory	conceptual	N			
+2023	compartment	56/C/1	text	17	A	1	AR	4	Transition element definition	Zn, Cd, Hg not regarded as transition elements	conceptual	N			
+2023	compartment	56/C/1	text	18	A	1	AR	9	Diazonium salt stability	benzene diazonium salt stable and storable	conceptual	N			
+2023	compartment	56/C/1	text	19	B	2	VSA	3	Arrhenius equation	rate quadruples from 293 K to 313 K; find Ea	numerical	N			
+2023	compartment	56/C/1	text	20	B	2	VSA	10	Nucleic acids and vitamins	common bases of DNA and RNA; vitamin deficiencies causing bone deformity and pernicious anaemia	recall	Y	10	Amino acids amphoteric glucose oxime	OR: amphoteric behaviour of amino acids; glucose with hydroxylamine
+2023	compartment	56/C/1	text	21	B	2	VSA	7	Alcohol reactions with KI	structure of chloroethylcyclohexane; why H2SO4 not used with KI and alcohols	conceptual	Y	6	Boiling points ambident nucleophile	first part also chapter 6; OR: boiling point order of chloroalkanes; ambident nucleophile
+2023	compartment	56/C/1	text	22	B	2	VSA	5	Colour and naming of complexes	why [Ti(H2O)6]3+ coloured; IUPAC name of given complex	conceptual	N			also 4; complex structure not readable
+2023	compartment	56/C/1	text	23	B	2	VSA	2	Corrosion and mercury cell	why iron pipes coated with zinc; mercury cell constant voltage	conceptual	N			
+2023	compartment	56/C/1	text	24	B	2	VSA	3	Half-life and pseudo first order	k and t1/2 of zero order; define pseudo first order with example	recall	N			
+2023	compartment	56/C/1	text	25	B	2	VSA	8	Acid strength and HVZ	pKa of ClCH2COOH vs CH3COOH; Hell-Volhard-Zelinsky equation	conceptual	N			
+2023	compartment	56/C/1	text	26	C	3	SA	7	Alcohols and ethers reactions	equations: hydration of propene, ethyl bromide with sodium ethoxide, dimethyl ether with HI	derivation	N			
+2023	compartment	56/C/1	text	27	C	3	SA	5	Valence bond theory	hybridisation, shape, magnetism, spin type of [Co(NH3)6]3+	conceptual	N			
+2023	compartment	56/C/1	text	28	C	3	SA	1	Van't Hoff factor and osmotic pressure	i for acetic acid dimerisation in benzene; molar mass of protein from osmotic pressure	numerical	N			(a) 1 mark (b) 2 marks
+2023	compartment	56/C/1	text	29	C	3	SA	9	Amines reasons	any 3 of 4: Fe/HCl reduction, solubility of amines, pyridine in acylation, nitration of aniline	conceptual	N			internal choice any 3 of 4
+2023	compartment	56/C/1	text	30	C	3	SA	6	Haloalkane concepts	SN1 of tertiary halides, enantiomers, chloroform storage	conceptual	Y	6	Dehydrohalogenation SN2 chlorobenzene reactivity	OR: major alkene from 2-bromopentane, faster SN2 pair, chlorobenzene unreactive
+2023	compartment	56/C/1	text	31	D	4	CASE	10	Carbohydrates case	linkage in polysaccharides, hydrolysis of sucrose, amylose vs amylopectin	recall	Y	10	Reducing sugars sucrose inversion	OR (c): reducing sugars; sucrose dextrorotatory but hydrolysate laevorotatory
+2023	compartment	56/C/1	text	32	D	4	CASE	1	Raoult's law and non-ideal solutions case	volume contraction on mixing, positive deviation pairs, glucose solution vapour pressure mole fraction	conceptual	Y	1	Elevation of boiling point NaCl vs methanol	OR (c): NaCl raises and methanol lowers boiling point
+2023	compartment	56/C/1	text	33	E	5	LA	2	Nernst equation Gibbs energy	emf of Cu-Mg cell, delta G and Kc relation	numerical	Y	2	Faraday electricity and log Kc	text partly unreadable; OR: Faradays for 40 g Al; log Kc for Zn/Cu reaction
+2023	compartment	56/C/1	text	34	E	5	LA	8	Identification of carbonyl compounds	A to B by Rosenmund then Cannizzaro; test to distinguish B from propanone	derivation	Y	8	Ethanol oxidation aldol	OR: C2H6O to PCC product, aldol and oxidation sequence
+2023	compartment	56/C/1	text	35	E	5	LA	4	d and f block short parts	actinoid chemistry, Mn3+/Mn2+ E, complex formation, KMnO4 with Fe2+, magnetic moment	conceptual	N			five 1-mark parts; also 5 for complex formation
+2024	main	56/1/1	text	1	A	1	MCQ	4	Ionisation enthalpy transition metals	first row element with highest third ionisation enthalpy	conceptual	N			
+2024	main	56/1/1	text	2	A	1	MCQ	7	Oxidation of alcohols	compound giving a ketone on oxidation with chromic anhydride	conceptual	N			structures not readable
+2024	main	56/1/1	text	3	A	1	MCQ	10	Components of DNA	third component of DNA besides deoxyribose and base	recall	N			
+2024	main	56/1/1	text	4	A	1	MCQ	1	Van't Hoff factor association	van't Hoff factor for electrolyte undergoing association	conceptual	N			
+2024	main	56/1/1	text	5	A	1	MCQ	3	Rate law differential form	differential rate equation for X + 2Y to P	conceptual	N			options not readable
+2024	main	56/1/1	text	6	A	1	MCQ	6	SN1 reactivity	compound undergoing SN1 reaction most rapidly	conceptual	N			structures not readable
+2024	main	56/1/1	text	7	A	1	MCQ	8	Reactions of carboxylic acids	product of acetic acid with PCl5	recall	N			
+2024	main	56/1/1	text	8	A	1	MCQ	8	Cyanohydrin formation	formation of cyanohydrin from aldehyde is which reaction type	recall	N			
+2024	main	56/1/1	text	9	A	1	MCQ	3	Arrhenius plot	slope and intercept of log k versus 1/T plot	recall	N			
+2024	main	56/1/1	text	10	A	1	MCQ	7	Williamson ether synthesis	alkyl halide with sodium alkoxide forming ether is named	recall	N			
+2024	main	56/1/1	text	11	A	1	MCQ	7	Dehydration of alcohols	order of ease of dehydration with conc H2SO4	conceptual	N			structures not readable
+2024	main	56/1/1	text	12	A	1	MCQ	10	Cyclic structure of glucose	functional groups of glucose forming pyranose hemiacetal	recall	N			
+2024	main	56/1/1	text	13	A	1	AR	1	Depression in freezing point	NaCl in water lowers freezing point due to dissociation	conceptual	N			
+2024	main	56/1/1	text	14	A	1	AR	4	Lanthanoid contraction	separation of Zr and Hf difficult due to similar radii	conceptual	N			
+2024	main	56/1/1	text	15	A	1	AR	8	Acidity of carboxylic acids	pKa of ethanoic acid vs chloroethanoic acid; -I effect	conceptual	N			
+2024	main	56/1/1	text	16	A	1	AR	9	Basicity of aniline	aniline stronger base than ammonia; resonance claim	conceptual	N			
+2024	main	56/1/1	text	17	B	2	VSA	2	Nernst equation electrode potential	potential of iron electrode with 0.01 M Fe2+	numerical	N			
+2024	main	56/1/1	text	18	B	2	VSA	3	Molecularity	define molecularity; condition where bimolecular reaction is first order	conceptual	N			
+2024	main	56/1/1	text	19	B	2	VSA	10	Glucose reactions	products of D-glucose with HI and conc HNO3	derivation	N			
+2024	main	56/1/1	text	20	B	2	VSA	6	Haloalkane reactions and reasons	monohalo products of two reactions	derivation	Y	6	Grignard anhydrous and KOH aqueous vs alcoholic	reactions in part (a) not readable; OR: Grignard under anhydrous conditions; alkyl halide with aqueous vs alcoholic KOH
+2024	main	56/1/1	text	21	B	2	VSA	8	Reduction reactions of carbonyls	Clemmensen reduction of butanone; Cannizzaro of benzaldehyde	derivation	N			
+2024	main	56/1/1	text	22	C	3	SA	2	Conductivity cell constant	cell with KCl 100 ohm and AgNO3 90 ohm; conductivity and molar conductivity	numerical	N			
+2024	main	56/1/1	text	23	C	3	SA	3	Initial rate data order	2NO + Br2 rate data; orders, k, rate at given concentrations	numerical	N			
+2024	main	56/1/1	text	24	C	3	SA	5	Coordination compound formula and isomerism	formula of K tetrahydroxidozincate, conductivity order, isomerism types	conceptual	N			
+2024	main	56/1/1	text	25	C	3	SA	6	Haloalkane short parts	allylic halide, reactivity of chlorobenzene vs trinitrochlorobenzene, lowest boiling isomer of C4H9Cl	conceptual	N			
+2024	main	56/1/1	text	26	C	3	SA	7	Mechanism of alcohol dehydration	mechanism ethanol to ethene at 443 K; products of hydroboration of butene and another reaction	derivation	N			(a) 1 mark (b) 2 marks
+2024	main	56/1/1	text	27	C	3	SA	10	Biomolecules short answers	any 3 of 4: peptide linkage, DNA bonds, polysaccharide, vitamins examples	recall	N			internal choice any 3 of 4
+2024	main	56/1/1	text	28	C	3	SA	8	Identification of organic compounds	ester C6H12O2 reduced by LiAlH4; identify A to F via PCC, aldol, acid mass 60	derivation	N			
+2024	main	56/1/1	text	29	D	4	CASE	2	Batteries and fuel cells case	primary vs secondary batteries, mercury cell constant potential, lead storage recharging	conceptual	Y	2	Advantages of fuel cells	OR (c): two advantages of fuel cells
+2024	main	56/1/1	text	30	D	4	CASE	5	Crystal field theory case	crystal field splitting energy, colour of [Ti(H2O)6]3+, paramagnetism of Cr and Ni complexes	conceptual	Y	5	Inner vs outer orbital complexes	OR (c): [Fe(CN)6]3- inner orbital vs [Fe(H2O)6]3+ outer orbital
+2024	main	56/1/1	text	31	E	5	LA	1	Solutions colligative properties	Henry constant CO2 vs O2, blood cells in saline, boiling point of 60 percent ionised A2B3	numerical	Y	1	Vapour phase mole fraction osmotic pressure	OR: mole fraction of B in vapour; define colligative property; NaCl vs glucose isotonic
+2024	main	56/1/1	text	32	E	5	LA	9	Amines short questions	any five of seven: sulphonamide solubility, Friedel-Crafts, tests, Gabriel, conversions, reaction sequences	conceptual	N			internal choice any 5 of 7
+2024	main	56/1/1	text	33	E	5	LA	4	d-block properties and reactions	low melting of Zn Cd Hg, Cr2+ and Mn3+, E of Cu2+/Cu, balance equations	conceptual	Y	4	Short recall parts d and f block	OR: five 1-mark parts on Cu chlorides, f-block configuration, colour, dichromate, catalysis
+2024	main	56/2/1	text	1	A	1	MCQ	4	Preparation of potassium manganate	product when MnO2 is fused with KOH in air	recall	N			
+2024	main	56/2/1	text	2	A	1	MCQ	5	Ligands denticity	EDTA4- is example of which type of ligand	recall	N			
+2024	main	56/2/1	text	3	A	1	MCQ	5	Chelate complexes	which ligand forms chelate complex	recall	N			options not readable
+2024	main	56/2/1	text	4	A	1	MCQ	6	Hybridisation in haloalkanes aryl halides	compound with sp2 carbon bonded to halogen	conceptual	N			structures not readable
+2024	main	56/2/1	text	5	A	1	MCQ	8	Acidity of acids	most acidic compound among options	conceptual	N			structures not readable; chapter 7 or 8 uncertain
+2024	main	56/2/1	text	6	A	1	MCQ	7	Cleavage of ethers with HI	products of anisole with HI	recall	N			
+2024	main	56/2/1	text	7	A	1	MCQ	7	Dehydration of ethanol	product of ethanol heated with conc H2SO4 at 413 K	recall	N			
+2024	main	56/2/1	text	8	A	1	MCQ	1	Azeotropes deviation from Raoult's law	azeotrope with boiling point lower than either liquid shows which deviation	conceptual	N			
+2024	main	56/2/1	text	9	A	1	MCQ	1	Relative lowering of vapour pressure	RLVP 0.0225 of aqueous solution; mole fraction of solute	numerical	N			
+2024	main	56/2/1	text	10	A	1	MCQ	2	Electrolysis of NaCl solution	product at cathode and anode during electrolysis of aqueous NaCl	conceptual	N			
+2024	main	56/2/1	text	11	A	1	MCQ	3	Effect of catalyst	catalyst alters which quantity of the reaction	conceptual	N			
+2024	main	56/2/1	text	12	A	1	MCQ	3	Order of elementary reaction	order of an elementary reaction from its equation	conceptual	N			options partly unreadable
+2024	main	56/2/1	text	13	A	1	AR	9	Gabriel phthalimide synthesis	aliphatic primary amines via Gabriel; nucleophilic substitution by phthalimide anion	conceptual	N			
+2024	main	56/2/1	text	14	A	1	AR	10	Nucleic acids DNA bases	uracil present in DNA; DNA self-replication	conceptual	N			
+2024	main	56/2/1	text	15	A	1	AR	9	Stability of diazonium salts	aromatic diazonium more stable than aliphatic; resonance	conceptual	N			
+2024	main	56/2/1	text	16	A	1	AR	9	Basicity of substituted anilines	p-nitroaniline weaker base than p-toluidine	conceptual	N			
+2024	main	56/2/1	text	17	B	2	VSA	1	Isotonic solutions	6 percent glucose isotonic with 2.5 percent unknown substance; find molar mass	numerical	N			
+2024	main	56/2/1	text	18	B	2	VSA	3	First order integrated rate law	k = 1.25e-3 per s; time for 5 g to become 2.5 g	numerical	N			
+2024	main	56/2/1	text	19	B	2	VSA	4	Lanthanoid and actinoid contraction	lanthanoid contraction and actinoid contraction comparison	conceptual	Y	4	Enthalpy of atomisation	OR: high enthalpy of atomisation of transition metals; lowest in 3d series
+2024	main	56/2/1	text	20	B	2	VSA	6	SN2 reactivity and products	which compound of a pair undergoes SN2 faster; major product of a reaction	conceptual	N			structures not readable
+2024	main	56/2/1	text	21	B	2	VSA	10	Protein denaturation and invert sugar	define denaturation of protein and invert sugar	recall	N			
+2024	main	56/2/1	text	22	C	3	SA	9	Amine reaction sequences	structures A, B, C: ethyl bromide with KCN route; Fe/HCl, diazotisation, ethanol route	derivation	N			
+2024	main	56/2/1	text	23	C	3	SA	8	Named reactions carbonyls	Wolff-Kishner reduction, decarboxylation, Cannizzaro reaction	derivation	N			
+2024	main	56/2/1	text	24	C	3	SA	7	Preparation of phenols and derivatives	any 3 of 4: phenol from chlorobenzene, salicylaldehyde, methoxyacetophenone, picric acid	derivation	N			internal choice any 3 of 4
+2024	main	56/2/1	text	25	C	3	SA	6	Aryl halide and haloalkane reasons	chlorine ortho/para directing, racemic mixture inactive, allyl chloride hydrolysis	conceptual	N			
+2024	main	56/2/1	text	26	C	3	SA	1	Raoult's law electrolyte	vapour pressure of solution with 1 mol AB in 50 mol solvent, solvent 100 mm Hg at 283 K	numerical	N			
+2024	main	56/2/1	text	27	C	3	SA	2	Nernst equation	emf of given electrochemical cell	numerical	N			cell details not readable
+2024	main	56/2/1	text	28	C	3	SA	3	Arrhenius activation energy	rate triples from 17 to 27 C; find Ea	numerical	N			
+2024	main	56/2/1	text	29	D	4	CASE	10	Carbohydrates glucose case	reducing sugars, classify monosaccharides and disaccharides, glycogen as animal starch	recall	Y	10	Anomers and Br2 water test	OR (c): glucose isomers differing at C-1; group detected by Br2 water
+2024	main	56/2/1	text	30	D	4	CASE	4	Transition metals case	basis of Cu being transition and Zn not, variable oxidation states, irregular E values	conceptual	Y	4	Cr2+ reducing Mn3+ oxidising	OR (c): d4 species Cr2+ and Mn3+; ionic equation
+2024	main	56/2/1	text	31	E	5	LA	5	Coordination compounds short parts	any five of seven: CFSE relation, IUPAC name, VBT geometry, isomerism, d4 high/low spin, heteroleptic, optical isomers	conceptual	N			internal choice any 5 of 7
+2024	main	56/2/1	text	32	E	5	LA	8	Aldehydes ketones reactions and tests	reasons on carbonyls, alpha H acidity, reactivity order, products, test ethanoic acid vs ethanal	conceptual	Y	8	DNP derivative HCN reactivity Grignard tests	OR: DNP hydrazone, reactivity towards HCN, phenyl MgBr to benzoic acid, tests
+2024	main	56/2/1	text	33	E	5	LA	2	Conductivity and electrolytic cells	molar conductivity of acetic acid from resistance and cell constant; Faradays for MnO4 reduction	numerical	Y	2	Degree of dissociation and lead storage battery	OR: alpha of 0.0025 M acetic acid; lead storage battery reactions
+2024	main	56/3/1	text	1	A	1	MCQ	4	Variable oxidation states	which element/ion does not show variable oxidation states	conceptual	N			options not readable
+2024	main	56/3/1	text	2	A	1	MCQ	5	Isomerism in coordination compounds	type of isomerism in [CoCl2(en)2]+	conceptual	N			
+2024	main	56/3/1	text	3	A	1	MCQ	5	Magnetic nature of complexes	which Co3+ complex is diamagnetic	conceptual	N			
+2024	main	56/3/1	text	4	A	1	MCQ	0	Major product of reaction	major product of a given reaction (reaction not readable)	conceptual	N			reaction scheme not readable so chapter unknown
+2024	main	56/3/1	text	5	A	1	MCQ	7	Acidity of phenols	compound with lowest pKa among cresol and nitrophenols	conceptual	N			
+2024	main	56/3/1	text	6	A	1	MCQ	7	Cleavage of ethers with HI	products of isopropyl methyl ether with HI	recall	N			
+2024	main	56/3/1	text	7	A	1	MCQ	9	Hinsberg test	compound giving alkali-soluble product with benzenesulphonyl chloride	conceptual	N			options partly unreadable
+2024	main	56/3/1	text	8	A	1	MCQ	9	Basicity of amines in water	order of basicity of methylamine, dimethylamine, trimethylamine, aniline	conceptual	N			
+2024	main	56/3/1	text	9	A	1	MCQ	10	Vitamins	vitamin important in blood coagulation	recall	N			
+2024	main	56/3/1	text	10	A	1	MCQ	3	Catalyst and rate constant	effect of catalyst on rate constant	conceptual	N			
+2024	main	56/3/1	text	11	A	1	MCQ	1	Osmotic pressure	1 percent solution of solute with molar mass 342; osmotic pressure related quantity	numerical	N			question partly unreadable
+2024	main	56/3/1	text	12	A	1	MCQ	2	Electrolysis of aqueous NaCl	cathodic reaction during electrolysis of aqueous NaCl	conceptual	N			
+2024	main	56/3/1	text	13	A	1	AR	1	Freezing point depression	ethylene glycol in water lowers freezing point	conceptual	N			
+2024	main	56/3/1	text	14	A	1	AR	3	Order and molecularity	order and molecularity same for complex reactions	conceptual	N			
+2024	main	56/3/1	text	15	A	1	AR	7	Boiling points hydrogen bonding	ethanol boils higher than dimethyl ether	conceptual	N			
+2024	main	56/3/1	text	16	A	1	AR	9	Friedel-Crafts on aniline	aniline does not undergo Friedel-Crafts reaction	conceptual	N			
+2024	main	56/3/1	text	17	B	2	VSA	1	Molal depression constant and azeotropes	define Kf and relation to enthalpy of fusion	conceptual	Y	1	Deviation ethanol-acetone azeotrope type	OR: deviation shown by ethanol and acetone with reason; azeotrope type
+2024	main	56/3/1	text	18	B	2	VSA	3	Order and molecularity	rate becomes 27 times on tripling concentration, find order; condition for bimolecular first order	conceptual	N			two 1-mark parts
+2024	main	56/3/1	text	19	B	2	VSA	4	Oxidising action of KMnO4 K2Cr2O7	complete ionic equations for permanganate with sulphite and dichromate with Fe2+	derivation	N			
+2024	main	56/3/1	text	20	B	2	VSA	6	SN2 reactivity and chloroform storage	faster SN2 of ethyl iodide vs ethyl bromide; chloroform in dark bottles	conceptual	N			
+2024	main	56/3/1	text	21	B	2	VSA	10	Glucose reactions	reactions of glucose with HCN and conc HNO3	derivation	N			
+2024	main	56/3/1	text	22	C	3	SA	1	Raoult's law molar mass	5 g solute in 200 g water, vapour pressure 31.84 mm Hg at 300 K; molar mass	numerical	N			
+2024	main	56/3/1	text	23	C	3	SA	2	Molar conductivity and degree of dissociation	0.2 M KCl conductivity 2.48e-2 S/cm; molar conductivity and alpha	numerical	N			
+2024	main	56/3/1	text	24	C	3	SA	3	First order rate constant	25 percent complete in 40 min; k and time for 80 percent	numerical	N			
+2024	main	56/3/1	text	25	C	3	SA	6	SN1 SN2 and Wurtz-Fittig	type of substitution in hydrolysis of 2-bromobutane; chlorobenzene with CH3Cl and Na	conceptual	N			
+2024	main	56/3/1	text	26	C	3	SA	7	Phenol reactions	Reimer-Tiemann and another equation; reagent for tribromophenol	derivation	N			
+2024	main	56/3/1	text	27	C	3	SA	8	Organic conversions	any 3 of 4: benzoic acid to benzaldehyde, ethanal to propanone, acetophenone to benzoic acid, bromobenzene to phenylethanol	derivation	N			internal choice any 3 of 4
+2024	main	56/3/1	text	28	C	3	SA	0	Structures A B C	identify A, B, C in a reaction sequence (reactions not readable)	derivation	N			sequence not readable so chapter unknown
+2024	main	56/3/1	text	29	D	4	CASE	4	d and f block case	why transition metals are catalysts, cause of lanthanoid contraction, effect on radii	conceptual	Y	4	Reducing agent ionic equation	OR (c): stronger reducing agent in aqueous media (text not fully readable)
+2024	main	56/3/1	text	30	D	4	CASE	10	Proteins case	essential amino acids, zwitter ion, fibrous vs globular examples, linkages in proteins	recall	Y	10	Reducing sugar nucleoside nucleotide	OR (c): feature of reducing sugar; nucleoside vs nucleotide
+2024	main	56/3/1	text	31	E	5	LA	2	Nernst equation and electrolysis	emf of Zn/Cd type cell at 25 C; effect on aqueous NaCl electrolysis	numerical	Y	2	Gibbs energy Kc fuel cells Faraday	OR: delta G and log Kc for Fe/Ag cell, advantages of fuel cells, Faradays for oxidation
+2024	main	56/3/1	text	32	E	5	LA	8	Carbonyl compounds reactions and tests	major products, tests for pentanal vs pentan-3-one, semicarbazone, acidity order, HVZ	conceptual	Y	8	Carbonyl and acid reasons HVZ	OR: alternate set with reasons, acid strength order, reagent and HVZ reaction
+2024	main	56/3/1	text	33	E	5	LA	5	Coordination compounds short parts	any five of seven: IUPAC name, geometrical isomerism tetrahedral, CFSE order, VBT, stability, ambidentate vs bidentate, d5 configuration	conceptual	N			internal choice any 5 of 7
+2024	main	56/4/1	image	1	A	1	MCQ	2	Kohlrausch law limiting molar conductivity	Lambda0 of CaCl2 from ionic conductivities of Ca2+ (119.0) and Cl- (76.3)	numerical	N			
+2024	main	56/4/1	image	2	A	1	MCQ	8	Cannizzaro reaction	methanal with conc KOH on heating; identify products A and B	recall	N			
+2024	main	56/4/1	image	3	A	1	MCQ	10	Vitamins	which acid represents vitamin C (ascorbic acid)	recall	N			
+2024	main	56/4/1	image	4	A	1	MCQ	8	Rosenmund reduction	catalyst used in Rosenmund reduction	recall	N			
+2024	main	56/4/1	image	5	A	1	MCQ	6	SN1 reactivity	alkyl halide reacting faster by SN1 (tertiary bromide)	conceptual	N			
+2024	main	56/4/1	image	6	A	1	MCQ	4	Oxidation states of 3d metals	3d element showing maximum number of oxidation states	recall	N			
+2024	main	56/4/1	image	7	A	1	MCQ	3	Arrhenius equation	correct mathematical form of Arrhenius equation	recall	N			
+2024	main	56/4/1	image	8	A	1	MCQ	9	Classification of amines	identify the tertiary amine among options	recall	N			
+2024	main	56/4/1	image	9	A	1	MCQ	8	Grignard addition to ketones	product of Grignard reagent with ketone then hydrolysis	recall	N			
+2024	main	56/4/1	image	10	A	1	MCQ	3	Zero order integrated rate graph	slope and intercept of concentration versus time graph for zero order reaction	conceptual	N			graph given as figure
+2024	main	56/4/1	image	11	A	1	MCQ	7	Reagents for alcohol and phenol reactions	match reactions (PCC, NaBH4, bromine water, phosphoric acid) with reagents	recall	N			
+2024	main	56/4/1	image	12	A	1	MCQ	4	Electronic configuration of d-block	general electronic configuration of d-block elements	recall	N			
+2024	main	56/4/1	image	13	A	1	AR	7	Acidity of nitrophenol	p-nitrophenol less acidic than phenol; nitro stabilises phenoxide	conceptual	N			
+2024	main	56/4/1	image	14	A	1	AR	8	Friedel-Crafts on benzoic acid	benzoic acid does not undergo Friedel-Crafts; deactivating carboxyl group	conceptual	N			
+2024	main	56/4/1	image	15	A	1	AR	10	Reducing sugars fructose	fructose a reducing sugar; reason claims it does not reduce Tollens	conceptual	N			
+2024	main	56/4/1	image	16	A	1	AR	2	Daniell cell opposing potential	external potential above 1.1 V reverses electron flow	conceptual	N			
+2024	main	56/4/1	image	17	B	2	VSA	3	Order and activation energy	define order of a reaction and activation energy	recall	N			
+2024	main	56/4/1	image	18	B	2	VSA	1	Depression in freezing point	18 g solute in 200 g water freezes at 272.07 K; molar mass	numerical	N			
+2024	main	56/4/1	image	19	B	2	VSA	6	SN2 reactivity and boiling points	faster SN2 between ethyl iodide and bromide; boiling point order of butane and halobutanes	conceptual	N			two 1-mark parts
+2024	main	56/4/1	image	20	B	2	VSA	8	Nucleophilic addition mechanism	stepwise mechanism of nucleophilic addition on carbonyl compounds	derivation	Y	8	Organic conversions toluene benzoic acid aldol	OR: toluene to benzoic acid; ethanol to 3-hydroxybutanal
+2024	main	56/4/1	image	21	B	2	VSA	10	Glucose and nucleic acid bases	glucose with bromine water; identify thymine or uracil as DNA or RNA base	recall	N			two 1-mark parts
+2024	main	56/4/1	image	22	C	3	SA	5	Coordination compound short parts	geometrical isomers of [Pt(en)2Cl2]2+, d4 configuration when delta0 < P, unidentate ligand	conceptual	N			three 1-mark parts
+2024	main	56/4/1	image	23	C	3	SA	2	Nernst equation	emf of Sn/Sn2+ (0.001 M) and H+ (0.01 M) cell at 25 C	numerical	N			
+2024	main	56/4/1	image	24	C	3	SA	7	Named reactions alcohols phenols ethers	any 3 of 4: hydroboration-oxidation, Williamson, Friedel-Crafts of anisole, Reimer-Tiemann	derivation	N			internal choice any 3 of 4
+2024	main	56/4/1	image	25	C	3	SA	8	Tests and acid strength	tests to distinguish phenol/benzoic acid and propanal/propanone; stronger fluorobutanoic acid	conceptual	N			2 + 1 marks
+2024	main	56/4/1	image	26	C	3	SA	10	Proteins terms	essential amino acids, peptide bond, denaturation	recall	N			three 1-mark parts
+2024	main	56/4/1	image	27	C	3	SA	6	Haloarenes and haloalkanes	IUPAC name of bromochlorocyclohexene, nitro group effect on haloarene reactivity, ethyl chloride with alcoholic KOH	conceptual	N			three 1-mark parts
+2024	main	56/4/1	image	28	C	3	SA	3	First order completion time	show 99.9 percent completion takes 10 times half-life	derivation	N			
+2024	main	56/4/1	image	29	D	4	CASE	5	Valence bond theory case	[CoF6]3- magnetism, coordination number of Co, naming [Pt(NH3)2Cl2]2+, inner/outer orbital Co(NH3)6	conceptual	Y	5	VBT shape of [Ni(NH3)6]2+	OR (c): shape and hybridisation of [Ni(NH3)6]2+
+2024	main	56/4/1	image	30	D	4	CASE	2	Galvanic cell case	salt bridge function, galvanic to electrolytic cell, CuSO4 in zinc pot using E cell	conceptual	Y	2	Faraday charge for reductions	OR (c): Faradays for MnO4- to Mn2+ and H2O to O2
+2024	main	56/4/1	image	31	E	5	LA	4	d-block short parts	any five of seven: Zn not transition, lanthanoid contraction, Cr vs Zn ionisation enthalpy, catalysts, colour, paramagnetic manganate, dichromate equation	conceptual	N			internal choice any 5 of 7
+2024	main	56/4/1	image	32	E	5	LA	1	Colligative properties	reverse osmosis, cold water for aquatic species, vapour pressure of glucose solution	numerical	Y	1	Van't Hoff factor ideal solution CaCl2 mass	OR: van't Hoff factor of ethanoic acid in benzene, ideal solution, mass of CaCl2 for 2 K depression
+2024	main	56/4/1	image	33	E	5	LA	9	Amines identification and properties	amide C7H7ON through Hoffmann bromamide; identify A to E with equations	derivation	Y	9	Hinsberg basicity order amine reasons	OR: Hinsberg reagent, basicity order, methylamine vs aniline, bromination, boiling points
+2024	compartment	56/S/1	text	1	A	1	MCQ	2	Cell potential from E0	Spontaneous cell from Sn4+/Sn2+ (+0.15 V) and Cr3+/Cr (-0.73 V); find cell potential	numerical	N			
+2024	compartment	56/S/1	text	2	A	1	MCQ	5	Stability of complexes	Pick most stable complex among Pt, Ag, Fe cyanide options (chelate en complex etc.)	conceptual	N			
+2024	compartment	56/S/1	text	3	A	1	MCQ	5	Geometry of complexes	Geometry of diamagnetic [Ni(CN)4]2-	recall	N			
+2024	compartment	56/S/1	text	4	A	1	MCQ	4	Magnetic moment of ions	Highest magnetic moment among Fe2+, Co2+, Cr3+, Ni2+	conceptual	N			
+2024	compartment	56/S/1	text	5	A	1	MCQ	9	Basic strength of amines	Increasing basic strength order of amines in gaseous phase	conceptual	N			
+2024	compartment	56/S/1	text	6	A	1	MCQ	8	Aldol condensation	Which carbonyl compound does not undergo aldol condensation	conceptual	N			
+2024	compartment	56/S/1	text	7	A	1	MCQ	6	IUPAC naming haloalkanes	IUPAC name of neopentyl bromide (CH3)3C-CH2Br	recall	N			
+2024	compartment	56/S/1	text	8	A	1	MCQ	5	Spectrochemical series CFT	Highest excitation energy among Co(III) complexes by ligand strength	conceptual	N			
+2024	compartment	56/S/1	text	9	A	1	MCQ	3	Order from rate data	Rate doubles when conc of A is quadrupled; find order	numerical	N			
+2024	compartment	56/S/1	text	10	A	1	MCQ	5	IUPAC naming of complexes	Name of [Co(NH3)5(NO2)]Cl2	recall	N			
+2024	compartment	56/S/1	text	11	A	1	MCQ	7	Williamson synthesis	Type of reaction in Williamson synthesis of dimethyl ether	recall	N			
+2024	compartment	56/S/1	text	12	A	1	MCQ	9	Distinguishing amines tests	Test to distinguish ethanamine from aniline	recall	N			
+2024	compartment	56/S/1	text	13	A	1	AR	10	Maltose reducing sugar	A: maltose is reducing sugar; R: C-1 of glucose linked to C-4 of other glucose	conceptual	N			
+2024	compartment	56/S/1	text	14	A	1	AR	9	Basicity of acetanilide	A: acetanilide less basic than aniline; R: acetylation lowers electron density on N	conceptual	N			
+2024	compartment	56/S/1	text	15	A	1	AR	3	Temperature effect on rate	A: rate constant rises with temperature; R: more molecules exceed activation energy	conceptual	N			
+2024	compartment	56/S/1	text	16	A	1	AR	4	Copper(II) iodide instability	A: CuI2 not known; R: Cu2+ oxidises iodide to iodine	conceptual	N			
+2024	compartment	56/S/1	text	17	B	2	VSA	7	Reimer-Tiemann and Kolbe reactions	Write reactions of Reimer-Tiemann reaction and Kolbe's reaction	derivation	N			
+2024	compartment	56/S/1	text	18	B	2	VSA	6	Halogenation products	Draw major monohalo products of two reactions (structures missing from text)	derivation	N			Reaction structures not in extracted text; chapter 6 assumed from monohalo products
+2024	compartment	56/S/1	text	19	B	2	VSA	3	First order half-life time	Time for 75% decomposition of acid with k = 2.3e-3 per s	numerical	N			
+2024	compartment	56/S/1	text	20	B	2	VSA	8	Reactivity and boiling point carbonyls	(a) CH3CHO vs acetone with HCN; acid vs carbonyl boiling points	conceptual	Y	8	Tests to distinguish carbonyls	OR: tests for propanal vs propanone, benzaldehyde vs benzoic acid
+2024	compartment	56/S/1	text	21	B	2	VSA	10	Glucose reactions	Reaction of glucose with HI and with bromine water	derivation	N			
+2024	compartment	56/S/1	text	22	C	3	SA	5	Isomerism CFT colour	Geometrical isomers of [Pt(NH3)2Cl2]; d4 config when Do>P; colour of Ni(II) complexes	conceptual	N			
+2024	compartment	56/S/1	text	23	C	3	SA	2	Conductivity from resistance	Resistivity, conductivity, molar conductivity of 0.05 M NaOH, cell constant 50 per cm, R 4.5e3 ohm	numerical	N			
+2024	compartment	56/S/1	text	24	C	3	SA	1	Elevation of boiling point	4 g MgSO4 in 100 g water, complete ionisation, find elevation in boiling point	numerical	N			
+2024	compartment	56/S/1	text	25	C	3	SA	6	Haloalkane properties	Dipole moment of chlorobenzene, immiscibility with water, boiling point of t-butyl vs n-butyl bromide	conceptual	N			
+2024	compartment	56/S/1	text	26	C	3	SA	7	Named organic reactions products	Any three of four: Grignard + CH3CHO, phenol nitration, anisole Friedel-Crafts acylation, propan-2-ol over Cu	derivation	N			Attempt any three of four (3x1); not an OR
+2024	compartment	56/S/1	text	27	C	3	SA	9	Aniline and diazonium behaviour	Stability of diazonium salts; no Friedel-Crafts for aniline; meta product in nitration	conceptual	N			
+2024	compartment	56/S/1	text	28	C	3	SA	3	Pseudo first order sucrose	Rate law, molecularity, order and name of sucrose hydrolysis reaction	conceptual	N			
+2024	compartment	56/S/1	text	29	D	4	CASE	10	Nucleic acids DNA RNA	Functions of DNA; nucleotide hydrolysis products; nucleoside vs nucleotide or DNA vs RNA	recall	Y	10	DNA vs RNA	OR within (c): DNA vs RNA similarity and difference
+2024	compartment	56/S/1	text	30	D	4	CASE	1	Azeotropes Raoult deviation	Ethanol-water distillation; chloroform-acetone deviation; molar mass from vapour pressure lowering or boiling elevation	numerical	Y	1	Elevation of boiling point	OR within (c): Kb-based molar mass of solute in benzene
+2024	compartment	56/S/1	text	31	E	5	LA	4	d-block properties	Attempt any five of seven: Cu+ stability, Cr2+ vs Fe2+, actinoid contraction, KMnO4 equation, +1 state, catalysis, Sc	conceptual	N			Attempt any five of seven sub-parts; not an OR
+2024	compartment	56/S/1	text	32	E	5	LA	2	Lead storage battery Kohlrausch	Lead battery reactions, Ag deposition time 1.5 g at 1.5 A	numerical	Y	2	Kohlrausch law	OR: Kohlrausch law, molar conductivity of NH4OH, DeltaG of Zn-Cu cell
+2024	compartment	56/S/1	text	33	E	5	LA	8	Carbonyl reactions acidity	Acetone-semicarbazide, Cannizzaro, Clemmensen; acidic strength order of acids	derivation	Y	8	Carbonyl sequence and conversions	OR: identify A-D in sequence; conversions propanone to propene, benzoic acid to benzaldehyde, ethanal to butenal
+2025	main	56/4/1	text	1	A	1	MCQ	2	Nernst equation cell voltage	Cell 2Cu+ + Zn gives 2Cu + Zn2+; how voltage changes as reaction progresses	conceptual	N			
+2025	main	56/4/1	text	2	A	1	MCQ	4	Colour of transition ions	Colourless ion in water among Fe3+, Sc3+, Cr3+, Co3+	conceptual	N			
+2025	main	56/4/1	text	3	A	1	MCQ	9	Hoffmann bromamide degradation	Which substrate type gives amine in Hoffmann bromamide reaction	recall	N			
+2025	main	56/4/1	text	4	A	1	MCQ	10	Anomeric carbon Haworth	Number of the anomeric carbon in a given Haworth structure	recall	N			Haworth figure not in text
+2025	main	56/4/1	text	5	A	1	MCQ	1	Henry's law constant	Meaning of KH value in relation to gas solubility	conceptual	N			
+2025	main	56/4/1	text	6	A	1	MCQ	4	Lanthanoid contraction	Pick incorrect statement among La, Zr-Hf radii, ionic radius trend, radioactivity	conceptual	N			
+2025	main	56/4/1	text	7	A	1	MCQ	6	Chirality in haloalkanes	Chiral molecule among 2-bromobutane, 1-bromobutane, 2- and 1-bromopropane	conceptual	N			
+2025	main	56/4/1	text	8	A	1	MCQ	0	Reaction sequence product Y	Structure of Y in a given reaction sequence	derivation	N			Reaction sequence structures missing from text; chapter unknown
+2025	main	56/4/1	text	9	A	1	MCQ	4	KMnO4 oxidation of iodide	Product of oxidation of iodide by permanganate in alkaline medium	recall	N			
+2025	main	56/4/1	text	10	A	1	MCQ	6	DDT polyhalogen compound	DDT is what kind of compound (non-biodegradable insecticide)	recall	N			
+2025	main	56/4/1	text	11	A	1	MCQ	2	Faraday charge calculation	Charge needed to reduce 1 mole MnO4- to Mn2+	numerical	N			
+2025	main	56/4/1	text	12	A	1	MCQ	7	Dehydration of alcohols	First step in forming alkenes from alcohols with conc H2SO4	recall	N			
+2025	main	56/4/1	text	13	A	1	AR	2	Electrolysis of aqueous NaCl	A: H2 at cathode and Cl2 at anode; R: chlorine has higher oxidation potential than water	conceptual	N			
+2025	main	56/4/1	text	14	A	1	AR	4	Magnetic nature of cuprous salts	A: cuprous salts diamagnetic; R: Cu+ has full 3d orbitals	conceptual	N			
+2025	main	56/4/1	text	15	A	1	AR	6	Boiling point of alkyl halides	A: n-butyl chloride boils higher than n-butyl bromide; R: C-Cl more polar than C-Br	conceptual	N			
+2025	main	56/4/1	text	16	A	1	AR	9	Basicity of acetanilide	A: acetanilide less basic than aniline; R: acetylation lowers electron density on N	conceptual	N			
+2025	main	56/4/1	text	17	B	2	VSA	3	Order from concentration data	Predict order and rate law from concentration vs time table of A	conceptual	Y	3	Effect of concentration on rate	OR: H2 + I2 rate law; effect of adding 1 mol H2 on rate and k; Data table missing from text
+2025	main	56/4/1	text	18	B	2	VSA	5	Werner complex with AgNO3	PtCl4.2KCl gives no AgCl precipitate; write formula and IUPAC name	conceptual	N			
+2025	main	56/4/1	text	19	B	2	VSA	2	Fuel cell	Define fuel cell and give two advantages over ordinary cell	recall	N			
+2025	main	56/4/1	text	20	B	2	VSA	7	Alcohol and phenol products	Structures of main products of two reactions including t-butanol with Al	derivation	N			Part (a) structure missing from text; chapter 7 assumed
+2025	main	56/4/1	text	21	B	2	VSA	10	Essential and amphoteric amino acids	Define essential amino acids; why amino acids are amphoteric	recall	N			
+2025	main	56/4/1	text	22	C	3	SA	6	SN1 SN2 reactivity	Allyl chloride hydrolysis; isocyanide with AgCN; methyl vs t-butyl chloride SN2	conceptual	Y	6	Haloalkane reaction sequences	OR: complete A and B in HBr peroxide, alc KOH and Grignard sequences
+2025	main	56/4/1	text	23	C	3	SA	2	Nernst equation cell voltage	Cell voltage of voltaic cell from two half-cells at 25 C	numerical	N			Half-cell data missing from text
+2025	main	56/4/1	text	24	C	3	SA	4	d and f block properties	d4 Mn3+ oxidising vs Cr2+ reducing; actinoid contraction; interstitial compounds	conceptual	N			
+2025	main	56/4/1	text	25	C	3	SA	1	Osmotic pressure dissociation	Molar mass of NaOH 25 g/mol from osmotic pressure at 27 C; percent dissociation	numerical	N			
+2025	main	56/4/1	text	26	C	3	SA	9	Amines pKb boiling solubility	Order amines by pKb, boiling point of alcohol/amines, solubility in water	conceptual	N			
+2025	main	56/4/1	text	27	C	3	SA	8	Identify aromatic carbonyl compound	C8H8O: positive 2,4-DNP and iodoform, no Tollens; find A B C with names	derivation	N			
+2025	main	56/4/1	text	28	C	3	SA	7	Williamson ether synthesis	Can sodium ethoxide and t-butyl chloride make t-butyl ethyl ether; correct reagents and name	conceptual	N			
+2025	main	56/4/1	text	29	D	4	CASE	1	Ideal solutions Raoult's law	Negative deviation example; state Raoult's law; ideal solution characteristics	recall	Y	1	Raoult and Henry law relation	OR in (b): Raoult's law as special case of Henry's law
+2025	main	56/4/1	text	30	D	4	CASE	10	Nucleic acids nucleosides	DNA hydrolysis products and DNA vs RNA; nucleotide vs nucleoside; functions or linkage and RNA base	recall	Y	10	Nucleic acid linkage and bases	OR in (c): phosphodiester linkage and uracil
+2025	main	56/4/1	text	31	E	5	LA	8	Carbonyl reactions and tests	Complete reactions incl. (CH3)2Cd with acyl chloride; tests ethyl benzoate vs benzoic acid, propanal vs propanone	derivation	Y	8	Synthesis and conversions of carbonyls	OR: missing reagents/products; benzaldehyde to benzophenone, to 3-phenylpropanol; Some reaction structures missing from text
+2025	main	56/4/1	text	32	E	5	LA	5	Coordination compound reasons CFT	Ni(CO)4 vs NiCl4 magnetism, CO vs NH3, trans optical activity, Fe3+ unpaired electrons	conceptual	Y	5	Isomerism in coordination compounds	OR: type of isomerism in three complexes; weak vs strong field ligands
+2025	main	56/4/1	text	33	E	5	LA	3	First order kinetics Arrhenius	First order N2O5 decomposition rate constant at 318 K; order and bimolecular reasoning	numerical	Y	3	Activation energy Arrhenius	OR: Ea from rate doubling for 10 K rise; mechanism rate law of H2O2 with iodide; Concentration data table missing from text
+2025	main	56/5/1	text	1	A	1	MCQ	3	Role of catalyst	What a catalyst changes: equilibrium constant, enthalpy, Gibbs energy or activation energy	recall	N			
+2025	main	56/5/1	text	2	A	1	MCQ	6	Chirality in haloalkanes	Chiral molecule among 1-chloropropane, 2-chloropropane, 1-chlorobutane, 2-chlorobutane	conceptual	N			
+2025	main	56/5/1	text	3	A	1	MCQ	7	Oxidation of alcohol with PCC	Reagent converting ethanol to ethanal	recall	N			
+2025	main	56/5/1	text	4	A	1	MCQ	9	IUPAC naming of amines	IUPAC name of tertiary amine with ethyl, methyl, propyl on N	recall	N			
+2025	main	56/5/1	text	5	A	1	MCQ	3	Order from concentration-time graph	Order of reaction indicated by given plot of [R] vs t	conceptual	N			Graph not in text
+2025	main	56/5/1	text	6	A	1	MCQ	6	Ambident nucleophile AgNO2	Product of ethyl bromide with alcoholic silver nitrite	recall	N			
+2025	main	56/5/1	text	7	A	1	MCQ	1	Freezing point depression	Which aqueous solution has the highest freezing point	conceptual	N			Options missing from text
+2025	main	56/5/1	text	8	A	1	MCQ	8	Cannizzaro reaction	Which aldehyde (no alpha hydrogen) undergoes Cannizzaro reaction	conceptual	N			
+2025	main	56/5/1	text	9	A	1	MCQ	4	Colour of transition ions	Group where both ions are coloured among Cu+, Ti4+, Co2+, Fe2+	conceptual	N			
+2025	main	56/5/1	text	10	A	1	MCQ	8	Tests for aldehyde vs acid	Test to distinguish propanal from propanoic acid	recall	N			
+2025	main	56/5/1	text	11	A	1	MCQ	2	Batteries and uses	Match lead storage, mercury, dry, fuel cell to uses	recall	N			
+2025	main	56/5/1	text	12	A	1	MCQ	4	Chromate dichromate equilibrium	Liquid in tube turns yellow chromate orange; likely acidic HCl	conceptual	N			
+2025	main	56/5/1	text	13	A	1	AR	2	AC source for conductance	A: AC used to measure resistance of ionic solution; R: DC changes concentration	conceptual	N			
+2025	main	56/5/1	text	14	A	1	AR	1	Henry's constant and temperature	A: KH decreases with temperature; R: gas solubility decreases as temperature rises	conceptual	N			
+2025	main	56/5/1	text	15	A	1	AR	8	Solubility of carbonyl compounds	A: solubility in water falls with larger alkyl group; R: dipole-dipole interaction	conceptual	N			
+2025	main	56/5/1	text	16	A	1	AR	6	Boiling points of alkyl halides	A: RI > RBr > RCl > RF boiling order; R: van der Waals forces decrease in same order	conceptual	N			
+2025	main	56/5/1	text	17	B	2	VSA	1	Elevation of boiling point	3 g CaCl2 in 260 g water, complete dissociation, find elevation	numerical	Y	1	Raoult's law ideal solution	OR: ideal solution X 120 mm and Y 160 mm Hg, equimolar, find vapour pressure
+2025	main	56/5/1	text	18	B	2	VSA	2	Conductivity variation with concentration	Explain trend of conductivity and molar conductivity of KCl with concentration from table	conceptual	N			Data table missing from text
+2025	main	56/5/1	text	19	B	2	VSA	3	Zero order rate law Arrhenius	Rate law for 2HI to H2+I2 if zero order; effect of temperature and expression	recall	N			
+2025	main	56/5/1	text	20	B	2	VSA	7	Hydration of ethene mechanism	Mechanism of acid catalysed hydration of ethene	derivation	N			
+2025	main	56/5/1	text	21	B	2	VSA	8	Rosenmund and carbonyl reactivity	Prepare acetaldehyde from acetyl chloride; propanal more reactive than propanone	conceptual	N			
+2025	main	56/5/1	text	22	C	3	SA	1	Non-ideal solutions osmosis	Mixing 10 mL each of A and B shows volume change; reasons, temperature, example	conceptual	Y	1	Osmosis and reverse osmosis	OR: salt clearing snow, RBC in hypotonic solution, reverse osmosis use
+2025	main	56/5/1	text	23	C	3	SA	3	Order from initial rates	Determine order in A, B and overall from initial rate table	numerical	N			Data table missing from text
+2025	main	56/5/1	text	24	C	3	SA	5	Crystal field splitting energy	Define CFSE; d4 configuration for weak and strong field; low spin in tetrahedral complexes	conceptual	N			
+2025	main	56/5/1	text	25	C	3	SA	6	Haloalkane reasons	C-Cl bond length in chlorobenzene; Grignard anhydrous; racemisation in SN1	conceptual	N			
+2025	main	56/5/1	text	26	C	3	SA	7	Phenol acidity and reactions	Order acidic strength of nitrophenols; phenol with Zn dust; anisole with HBr	conceptual	N			
+2025	main	56/5/1	text	27	C	3	SA	8	Identify aromatic ketone C8H8O	2,4-DNP positive, iodoform positive, no Tollens, oxidation gives C7H6O2; find A B C	derivation	N			
+2025	main	56/5/1	text	28	C	3	SA	10	Peptide linkage DNA RNA	Linkage in proteins; two differences between DNA and RNA	recall	N			
+2025	main	56/5/1	text	29	D	4	CASE	10	Carbohydrate stereochemistry	Glucose reactions for aldehyde and straight chain; define anomers or draw alpha-D-glucopyranose; invert sugar	recall	Y	10	Glucopyranose structure	OR in (b): draw alpha-D-glucopyranose
+2025	main	56/5/1	text	30	D	4	CASE	5	Werner's theory	CrCl3.4H2O with AgNO3 formula and secondary valency; complex vs double salt; conductivity order or valence differences	conceptual	Y	5	Primary and secondary valences	OR in (c): two differences between primary and secondary valences
+2025	main	56/5/1	text	31	E	5	LA	2	Galvanic cell and conductance	Decide reduction and oxidation half reactions, cell representation and Ecell	numerical	Y	2	Kohlrausch law degree of dissociation	OR: Kohlrausch law applications; degree of dissociation of NH4OH; Half-reaction and cell data missing from text
+2025	main	56/5/1	text	32	E	5	LA	9	Amines identification conversions	Amine C2H7N Hinsberg; pKb order; aniline meta nitration; aniline to bromoaniline and phenol	conceptual	Y	9	Carbylamine reaction conversions	OR: ethylamine carbylamine; identify A B; aniline to benzene and sulphanilic acid
+2025	main	56/5/1	text	33	E	5	LA	4	d and f block chemistry	Pyrolusite fusion to manganate and permanganate; Ce4+, actinoid contraction, Zn E value	conceptual	Y	4	Lanthanoid contraction Hf Zr	OR: Hf-Zr similar size; catalytic property, enthalpy of atomisation, Sc as transition element
+2024	main	56/5/1	image	1	A	1	MCQ	10	Protein primary structure	Name for specific amino acid sequence in a protein	recall	N			
+2024	main	56/5/1	image	2	A	1	MCQ	9	Name reactions of diazonium salts	Ar-N2+X- with CuCN/KCN giving Ar-CN; name of reaction	recall	N			
+2024	main	56/5/1	image	3	A	1	MCQ	7	Hydration of alkenes	Alkene giving tertiary butyl alcohol on acid catalysed hydration	conceptual	N			
+2024	main	56/5/1	image	4	A	1	MCQ	6	Chloroform auto-oxidation	Poisonous gas formed on air oxidation of chloroform (phosgene)	recall	N			
+2024	main	56/5/1	image	5	A	1	MCQ	4	Interstitial compounds	Effect of interstitial compound formation on transition metal	recall	N			
+2024	main	56/5/1	image	6	A	1	MCQ	1	Isotonic solutions	Property that is same for isotonic solutions (osmotic pressure)	recall	N			
+2024	main	56/5/1	image	7	A	1	MCQ	2	Apollo fuel cell	Cell used in Apollo space programme	recall	N			
+2024	main	56/5/1	image	8	A	1	MCQ	3	Order from rate data	Rate increases 16 times when concentration increases 4 times; find order	numerical	N			
+2024	main	56/5/1	image	9	A	1	MCQ	6	Chirality stereocentres	Which of four Fischer-wedge structures (with D, H, Br, Cl, I) have chiral marked carbon	conceptual	N			
+2024	main	56/5/1	image	10	A	1	MCQ	7	Acidity of phenol and alcohol	Strongest base among OH-, phenoxide, alkoxide, nitrophenoxide	conceptual	N			
+2024	main	56/5/1	image	11	A	1	MCQ	2	Effect of dilution on conductivity	Effect of dilution on conductivity and molar conductivity	conceptual	N			
+2024	main	56/5/1	image	12	A	1	MCQ	1	Van't Hoff factor	Van't Hoff factor of Na2SO4.10H2O with complete ionisation	numerical	N			
+2024	main	56/5/1	image	13	A	1	AR	4	Lanthanoid contraction	A: Zr and Hf have similar radii; R: due to lanthanoid contraction	conceptual	N			
+2024	main	56/5/1	image	14	A	1	AR	3	Zero order rate constant units	A: units of k and rate same for zero order; R: rate independent of concentration	conceptual	N			
+2024	main	56/5/1	image	15	A	1	AR	6	SN2 inversion	A: inversion of configuration in SN2; R: reaction proceeds via carbocation	conceptual	N			
+2024	main	56/5/1	image	16	A	1	AR	7	Acidity of substituted phenols	A: p-methoxyphenol stronger acid than p-nitrophenol; R: +I of methoxy, -I of nitro	conceptual	N			
+2024	main	56/5/1	image	17	B	2	VSA	2	Kohlrausch and Faraday laws	State Kohlrausch law and Faraday's first law	recall	N			
+2024	main	56/5/1	image	18	B	2	VSA	10	Classification of sugars	Classify galactose, glucose, lactose, maltose as mono or disaccharides	recall	N			
+2024	main	56/5/1	image	19	B	2	VSA	9	Aniline conversions and tests	Nitrobenzene to aniline, aniline to phenol	derivation	Y	9	Amine tests diazonium KI	OR: test dimethylamine vs ethanamine; benzenediazonium chloride with KI
+2024	main	56/5/1	image	20	B	2	VSA	3	First order time ratio	Show 99% completion time is twice 90% completion time for first order	derivation	N			
+2024	main	56/5/1	image	21	B	2	VSA	2	Conductivity of KCl	Cell resistance 200 and 620 ohm at 0.2 and 0.05 M; conductivity and molar conductivity	numerical	N			
+2024	main	56/5/1	image	22	C	3	SA	5	IUPAC names of complexes	Name any three of four coordination compounds (Co-NH3-Cl-NO2, Ni-NH3, K3 Cr oxalate, Co-en-Br)	recall	N			Attempt any three of four (3x1); not an OR
+2024	main	56/5/1	image	23	C	3	SA	7	Grignard hydration bromination	Ethanal + MeMgBr, hydration of but-1-ene, phenol with bromine water	derivation	N			also 8 (Grignard on ethanal)
+2024	main	56/5/1	image	24	C	3	SA	8	Carbonyl reaction products	Products: Tollens on ring aldehyde-ketone, iodoform on enone, NaCN/HCl on aldehydic acid	derivation	N			
+2024	main	56/5/1	image	25	C	3	SA	2	Nernst equation emf	Emf of Ni and Ag+ (0.01 M) cell with Ni2+ 0.1 M, E0 1.05 V	numerical	N			
+2024	main	56/5/1	image	26	C	3	SA	6	Haloalkane reactivity reasons	AgCN gives isocyanide; allyl chloride SN1; haloarenes inert to nucleophilic substitution	conceptual	N			
+2024	main	56/5/1	image	27	C	3	SA	3	Arrhenius activation energy	Rate constant quadruples from 300 K to 320 K; find Ea	numerical	N			
+2024	main	56/5/1	image	28	C	3	SA	9	Hinsberg test identification	C3H9N reacts with benzenesulfonyl chloride giving alkali-insoluble solid; identify X and product	derivation	N			
+2024	main	56/5/1	image	29	D	4	CASE	5	Oxidation state and ligands	Ambidentate ligand; ionisation isomerism; chelate effect or oxidation state of Cr in oxalate complex	conceptual	Y	5	Oxidation state coordination number	OR in (c): coordination number and oxidation state of Cr in Na3[Cr(C2O4)3]
+2024	main	56/5/1	image	30	D	4	CASE	10	Vitamins	Other name of B6; vitamin for clotting; xerophthalmia and sources, or why vitamin C not stored	recall	Y	10	Vitamin C deficiency	OR in (c): why vitamin C cannot be stored; disease
+2024	main	56/5/1	image	31	E	5	LA	4	d and f block reasons	Attempt any five of seven: Ce(III) to Ce(IV), Mn E value, lowest atomisation enthalpy, chromate acidified, Zn Cd Hg soft, permanganate with HCl, oxides basicity	conceptual	N			Attempt any five of seven sub-parts; not an OR
+2024	main	56/5/1	image	32	E	5	LA	1	Freezing point depression	Grams of ethylene glycol in 1 kg water for freezing point -2.8 C; ethanol-acetone deviation	numerical	Y	1	Boiling point elevation Henry's law	OR: sucrose needed in 500 g water to boil at 100 C from 99.68 C; Henry's law and application
+2024	main	56/5/1	image	33	E	5	LA	8	Identify aromatic aldehyde	C9H10O: 2,4-DNP, Fehling, Cannizzaro, oxidises to phthalic acid; identify A and write reactions	derivation	Y	8	Carbonyl reactivity and tests	OR: acidic alpha-H, oxidation ease; reactivity and boiling point orders; benzoic acid vs benzaldehyde test
+2025	main	56/1/1	image	1	A	1	MCQ	1	Abnormal molar mass association	Effect of association of solute on abnormal molar mass	conceptual	N			
+2025	main	56/1/1	image	2	A	1	MCQ	2	Cell potential from E0	Sn4+/Sn2+ +0.15 V with Cr3+/Cr -0.74 V standard cell potential	numerical	N			
+2025	main	56/1/1	image	3	A	1	MCQ	4	Spin-only magnetic moment	Spin only moment of Cr3+	numerical	N			
+2025	main	56/1/1	image	4	A	1	MCQ	4	KMnO4 oxidising agent	Product of sulphite oxidised by acidified KMnO4	recall	N			
+2025	main	56/1/1	image	5	A	1	MCQ	5	IUPAC naming of complexes	Correct name of [Pt(NH3)2Cl2]2+ (oxidation state/charge)	recall	N			
+2025	main	56/1/1	image	6	A	1	MCQ	6	Boiling point of alkyl halides	Order boiling points of isobutyl, n-butyl and tert-butyl bromide	conceptual	N			
+2025	main	56/1/1	image	7	A	1	MCQ	6	SN2 stereochemistry	Stereochemical outcome of SN2 reaction: inversion	recall	N			
+2025	main	56/1/1	image	8	A	1	MCQ	7	Acidity of alcohol phenol water	Correct acid strength order of phenol, water, alcohol	conceptual	N			
+2025	main	56/1/1	image	9	A	1	MCQ	8	Grignard with CO2	Acid from propyl magnesium bromide with CO2 (butanoic acid)	recall	N			
+2025	main	56/1/1	image	10	A	1	MCQ	9	Reduction of amide	Best reagent to convert propanamide to propanamine (LiAlH4)	recall	N			
+2025	main	56/1/1	image	11	A	1	MCQ	10	Glucose structure	Statement not true about glucose among aldohexose, HI, furanose, Schiff test	conceptual	N			
+2025	main	56/1/1	image	12	A	1	MCQ	1	Osmosis in daily life	Unripe mango shrivels in concentrated salt solution; osmosis direction	conceptual	N			
+2025	main	56/1/1	image	13	A	1	AR	5	Homoleptic complexes	A: hexaaqua Cr and Fe chlorides homoleptic; R: all ligands same	conceptual	N			
+2025	main	56/1/1	image	14	A	1	AR	6	Boiling point of alkyl halides	A: boiling order RI > RBr > RCl > RF; R: halides boil higher than hydrocarbons	conceptual	N			
+2025	main	56/1/1	image	15	A	1	AR	7	Boiling point of ethanol	A: ethanol boils higher than methoxymethane; R: intramolecular hydrogen bonding	conceptual	N			
+2025	main	56/1/1	image	16	A	1	AR	10	Amino acid optical activity	A: all natural alpha-amino acids except glycine optically active; R: most have L-configuration	conceptual	N			
+2025	main	56/1/1	image	17	B	2	VSA	1	Vapour pressure and deviation	Reason cooker cooks faster; volume decrease on mixing: deviation type and temperature change	conceptual	Y	1	Azeotropes	OR: define azeotrope; type from negative deviation; example
+2025	main	56/1/1	image	18	B	2	VSA	4	Redox equations of oxidants	Complete and balance MnO4- with I- (acid) and Cr2O7 2- with Fe2+ (acid)	derivation	N			
+2025	main	56/1/1	image	19	B	2	VSA	8	Reactivity of aldehydes	Benzaldehyde vs propanal reactivity in nucleophilic addition with justification	conceptual	N			
+2025	main	56/1/1	image	20	B	2	VSA	9	Identify A and B in sequences	CH3CH2Cl with NaCN then H2/Ni; aniline diazotisation then coupling with aniline	derivation	N			also 6 (nitrile route)
+2025	main	56/1/1	image	21	B	2	VSA	10	Glucose reactions	Reaction of D-glucose with HCN and bromine water	derivation	N			
+2025	main	56/1/1	image	22	C	3	SA	1	Colligative properties numerical	Glucose solution boils at 100.20 C; find its freezing point using Kb and Kf	numerical	N			
+2025	main	56/1/1	image	23	C	3	SA	2	Laws and corrosion protection	State Kohlrausch law and Faraday first law; which metal X or Y coats iron from E values	conceptual	N			
+2025	main	56/1/1	image	24	C	3	SA	3	Activation energy from half-lives	50% complete in 20 min at 300 K and 5 min at 350 K; find Ea	numerical	N			
+2025	main	56/1/1	image	25	C	3	SA	4	3d series properties	Cu positive E value; strong reducing +2 element; Zn2+ colourless	conceptual	N			
+2025	main	56/1/1	image	26	C	3	SA	6	Haloalkane products conversions	Major monohalo products of three reactions (side chain bromination, HBr addition, benzylic alcohol with HCl)	derivation	Y	6	Haloalkane conversions	OR: chlorobenzene to biphenyl; propene to 1-iodopropane; 2-bromobutane to but-2-ene
+2025	main	56/1/1	image	27	C	3	SA	9	Amines boiling and basicity	Boiling order of dimethylamine, ethylamine, ethanol; Gabriel limitation; amides less basic	conceptual	N			also 7 (boiling point with ethanol)
+2025	main	56/1/1	image	28	C	3	SA	10	Proteins carbohydrates vitamins	Native vs denatured protein; identify disaccharide (lactose); vitamin for blood coagulation	recall	N			
+2025	main	56/1/1	image	29	D	4	CASE	3	Rate law molecularity	Rate determining step; complex reaction; temperature effect on k; second order tripling concentration	conceptual	Y	3	Molecularity vs order	OR in (b): why molecularity only for elementary reactions
+2025	main	56/1/1	image	30	D	4	CASE	7	Phenol electrophilic substitution	Phenol with Br2/CS2 and conc HNO3; why no protonation; phenol vs cresol acidity	conceptual	Y	7	Reimer-Tiemann product	OR in (c): IUPAC name of Reimer-Tiemann product
+2025	main	56/1/1	image	31	E	5	LA	2	Nernst equation and electrolysis	Cell reaction and emf of Sn/H2 cell; Cl2 at anode in NaCl electrolysis; acetic acid conductivity on dilution	numerical	Y	2	Lead storage battery Nernst	OR: lead battery reactions; potential of dichromate half-cell at given concentrations
+2025	main	56/1/1	image	32	E	5	LA	5	Coordination chemistry short parts	Five parts: low spin tetrahedral, Co2+ oxidation, isomerism of hexammine-hexacyano, Ni colour, IUPAC name	conceptual	Y	5	Chelate effect hybridisation	OR: chelate effect; Fe(CN)6 4- hybridisation and magnetism; PtCl2.2NH3 formula
+2025	main	56/1/1	image	33	E	5	LA	8	Aldol and carbonyl identification	Ethanal to but-2-enal; propanoic acid to ethane; identify alkene A from ozonolysis products B and C	derivation	Y	8	Ester hydrolysis identification	OR: C8H16O2 ester hydrolysed to acid B and alcohol C giving but-1-ene; identify and write equations
+2025	main	56/2/1	image	1	A	1	MCQ	2	Faraday charge calculation	Charge for reducing 1 mol MnO4- to MnO2	numerical	N			
+2025	main	56/2/1	image	2	A	1	MCQ	3	Zero order and half-life statements	Pick false statement among zero order, molecularity zero, t1/2 of first order	conceptual	N			
+2025	main	56/2/1	image	3	A	1	MCQ	3	Molecularity definition	Number of molecules reacting in an elementary reaction measures what (molecularity)	recall	N			
+2025	main	56/2/1	image	4	A	1	MCQ	4	Electronic configuration of Cu	Element with [Ar]3d10 4s1 configuration	recall	N			
+2025	main	56/2/1	image	5	A	1	MCQ	5	Linkage isomerism	Nitro and nitrito pentaamminecobalt ions are which type of isomers	recall	N			
+2025	main	56/2/1	image	6	A	1	MCQ	5	Diamagnetic complexes	Diamagnetic species among Ni(CN)4 2-, NiCl4 2-, Fe(CN)6 3-, CoF6 3-	conceptual	N			
+2025	main	56/2/1	image	7	A	1	MCQ	6	IUPAC naming haloarenes	IUPAC name of p-chlorotoluene	recall	N			
+2025	main	56/2/1	image	8	A	1	MCQ	7	Oxidation of secondary alcohol	Product of secondary alcohol with CrO3 (ketone)	recall	N			
+2025	main	56/2/1	image	9	A	1	MCQ	7	Kolbe reaction	Reaction converting phenol to salicylic acid	recall	N			
+2025	main	56/2/1	image	10	A	1	MCQ	10	Protein denaturation examples	Examples of denaturation: egg white coagulation, milk curdling, blood clotting	recall	N			
+2025	main	56/2/1	image	11	A	1	MCQ	10	Nucleotide linkage	Linkage joining nucleotides (phosphodiester)	recall	N			
+2025	main	56/2/1	image	12	A	1	MCQ	10	Vitamin deficiency diseases	Scurvy is caused by deficiency of which vitamin	recall	N			
+2025	main	56/2/1	image	13	A	1	AR	3	Half-life of first order	A: doubling concentration doubles half-life of first order; R: half-life independent of concentration	conceptual	N			
+2025	main	56/2/1	image	14	A	1	AR	2	Electrode potential of copper	A: Cu cannot liberate H2 from dilute acids; R: Cu has positive electrode potential	conceptual	N			
+2025	main	56/2/1	image	15	A	1	AR	9	Gabriel phthalimide limitation	A: aromatic primary amines not made by Gabriel; R: aryl halides do not undergo nucleophilic substitution	conceptual	N			
+2025	main	56/2/1	image	16	A	1	AR	10	Vitamin D storage	A: vitamin D cannot be stored in body; R: fat soluble and not excreted in urine	conceptual	N			
+2025	main	56/2/1	image	17	B	2	VSA	3	Zero order kinetics	Time for A to fall from 0.10 M to 0.075 M with k = 0.0030 mol per L per s	numerical	Y	3	Zero order rate of production	OR: NH3 decomposition on Pt zero order; rates of N2 and H2 production for k = 2.5e-4
+2025	main	56/2/1	image	18	B	2	VSA	3	Pseudo first order and half-life	Define pseudo first order reaction and half-life period	recall	N			
+2025	main	56/2/1	image	19	B	2	VSA	4	Transition element properties	Why transition elements form coloured compounds; why zinc is not a transition element	conceptual	N			
+2025	main	56/2/1	image	20	B	2	VSA	5	IUPAC naming of complexes	Name Co(NH3)4(H2O)Cl Cl2 and CrCl2(en)2 Cl	recall	N			
+2025	main	56/2/1	image	21	B	2	VSA	6	SN1 SN2 reactivity order	Which of tert-butyl chloride and 2-chlorobutane does SN1 faster; SN2 order of three bromoalkanes	conceptual	N			
+2025	main	56/2/1	image	22	C	3	SA	1	Raoult's law vapour pressure	Vapour pressure of 5 percent urea solution at 25 C when water is 24 mm Hg	numerical	N			
+2025	main	56/2/1	image	23	C	3	SA	2	Conductivity from resistance	0.05 M NaOH, area 0.8 sq cm, length 40 cm, R 5e3 ohm; resistivity, conductivity, molar conductivity	numerical	N			
+2025	main	56/2/1	image	24	C	3	SA	4	Balancing oxidising agent equations	Balance MnO4- with oxalate, thermal decomposition of KMnO4, dichromate with H2S	derivation	N			
+2025	main	56/2/1	image	25	C	3	SA	5	VBT hybridisation magnetism	Hybridisation and magnetic character of [Co(NH3)6]3+ and [Ni(CO)4]	conceptual	N			
+2025	main	56/2/1	image	26	C	3	SA	6	Enantiomers racemic mixture	Define enantiomers and racemic mixture; why chlorobenzene resists nucleophilic substitution	recall	N			
+2025	main	56/2/1	image	27	C	3	SA	8	Named carbonyl reactions	Explain Wolff-Kishner, Etard, Cannizzaro reactions with equations	derivation	Y	8	Acyl chloride and nitrile sequences	OR: CH3COOH via SOCl2, Rosenmund, hydrazine; CH3CN via DIBAL-H, aldol, heat; find A B C
+2025	main	56/2/1	image	28	C	3	SA	10	Carbohydrate definitions	Define glycosidic linkage, invert sugar, oligosaccharides	recall	N			
+2025	main	56/2/1	image	29	D	4	CASE	1	Osmosis and reverse osmosis	Define reverse osmosis and SPM; RBC in 0.5% NaCl or KCl vs urea osmotic pressure; why colligative	conceptual	Y	1	Osmotic pressure of electrolyte vs urea	OR in (b): 1 M KCl vs 1 M urea osmotic pressure
+2025	main	56/2/1	image	30	D	4	CASE	9	Basicity of amines	Order basic character of aniline, p-nitroaniline, p-toluidine; pKb aniline vs methylamine; aqueous order or ammonolysis problem	conceptual	Y	9	Ammonolysis of alkyl halides	OR in (c): why ammonolysis is not a good method for pure amines
+2025	main	56/2/1	image	31	E	5	LA	8	Carbonyl naming tests conversions	IUPAC name of crotonaldehyde, propanal vs propanone test; toluene to benzoic acid, ethanol to propan-2-ol, propanal to hydroxy acid	derivation	Y	8	Carbonyl and acid synthesis products	OR: five missing reagent/product items: oxime from cyclopentanone, ozonolysis, SOCl2 on diacid, NaCN/HCl, benzene to acetophenone
+2025	main	56/2/1	image	32	E	5	LA	2	Gibbs energy and cell emf	DeltaG of Au and Ca2+ reaction and spontaneity; can aluminium pan remove silver tarnish	numerical	Y	2	Cell potential fuel cell Nernst	OR: define cell potential and fuel cell; emf of Zn-Cd cell at given concentrations
+2025	main	56/2/1	image	33	E	5	LA	7	Identify ethanol derivatives	C2H6O oxidised to B, iodoform with C, ether D, HI gives E; identify and equations	derivation	Y	7	Alcohol phenol reactions and tests	OR: phenol with HNO3, hydroboration of propene, sodium t-butoxide with CH3Cl; butan-1-ol vs 2-ol test; acidity order; also 8 (iodoform)
+2025	main	56/6/1	text	1	A	1	MCQ	7	Williamson synthesis	Reaction type of Williamson synthesis of unsymmetrical ether	recall	N			also 6
+2025	main	56/6/1	text	2	A	1	MCQ	6	Hydrolysis of haloalkanes	Which bromide hydrolyses most easily with aq KOH (vinyl, ethyl, isopropyl, allyl)	conceptual	N			
+2025	main	56/6/1	text	3	A	1	MCQ	5	Werner's theory	Which valences are ionisable per Werner	recall	N			
+2025	main	56/6/1	text	4	A	1	MCQ	5	Optical isomerism in complexes	Which complex ion is not optically active (oxalate, cis/trans en Cl2)	conceptual	N			
+2025	main	56/6/1	text	5	A	1	MCQ	4	Properties of d-block metals	Softest metal among Zn, Sc, Cu, Fe	recall	N			
+2025	main	56/6/1	text	6	A	1	MCQ	9	Hinsberg reagent	Reagent used in Hinsberg separation of amines	recall	N			
+2025	main	56/6/1	text	7	A	1	MCQ	9	Amines with nitrous acid	Which amine gives an alcohol with HNO2	conceptual	N			
+2025	main	56/6/1	text	8	A	1	MCQ	1	Depression in freezing point	Freezing point of 1 molal KCl with complete dissociation	numerical	N			
+2025	main	56/6/1	text	9	A	1	MCQ	1	Raoult's law deviations	Acetone in ethanol shows which deviation	recall	N			
+2025	main	56/6/1	text	10	A	1	MCQ	2	Fuel cells	Cell converting combustion energy of fuel to electricity	recall	N			
+2025	main	56/6/1	text	11	A	1	MCQ	3	Order and units of rate constant	Order for which rate and rate constant units are same	conceptual	N			
+2025	main	56/6/1	text	12	A	1	MCQ	10	Glucose pyranose ring	Carbons joined to form pyranose ring	recall	N			
+2025	main	56/6/1	text	13	A	1	AR	4	Actinoids oxidation states	Actinoids show wide oxidation states; radioactive nature as reason	conceptual	N			
+2025	main	56/6/1	text	14	A	1	AR	3	Pseudo first order reaction	Ester hydrolysis first order; water concentration nearly constant	conceptual	N			
+2025	main	56/6/1	text	15	A	1	AR	9	Boiling point of amines	Boiling point of (CH3)3N vs propylamine; hydrogen bonding reason	conceptual	N			text damaged; assertion/reason wording partly garbled
+2025	main	56/6/1	text	16	A	1	AR	7	Acidity of phenol	Phenol more acidic than ethanol; phenoxide more stable	conceptual	N			
+2025	main	56/6/1	text	17	B	2	VSA	1	Henry's law	State Henry's law; why aquatic life prefers cold water	conceptual	N			
+2025	main	56/6/1	text	18	B	2	VSA	3	Integrated rate law graph	Read given graph: predict reaction order and slope	diagram/graph	N			figure not visible in text; question wording only
+2025	main	56/6/1	text	19	B	2	VSA	5	IUPAC naming of complexes	(a) name [CoCl2(en)2]SO4 and K3[Fe(C2O4)3]	recall	Y	5	Double salt vs complex; didentate vs ambidentate	OR: differentiate double salt/complex and didentate/ambidentate ligand
+2025	main	56/6/1	text	20	B	2	VSA	6	Haloalkane preparation products	Structures of major products: alkene + HI; free radical bromination under UV	derivation	N			
+2025	main	56/6/1	text	21	B	2	VSA	10	Structure of glucose	Evidence for aldehyde group and five OH groups in glucose	conceptual	N			
+2025	main	56/6/1	text	22	C	3	SA	1	Relative lowering of vapour pressure	Lowering of VP of aqueous solution freezing at -0.3 C; pure water 24.8 mm Hg	numerical	N			
+2025	main	56/6/1	text	23	C	3	SA	3	Order from initial rates	Find order wrt A and B and k from three-experiment rate table	numerical	N			table partly garbled in text
+2025	main	56/6/1	text	24	C	3	SA	2	Electrolysis and conductivity	Reasons: NaCl electrolysis pH rise; mercury cell constant potential; conductivity falls on dilution	conceptual	N			
+2025	main	56/6/1	text	25	C	3	SA	5	Crystal field and VBT of complexes	(a) hybridisation, inner/outer, magnetism of [FeF6]3- and [Fe(CN)6]4-	conceptual	Y	5	Colour, d5 configuration, Ni(CO)4	OR: Ti(H2O)6 colour on heating, d5 config, [Ni(CO)4] hybridisation magnetism
+2025	main	56/6/1	text	26	C	3	SA	6	SN1 SN2 mechanism	Two differences SN1 vs SN2; which benzylic chloride reacts faster by SN1	conceptual	N			
+2025	main	56/6/1	text	27	C	3	SA	8	Identification of aldehyde via DIBAL-H	C4H5N nitrile reduced to aldehyde B (Tollens positive, aldol of ethanal); identify and write reactions	derivation	N			also 9
+2025	main	56/6/1	text	28	C	3	SA	9	Reactions of aniline	Equations to make sulphanilic acid, phenyl isocyanide, acetanilide from aniline	derivation	N			
+2025	main	56/6/1	text	29	D	4	CASE	7	Reactions of phenols and alcohols	Case on alcohol/phenol; phenol with Br2 water, conc HNO3; Lucas test distinction	conceptual	Y	7	Why phenol does not cleave C-OH	OR (b): alcohol as nucleophile mechanism vs why phenols do not cleave C-OH
+2025	main	56/6/1	text	30	D	4	CASE	10	Amino acids and proteins	Case on amino acids/proteins; peptide linkage, denaturation, amphoteric nature, fibrous vs globular	recall	Y	10	Secondary structures of proteins	OR: two secondary structures of proteins
+2025	main	56/6/1	text	31	E	5	LA	2	Nernst equation	(a) Ecell of Zn-Pb cell; Faraday's first law and charge for MnO4- reduction	numerical	Y	2	Cell constant and Nernst	OR: cell constant from KCl, E of Mg half cell, effect of temperature on metal conductance
+2025	main	56/6/1	text	32	E	5	LA	4	Chromate dichromate and KMnO4	(a) dichromate colour change, Zn Cd Hg non-transition, E Mn3+/Mn2+; manganate disproportionation, KMnO4 heating	conceptual	Y	4	Misch metal and V2O5 catalyst	OR: five short parts: misch metal, oxoanion of Cr, V2O5 catalyst, atomisation enthalpy, dichromate preparation
+2025	main	56/6/1	text	33	E	5	LA	8	Carboxylic acid reactions	(a) identify A,B,C in oxidation/Cannizzaro sequence; reasons on carboxylic acids	derivation	Y	8	Named reactions and acid products	OR: products of acid anhydride, acyl chloride with Cd reagent, amide; Wolff-Kishner and decarboxylation
+2025	main	56/7/1	text	1	A	1	MCQ	4	Coloured transition metal ions	Which transition metal ion is colourless	recall	N			
+2025	main	56/7/1	text	2	A	1	MCQ	1	Elevation of boiling point	Which 1% solution has highest boiling point (KCl, glucose, urea, CaCl2)	conceptual	N			
+2025	main	56/7/1	text	3	A	1	MCQ	2	Electrolysis of dilute H2SO4	Gas evolved at anode with Pt electrodes	recall	N			
+2025	main	56/7/1	text	4	A	1	MCQ	3	Activation energy from Arrhenius plot	Which plot slope gives Ea	recall	N			text of options not readable
+2025	main	56/7/1	text	5	A	1	MCQ	3	Maxwell distribution and Ea	Which graph area gives fraction of molecules with energy >= Ea	conceptual	N			options are figures
+2025	main	56/7/1	text	6	A	1	MCQ	5	Ionisation isomers and AgCl	Moles of AgCl from excess AgNO3 with [Co(NH3)3Cl3]	numerical	N			
+2025	main	56/7/1	text	7	A	1	MCQ	6	SN1 reactivity	Which haloalkane reacts fastest by SN1 with aq KOH	conceptual	N			
+2025	main	56/7/1	text	8	A	1	MCQ	7	Acidic and basic nature of alcohols	Given reaction shows alcohols are amphoteric or not	conceptual	N			reaction image missing
+2025	main	56/7/1	text	9	A	1	MCQ	7	Bromination of phenol	Product of phenol with Br2 in CS2 at low temperature	recall	N			
+2025	main	56/7/1	text	10	A	1	MCQ	9	Ammonolysis of alkyl halides	Major product with large excess ammonia	recall	N			
+2025	main	56/7/1	text	11	A	1	MCQ	9	Hinsberg test	Amine whose Hinsberg product is soluble in alkali	conceptual	N			
+2025	main	56/7/1	text	12	A	1	MCQ	10	Protein structure	Alpha-helix refers to which structure level	recall	N			
+2025	main	56/7/1	text	13	A	1	AR	7	Nitrophenol steam distillation	o and p nitrophenol separated by steam distillation; intramolecular H-bond	conceptual	N			
+2025	main	56/7/1	text	14	A	1	AR	1	Elevation of boiling point	Pressure cooker reduces cooking time; boiling point raised	conceptual	N			
+2025	main	56/7/1	text	15	A	1	AR	4	Actinoids	Irregular electronic configurations of actinoids; radioactivity as reason	conceptual	N			
+2025	main	56/7/1	text	16	A	1	AR	10	Vitamins	Vitamin K storable in body; reason says water soluble	conceptual	N			
+2025	main	56/7/1	text	17	B	2	VSA	1	Positive deviation from Raoult's law	Define positive deviation, example, type of azeotrope formed	recall	N			
+2025	main	56/7/1	text	18	B	2	VSA	3	Pseudo first order and molecularity	Condition for bimolecular reaction to be first order, example, when order equals molecularity	conceptual	N			
+2025	main	56/7/1	text	19	B	2	VSA	5	Isomerism and nomenclature of complexes	(a) IUPAC name of [Pt(en)2Cl2]2+ and optically inactive isomer	derivation	Y	5	Formula and linkage isomer name	OR: formula of pentaamminecarbonatocobalt(III) chloride; name linkage isomer of [Co(NH3)5(NO2)]Cl2
+2025	main	56/7/1	text	20	B	2	VSA	6	Nucleophilic substitution in haloarenes	Why haloarenes unreactive; effect of ortho/para nitro group	conceptual	N			
+2025	main	56/7/1	text	21	B	2	VSA	10	DNA structure	Complementary strands explanation and hydrolysis products of DNA	conceptual	N			
+2025	main	56/7/1	text	22	C	3	SA	1	Abnormal molar mass association	Percent association of acetic acid dimer in benzene from freezing point depression 0.45 C	numerical	N			
+2025	main	56/7/1	text	23	C	3	SA	2	Lead storage battery and NaCl electrolysis	(a) cell used in inverters with electrode reactions	conceptual	Y	2	Electrolysis of aqueous NaCl	OR: why H2 at cathode and Cl2 at anode in NaCl(aq) electrolysis, overall reaction
+2025	main	56/7/1	text	24	C	3	SA	3	First order rate constant	Calculate k from total pressure vs time data for N2O5 decomposition	numerical	N			table values not readable in text
+2025	main	56/7/1	text	25	C	3	SA	6	Identification of C4H9I isomers	Primary C4H9I with alc KOH, HI, Na/ether; identify A,B,C,D	derivation	N			
+2025	main	56/7/1	text	26	C	3	SA	7	Reactions of ethers and Grignard	Products: anisole nitration, Grignard with HCHO, one more	derivation	N			part (a) unreadable in text
+2025	main	56/7/1	text	27	C	3	SA	8	Reactivity of carbonyls and acids	Reasons: benzoic acid no Friedel-Crafts; HCHO vs CH3CHO with HCN; vinyl acid acidity	conceptual	N			
+2025	main	56/7/1	text	28	C	3	SA	10	Reactions of glucose	D-glucose with HCN, bromine water, acetic anhydride	derivation	N			
+2025	main	56/7/1	text	29	D	4	CASE	5	Crystal field theory	CFT case; Ti(H2O)6 colour, splitting energy, strong vs weak ligands, low-spin tetrahedral rare	conceptual	Y	5	Strong vs weak ligand by delta and P	OR in (b): define crystal field splitting energy vs differentiate ligands by delta o and P
+2025	main	56/7/1	text	30	D	4	CASE	9	Preparation and basicity of amines	Case on amines; conversions, pKb of aniline vs methylamine, basic strength order or products A B	conceptual	Y	9	Diazonium products	OR in (c): order basic strength methylamines vs identify A and B
+2025	main	56/7/1	text	31	E	5	LA	4	Manganese and KMnO4 chemistry	(a) Mn potentials, actinoid oxidation states, high melting points; KMnO4 equations	conceptual	Y	4	Third ionisation enthalpy lanthanoid contraction	OR: five short parts on 3d IE3, paramagnetism KMnO4/K2MnO4, lanthanoid contraction, K2MnO4 preparation, oxygen vs fluorine
+2025	main	56/7/1	text	32	E	5	LA	8	Carbonyl structures and named reactions	(a) isomers of C5H10O by property; Clemmensen and Etard	derivation	Y	8	Hemiacetal semicarbazone aldol	OR: methyl hemiacetal of methanal, semicarbazone, ethanol to 3-hydroxybutanal, CrO3 equation, phthalic acid with NH3 heat
+2025	main	56/7/1	text	33	E	5	LA	2	Nernst and Faraday's laws	(a) emf of Zn-H+ cell at 25 C; Faraday's second law, Cr2O7 charge	numerical	Y	2	Molar conductivity, Gibbs energy, mercury cell	OR: molar conductivity and alpha of KCl; delta G of Mg-Cu cell; mercury cell advantages
+2025	compartment	56/S/1	text	1	A	1	MCQ	2	Conductivity cell	Material of electrodes in a conductivity cell	recall	N			
+2025	compartment	56/S/1	text	2	A	1	MCQ	1	Henry's law constant and solubility	Order of solubility of Ar, CO2, HCHO, CH4 from given KH values	conceptual	N			
+2025	compartment	56/S/1	text	3	A	1	MCQ	7	Lucas test	Which compound reacts with Lucas reagent at room temperature	conceptual	N			options partly unreadable
+2025	compartment	56/S/1	text	4	A	1	MCQ	6	Freons	Identify the Freon among given halides	recall	N			
+2025	compartment	56/S/1	text	5	A	1	MCQ	3	Half-life of first order	Rate constant from half-life 1386 s	numerical	N			
+2025	compartment	56/S/1	text	6	A	1	MCQ	2	Electrochemical series	Order of reducing power from three standard potentials	conceptual	N			
+2025	compartment	56/S/1	text	7	A	1	MCQ	10	Glucose reactions	Product of glucose with bromine water	recall	N			
+2025	compartment	56/S/1	text	8	A	1	MCQ	1	Van't Hoff factor	Value of i for CaCl2.6H2O fully dissociated	numerical	N			
+2025	compartment	56/S/1	text	9	A	1	MCQ	4	Oxidation states of d-block	Element showing both +1 and +2 states	recall	N			
+2025	compartment	56/S/1	text	10	A	1	MCQ	6	Classification of haloalkanes	Halide containing Csp2-X bond	recall	N			
+2025	compartment	56/S/1	text	11	A	1	MCQ	9	Boiling point of amines	Which isomeric amine has highest boiling point	conceptual	N			
+2025	compartment	56/S/1	text	12	A	1	MCQ	7	Cleavage of ethers	Products of phenyl methyl ether with HI	recall	N			
+2025	compartment	56/S/1	text	13	A	1	AR	4	Actinoids	Wide oxidation states of actinoids; radioactivity as reason	conceptual	N			
+2025	compartment	56/S/1	text	14	A	1	AR	6	Nucleophilic substitution in haloarenes	Nitro at o/p raises reactivity; reduces ring electron density	conceptual	N			
+2025	compartment	56/S/1	text	15	A	1	AR	3	Molecularity	Molecularity of H2 + Br2 reaction; elementary step reason	conceptual	N			assertion text partly lost
+2025	compartment	56/S/1	text	16	A	1	AR	7	Acidity of substituted phenols	p-methoxyphenol vs p-nitrophenol acidity	conceptual	N			
+2025	compartment	56/S/1	text	17	B	2	VSA	10	Carbohydrate and protein structure	Differences: starch vs cellulose; primary vs secondary protein structure	recall	N			
+2025	compartment	56/S/1	text	18	B	2	VSA	2	Molar conductivity vs dilution	Two electrolytes' Lambda m rise on dilution; identify strong one with graph	conceptual	N			factors of increase partly garbled
+2025	compartment	56/S/1	text	19	B	2	VSA	2	Fuel cells and electrolysis products	(a) define fuel cell, two advantages	recall	Y	2	Products of electrolysis	OR: electrolysis products of dilute H2SO4 and aq CuCl2 with Pt electrodes
+2025	compartment	56/S/1	text	20	B	2	VSA	9	Distinguishing aniline	Test to distinguish aniline from N,N-dimethylaniline; why not ammonolysis of chlorobenzene	conceptual	N			
+2025	compartment	56/S/1	text	21	B	2	VSA	3	Factors affecting rate	Effect of lowering temperature and adding catalyst on rate	conceptual	N			
+2025	compartment	56/S/1	text	22	C	3	SA	5	Nomenclature and isomerism of complexes	IUPAC name of nitrito complex, Ni(CN)4 hybridisation and magnetism, type of isomerism	conceptual	N			
+2025	compartment	56/S/1	text	23	C	3	SA	7	Reasons on alcohols and phenols	t-butyl bromide with methoxide gives alkene; o-nitrophenol steam volatile; alcohol less acidic than phenol	conceptual	N			also 6
+2025	compartment	56/S/1	text	24	C	3	SA	2	Nernst equation	emf of Mg-Cu cell at 298 K with given concentrations	numerical	N			
+2025	compartment	56/S/1	text	25	C	3	SA	6	Reactions of haloalkanes	(a) identify A to F in reaction sequence	derivation	Y	6	Nucleophilic substitution of methyl halides	OR: methyl chloride with KCN, methyl bromide with NaI, with AgF
+2025	compartment	56/S/1	text	26	C	3	SA	9	Acylation of amines	Ethylamine plus benzoyl chloride; product X name; Hoffmann bromamide possible or not	conceptual	N			
+2025	compartment	56/S/1	text	27	C	3	SA	3	Order from initial rates	Order wrt A and B, overall order, rate law from table	numerical	N			table values not readable
+2025	compartment	56/S/1	text	28	C	3	SA	8	Nucleophilic addition of carbonyls	Bisulphite for aldehydes; hindered cyclohexanone no cyanohydrin; one NH2 of semicarbazide	conceptual	N			
+2025	compartment	56/S/1	text	29	D	4	CASE	5	Colour of complexes and CFT	Case with absorbed wavelength table; spectrochemical series, order of wavelengths, d5 with delta o < P, CFSE	conceptual	Y	5	d5 configuration for weak field	OR in (b): arrange complexes by wavelength absorbed vs d5 configuration if delta o < P
+2025	compartment	56/S/1	text	30	D	4	CASE	10	Carbohydrates in diet and diabetes	Case on carbohydrate/protein diet; functions of carbohydrates, monosaccharides, vitamin D deficiency or insulin	recall	Y	10	Insulin hormone	OR in (c): vitamin D deficiency diseases vs hormone controlling blood glucose
+2025	compartment	56/S/1	text	31	E	5	LA	4	KMnO4 preparation and d-block reasons	(a) preparation of KMnO4 from pyrolusite; Sc salts white; E values; atomisation enthalpy	conceptual	Y	4	Lanthanoid separation and Zn oxidation states	OR: complete equations; lanthanoid separation difficult; Cr vs Mn melting point; Zn oxidation state limit
+2025	compartment	56/S/1	text	32	E	5	LA	1	Osmotic pressure and Raoult's law	(a) osmotic pressure as colligative property; composition from total VP 600 mmHg	numerical	Y	1	Deviation from Raoult and boiling point elevation	OR: deviation for phenol-aniline, volume and enthalpy change; sucrose needed to raise boiling point to 100 C
+2025	compartment	56/S/1	text	33	E	5	LA	8	Identification via iodoform and Cannizzaro	(a) identify P,Q,R,S (C8H10O alcohol to acetophenone, iodoform); benzaldehyde with conc KOH	derivation	Y	8	Conversions and distinguishing tests	OR: propanone to propane, acetophenone to benzoic acid, benzyl chloride to phenylethanoic acid; two distinguishing tests
+2026	main	56/1/1	text	1	A	1	MCQ	3	Integrated rate law graphs	Which curve represents a first order reaction	diagram/graph	N			options are figures
+2026	main	56/1/1	text	2	A	1	MCQ	1	Depression in freezing point	Which 0.1 M solution has lowest freezing point	conceptual	N			
+2026	main	56/1/1	text	3	A	1	MCQ	4	Transition elements definition	Which element is not a transition metal	recall	N			
+2026	main	56/1/1	text	4	A	1	MCQ	3	Maxwell distribution and Ea	Which graph area gives fraction of molecules with energy >= Ea	diagram/graph	N			options are figures
+2026	main	56/1/1	text	5	A	1	MCQ	2	Electrolysis of aqueous CuCl2	What happens at electrodes with Pt electrodes	conceptual	N			
+2026	main	56/1/1	text	6	A	1	MCQ	7	Aspirin synthesis	Aspirin obtained by acetylation of which compound	recall	N			also 8
+2026	main	56/1/1	text	7	A	1	MCQ	5	Coordination number of complexes	Secondary valency of Co in [Co(NH3)5(NO2)]2+	recall	N			
+2026	main	56/1/1	text	8	A	1	MCQ	7	Nitration of phenol	Product of phenol with dilute HNO3 at low temperature	recall	N			
+2026	main	56/1/1	text	9	A	1	MCQ	6	Optical isomers	Which statement about enantiomers is not true	conceptual	N			
+2026	main	56/1/1	text	10	A	1	MCQ	9	Nitration of aniline	Isomer distribution on direct nitration of aniline	recall	N			
+2026	main	56/1/1	text	11	A	1	MCQ	9	Basic strength of amines	Amine with lowest pKb	conceptual	N			options not readable
+2026	main	56/1/1	text	12	A	1	MCQ	10	Vitamins deficiency diseases	Vitamin whose deficiency fragile RBC and muscle weakness	recall	N			
+2026	main	56/1/1	text	13	A	1	AR	1	Azeotropes	Azeotrope components cannot be separated by fractional distillation	conceptual	N			
+2026	main	56/1/1	text	14	A	1	AR	7	Electrophilic substitution in phenol	-OH directs meta; activates ring	conceptual	N			
+2026	main	56/1/1	text	15	A	1	AR	4	Actinoids	Wide oxidation states; radioactive reason	conceptual	N			
+2026	main	56/1/1	text	16	A	1	AR	10	Structure of glucose	Glucose pentaacetate does not react with hydroxylamine; free CHO reason	conceptual	N			
+2026	main	56/1/1	text	17	B	2	VSA	1	Non-ideal solutions	Deviation for phenol-aniline mixture, reason, effect on boiling point	conceptual	N			
+2026	main	56/1/1	text	18	B	2	VSA	6	Haloarenes nucleophilic substitution	Two reasons haloarenes are less reactive	conceptual	N			
+2026	main	56/1/1	text	19	B	2	VSA	5	Nomenclature and isomerism of complexes	(a) IUPAC names of two coordination compounds	recall	Y	5	Ionisation isomers test and chelate effect	OR: chemical test for ionisation isomers of [Co(NH3)5SO4]Cl; chelate effect with example
+2026	main	56/1/1	text	20	B	2	VSA	10	Peptide and amino acids	Differentiate peptide vs glycosidic linkage; essential vs non-essential amino acids	recall	N			
+2026	main	56/1/1	text	21	B	2	VSA	3	Rate and volume change	One-step reaction; effect of reducing volume to one third on rate and order	numerical	N			reaction equation lost
+2026	main	56/1/1	text	22	C	3	SA	3	First order rate constant	Rate constant from total pressure vs time for C2H5Cl decomposition	numerical	N			table not readable
+2026	main	56/1/1	text	23	C	3	SA	2	Nernst equation and batteries	(a) Kc vs E cell, which metal liberates H2, lead storage charging reaction	conceptual	Y	2	Mercury cell	OR: type of mercury cell, advantage over dry cell, overall reaction
+2026	main	56/1/1	text	24	C	3	SA	1	Abnormal molar mass dimerisation	Boiling point of benzoic acid in CS2 with 88% dimerisation	numerical	N			
+2026	main	56/1/1	text	25	C	3	SA	10	Reactions of glucose	D-glucose with HI, Br2 water, conc HNO3	derivation	N			
+2026	main	56/1/1	text	26	C	3	SA	8	Properties of carbonyl and acids	Reasons: boiling point of acids, acidic alpha H, ammonia derivatives in strong acid	conceptual	N			
+2026	main	56/1/1	text	27	C	3	SA	7	Named reactions of phenols	Reimer-Tiemann, Kolbe, Friedel-Crafts acylation of anisole	derivation	N			also 8
+2026	main	56/1/1	text	28	C	3	SA	6	SN1 SN2 mechanism	C4H9Br isomers X (SN1) and optically active Y (SN2); racemisation and inversion	conceptual	N			
+2026	main	56/1/1	text	29	D	4	CASE	9	Amines properties and reactions	Case on amines; basicity of methylamine vs trimethylamine, Hofmann bromamide products, Hinsberg X, aniline to benzonitrile	conceptual	Y	9	Aniline conversions and acetylation	OR in parts: Hofmann/Hinsberg identification vs aniline to benzonitrile vs why acetylate before nitration
+2026	main	56/1/1	text	30	D	4	CASE	5	VBT and CFT of complexes	Case on VBT/CFT; d orbital raised in octahedral field, configuration of [CoF6]3-, NiCl4 vs Ni(CO)4 magnetism	conceptual	Y	5	Hybridisation of [Fe(CN)6]3-	OR in (c): paramagnetic NiCl4 vs diamagnetic Ni(CO)4 or hybridisation and magnetism of [Fe(CN)6]3-
+2026	main	56/1/1	text	31	E	5	LA	8	Carbonyl isomers and reactions	(a) structures of C5H10O by iodoform, aldol, Cannizzaro tests; further reaction conversions	derivation	Y	8	DNP derivative, HCN reactivity, tests	OR: five short parts: DNP hydrazone, HCN reactivity order, test benzoic acid vs ester, nitrile to ethanal reagent, CrO3 product
+2026	main	56/1/1	text	32	E	5	LA	4	3d series electrode potentials and KMnO4	(a) irregular E values, Cu positive, Mn negative; KMnO4 with iodide; Mn vs Cr	conceptual	Y	4	Lanthanoids and catalysis	OR: lanthanoid with +4 and +2, transition metal catalysis, Cr vs Mn melting point, KMnO4 acidic solution standing
+2026	main	56/1/1	text	33	E	5	LA	2	Nernst equation and Gibbs energy	(a) emf and delta G of Mg-Ag cell; (b) emf of AgCl/H2 cell given delta G	numerical	Y	2	Cell emf from delta G	OR: (b) emf of 2AgCl + H2 cell at 25 C from delta G -43500 J
+2026	main	56/2/1	text	1	A	1	MCQ	2	Gibbs energy from cell potential	Delta G for Ag+/Zn cell from given E values	numerical	N			
+2026	main	56/2/1	text	2	A	1	MCQ	3	Molecularity	Which statement about molecularity is correct	conceptual	N			
+2026	main	56/2/1	text	3	A	1	MCQ	3	Order of reaction	Order from rate = k[A]^x[B]^1 for A + 2B	numerical	N			exponent of A not readable
+2026	main	56/2/1	text	4	A	1	MCQ	4	Electronic configuration of d-block	Electronic configuration of chromium	recall	N			
+2026	main	56/2/1	text	5	A	1	MCQ	5	IUPAC naming of complexes	Correct name of [Pt(NH3)2Cl2]	recall	N			
+2026	main	56/2/1	text	6	A	1	MCQ	5	Homoleptic and heteroleptic complexes	Which complex is heteroleptic	recall	N			options not readable
+2026	main	56/2/1	text	7	A	1	MCQ	6	Chirality	Which molecule is chiral (butan-2-ol among options)	conceptual	N			
+2026	main	56/2/1	text	8	A	1	MCQ	7	Boiling point of alcohols	Increasing order of boiling points of four alcohols	conceptual	N			
+2026	main	56/2/1	text	9	A	1	MCQ	9	Reduction of nitriles	Product of ethanenitrile with LiAlH4	recall	N			
+2026	main	56/2/1	text	10	A	1	MCQ	10	Nucleic acids	Base present in DNA but not RNA	recall	N			
+2026	main	56/2/1	text	11	A	1	MCQ	10	Peptide bond	Linkage joining alpha-amino acids in proteins	recall	N			
+2026	main	56/2/1	text	12	A	1	MCQ	10	Structure of glucose	Which reaction is not explained by open chain structure	conceptual	N			
+2026	main	56/2/1	text	13	A	1	AR	3	Molecularity	Molecularity of given reaction is 2; simultaneous collision reason	conceptual	N			
+2026	main	56/2/1	text	14	A	1	AR	4	Zn Cd Hg as non-transition	Not transition elements; completely filled d orbitals	conceptual	N			
+2026	main	56/2/1	text	15	A	1	AR	9	Gabriel phthalimide synthesis	Aromatic primary amines by Gabriel synthesis; aryl halides unreactive	conceptual	N			
+2026	main	56/2/1	text	16	A	1	AR	10	Glucose oxidation	Glucose oxidised to gluconic acid by Br2; carbonyl absent reason	conceptual	N			
+2026	main	56/2/1	text	17	B	2	VSA	3	First order kinetics	(A) k when concentration falls 0.6 to 0.2 mol/L in 5 min	numerical	Y	3	First order time for 75 percent	OR: time for three-fourths decomposition with k 2.54e-3 per s
+2026	main	56/2/1	text	18	B	2	VSA	3	Activation energy and units of k	Define activation energy; units of k for zero and second order	recall	N			
+2026	main	56/2/1	text	19	B	2	VSA	4	Properties of transition elements	Why Cr first ionisation enthalpy lower than Zn; property making catalysts	conceptual	N			
+2026	main	56/2/1	text	20	B	2	VSA	5	Coordination number and isomerism	Define coordination number; isomerism type of given complex	recall	N			complex image missing
+2026	main	56/2/1	text	21	B	2	VSA	6	Structure and reaction of haloalkane	Structure of 4-bromo-3-methylpent-2-ene; chloroethane with aq KOH	derivation	N			
+2026	main	56/2/1	text	22	C	3	SA	1	Elevation of boiling point	Molar mass of solute from boiling point rise of benzene	numerical	N			
+2026	main	56/2/1	text	23	C	3	SA	2	Nernst equation	emf of Sn-H+ hydrogen cell at 298 K	numerical	N			
+2026	main	56/2/1	text	24	C	3	SA	4	KMnO4 dichromate and lanthanoids	Complete equations for KMnO4 heating and Na2Cr2O7 + KCl; difficulty separating lanthanoids	conceptual	N			
+2026	main	56/2/1	text	25	C	3	SA	5	CFT and VBT	Why [Co(NH3)6]3+ diamagnetic and [CoF6]3- paramagnetic; d4 configuration if delta o > P	conceptual	N			
+2026	main	56/2/1	text	26	C	3	SA	6	Haloalkane reactions and properties	Major product; define racemic mixture; p-dichlorobenzene high melting point	conceptual	N			
+2026	main	56/2/1	text	27	C	3	SA	8	Named reactions of carbonyls	Rosenmund reduction, Cannizzaro, Hell-Volhard-Zelinsky	derivation	N			
+2026	main	56/2/1	text	28	C	3	SA	10	Carbohydrates and proteins	(A) define reducing sugar; fibrous vs globular; nucleotide vs nucleoside	recall	Y	10	Glucose reactions	OR: reactions of glucose with listed reagents including conc HNO3
+2026	main	56/2/1	text	29	D	4	CASE	1	Osmosis and osmotic pressure	Case on osmosis; CaCl2 mass for given osmotic pressure with i 2.59; raisins swell; desalination	numerical	Y	1	Osmotic pressure advantage	OR in (b): why osmotic pressure better than other colligative properties
+2026	main	56/2/1	text	30	D	4	CASE	9	Physical properties and preparation of amines	Case on amines; complete reduction equations, boiling point primary vs tertiary, classify amines or solubility	conceptual	Y	9	Solubility of amine vs alcohol	OR in (c): classify amines vs more soluble butan-1-amine or butan-1-ol
+2026	main	56/2/1	text	31	E	5	LA	8	Conversions and reactivity of carbonyls	(A) conversions propanone to propene, benzoic acid to benzaldehyde, benzene to m-nitroacetophenone; HCN reactivity; aldol	derivation	Y	8	Distinguishing tests and acid strength	OR: tests to distinguish carbonyl pairs; fluoroacetic vs acetic acid; boiling point order
+2026	main	56/2/1	text	32	E	5	LA	2	Conductivity and cell direction	(A) molar conductivity and alpha of NaCl; current direction; primary vs secondary battery	numerical	Y	2	Cell constant and fuel cell	OR: conductivity and molar conductivity from resistance data; H2-O2 fuel cell advantages; mercury cell
+2026	main	56/2/1	text	33	E	5	LA	7	Identification of ethanol derivatives	(A) C2H6O with Na, iodoform, H2SO4 413 K, HI; identify A to E	derivation	Y	7	Reagents for alcohol conversions and hydration mechanism	OR: reagents for conversions; acid catalysed hydration of alkene mechanism
+2026	main	56/3/1	text	1	A	1	MCQ	6	Nucleophilic substitution reactivity	Which halide is least reactive towards nucleophilic substitution	conceptual	N			options are structures
+2026	main	56/3/1	text	2	A	1	MCQ	7	Dehydration of alcohols	Intermediate in slowest step of alcohol dehydration	recall	N			
+2026	main	56/3/1	text	3	A	1	MCQ	5	Oxidation number in complexes	Oxidation number of Co in [Co(en)3]2(SO4)3	numerical	N			
+2026	main	56/3/1	text	4	A	1	MCQ	5	Werner's theory	Statement about primary valencies of central metal	recall	N			
+2026	main	56/3/1	text	5	A	1	MCQ	9	Distinguishing amines	Reagent to distinguish diethylamine and triethylamine (Hinsberg)	recall	N			
+2026	main	56/3/1	text	6	A	1	MCQ	9	Basic strength of amines	Which compound is the strongest base	conceptual	N			options not readable
+2026	main	56/3/1	text	7	A	1	MCQ	4	Dichromate-chromate equilibrium	Species formed from Cr2O7 2- in alkaline medium	recall	N			
+2026	main	56/3/1	text	8	A	1	MCQ	1	Azeotropes	Minimum boiling azeotrope shows which deviation	conceptual	N			
+2026	main	56/3/1	text	9	A	1	MCQ	1	Concentration terms	Mole fraction of solute in 2.0 molal aqueous solution	numerical	N			options not readable
+2026	main	56/3/1	text	10	A	1	MCQ	2	Electrolysis of dilute NaCl	Product at anode/cathode with Pt electrodes	conceptual	N			
+2026	main	56/3/1	text	11	A	1	MCQ	3	Rate of reaction	Rate expression for 3A to 2B in terms of d[B]/dt	conceptual	N			
+2026	main	56/3/1	text	12	A	1	MCQ	10	Disaccharides hydrolysis	Which carbohydrate gives only glucose on hydrolysis	recall	N			
+2026	main	56/3/1	text	13	A	1	AR	4	Lanthanoid contraction	Separation of Zr and Hf difficult; same group reason	conceptual	N			
+2026	main	56/3/1	text	14	A	1	AR	7	Acidity of phenols	Phenol less acidic than 4-methylphenol; electron releasing group	conceptual	N			
+2026	main	56/3/1	text	15	A	1	AR	9	Gabriel phthalimide synthesis	Aromatic primary amines cannot be made by Gabriel synthesis	conceptual	N			
+2026	main	56/3/1	text	16	A	1	AR	3	Order of reaction	Order applies to elementary and complex reactions; experimental quantity	conceptual	N			
+2026	main	56/3/1	text	17	B	2	VSA	6	Isomers of C4H9Br	Most SN1 reactive isomer; isomer giving 2,5-dimethylhexane with Na (Wurtz)	conceptual	N			
+2026	main	56/3/1	text	18	B	2	VSA	3	Rate law and elementary reactions	Overall order of rate = k[A][B]^2; can it be elementary	conceptual	N			
+2026	main	56/3/1	text	19	B	2	VSA	1	Colligative properties and electrolytes	Why KCl raises and methanol lowers boiling point of water	conceptual	N			
+2026	main	56/3/1	text	20	B	2	VSA	5	Nomenclature of complexes	(a) IUPAC names of [PtCl2(en)2]SO4 and (NH4)2[CoF4]	recall	Y	5	Ambidentate ligand and double salt	OR: define ambidentate ligand and double salt with examples
+2026	main	56/3/1	text	21	B	2	VSA	10	Structure of glucose	Evidence for straight chain and five OH groups on different carbons	conceptual	N			
+2026	main	56/3/1	text	22	C	3	SA	3	Half-life and first order decay	Time for activity of element to fall to 75 percent; half-life 1.5e10 years	numerical	N			
+2026	main	56/3/1	text	23	C	3	SA	2	Kohlrausch's law	State law; curve explaining difficulty of extrapolation for weak electrolytes	conceptual	N			
+2026	main	56/3/1	text	24	C	3	SA	1	Depression in freezing point	Freezing point of antifreeze with 31 g ethylene glycol in 600 g water	numerical	N			
+2026	main	56/3/1	text	25	C	3	SA	5	VBT hybridisation of complexes	(a) hybridisation, inner/outer orbital and magnetism of [NiCl4]2- and [Ni(CN)4]2-	conceptual	Y	5	Biological complexes and chelate effect	OR: biological coordination compounds; chelate effect; low spin tetrahedral rare
+2026	main	56/3/1	text	26	C	3	SA	6	Haloarene reactions and properties	Reasons: Cl is o,p-directing; aryl halide not from phenol and HX; chloroform stored in dark bottles	conceptual	N			
+2026	main	56/3/1	text	27	C	3	SA	9	Diazonium salt reactions	Chlorobenzene, benzene, benzonitrile from benzenediazonium chloride	derivation	N			
+2026	main	56/3/1	text	28	C	3	SA	8	Grignard with nitriles to ketones	C3H5N with PhMgBr then hydrolysis gives ketone B; identify A, B, C and write reactions	derivation	N			also 9
+2026	main	56/3/1	text	29	D	4	CASE	10	Biomolecules building blocks and vitamins	Case on proteins, vitamins, nucleic acids; fibrous vs globular, DNA nucleotide hydrolysis, vitamin examples	recall	Y	10	DNA vs RNA difference	OR in (b): products of nucleotide hydrolysis vs structural difference between DNA and RNA
+2026	main	56/3/1	text	30	D	4	CASE	7	Reactions of alcohols and phenols	Case on alcohols, ethers, phenols; oxidation reagents, Kolbe reaction, tertiary alcohol oxidation resistance	conceptual	Y	7	Products of given reaction	OR in (c): why tertiary alcohols resist oxidation vs products of given reaction
+2026	main	56/3/1	text	31	E	5	LA	4	Mn compounds and d-block properties	(a) Fe/Cu melting point, Ti3+/Sc3+ colour, Cr/Zn third IE; MnO4- equations in acid	conceptual	Y	4	Manganate from pyrolusite and disproportionation	OR: identify black-brown A to manganate B and permanganate C; green compound in acid standing
+2026	main	56/3/1	text	32	E	5	LA	8	Reactions and tests of carbonyls	(a) products of ethanal+CH3OH/HCl, benzaldehyde+NaOH, acetic acid+P2O5; test ethanal vs propanal; allyl alcohol to propenal	derivation	Y	8	Semicarbazone, alpha H acidity, Etard reaction	OR: semicarbazone of acetone, acidic alpha H, HCN reactivity order, Etard, Clemmensen of given compound
+2026	main	56/3/1	text	33	E	5	LA	2	Electrode potential and dry cell	(a) Zn electrode potential in 0.01 M ZnSO4; dry cell reactions; why Kc relates to E cell standard	numerical	Y	2	Conductivity of acetic acid, mercury cell, salt bridge	OR: molar conductivity and alpha of acetic acid; mercury cell constant voltage; need of salt bridge
+2026	main	56/4/1	text	1	A	1	MCQ	6	Haloform reactions	Poisonous gas from air oxidation of chloroform in sunlight	recall	N			
+2026	main	56/4/1	text	2	A	1	MCQ	7	Lucas test	Which alcohol gives cloudiness immediately with Lucas reagent	conceptual	N			
+2026	main	56/4/1	text	3	A	1	MCQ	5	Crystal field splitting	Which d-orbitals experience more repulsion in octahedral field	recall	N			
+2026	main	56/4/1	text	4	A	1	MCQ	5	Chelating ligands applications	Chelating ligand used for treating lead poisoning (EDTA)	recall	N			
+2026	main	56/4/1	text	5	A	1	MCQ	4	Manganate ion	Number of unpaired electrons in manganate ion	conceptual	N			
+2026	main	56/4/1	text	6	A	1	MCQ	9	Basic strength of amines	Decreasing basicity order of ethylamines in aqueous solution	conceptual	N			options not readable
+2026	main	56/4/1	text	7	A	1	MCQ	1	Elevation of boiling point	Boiling point of 1 molal NaCl with complete dissociation	numerical	N			
+2026	main	56/4/1	text	8	A	1	MCQ	1	Vapour pressure equilibrium	Effect of sudden pressure decrease on liquid-vapour equilibrium	conceptual	N			
+2026	main	56/4/1	text	9	A	1	MCQ	2	Nernst equation	Concentration change that increases emf of Mg-Cu cell	conceptual	N			
+2026	main	56/4/1	text	10	A	1	MCQ	3	First order rate constant	k from rate 5.6e-4 at 0.2 mol/L	numerical	N			
+2026	main	56/4/1	text	11	A	1	MCQ	10	Nucleic acids	Nucleic acids are polymers of what	recall	N			
+2026	main	56/4/1	text	12	A	1	MCQ	9	Hofmann bromamide degradation	Form in which carbonyl carbon is lost with NaOBr	recall	N			
+2026	main	56/4/1	text	13	A	1	AR	7	Amphoteric nature of alcohols	Alcohols act as Bronsted acids and bases; reason	conceptual	N			
+2026	main	56/4/1	text	14	A	1	AR	9	Diazonium salt stability	Aromatic diazonium salts more stable; resonance	conceptual	N			
+2026	main	56/4/1	text	15	A	1	AR	3	Order of complex reactions	Order given by slowest step; experimental quantity	conceptual	N			
+2026	main	56/4/1	text	16	A	1	AR	4	Electrode potentials of 3d series	Low E value for Sc3+/Sc2+; noble gas configuration of Sc3+	conceptual	N			assertion text partly lost
+2026	main	56/4/1	text	17	B	2	VSA	3	Zero order and pseudo first order	(a) order with rate independent of concentration, example; (b) condition for bimolecular reaction to be first order	conceptual	N			
+2026	main	56/4/1	text	18	B	2	VSA	1	Henry's law and colligative properties	(a) bends and anoxia using Henry's law	conceptual	Y	1	Salt on snow, freezing point depression	OR: salt clearing snow and colligative property involved
+2026	main	56/4/1	text	19	B	2	VSA	5	Nomenclature of complexes	IUPAC names of [Cr(NH3)4(ONO)Cl]NO3 and another complex	recall	N			second compound not readable
+2026	main	56/4/1	text	20	B	2	VSA	10	Hydrolysis of carbohydrates and DNA	Hydrolysis products of lactose and of thymine-containing DNA	recall	N			
+2026	main	56/4/1	text	21	B	2	VSA	6	Addition of HBr to alkenes	Structures of products; (b) 2-methylbut-2-ene + HBr Markovnikov	derivation	N			part (a) not readable; printed total looked like 3 but section is 2 marks
+2026	main	56/4/1	text	22	C	3	SA	0	Reaction sequences A B C	Identify structures A, B, C from reaction schemes	derivation	Y	0	Alternate reaction sequence A B C	reactions are images; chapter cannot be determined from text. OR: second scheme (a)/(b) alternatives
+2026	main	56/4/1	text	23	C	3	SA	8	Reactions of nitriles and acids	Propanenitrile with PhMgBr; p-fluorotoluene with CrO3/Ac2O; phthalic acid with NH3 and heat	derivation	N			also 9
+2026	main	56/4/1	text	24	C	3	SA	2	Electrochemistry reasons	Why not DC for resistance; silver vs Pt electrodes in AgNO3; Mg blocks on iron pipes	conceptual	N			
+2026	main	56/4/1	text	25	C	3	SA	5	Werner and VBT of CoCl3.6NH3	(a) structure, name, hybridisation, magnetism of CoCl3.6NH3 with 3 AgCl	derivation	Y	5	Isomers inner/outer orbital Wilkinson catalyst	OR: geometrical isomers count; Co vs Ni ammine inner/outer orbital; Wilkinson catalyst formula and use
+2026	main	56/4/1	text	26	C	3	SA	1	Raoult's law with association	Vapour pressure of solution with 61 g benzoic acid in 500 g benzene assuming dimerisation	numerical	N			
+2026	main	56/4/1	text	27	C	3	SA	3	Reaction mechanism and rate law	H2O2 decomposition with iodide: rate law, orders, molecularity of fast step	numerical	N			
+2026	main	56/4/1	text	28	C	3	SA	6	Elimination and SN1 questions	Most SN1-reactive C4H9Br isomer; dehydrohalogenation alkene; Cl o,p-directing	conceptual	N			
+2026	main	56/4/1	text	29	D	4	CASE	7	Alcohols and phenols reactions	Case; mechanism of ethanol dehydration; tertiary alcohol oxidation or dinitration of 3-methylphenol; o-nitrophenol acidity	conceptual	Y	7	Dinitration of 3-methylphenol	OR in (b): why tertiary alcohols resist oxidation vs product of dinitration of 3-methylphenol
+2026	main	56/4/1	text	30	D	4	CASE	10	Glucose structure	Case on carbohydrates; carbonyl and five OH evidence, reducing sugars, D and (+) meaning or ring structure	recall	Y	10	Pyranose ring structure drawing	OR in (c): meaning of D and (+) vs draw alpha-D-glucopyranose
+2026	main	56/4/1	text	31	E	5	LA	4	Mn and Cr chemistry	(a) MnO basic Mn2O7 acidic, Fe vs Cu atomisation enthalpy, Mn3+ vs Cr3+; K2Cr2O7 from Na2CrO4	conceptual	Y	4	Actinoids and f-block short answers	OR: five short parts on actinoids, E M2+/M irregularity, oxoanion, +4 lanthanoid, KMnO4 heating, coloured ions
+2026	main	56/4/1	text	32	E	5	LA	8	Carbonyl compounds conversions	(a) conversions, identify C8H8O, acid strength order	derivation	Y	8	DNP, aldol, Friedel-Crafts reasons	OR: benzaldehyde with DNP and acetophenone/NaOH; reasons benzoic acid FC and boiling point; test propanal vs propanone
+2026	main	56/4/1	text	33	E	5	LA	2	Equilibrium constant and cell potential	(a) E standard from Kc 10^15; lead storage battery reactions; charge for FeO to Fe2O3	numerical	Y	2	Acetic acid dissociation, Ag half cell, electrolytes	OR: alpha of 0.0024 M acetic acid; cell potential Ag half cell; electrolyte in dry and fuel cell
+2026	main	56/5/1	text	1	A	1	MCQ	8	Wolff-Kishner reduction	Reaction converting ketone to hydrocarbon	recall	N			
+2026	main	56/5/1	text	2	A	1	MCQ	9	Hofmann bromamide degradation	Reagents for primary amine by Hofmann degradation	recall	N			
+2026	main	56/5/1	text	3	A	1	MCQ	9	Carbylamine reaction	Major product of carbylamine reaction	recall	N			
+2026	main	56/5/1	text	4	A	1	MCQ	4	Actinoids oxidation states	Reason for larger number of oxidation states in actinoids	conceptual	N			
+2026	main	56/5/1	text	5	A	1	MCQ	6	Finkelstein reaction	Products A and B of CH3Cl with NaI in dry acetone	recall	N			
+2026	main	56/5/1	text	6	A	1	MCQ	9	Hinsberg reagent	Correct formula of Hinsberg reagent	recall	N			
+2026	main	56/5/1	text	7	A	1	MCQ	3	Half-life of first order	Rate constant from half-life 1386 s	numerical	N			
+2026	main	56/5/1	text	8	A	1	MCQ	5	Chelating ligands	Which ligand forms a chelate (oxalate)	recall	N			
+2026	main	56/5/1	text	9	A	1	MCQ	7	Lucas test	Test distinguishing primary, secondary, tertiary alcohols	recall	N			
+2026	main	56/5/1	text	10	A	1	MCQ	9	Basic strength of amines	Increasing basic strength order of given compounds	conceptual	N			structures not readable
+2026	main	56/5/1	text	11	A	1	MCQ	10	Classification of carbohydrates	Which is a polysaccharide (cellulose)	recall	N			
+2026	main	56/5/1	text	12	A	1	MCQ	10	Protein structure	Amino acid sequence in polypeptide is which structure	recall	N			
+2026	main	56/5/1	text	13	A	1	AR	10	D and (+) in glucose	D(+)-glucose dextrorotatory; D configuration, (+) rotation	conceptual	N			
+2026	main	56/5/1	text	14	A	1	AR	4	Oxidation states of Mn	Highest oxidation state of Mn is +7; variable oxidation states reason	conceptual	N			
+2026	main	56/5/1	text	15	A	1	AR	7	Acidity of nitrophenol	p-nitrophenol more acidic than phenol; nitro stabilises phenoxide	conceptual	N			
+2026	main	56/5/1	text	16	A	1	AR	8	Fehling's test	All aliphatic aldehydes give Fehling positive; reduced by reagent	conceptual	N			
+2026	main	56/5/1	text	17	B	2	VSA	1	Van't Hoff factor	(a) i of trichloroacetic acid from boiling point 100.18 C for 1 molal	numerical	Y	1	Henry's law calculation	OR: state Henry's law and CO2 mole fraction in water at 760 mm Hg with KH 1.25e6
+2026	main	56/5/1	text	18	B	2	VSA	2	Cells and conductivity	Cell used in Apollo programme; define limiting molar conductivity	recall	N			numbering of Section B items is garbled in text
+2026	main	56/5/1	text	19	B	2	VSA	9	Complete equation and nitro conversion	Complete given equation; nitromethane to methyl isocyanide	derivation	N			equation not readable; chapter 9 assumed from isocyanide
+2026	main	56/5/1	text	20	B	2	VSA	10	Carbohydrates and amino acids	Hydrolysis products of sucrose; define essential amino acids	recall	N			
+2026	main	56/5/1	text	21	B	2	VSA	10	Vitamins and glucose structure	Two fat-soluble vitamins; test for five OH groups on different carbons of glucose	recall	N			
+2026	main	56/5/1	text	22	C	3	SA	2	Nernst equation	emf of Cr-Fe galvanic cell at 298 K with given concentrations	numerical	N			
+2026	main	56/5/1	text	23	C	3	SA	3	Order and rate law	Define order; effect of doubling B on rate [A][B]^2; order if A in large excess	numerical	N			
+2026	main	56/5/1	text	24	C	3	SA	3	Arrhenius equation	Activation energy when rate doubles from 298 K to 308 K	numerical	N			
+2026	main	56/5/1	text	25	C	3	SA	5	Nomenclature and isomerism of complexes	IUPAC name of complex; homoleptic vs heteroleptic; type of isomerism	conceptual	N			structures not readable
+2026	main	56/5/1	text	26	C	3	SA	5	Werner VBT and colour of complexes	CrCl3.6H2O with 2 AgCl structure; oxidation state and hybridisation of [Fe(H2O)6]3+; colour of Ni(H2O)6 2+	conceptual	N			
+2026	main	56/5/1	text	27	C	3	SA	8	Conversions of carbonyl compounds	Acetophenone to benzoic acid, acetonitrile to acetone, benzoic acid to benzene	derivation	N			
+2026	main	56/5/1	text	28	C	3	SA	8	Carboxylic acid strength and carbonyl reactivity	(a) order of acid strength of bromo/methyl acids; CH3CHO vs acetone with HCN; hydrazone equation	conceptual	Y	8	Identification of C8H8O	OR: C8H8O gives DNP, Tollens, Cannizzaro, oxidises to phthalic acid; identify and write reactions
+2026	main	56/5/1	text	29	D	4	CASE	7	Ethers preparation and cleavage	Case on ethers; Friedel-Crafts and nitration of anisole; Williamson for tert-butyl ethyl ether; anisole with HI; C-O-C bond angle	conceptual	Y	7	Anisole cleavage with HI	OR in (b): Williamson reagents for tert-butyl ethyl ether vs anisole with HI justification
+2026	main	56/5/1	text	30	D	4	CASE	2	Electrolysis and Faraday's laws	Case on electrolysis; products at electrodes, charge for Ag+ reduction, Faraday's second law, feasible anode reaction	conceptual	Y	2	Faraday's second law	OR in (b): charge for Ag+ in faraday vs state Faraday's second law
+2026	main	56/5/1	text	31	E	5	LA	1	Colligative properties	(a) freezing point with MgBr2 in water; differences ideal vs non-ideal	numerical	Y	1	Osmotic pressure of K2SO4 and azeotrope	OR: osmotic pressure of K2SO4 solution; azeotrope type for acetone-chloroform
+2026	main	56/5/1	text	32	E	5	LA	4	Variable oxidation states and Mn equations	(a) variable oxidation states, paramagnetism Mn2+ vs Ti2+, oxidising ions; MnO2/KOH and oxalate-MnO4 equations	conceptual	Y	4	Lanthanoid contraction and d-block short answers	OR: five parts on lanthanoid contraction, colour, Mn and Zn E values, Cu stable state, Ce4+ oxidant
+2026	main	56/5/1	text	33	E	5	LA	6	Haloalkane reactivity and named reactions	(a) SN1 reactivity, halide type, chloroform storage; ambident nucleophiles, racemic mixture	conceptual	Y	6	SN1 isomer, dehydrohalogenation, Wurtz-Fittig	OR: SN1 isomer of C4H9Br; alkene from 1-bromo-1-methylcyclohexane; Cl o,p-directing; Wurtz-type and bromination products
+2026	compartment	56/7/1	text	1	A	1	MCQ	9	Preparation of aniline	Which reaction prepares aniline (nitrobenzene reduction among options)	recall	N			
+2026	compartment	56/7/1	text	2	A	1	MCQ	4	Oxidation states of 3d elements	Element with maximum number of oxidation states	recall	N			
+2026	compartment	56/7/1	text	3	A	1	MCQ	5	Werner's theory	Incorrect statement about secondary valence of central metal	recall	N			
+2026	compartment	56/7/1	text	4	A	1	MCQ	2	Galvanic and electrolytic cells	Condition when galvanic cell acts as electrolytic cell	conceptual	N			
+2026	compartment	56/7/1	text	5	A	1	MCQ	7	Nitration of phenol	Product of phenol with conc HNO3	recall	N			
+2026	compartment	56/7/1	text	6	A	1	MCQ	1	Colligative property formulae	Match colligative properties with their formulae	recall	N			
+2026	compartment	56/7/1	text	7	A	1	MCQ	7	Cleavage of ethers with HI	Products of given ether reaction	conceptual	N			reaction image missing
+2026	compartment	56/7/1	text	8	A	1	MCQ	7	Lucas test	Reactivity order of alcohols with Lucas reagent	recall	N			options not readable
+2026	compartment	56/7/1	text	9	A	1	MCQ	10	Amino acids	Functional groups present in amino acids	recall	N			
+2026	compartment	56/7/1	text	10	A	1	MCQ	2	Gibbs energy and cell potential	Relation between E cell and delta rG	recall	N			
+2026	compartment	56/7/1	text	11	A	1	MCQ	2	Faraday's laws	Faraday needed to reduce 1 mol of dichromate to Cr3+	numerical	N			option text lost
+2026	compartment	56/7/1	text	12	A	1	MCQ	2	Galvanic cell of Cu and H2	True statement about Cu-H2 cell	conceptual	N			
+2026	compartment	56/7/1	text	13	A	1	AR	1	Ideal solutions	Volume of ideal solution additive; reason about intermolecular forces	conceptual	N			
+2026	compartment	56/7/1	text	14	A	1	AR	5	Chelate stability	[Co(en)3]3+ more stable than [Co(CN)6]3-; chelating ligand	conceptual	N			
+2026	compartment	56/7/1	text	15	A	1	AR	7	Alcohols to alkyl halides	Phosphorus halides preferred over thionyl chloride; reason	conceptual	N			
+2026	compartment	56/7/1	text	16	A	1	AR	8	Friedel-Crafts and acids	Aromatic acids do not undergo Friedel-Crafts; carboxyl deactivating	conceptual	N			
+2026	compartment	56/7/1	text	17	B	2	VSA	4	Zr Hf similarity and E values	(a) why Zr and Hf similar; Mn3+/Mn2+ vs Fe3+/Fe2+ E value	conceptual	Y	4	Variable oxidation state and Cu+ colour	OR: 3d element without variable oxidation states; Cu+ colourless but Cu2+ coloured
+2026	compartment	56/7/1	text	18	B	2	VSA	3	Order and rate	First order in A and second in B; effect of tripling B and excess A	numerical	N			
+2026	compartment	56/7/1	text	19	B	2	VSA	2	Dry cell	Anode and cathode reactions in a dry cell	recall	N			
+2026	compartment	56/7/1	text	20	B	2	VSA	1	Lowering of vapour pressure	Molar mass of solute from VP 31.84 mm Hg at 308 K; 10 g in 200 g water	numerical	N			
+2026	compartment	56/7/1	text	21	B	2	VSA	6	Wurtz reaction and boiling points	Chlorobutane with Na in dry ether; boiling point order of halobutanes	conceptual	N			
+2026	compartment	56/7/1	text	22	C	3	SA	8	Carbonyl tests and acid strength	(a) test ethanal vs propanal; CH2FCOOH vs CH2ClCOOH; complete equation	conceptual	Y	8	Identification of C9H10O	OR: compound C9H10O gives DNP, Tollens, Cannizzaro, oxidises to phthalic acid
+2026	compartment	56/7/1	text	23	C	3	SA	7	Acidity and solubility of phenols alcohols	Acidic order of phenol, 4-nitrophenol, picric acid; alcohol solubility; reagent for unsaturated alcohol oxidation	conceptual	N			
+2026	compartment	56/7/1	text	24	C	3	SA	1	Depression in freezing point	Freezing point with 2 g Na2SO4 in 50 g water, complete dissociation	numerical	N			
+2026	compartment	56/7/1	text	25	C	3	SA	10	Nucleic acids and proteins	Two types of RNA; glycogen vs starch; beta-pleated sheet	recall	N			
+2026	compartment	56/7/1	text	26	C	3	SA	6	Ambident nucleophile reactions	KCN vs AgCN products explained; complete equation with conc H2SO4	conceptual	N			
+2026	compartment	56/7/1	text	27	C	3	SA	2	Conductivity and molar conductivity	Conductivity and molar conductivity of 0.02 M KCl from cell resistance data	numerical	N			
+2026	compartment	56/7/1	text	28	C	3	SA	10	Sugars and vitamins	Invert sugar; glucose with nitric acid; vitamin B1 deficiency disease	recall	N			
+2026	compartment	56/7/1	text	29	D	4	CASE	4	Atomic radii of transition metals	Case on d-block trends; reasons for 2nd/3rd series similarity, variable oxidation states, Zn non-transition, high atomisation enthalpy, constant radius	conceptual	Y	4	Why transition metals have high atomisation enthalpy	OR in (b): Zn non-transition vs high enthalpy of atomisation
+2026	compartment	56/7/1	text	30	D	4	CASE	8	Carbonyl compounds reactivity	Case on carbonyl; aldol vs Cannizzaro identification, reactivity order, semicarbazone structure, alpha-H acidity	conceptual	Y	8	Semicarbazone of cyclohexanone	OR in (b): reactivity order vs structure of cyclohexanone semicarbazone
+2026	compartment	56/7/1	text	31	E	5	LA	3	First order kinetics	(a) time for 80% completion given 20% in 10 min; ln[R] vs t graph order and slope	numerical	Y	3	Complex reaction and pseudo first order	OR: ratio of time for three-fourths to half completion; complex reaction; pseudo first order example. OR text partly lost; alternative inferred from visible fragment
+2026	compartment	56/7/1	text	32	E	5	LA	5	Complex bonding and isomerism	(a) why [Fe(CN)6]3- inner and [FeF6]3- outer; formula hexaamminenickel(II) chloride; colour of Ni complexes	conceptual	Y	5	Naming, coordination number, Ni(CO)4 VBT	OR: IUPAC names, coordination number, optically active isomer of [CoCl2(en)2]+, Ni(CO)4 hybridisation
+2026	compartment	56/7/1	text	33	E	5	LA	9	Amines properties and reactions	(a) pKb aniline vs methylamine, gas-phase basicity, Hinsberg reagent; nitrobenzene to diazonium; iodomethane to ethanamine	conceptual	Y	9	Amine equations carbylamine Gabriel	OR: complete three equations; carbylamine reaction; why Gabriel fails for aromatic amines

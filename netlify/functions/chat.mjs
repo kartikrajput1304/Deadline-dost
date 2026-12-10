@@ -26,8 +26,20 @@ const env = k => (globalThis.Netlify?.env?.get?.(k) ?? process.env[k] ?? "").tri
 const json = (obj, status = 200) => new Response(JSON.stringify(obj), {
   status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
 
-const BOARD_SUBJECTS = ["physics"]; // boards/<id>.js files the counsellor may quote (add as subjects go live)
-const KIND = [["form", "form"], ["admit", "admit card"], ["result", "result"], ["notice", "notice"], ["exam", "exam"]];
+// boards/<id>.js files the counsellor may quote. A missing file is skipped, so a subject goes live when its file ships.
+const BOARD_SUBJECTS = ["physics", "chemistry", "maths", "biology", "english", "accountancy", "bst", "economics", "history", "polsci", "geography"];
+// Words in a question that pick one subject's analysis (English and Hindi).
+const SUBJ_WORDS = {
+  physics: ["physics", "phy", "भौतिकी"], chemistry: ["chemistry", "chem", "रसायन"], maths: ["maths", "math", "mathematics", "ganit", "गणित"],
+  biology: ["biology", "bio", "जीवविज्ञान"], english: ["english", "अंग्रेजी", "अंग्रेज़ी"], accountancy: ["accountancy", "accounts", "accounting", "account", "लेखाशास्त्र"],
+  bst: ["bst", "business", "व्यवसाय"], economics: ["economics", "eco", "अर्थशास्त्र"], history: ["history", "itihas", "इतिहास"],
+  polsci: ["polsci", "polity", "political", "राजनीति"], geography: ["geography", "geo", "bhugol", "भूगोल"],
+};
+// papers/<id>.js: past entrance-exam papers by chapter (an exam's 📝 Past papers section). Missing files are skipped.
+const PAPER_EXAMS = ["jeeadv", "jeemain", "wbjee", "nest", "nda", "cmi", "acet", "cafnd", "uceed", "jeep2"];
+const PAPER_Q = /paper|pyq|previous|past|topics?|chapters?|weightage|important|repeat|पेपर|अध्याय|महत्वपूर्ण/i;
+const BOARD_WORDS = ["board", "boards", "cbse", "chapter", "chapters", "weightage", "important", "बोर्ड"];
+const KIND = [["form", "form"], ["admit", "admit card"], ["result", "result"], ["corr", "correction window"], ["akey", "answer key"], ["recheck", "re-check window"], ["supp", "supplementary exam"], ["counsel", "counselling round"], ["schol", "scholarship"], ["notice", "notice"], ["exam", "exam"]];
 
 /* ---------- site data (cached per warm instance) ---------- */
 let DATA = null, dataAt = 0;
@@ -39,13 +51,14 @@ async function loadData(origin) {
     return r.text();
   };
   const [d, c, u, cu, sy, ...bs] = await Promise.all([get("/data.js", true), get("/careers.js", false), get("/updates.json", false),
-    get("/cutoffs.js", false), get("/syllabus.js", false), ...BOARD_SUBJECTS.map(b => get(`/boards/${b}.js`, false))]);
+    get("/cutoffs.js", false), get("/syllabus.js", false), ...BOARD_SUBJECTS.map(b => get(`/boards/${b}.js`, false)), ...PAPER_EXAMS.map(p => get(`/papers/${p}.js`, false))]);
   const box = { self: {} };
   vm.runInNewContext([d, c, cu, sy, ...bs].join("\n;\n"), box, { timeout: 1500 }); // our own data files only
   let updates = [];
   try { updates = (JSON.parse(u || "{}").updates || []).filter(x => x && typeof x.exam === "string"); } catch {}
   DATA = build(box.self.EXAMS || [], box.self.CATS || {}, box.self.CAREERS || null, updates, box.self.CUTOFFS || {}, box.self.SYLLABUS || {});
   DATA.boards = boardFacts(box.self.BOARDS || {});
+  DATA.papers = paperFacts(box.self.PAPERS || {});
   dataAt = Date.now();
   return DATA;
 }
@@ -73,11 +86,29 @@ function boardFacts(B) {
     const avg = o => Math.round(ys.reduce((a, y) => a + (o[y] || 0), 0) / (ys.length || 1) * 10) / 10;
     const chs = Object.entries(b.chAvg || {}).filter(([ch]) => +ch).map(([ch, o]) => [b.chapters[ch], avg(o)]).sort((p, q) => q[1] - p[1]).slice(0, 8);
     const tops = (b.topics || []).filter(t => t.recent).sort((p, q) => q.recent - p.recent || q.avg - p.avg).slice(0, 6);
-    return { words: ["board", "boards", "cbse", "chapter", "chapters", "weightage", "topic", "topics", "important", String(b.name || "").toLowerCase(), String(b.id || "")],
+    return { name: b.name, subj: SUBJ_WORDS[b.id] || [String(b.id || "")],
       fact: `${b.board} Class ${b.cls} ${b.name} past papers ${all[0]}–${all[all.length - 1]} (site's 📚 Boards tab; past papers only, not a prediction): ` +
         `average marks per ${b.max}-mark paper ${ys[0]}–${ys[ys.length - 1]} by chapter: ${chs.map(([n, v]) => `${n} ~${v}`).join(", ")}; ` +
         `most repeated topics (main papers that asked it, of ${b.rankPapers}): ${tops.map(t => `${t.name} ${t.recent}/${b.rankPapers}`).join(", ")}` };
   });
+}
+
+// Past entrance-exam papers, one short line per exam: top chapters per subject and most repeated topics.
+function paperFacts(P) {
+  const out = {};
+  for (const p of Object.values(P)) {
+    if (!p || !p.id || !Array.isArray(p.years) || !p.years.length) continue;
+    const yrs = sub => { const s = (p.subjects || []).find(x => x.name === sub), ys = s && s.of ? p.years.filter(y => s.of[y] > 0) : p.years; return ys.length ? ys : p.years; };
+    const avg = (o, sub) => { const ys = yrs(sub); return Math.round(ys.reduce((a, y) => a + ((o || {})[y] || 0), 0) / ys.length * 10) / 10; };
+    const bySub = (p.subjects || []).map(s => `${s.name}: ` + Object.keys(p.chapters || {}).filter(k => (p.chSub || {})[k] === s.name)
+      .map(k => [p.chapters[k], avg((p.chAvg || {})[k], s.name)]).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([n, v]) => `${n} ~${v}`).join(", "));
+    const n = (p.papers || []).length;
+    const tops = (p.topics || []).filter(t => t.papers > 1).sort((a, b) => b.papers - a.papers || b.avg - a.avg).slice(0, 6);
+    out[p.id] = `${p.name} past papers ${p.years[0]}–${p.years[p.years.length - 1]}, ${n} official papers (this exam's 📝 Past papers section on the site; past papers only, not a prediction): ` +
+      `average marks per paper by chapter, top 5 per subject: ${bySub.join("; ")}` +
+      (tops.length ? `; most repeated topics (papers that asked it, of papers with that subject): ${tops.map(t => `${t.name} ${t.papers}/${t.of || n}`).join(", ")}` : "");
+  }
+  return out;
 }
 
 function build(exams, cats, car, updates, cuts = {}, syl = {}) {
@@ -200,13 +231,28 @@ export default async (req) => {
   const recent = clean.filter(m => m.role === "user").slice(-3).map(m => m.content).join(" ");
   const picked = topExams(D, recent + " " + focus);
   if (focus && !picked.some(x => x.id === focus)) picked.unshift(D.list.find(x => x.id === focus));
+  // Exams the student follows on their phone: ids only, checked against the site's list (never names or other details).
+  const mine = (Array.isArray(body.mine) ? body.mine : []).filter((id, i, a) => typeof id === "string" && D.ids.has(id) && a.indexOf(id) === i).slice(0, 5);
+  if (mine.length && (!picked.length || /\b(my|mine|mere|mera|meri|followed)\b|मेरे|मेरा|मेरी/i.test(recent)))
+    for (const id of mine.reverse()) if (!picked.some(x => x.id === id)) picked.unshift(D.list.find(x => x.id === id));
+  const LANGS = { en: "Reply in simple English.", hi: "Reply in simple Hindi, in Devanagari script.", hing: "Reply in Hinglish: Hindi words written in English letters." };
+  const langRule = typeof body.lang === "string" && LANGS[body.lang] ? "\n" + LANGS[body.lang] : "";
+  const mineNote = mine.length ? `\nThe student follows these exams on the site: ${mine.map(id => (D.list.find(x => x.id === id) || {}).n || id).join(", ")}. "My exams" means these.` : "";
   const qt = recent.toLowerCase().split(/[^a-z0-9ऀ-ॿ]+/);
-  const brd = (D.boards || []).filter(b => picked.some(x => x.id === "cbse12") || qt.some(t => b.words.includes(t)));
+  // Board analysis: only the subjects the question names (at most 2). For a general board question, just list the subjects.
+  const allB = D.boards || [];
+  const brd = allB.filter(b => qt.some(t => b.subj.includes(t))).slice(0, 2);
+  const boardQ = picked.some(x => x.id === "cbse12") || qt.some(t => BOARD_WORDS.includes(t));
+  if (!brd.length && boardQ && allB.length) brd.push({ fact: `The site's 📚 Boards tab has CBSE Class 12 past-paper analysis (chapter weightage, repeated topics) for: ${allB.map(b => b.name).join(", ")}. Ask which subject they want.` });
+  // Past entrance papers: only for the exam the question is about (top match), and only when it asks about papers/topics.
+  const papX = PAPER_Q.test(recent) && picked.slice(0, 1).find(x => x && D.papers && D.papers[x.id]);
+  const pap = papX ? [D.papers[papX.id].slice(0, 900)] : [];
+  if (pap.length && !qt.some(t => ["board", "boards", "cbse", "बोर्ड"].includes(t))) brd.length = 0; // "JEE Main physics chapters" means the JEE paper, not CBSE
   // Cut-offs and syllabus: for the top 2 matches, or for all 5 when the question asks about them.
   const wantAll = /cut ?-?off|cutoff|rank|percentile|score|marks|syllabus|pattern|paper|topics?|chapters?|सिलेबस|कटऑफ/i.test(recent);
   const facts = [...picked.slice(0, 5).map((x, i) => "- " + x.fact + (x.extra && (i < 2 || wantAll) ? " | " + x.extra : "")),
-    ...brd.map(b => "- " + b.fact)].join("\n") || "- (no specific exam matched; use the exam list)";
-  const system = `${RULES}\n\nToday (India): ${new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10)}.\nFACTS about the most relevant exams:\n${facts}\n\nAll exams on the site (name and link): ${D.index}`;
+    ...pap.map(t => "- " + t), ...brd.map(b => "- " + b.fact)].join("\n") || "- (no specific exam matched; use the exam list)";
+  const system = `${RULES}${langRule}${mineNote}\n\nToday (India): ${new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10)}.\nFACTS about the most relevant exams:\n${facts}\n\nAll exams on the site (name and link): ${D.index}`;
   const messages = [{ role: "system", content: system }, ...clean];
 
   try {

@@ -1,0 +1,229 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FLAME University FEAT (UG) dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:flamefeat-exam1-exam-20261204@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
+SUMMARY:FLAME University FEAT (UG): exam (Official)
+DESCRIPTION:Early Decision FEAT: 4–6 Dec 2026 (held). Official date: con
+ firm on the official website. https://www.flame.edu.in/admissions/ug/admi
+ ssion-schedule Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-form2-formopens-20261130@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:FLAME University FEAT (UG): form opens (Official)
+DESCRIPTION:Cycle I: apply by 3 Jan 2027. Official date: confirm on the of
+ ficial website. https://www.flame.edu.in/admissions/ug/admission-schedule
+  Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-form2-formcloses-20270103@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:FLAME University FEAT (UG): form closes (Official)
+DESCRIPTION:Cycle I: apply by 3 Jan 2027. Official date: confirm on the of
+ ficial website. https://www.flame.edu.in/admissions/ug/admission-schedule
+  Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-exam2-exam-20270108@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:FLAME University FEAT (UG): exam (Official)
+DESCRIPTION:Cycle I FEAT: 8–10 Jan 2027. Official date: confirm on the o
+ fficial website. https://www.flame.edu.in/admissions/ug/admission-schedul
+ e Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-form3-formopens-20270104@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:FLAME University FEAT (UG): form opens (Official)
+DESCRIPTION:Cycle II: apply by 1 Feb 2027. Official date: confirm on the o
+ fficial website. https://www.flame.edu.in/admissions/ug/admission-schedul
+ e Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-form3-formcloses-20270201@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:FLAME University FEAT (UG): form closes (Official)
+DESCRIPTION:Cycle II: apply by 1 Feb 2027. Official date: confirm on the o
+ fficial website. https://www.flame.edu.in/admissions/ug/admission-schedul
+ e Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-exam3-exam-20270205@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:FLAME University FEAT (UG): exam (Official)
+DESCRIPTION:Cycle II FEAT: 5–7 Feb 2027. Official date: confirm on the o
+ fficial website. https://www.flame.edu.in/admissions/ug/admission-schedul
+ e Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-form4-formopens-20270202@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:FLAME University FEAT (UG): form opens (Official)
+DESCRIPTION:Cycle III: apply by 28 Mar 2027. Official date: confirm on the
+  official website. https://www.flame.edu.in/admissions/ug/admission-sched
+ ule Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-form4-formcloses-20270328@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:FLAME University FEAT (UG): form closes (Official)
+DESCRIPTION:Cycle III: apply by 28 Mar 2027. Official date: confirm on the
+  official website. https://www.flame.edu.in/admissions/ug/admission-sched
+ ule Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-exam4-exam-20270402@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:FLAME University FEAT (UG): exam (Official)
+DESCRIPTION:Cycle III FEAT: 2–4 Apr 2027. Official date: confirm on the 
+ official website. https://www.flame.edu.in/admissions/ug/admission-schedu
+ le Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-form5-formopens-20270329@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:FLAME University FEAT (UG): form opens (Official)
+DESCRIPTION:Cycle IV: apply by 2 May 2027. Official date: confirm on the o
+ fficial website. https://www.flame.edu.in/admissions/ug/admission-schedul
+ e Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-form5-formcloses-20270502@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:FLAME University FEAT (UG): form closes (Official)
+DESCRIPTION:Cycle IV: apply by 2 May 2027. Official date: confirm on the o
+ fficial website. https://www.flame.edu.in/admissions/ug/admission-schedul
+ e Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flamefeat-exam5-exam-20270504@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:FLAME University FEAT (UG): exam (Official)
+DESCRIPTION:Cycle IV FEAT: 4–7 May 2027 (same page also says 16–18 Apr
+ \; check). Official date: confirm on the official website. https://www.fl
+ ame.edu.in/admissions/ug/admission-schedule Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLAME University FEAT (UG): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

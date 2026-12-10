@@ -1,0 +1,129 @@
+# Deadline Dost
+
+> Free, no-login app with form dates, exam dates, eligibility and deadline alerts for 88 college entrance and government job exams after Class 12 in India (Science, Commerce, Arts). Each date is labelled Official (from the exam body), Reported (from news sites) or Expected (from past years). Not an official source: always confirm on the exam's official website.
+
+Dates last updated: 2026-12-05.
+
+- [About and how dates are checked](https://deadlinedost.netlify.app/about/)
+- [The app](https://deadlinedost.netlify.app/)
+
+## Class 12 board exams
+
+- [CBSE Class 12 Board Exam 2027](https://deadlinedost.netlify.app/exam/cbse12/): CBSE
+
+## Engineering & Architecture
+
+- [JEE Advanced](https://deadlinedost.netlify.app/exam/jeeadv/): IITs (rotating)
+- [JEE Main (B.E./B.Tech)](https://deadlinedost.netlify.app/exam/jeemain/): NTA
+- [JEE Main Paper 2 (B.Arch/B.Plan)](https://deadlinedost.netlify.app/exam/jeep2/): NTA
+- [BITSAT](https://deadlinedost.netlify.app/exam/bitsat/): BITS Pilani
+- [NATA](https://deadlinedost.netlify.app/exam/nata/): Council of Architecture
+- [MHT CET](https://deadlinedost.netlify.app/exam/mhtcet/): Maharashtra CET Cell
+- [WBJEE](https://deadlinedost.netlify.app/exam/wbjee/): WBJEE Board
+- [KCET](https://deadlinedost.netlify.app/exam/kcet/): KEA (Karnataka)
+- [AP EAPCET / TS EAPCET](https://deadlinedost.netlify.app/exam/eapcet/): AP & Telangana councils
+- [Other state CETs](https://deadlinedost.netlify.app/exam/statecet/): State bodies
+- [COMEDK UGET](https://deadlinedost.netlify.app/exam/comedk/): COMEDK
+- [VITEEE](https://deadlinedost.netlify.app/exam/viteee/): VIT
+- [MET (Manipal)](https://deadlinedost.netlify.app/exam/met/): MAHE Manipal
+- [SRMJEEE](https://deadlinedost.netlify.app/exam/srmjeee/): SRM IST
+- [Other private university exams](https://deadlinedost.netlify.app/exam/privengg/): Private universities
+- [IMU CET](https://deadlinedost.netlify.app/exam/imucet/): Indian Maritime University
+
+## Medical & Health
+
+- [NEET-UG](https://deadlinedost.netlify.app/exam/neet/): NTA
+- [AIIMS B.Sc Nursing / Paramedical](https://deadlinedost.netlify.app/exam/aiimsnur/): AIIMS New Delhi
+- [State nursing / paramedical tests](https://deadlinedost.netlify.app/exam/statenur/): State bodies & universities
+- [Pharmacy (via state CETs)](https://deadlinedost.netlify.app/exam/pharm/): MHT CET, EAPCET, WBJEE etc.
+
+## Science & Research
+
+- [IAT (IISER Aptitude Test)](https://deadlinedost.netlify.app/exam/iat/): IISERs
+- [NEST](https://deadlinedost.netlify.app/exam/nest/): NISER & UM-DAE CEBS
+- [ISI Admission Test](https://deadlinedost.netlify.app/exam/isi/): Indian Statistical Institute
+- [CMI Entrance](https://deadlinedost.netlify.app/exam/cmi/): Chennai Mathematical Institute
+- [CUET-UG](https://deadlinedost.netlify.app/exam/cuet/): NTA
+
+## Law, Design, Management & more
+
+- [CLAT](https://deadlinedost.netlify.app/exam/clat/): Consortium of NLUs
+- [AILET](https://deadlinedost.netlify.app/exam/ailet/): NLU Delhi
+- [IPMAT](https://deadlinedost.netlify.app/exam/ipmat/): IIM Indore / IIM Rohtak
+- [JIPMAT](https://deadlinedost.netlify.app/exam/jipmat/): NTA
+- [UCEED](https://deadlinedost.netlify.app/exam/uceed/): IIT Bombay
+- [NID DAT](https://deadlinedost.netlify.app/exam/nid/): National Institute of Design
+- [NIFT Entrance](https://deadlinedost.netlify.app/exam/nift/): NTA for NIFT
+- [NCHM JEE](https://deadlinedost.netlify.app/exam/nchm/): NTA
+- [NCET (4-year ITEP)](https://deadlinedost.netlify.app/exam/ncet/): NTA
+- [ICAI CA Foundation](https://deadlinedost.netlify.app/exam/cafnd/): ICAI
+- [IGRUA / pilot training](https://deadlinedost.netlify.app/exam/igrua/): IGRUA and flying schools
+
+## Defence officer entries
+
+- [UPSC NDA & NA](https://deadlinedost.netlify.app/exam/nda/): UPSC + SSB
+- [Indian Navy 10+2 B.Tech Cadet Entry](https://deadlinedost.netlify.app/exam/navybt/): Indian Navy (JEE Main rank + SSB)
+- [Army TES (10+2 Technical Entry)](https://deadlinedost.netlify.app/exam/tes/): Indian Army (JEE Main + SSB)
+- [AFMC MBBS](https://deadlinedost.netlify.app/exam/afmc/): Via NEET-UG
+- [Military Nursing Service B.Sc Nursing](https://deadlinedost.netlify.app/exam/mns/): Via NEET-UG
+
+## Defence other ranks (Agnipath)
+
+- [Agniveervayu (Air Force)](https://deadlinedost.netlify.app/exam/agvayu/): IAF (CASB online test)
+- [Navy Agniveer SSR](https://deadlinedost.netlify.app/exam/navyssr/): Indian Navy
+- [Army Agniveer (Technical)](https://deadlinedost.netlify.app/exam/agtech/): Indian Army (CEE + rally)
+- [Army Agniveer (Clerk / Store Keeper)](https://deadlinedost.netlify.app/exam/agclerk/): Indian Army
+- [Army Agniveer (General Duty)](https://deadlinedost.netlify.app/exam/aggd/): Indian Army
+- [Coast Guard Navik (GD)](https://deadlinedost.netlify.app/exam/icgnav/): Indian Coast Guard (CGEPT)
+
+## Central govt (SSC, Railways)
+
+- [SSC CHSL (10+2 level)](https://deadlinedost.netlify.app/exam/chsl/): Staff Selection Commission
+- [SSC Stenographer Gr. C & D](https://deadlinedost.netlify.app/exam/steno/): SSC
+- [SSC GD Constable](https://deadlinedost.netlify.app/exam/sscgd/): SSC
+- [SSC MTS & Havaldar](https://deadlinedost.netlify.app/exam/sscmts/): SSC
+- [SSC Selection Post (12th level)](https://deadlinedost.netlify.app/exam/sscsel/): SSC
+- [Delhi Police Constable (Exe.)](https://deadlinedost.netlify.app/exam/dpcons/): SSC
+- [RRB NTPC (Undergraduate)](https://deadlinedost.netlify.app/exam/ntpc/): Railway Recruitment Boards
+- [RRB Group D (Level 1)](https://deadlinedost.netlify.app/exam/rrbd/): RRBs
+- [RRB ALP / Technician](https://deadlinedost.netlify.app/exam/rrbalp/): RRBs
+
+## Police, paramilitary & state
+
+- [CISF Constable / Fire](https://deadlinedost.netlify.app/exam/cisffire/): CISF
+- [CAPF Head Constable (Ministerial)](https://deadlinedost.netlify.app/exam/capfhc/): BSF / CRPF / ITBP / CISF / AR
+- [BSF / ITBP HC Radio Operator & RM](https://deadlinedost.netlify.app/exam/bsfro/): BSF, ITBP
+- [State Police Constable](https://deadlinedost.netlify.app/exam/statepol/): State police boards (UPPRPB, Bihar CSBC, Rajasthan, MP ESB and others)
+- [State SSC / subordinate exams](https://deadlinedost.netlify.app/exam/statessc/): UPSSSC (PET), HSSC (CET), BSSC, RSMSSB, MPESB, OSSSC and others
+- [India Post GDS](https://deadlinedost.netlify.app/exam/gds/): India Post
+
+## Commerce, Finance & Management
+
+- [ICSI CSEET (Company Secretary entry)](https://deadlinedost.netlify.app/exam/cseet/): ICSI
+- [ICMAI CMA Foundation](https://deadlinedost.netlify.app/exam/cmafnd/): ICMAI (Institute of Cost Accountants of India)
+- [ACCA (global accountancy)](https://deadlinedost.netlify.app/exam/acca/): ACCA (UK)
+- [IAI ACET (Actuarial entrance)](https://deadlinedost.netlify.app/exam/acet/): Institute of Actuaries of India
+- [NMIMS NPAT](https://deadlinedost.netlify.app/exam/npat/): SVKM's NMIMS
+- [Symbiosis SET](https://deadlinedost.netlify.app/exam/set/): Symbiosis International (Deemed University)
+- [CHRIST University Entrance Test](https://deadlinedost.netlify.app/exam/christ/): CHRIST (Deemed to be University), Bengaluru
+- [AIMA UGAT](https://deadlinedost.netlify.app/exam/ugat/): All India Management Association
+- [IIM Bangalore BBA (Digital Business & Entrepreneurship)](https://deadlinedost.netlify.app/exam/iimbdbe/): IIM Bangalore
+- [IIM Kozhikode BMS Aptitude Test](https://deadlinedost.netlify.app/exam/iimkbms/): IIM Kozhikode
+- [GGSIPU CET (BBA / BMS / B.Com Hons / BJMC)](https://deadlinedost.netlify.app/exam/ipucet/): Guru Gobind Singh Indraprastha University, Delhi
+- [MAH BBA/BMS/BBM/BCA CET](https://deadlinedost.netlify.app/exam/mahbba/): Maharashtra State CET Cell
+
+## Arts, Humanities, Media & Law
+
+- [MH CET Law (5-yr LLB)](https://deadlinedost.netlify.app/exam/mhlaw5/): State CET Cell, Maharashtra
+- [AP LAWCET / TS LAWCET (5-yr LLB)](https://deadlinedost.netlify.app/exam/lawcet/): APSCHE (AP) / TGCHE via Osmania University (TS)
+- [SLAT (Symbiosis)](https://deadlinedost.netlify.app/exam/slat/): Symbiosis International (Deemed University)
+- [NMIMS NLAT (Law)](https://deadlinedost.netlify.app/exam/nlat/): SVKM's NMIMS (Deemed University)
+- [Kerala KLEE (5-yr LLB)](https://deadlinedost.netlify.app/exam/klee/): Commissioner for Entrance Examinations (CEE), Kerala
+- [JMI Entrance (Jamia)](https://deadlinedost.netlify.app/exam/jmi/): Jamia Millia Islamia (Central University), New Delhi
+- [AMU Admission Test](https://deadlinedost.netlify.app/exam/amu/): Aligarh Muslim University (Controller of Examinations)
+- [XET - St Xavier's Mumbai (BA MCJ / BMM)](https://deadlinedost.netlify.app/exam/xet/): St. Xavier's College (Empowered Autonomous), Mumbai
+- [St Xavier's Kolkata Mass Comm Test](https://deadlinedost.netlify.app/exam/sxcmc/): St. Xavier's College (Autonomous), Kolkata
+- [MAH-AAC-CET (BFA, Maharashtra)](https://deadlinedost.netlify.app/exam/aaccet/): State CET Cell, Maharashtra (Fine Art Education)
+- [Ashoka University UG (Ashoka Aptitude Assessment)](https://deadlinedost.netlify.app/exam/ashoka/): Ashoka University, Sonipat
+- [FLAME University FEAT (UG)](https://deadlinedost.netlify.app/exam/flamefeat/): FLAME University, Pune
+- [Azim Premji University UG (National Entrance Test)](https://deadlinedost.netlify.app/exam/apunet/): Azim Premji University

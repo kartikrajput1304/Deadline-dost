@@ -1,0 +1,794 @@
+{
+ "id": "geography",
+ "name": "Geography",
+ "board": "CBSE",
+ "cls": 12,
+ "code": "029",
+ "stream": "Humanities",
+ "max": 70,
+ "checked": "8 Dec 2026",
+ "syllabus": {
+  "label": "CBSE Geography syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Geography_SrSec_2025-26.pdf"
+ },
+ "pages": {
+  "qp": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+  "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme.html"
+ },
+ "units": [
+  {
+   "id": "FHG-I",
+   "name": "Fundamentals of Human Geography, Unit I",
+   "ch": [
+    1
+   ]
+  },
+  {
+   "id": "FHG-II",
+   "name": "Fundamentals of Human Geography, Unit II",
+   "ch": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "FHG-III",
+   "name": "Fundamentals of Human Geography, Unit III",
+   "ch": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "FHG-MAP",
+   "name": "Map work: identification of features on World Political Map",
+   "ch": [
+    18
+   ]
+  },
+  {
+   "id": "IPE-I",
+   "name": "India: People and Economy, Unit I",
+   "ch": [
+    9
+   ]
+  },
+  {
+   "id": "IPE-II",
+   "name": "India: People and Economy, Unit II",
+   "ch": [
+    10
+   ]
+  },
+  {
+   "id": "IPE-III",
+   "name": "India: People and Economy, Unit III",
+   "ch": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "IPE-IV",
+   "name": "India: People and Economy, Unit IV",
+   "ch": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "IPE-V",
+   "name": "India: People and Economy, Unit V",
+   "ch": [
+    17
+   ]
+  },
+  {
+   "id": "IPE-MAP",
+   "name": "Map work: locating and labelling on a political map of India",
+   "ch": [
+    19
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "FHG-I"
+   ],
+   "marks": 3
+  },
+  {
+   "units": [
+    "FHG-II"
+   ],
+   "marks": 8
+  },
+  {
+   "units": [
+    "FHG-III"
+   ],
+   "marks": 19
+  },
+  {
+   "units": [
+    "FHG-MAP"
+   ],
+   "marks": 5
+  },
+  {
+   "units": [
+    "IPE-I"
+   ],
+   "marks": 5
+  },
+  {
+   "units": [
+    "IPE-II"
+   ],
+   "marks": 3
+  },
+  {
+   "units": [
+    "IPE-III"
+   ],
+   "marks": 10
+  },
+  {
+   "units": [
+    "IPE-IV"
+   ],
+   "marks": 7
+  },
+  {
+   "units": [
+    "IPE-V"
+   ],
+   "marks": 5
+  },
+  {
+   "units": [
+    "IPE-MAP"
+   ],
+   "marks": 5
+  }
+ ],
+ "chapters": {
+  "1": "Fundamentals of Human Geography Ch 1: Human Geography: Nature and Scope",
+  "2": "Fundamentals of Human Geography Ch 2: The World Population: Distribution, Density and Growth",
+  "3": "Fundamentals of Human Geography Ch 3: Human Development",
+  "4": "Fundamentals of Human Geography Ch 4: Primary Activities",
+  "5": "Fundamentals of Human Geography Ch 5: Secondary Activities",
+  "6": "Fundamentals of Human Geography Ch 6: Tertiary and Quaternary Activities",
+  "7": "Fundamentals of Human Geography Ch 7: Transport, Communication and Trade (content section: Transport and Communication)",
+  "8": "Fundamentals of Human Geography Ch 8: International Trade",
+  "9": "India: People and Economy Ch 1: Population: Distribution, Density, Growth and Composition",
+  "10": "India: People and Economy Ch 2: Human Settlements",
+  "11": "India: People and Economy Ch 3: Land Resources and Agriculture",
+  "12": "India: People and Economy Ch 4: Water Resources",
+  "13": "India: People and Economy Ch 5: Mineral and Energy Resources",
+  "14": "India: People and Economy Ch 6: Planning and Sustainable Development in Indian Context",
+  "15": "India: People and Economy Ch 7: Transport and Communication",
+  "16": "India: People and Economy Ch 8: International Trade",
+  "17": "India: People and Economy Ch 9: Geographical Perspective on Selected Issues and Problems",
+  "18": "Map work: world political map",
+  "19": "Map work: political map of India"
+ },
+ "years": {
+  "2022": {
+   "max": 35,
+   "note": "35-mark Term II paper (reduced syllabus), 10 questions; not used for the ranking"
+  },
+  "2023": {
+   "max": 70
+  },
+  "2024": {
+   "max": 70
+  },
+  "2025": {
+   "max": 70
+  },
+  "2026": {
+   "max": 70
+  }
+ },
+ "rankFrom": 2023,
+ "files": {
+  "2022": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Geography.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Geography.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/GEOGRAPHY.zip"
+  },
+  "2023": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/GEOGRAPHY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Geography_English.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Geography.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Geography.zip"
+  },
+  "2024": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/GEOGRAPHY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Geography.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Geography.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Geography.zip"
+  },
+  "2025": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/GEOGRAPHY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Geography.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Geography.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/GEOGRAPHY.zip"
+  },
+  "2026": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Geography.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Geography.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/GEOGRAPHY.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/GEOGRAPHY.zip"
+  }
+ },
+ "families": [
+  [
+   [
+    18
+   ],
+   "world ?map",
+   "Map work: world map (5 marks)"
+  ],
+  [
+   [
+    19
+   ],
+   "india ?map",
+   "Map work: India map (5 marks)"
+  ],
+  [
+   [
+    0
+   ],
+   ".",
+   "Unreadable or outside the chapter list"
+  ],
+  [
+   [
+    1
+   ],
+   "determinism|possibilism|naturalisation|humanisation|nature|man ?and ?earth|dependence|technology",
+   "Nature-human relationship: determinism, possibilism, neo-determinism"
+  ],
+  [
+   [
+    1
+   ],
+   ".",
+   "Nature, scope and approaches of human geography"
+  ],
+  [
+   [
+    2
+   ],
+   "demographic ?transition|stage",
+   "Demographic transition theory"
+  ],
+  [
+   [
+    2
+   ],
+   "migration|push|pull",
+   "Migration: push and pull factors"
+  ],
+  [
+   [
+    2
+   ],
+   "distribution|densely|soil|river ?valley|asia",
+   "Factors of world population distribution"
+  ],
+  [
+   [
+    2
+   ],
+   ".",
+   "Population growth, change and most populous countries"
+  ],
+  [
+   [
+    3
+   ],
+   "approach|welfare|basic ?needs|capabilit",
+   "Approaches to human development"
+  ],
+  [
+   [
+    3
+   ],
+   "pillar|equity|sustainab|empowerment|productivity",
+   "Pillars of human development"
+  ],
+  [
+   [
+    3
+   ],
+   "hdi|index|countries|levels|categories|ranges|low|medium|high|happiness|measur|report|continents",
+   "Human Development Index and country groups"
+  ],
+  [
+   [
+    3
+   ],
+   "gender|beti|women",
+   "Gender and human development"
+  ],
+  [
+   [
+    3
+   ],
+   ".",
+   "Growth vs development; meaning of human development"
+  ],
+  [
+   [
+    4
+   ],
+   "mining|mine",
+   "Mining: methods and conditions"
+  ],
+  [
+   [
+    4
+   ],
+   "gather|hunting",
+   "Hunting and gathering"
+  ],
+  [
+   [
+    4
+   ],
+   "nomadic|herding|livestock|ranching",
+   "Nomadic herding and commercial livestock rearing"
+  ],
+  [
+   [
+    4
+   ],
+   "dairy|mixed|market ?garden|horticult|mediterranean",
+   "Dairy, mixed farming, market gardening, Mediterranean"
+  ],
+  [
+   [
+    4
+   ],
+   "plantation",
+   "Plantation agriculture"
+  ],
+  [
+   [
+    4
+   ],
+   ".",
+   "Subsistence, grain and co-operative farming"
+  ],
+  [
+   [
+    5
+   ],
+   "location|steel|raw ?material|transport ?cost|cost",
+   "Factors of industrial location"
+  ],
+  [
+   [
+    5
+   ],
+   "high ?tech|technolog|r ?and ?d|modern",
+   "High-technology and modern manufacturing"
+  ],
+  [
+   [
+    5
+   ],
+   "cottage|small|large|scale",
+   "Cottage, small-scale and large-scale manufacturing"
+  ],
+  [
+   [
+    5
+   ],
+   ".",
+   "Classification of industries (footloose, ownership, raw material)"
+  ],
+  [
+   [
+    6
+   ],
+   "quaternary|quinary|collar|outsourc|digital",
+   "Quaternary and quinary activities, outsourcing"
+  ],
+  [
+   [
+    6
+   ],
+   "touris",
+   "Tourism and medical tourism"
+  ],
+  [
+   [
+    6
+   ],
+   "retail|wholesale|market|periodic|trade",
+   "Trade services: retail, wholesale, marketing centres"
+  ],
+  [
+   [
+    6
+   ],
+   ".",
+   "Tertiary activities and services"
+  ],
+  [
+   [
+    7
+   ],
+   "rail",
+   "Trans-continental railways and rail transport"
+  ],
+  [
+   [
+    7
+   ],
+   "rhine|suez|panama|canal|waterway|lakes|seaway|sea ?route|atlantic|water ?transport",
+   "Waterways, shipping canals and sea routes"
+  ],
+  [
+   [
+    7
+   ],
+   "\\bports?\\b|seaports?|out ?ports|airports?",
+   "Types of ports and airports"
+  ],
+  [
+   [
+    7
+   ],
+   "tele|internet|satellite|digital|communication ?system",
+   "Communication and the digital divide"
+  ],
+  [
+   [
+    7
+   ],
+   "road|highway",
+   "Road transport"
+  ],
+  [
+   [
+    7
+   ],
+   "pipeline",
+   "Pipelines"
+  ],
+  [
+   [
+    7
+   ],
+   ".",
+   "Importance of transport and communication; air transport"
+  ],
+  [
+   [
+    8
+   ],
+   "wto|world ?trade",
+   "World Trade Organization"
+  ],
+  [
+   [
+    8
+   ],
+   "balance",
+   "Balance of trade"
+  ],
+  [
+   [
+    8
+   ],
+   "free ?trade|dumping|liberal|globalis",
+   "Free trade and dumping"
+  ],
+  [
+   [
+    8
+   ],
+   "bas",
+   "Bases of international trade"
+  ],
+  [
+   [
+    8
+   ],
+   ".",
+   "Types, benefits and problems of international trade"
+  ],
+  [
+   [
+    9
+   ],
+   "migra|remittance",
+   "Migration in India: causes and consequences"
+  ],
+  [
+   [
+    9
+   ],
+   "occupation|work|density ?and ?worker|rural ?urban|urban",
+   "Occupational and rural-urban composition"
+  ],
+  [
+   [
+    9
+   ],
+   "phase|growth|explosion|1951|1921|birth ?rate|natural ?growth",
+   "Phases of population growth in India"
+  ],
+  [
+   [
+    9
+   ],
+   "language|linguistic|dravidian|indo ?european|sino",
+   "Linguistic composition of India"
+  ],
+  [
+   [
+    9
+   ],
+   "youth|adolescent|skill",
+   "Adolescents, youth and skill policy"
+  ],
+  [
+   [
+    9
+   ],
+   ".",
+   "Distribution and density of population in India"
+  ],
+  [
+   [
+    10
+   ],
+   "rural|cluster|compact|dispersed|hamlet|fragment|semi",
+   "Types of rural settlements"
+  ],
+  [
+   [
+    10
+   ],
+   "urbanisation|urban ?growth|smart|swachh|waste",
+   "Urbanisation trends and urban schemes"
+  ],
+  [
+   [
+    10
+   ],
+   ".",
+   "Urban settlements: evolution and functional classification of towns"
+  ],
+  [
+   [
+    11
+   ],
+   "land ?use|wasteland",
+   "Land use categories and changes"
+  ],
+  [
+   [
+    11
+   ],
+   "degradation",
+   "Land degradation"
+  ],
+  [
+   [
+    11
+   ],
+   "common ?property",
+   "Common property resources"
+  ],
+  [
+   [
+    11
+   ],
+   "problem|underemploy|indebted|green ?revolution|sustainable ?agri",
+   "Problems of Indian agriculture"
+  ],
+  [
+   [
+    11
+   ],
+   "dryland|rainfed|irrigated|moisture",
+   "Dryland, rainfed and irrigated farming"
+  ],
+  [
+   [
+    11
+   ],
+   ".",
+   "Crops and cropping in India"
+  ],
+  [
+   [
+    12
+   ],
+   "watershed|jhabua|haryali|ralegan|arvari|case ?stud|neeru|jal ?kranti",
+   "Watershed management case studies"
+  ],
+  [
+   [
+    12
+   ],
+   "pollut|quality|gange|yamuna|water ?borne|disease",
+   "Water pollution and Namami Gange"
+  ],
+  [
+   [
+    12
+   ],
+   "harvest|conserv|policy",
+   "Water conservation and rainwater harvesting"
+  ],
+  [
+   [
+    12
+   ],
+   ".",
+   "Water resources: availability, groundwater and use"
+  ],
+  [
+   [
+    13
+   ],
+   "non ?conventional|solar|geothermal|nuclear|wind|tidal|bio",
+   "Non-conventional energy and nuclear power"
+  ],
+  [
+   [
+    13
+   ],
+   "conserv",
+   "Conservation of mineral resources"
+  ],
+  [
+   [
+    13
+   ],
+   "coal|petroleum|oil|refiner|conventional|energy",
+   "Conventional energy: coal, petroleum, refineries"
+  ],
+  [
+   [
+    13
+   ],
+   ".",
+   "Mineral belts and distribution of minerals"
+  ],
+  [
+   [
+    14
+   ],
+   "indira ?gandhi ?canal|ignp",
+   "Indira Gandhi Canal command area"
+  ],
+  [
+   [
+    14
+   ],
+   "bharmaur",
+   "Bharmaur tribal region"
+  ],
+  [
+   [
+    14
+   ],
+   ".",
+   "Planning, target-area and sustainable development"
+  ],
+  [
+   [
+    15
+   ],
+   "border ?road|atal|himalayan",
+   "Border Roads Organisation"
+  ],
+  [
+   [
+    15
+   ],
+   "waterway|water ?transport",
+   "National Waterways"
+  ],
+  [
+   [
+    15
+   ],
+   "rail|konkan|gauge",
+   "Indian Railways and Konkan Railway"
+  ],
+  [
+   [
+    15
+   ],
+   "pipeline|gail",
+   "Pipelines in India"
+  ],
+  [
+   [
+    15
+   ],
+   "satellite|television|internet|communication|tele",
+   "Communication networks in India"
+  ],
+  [
+   [
+    15
+   ],
+   "quadrilateral|corridor|highway|nhai|bharatmala|grand ?trunk",
+   "National highways: Golden Quadrilateral, corridors, Bharatmala"
+  ],
+  [
+   [
+    15
+   ],
+   ".",
+   "Road network and transport in India"
+  ],
+  [
+   [
+    16
+   ],
+   "\\bports?\\b|seaports?|gateway|mumbai|kolkata|jawaharlal|hinterland",
+   "Sea ports of India as gateways"
+  ],
+  [
+   [
+    16
+   ],
+   ".",
+   "Composition and direction of India's trade"
+  ],
+  [
+   [
+    17
+   ],
+   "noise|air|acid",
+   "Air and noise pollution"
+  ],
+  [
+   [
+    17
+   ],
+   "slum",
+   "Slums"
+  ],
+  [
+   [
+    17
+   ],
+   "waste|swachh",
+   "Urban waste disposal"
+  ],
+  [
+   [
+    17
+   ],
+   "land|wasteland",
+   "Land degradation"
+  ],
+  [
+   [
+    17
+   ],
+   ".",
+   "Water pollution and other environmental problems"
+  ]
+ ]
+}

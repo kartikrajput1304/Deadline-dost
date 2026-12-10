@@ -1,0 +1,301 @@
+year	paper	source	q_no	subject	section	marks	neg	type	chapter	concept	gist	nature	flag
+2024	P1	text	1	Mathematics	Section 1	3	1	MCQ1	M12-9	Limit-defined differential equation	Find f from a limit relation that reduces to a first-order linear ODE with a given initial value	numerical	
+2024	P1	text	2	Mathematics	Section 1	3	1	MCQ1	M12-13	Bayes theorem	Probability student knows an answer, from true-false guessing with conditional probabilities given	numerical	
+2024	P1	text	3	Mathematics	Section 1	3	1	MCQ1	M11-3	Trigonometric identities	Evaluate a sin-cos expression of a half-angle multiple given a cotangent value	numerical	
+2024	P1	text	4	Mathematics	Section 1	3	1	MCQ1	M11-10	Ellipse: tangents from point	Tangents from an external point to an ellipse, with area of a triangle fixing the point	numerical	
+2024	P1	text	5	Mathematics	Section 2	4	2	MCQM	M11-8	Numbers of form a+b root2	Truth of statements on powers of 1±root2, set membership and cos+i sin of such numbers	reasoning	chapter unsure
+2024	P1	text	6	Mathematics	Section 2	4	2	MCQM	M12-4	Positive definite quadratic form	Statements on triples making a quadratic form positive, and unique solvability of linked linear systems	reasoning	
+2024	P1	text	7	Mathematics	Section 2	4	2	MCQM	M12-11	Locus of points in 3D	Sets defined by difference of squared distances to two points; planes, triangles, rectangles on them	reasoning	
+2024	P1	text	8	Mathematics	Section 3	4	0	NUM	X:Logarithms and Exponents	Logarithm equations	Solve two log-based linear equations in x,y and evaluate a combination	numerical	
+2024	P1	text	9	Mathematics	Section 3	4	0	NUM	M11-4	Roots of polynomial	Use a complex root of the derivative-like cubic to find sum of squares of roots of a quartic	numerical	
+2024	P1	text	10	Mathematics	Section 3	4	0	NUM	M12-4	Determinant counting matrices	Count 3x3 matrices with 0-1 entries and a fixed pattern whose determinant is plus or minus one	numerical	
+2024	P1	text	11	Mathematics	Section 3	4	0	NUM	M11-6	Team formation with restrictions	Divide nine students into teams of sizes 2,3,4 with two exclusion conditions	numerical	
+2024	P1	text	12	Mathematics	Section 3	4	0	NUM	M12-10	Scalar triple product	Vectors with parameters, zero triple product, point on a plane gives the constant	numerical	
+2024	P1	text	13	Mathematics	Section 3	4	0	NUM	M12-13	Mean and variance of distribution	Probabilities on a straight line for X=0..4, given mean, find a quantity from variance	numerical	
+2024	P1	text	14	Mathematics	Section 4	3	1	MATCH	M12-3	Matrices with entries from a set	Match counts and determinant values for 3x3 matrices with entries from three special numbers and row/column sum conditions	reasoning	
+2024	P1	text	15	Mathematics	Section 4	3	1	MATCH	M11-10	Circle tangent to a line	Circle with centre on y-axis touching y=2x; match centre, radius, tangent point and diametric end	numerical	
+2024	P1	text	16	Mathematics	Section 4	3	1	MATCH	M12-11	Skew or intersecting lines in 3D	Parameter making two lines meet; match intersection point, unit normal and related values	numerical	
+2024	P1	text	17	Mathematics	Section 4	3	1	MATCH	M12-5	Piecewise functions and differentiability	Combine an oscillating function and a tent function; match one-one, onto, range, differentiability	reasoning	
+2024	P1	text	1	Physics	Section 1	3	1	MCQ1	P11-1	Dimensional analysis	Find exponents making a dimensionless group from charge, permittivity, Planck constant, light speed	numerical	
+2024	P1	text	2	Physics	Section 1	3	1	MCQ1	P12-4	Ampere's law line integral	Line integral of a straight wire's field along a path between two points	numerical	
+2024	P1	text	3	Physics	Section 1	3	1	MCQ1	P12-1	Charged beads on a ring	Small oscillation frequency of a free charged bead near a glued one on a hoop	numerical	
+2024	P1	text	4	Physics	Section 1	3	1	MCQ1	P11-13	SHM under constant force	Block under linear restoring force plus constant; position and momentum after a quarter period	numerical	
+2024	P1	text	5	Physics	Section 2	4	2	MCQM	P11-13	Bohr rule with harmonic potential	Circular orbit in a quadratic potential with quantised angular momentum; speed and energy relations	numerical	chapter unsure
+2024	P1	text	6	Physics	Section 2	4	2	MCQM	P11-14	Composite string standing waves	Two joined strings of different density and length; lowest frequency with node or antinode at junction	reasoning	
+2024	P1	text	7	Physics	Section 2	4	2	MCQM	P12-9	Plano-convex lens mirror with liquid	Object height where image forms on itself for different liquid refractive indices	numerical	
+2024	P1	text	8	Physics	Section 3	4	0	NUM	P11-10	Heat with temperature-dependent specific heat	Heat needed for a given range when specific heat is proportional to temperature; find constant	numerical	
+2024	P1	text	9	Physics	Section 3	4	0	NUM	P11-6	Angular momentum with motor and discs	Two discs and a motor on rim; find large disc speed fraction when small disc spins	numerical	
+2024	P1	text	10	Physics	Section 3	4	0	NUM	P12-10	Polarisation intensity ratio	Change in intensity ratio at two points after two polaroids at an angle are placed	numerical	
+2024	P1	text	11	Physics	Section 3	4	0	NUM	P11-14	Doppler effect	Source and observer approach and recede; find frequency in the receding case	numerical	
+2024	P1	text	12	Physics	Section 3	4	0	NUM	P11-9	Tank emptying time with pipe	Compare draining time of a tank with a hole against one with a pipe to the ground	numerical	
+2024	P1	text	13	Physics	Section 3	4	0	NUM	P11-6	Impulse on rod attached to string	Rod on table struck by impulse; find the impulse position condition for rigid revolution	numerical	
+2024	P1	text	14	Physics	Section 4	3	1	MATCH	P11-11	Cyclic process of ideal gas	Match work, internal energy change and heat for steps of a cycle drawn on a P-T diagram	numerical	
+2024	P1	text	15	Physics	Section 4	3	1	MATCH	P12-2	Capacitance of parallel sheets	Match effective capacitance for different connections among four square plates	numerical	
+2024	P1	text	16	Physics	Section 4	3	1	MATCH	P12-9	Ray through a sphere	Match incidence angles or deviation for refraction-reflection-refraction in a sphere	numerical	
+2024	P1	text	17	Physics	Section 4	3	1	MATCH	P12-7	LC and R circuit with two keys	Match initial current, steady current, oscillation frequency and voltage amplitude after switching	numerical	
+2024	P1	text	1	Chemistry	Section 1	3	1	MCQ1	X:States of Matter	Gas mixture rms speed ratio	Ratio of rms speeds of two gases deduced from mass and pressure data of a mixture	numerical	
+2024	P1	text	2	Chemistry	Section 1	3	1	MCQ1	X:p-Block Elements	Disproportionation of nitrous acid	Identify species formed when nitrous acid disproportionates in water	recall	
+2024	P1	text	3	Chemistry	Section 1	3	1	MCQ1	C12-10	Dipeptide structure	Pick structure of the sweetener dipeptide ester from its two amino acids	recall	
+2024	P1	text	4	Chemistry	Section 1	3	1	MCQ1	C12-5	Isomerism in coordination compounds	Choose set with geometric isomers and a pair of ionisation isomers	conceptual	
+2024	P1	text	5	Chemistry	Section 2	4	2	MCQM	C11-2	Electrons in atoms statements	True statements on uncertainty principle, orbital energy and Bohr model velocity	conceptual	
+2024	P1	text	6	Chemistry	Section 2	4	2	MCQM	C12-8	Cumene process and haloform products	Product chain from the cumene process by-product through chlorination and lime; identify true statements	reasoning	structures partly in images
+2024	P1	text	7	Chemistry	Section 2	4	2	MCQM	C11-4	Octet rule	Options with at least three molecules obeying the octet rule	conceptual	
+2024	P1	text	8	Chemistry	Section 3	4	0	NUM	C11-5	Enthalpy change over a gas path	Total enthalpy change of five moles over two steps from a V-T plot with given heat capacity	numerical	
+2024	P1	text	9	Chemistry	Section 3	4	0	NUM	C12-3	Order from mechanism	Overall order using a fast equilibrium followed by a slow step	numerical	
+2024	P1	text	10	Chemistry	Section 3	4	0	NUM	C12-8	Crossed aldol and Cannizzaro	Aldehydes with excess formaldehyde in base, then ketal formation; count CH2 and O atoms	reasoning	
+2024	P1	text	11	Chemistry	Section 3	4	0	NUM	C12-5	Metal carbonyl electron count	Count carbonyl species isoelectronic with nickel tetracarbonyl	numerical	
+2024	P1	text	12	Chemistry	Section 3	4	0	NUM	X:Chemistry in Everyday Life	Soap from triglyceride	Mass of calcium soap formed from one mole of a triester of glycerol	numerical	chapter unsure
+2024	P1	text	13	Chemistry	Section 3	4	0	NUM	C12-5	Magnetic nature of complexes	Count diamagnetic complexes among six given ions	numerical	
+2024	P1	text	14	Chemistry	Section 4	3	1	MATCH	C12-2	Conductometric titration curves	Match titrate-titrant pairs to conductance versus volume graphs using ionic conductivities	conceptual	graphs in images
+2024	P1	text	15	Chemistry	Section 4	3	1	MATCH	C11-4	VSEPR for xenon compounds	Match xenon fluorides and oxides with geometry and lone pair count	recall	
+2024	P1	text	16	Chemistry	Section 4	3	1	MATCH	C12-8	Organic reaction sequences	Match reaction sequences to products (aldehyde and related preparations)	reasoning	structures in images; topic inferred
+2024	P1	text	17	Chemistry	Section 4	3	1	MATCH	C12-7	Phenol preparation routes	Match reaction sequences to the phenolic compounds formed	reasoning	structures in images; topic inferred
+2024	P2	text	1	Mathematics	Section 1	3	1	MCQ1	M12-2	Inverse trigonometric values	Evaluate tan of a combination of inverse sine and inverse cosine at given arguments	numerical	
+2024	P2	text	2	Mathematics	Section 1	3	1	MCQ1	M12-8	Area of region between curves	Area bounded by parabola, a line and constraints in the first quadrant, expressed in terms of a constant	numerical	
+2024	P2	text	3	Mathematics	Section 1	3	1	MCQ1	M11-12	Limit of form 1 to infinity	Find constant k so a limit of trig expression raised to power equals e to a given value	numerical	
+2024	P2	text	4	Mathematics	Section 1	3	1	MCQ1	M12-5	Zeros of oscillating function	Count and locate solutions of an x^2 sin(pi/x^2)-type function on given intervals	reasoning	
+2024	P2	text	5	Mathematics	Section 2	4	2	MCQM	M11-12	Limit with log and sine powers	Pairs of exponents for which a limit with log and oscillating sine factor vanishes	reasoning	
+2024	P2	text	6	Mathematics	Section 2	4	2	MCQM	M12-11	Line and planes in 3D	Line parallel to given direction meeting a plane, then normal to second plane; lengths, point, centroid	numerical	
+2024	P2	text	7	Mathematics	Section 2	4	2	MCQM	M11-10	Tangents to parabola	Two tangents from an external point to a parabola; lengths and orthocentre of triangle	numerical	
+2024	P2	text	8	Mathematics	Section 3	4	0	NUM	M12-1	Additive and multiplicative functions	Use Cauchy additive and exponential functional equations with given values to evaluate an expression	numerical	
+2024	P2	text	9	Mathematics	Section 3	4	0	NUM	M12-13	Probability without replacement	Balls of three colours drawn in sequence; find total from joint and conditional probability	numerical	
+2024	P2	text	10	Mathematics	Section 3	4	0	NUM	M12-5	Number of real zeros of function	Count roots of an exponential-weighted rational and sine expression	reasoning	
+2024	P2	text	11	Mathematics	Section 3	4	0	NUM	M12-10	Vector decomposition	Express a vector in terms of two combinations and a cross product; find a coefficient	numerical	
+2024	P2	text	12	Mathematics	Section 3	4	0	NUM	M11-10	Normal to a parabola	Normal of unit slope from point on axis; latus rectum and chord ratio fix a parameter	numerical	
+2024	P2	text	13	Mathematics	Section 3	4	0	NUM	M12-7	Piecewise linear function integral	Function interpolated linearly between alternating values; zeros of its integral and a limit	numerical	
+2024	P2	text	14	Mathematics	Section 4	3	0	PARA	M12-1	Counting relations on a set	Count relations with six pairs and difference-at-most-two restriction (paragraph I)	numerical	
+2024	P2	text	15	Mathematics	Section 4	3	0	PARA	M12-1	Counting relations and functions	Counts of single-range relations and functions in the same family; find k (paragraph I)	numerical	
+2024	P2	text	16	Mathematics	Section 4	3	0	PARA	M12-7	Definite integral with sine squared	Integral of a product with a quadratic function minus another integral (paragraph II)	numerical	
+2024	P2	text	17	Mathematics	Section 4	3	0	PARA	M12-7	Definite integral scaled value	Evaluate a scaled integral of sine squared times a quadratic over zero to pi/2 (paragraph II)	numerical	
+2024	P2	text	1	Physics	Section 1	3	1	MCQ1	P12-6	EMF of triangular loop entering field	Pick the induced emf versus distance graph for a triangle entering a triangular field	diagram/graph	
+2024	P2	text	2	Physics	Section 1	3	1	MCQ1	P11-7	Orbit with extra central potential	Change in period squared ratio when an inverse-cube potential is added at the same orbit radius	numerical	
+2024	P2	text	3	Physics	Section 1	3	1	MCQ1	P12-14	Characteristic X-ray wavelength ratio	Ratio of K-alpha to cut-off wavelength for a different atomic number using Moseley's law	numerical	chapter unsure
+2024	P2	text	4	Physics	Section 1	3	1	MCQ1	P12-4	Current loop in magnetic field	Equilibrium tilt angle of a hanging current loop in a vertical field	numerical	
+2024	P2	text	5	Physics	Section 2	4	2	MCQM	P12-1	Dipole near charged shell	Small oscillation of a dipole in the field of a uniformly charged spherical shell at various distances	reasoning	
+2024	P2	text	6	Physics	Section 2	4	2	MCQM	P11-9	Ball pushed into water	Work, exit speed, height and force ratio for a table tennis ball released under water	numerical	
+2024	P2	text	7	Physics	Section 2	4	2	MCQM	P12-4	Mass spectrometer ion path	Ion accelerated then deflected in a field strip; deflection, detector span and region width	numerical	
+2024	P2	text	8	Physics	Section 3	4	0	NUM	P11-1	Error in cone volume	Maximum percentage error in volume from least count errors of diameter and height	numerical	
+2024	P2	text	9	Physics	Section 3	4	0	NUM	P11-3	Projectile interception	Two thrown objects meeting at different angles; ratio of the meeting times squared	numerical	
+2024	P2	text	10	Physics	Section 3	4	0	NUM	P12-1	Flux through cylinder curved face	Flux through side surface for a charge at the centre when half-angle changes from 30 to 60 degrees	numerical	
+2024	P2	text	11	Physics	Section 3	4	0	NUM	P12-9	Two prisms minimum deviation	Ray through two prisms with minimum deviation in the second; find incidence angle parameter	numerical	
+2024	P2	text	12	Physics	Section 3	4	0	NUM	P12-2	Potential difference of wire and shell	Potential between two points for a line charge through a charged spherical shell	numerical	
+2024	P2	text	13	Physics	Section 3	4	0	NUM	P11-9	Soap bubble excess pressure	New excess pressure when chamber pressure reduces under isothermal conditions	numerical	
+2024	P2	text	14	Physics	Section 4	3	0	PARA	P12-10	YDSE with oscillating slits	Separation between extreme positions of the 8th fringe as slit gap varies (paragraph I)	numerical	
+2024	P2	text	15	Physics	Section 4	3	0	PARA	P12-10	YDSE with oscillating slits	Maximum speed of the 8th bright fringe as slit gap varies (paragraph I)	numerical	
+2024	P2	text	16	Physics	Section 4	3	0	PARA	P11-13	Spring-coupled particles collision	Centre-of-mass speed ratio after an elastic collision at a given phase (paragraph II)	numerical	
+2024	P2	text	17	Physics	Section 4	3	0	PARA	P11-13	Spring-coupled particles collision	Evaluate a combined quantity after collision at a later phase (paragraph II)	numerical	
+2024	P2	text	1	Chemistry	Section 1	3	1	MCQ1	C11-2	Bohr model kinetic energy	Pick the orbit with the highest electron kinetic energy among hydrogen-like options	conceptual	
+2024	P2	text	2	Chemistry	Section 1	3	1	MCQ1	X:Solid State	Non-stoichiometric oxide	Find stoichiometric coefficient in a metal-deficient oxide from oxidation states and ion fraction	numerical	
+2024	P2	text	3	Chemistry	Section 1	3	1	MCQ1	C12-8	Reaction sequence major product	Identify the major product of a multi-step organic sequence	reasoning	structures in images; topic inferred
+2024	P2	text	4	Chemistry	Section 1	3	1	MCQ1	X:p-Block Elements	Fluorination of PCl5	Ionic species formed when PCl5 is fluorinated in a polar solvent	recall	
+2024	P2	text	5	Chemistry	Section 2	4	2	MCQM	C12-2	Hydrazine-oxygen fuel cell	Correct statements about electrode reactions of a hydrazine-oxygen cell	conceptual	
+2024	P2	text	6	Chemistry	Section 2	4	2	MCQM	C12-8	Reagent order for conversion	Choose correct reagent sequences, including Lindlar's, SnCl2/HCl and NaBH4, for a given conversion	reasoning	structures in images; topic inferred
+2024	P2	text	7	Chemistry	Section 2	4	2	MCQM	X:p-Block Elements	Peroxide linkage in sulphur oxoacids	Identify oxoacids of sulphur containing a peroxide bond	recall	
+2024	P2	text	8	Chemistry	Section 3	4	0	NUM	X:Surface Chemistry	Adsorption on charcoal	Area per acetic acid molecule from monolayer adsorption data and back titration	numerical	
+2024	P2	text	9	Chemistry	Section 3	4	0	NUM	C12-1	Elevation of boiling point	Compare boiling point elevation of two solutes with given molar mass and van't Hoff factors	numerical	
+2024	P2	text	10	Chemistry	Section 3	4	0	NUM	C12-10	DNA strand H-bond energy	Energy needed to separate a double-stranded DNA from base-pair composition of one strand	numerical	
+2024	P2	text	11	Chemistry	Section 3	4	0	NUM	C12-3	Radioactive decay dating	Age of a uranium sample from lead to uranium mass ratio and half-life	numerical	
+2024	P2	text	12	Chemistry	Section 3	4	0	NUM	C12-5	Tetrahedral species count	Count species with tetrahedral geometry from a list of complexes and molecules	conceptual	
+2024	P2	text	13	Chemistry	Section 3	4	0	NUM	C12-7	Multi-step phenol-type problem	Trace a C6H6O3 compound through oxime, methylation and Grignard steps; count methyl groups	reasoning	
+2024	P2	text	14	Chemistry	Section 4	3	0	PARA	C12-8	Organic deduction from tests	From iodoform and ozonolysis clues, find oxygen atoms in two oxidation products (paragraph I)	reasoning	
+2024	P2	text	15	Chemistry	Section 4	3	0	PARA	C12-8	Copolymer molecular weight	Molecular weight of a polymer formed by 500 moles each of two hydroxy-acid fragments (paragraph I)	numerical	
+2024	P2	text	16	Chemistry	Section 4	3	0	PARA	C12-5	Ferricyanide with iodide	Moles of iodide needed for a given amount of complex formed (paragraph II)	numerical	
+2024	P2	text	17	Chemistry	Section 4	3	0	PARA	C12-5	Zinc complex formula	Number of zinc ions in a sparingly soluble complex formed from ferrocyanide-type species (paragraph II)	recall	
+2025	P1	text	1	Mathematics	Section 1	3	1	MCQ1	X:Polynomials and Inequalities	Polynomial squeezed between two polynomials	Three polynomials with f at most g at most h everywhere; find a coefficient in one of them	numerical	chapter unsure
+2025	P1	text	2	Mathematics	Section 1	3	1	MCQ1	M12-13	Conditional probability of events	Probability of a union of solving events from given conditional probabilities for three students	numerical	
+2025	P1	text	3	Mathematics	Section 1	3	1	MCQ1	M12-6	Monotonicity and extrema of piecewise function	Which statement about differentiability, monotonic behaviour or local minimum at zero is true	reasoning	
+2025	P1	text	4	Mathematics	Section 1	3	1	MCQ1	M12-3	Counting orthogonal-type integer matrices	Count invertible integer matrices satisfying inverse-equals-transpose type relations with a diagonal matrix	numerical	
+2025	P1	text	5	Mathematics	Section 2	4	2	MCQM	M12-11	Lines and planes in 3D	Line from intersecting planes, parallel line meets a plane; lengths, area and angle for foot of perpendicular	numerical	
+2025	P1	text	6	Mathematics	Section 2	4	2	MCQM	M12-1	Composition of functions on naturals	Check one-one and onto properties of two defined functions and their compositions	reasoning	
+2025	P1	text	7	Mathematics	Section 2	4	2	MCQM	M11-4	Locus of complex numbers	Set of points with a modulus ratio condition; identify circle, centre and radius	numerical	
+2025	P1	text	8	Mathematics	Section 3	4	0	NUM	M12-1	Counting reflexive symmetric relations	Number of reflexive symmetric relations on a six-element set with exactly ten pairs	numerical	
+2025	P1	text	9	Mathematics	Section 3	4	0	NUM	M12-10	Position vectors and ratio of lengths	Point inside triangle with weighted vector sum zero; ratio of segments joining midpoints	numerical	
+2025	P1	text	10	Mathematics	Section 3	4	0	NUM	M11-6	Counting seven-digit strings	Seven-digit numbers from three digits where 0 or 1 appears exactly twice	numerical	
+2025	P1	text	11	Mathematics	Section 3	4	0	NUM	M11-12	Limit determining constants	Given a limit with cosine and a power, find sum of two constants	numerical	
+2025	P1	text	12	Mathematics	Section 3	4	0	NUM	M11-8	Exponential function and AP	Multiplicative function with progression terms; evaluate a sum from given relations	numerical	chapter unsure
+2025	P1	text	13	Mathematics	Section 3	4	0	NUM	M12-9	Ordinary differential equations and limit	Three first-order ODEs with initial values; evaluate a limit of their product	numerical	
+2025	P1	text	14	Mathematics	Section 4	4	1	MATCH	M11-13	Mean deviation and variance	Frequency table with given median; match mean deviations and variance expressions	numerical	
+2025	P1	text	15	Mathematics	Section 4	4	1	MATCH	M12-6	Continuity, monotonic, extrema conditions	Match minimum parameters for continuity of greatest-integer function, increasing function, local minimum, non-differentiability count	reasoning	
+2025	P1	text	16	Mathematics	Section 4	4	1	MATCH	M12-10	Vector equations and cross products	Given vector triple relations and linear system, match values of squared magnitudes and expressions	numerical	
+2025	P1	text	1	Physics	Section 1	3	1	MCQ1	P11-13	Disk rolling in ring with spring	Time period expression for small oscillations of a rolling disk attached to a spring inside a ring	numerical	
+2025	P1	text	2	Physics	Section 1	3	1	MCQ1	P11-5	Elastic collision scattering angle	Maximum deflection angle of the heavier particle when it hits a lighter one at rest	numerical	
+2025	P1	text	3	Physics	Section 1	3	1	MCQ1	P12-6	Rotating loop in alternating field	Choose the emf versus time plot for a hinged loop rotating into an oscillating field region	diagram/graph	
+2025	P1	text	4	Physics	Section 1	3	1	MCQ1	P11-1	Vernier callipers reading	Read tube diameter from the vernier configuration shown	numerical	
+2025	P1	text	5	Physics	Section 2	4	2	MCQM	P12-6	Square loop entering magnetic field	Motion of loop with magnetic damping; stopping, force when inside, stopping position and entry time	numerical	
+2025	P1	text	6	Physics	Section 2	4	2	MCQM	P11-1	Significant figures in volume	Pick volume values stated with correct significant figures for given length measurements	reasoning	
+2025	P1	text	7	Physics	Section 2	4	2	MCQM	P11-14	Waves on joined strings	Reflected and transmitted waves at two junctions of strings with different densities	reasoning	
+2025	P1	text	8	Physics	Section 3	4	0	NUM	P11-4	Apparent weight in elevator	Maximum variation of weight when elevator height varies sinusoidally	numerical	
+2025	P1	text	9	Physics	Section 3	4	0	NUM	P12-8	Photon energy density and field amplitude	Magnetic field amplitude from the energy of photons in unit volume	numerical	
+2025	P1	text	10	Physics	Section 3	4	0	NUM	P11-10	Radiation between stacked plates	Ratio of power transferred without and with two inserted black plates	numerical	
+2025	P1	text	11	Physics	Section 3	4	0	NUM	P12-10	Brewster polarisation in glass sphere cavity	Sine of incidence angle for fully polarised reflection inside a glass sphere with air cavity	numerical	
+2025	P1	text	12	Physics	Section 3	4	0	NUM	P12-10	Error in single-slit width	Absolute error in slit width estimated from the third diffraction maximum with given least counts	numerical	
+2025	P1	text	13	Physics	Section 3	4	0	NUM	P12-11	de Broglie wavelength match	Atomic number from equating neutron thermal wavelength with electron in n=3 orbit	numerical	
+2025	P1	text	14	Physics	Section 4	4	1	MATCH	P12-1	Pairs of dipoles electric field	Match configurations of two dipoles with field at the midpoint	diagram/graph	
+2025	P1	text	15	Physics	Section 4	4	1	MATCH	P12-7	AC circuit current for various loads	Match load types with the current waveform for a sinusoidal source	diagram/graph	
+2025	P1	text	16	Physics	Section 4	4	1	MATCH	P12-12	Energy dependence on atomic number	Match Z-dependence of energy to X-rays, nuclear and hydrogen-like transition energies	conceptual	
+2025	P1	text	1	Chemistry	Section 1	3	1	MCQ1	X:p-Block Elements	Thermal decomposition of ammonium salts	Gases formed on heating ammonium nitrite and ammonium nitrate	recall	
+2025	P1	text	2	Chemistry	Section 1	3	1	MCQ1	C12-5	UV-Vis absorption order of complexes	Order of absorption maxima for cobalt complexes with different ligands	conceptual	
+2025	P1	text	3	Chemistry	Section 1	3	1	MCQ1	C12-4	Permanganate with iodide	Product when permanganate oxidises iodide in neutral medium	recall	
+2025	P1	text	4	Chemistry	Section 1	3	1	MCQ1	C11-8	Acidity of hydrocarbon hydrogens	Pick the most acidic hydrogen among marked positions in hydrocarbons	conceptual	structures in images
+2025	P1	text	5	Chemistry	Section 2	4	2	MCQM	C11-4	Molecular orbital theory statements	Identify incorrect statements on bond order, HOMO and bond length of homonuclear diatomics	conceptual	
+2025	P1	text	6	Chemistry	Section 2	4	2	MCQM	C12-4	Diamagnetic lanthanide ions	Identify pairs of lanthanoid ions with no unpaired electrons	conceptual	
+2025	P1	text	7	Chemistry	Section 2	4	2	MCQM	C12-6	Halide exchange reactions	Compare bond length, enthalpy and SN2 reactivity of alkyl halides from HBr, Finkelstein, Swarts routes	conceptual	
+2025	P1	text	8	Chemistry	Section 3	4	0	NUM	C12-2	Electrolysis of dichromate	Current needed to form one mole of chromium(III) in a given time using Faraday's law	numerical	
+2025	P1	text	9	Chemistry	Section 3	4	0	NUM	C11-6	pH of very weak acid	Hydrogen ion concentration of a very dilute weak acid considering water ionisation	numerical	
+2025	P1	text	10	Chemistry	Section 3	4	0	NUM	X:States of Matter	Van der Waals cubic coefficients	Ratio of two coefficients in the cubic form of the van der Waals equation for given constants	numerical	
+2025	P1	text	11	Chemistry	Section 3	4	0	NUM	C11-5	Expansion work in electrolysis	Pressure-volume work when a given mass of water is electrolysed at constant pressure	numerical	
+2025	P1	text	12	Chemistry	Section 3	4	0	NUM	C12-9	Nylon-6,6 monomer and Dumas method	Nitrogen mass from a diamine monomer identified by the carbylamine test	numerical	
+2025	P1	text	13	Chemistry	Section 3	4	0	NUM	C12-8	Multi-step synthesis yield	Mass of final product from sixteen moles of start with given step yields	numerical	structures in images; topic inferred
+2025	P1	text	14	Chemistry	Section 4	4	1	MATCH	X:Inorganic Qualitative Analysis	Group reagents for cations	Match group precipitating reagents with metal ions they precipitate	recall	
+2025	P1	text	15	Chemistry	Section 4	4	1	MATCH	C12-8	Named reactions and their reactants	Match Stephen, Sandmeyer, Hofmann bromamide and Cannizzaro reactions with the substrate-forming steps	recall	
+2025	P1	text	16	Chemistry	Section 4	4	1	MATCH	C12-10	Tests on amino acid and aromatic compounds	Match compounds with observations like ninhydrin, ferric chloride, diazonium and hydrazone tests	conceptual	structures in images
+2025	P2	text	1	Mathematics	Section 1	3	1	MCQ1	M11-12	Limit with parameter near a root	Limit of a ratio involving a fixed-point value for specific parameter choices; pick true statement	numerical	
+2025	P2	text	2	Mathematics	Section 1	3	1	MCQ1	M12-8	Area of region under constraints	Area of a region bounded by hyperbola-type and linear inequalities in the first quadrant	numerical	
+2025	P2	text	3	Mathematics	Section 1	3	1	MCQ1	M12-2	Real solutions of inverse trig equation	Count real solutions of an equation mixing inverse tangent and inverse sine of a rational trig expression	reasoning	
+2025	P2	text	4	Mathematics	Section 1	3	1	MCQ1	M11-10	Locus and tangent	Locus from intersecting lines with a parameter; tangent parallel to a given line fixes a product	numerical	
+2025	P2	text	5	Mathematics	Section 2	4	2	MCQM	M12-3	Matrix equation and determinants	Diagonal-type matrices related by invertible matrix; truth of determinant statements	reasoning	
+2025	P2	text	6	Mathematics	Section 2	4	2	MCQM	M11-10	Parabola chord midpoint locus	Locus of midpoints of chords cutting fixed area; membership of points and area of a region	numerical	
+2025	P2	text	7	Mathematics	Section 2	4	2	MCQM	M11-10	Ellipse and auxiliary circle	Points on ellipse projected onto auxiliary circle; equations of lines and length relations	numerical	
+2025	P2	text	8	Mathematics	Section 2	4	2	MCQM	M12-6	Local extrema of piecewise function	Local maxima or minima at zero and counts in intervals for a sine-ratio function	reasoning	
+2025	P2	text	9	Mathematics	Section 3	4	0	NUM	M12-9	Differential equation value	Solve a first-order ODE with initial condition and evaluate an expression at a point	numerical	
+2025	P2	text	10	Mathematics	Section 3	4	0	NUM	M11-7	Binomial expansion coefficients	Largest coefficient index in expansion of a power of a binomial with given ratio	numerical	
+2025	P2	text	11	Mathematics	Section 3	4	0	NUM	M12-13	Probability from production units	Bayes with proportions of three units and defective rates; find defect rate of third unit	numerical	
+2025	P2	text	12	Mathematics	Section 3	4	0	NUM	M12-10	Coplanar vectors	Combinations of three given vectors with parameters being coplanar; evaluate a combination	numerical	
+2025	P2	text	13	Mathematics	Section 3	4	0	NUM	M11-4	Argument of complex sum	Sum of arguments with cube roots of unity over many terms, scaled	numerical	
+2025	P2	text	14	Mathematics	Section 3	4	0	NUM	M12-5	Derivative of composite with inverse	Value of derivative of one function composed with inverse of another at a point	numerical	
+2025	P2	text	15	Mathematics	Section 3	4	0	NUM	M11-3	Telescoping trig sum	Sum of reciprocal products of sines at consecutive angles; evaluate related value	numerical	
+2025	P2	text	16	Mathematics	Section 3	4	0	NUM	M12-7	Definite integral with inverse tangent	Evaluate an integral involving arctan and quadratic, then find a tangent expression	numerical	
+2025	P2	text	1	Physics	Section 1	3	1	MCQ1	P11-1	Dimensions of thermoelectric figure	Dimensional formula of a combination of thermoelectric coefficient, conductivities	numerical	
+2025	P2	text	2	Physics	Section 1	3	1	MCQ1	P12-2	Flux through plane near coaxial cylinders	Electric flux through a plane near cylinders with dielectric filling in annulus	numerical	
+2025	P2	text	3	Physics	Section 1	3	1	MCQ1	P11-13	Rod hinged with springs oscillation	Ratio of oscillation frequencies of a hinged rod for two spring attachments	numerical	
+2025	P2	text	4	Physics	Section 1	3	1	MCQ1	P11-7	Binary stars with mass transfer	Relative rate of change of separation as one star gains mass from the other	derivation	marks to all per key
+2025	P2	text	5	Physics	Section 2	4	2	MCQM	P12-1	Grounded conducting sphere with charge	Potential, induced charge and changes when point charge near a conducting sphere is grounded and moved	numerical	
+2025	P2	text	6	Physics	Section 2	4	2	MCQM	P12-9	Mirrors with glass slab and source	Mirror separations for which a source inside a slab images onto itself	numerical	
+2025	P2	text	7	Physics	Section 2	4	2	MCQM	P12-1	Charged sheets configurations	Fields and potential differences for two arrangements of six infinite sheets	numerical	
+2025	P2	text	8	Physics	Section 2	4	2	MCQM	P11-11	Carnot engine driving heat pump	Work, reservoir temperatures and heat for a Carnot engine feeding a heat pump	numerical	
+2025	P2	text	9	Physics	Section 3	4	0	NUM	P12-4	Magnetic moment of rotating charged sphere	Ratio of magnetic dipole moment to angular momentum for a spinning charged sphere	numerical	
+2025	P2	text	10	Physics	Section 3	4	0	NUM	P12-12	Positronium formation energies	Energy difference of two photons in absorbing by hydrogen and forming positronium	numerical	
+2025	P2	text	11	Physics	Section 3	4	0	NUM	P11-11	Heat absorbed in adiabatic-isobaric cycle	Heat along a path of an ideal monatomic gas cycle from volumes at three points	numerical	
+2025	P2	text	12	Physics	Section 3	4	0	NUM	P11-7	Satellite orbit periods	Relative period of a counter-rotating satellite seen from a geostationary one	numerical	
+2025	P2	text	13	Physics	Section 3	4	0	NUM	P11-11	Piston with spring in isolated container	Find a ratio of pressures for two gas compartments separated by a spring-loaded piston	numerical	
+2025	P2	text	14	Physics	Section 3	4	0	NUM	P12-10	YDSE with glass wedges	Shift of central maximum due to two wedges before slits	numerical	
+2025	P2	text	15	Physics	Section 3	4	0	NUM	P11-4	Projectile with linear drag	Horizontal distance reached against viscous drag in given time	numerical	
+2025	P2	text	16	Physics	Section 3	4	0	NUM	P11-14	Doppler shift from swinging transmitter and receiver	Maximum frequency variation for sound between two oscillating pendulums	numerical	
+2025	P2	text	1	Chemistry	Section 1	3	1	MCQ1	X:Inorganic Qualitative Analysis	Nitroprusside test for sulphide	Ligand change in nitroprusside complex during sulphide test	recall	
+2025	P2	text	2	Chemistry	Section 1	3	1	MCQ1	X:p-Block Elements	Hydrolysis of interhalogens	Products formed on complete hydrolysis of ICl, ClF3 and BrF5	recall	
+2025	P2	text	3	Chemistry	Section 1	3	1	MCQ1	C12-8	Multi-step product comparison	Among four products of reaction sequences, pick the one with most unsaturated carbons	reasoning	structures in images; topic inferred
+2025	P2	text	4	Chemistry	Section 1	3	1	MCQ1	C12-8	Dicarboxylic acid formation	Choose the reaction sequence that gives a dicarboxylic acid as major product	reasoning	structures in images; topic inferred
+2025	P2	text	5	Chemistry	Section 2	4	2	MCQM	C11-4	Intermolecular forces	Correct statements about distance and temperature dependence of intermolecular interactions	conceptual	
+2025	P2	text	6	Chemistry	Section 2	4	2	MCQM	X:p-Block Elements	P-H bonds in phosphorus oxoacids	Identify oxoacids that contain direct P-H bonds	recall	
+2025	P2	text	7	Chemistry	Section 2	4	2	MCQM	C12-9	Aromatic amine reaction sequence	True statements on products of a sequence ending in an amine, incl. Hinsberg and isocyanide tests	reasoning	structures in images
+2025	P2	text	8	Chemistry	Section 2	4	2	MCQM	C12-7	Lactone reduction and oxidation sequence	Products of LiAlH4, chromic acid, soda lime and acid dehydration; true statements	reasoning	
+2025	P2	text	9	Chemistry	Section 3	4	0	NUM	X:Solid State	Density of ccp metal	Density from edge length and atomic mass for a cubic close packed metal	numerical	
+2025	P2	text	10	Chemistry	Section 3	4	0	NUM	C11-6	Solubility of barium iodate	Solubility after mixing barium nitrate and sodium iodate using solubility product	numerical	
+2025	P2	text	11	Chemistry	Section 3	4	0	NUM	X:Surface Chemistry	Freundlich isotherm	Adsorbed amount at a new concentration using two data points	numerical	
+2025	P2	text	12	Chemistry	Section 3	4	0	NUM	C12-3	Error in pseudo first order approximation	Relative error in rate when reactant in large excess is treated as constant	numerical	
+2025	P2	text	13	Chemistry	Section 3	4	0	NUM	C12-1	Osmotic pressure and molar mass	Molar mass from osmotic height of a dilute macromolecule solution	numerical	
+2025	P2	text	14	Chemistry	Section 3	4	0	NUM	C12-2	Butane fuel cell potential	Cell potential from standard Gibbs energies of formation	numerical	
+2025	P2	text	15	Chemistry	Section 3	4	0	NUM	C12-5	Spin-only magnetic moments	Sum of magnetic moments of two manganese complexes with different ligands	numerical	
+2025	P2	text	16	Chemistry	Section 3	4	0	NUM	C12-10	Octasaccharide composition	Number of ribose units given the weight fraction of deoxyribose after hydrolysis	numerical	
+2026	P1	text	1	Mathematics	Section 1	3	1	MCQ1	M12-6	Extrema of x ln x type function	Decide monotonicity of derivative and presence of local extrema for a log-based function on positive reals	reasoning	
+2026	P1	text	2	Mathematics	Section 1	3	1	MCQ1	M11-10	Circle through three conic points	Points on parabola, circle, ellipse fixed by tangent slopes; radius of circle through them	numerical	
+2026	P1	text	3	Mathematics	Section 1	3	1	MCQ1	M12-3	Elementary row transformations	Pick the matrix obtainable from the identity by row operations	reasoning	
+2026	P1	text	4	Mathematics	Section 1	3	1	MCQ1	M12-2	Principal value inverse trig expression	Evaluate sum of inverse cotangent and sines of double inverse angles	numerical	
+2026	P1	text	5	Mathematics	Section 2	4	1	MCQM	M12-13	Independence of events in mixed boxes	Balls of two boxes mixed; check independence and conditional probabilities of box and colour events	reasoning	
+2026	P1	text	6	Mathematics	Section 2	4	1	MCQM	M12-11	Plane containing line and perpendicular to plane	Plane through a line perpendicular to another, parallel plane through a point; distances and angle	numerical	
+2026	P1	text	7	Mathematics	Section 2	4	1	MCQM	M12-5	Continuity and differentiability of derived function	Statements linking continuity and differentiability of a function with a product-related function at zero	reasoning	
+2026	P1	text	8	Mathematics	Section 2	4	1	MCQM	M12-3	Powers of a 2x2 matrix	Sum of matrix powers with integer entries; similarity, uniqueness and linear system solvability	numerical	
+2026	P1	text	9	Mathematics	Section 3	4	0	NUM	M12-1	Counting equivalence relations	Equivalence relations on ten elements with exactly forty-two pairs	numerical	
+2026	P1	text	10	Mathematics	Section 3	4	0	NUM	M12-5	Discontinuity and non-differentiability count	Count points where a function with absolute values and floor is not continuous or differentiable	numerical	
+2026	P1	text	11	Mathematics	Section 3	4	0	NUM	M11-6	Distributing identical pens	Ways to give identical red and blue pens to four persons with fixed totals each	numerical	
+2026	P1	text	12	Mathematics	Section 3	4	0	NUM	M11-3	Product of cosine factors	Evaluate a product of terms involving cosines of angles in geometric progression, then a combination	numerical	
+2026	P1	text	13	Mathematics	Section 4	4	1	MATCH	M11-4	Quadratics from roots powers	Match quadratic equations or values built from powers of roots of simple quadratics	numerical	
+2026	P1	text	14	Mathematics	Section 4	4	1	MATCH	M11-3	Number of trig equation solutions	Match counts of solutions of different trigonometric equations over given intervals	numerical	
+2026	P1	text	15	Mathematics	Section 4	4	1	MATCH	M12-3	Orthogonal matrix with vectors	Matrix with transpose product identity gives vectors; match parameter values and magnitudes	numerical	chapter unsure, mixes matrices and vectors
+2026	P1	text	16	Mathematics	Section 4	4	1	MATCH	M11-10	Conics and passing points	Match circle, common tangent, ellipse normal and hyperbola conditions to points they pass through	numerical	
+2026	P1	text	1	Physics	Section 1	3	1	MCQ1	P11-6	Small discs rolling on a large disc	Time when two rolling discs meet again, from relative angular positions and rolling speeds	numerical	
+2026	P1	text	2	Physics	Section 1	3	1	MCQ1	P12-6	LC resonance with inner coil	Resonant frequency when a shorted smaller coil modifies effective inductance	numerical	
+2026	P1	text	3	Physics	Section 1	3	1	MCQ1	P11-6	Cylinder rolling off an edge	Speed of centre of mass when the cylinder leaves contact at a corner	numerical	
+2026	P1	text	4	Physics	Section 1	3	1	MCQ1	P12-9	Lens power in a liquid	Pick the plot of lens power versus refractive index of surrounding liquid	diagram/graph	key shows two possible answers
+2026	P1	text	5	Physics	Section 2	4	1	MCQM	P12-12	Hydrogen Lyman series relations	Expressions for change in kinetic energy, wavelength, frequency, and energy in Lyman transitions	derivation	
+2026	P1	text	6	Physics	Section 2	4	1	MCQM	P11-3	Projectile through a point	Launch speed and order of maximum height versus passing a given point for different angles	numerical	
+2026	P1	text	7	Physics	Section 2	4	1	MCQM	P11-11	Cycle with isothermal, isochoric, adiabatic	Heat comparisons, efficiency independence, temperature and pressure ratios in a three-step cycle	numerical	
+2026	P1	text	8	Physics	Section 2	4	1	MCQM	P12-8	Plane electromagnetic wave properties	Direction, wave vector, frequency and magnetic field of a wave given its electric field form	numerical	
+2026	P1	text	9	Physics	Section 3	4	0	NUM	P11-9	Rod hinged in two liquids	Time period of small oscillations of a rod immersed in two liquid layers	numerical	
+2026	P1	text	10	Physics	Section 3	4	0	NUM	P11-11	Chain of Carnot engines	Net efficiency of five connected engines expressed in a power form; find exponent	numerical	
+2026	P1	text	11	Physics	Section 3	4	0	NUM	P11-10	Heat conduction between gas sections	Time for temperature difference to halve across a conducting partition with a free piston	numerical	
+2026	P1	text	12	Physics	Section 3	4	0	NUM	P12-4	Magnetic field of rotating charged cone	Field on axis of a rotating charged conical surface; find a coefficient	numerical	
+2026	P1	text	13	Physics	Section 4	4	1	MATCH	P11-14	Interference in tube configurations	Match tube shapes with the smallest path length giving maximum sound amplitude	numerical	
+2026	P1	text	14	Physics	Section 4	4	1	MATCH	P12-9	Optical phenomena and underlying physics	Match aurora, polarised sunlight, rainbow and fringes with the light phenomena involved	conceptual	
+2026	P1	text	15	Physics	Section 4	4	1	MATCH	P12-6	Rotating loops in magnetic field	Match loop shapes rotating about an axis with induced current graphs	diagram/graph	
+2026	P1	text	16	Physics	Section 4	4	1	MATCH	P11-6	Moment of inertia of rod structures	Match planar rod structures with moments of inertia about a given in-plane axis	numerical	
+2026	P1	text	1	Chemistry	Section 1	3	1	MCQ1	C11-5	Two-step compression work	Minimum work magnitude for isothermal compression in two stages with an intermediate pressure	numerical	
+2026	P1	text	2	Chemistry	Section 1	3	1	MCQ1	C12-3	Reversible first order reaction	Choose the concentration-time graph for opposing first-order steps with given rate ratio	diagram/graph	
+2026	P1	text	3	Chemistry	Section 1	3	1	MCQ1	C11-4	Order of dipole moments	Rank dipole moments of BF3, NH4+, NF3 and NH3	conceptual	
+2026	P1	text	4	Chemistry	Section 1	3	1	MCQ1	C11-8	Stereochemistry of reduction products	Using selective ester reduction, decide if products are identical or diastereomers	reasoning	structures in images; topic inferred
+2026	P1	text	5	Chemistry	Section 2	4	1	MCQM	C11-2	Orbital energies in H and Li	Compare 2s and 2p energies within and between hydrogen and lithium atoms	conceptual	
+2026	P1	text	6	Chemistry	Section 2	4	1	MCQM	X:p-Block Elements	Uses and properties of inorganic compounds	True statements on water sterilisation, planarity, uranium enrichment and basicity	recall	compounds are in images
+2026	P1	text	7	Chemistry	Section 2	4	1	MCQM	C12-4	PtF6 with oxygen	Properties of the ionic product from PtF6 and O2: bond order, d-electrons, oxidant role	conceptual	chapter unsure
+2026	P1	text	8	Chemistry	Section 2	4	1	MCQM	C12-8	Organic sequence products	True statements about products from a multi-step sequence including silver mirror and cyclisation	reasoning	structures in images; topic inferred
+2026	P1	text	9	Chemistry	Section 3	4	0	NUM	X:States of Matter	Gas mixtures at equal volume	Ratio of masses given pressure ratio and equal volumes for helium-argon mixtures	numerical	
+2026	P1	text	10	Chemistry	Section 3	4	0	NUM	C12-5	Isomers of square planar complex	Count all isomers of a mixed-ligand square planar complex with ambidentate ligands	numerical	
+2026	P1	text	11	Chemistry	Section 3	4	0	NUM	C12-8	Carbonyl groups in products	Total carbonyl groups in two reaction products	reasoning	structures in images; topic inferred
+2026	P1	text	12	Chemistry	Section 3	4	0	NUM	C11-9	Collinear carbons in alkyne product	Maximum collinear carbon atoms in the product of a diyne with alkylation	reasoning	
+2026	P1	text	13	Chemistry	Section 4	4	1	MATCH	C11-5	Enthalpy and entropy signs	Match processes such as physisorption and denaturation with signs of enthalpy and entropy change	conceptual	
+2026	P1	text	14	Chemistry	Section 4	4	1	MATCH	C11-4	Shapes of molecules and ions	Match shapes with number of species of each shape from a given list	conceptual	
+2026	P1	text	15	Chemistry	Section 4	4	1	MATCH	C12-8	Ozonolysis and aldol cyclisation	Match alkenes with cyclised products from ozonolysis then base	reasoning	structures in images; topic inferred
+2026	P1	text	16	Chemistry	Section 4	4	1	MATCH	C12-8	Major products of reactions	Match reactions with product structures	reasoning	structures in images; topic inferred
+2026	P2	text	1	Mathematics	Section 1	3	1	MCQ1	M12-10	Area of triangle from vector conditions	Triangle with vertices from vector sums and differences with given magnitudes and a perpendicularity condition	numerical	
+2026	P2	text	2	Mathematics	Section 1	3	1	MCQ1	M11-10	Perpendicular tangents to a parabola	Distance from focus to a point whose tangent is perpendicular to a known tangent	numerical	
+2026	P2	text	3	Mathematics	Section 1	3	1	MCQ1	M12-9	Differential equation with initial value	Solve a first-order ODE with exponentials and evaluate at log 2	numerical	
+2026	P2	text	4	Mathematics	Section 1	3	1	MCQ1	M12-7	Definite integral value	Evaluate a definite integral of a rational function with cubic denominator	numerical	
+2026	P2	text	5	Mathematics	Section 2	4	1	MCQM	M12-5	Tenth derivative of a polynomial power	Coefficients, degree and special values for the tenth derivative of a tenth power of a quadratic	derivation	chapter unsure
+2026	P2	text	6	Mathematics	Section 2	4	1	MCQM	M11-4	Arithmetic progression with integer roots	Positive integers in AP making a quadratic have integer roots; truth of statements about them	reasoning	
+2026	P2	text	7	Mathematics	Section 2	4	1	MCQM	M12-11	Foot of perpendicular and triangle in 3D	Perpendicular foot on a line, a point dividing a segment; orthocentre and area of triangle	numerical	
+2026	P2	text	8	Mathematics	Section 2	4	1	MCQM	M12-9	Extrema from a differential equation	Local maxima or minima and monotonicity of a function defined implicitly by an ODE	reasoning	
+2026	P2	text	9	Mathematics	Section 2	4	1	MCQM	M12-3	Matrices and complex-like numbers	Set of matrices of form a I plus b J; closure, product, power and ratio statements	reasoning	
+2026	P2	text	10	Mathematics	Section 3	4	0	NUM	M12-1	Counting functions with conditions	Functions between small sets with constraints and composition requirement; count qualifying elements	numerical	
+2026	P2	text	11	Mathematics	Section 3	4	0	NUM	M12-13	Mean of difference variable	Choose six of eleven books; mean of absolute difference of subject counts	numerical	
+2026	P2	text	12	Mathematics	Section 3	4	0	NUM	M11-13	Mean and variance of subsets	Using mean and variance of full and partial observation sets to find combination of two values	numerical	
+2026	P2	text	13	Mathematics	Section 3	4	0	NUM	M11-10	Ellipse and confocal hyperbola	Intersection of hyperbola with parabola; distance between points in a given form	numerical	
+2026	P2	text	14	Mathematics	Section 3	4	0	NUM	M12-5	Discontinuity of floor-based functions	Count discontinuity points of two floor-based functions and combine the set sizes	numerical	
+2026	P2	text	15	Mathematics	Section 4	2	0	PARA	M12-8	Intersections of exponential and trig curves	Total number of intersection points of two curves on an interval (stem I)	numerical	
+2026	P2	text	16	Mathematics	Section 4	2	0	PARA	M12-8	Area between curves	Area enclosed by the two curves between lines; evaluate a log expression (stem I)	numerical	
+2026	P2	text	17	Mathematics	Section 4	2	0	PARA	M11-10	Angle between tangents of ellipses	Tangent of acute angle between tangents at common point of two perpendicular ellipses (stem II)	numerical	
+2026	P2	text	18	Mathematics	Section 4	2	0	PARA	M12-8	Common area of two ellipses	Area of the overlapping region of two ellipses; evaluate a cotangent-related value (stem II)	numerical	
+2026	P2	text	1	Physics	Section 1	3	1	MCQ1	P12-3	Drift velocity in a wire	Drift speed of electrons from battery, wire dimensions and material constants	numerical	
+2026	P2	text	2	Physics	Section 1	3	1	MCQ1	P12-13	Radioactive production and heating	Rate of temperature rise of a liquid heated by decay of a nuclide produced at a constant rate	derivation	
+2026	P2	text	3	Physics	Section 1	3	1	MCQ1	P12-9	Dispersive prism deviation	Minimum deviation at wavelength where deviation is smallest for index varying with wavelength	numerical	
+2026	P2	text	4	Physics	Section 1	3	1	MCQ1	P11-7	Radial oscillation about circular orbit	Period of small radial oscillations under an attractive force with conserved angular momentum	derivation	chapter unsure
+2026	P2	text	5	Physics	Section 2	4	1	MCQM	P12-9	Two prisms with a mirror	Relations between indices and angles when prisms are at minimum deviation, thin prism limit	derivation	
+2026	P2	text	6	Physics	Section 2	4	1	MCQM	P12-4	Charge in electric then magnetic field	Particle with gravity, field switched from electric to magnetic; height, radius and position at times	numerical	
+2026	P2	text	7	Physics	Section 2	4	1	MCQM	P12-2	Equipotential locus of two charges	Locus of points where potentials of two charges have equal magnitude for various charge ratios	derivation	
+2026	P2	text	8	Physics	Section 2	4	1	MCQM	P12-1	Dipole in pulsed electric field	Motion of dipole with a field switched on for a time; deflection, angular speed, energy	reasoning	
+2026	P2	text	9	Physics	Section 2	4	1	MCQM	P11-11	Compression then cooling of ideal gas	Four-step gas process with internal energy changes, pressure and temperature of states	numerical	
+2026	P2	text	10	Physics	Section 3	4	0	NUM	P11-1	Screw gauge reading	Unknown wire diameter from screw gauge readings with given pitch and divisions	numerical	
+2026	P2	text	11	Physics	Section 3	4	0	NUM	P12-10	Error in wavelength from single slit	Fractional error in wavelength from slit width and minimum angle uncertainties	numerical	
+2026	P2	text	12	Physics	Section 3	4	0	NUM	P12-10	Polarisation by reflection	Incidence angle at which reflected ray off a medium is polarised	numerical	
+2026	P2	text	13	Physics	Section 3	4	0	NUM	P12-3	Half-deflection galvanometer method	Current through a series resistor in the half-deflection condition	numerical	
+2026	P2	text	14	Physics	Section 3	4	0	NUM	P11-1	Change of system of units	Magnitude of one SI unit of a combined constant in a new unit system	numerical	
+2026	P2	text	15	Physics	Section 4	2	0	PARA	P11-9	Liquid draining between chambers	Height of liquid in the left chamber after a given time through a small hole (stem I)	numerical	
+2026	P2	text	16	Physics	Section 4	2	0	PARA	P12-2	Capacitance with dielectric liquid	Difference in capacitance between metal plates at start and later when liquid levels change (stem I)	numerical	
+2026	P2	text	17	Physics	Section 4	2	0	PARA	P11-6	Particle hitting a pivoted disk	Maximum rise of the disk centre after an off-centre collision (stem II)	numerical	
+2026	P2	text	18	Physics	Section 4	2	0	PARA	P11-6	Energy loss in collision with disk	Energy lost when a particle bounces off a pivoted disk (stem II)	numerical	
+2026	P2	text	1	Chemistry	Section 1	3	1	MCQ1	C12-2	Conductivity and solubility of AgCl	Solubility of AgCl from conductivity and limiting molar conductivities from salt data	numerical	
+2026	P2	text	2	Chemistry	Section 1	3	1	MCQ1	C11-4	ONO bond angle order	Rank O-N-O angles in nitrogen oxide species and ions	conceptual	
+2026	P2	text	3	Chemistry	Section 1	3	1	MCQ1	C12-8	Ozonolysis of natural rubber	Product from rubber ozonolysis, tests, and base treatment to identify Y	reasoning	structures in images
+2026	P2	text	4	Chemistry	Section 1	3	1	MCQ1	C12-10	Structure of chlorinated sugar sweetener	Pick correct structure of a sweetener made of two chlorinated sugars joined by a glycosidic bond	recall	structures in images
+2026	P2	text	5	Chemistry	Section 2	4	1	MCQM	C12-3	First-order reaction graphs	Select correct graphical forms for concentrations of reactant and product	diagram/graph	
+2026	P2	text	6	Chemistry	Section 2	4	1	MCQM	X:p-Block Elements	Structure of inorganic compounds	True statements on lone pairs, geometry, fluorinating action and shape	conceptual	compounds in images
+2026	P2	text	7	Chemistry	Section 2	4	1	MCQM	C11-3	Periodic properties statements	Ionisation enthalpy, ionic radii, density trends and bond strength statements	conceptual	
+2026	P2	text	8	Chemistry	Section 2	4	1	MCQM	C12-9	Aromatic nitro reaction sequence	True statements about products including phthalein dye test and coloured compound	reasoning	structures in images; topic inferred
+2026	P2	text	9	Chemistry	Section 2	4	1	MCQM	C12-10	Sugars and invert sugar	Statements on oxidation, Fehling test, invert sugar composition and rotation	conceptual	
+2026	P2	text	10	Chemistry	Section 3	4	0	NUM	C11-2	Hydrogen-like transition wavelengths	Lowest charge sum for two hydrogen-like ions with related absorption wavelengths	numerical	
+2026	P2	text	11	Chemistry	Section 3	4	0	NUM	X:Surface Chemistry	Freundlich adsorption of acetic acid	Freundlich constant from pH, charcoal adsorption and a unit-slope plot	numerical	
+2026	P2	text	12	Chemistry	Section 3	4	0	NUM	C12-1	Boiling point elevation with dissociation	Mole percent dissociated of a solute from boiling point rise and vaporisation data	numerical	
+2026	P2	text	13	Chemistry	Section 3	4	0	NUM	C12-5	Faces of octahedral complexes	Count triangular faces with one N and two Cl corners in two chloro-ammine complexes	reasoning	
+2026	P2	text	14	Chemistry	Section 3	4	0	NUM	X:Polymers	Copolymer mass from monomers	Mass of a single acyclic copolymer from equal moles of two monomers formed in a sequence	numerical	structures in images; topic inferred
+2026	P2	text	15	Chemistry	Section 4	2	0	PARA	C12-1	Molar volume ratio liquid vs vapour	Ratio of molar volumes of vapour and liquid forms of a component of an ideal solution (stem I)	numerical	
+2026	P2	text	16	Chemistry	Section 4	2	0	PARA	C12-1	Vapour composition of ideal solution	Mole fraction in the vapour in equilibrium with a molal ideal solution (stem I)	numerical	
+2026	P2	text	17	Chemistry	Section 4	2	0	PARA	C11-8	Kjeldahl nitrogen estimation	Volume of acid to neutralise ammonia from a given mass of compound (stem II)	numerical	
+2026	P2	text	18	Chemistry	Section 4	2	0	PARA	C11-8	Carius sulphur estimation	Mass of barium sulphate formed from a given mass of sulphur compound (stem II)	numerical	

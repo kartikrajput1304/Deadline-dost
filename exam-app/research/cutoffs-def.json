@@ -1,0 +1,329 @@
+[
+ {
+  "id": "nda",
+  "name": "UPSC NDA & NA",
+  "published": true,
+  "kind": "final-merit",
+  "what": "Two numbers per sitting: the minimum total marks UPSC needed in the written exam to call a candidate to SSB, and the total marks (written + SSB) of the last candidate recommended in the final merit list.",
+  "unit": "marks out of 900 (written) / 1800 (final, written + SSB)",
+  "years": [
+   {
+    "year": 2026,
+    "sitting": "NDA-I",
+    "values": {
+     "written_male": "207.83",
+     "written_female": "287.01",
+     "final_male": "557.00 or 577.00 (sources conflict)",
+     "final_female": "649.18"
+    },
+    "note": "UPSC cut-off notice dated 06.11.2026; minimum 20% in each subject also needed. Final male figure: three SSBCrack pages say 557.00, one ssbcrackexams.com page (https://ssbcrackexams.com/?p=196392) says 577.00; all are the same publisher family, so not independently confirmed. Official PDF https://www.upsc.gov.in/uploads/2026/11/CutOff-NDA-NA-I-2026-Hindi-061126.pdf exists but returned HTTP 403 to us.",
+    "src": "https://www.ssbcrack.com/?p=123231",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "sitting": "NDA-II",
+    "values": {
+     "written_male": "304.9",
+     "written_female": "358.84",
+     "final_male": "666.01",
+     "final_female": "737.40"
+    },
+    "note": "Minimum 25% in each subject also needed. One coaching site gives a final cut-off of 699.01; not used (699 is the NDA-I 2025 figure). Official PDF https://www.upsc.gov.in/sites/default/files/CutOffMarks-NDA-NA-II-2025-Engl-100426.pdf exists but returned HTTP 403 to us.",
+    "src": "https://shop.ssbcrack.com/blogs/blog/upsc-releases-cut-off-marks-for-nda-and-na-examination-ii-2025",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "sitting": "NDA-I",
+    "values": {
+     "written": "334",
+     "final": "699"
+    },
+    "note": "No male/female split in the report.",
+    "src": "https://www.ssbcrack.com/2025/10/nda-1-2025-official-cut-off-marks-published-by-upsc.html",
+    "s": "r"
+   },
+   {
+    "year": 2024,
+    "sitting": "NDA-II",
+    "values": {
+     "written": "305",
+     "final": "673"
+    },
+    "note": "From SSBCrack previous-year table (whole numbers; UPSC PDFs give decimals).",
+    "src": "https://www.ssbcrack.com/2025/10/nda-1-2025-official-cut-off-marks-published-by-upsc.html",
+    "s": "r"
+   },
+   {
+    "year": 2024,
+    "sitting": "NDA-I",
+    "values": {
+     "written": "291",
+     "final": "654"
+    },
+    "note": "From SSBCrack previous-year table (whole numbers).",
+    "src": "https://www.ssbcrack.com/2025/10/nda-1-2025-official-cut-off-marks-published-by-upsc.html",
+    "s": "r"
+   },
+   {
+    "year": 2023,
+    "sitting": "NDA-II",
+    "values": {
+     "written": "292",
+     "final": "656"
+    },
+    "note": "From SSBCrack previous-year table. Official PDF https://upsc.gov.in/sites/default/files/CutOff-NDA-NA-II-Exam-2023-engl-090424.pdf exists but returned HTTP 403 to us.",
+    "src": "https://www.ssbcrack.com/2025/10/nda-1-2025-official-cut-off-marks-published-by-upsc.html",
+    "s": "r"
+   },
+   {
+    "year": 2023,
+    "sitting": "NDA-I",
+    "values": {
+     "written": "301",
+     "final": "664"
+    },
+    "note": "From SSBCrack previous-year table. Official PDF https://upsc.gov.in/sites/default/files/CutOff-NDA-I-23-engl-301023.pdf exists but returned HTTP 403 to us.",
+    "src": "https://www.ssbcrack.com/2025/10/nda-1-2025-official-cut-off-marks-published-by-upsc.html",
+    "s": "r"
+   },
+   {
+    "year": 2022,
+    "sitting": "NDA-II",
+    "values": {
+     "written": "316",
+     "final": "678"
+    },
+    "note": "From SSBCrack previous-year table.",
+    "src": "https://www.ssbcrack.com/2025/10/nda-1-2025-official-cut-off-marks-published-by-upsc.html",
+    "s": "r"
+   },
+   {
+    "year": 2022,
+    "sitting": "NDA-I",
+    "values": {
+     "written": "360",
+     "final": "720"
+    },
+    "note": "From SSBCrack previous-year table.",
+    "src": "https://www.ssbcrack.com/2025/10/nda-1-2025-official-cut-off-marks-published-by-upsc.html",
+    "s": "r"
+   }
+  ],
+  "notes": "NDA-II 2026: final result and cut-off not found as of 2026-12-08. UPSC publishes these in a cut-off PDF after each final result, but upsc.gov.in returned HTTP 403 to every fetch, so all values are as reported by SSBCrack (labelled 'r'). Pre-2025 values are whole numbers from SSBCrack's table, which labels them only 'Written Exam Marks' and 'Written + SSB'; for 2025-26 the same site's text says these are the written minimum qualifying marks and the last recommended candidate's marks. From NDA-II 2025 separate male and female figures are given.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "navybt",
+  "name": "Indian Navy 10+2 B.Tech Cadet Entry",
+  "published": false,
+  "kind": "shortlisting",
+  "what": "The Navy calls candidates to SSB on their JEE Main All India Common Rank List (CRL) rank; the cut-off rank is fixed by Naval HQ each batch.",
+  "unit": "JEE Main CRL rank",
+  "years": [],
+  "notes": "No official cut-off rank is published for any 2022-2026 batch, and we found no dated, reliable news report of one. The notification only says Naval HQ will decide the SSB shortlisting cut-off on JEE Main CRL (2026 cycle: https://news.careers360.com/indian-navy-recruitment-2026-applications-open-for-10-plus-2-btech-cadet-entry-selection-via-jee-main-60-vacancies-me-ece-jnu). Figures on forums and coaching sites (e.g. 89716, '~4 lakh') are undated or rumoured and are not used. SSBCrack's 'last cut off' of 89716 (Executive & Technical) / 52677 (Education) JEE rank appears in its Oct 2020 article for the Jan 2021 course (https://www.ssbcrack.com/?p=43138) and is repeated unchanged in its Aug 2022 article for the Jan 2023 course (https://www.ssbcrack.com/?p=49955), so it is not a 2022-2026 batch figure.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "tes",
+  "name": "Army TES (10+2 Technical Entry)",
+  "published": true,
+  "kind": "shortlisting",
+  "what": "Minimum Class 12 PCM aggregate and JEE Main CRL rank that got a candidate an SSB call, per TES course (two courses a year).",
+  "unit": "percent (PCM aggregate) + JEE Main CRL rank",
+  "years": [
+   {
+    "year": 2026,
+    "sitting": "TES-56",
+    "values": {
+     "pcm": "60%",
+     "crl_rank": "CRL (Common Rank List) rank above 2,00,000"
+    },
+    "note": "Course expected Jan 2027. Rank wording quoted as published; 'above' is ambiguous and is not reinterpreted.",
+    "src": "https://www.ssbcrack.com/2026/07/tes-56-cut-off-marks-for-indian-army.html",
+    "s": "r"
+   },
+   {
+    "year": 2025,
+    "sitting": "TES-54",
+    "values": {
+     "pcm": "60%",
+     "crl_rank": "CRL (Common Rank List) rank above 1,75,000"
+    },
+    "note": "Course expected Jan 2026. A search snippet from another site said 150000; the fetched SSBCrack page says 1,75,000, which is used.",
+    "src": "https://www.ssbcrack.com/2025/06/tes-54-cut-off-marks-for-indian-army.html",
+    "s": "r"
+   },
+   {
+    "year": 2024,
+    "sitting": "TES-52",
+    "values": {
+     "pcm": "60%",
+     "crl_rank": "CRL (Common Rank List) rank above 200,000"
+    },
+    "note": "Course expected Jan 2025.",
+    "src": "https://www.ssbcrack.com/2024/07/tes-52-cut-off-marks-for-indian-army.html",
+    "s": "r"
+   },
+   {
+    "year": 2024,
+    "sitting": "TES-51",
+    "values": {
+     "pcm": "60%",
+     "crl_rank": "CRL Rank above 250000"
+    },
+    "note": "Course July 2024.",
+    "src": "https://www.ssbcrack.com/2024/01/tes-51-cut-off-marks-indian-army-technical-entry-scheme.html",
+    "s": "r"
+   },
+   {
+    "year": 2023,
+    "sitting": "TES-50",
+    "values": {
+     "pcm": "60%",
+     "crl_rank": "CRL Rank above 250000"
+    },
+    "note": "Course Jan 2024. Same page's summary box says '250000 and above'.",
+    "src": "https://defencedirecteducation.com/?p=247120",
+    "s": "r"
+   },
+   {
+    "year": 2023,
+    "sitting": "TES-49",
+    "values": {
+     "pcm": "60%",
+     "crl_rank": "CRL Rank greater than 350000"
+    },
+    "note": "Course July 2023. Same page also has a generic 'Anywhere from 78%-85%' line in its dates table, which appears to be an older estimate; not used.",
+    "src": "https://www.ssbcrack.com/2023/01/tes-49-cut-off-marks-out-now.html",
+    "s": "r"
+   }
+  ],
+  "notes": "TES-53 and TES-55 cut-offs not found. 2022 courses (TES-47/48) not found (search budget ran out). For TES-49 onward (the earliest course checked) the basis is 60% PCM plus a JEE Main CRL rank limit; older TES courses (before JEE Main was required) used a PCM % cut-off alone (78-87% for TES-34 to TES-43 per https://ssbcrackexams.com/?p=10784), which is not comparable. joinindianarmy.nic.in shows only a CAPTCHA page to automated fetches, so official notices could not be read, so all values are as reported.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "afmc",
+  "name": "AFMC MBBS",
+  "published": true,
+  "kind": "shortlisting",
+  "what": "Minimum NEET UG score AFMC Pune used to call candidates for its screening (ToELR, psychological test, interview). Boys and girls have separate cut-offs.",
+  "unit": "NEET marks out of 720",
+  "years": [
+   {
+    "year": 2024,
+    "values": {
+     "boys": "666",
+     "girls": "681",
+     "boys_revised": "656",
+     "girls_revised": "675"
+    },
+    "note": "Initial cut-off 666 boys / 681 girls; revised on 30 Aug 2024 (additional list) to 656 / 675.",
+    "src": "https://www.pw.live/neet/exams/afmc-neet-cut-off-2024",
+    "s": "r"
+   },
+   {
+    "year": 2023,
+    "values": {
+     "boys": "622",
+     "girls": "648"
+    },
+    "note": "From previous-year table; same figures on several sites.",
+    "src": "https://www.pw.live/neet/exams/afmc-neet-cut-off-2024",
+    "s": "r"
+   }
+  ],
+  "notes": "2022: sources conflict (616/641 on one PW page, 647/661 on another PW page) so omitted. 2025: sources conflict (535 boys / 559 girls with 2,354 shortlisted vs 670/685 on the same getmyuni page; others give only 'expected' ranges) so omitted. 2026: no actual cut-off found, only predictions. afmc.nic.in could not be opened (certificate error). Not one figure here comes from an AFMC notice we could read.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "mns",
+  "name": "Military Nursing Service B.Sc Nursing",
+  "published": false,
+  "kind": "shortlisting",
+  "what": "Candidates are shortlisted for the next stage (ToELR, psychological test, interview) on NEET UG score; the Army does not publish the cut-off score.",
+  "unit": "NEET marks out of 720",
+  "years": [],
+  "notes": "No official or reliably reported 2022-2026 cut-off found. Pages from coaching sites give only estimates or implausible ranges (e.g. Collegedekho '720-164'), not used. NEET-based shortlisting started in 2022.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "agvayu",
+  "name": "Agniveervayu (Air Force)",
+  "published": false,
+  "kind": "pass-marks",
+  "what": "Candidates must qualify in each paper of the online test on normalised marks; then a state-wise cut-off on normalised marks decides who is called to Phase II. No numeric pass mark or cut-off list is published.",
+  "unit": "normalised marks",
+  "years": [],
+  "notes": "Rule from the official advertisement for intake 02/2027 (https://iafrecruitment.edcil.co.in/agniveervayu/pdffiles/Advt%20Agniveervayu%2002%20of%2027.pdf): candidates must qualify in each paper individually (Science and Other than Science) on normalised marks; Phase-II shortlisting is state-wise and the cut-off may vary from state to state; results and shortlisting are uploaded to each candidate's login. No numeric state-wise cut-offs found for any intake 2022-2026. agnipathvayu.cdac.in no longer resolves; portal is now iafrecruitment.edcil.co.in.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "navyssr",
+  "name": "Navy Agniveer SSR",
+  "published": false,
+  "kind": "pass-marks",
+  "what": "Shortlisting from the INET is state-wise; the Navy determines the pass marks in each section and in aggregate, and the cut-off may vary from state to state. No numeric cut-off list is published.",
+  "unit": "marks out of 100 (INET)",
+  "years": [],
+  "notes": "Rule as stated in the official SSR (Medical) 02/2025 & 02/2026 advertisement (https://sailornavy.cdac.in/ssrmedcycle1/notifications/Advt_SSR_Med_02_2025_English.pdf): Indian Navy reserves the right to determine the pass marks in each section and in aggregate; shortlisting for the next stage is state-wise and cut-off marks may vary from state to state; results are published on the candidate dashboard. This is the SSR (Medical) advert; the general SSR advert was not read. No official state-wise cut-offs found for 2022-2026 batches. Oliveboard's state-wise table is for 2020 only and unattributed; not used.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "agtech",
+  "name": "Army Agniveer (Technical)",
+  "published": false,
+  "kind": "pass-marks",
+  "what": "Army Recruiting Offices publish lists of qualified roll numbers after the CEE; no numeric cut-off or pass mark is published.",
+  "unit": "marks",
+  "years": [],
+  "notes": "No official cut-off or pass-mark number found. joinindianarmy.nic.in shows only a CAPTCHA page to automated fetches (checked 2026-12-08). Coaching sites give only estimates (e.g. 110-140 of 200) or unattributed figures; not used.",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "agclerk",
+  "name": "Army Agniveer (Clerk / Store Keeper)",
+  "published": false,
+  "kind": "pass-marks",
+  "what": "Army Recruiting Offices publish lists of qualified roll numbers after the CEE (typing test must also be passed); no numeric cut-off or pass mark is published.",
+  "unit": "marks",
+  "years": [],
+  "notes": "No official cut-off or pass-mark number found. Testbook's '32 of 100 per part' pass marks are from the pre-Agniveer Clerk exam and are not used. joinindianarmy.nic.in shows only a CAPTCHA page to automated fetches (checked 2026-12-08).",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "aggd",
+  "name": "Army Agniveer (General Duty)",
+  "published": false,
+  "kind": "pass-marks",
+  "what": "Army Recruiting Offices publish lists of qualified roll numbers after the CEE; no numeric cut-off is published officially.",
+  "unit": "marks",
+  "years": [],
+  "notes": "No official cut-off or pass-mark number found for any year. A PW page (https://www.pw.live/defence/exams/indian-army-agniveer-cut-off) has an unattributed table 'Indian Army Agniveer Cut Off 2023' (GD 50%, GD Women 40%, no zone split, categories not matching official ones); not used as data. joinindianarmy.nic.in shows only a CAPTCHA page to automated fetches (checked 2026-12-08).",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "icgnav",
+  "name": "Coast Guard Navik (GD)",
+  "published": true,
+  "kind": "pass-marks",
+  "what": "Official minimum pass marks in the Stage I computer test. The actual zone-wise cut-off for the Stage II call is not published as a list.",
+  "unit": "marks out of 100 (Stage I CBE)",
+  "years": [
+   {
+    "year": 2027,
+    "sitting": "CGEPT 01/2027 & 02/2027 (advert Oct 2026)",
+    "values": {
+     "ur_ews_obc": "40",
+     "sc_st": "35"
+    },
+    "note": "Passing marks from the official ICG advertisement (hosted on ssc.gov.in). Normalised scores used for merit and cut-off; Navik(GD) male merit lists are zone-wise (five zones).",
+    "src": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/advertisement_06102026.pdf",
+    "s": "o"
+   }
+  ],
+  "notes": "Pass marks are from the CGEPT 01/2027 & 02/2027 advertisement (Oct 2026), which is outside the 2022-2026 window; the exam for these batches has not been held yet. No zone-wise cut-off numbers found for 2022-2026 batches; sites like Oliveboard give only expected figures.",
+  "checked": "2026-12-08"
+ }
+]

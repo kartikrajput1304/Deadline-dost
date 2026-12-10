@@ -1,0 +1,3556 @@
+{
+ "subject": "chemistry",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE Chemistry syllabus 2025-26 (cbseacademic.nic.in)",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Chemistry_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "en",
+   "why": "The official list of chapters, marks and practical work.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class 12 sample papers and marking schemes 2026-27",
+   "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "both",
+   "why": "Latest official sample paper page; Chemistry papers and marking schemes in English and Hindi.",
+   "pick": "official"
+  },
+  {
+   "title": "Chemistry marking scheme 2026-27 (PDF)",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Chemistry-MS.pdf",
+   "source": "CBSE",
+   "type": "marking-scheme",
+   "lang": "en",
+   "why": "See how marks are split in answers so you can write to the scheme.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Chemistry Part I, Class 12 (chapters 1 to 5)",
+   "url": "https://ncert.nic.in/textbook.php?lech1=0-5",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Book page for solutions, electrochemistry, kinetics, d and f block and coordination.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Chemistry Part II, Class 12 (chapters 6 to 10)",
+   "url": "https://ncert.nic.in/textbook.php?lech2=0-5",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Book page for haloalkanes through biomolecules.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Rasayan Vigyan Part I, Hindi medium",
+   "url": "https://ncert.nic.in/textbook.php?lhch1=0-5",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi-medium book page; Part II is at the lhch2 page on the same site.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Exemplar Problems index",
+   "url": "https://ncert.nic.in/exemplar-problems.php",
+   "source": "NCERT",
+   "type": "exemplar",
+   "lang": "both",
+   "why": "Index of all Exemplar books; Class 12 Chemistry units are listed here.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Official YouTube channel",
+   "url": "https://www.youtube.com/@ncertofficial",
+   "source": "NCERT",
+   "type": "video",
+   "lang": "both",
+   "why": "Official video lessons from NCERT for school subjects.",
+   "pick": "official"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 1: Solutions (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Rasayan Vigyan Class 12, Unit 1: Solutions (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhch101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Chemistry Class 12, Solutions (practice questions)",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep502.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra MCQ and long-answer practice; edition is older, so skip any item on removed content.",
+     "pick": "official"
+    },
+    {
+     "title": "Solutions Chemistry Class 12 in 45 Mins | 12th Chapter-1 Revision | CBSE Board Exam Preparation 2026",
+     "url": "https://www.youtube.com/watch?v=wONsfq3rw1w",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick full-chapter revision lesson from a channel many CBSE students follow.",
+     "pick": "popular",
+     "popular": "2,382,721 views"
+    },
+    {
+     "title": "Vedantu revision notes: Solutions",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-1-solutions",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Rasayan Vigyan Class 12, Unit 2: Electrochemistry (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhch102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Chemistry Class 12, Electrochemistry (practice questions)",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep503.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra MCQ and long-answer practice; edition is older, so skip any item on removed content.",
+     "pick": "official"
+    },
+    {
+     "title": "Electrochemistry Class 12 RAPID REVISION | 12th Chemistry Chapter-2 | CBSE 2026-27 | Tapur Ma'am",
+     "url": "https://www.youtube.com/watch?v=LSl11rFEdXc",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick full-chapter revision lesson from a channel many CBSE students follow.",
+     "pick": "popular",
+     "popular": "229,150 views"
+    },
+    {
+     "title": "Vedantu revision notes: Electrochemistry",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-2-electrochemistry",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 3: Chemical Kinetics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Rasayan Vigyan Class 12, Unit 3: Chemical Kinetics (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhch103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Chemistry Class 12, Chemical Kinetics (practice questions)",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep504.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra MCQ and long-answer practice; edition is older, so skip any item on removed content.",
+     "pick": "official"
+    },
+    {
+     "title": "CHEMICAL KINETICS ONE SHOT COMPLETE CHAPTER 🔥 IN 30 MIN || CHEMICAL KINETICS ONE SHOT FOR 2025-2026",
+     "url": "https://www.youtube.com/watch?v=ysNWETiaRBc",
+     "source": "YouTube: Munil Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick full-chapter revision lesson from a channel many CBSE students follow.",
+     "pick": "popular",
+     "popular": "1,074,495 views"
+    },
+    {
+     "title": "Vedantu revision notes: Chemical Kinetics",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-3-chemical-kinetics",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 4: d and f Block Elements (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Rasayan Vigyan Class 12, Unit 4: d and f Block Elements (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhch104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Chemistry Class 12, d and f Block Elements (practice questions)",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep508.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra MCQ and long-answer practice; edition is older, so skip any item on removed content.",
+     "pick": "official"
+    },
+    {
+     "title": "D and F Block Elements Class 12 in One Shot | Class 12th Chemistry Chapter-4 | CBSE 2026-27",
+     "url": "https://www.youtube.com/watch?v=KG5t1LDP63U",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick full-chapter revision lesson from a channel many CBSE students follow.",
+     "pick": "popular",
+     "popular": "2,679,232 views"
+    },
+    {
+     "title": "Vedantu revision notes: d and f Block Elements",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-4-the-d-and-f-block-elements",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 5: Coordination Compounds (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Rasayan Vigyan Class 12, Unit 5: Coordination Compounds (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhch105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Chemistry Class 12, Coordination Compounds (practice questions)",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep509.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra MCQ and long-answer practice; edition is older, so skip any item on removed content.",
+     "pick": "official"
+    },
+    {
+     "title": "Coordination Compounds Class 12 RAPID REVISION | 12th Chemistry Ch-5 One Shot | CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=F7GkhROlZsw",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick full-chapter revision lesson from a channel many CBSE students follow.",
+     "pick": "popular",
+     "popular": "1,580,621 views"
+    },
+    {
+     "title": "Vedantu revision notes: Coordination Compounds",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-5-coordination-compounds",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 6: Haloalkanes and Haloarenes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Rasayan Vigyan Class 12, Unit 6: Haloalkanes and Haloarenes (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhch201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Chemistry Class 12, Haloalkanes and Haloarenes (practice questions)",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep510.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra MCQ and long-answer practice; edition is older, so skip any item on removed content.",
+     "pick": "official"
+    },
+    {
+     "title": "Haloalkanes and Haloarenes Class 12 One Shot | CBSE 12th Chapter-6 Rapid Revision | Board Exam 2026",
+     "url": "https://www.youtube.com/watch?v=SUOBNBE-wBI",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick full-chapter revision lesson from a channel many CBSE students follow.",
+     "pick": "popular",
+     "popular": "1,734,245 views"
+    },
+    {
+     "title": "Vedantu revision notes: Haloalkanes and Haloarenes",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-6-haloalkanes-and-haloarenes",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 7: Alcohols, Phenols and Ethers (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Rasayan Vigyan Class 12, Unit 7: Alcohols, Phenols and Ethers (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhch202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Chemistry Class 12, Alcohols, Phenols and Ethers (practice questions)",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep511.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra MCQ and long-answer practice; edition is older, so skip any item on removed content.",
+     "pick": "official"
+    },
+    {
+     "title": "Alcohol, Phenol and Ethers Class 12 RAPID REVISION | 12th Chemistry Chapter 7 One Shot | CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=r8e5NTkQaw0",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick full-chapter revision lesson from a channel many CBSE students follow.",
+     "pick": "popular",
+     "popular": "1,219,481 views"
+    },
+    {
+     "title": "Vedantu revision notes: Alcohols, Phenols and Ethers",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-7-alcohols-phenols-and-ethers",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Rasayan Vigyan Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhch203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Chemistry Class 12, Aldehydes, Ketones and Carboxylic Acids (practice questions)",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep512.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra MCQ and long-answer practice; edition is older, so skip any item on removed content.",
+     "pick": "official"
+    },
+    {
+     "title": "Aldehyde, Ketone and Carboxylic Acid Class 12 RAPID REVISION 12th Chemistry Ch 8 One Shot CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=ivf9km8xnAY",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick full-chapter revision lesson from a channel many CBSE students follow.",
+     "pick": "popular",
+     "popular": "1,010,683 views"
+    },
+    {
+     "title": "Vedantu revision notes: Aldehydes, Ketones and Carboxylic Acids",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-8-aldehydes-ketones-and-carboxylic-acids",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "9": {
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Rasayan Vigyan Class 12, Unit 9: Amines (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhch204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Chemistry Class 12, Amines (practice questions)",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep513.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra MCQ and long-answer practice; edition is older, so skip any item on removed content.",
+     "pick": "official"
+    },
+    {
+     "title": "Amines Class 12 RAPID REVISION 12th Chemistry Chapter 9 One Shot CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=SB__pn3_Jz4",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick full-chapter revision lesson from a channel many CBSE students follow.",
+     "pick": "popular",
+     "popular": "724,252 views"
+    },
+    {
+     "title": "Vedantu revision notes: Amines",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-9-amines",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  "10": {
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 10: Biomolecules (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Rasayan Vigyan Class 12, Unit 10: Biomolecules (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhch205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Exemplar Chemistry Class 12, Biomolecules (practice questions)",
+     "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXII/chemistry/leep514.pdf",
+     "source": "NCERT",
+     "type": "exemplar",
+     "lang": "en",
+     "why": "Extra MCQ and long-answer practice; edition is older, so skip any item on removed content.",
+     "pick": "official"
+    },
+    {
+     "title": "Biomolecules Class 12 Chemistry One Shot | New NCERT Chapter 10 | CBSE 2026-27 CBSE JEE NEET",
+     "url": "https://www.youtube.com/watch?v=TiKOFuvOiDs",
+     "source": "YouTube: LearnoHub - Class 11, 12",
+     "type": "video",
+     "lang": "both",
+     "why": "Quick full-chapter revision lesson from a channel many CBSE students follow.",
+     "pick": "popular",
+     "popular": "454,416 views"
+    },
+    {
+     "title": "Vedantu revision notes: Biomolecules",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-10-biomolecules",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "Organic conversions and reaction sequences",
+   "ch": 8,
+   "tip": "Practise writing each step with reagents; group reactions by functional group and check that every arrow in your sequence is a real named step.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Conversion Reactions in Organic Chemistry | Important Conversions | Class 12",
+     "url": "https://www.youtube.com/watch?v=fdru14c5doc",
+     "source": "YouTube: Najam Academy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "975,140 views"
+    },
+    {
+     "title": "Vedantu revision notes: Aldehydes, Ketones and Carboxylic Acids",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-8-aldehydes-ketones-and-carboxylic-acids",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Rate of reaction and rate constant",
+   "ch": 3,
+   "tip": "Learn rate as a slope on a concentration-time graph and keep track of the stoichiometric coefficients when comparing rates of different species.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 3: Chemical Kinetics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Rate of Reactions | How to calculate rate of a reaction | Chemical Kinetics",
+     "url": "https://www.youtube.com/watch?v=4QL9ZJSnw7k",
+     "source": "YouTube: Najam Academy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "233,406 views"
+    }
+   ]
+  },
+  {
+   "name": "Kohlrausch's law and limiting molar conductivity",
+   "ch": 2,
+   "tip": "Know the formula for limiting molar conductivity as a sum of ion values, and practise finding it for weak electrolytes from strong-electrolyte data.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "ElectroChemistry 09 : Variation of Molar Conductivity with Concentration -KOHLRAUSCH'S LAW JEE /NEET",
+     "url": "https://www.youtube.com/watch?v=uY24hg3SjX4",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "2,852,039 views"
+    },
+    {
+     "title": "Vedantu revision notes: Electrochemistry",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-2-electrochemistry",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Valence bond theory: hybridisation and magnetism",
+   "ch": 5,
+   "tip": "Count d-electrons first, then decide inner or outer orbital use; the unpaired electron count gives magnetic moment, a common marks trap.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 5: Coordination Compounds (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Trick for the VBT | Valence Bond Theory | Coordination Compounds.",
+     "url": "https://www.youtube.com/watch?v=86rNPVAtj0Y",
+     "source": "YouTube: Komali Mam",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "2,942,699 views"
+    }
+   ]
+  },
+  {
+   "name": "IUPAC nomenclature of complexes",
+   "ch": 5,
+   "tip": "Follow the order: ligands alphabetically, then metal with oxidation state; anionic complexes end in -ate, and watch charge balance in the counter ion.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 5: Coordination Compounds (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "IUPAC Nomenclature of Coordination Compounds Class 12 | Narendra Sir (IITB 2003, Purdue Univ USA)",
+     "url": "https://www.youtube.com/watch?v=LKM_p1w_--s",
+     "source": "YouTube: fundamenthol",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,389,601 views"
+    },
+    {
+     "title": "Vedantu revision notes: Coordination Compounds",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-5-coordination-compounds",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Nernst equation and cell potential",
+   "ch": 2,
+   "tip": "Memorise E = E0 - (0.059/n) log Q at 298 K and practise numericals; write Q with products over reactants and omit solids.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "ElectroChemistry 03 : NERNST EQUATION for Electrode Potential and EMF of Cell JEE MAINS/NEET",
+     "url": "https://www.youtube.com/watch?v=UlwKBzIiIVo",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "4,519,695 views"
+    }
+   ]
+  },
+  {
+   "name": "Other aldehyde, ketone and carboxylic acid items",
+   "ch": 8,
+   "tip": "This group mixes many small items; revise the whole chapter map and write one-line reasons for reactivity and acidity trends.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Aldehyde, Ketone and Carboxylic Acid Class 12 RAPID REVISION 12th Chemistry Ch 8 One Shot CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=ivf9km8xnAY",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,010,683 views"
+    },
+    {
+     "title": "Vedantu revision notes: Aldehydes, Ketones and Carboxylic Acids",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-8-aldehydes-ketones-and-carboxylic-acids",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Chemical tests to distinguish carbonyl compounds",
+   "ch": 8,
+   "tip": "Make a table of Tollens, Fehling, iodoform, sodium bicarbonate and 2,4-DNP results; write the observation, not only the test name.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "All Distinguish test | Organic chemistry | Class 12 Chemistry | CBSE Board",
+     "url": "https://www.youtube.com/watch?v=Q7y7f-N6fiA",
+     "source": "YouTube: Sourabh Raina",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "471,863 views"
+    }
+   ]
+  },
+  {
+   "name": "First order reactions: rate constant, half-life, integrated rate law",
+   "ch": 3,
+   "tip": "Practise using k = (2.303/t) log(a/(a-x)) and t1/2 = 0.693/k; half-life of first order does not depend on initial concentration.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 3: Chemical Kinetics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Chemical Kinetics 06 : FIRST Order Kinetics IComplete First Order Reaction with Best Tricks -JEE/NEE",
+     "url": "https://www.youtube.com/watch?v=djvupjkQJ1U",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "2,778,454 views"
+    },
+    {
+     "title": "Vedantu revision notes: Chemical Kinetics",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-3-chemical-kinetics",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Surface chemistry: adsorption and colloids (not in 2025-26 syllabus)",
+   "ch": 0,
+   "tip": "This chapter is outside the 2025-26 syllabus, so treat it as optional reading and focus on current chapters first.",
+   "resources": [
+    {
+     "title": "Surface Chemistry class 12 | Chapter 5 | One Shot | CBSE NEET JEE",
+     "url": "https://www.youtube.com/watch?v=jWj-tVp7J9o",
+     "source": "YouTube: LearnoHub - Class 11, 12",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "2,210,770 views"
+    },
+    {
+     "title": "CBSE Chemistry curriculum 2025-26 (check which chapters are in)",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Chemistry_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Shows the exact chapters and marks for the current year.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Electrode potentials, enthalpies and atomic radii",
+   "ch": 4,
+   "tip": "Learn why E0 for the 3d series varies irregularly and how ionisation and atomisation enthalpies explain the stability of oxidation states.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 4: d and f Block Elements (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Ionisation Enthalpies & Oxidation States - The d and f Block Elements | Class 12 Chemistry Chapter 4",
+     "url": "https://www.youtube.com/watch?v=5b719QhjBio",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "146,613 views"
+    },
+    {
+     "title": "Vedantu revision notes: d and f Block Elements",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-4-the-d-and-f-block-elements",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Named reactions of carbonyl compounds",
+   "ch": 8,
+   "tip": "Learn each named reaction with its reagent, product and one example; flash cards for Rosenmund, Etard, Stephen, Clemmensen and Wolff-Kishner help.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "All name reactions of Aldehyde, Ketone and Carboxylic Acid | Amazing tricks | By TUC | By Nikhil sir",
+     "url": "https://www.youtube.com/watch?v=dJcmqmycKe8",
+     "source": "YouTube: TUC- The Unforgotten Chemistry",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "280,390 views"
+    }
+   ]
+  },
+  {
+   "name": "Acidity of carboxylic acids",
+   "ch": 8,
+   "tip": "Compare acids by the stability of the carboxylate ion; electron-withdrawing groups raise acidity, electron-donating groups lower it.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-11) Why Carboxylic acid is More Acidic than Phenol || Explanation with Resonance || NEET JEE",
+     "url": "https://www.youtube.com/watch?v=YUOHEGVagXY",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "326,744 views"
+    },
+    {
+     "title": "Vedantu revision notes: Aldehydes, Ketones and Carboxylic Acids",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-8-aldehydes-ketones-and-carboxylic-acids",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "General properties of d-block and transition elements",
+   "ch": 4,
+   "tip": "Link every trend (size, enthalpy, colour, magnetism) to partly filled d orbitals, and know the exceptions for Zn, Cd and Hg.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 4: d and f Block Elements (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Physical Properties of d-Block - The d and f Block Elements | Class 12 Chemistry Chapter 4 | 2025-26",
+     "url": "https://www.youtube.com/watch?v=dpXDpLpbkS0",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "145,664 views"
+    }
+   ]
+  },
+  {
+   "name": "Amine conversions and reaction sequences",
+   "ch": 9,
+   "tip": "Practise short two or three step conversions from amine to other groups; remember Hofmann loses one carbon and Gabriel gives only primary amines.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Conversion Of Amines | Chemistry | Class 12th Boards",
+     "url": "https://www.youtube.com/watch?v=EYwcWFOAn9M",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "183,772 views"
+    },
+    {
+     "title": "Vedantu revision notes: Amines",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-9-amines",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Reactivity and physical properties of carbonyls",
+   "ch": 8,
+   "tip": "Aldehydes beat ketones in nucleophilic addition because of less steric crowding and more positive carbon; connect boiling point to dipole forces.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-15) Physical Properties of Aldehyde & Ketones || 12th Organic || NEET JEE || By Arvind Arora",
+     "url": "https://www.youtube.com/watch?v=EUbTtGvZHVs",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "255,795 views"
+    }
+   ]
+  },
+  {
+   "name": "Carboxylic acids: reactions and reactivity",
+   "ch": 8,
+   "tip": "Know reactions of the -COOH group such as esterification and reduction, and explain why acid derivatives differ in reactivity.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Aldehydes,Ketones & Carboxylic Acids One Shot class 12th organic chemistry Chapter 9 for Boards 2026",
+     "url": "https://www.youtube.com/watch?v=PGa7MTpaIYA",
+     "source": "YouTube: Munil Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "354,472 views"
+    },
+    {
+     "title": "Vedantu revision notes: Aldehydes, Ketones and Carboxylic Acids",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-8-aldehydes-ketones-and-carboxylic-acids",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Other amine items",
+   "ch": 9,
+   "tip": "Revise leftover amine topics together: naming, tests, diazonium chemistry and conditions, then attempt past questions to find gaps.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Amines Class 12 RAPID REVISION 12th Chemistry Chapter 9 One Shot CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=SB__pn3_Jz4",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "724,252 views"
+    }
+   ]
+  },
+  {
+   "name": "Crystal field theory, splitting and colour",
+   "ch": 5,
+   "tip": "Draw t2g and eg splitting; low spin needs strong field ligands. Colour comes from d-d transitions and depends on the ligand.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 5: Coordination Compounds (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Crystal Field Theory | Easy Trick",
+     "url": "https://www.youtube.com/watch?v=rNQUmESlb_A",
+     "source": "YouTube: Najam Academy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,272,755 views"
+    },
+    {
+     "title": "Vedantu revision notes: Coordination Compounds",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-5-coordination-compounds",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Identification of unknown carbonyl compounds",
+   "ch": 8,
+   "tip": "Work backwards from the tests: a positive Tollens or iodoform result narrows the compound; write the structure with your reasoning.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "All Distinguish Test in Organic Compounds Class12 | Class 12 Organic Chemistry | CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=JOi36s4CLhg",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "267,173 views"
+    }
+   ]
+  },
+  {
+   "name": "Classification and naming of amines",
+   "ch": 9,
+   "tip": "Practise IUPAC names for primary, secondary and tertiary amines and the N-alkyl prefix; identify the class by counting carbon groups on nitrogen.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Nomenclature - Amines | Class 12 Chemistry Chapter 9 | CBSE 2025-26",
+     "url": "https://www.youtube.com/watch?v=coV6sjmvJEs",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "77,501 views"
+    },
+    {
+     "title": "Vedantu revision notes: Amines",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-9-amines",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Conductivity and molar conductivity",
+   "ch": 2,
+   "tip": "Know the units and the formulas for kappa and molar conductivity; molar conductivity rises on dilution, and strong and weak electrolytes behave differently.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "ElectroChemistry 08 : Electrolytic Conductance - Conductivity - Molar and Equivalent Conductivity",
+     "url": "https://www.youtube.com/watch?v=e2FexAPcwvw",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "2,988,148 views"
+    }
+   ]
+  },
+  {
+   "name": "Finding order from rate data and graphs",
+   "ch": 3,
+   "tip": "Practise plotting concentration, ln concentration and 1/concentration against time to see which gives a straight line for each order.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 3: Chemical Kinetics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Chemical Kinetics 08 : How to Determine Order of Reaction? Half Life Method & other methods JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=rGZfrCEC6NM",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,572,335 views"
+    },
+    {
+     "title": "Vedantu revision notes: Chemical Kinetics",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-3-chemical-kinetics",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Lanthanoids and actinoids (f-block)",
+   "ch": 4,
+   "tip": "Compare lanthanoids and actinoids on oxidation states, radioactivity and reactivity; remember actinoid contraction is greater.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 4: d and f Block Elements (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "The d and f Block Elements 07 | Lanthanoids & Actinoids | Class 12th/NEET",
+     "url": "https://www.youtube.com/watch?v=MLOAmSprzrQ",
+     "source": "YouTube: Competition Wallah",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "186,723 views"
+    }
+   ]
+  },
+  {
+   "name": "Other coordination compound items",
+   "ch": 5,
+   "tip": "Use this group for mixed practice: formula writing, hybridisation, naming and uses, then recheck against the NCERT worked examples.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 5: Coordination Compounds (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Coordination Compounds Class 12 RAPID REVISION | 12th Chemistry Ch-5 One Shot | CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=F7GkhROlZsw",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,580,621 views"
+    },
+    {
+     "title": "Vedantu revision notes: Coordination Compounds",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-5-coordination-compounds",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Lanthanoid contraction",
+   "ch": 4,
+   "tip": "State the cause as poor shielding by 4f electrons and give two consequences, such as similar size of 4d and 5d metals.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 4: d and f Block Elements (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Lanthanoid Contraction | Causes of Lanthanide Contraction | Class 12",
+     "url": "https://www.youtube.com/watch?v=Noh6m5A92wg",
+     "source": "YouTube: Najam Academy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "241,249 views"
+    }
+   ]
+  },
+  {
+   "name": "Basicity of amines",
+   "ch": 9,
+   "tip": "Order of basic strength in water is not simply by alkyl count; combine inductive effect with solvation, and know aniline is weaker.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Basic strength of Amines | Organic Chemistry | IIT JEE & NEET | Vineet Khatri | ATP STAR Kota",
+     "url": "https://www.youtube.com/watch?v=OILYzsGkauA",
+     "source": "YouTube: IIT JEE Prep by iQuanta",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "280,078 views"
+    },
+    {
+     "title": "Vedantu revision notes: Amines",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-9-amines",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Hell-Volhard-Zelinsky halogenation",
+   "ch": 8,
+   "tip": "HVZ needs an alpha hydrogen on the acid and red phosphorus with halogen; the product is the alpha-halo acid, not a ring substitution.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-19) HVZ (Hell-Volhard-Zelinsky) Chemical Rxn. of R-COOH || Halogenation of R-COOH || NEET JEE",
+     "url": "https://www.youtube.com/watch?v=iYzfAQM8xPQ",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "310,710 views"
+    }
+   ]
+  },
+  {
+   "name": "Colligative properties (general)",
+   "ch": 1,
+   "tip": "Learn the four colligative properties and which formula uses molality versus molarity; this concept also feeds the van't Hoff factor questions.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 1: Solutions (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Solutions | Class 12 (L3) | Colligative properties | RLVP | EBP | DFP | OP",
+     "url": "https://www.youtube.com/watch?v=wpSnnvtRel0",
+     "source": "YouTube: Pankaj Sir Chemistry",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "798,050 views"
+    },
+    {
+     "title": "Vedantu revision notes: Solutions",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-1-solutions",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Henry's law and solubility of gases",
+   "ch": 1,
+   "tip": "Remember p = KH x; a higher KH means lower solubility, and practise numericals on gas solubility at different pressures.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 1: Solutions (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Solutions 10 I Solubility and Henry's Law - Complete Concept with IIT 2009 Numerical",
+     "url": "https://www.youtube.com/watch?v=JCmK2OJGwyY",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "2,518,038 views"
+    }
+   ]
+  },
+  {
+   "name": "Galvanic cells, electrode potentials and EMF",
+   "ch": 2,
+   "tip": "Draw the cell diagram with salt bridge direction and electron flow; EMF equals E0 cathode minus E0 anode.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "ElectroChemistry 02 : Electrode Potential and EMF Of Cell - Basics JEE MAINS/NEET",
+     "url": "https://www.youtube.com/watch?v=xj8HNg_zWIw",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "5,470,278 views"
+    },
+    {
+     "title": "Vedantu revision notes: Electrochemistry",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-2-electrochemistry",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Gibbs energy, cell EMF and equilibrium constant",
+   "ch": 2,
+   "tip": "Use delta G = -nFE and delta G0 = -RT ln K together; check the units of F and R before calculating.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Cell Potential & Gibbs Free Energy, Standard Reduction Potentials, Electrochemistry Problems",
+     "url": "https://www.youtube.com/watch?v=LqAfREfwt1Y",
+     "source": "YouTube: The Organic Chemistry Tutor",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "328,212 views"
+    }
+   ]
+  },
+  {
+   "name": "Catalyst and factors affecting rate",
+   "ch": 3,
+   "tip": "Note a catalyst lowers activation energy by giving another path without changing delta H or the equilibrium position.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 3: Chemical Kinetics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "CHEMICAL KINETICS ONE SHOT COMPLETE CHAPTER 🔥 IN 30 MIN || CHEMICAL KINETICS ONE SHOT FOR 2025-2026",
+     "url": "https://www.youtube.com/watch?v=ysNWETiaRBc",
+     "source": "YouTube: Munil Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,074,495 views"
+    },
+    {
+     "title": "Vedantu revision notes: Chemical Kinetics",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-3-chemical-kinetics",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Rate law, order of reaction and units of k",
+   "ch": 3,
+   "tip": "Practise finding order from experimental data, and derive the unit of k as (mol/L)^(1-n) per second for any order n.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 3: Chemical Kinetics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Chemical Kinetics 03 : Rate Law and Order Of Reaction JEE MAINS/NEET",
+     "url": "https://www.youtube.com/watch?v=4YLbhZtia1Q",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "3,830,135 views"
+    }
+   ]
+  },
+  {
+   "name": "Isomerism in coordination compounds",
+   "ch": 5,
+   "tip": "List structural and stereo types; geometrical isomerism appears in square planar and octahedral, optical in cis-octahedral chelates.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 5: Coordination Compounds (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Isomerism in Coordination Compounds",
+     "url": "https://www.youtube.com/watch?v=KoavESyfFGI",
+     "source": "YouTube: Najam Academy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "471,215 views"
+    },
+    {
+     "title": "Vedantu revision notes: Coordination Compounds",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-5-coordination-compounds",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Named reactions of haloalkanes (Finkelstein, Swarts, Wurtz, Grignard)",
+   "ch": 6,
+   "tip": "Learn Finkelstein, Swarts, Wurtz, Wurtz-Fittig and Fittig with reagents; Swarts uses metallic fluorides and Finkelstein uses NaI in acetone.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 6: Haloalkanes and Haloarenes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Best Trick for Named Reactions - Haloalkanes and Haloarenes | Class 12th Organic Chemistry",
+     "url": "https://www.youtube.com/watch?v=IbUVBrIOTnk",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "437,438 views"
+    }
+   ]
+  },
+  {
+   "name": "Lucas test and oxidation of alcohols",
+   "ch": 7,
+   "tip": "Lucas test speed is tertiary > secondary > primary through carbocation stability; the oxidising agent decides the product of oxidation.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 7: Alcohols, Phenols and Ethers (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Alcohols, Phenols n Ethers 06 : Properties of Alcohols 2 : Lucas Test JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=omkLiGrJ7lc",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "826,096 views"
+    },
+    {
+     "title": "Vedantu revision notes: Alcohols, Phenols and Ethers",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-7-alcohols-phenols-and-ethers",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Hofmann bromamide degradation",
+   "ch": 9,
+   "tip": "Hofmann bromamide gives a primary amine with one carbon less; write the isocyanate intermediate in the mechanism.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-11) Hoff-Mann-Bromamide-degradation || Amine preparation || with Mechanism || NEET JEE",
+     "url": "https://www.youtube.com/watch?v=9A4q2hJ_R50",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "610,832 views"
+    }
+   ]
+  },
+  {
+   "name": "Classification of carbohydrates; di- and polysaccharides",
+   "ch": 10,
+   "tip": "Classify by aldose or ketose and by number of units; know sucrose, maltose, lactose, starch and cellulose linkages.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 10: Biomolecules (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Carbohydrates - Biomolecules | Class 12 Chemistry Chapter 10 | CBSE 2025-26",
+     "url": "https://www.youtube.com/watch?v=K0mxoFS9Xf4",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "145,305 views"
+    },
+    {
+     "title": "Vedantu revision notes: Biomolecules",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-10-biomolecules",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Proteins: peptide bond, structure and denaturation",
+   "ch": 10,
+   "tip": "Separate primary, secondary, tertiary and quaternary structure clearly; denaturation breaks higher structure while the peptide chain stays intact.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 10: Biomolecules (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Protein - Biomolecules | Class 12 Chemistry Chapter 10 | CBSE 2025-26",
+     "url": "https://www.youtube.com/watch?v=6J6gS8Z4uaE",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "73,687 views"
+    }
+   ]
+  },
+  {
+   "name": "Reactions of aniline",
+   "ch": 9,
+   "tip": "Aniline is activated: bromine water gives tribromoaniline, and Friedel-Crafts fails; acetylation first gives para control.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Amines one shot class 12th organic chemistry, amines one shot class 12th organic for boards 2024",
+     "url": "https://www.youtube.com/watch?v=hY4A32slNwk",
+     "source": "YouTube: Munil Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "600,431 views"
+    },
+    {
+     "title": "Vedantu revision notes: Amines",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-9-amines",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Molecularity, elementary steps and mechanism",
+   "ch": 3,
+   "tip": "Molecularity is a whole number of molecules in one step; order is experimental. Mark the slow step as rate determining.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 3: Chemical Kinetics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Chemical Kinetics 09 : Molecularity of Reaction I Pseudo Order Reaction I Molecularity JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=GmFnROiHYE4",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,612,764 views"
+    }
+   ]
+  },
+  {
+   "name": "KMnO4, K2Cr2O7 and Mn/Cr chemistry",
+   "ch": 4,
+   "tip": "Learn the preparation from ores with equations, and balance redox reactions of KMnO4 and K2Cr2O7 in acidic medium.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 4: d and f Block Elements (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "All Reactions of d and f Block Elements | Potassium Permanganate and Potassium Dichromate | Class 12",
+     "url": "https://www.youtube.com/watch?v=IZMyZ1n6pow",
+     "source": "YouTube: Bharat Panchal - Chemistry Guruji 2.0",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "522,349 views"
+    },
+    {
+     "title": "Vedantu revision notes: d and f Block Elements",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-4-the-d-and-f-block-elements",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Other haloalkane preparation and reaction items",
+   "ch": 6,
+   "tip": "This group mixes preparation and reaction items; practise reagents for alkyl halides from alcohols, alkenes and the halogen exchange routes.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 6: Haloalkanes and Haloarenes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Haloalkanes and Haloarenes Class 12 One Shot | CBSE 12th Chapter-6 Rapid Revision | Board Exam 2026",
+     "url": "https://www.youtube.com/watch?v=SUOBNBE-wBI",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,734,245 views"
+    }
+   ]
+  },
+  {
+   "name": "Acidity of alcohols and phenols",
+   "ch": 7,
+   "tip": "Phenol is more acidic than alcohol because phenoxide is resonance stabilised; substituents on the ring change the order.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 7: Alcohols, Phenols and Ethers (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Alcohols , Phenols n Ethers 10 II Properties Of Phenols 1 : Acidic Nature Of Phenols JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=Q9bwDMbno3w",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "921,685 views"
+    },
+    {
+     "title": "Vedantu revision notes: Alcohols, Phenols and Ethers",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-7-alcohols-phenols-and-ethers",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Dehydration, hydration and mechanisms of alcohol reactions",
+   "ch": 7,
+   "tip": "Dehydration follows Saytzeff and carbocation steps; primary alcohols need higher temperature than tertiary alcohols.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 7: Alcohols, Phenols and Ethers (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Alcohols ,Phenolsn Ethers 07 II Properties Of Alcohols 3 : Dehydration Of Alcohols JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=85mR5D9FdDk",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,065,833 views"
+    }
+   ]
+  },
+  {
+   "name": "Gabriel synthesis and ammonolysis of alkyl halides",
+   "ch": 9,
+   "tip": "Gabriel works for primary amines only; ammonolysis gives a mixture, so remember the excess ammonia point.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-9) Gabriel Phthalimide Synthesis || Chemical reaction with important points || NEET JEE",
+     "url": "https://www.youtube.com/watch?v=90pgwbGdyh0",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "514,409 views"
+    },
+    {
+     "title": "(L-5) Preparation of R-NH2 (Amines) || Amonolysis of Alkyl Halides || NEET JEE || By A. Arora",
+     "url": "https://www.youtube.com/watch?v=W9t99M99-EU",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "A second popular lesson on the related method.",
+     "pick": "popular",
+     "popular": "547,049 views"
+    },
+    {
+     "title": "Vedantu revision notes: Amines",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-9-amines",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Mixed biomolecule questions (several classes together)",
+   "ch": 10,
+   "tip": "Mixed questions test links such as sugar linkages, amino acids and DNA parts; revise the NCERT summary tables.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 10: Biomolecules (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Biomolecules | 30+ PYQ | Class 12 Chemistry| CBSE Board 2024-25 | Sourabh Raina",
+     "url": "https://www.youtube.com/watch?v=ayjmlZS9QUo",
+     "source": "YouTube: Sourabh Raina",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "281,260 views"
+    }
+   ]
+  },
+  {
+   "name": "Raoult's law, ideal solutions and vapour pressure",
+   "ch": 1,
+   "tip": "State Raoult's law for volatile and non-volatile solutes; ideal solutions have zero enthalpy and volume change on mixing.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 1: Solutions (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Solutions 02 I Vapour Pressure of Solution of Two Volatile Liquids - RAULT'S Law JEEMAINS/NEET",
+     "url": "https://www.youtube.com/watch?v=ltirLC4AD2E",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "6,265,141 views"
+    },
+    {
+     "title": "Vedantu revision notes: Solutions",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-1-solutions",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Phenols: preparation, electrophilic substitution and named reactions",
+   "ch": 7,
+   "tip": "Remember Reimer-Tiemann gives ortho-hydroxy aldehyde and Kolbe gives salicylic acid; phenol directs ortho and para in substitution.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 7: Alcohols, Phenols and Ethers (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Alcohol, Phenol and Ethers Class 12 RAPID REVISION | 12th Chemistry Chapter 7 One Shot | CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=r8e5NTkQaw0",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,219,481 views"
+    }
+   ]
+  },
+  {
+   "name": "Pseudo first order reactions",
+   "ch": 3,
+   "tip": "Pseudo first order reactions have an excess reagent whose concentration stays constant, such as ester hydrolysis and sucrose inversion.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 3: Chemical Kinetics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Pseudo first order Reaction | CHEMICAL KINETICS | 12th",
+     "url": "https://www.youtube.com/watch?v=KdJ9UUaNTdc",
+     "source": "YouTube: Chemistry Champions by Unacademy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "160,329 views"
+    },
+    {
+     "title": "Vedantu revision notes: Chemical Kinetics",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-3-chemical-kinetics",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Werner's theory and primary/secondary valency",
+   "ch": 5,
+   "tip": "Know the primary valency is ionisable and the secondary is the coordination number; the AgCl test counts ionisable chlorides.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 5: Coordination Compounds (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Werner's Theory of Coordination Compounds",
+     "url": "https://www.youtube.com/watch?v=iZmsbQVOiJw",
+     "source": "YouTube: Najam Academy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "217,511 views"
+    }
+   ]
+  },
+  {
+   "name": "Definition of transition elements and group 12",
+   "ch": 4,
+   "tip": "Zn, Cd and Hg are not transition elements because their d subshell is full; state this with the formal definition.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 4: d and f Block Elements (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "d and f Block Elements Class 12 in One Shot | 12th Chemistry Chapter-4 Rapid Revision | CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=fv0gRU99c04",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,923,655 views"
+    },
+    {
+     "title": "Vedantu revision notes: d and f Block Elements",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-4-the-d-and-f-block-elements",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Reduction reactions of carbonyls (Rosenmund, Clemmensen, Wolff-Kishner)",
+   "ch": 8,
+   "tip": "Pair each reduction with its reagent: Rosenmund uses Pd-BaSO4, Clemmensen uses Zn-Hg/HCl, Wolff-Kishner uses hydrazine with KOH.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Aldehydes & Ketones 08 : Properties -3 : Reduction Of Aldehydes and Ketones JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=1hs9Sd_rg0M",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "958,666 views"
+    }
+   ]
+  },
+  {
+   "name": "Electrolysis and Faraday's laws",
+   "ch": 2,
+   "tip": "Use Q = I x t and the mole ratio of electrons; Faraday's first and second laws appear as direct numericals.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "ElectroChemistry 07 : Faraday's Laws Of Electrolysis with IIT Questions JEE MAINS/NEET",
+     "url": "https://www.youtube.com/watch?v=OrYmCoFB44Q",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "3,043,026 views"
+    },
+    {
+     "title": "Vedantu revision notes: Electrochemistry",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-2-electrochemistry",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Hinsberg, carbylamine and other amine tests",
+   "ch": 9,
+   "tip": "Hinsberg separates primary, secondary and tertiary amines; carbylamine is only for primary amines and gives a foul smell.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "All Distinguish Test in Organic Compounds Class 12 | 12th Organic Chemistry | CBSE 2026",
+     "url": "https://www.youtube.com/watch?v=t1PVsqLoeqo",
+     "source": "YouTube: Next Toppers - 12th Science",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "186,246 views"
+    }
+   ]
+  },
+  {
+   "name": "Nucleophilic addition reactions of carbonyls",
+   "ch": 8,
+   "tip": "Recall reactivity order with HCN, hydrazine and alcohols; draw the mechanism with the attack on the carbonyl carbon.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Aldehydes & Ketones 06 : Properties -1 :Nucleophilic Addition - Addition of HCN ,Alcohols JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=PDd8LG1xze8",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,256,259 views"
+    },
+    {
+     "title": "Vedantu revision notes: Aldehydes, Ketones and Carboxylic Acids",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-8-aldehydes-ketones-and-carboxylic-acids",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Chelate effect and stability of complexes",
+   "ch": 5,
+   "tip": "A chelate ring raises stability, so write why EDTA complexes beat monodentate ones; count rings formed.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 5: Coordination Compounds (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Q.what is chelate effect?( coordination compounds)",
+     "url": "https://www.youtube.com/watch?v=upqDCcKoFgw",
+     "source": "YouTube: TOMAR CHEMISTRY CLASSES INDORE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "70,806 views"
+    }
+   ]
+  },
+  {
+   "name": "Elimination reactions of haloalkanes",
+   "ch": 6,
+   "tip": "Dehydrohalogenation follows Saytzeff and needs alcoholic KOH; aqueous KOH tends to give substitution instead.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 6: Haloalkanes and Haloarenes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "E1 and E2 Elimintaion Reactions | Mechanism",
+     "url": "https://www.youtube.com/watch?v=L9VtDeIkPCg",
+     "source": "YouTube: Najam Academy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "625,223 views"
+    },
+    {
+     "title": "Vedantu revision notes: Haloalkanes and Haloarenes",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-6-haloalkanes-and-haloarenes",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Ligands, coordination number and oxidation state",
+   "ch": 5,
+   "tip": "Count donor atoms for coordination number, not ligand count; find oxidation state by balancing charges.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 5: Coordination Compounds (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "How to find coordination number? | How to find oxidation state? | Coordination Compounds",
+     "url": "https://www.youtube.com/watch?v=FtCHGI1soy8",
+     "source": "YouTube: Najam Academy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "644,116 views"
+    }
+   ]
+  },
+  {
+   "name": "Nucleophilic substitution: SN1, SN2 and ambident nucleophiles",
+   "ch": 6,
+   "tip": "SN1 gives racemisation with a carbocation, SN2 gives inversion in one step; ambident nucleophiles can attack through two atoms.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 6: Haloalkanes and Haloarenes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Nucleophilic Substitution Reactions | SN1 Reaction and SN2 Reaction",
+     "url": "https://www.youtube.com/watch?v=VpFGcpYgwy8",
+     "source": "YouTube: Najam Academy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,342,551 views"
+    },
+    {
+     "title": "Vedantu revision notes: Haloalkanes and Haloarenes",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-6-haloalkanes-and-haloarenes",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Williamson ether synthesis",
+   "ch": 7,
+   "tip": "Use a primary alkyl halide with the alkoxide; a tertiary halide gives elimination, which is a classic mistake.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 7: Alcohols, Phenols and Ethers (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Williamson ether synthesis in organic chemistry | IIT JEE & NEET | Vineet Khatri Sir | ATP STAR Kota",
+     "url": "https://www.youtube.com/watch?v=qZuHU0Kf7jE",
+     "source": "YouTube: IIT JEE Prep by iQuanta",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "125,943 views"
+    }
+   ]
+  },
+  {
+   "name": "Aldol condensation",
+   "ch": 8,
+   "tip": "Aldol needs an alpha hydrogen and dilute base; write the beta-hydroxy product first and then the unsaturated product after heating.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-30) Aldol Condensation || with Mechanism || Aldehyde ketones Chemical Rxn. || NEET JEE",
+     "url": "https://www.youtube.com/watch?v=FuS51DIbig8",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,383,282 views"
+    },
+    {
+     "title": "Vedantu revision notes: Aldehydes, Ketones and Carboxylic Acids",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-8-aldehydes-ketones-and-carboxylic-acids",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Colour, magnetic and catalytic properties and compounds",
+   "ch": 4,
+   "tip": "Link colour to d-d transitions, magnetism to unpaired electrons and catalysis to variable oxidation states; know examples.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 4: d and f Block Elements (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Magnetic Properties and Formation of Coloured Ions | Class 12 Chemistry Chapter 4 | CBSE 2025-26",
+     "url": "https://www.youtube.com/watch?v=sp3PBMDcA7w",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "100,107 views"
+    }
+   ]
+  },
+  {
+   "name": "Batteries and commercial cells",
+   "ch": 2,
+   "tip": "Know anode and cathode reactions for dry cell, mercury cell and lead storage battery, and which are rechargeable.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Chemistry | Electrochemistry | Primary Cell and Secondary Cell | Faraday's Law | NCERT Ch 3",
+     "url": "https://www.youtube.com/watch?v=Q_H_wX-0j6Q",
+     "source": "YouTube: Class 12 PCMB",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "311,719 views"
+    },
+    {
+     "title": "Vedantu revision notes: Electrochemistry",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-2-electrochemistry",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Fuel cells",
+   "ch": 2,
+   "tip": "Write the H2-O2 fuel cell reactions at both electrodes and state the advantages in pollution and efficiency.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Fuel Cell and Its Advantage - Electrochemistry | Class 12 Chemistry Chapter 2 | CBSE 2025-26",
+     "url": "https://www.youtube.com/watch?v=4tcvO8nrMAw",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "87,236 views"
+    }
+   ]
+  },
+  {
+   "name": "Nucleic acids: DNA, RNA, nucleosides and nucleotides",
+   "ch": 10,
+   "tip": "Distinguish nucleoside from nucleotide, and DNA from RNA by sugar and bases; know the base pairs.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 10: Biomolecules (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Nucleic Acid - Biomolecules | Class 12 Chemistry Chapter 10 | CBSE 2025-26",
+     "url": "https://www.youtube.com/watch?v=4g35w5e7tG4",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "64,838 views"
+    },
+    {
+     "title": "Vedantu revision notes: Biomolecules",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-10-biomolecules",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Ethers: cleavage with HI and reactions",
+   "ch": 7,
+   "tip": "HI cleavage gives alkyl iodide from the smaller group by SN2, but tertiary groups leave by SN1 through a carbocation.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 7: Alcohols, Phenols and Ethers (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-34) Ether Chemical Reactions | C-O Bond Cleavage | Rxn. with H-X | With Mechanism | JEE NEET",
+     "url": "https://www.youtube.com/watch?v=bPaD5WB2_gA",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "262,717 views"
+    }
+   ]
+  },
+  {
+   "name": "Arrhenius equation, activation energy and temperature effect",
+   "ch": 3,
+   "tip": "Use log(k2/k1) = (Ea/2.303R)(1/T1 - 1/T2); keep temperature in kelvin and Ea in joules.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 3: Chemical Kinetics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Chemical Kinetics 10 : Arrhenius Equation I Effect of Temperature on Rate of Reaction JEE/NEET I",
+     "url": "https://www.youtube.com/watch?v=uexnw54Cluk",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "2,245,630 views"
+    },
+    {
+     "title": "Vedantu revision notes: Chemical Kinetics",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-3-chemical-kinetics",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Depression in freezing point",
+   "ch": 1,
+   "tip": "Remember delta Tf = Kf x m and use molality; for molar mass questions rearrange the formula carefully.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 1: Solutions (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Solutions 06 I Colligative Property - Depression in Freezing Point :Concept and Numericals JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=aMbnHVKiYWg",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "2,412,658 views"
+    }
+   ]
+  },
+  {
+   "name": "Structure of glucose: cyclic form, anomers, optical activity",
+   "ch": 10,
+   "tip": "Know open-chain evidence, then draw alpha and beta Haworth rings; anomers differ only at carbon 1.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 10: Biomolecules (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Cyclic Structure of Glucose - Biomolecules - Chemistry Class 12",
+     "url": "https://www.youtube.com/watch?v=1Rs83yrlqlk",
+     "source": "YouTube: Ekeeda",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "154,073 views"
+    },
+    {
+     "title": "Vedantu revision notes: Biomolecules",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-10-biomolecules",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Diazonium salts: stability and reactions",
+   "ch": 9,
+   "tip": "Diazonium chloride is stable only below 5 C; learn Sandmeyer, Gattermann and coupling conditions with their products.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "DIAZONIUM SALT in One Shot - All Concepts, Tricks & PYQs | Class 12 | NEET",
+     "url": "https://www.youtube.com/watch?v=sJ2-3pe_-2Y",
+     "source": "YouTube: Competition Wallah",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "692,353 views"
+    }
+   ]
+  },
+  {
+   "name": "Chirality and optical isomerism",
+   "ch": 6,
+   "tip": "Find the chiral carbon by four different groups; racemic mixtures are optically inactive due to external compensation.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 6: Haloalkanes and Haloarenes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Isomerism 09 || Opical Isomers 01 || Introduction : Chiral Centre and Enantiomers JEE MAINS / NEET",
+     "url": "https://www.youtube.com/watch?v=ZiPzgGVJDvY",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "2,475,402 views"
+    },
+    {
+     "title": "Vedantu revision notes: Haloalkanes and Haloarenes",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-6-haloalkanes-and-haloarenes",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Vitamins and hormones",
+   "ch": 10,
+   "tip": "Sort vitamins as fat or water soluble with a deficiency disease each; note hormone types such as steroids and peptides.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 10: Biomolecules (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Vitamins in 7 minutes for NEET/JEE🔥| 4 marks✅ | Biomolecules",
+     "url": "https://www.youtube.com/watch?v=OciOdS4IK_0",
+     "source": "YouTube: Dr. Atharva Aggarwal (AIIMS B)",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "77,086 views"
+    }
+   ]
+  },
+  {
+   "name": "Non-ideal solutions, deviations and azeotropes",
+   "ch": 1,
+   "tip": "Positive deviation has weaker interactions and a minimum-boiling azeotrope; negative deviation is the opposite with a maximum.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 1: Solutions (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Solutions 04 I Ideal and Non-Ideal Solutions - Rault's Law : +ve Deviatioan and -ve Deviation",
+     "url": "https://www.youtube.com/watch?v=Lrn31fEY5uc",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "3,508,959 views"
+    },
+    {
+     "title": "Vedantu revision notes: Solutions",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-1-solutions",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Osmosis and osmotic pressure",
+   "ch": 1,
+   "tip": "Use pi = CRT and watch the semipermeable membrane; reverse osmosis needs pressure above the osmotic pressure.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 1: Solutions (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Solutions 07 I Colligative Property -Osmotic Pressure :Concept and Numericals JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=EEnbajugGfg",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "2,590,266 views"
+    }
+   ]
+  },
+  {
+   "name": "Oxidation states of transition metals",
+   "ch": 4,
+   "tip": "Explain why Mn shows +7 and why +2 is common, and compare stability of higher oxidation states down a group.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 4: d and f Block Elements (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "8.2- d~Block elements , physical properties [Variable Oxidation States of transition elements ]",
+     "url": "https://www.youtube.com/watch?v=nxwnRJDHt2s",
+     "source": "YouTube: IPL CHEMISTRY",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "262,530 views"
+    },
+    {
+     "title": "Vedantu revision notes: d and f Block Elements",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-4-the-d-and-f-block-elements",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Grignard reagent with carbonyls, CO2 and nitriles",
+   "ch": 8,
+   "tip": "Grignard with CO2 gives an acid, with a nitrile gives a ketone, and with aldehydes or ketones gives alcohols after hydrolysis.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Revise Grignard Reagent Reactions & Mechanism in 6 Min | Paaras Thakur",
+     "url": "https://www.youtube.com/watch?v=7pWbvj_4S4Q",
+     "source": "YouTube: Canvas Classes",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "189,448 views"
+    }
+   ]
+  },
+  {
+   "name": "Corrosion and its prevention",
+   "ch": 2,
+   "tip": "Write the anodic and cathodic steps of rusting and give prevention methods like galvanising and cathodic protection.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "ELECTROCHEMISTRY-CORROSION| RUSTING OF IRON |CLASS 12TH CHEMISTRY",
+     "url": "https://www.youtube.com/watch?v=2pz3hPEbZuM",
+     "source": "YouTube: CHEM-STREE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "122,129 views"
+    },
+    {
+     "title": "Vedantu revision notes: Electrochemistry",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-2-electrochemistry",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Van't Hoff factor and abnormal molar mass",
+   "ch": 1,
+   "tip": "Association gives i below 1 and dissociation gives i above 1; apply i in all four colligative formulas.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 1: Solutions (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Solutions 08 I Van't Hoff Factor and Abnormal Molar Masses - Most Important Concept IIT JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=1b0tmhf8c3s",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "3,437,344 views"
+    }
+   ]
+  },
+  {
+   "name": "Reactions of glucose",
+   "ch": 10,
+   "tip": "Link each glucose reaction to a group it proves, such as Br2 water for aldehyde and acetylation for five OH groups.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 10: Biomolecules (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "All Reactions of Glucose | Biomolecules for JEE Mains 2023",
+     "url": "https://www.youtube.com/watch?v=_N6ne9_s8AU",
+     "source": "YouTube: Simply Concise",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "50,376 views"
+    },
+    {
+     "title": "Vedantu revision notes: Biomolecules",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-10-biomolecules",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Zero order reactions",
+   "ch": 3,
+   "tip": "Zero order rate does not depend on concentration; the integrated form is linear and half-life depends on starting amount.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 3: Chemical Kinetics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-9) Zero Order Reaction | Integrated Rate Law | Half Life | Chemical Kinetics By Arvind Arora",
+     "url": "https://www.youtube.com/watch?v=_16Dg3E6XXU",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "638,570 views"
+    }
+   ]
+  },
+  {
+   "name": "Preparation of amines by reduction",
+   "ch": 9,
+   "tip": "Know reducing agents for nitro, nitrile and amide routes; LiAlH4 or H2/Ni works for nitriles and amides.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-8) Preparation of R-NH2 (Amines) By Reduction of R-NO2(Nitro Compound) || NEET JEE || By A. Arora",
+     "url": "https://www.youtube.com/watch?v=ACgrRiumGKE",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "352,930 views"
+    },
+    {
+     "title": "Vedantu revision notes: Amines",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-9-amines",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Elevation of boiling point",
+   "ch": 1,
+   "tip": "Remember delta Tb = Kb x m and that Kb depends only on the solvent; practise molar mass questions.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 1: Solutions (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Solutions 05 I Colligative Property - Elevation in Boiling Point : Concept and Numericals JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=i5rSNwv9v9s",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "3,038,728 views"
+    }
+   ]
+  },
+  {
+   "name": "Physical properties of haloalkanes and haloarenes",
+   "ch": 6,
+   "tip": "Boiling point rises with halogen size and chain length but falls with branching; haloalkanes dissolve poorly in water.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 6: Haloalkanes and Haloarenes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Haloalkanes | Physical & Chemical Properties of Haloalkanes | Class 12 Chemistry | Ashu Ghai Sir",
+     "url": "https://www.youtube.com/watch?v=KwsmKuu_E8g",
+     "source": "YouTube: Class 12 PCMB",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "404,504 views"
+    },
+    {
+     "title": "Vedantu revision notes: Haloalkanes and Haloarenes",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-6-haloalkanes-and-haloarenes",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Alcohol conversions, reagents and other reactions",
+   "ch": 7,
+   "tip": "This topic mixes alcohol reactions and reagents; practise conversions and choose PCC versus strong oxidants carefully.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 7: Alcohols, Phenols and Ethers (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Conversion Of Alcohol, Phenol & Ether | Chemistry | Class 12th Board",
+     "url": "https://www.youtube.com/watch?v=Rno4VJV4HbM",
+     "source": "YouTube: NCERT Wallah",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "320,441 views"
+    }
+   ]
+  },
+  {
+   "name": "Haloarenes: reactivity and substitution",
+   "ch": 6,
+   "tip": "Haloarenes resist nucleophilic substitution due to resonance and sp2 carbon, but nitro groups at ortho and para positions help it.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 6: Haloalkanes and Haloarenes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "HaloAlkanes and HaloArenes 09 : Chemical Properties of HaloArene JEE/NEET",
+     "url": "https://www.youtube.com/watch?v=FTV4Z0jQFbE",
+     "source": "YouTube: Physics Wallah - Alakh Pandey",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,368,605 views"
+    },
+    {
+     "title": "Vedantu revision notes: Haloalkanes and Haloarenes",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-6-haloalkanes-and-haloarenes",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Unreadable reaction scheme (chapter unknown)",
+   "ch": 0,
+   "tip": "This item could not be read from the papers, so revise named reactions across all organic chapters.",
+   "resources": [
+    {
+     "title": "ALL NAMING REACTIONS CLASS 12 CHEMISTRY TRICKS , TRICK FOR NAMING REACTIONS",
+     "url": "https://www.youtube.com/watch?v=134YUGak0po",
+     "source": "YouTube: Munil Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "1,606,264 views"
+    },
+    {
+     "title": "CBSE Chemistry curriculum 2025-26 (check which chapters are in)",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Chemistry_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Shows the exact chapters and marks for the current year.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Physical properties: boiling point, solubility, hydrogen bonding",
+   "ch": 7,
+   "tip": "Alcohols have high boiling points from hydrogen bonding, and solubility falls as carbon chain length grows.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 7: Alcohols, Phenols and Ethers (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "All Physical Properties | Organic Chemistry |jee |neet | Class 12 Chemistry | CBSE Board",
+     "url": "https://www.youtube.com/watch?v=qdEO_eW38mo",
+     "source": "YouTube: Sourabh Raina",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "191,673 views"
+    },
+    {
+     "title": "Vedantu revision notes: Alcohols, Phenols and Ethers",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-7-alcohols-phenols-and-ethers",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Cannizzaro reaction",
+   "ch": 8,
+   "tip": "Cannizzaro needs an aldehyde with no alpha hydrogen and concentrated base; one half is oxidised and the other reduced.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 8: Aldehydes, Ketones and Carboxylic Acids (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-34) Cannizzaro Reaction || With easy trick & Mechanism || JEE NEET AIIMS || By A. Arora",
+     "url": "https://www.youtube.com/watch?v=AG7oz50sue8",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "926,102 views"
+    }
+   ]
+  },
+  {
+   "name": "Electronic configuration of d-block elements",
+   "ch": 4,
+   "tip": "Write the 3d series configurations with the 4s and 3d exceptions of Cr and Cu, and explain half-filled stability.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 4: d and f Block Elements (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Position and Electronic Configurations of d-block Elements | Class 12 Chemistry Chapter 4 | 2025-26",
+     "url": "https://www.youtube.com/watch?v=Q5FHScXENRQ",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "197,763 views"
+    },
+    {
+     "title": "Vedantu revision notes: d and f Block Elements",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-4-the-d-and-f-block-elements",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Nomenclature, classification and isomers of halogen compounds",
+   "ch": 6,
+   "tip": "Practise IUPAC naming with the longest chain and halogen as a prefix; classify as primary, secondary or tertiary.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 6: Haloalkanes and Haloarenes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Haloalkanes and Haloarenes | Basic Introduction | Classification | Nomenclature | Class 12 | Part 1",
+     "url": "https://www.youtube.com/watch?v=uzRkuTqVM7A",
+     "source": "YouTube: Najam Academy",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "91,223 views"
+    }
+   ]
+  },
+  {
+   "name": "Polyhalogen compounds (chloroform, DDT, freons)",
+   "ch": 6,
+   "tip": "Learn one use and one harm for each: chloroform, iodoform, CCl4, freons and DDT; link freons to ozone depletion.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 6: Haloalkanes and Haloarenes (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Polyhalogen Compounds - Haloalkanes and Haloarenes | Class 12 Chemistry Chapter 6 | CBSE 2025-26",
+     "url": "https://www.youtube.com/watch?v=H4CH1aJ58xI",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "42,027 views"
+    },
+    {
+     "title": "Vedantu revision notes: Haloalkanes and Haloarenes",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-6-haloalkanes-and-haloarenes",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Amino acids",
+   "ch": 10,
+   "tip": "Know amino acid structure, zwitterions and essential versus non-essential examples; the isoelectric point is a common question.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 10: Biomolecules (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Physical and Chemical Properties of Amino Acid - Biomolecules | Class 12 Chemistry Chapter 10 | CBSE",
+     "url": "https://www.youtube.com/watch?v=JRU-tunfcm0",
+     "source": "YouTube: Magnet Brains",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "51,468 views"
+    }
+   ]
+  },
+  {
+   "name": "Physical properties of amines",
+   "ch": 9,
+   "tip": "Amines boil higher than alkanes but lower than alcohols; primary amines hydrogen bond, tertiary amines cannot.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 9: Amines (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "(L-14) Amine Physical properties || 12th Organic || JEE NEET || By Arvind Arora",
+     "url": "https://www.youtube.com/watch?v=M5cCu95Ayc8",
+     "source": "YouTube: VEDANTU NEET MADE EJEE",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "338,202 views"
+    },
+    {
+     "title": "Vedantu revision notes: Amines",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-9-amines",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Concentration terms",
+   "ch": 1,
+   "tip": "Know molarity changes with temperature while molality does not; practise conversions between mole fraction, molality and molarity.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 1: Solutions (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Solutions | Class 12 (L1) | Concentration terms",
+     "url": "https://www.youtube.com/watch?v=VTkOnF3AXqg",
+     "source": "YouTube: Pankaj Sir Chemistry",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "991,814 views"
+    }
+   ]
+  },
+  {
+   "name": "Other electrochemistry items",
+   "ch": 2,
+   "tip": "This group collects remaining electrochemistry items; revise the whole chapter formulas and attempt mixed numericals.",
+   "resources": [
+    {
+     "title": "NCERT Chemistry Class 12, Unit 2: Electrochemistry (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lech102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official textbook chapter; board questions are built from it.",
+     "pick": "official"
+    },
+    {
+     "title": "Electrochemistry Most Important Numericals board 2026 | Important Questions class 12th chemistry",
+     "url": "https://www.youtube.com/watch?v=4xKc2TYD_a8",
+     "source": "YouTube: Munil Sir",
+     "type": "video",
+     "lang": "both",
+     "why": "Popular student lesson matched to this topic.",
+     "pick": "popular",
+     "popular": "295,470 views"
+    },
+    {
+     "title": "Vedantu revision notes: Electrochemistry",
+     "url": "https://www.vedantu.com/revision-notes/cbse-class-12-chemistry-notes-chapter-2-electrochemistry",
+     "source": "Vedantu",
+     "type": "notes",
+     "lang": "en",
+     "why": "Free short revision notes for a quick read before tests; the site also shows ads.",
+     "pick": "popular"
+    }
+   ]
+  }
+ ],
+ "notes": "Hindi-medium NCERT chapters exist for all ten units (lhch101 to lhch105 and lhch201 to lhch205). NCERT Exemplar Chemistry is from the older syllabus (units mapped by name); check items against the 2025-26 syllabus. Topic 'Surface chemistry' is not in 2025-26 syllabus and 'Unreadable reaction scheme' has no chapter, so they only have a general video. Videos picked by view counts seen on YouTube pages on 9 Dec 2026, mostly Hinglish; PhET and NIOS skipped as weak fits. Some topics (chelate effect, polyhalogen compounds, physical properties) have only small channels or chapter-level lessons."
+}

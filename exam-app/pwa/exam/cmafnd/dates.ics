@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICMAI CMA Foundation dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cmafnd-exam0-exam-20261213@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ICMAI CMA Foundation: exam (Reported)
+DESCRIPTION:Dec 2026 term exam: 13 Dec 2026 (registration for this term ha
+ s closed). Reported date: confirm on the official website. https://icmai.
+ in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICMAI CMA Foundation: exam (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICMAI CMA Foundation: exam (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cmafnd-form1-formopens-20260801@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:ICMAI CMA Foundation: form opens (Reported)
+DESCRIPTION:Jun 2027 term: register by 31 Jan 2027 (last year extended)\; 
+ exam form by 2nd week of Apr 2027. Reported date: confirm on the official
+  website. https://icmai.in Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:cmafnd-form1-formcloses-20270131@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:ICMAI CMA Foundation: form closes (Reported)
+DESCRIPTION:Jun 2027 term: register by 31 Jan 2027 (last year extended)\; 
+ exam form by 2nd week of Apr 2027. Reported date: confirm on the official
+  website. https://icmai.in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICMAI CMA Foundation: form closes (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICMAI CMA Foundation: form closes (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

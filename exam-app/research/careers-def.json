@@ -1,0 +1,804 @@
+[
+ {
+  "id": "nda",
+  "type": "job",
+  "name": "UPSC NDA & NA",
+  "posts": "Officer (Lieutenant / Sub Lieutenant / Flying Officer) in Army, Navy or Air Force after NDA + IMA/INA/AFA training",
+  "start": {
+   "payLevel": "Level 10",
+   "basic": 56100,
+   "grossMonthly": "~₹1,16,700",
+   "note": "Basic ₹56,100 + MSP ₹15,500 + DA (63% from 1 Jul 2026 for civil staff; the armed forces order wasn't found, so 63% is assumed). Approximation from a secondary source (SuperTutor); excludes HRA/field/other allowances. UPSC notice: Rs 56,100/month fixed stipend to cadets 'during training period at IMA' (starting pay of Level 10); NDA-phase stipend not stated."
+  },
+  "max": {
+   "role": "Lt General / Vice Admiral / Air Marshal (COAS/CNS/CAS at Level 18)",
+   "payLevel": "Level 17",
+   "monthly": 225000,
+   "note": "Level 17 fixed ₹2,25,000 per the 7th CPC matrix (as given in brief; not re-fetched). Service chiefs sit at Level 18 (₹2,50,000), recalled from memory, not verified here. Few reach these ranks."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Lieutenant (Level 10)",
+    "monthly": "from ~₹1.17 lakh"
+   },
+   {
+    "years": 2,
+    "role": "Captain (Level 10B)",
+    "monthly": "from ~₹1.25 lakh"
+   },
+   {
+    "years": 6,
+    "role": "Major (Level 11)",
+    "monthly": "from ~₹1.38 lakh"
+   },
+   {
+    "years": 13,
+    "role": "Lieutenant Colonel (Level 12A)",
+    "monthly": "from ~₹2.23 lakh"
+   },
+   {
+    "years": 26,
+    "role": "Colonel (Level 13)",
+    "monthly": "from ~₹2.38 lakh"
+   },
+   {
+    "years": 30,
+    "role": "Brigadier / Maj General (Level 13A-14)",
+    "monthly": "from ~₹2.35–2.53 lakh"
+   }
+  ],
+  "image": "Among the most respected careers in India; secure job with pension, ECHS medical, canteen (CSD) and subsidised housing. Hardships: frequent postings, remote/field areas, family separation, early retirement for most.",
+  "after": "Many stay for 20+ years and retire with pension; Short Service (SSC) officers leave after 10-14 years for corporate, MBA, PSU, civil services or teaching. In-service courses: MBA/M.Tech/Staff College.",
+  "selectionRate": "About 394 vacancies (NDA I 2026: 370 NDA + 24 Naval Academy); 617 recommended in the final list (551 male, 66 female). Applicant count not verified.",
+  "sources": [
+   {
+    "title": "SuperTutor - Indian Army salary (rank-wise, secondary)",
+    "url": "https://supertutor.in/resources/salary/indian-army-salary/",
+    "official": false
+   },
+   {
+    "title": "UPSC NDA NA II 2025 cut-off marks",
+    "url": "https://www.upsc.gov.in/sites/default/files/CutOffMarks-NDA-NA-II-2025-Engl-100426.pdf",
+    "official": true
+   },
+   {
+    "title": "Careers360 - NDA 1 2026 final result",
+    "url": "https://news.careers360.com/upsc-nda-na-1-final-result-2026-out-upsc-gov-in-617-candidates-qualify-merit-list-pdf",
+    "official": false
+   },
+   {
+    "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+    "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf",
+    "official": true
+   },
+   {
+    "title": "UPSC NDA & NA (I) 2026 Recommendation Details and Cut-off Marks (394 vacancies, 617 recommended)",
+    "url": "https://www.upsc.gov.in/uploads/2026/11/CutOff-NDA-NA-I-2026-Engl-061126.pdf",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Pay matrix values from a secondary page, not the official 7th CPC PDF. Years-to-promotion are approximate (not sourced). Image/after text is general knowledge, no direct citation found. Level 18 and exact applicant numbers unverified."
+ },
+ {
+  "id": "navybt",
+  "type": "job",
+  "name": "Indian Navy 10+2 B.Tech Cadet Entry",
+  "posts": "Cadet to Sub Lieutenant (Executive/Technical branches), Permanent Commission; 4-year B.Tech at INA Ezhimala",
+  "start": {
+   "payLevel": "Level 10",
+   "basic": 56100,
+   "grossMonthly": "~₹1,16,700",
+   "note": "Sub Lieutenant pay on commissioning: ₹56,100 + MSP ₹15,500 + DA (approx). Cadet stipend during 4-year training not verified."
+  },
+  "max": {
+   "role": "Vice Admiral / Admiral",
+   "payLevel": "Level 17 / 18",
+   "monthly": 225000,
+   "note": "Level 17 = ₹2,25,000 (brief). Admiral/CNS at Level 18 ₹2,50,000 not verified here."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Sub Lieutenant (Level 10)",
+    "monthly": "from ~₹1.17 lakh"
+   },
+   {
+    "years": 2,
+    "role": "Lieutenant (Level 10B)",
+    "monthly": "from ~₹1.25 lakh"
+   },
+   {
+    "years": 6,
+    "role": "Lt Commander (Level 11)",
+    "monthly": "from ~₹1.38 lakh"
+   },
+   {
+    "years": 13,
+    "role": "Commander (Level 12A)",
+    "monthly": "from ~₹2.23 lakh"
+   },
+   {
+    "years": 26,
+    "role": "Captain (Level 13)",
+    "monthly": "from ~₹2.38 lakh"
+   },
+   {
+    "years": 30,
+    "role": "Commodore / Rear Admiral (13A-14)",
+    "monthly": "from ~₹2.35–2.53 lakh"
+   }
+  ],
+  "image": "Prestigious, glamorous officer service with secure job, pension, free medical and canteen. Hardships: long sea postings away from family, frequent transfers between ports.",
+  "after": "Most serve long term; some leave for merchant navy, shipping, corporate, PSU, or higher studies (M.Tech via Navy). Free B.Tech degree is a strong fallback.",
+  "selectionRate": "60 vacancies (Jan 2027 course: 30 Mechanical + 30 Electronics & Communication; max 8 for women); shortlisting on JEE (Main) CRL then SSB.",
+  "sources": [
+   {
+    "title": "Careers360 - Navy 10+2 B.Tech Cadet Entry 2026",
+    "url": "https://news.careers360.com/indian-navy-recruitment-2026-applications-open-for-10-plus-2-btech-cadet-entry-selection-via-jee-main-60-vacancies-me-ece-jnu",
+    "official": false
+   },
+   {
+    "title": "SuperTutor - Indian Navy salary (secondary)",
+    "url": "https://supertutor.in/resources/salary/indian-navy-salary/",
+    "official": false
+   },
+   {
+    "title": "UPSC Examination Notice 3/2026-NDA-I (394 vacancies; stipend Rs 56,100; Levels 10-18)",
+    "url": "https://upsc.gov.in/uploads/2026/05/National-Defence-Academy-and-Naval-Academy-Examination-I-2026-Notice-E.pdf",
+    "official": false
+   },
+   {
+    "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+    "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf",
+    "official": true
+   },
+   {
+    "title": "Indian Navy Advertisement 10+2 B.Tech Cadet Entry Jan 2027 (30 Mech + 30 ECE)",
+    "url": "https://www.joinindiannavy.gov.in/files/Advertisement_10+2_B.Tech_Jan_27.pdf",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "joinindiannavy.gov.in could not be reached/verified. Stipend, official notification not read. Vacancy counts differ between sources."
+ },
+ {
+  "id": "tes",
+  "type": "job",
+  "name": "Army TES (10+2 Technical Entry)",
+  "posts": "Cadet to Lieutenant, Permanent Commission; B.Tech sponsored by the Army, training at Cadets Training Wings and IMA",
+  "start": {
+   "payLevel": "Level 10",
+   "basic": 56100,
+   "grossMonthly": "~₹1,16,700",
+   "note": "Lieutenant pay on commissioning ₹56,100 + MSP ₹15,500 + DA (approx). Training stipend and exact course length not verified (one aggregator quotes ₹56,100 but unconfirmed)."
+  },
+  "max": {
+   "role": "Lt General (Level 17 for Army Cdr/VCOAS; HAG Level 15 base)",
+   "payLevel": "Level 17",
+   "monthly": 225000,
+   "note": "Level 17 = ₹2,25,000 per brief. Army Lt General HAG scale basic ₹1,82,200 (Level 15) per SuperTutor."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Lieutenant (Level 10)",
+    "monthly": "from ~₹1.17 lakh"
+   },
+   {
+    "years": 2,
+    "role": "Captain (Level 10B)",
+    "monthly": "from ~₹1.25 lakh"
+   },
+   {
+    "years": 6,
+    "role": "Major (Level 11)",
+    "monthly": "from ~₹1.38 lakh"
+   },
+   {
+    "years": 13,
+    "role": "Lieutenant Colonel (Level 12A)",
+    "monthly": "from ~₹2.23 lakh"
+   },
+   {
+    "years": 26,
+    "role": "Colonel (Level 13)",
+    "monthly": "from ~₹2.38 lakh"
+   },
+   {
+    "years": 30,
+    "role": "Brigadier (Level 13A)",
+    "monthly": "from ~₹2.35–2.53 lakh"
+   }
+  ],
+  "image": "Respected officer career, engineering degree paid for by the Army, permanent job with pension, canteen, medical. Hardships: field/high-altitude postings and frequent transfers.",
+  "after": "Most stay in service (Corps of EME, Signals, Engineers); some take premature release for corporate or PSU jobs, M.Tech in service. Engineering degree gives civilian options.",
+  "selectionRate": "About 90 provisional vacancies per entry (TES-55/56); selection by JEE Main rank (60% PCM) then SSB. Applicant numbers not found.",
+  "sources": [
+   {
+    "title": "Physics Wallah - Army TES 56 notification",
+    "url": "https://www.pw.live/defence/exams/indian-army-10-plus-2-tes-56-notification-2026",
+    "official": false
+   },
+   {
+    "title": "SuperTutor - Indian Army salary (secondary)",
+    "url": "https://supertutor.in/resources/salary/indian-army-salary/",
+    "official": false
+   },
+   {
+    "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+    "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "joinindianarmy.nic.in not read directly. Stipend and course start dates conflict between aggregators."
+ },
+ {
+  "id": "afmc",
+  "type": "job",
+  "name": "AFMC MBBS",
+  "posts": "MBBS at AFMC Pune, then commissioned Medical Officer (Captain or equivalent) in Army/Navy/Air Force",
+  "start": {
+   "payLevel": "Level 10B",
+   "basic": 61300,
+   "grossMonthly": "~₹1,00,000+",
+   "note": "Basic ₹61,300 + MSP ₹15,500 + NPA/DA/HRA; one job-listing site estimates ~₹97,000-1,00,000 (secondary, not official). Exact NPA not verified."
+  },
+  "max": {
+   "role": "Lt General / Vice Admiral / Air Marshal (DGAFMS)",
+   "payLevel": "Level 17",
+   "monthly": 225000,
+   "note": "Top medical post taken as Level 17 per brief; not verified for DGAFMS specifically."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Captain (Level 10B)",
+    "monthly": "from ~₹1.25 lakh"
+   },
+   {
+    "years": 2,
+    "role": "Major (Level 11)",
+    "monthly": "from ~₹1.38 lakh"
+   },
+   {
+    "years": 6,
+    "role": "Major / Specialist",
+    "monthly": "~₹1.4 lakh+ (approx)"
+   },
+   {
+    "years": 13,
+    "role": "Lt Colonel (Level 12A)",
+    "monthly": "from ~₹2.23 lakh"
+   },
+   {
+    "years": 26,
+    "role": "Colonel (Level 13)",
+    "monthly": "from ~₹2.38 lakh"
+   },
+   {
+    "years": 30,
+    "role": "Brigadier / Maj General (13A-14)",
+    "monthly": "from ~₹2.35–2.53 lakh"
+   }
+  ],
+  "image": "Doctor plus officer status is highly respected; MBBS fees are low and a job is assured. Hardships: postings to field and remote hospitals, transfers every 2-3 years.",
+  "after": "Many stay and do free PG (MD/MS) in service; some leave after the service obligation for private practice or hospitals. Bond/obligation length not verified.",
+  "selectionRate": "About 145 seats (115 boys + 30 girls) in 2026; 150 incl. sponsored seats per some sources. Via NEET UG then ToELR, PAT, interview. Applicant count not verified.",
+  "sources": [
+   {
+    "title": "Careers360 - AFMC MBBS admission",
+    "url": "https://medicine.careers360.com/articles/afmc-mbbs",
+    "official": false
+   },
+   {
+    "title": "Testbook - Armed Forces Medical Services salary",
+    "url": "https://testbook.com/armed-forces-medical-services/salary-job-profile",
+    "official": false
+   },
+   {
+    "title": "Indian Army TGC-142 notification (Jan 2026): Levels 10-18, MSP Rs 15,500, promotion criteria",
+    "url": "https://joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/TGC-142_NOTIFICATION__JAN_2026_.pdf",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Official AFMC/DGHS pages not read. Pay for doctors is an estimate. Bond and later-rank salaries inferred from the general matrix."
+ },
+ {
+  "id": "mns",
+  "type": "job",
+  "name": "Military Nursing Service B.Sc Nursing",
+  "posts": "4-year B.Sc Nursing at an Army college of nursing, then Lieutenant in Military Nursing Service (women only)",
+  "start": {
+   "payLevel": "Level 10",
+   "basic": 56100,
+   "grossMonthly": "~₹1,09,000",
+   "note": "Lieutenant MNS: Level 10 (₹56,100) plus MSP ₹10,800 (Nursing Officers) and DA; the MNS pay matrix itself wasn't opened. Free accommodation, ration, and a monthly stipend are given during training."
+  },
+  "max": {
+   "role": "Major General (Additional DG, MNS)",
+   "payLevel": "Level 13B",
+   "monthly": 129800,
+   "note": "Major General (MNS) at Level 13B, ₹1,29,800 basic, per the Pay Commission report; the notified MNS pay matrix wasn't opened."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Lieutenant (Level 10)",
+    "monthly": "from ~₹1.09 lakh"
+   },
+   {
+    "years": 2,
+    "role": "Captain (Level 10B)",
+    "monthly": "from ~₹1.14 lakh"
+   },
+   {
+    "years": 6,
+    "role": "Major (Level 11)",
+    "monthly": "from ~₹1.22 lakh"
+   },
+   {
+    "years": 13,
+    "role": "Lt Colonel (Level 12A)",
+    "monthly": "from ~₹1.75 lakh"
+   },
+   {
+    "years": 26,
+    "role": "Colonel (Level 13)",
+    "monthly": "from ~₹1.97 lakh"
+   },
+   {
+    "years": 30,
+    "role": "Brigadier (Level 13A)",
+    "monthly": "from ~₹2.13 lakh"
+   }
+  ],
+  "image": "Very respected: an officer with a free nursing degree and a stable job with pension, medical and housing. Hardships: transfers and postings to field/high-altitude hospitals.",
+  "after": "Many serve till retirement; those on short service move to hospitals, nursing education or abroad. Higher studies (M.Sc Nursing) possible in service.",
+  "selectionRate": "About 220 seats across 6 colleges (secondary source); NEET UG score then ToGIGE, psychological test, interview, medical.",
+  "sources": [
+   {
+    "title": "Physics Wallah - MNS B.Sc Nursing 2026",
+    "url": "https://www.pw.live/nursing/exams/mns-bsc-nursing-2026",
+    "official": false
+   },
+   {
+    "title": "Careers360 - Army BSc Nursing",
+    "url": "https://medicine.careers360.com/articles/indian-army-bsc-nursing-application",
+    "official": false
+   },
+   {
+    "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+    "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No source found for MNS pay level, ladder timings or top rank. Ladder copied from the general officer matrix and flagged approximate."
+ },
+ {
+  "id": "agvayu",
+  "type": "job",
+  "name": "Agniveervayu (Air Force)",
+  "posts": "Agniveer (Vayu) 4-year engagement under Agnipath; 25% may join regular cadre as Airman",
+  "start": {
+   "payLevel": "Agniveer package (not on pay matrix)",
+   "basic": 30000,
+   "grossMonthly": "₹30,000 package (~₹21,000 in hand)",
+   "note": "Year 1 ₹30,000, Y2 ₹33,000, Y3 ₹36,500, Y4 ₹40,000; about 30% goes to the Seva Nidhi corpus (govt matches). Risk/hardship and other allowances paid separately per sources."
+  },
+  "max": {
+   "role": "Master Warrant Officer (regular airman, if retained)",
+   "payLevel": "Level 8 (approx)",
+   "monthly": 47600,
+   "note": "Basic ₹47,600 + MSP ₹5,200 + DA 63%; gross ~₹86,100"
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Agniveer Year 1",
+    "monthly": "₹30,000 package"
+   },
+   {
+    "years": 3,
+    "role": "Agniveer Year 4",
+    "monthly": "₹40,000 package"
+   },
+   {
+    "years": 4,
+    "role": "Exit: Seva Nidhi lump sum (tax-free)",
+    "monthly": "~₹10.04-11.71 lakh one time"
+   },
+   {
+    "years": 5,
+    "role": "Retained Airman (25%)",
+    "monthly": "from ~₹0.44 lakh"
+   },
+   {
+    "years": 15,
+    "role": "Sergeant / Junior Warrant Officer (approx)",
+    "monthly": "~₹60,000-77,000 (approx)"
+   },
+   {
+    "years": 30,
+    "role": "Master Warrant Officer",
+    "monthly": "~₹86,100"
+   }
+  ],
+  "image": "Uniform respected, but 4-year tenure has no pension; strong debate on job security. Insurance cover ₹48 lakh in service. Postings across India.",
+  "after": "About 75% leave with Seva Nidhi. Options: 50% CAPF/Assam Rifles Constable reservation, Haryana/Chandigarh 20% police posts, Railways 10%, 10% in Coast Guard/defence PSUs/civil posts, skill certificates.",
+  "selectionRate": "Applicant and vacancy numbers for IAF not found. (Army Agniveer: 12.8 lakh applicants in an earlier year per ThePrint, year unclear.)",
+  "sources": [
+   {
+    "title": "Outlook - what happens after 4 years (secondary)",
+    "url": "https://www.outlookindia.com/national/as-over-18000-agniveers-prepare-to-exit-what-happens-after-four-years-of-service",
+    "official": false
+   },
+   {
+    "title": "Business Today - Cabinet extension, Nov 2026",
+    "url": "https://www.businesstoday.in/india/story/agnipath-scheme-revised-agniveers-to-get-rs43500-monthly-pay-in-fifth-year-rs47500-in-sixth-566012-2026-11-05",
+    "official": false
+   },
+   {
+    "title": "PW - IAF Agniveer salary",
+    "url": "https://www.pw.live/defence/exams/indian-air-force-agniveer-salary",
+    "official": false
+   },
+   {
+    "title": "PIB: Cabinet clears Agnipath scheme (package table, 30% corpus, Rs 11.71 lakh Seva Nidhi, Rs 48 lakh cover)",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833765&reg=48&lang=2",
+    "official": true
+   },
+   {
+    "title": "Report of the Seventh CPC (civil/defence/MNS matrices; para 5.2.22, 17.11)",
+    "url": "https://doe.gov.in/files/cenetral-pay_document/7cpc_report_eng.pdf",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Official MoD/IAF notification not read. Seva Nidhi quoted as ₹10.04 lakh (original) or ~₹11.71 lakh (with interest). Second 2-year engagement for willing 75% Agniveers CONFIRMED by PIB (Cabinet, Nov 2026): higher remuneration, enhanced Seva Nidhi, seniority benefits; then enrolment as regular soldiers subject to criteria. ₹43,500 / ₹47,500 are NOT in the PIB release - unverified (Business Today only). Rank mapping for IAF is assumed."
+ },
+ {
+  "id": "navyssr",
+  "type": "job",
+  "name": "Navy Agniveer SSR",
+  "posts": "Agniveer (SSR) sailor, 4-year engagement; up to 25% enrolled as regular sailors",
+  "start": {
+   "payLevel": "Agniveer package (not on pay matrix)",
+   "basic": 30000,
+   "grossMonthly": "₹30,000 package (~₹21,000 in hand)",
+   "note": "Y1 ₹30,000, Y2 ₹33,000, Y3 ₹36,500, Y4 ₹40,000; 30% to Seva Nidhi. Sea/other allowances per sources not confirmed."
+  },
+  "max": {
+   "role": "Master Chief Petty Officer I",
+   "payLevel": "Level 8 (approx)",
+   "monthly": 47600,
+   "note": "Basic ₹47,600 + MSP ₹5,200 + DA, gross ~₹81,000 (approx; secondary source SuperTutor)."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Agniveer SSR Year 1",
+    "monthly": "₹30,000 package"
+   },
+   {
+    "years": 3,
+    "role": "Agniveer Year 4",
+    "monthly": "₹40,000 package"
+   },
+   {
+    "years": 4,
+    "role": "Exit: Seva Nidhi lump sum (tax-free)",
+    "monthly": "~₹10.04-11.71 lakh one time"
+   },
+   {
+    "years": 5,
+    "role": "Retained Seaman (Level 3, 25%)",
+    "monthly": "~₹40,000 (approx)"
+   },
+   {
+    "years": 15,
+    "role": "Petty Officer / Chief PO (L5-6)",
+    "monthly": "~₹52,000-62,000 (approx)"
+   },
+   {
+    "years": 30,
+    "role": "MCPO II to I (L7-8)",
+    "monthly": "~₹77,000-81,000 (approx)"
+   }
+  ],
+  "image": "Sailors are respected and the Navy offers sea adventure, but the 4-year tenure lacks pension. Hardships: long sea deployments away from family.",
+  "after": "Mostly leave after 4 years with Seva Nidhi: merchant navy (with courses), CAPF 50% reservation, Coast Guard/PSU/civil 10%, Railways 10%, state police. Navy began phased release from Nov 2026 per Outlook.",
+  "selectionRate": "Applicant and vacancy numbers for Navy SSR not found.",
+  "sources": [
+   {
+    "title": "SuperTutor - Indian Navy salary (secondary)",
+    "url": "https://supertutor.in/resources/salary/indian-navy-salary/",
+    "official": false
+   },
+   {
+    "title": "Outlook - after 4 years (secondary)",
+    "url": "https://www.outlookindia.com/national/as-over-18000-agniveers-prepare-to-exit-what-happens-after-four-years-of-service",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "joinindiannavy.gov.in unreachable. Pay levels for sailor ranks come from a secondary site (another source says Level 3 entry)."
+ },
+ {
+  "id": "agtech",
+  "type": "job",
+  "name": "Army Agniveer (Technical)",
+  "posts": "Agniveer (Technical) in Army, 4-year engagement; up to 25% retained as Sepoy (Tech)",
+  "start": {
+   "payLevel": "Agniveer package (not on pay matrix)",
+   "basic": 30000,
+   "grossMonthly": "₹30,000 package (~₹21,000 in hand)",
+   "note": "Y1 ₹30,000 rising to ₹40,000 in Y4; 30% to Seva Nidhi, govt matches. Technical-specific pay not found."
+  },
+  "max": {
+   "role": "Subedar Major (if retained for full career)",
+   "payLevel": "Level 8 (approx)",
+   "monthly": 47600,
+   "note": "Basic ₹47,600 + MSP ₹5,200 + DA, gross ~₹81,000 (approx, SuperTutor)."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Agniveer Year 1",
+    "monthly": "₹30,000 package"
+   },
+   {
+    "years": 3,
+    "role": "Agniveer Year 4",
+    "monthly": "₹40,000 package"
+   },
+   {
+    "years": 4,
+    "role": "Exit: Seva Nidhi lump sum",
+    "monthly": "~₹10.04-11.71 lakh one time"
+   },
+   {
+    "years": 5,
+    "role": "Retained Sepoy (Level 3, 25%)",
+    "monthly": "~₹40,000 (approx)"
+   },
+   {
+    "years": 15,
+    "role": "Naib Subedar (Level 6)",
+    "monthly": "~₹62,000 (approx)"
+   },
+   {
+    "years": 30,
+    "role": "Subedar Major",
+    "monthly": "~₹81,000 (approx)"
+   }
+  ],
+  "image": "Soldier status commands respect in villages and towns; trade skills are useful. Four-year term without pension is the main concern. Hardships: field postings, separation.",
+  "after": "About 75% leave: CAPF 50% constable reservation, state police, Railways, ITI/skill certificates (325+ military skill sets mapped), technician jobs in PSUs/private sector. IGNOU/NIOS bridging courses available.",
+  "selectionRate": "Army Agniveer overall: ~12.8 lakh applicants (ThePrint, year unclear), ~25,000 vacancies (2026, secondary). Technical share not found.",
+  "sources": [
+   {
+    "title": "Outlook - after 4 years (secondary)",
+    "url": "https://www.outlookindia.com/national/as-over-18000-agniveers-prepare-to-exit-what-happens-after-four-years-of-service",
+    "official": false
+   },
+   {
+    "title": "ThePrint - Agniveer applicants",
+    "url": "https://theprint.in/defence/agniveer-applicants-in-army-up-nearly-10-compared-to-last-year/2046980",
+    "official": false
+   },
+   {
+    "title": "SuperTutor - Indian Army salary (secondary)",
+    "url": "https://supertutor.in/resources/salary/indian-army-salary/",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Official joinindianarmy.nic.in not read. Seva Nidhi quoted as ₹10.04 lakh (original) vs ~₹11.71 lakh incl. interest. Nov 2026 second-tour extension reported but not officially verified."
+ },
+ {
+  "id": "agclerk",
+  "type": "job",
+  "name": "Army Agniveer (Clerk / Store Keeper)",
+  "posts": "Agniveer (Clerk/SKT) in Army, 4-year engagement; up to 25% retained as Sepoy (Clerk)",
+  "start": {
+   "payLevel": "Agniveer package (not on pay matrix)",
+   "basic": 30000,
+   "grossMonthly": "₹30,000 package (~₹21,000 in hand)",
+   "note": "Same package as all Army Agniveers: ₹30,000 to ₹40,000; 30% to Seva Nidhi."
+  },
+  "max": {
+   "role": "Subedar Major",
+   "payLevel": "Level 8 (approx)",
+   "monthly": 47600,
+   "note": "Basic ₹47,600 + MSP ₹5,200 + DA, gross ~₹81,000 (approx, SuperTutor)."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Agniveer Year 1",
+    "monthly": "₹30,000 package"
+   },
+   {
+    "years": 3,
+    "role": "Agniveer Year 4",
+    "monthly": "₹40,000 package"
+   },
+   {
+    "years": 4,
+    "role": "Exit: Seva Nidhi lump sum",
+    "monthly": "~₹10.04-11.71 lakh one time"
+   },
+   {
+    "years": 5,
+    "role": "Retained Sepoy (Clerk, 25%)",
+    "monthly": "~₹40,000 (approx)"
+   },
+   {
+    "years": 15,
+    "role": "Naib Subedar (Level 6)",
+    "monthly": "~₹62,000 (approx)"
+   },
+   {
+    "years": 30,
+    "role": "Subedar Major",
+    "monthly": "~₹81,000 (approx)"
+   }
+  ],
+  "image": "Safe-seeming desk role within the Army; respect from uniform, but same no-pension 4-year concern. Postings can still be in field/peace stations.",
+  "after": "About 75% leave: CAPF/Assam Rifles 50% reservation, state police, Railways, SSC/Bank/govt clerk exams with age relaxation (varies), private office jobs. Open schooling/IGNOU bridging.",
+  "selectionRate": "Overall Army Agniveer ~12.8 lakh applicants (year unclear); Clerk-specific numbers not found.",
+  "sources": [
+   {
+    "title": "Outlook - after 4 years (secondary)",
+    "url": "https://www.outlookindia.com/national/as-over-18000-agniveers-prepare-to-exit-what-happens-after-four-years-of-service",
+    "official": false
+   },
+   {
+    "title": "Testbook - Army clerk salary (secondary)",
+    "url": "https://testbook.com/amp/army-clerk/salary-job-profile",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Same caveats as agtech. Clerk-specific pay or allowances not found."
+ },
+ {
+  "id": "aggd",
+  "type": "job",
+  "name": "Army Agniveer (General Duty)",
+  "posts": "Agniveer (GD) soldier, 4-year engagement; up to 25% retained as Sepoy",
+  "start": {
+   "payLevel": "Agniveer package (not on pay matrix)",
+   "basic": 30000,
+   "grossMonthly": "₹30,000 package (~₹21,000 in hand)",
+   "note": "Y1 ₹30,000, Y2 ₹33,000, Y3 ₹36,500, Y4 ₹40,000; 30% into Seva Nidhi (govt matches). In-service insurance ₹48 lakh."
+  },
+  "max": {
+   "role": "Subedar Major",
+   "payLevel": "Level 8 (approx)",
+   "monthly": 47600,
+   "note": "Basic ₹47,600 + MSP ₹5,200 + DA, gross ~₹81,000 (approx, SuperTutor)."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Agniveer Year 1",
+    "monthly": "₹30,000 package"
+   },
+   {
+    "years": 3,
+    "role": "Agniveer Year 4",
+    "monthly": "₹40,000 package"
+   },
+   {
+    "years": 4,
+    "role": "Exit: Seva Nidhi lump sum",
+    "monthly": "~₹10.04-11.71 lakh one time"
+   },
+   {
+    "years": 5,
+    "role": "Retained Sepoy (Level 3, 25%)",
+    "monthly": "~₹40,000 (approx)"
+   },
+   {
+    "years": 15,
+    "role": "Naib Subedar (Level 6)",
+    "monthly": "~₹62,000 (approx)"
+   },
+   {
+    "years": 30,
+    "role": "Subedar Major",
+    "monthly": "~₹81,000 (approx)"
+   }
+  ],
+  "image": "Soldiering is deeply respected, especially in rural India; tough physical life and frontline postings. 4-year no-pension model is controversial (critics cited in Outlook).",
+  "after": "About 75% exit with Seva Nidhi: 50% CAPF GD constable reservation (MHA, July 2026), state police (Haryana 20%), Railways, 10% Coast Guard/PSU. 2026 Cabinet decision lets 75% opt for 2-year second tour (reported).",
+  "selectionRate": "~12.8 lakh applicants (ThePrint, year unclear) vs ~25,000 vacancies in 2026 (secondary): roughly 2-5% selected.",
+  "sources": [
+   {
+    "title": "Outlook - after 4 years (secondary)",
+    "url": "https://www.outlookindia.com/national/as-over-18000-agniveers-prepare-to-exit-what-happens-after-four-years-of-service",
+    "official": false
+   },
+   {
+    "title": "Business Today - Cabinet extension, Nov 2026",
+    "url": "https://www.businesstoday.in/india/story/agnipath-scheme-revised-agniveers-to-get-rs43500-monthly-pay-in-fifth-year-rs47500-in-sixth-566012-2026-11-05",
+    "official": false
+   },
+   {
+    "title": "ThePrint - Agniveer applicants",
+    "url": "https://theprint.in/defence/agniveer-applicants-in-army-up-nearly-10-compared-to-last-year/2046980",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Official notification not read. Selection ratio is a rough mix of two secondary figures from different years. Second-tour details unverified officially."
+ },
+ {
+  "id": "icgnav",
+  "type": "job",
+  "name": "Coast Guard Navik (General Duty)",
+  "posts": "Navik (GD), a regular enrolled sailor in the Indian Coast Guard (not Agnipath), with pension",
+  "start": {
+   "payLevel": "Level 3",
+   "basic": 21700,
+   "grossMonthly": "~₹40,000",
+   "note": "Basic ₹21,700 (Level 3) plus DA and other allowances; ~₹40,000 gross is an estimate (SuperTutor-style formula), not an official figure."
+  },
+  "max": {
+   "role": "Pradhan Adhikari",
+   "payLevel": "Level 8",
+   "monthly": 47600,
+   "note": "Basic ₹47,600 per the official ICG recruitment page; officer-cadre promotion possible by suitability."
+  },
+  "ladder": [
+   {
+    "years": 0,
+    "role": "Navik GD (Level 3)",
+    "monthly": "~₹40,000 (approx)"
+   },
+   {
+    "years": 5,
+    "role": "Pradhan Navik (Level 5)",
+    "monthly": "~₹52,000 (approx)"
+   },
+   {
+    "years": 12,
+    "role": "Pradhan Navik / Adhikari (Level 6-7)",
+    "monthly": "~₹62,000-77,000 (approx)"
+   },
+   {
+    "years": 20,
+    "role": "Adhikari / Pradhan Adhikari (Level 8)",
+    "monthly": "~₹81,000 (approx)"
+   },
+   {
+    "years": 25,
+    "role": "Pradhan Adhikari",
+    "monthly": "~₹81,000+ with allowances (approx)"
+   }
+  ],
+  "image": "Secure regular uniformed job with pension, canteen, medical; maritime duty with long sea tenures. Respected locally, less famous than Army/Navy.",
+  "after": "Most serve to retirement and draw pension. Some move to Merchant Navy, port/security jobs; ex-servicemen quota in CAPF/central jobs applies. Promotions to officers possible.",
+  "selectionRate": "Not found for Coast Guard Navik GD.",
+  "sources": [
+   {
+    "title": "Indian Coast Guard - Pay and Allowances (enrolled personnel)",
+    "url": "https://joinindiancoastguard.cdac.in/pay_perks_enrolled_personnal",
+    "official": true
+   },
+   {
+    "title": "Testbook - ICG Navik salary (secondary)",
+    "url": "https://testbook.com/indian-coast-guard-navik-gd/salary-job-profile",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Official page confirms Level 3 ₹21,700 and Pradhan Adhikari Level 8 ₹47,600 only. Intermediate levels, gross estimates, image and 'after' text are not sourced. Selection ratio and tenure/retirement age not found."
+ }
+]

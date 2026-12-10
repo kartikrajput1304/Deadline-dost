@@ -1,0 +1,1019 @@
+{
+ "id": "geography",
+ "name": "Geography",
+ "code": "029",
+ "syllabus": {
+  "label": "CBSE Geography syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Geography_SrSec_2025-26.pdf"
+ },
+ "units": [
+  {
+   "id": "FHG-I",
+   "name": "Fundamentals of Human Geography, Unit I",
+   "ch": [
+    1
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 3,
+    "2024": 3,
+    "2025": 3,
+    "2026": 3
+   }
+  },
+  {
+   "id": "FHG-II",
+   "name": "Fundamentals of Human Geography, Unit II",
+   "ch": [
+    2,
+    3
+   ],
+   "avg": {
+    "2022": 0.6,
+    "2023": 7.6,
+    "2024": 8,
+    "2025": 8.5,
+    "2026": 9
+   }
+  },
+  {
+   "id": "FHG-III",
+   "name": "Fundamentals of Human Geography, Unit III",
+   "ch": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "avg": {
+    "2022": 15,
+    "2023": 20.4,
+    "2024": 19,
+    "2025": 20.1,
+    "2026": 18.4
+   }
+  },
+  {
+   "id": "FHG-MAP",
+   "name": "Map work: identification of features on World Political Map",
+   "ch": [
+    18
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 5,
+    "2024": 5,
+    "2025": 5,
+    "2026": 5
+   }
+  },
+  {
+   "id": "IPE-I",
+   "name": "India: People and Economy, Unit I",
+   "ch": [
+    9
+   ],
+   "avg": {
+    "2022": 1,
+    "2023": 5.2,
+    "2024": 5,
+    "2025": 4.7,
+    "2026": 3.6
+   }
+  },
+  {
+   "id": "IPE-II",
+   "name": "India: People and Economy, Unit II",
+   "ch": [
+    10
+   ],
+   "avg": {
+    "2022": 1,
+    "2023": 3.8,
+    "2024": 4,
+    "2025": 3.8,
+    "2026": 3.6
+   }
+  },
+  {
+   "id": "IPE-III",
+   "name": "India: People and Economy, Unit III",
+   "ch": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "avg": {
+    "2022": 6.4,
+    "2023": 12.8,
+    "2024": 11.6,
+    "2025": 12.1,
+    "2026": 12.6
+   }
+  },
+  {
+   "id": "IPE-IV",
+   "name": "India: People and Economy, Unit IV",
+   "ch": [
+    15,
+    16
+   ],
+   "avg": {
+    "2022": 5,
+    "2023": 5.6,
+    "2024": 7,
+    "2025": 6,
+    "2026": 7.6
+   }
+  },
+  {
+   "id": "IPE-V",
+   "name": "India: People and Economy, Unit V",
+   "ch": [
+    17
+   ],
+   "avg": {
+    "2022": 1,
+    "2023": 1.6,
+    "2024": 2.2,
+    "2025": 1.8,
+    "2026": 2.2
+   }
+  },
+  {
+   "id": "IPE-MAP",
+   "name": "Map work: locating and labelling on a political map of India",
+   "ch": [
+    19
+   ],
+   "avg": {
+    "2022": 5,
+    "2023": 5,
+    "2024": 5,
+    "2025": 5,
+    "2026": 5
+   }
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "FHG-I"
+   ],
+   "marks": 3
+  },
+  {
+   "units": [
+    "FHG-II"
+   ],
+   "marks": 8
+  },
+  {
+   "units": [
+    "FHG-III"
+   ],
+   "marks": 19
+  },
+  {
+   "units": [
+    "FHG-MAP"
+   ],
+   "marks": 5
+  },
+  {
+   "units": [
+    "IPE-I"
+   ],
+   "marks": 5
+  },
+  {
+   "units": [
+    "IPE-II"
+   ],
+   "marks": 3
+  },
+  {
+   "units": [
+    "IPE-III"
+   ],
+   "marks": 10
+  },
+  {
+   "units": [
+    "IPE-IV"
+   ],
+   "marks": 7
+  },
+  {
+   "units": [
+    "IPE-V"
+   ],
+   "marks": 5
+  },
+  {
+   "units": [
+    "IPE-MAP"
+   ],
+   "marks": 5
+  }
+ ],
+ "chapters": {
+  "1": "Fundamentals of Human Geography Ch 1: Human Geography: Nature and Scope",
+  "2": "Fundamentals of Human Geography Ch 2: The World Population: Distribution, Density and Growth",
+  "3": "Fundamentals of Human Geography Ch 3: Human Development",
+  "4": "Fundamentals of Human Geography Ch 4: Primary Activities",
+  "5": "Fundamentals of Human Geography Ch 5: Secondary Activities",
+  "6": "Fundamentals of Human Geography Ch 6: Tertiary and Quaternary Activities",
+  "7": "Fundamentals of Human Geography Ch 7: Transport, Communication and Trade (content section: Transport and Communication)",
+  "8": "Fundamentals of Human Geography Ch 8: International Trade",
+  "9": "India: People and Economy Ch 1: Population: Distribution, Density, Growth and Composition",
+  "10": "India: People and Economy Ch 2: Human Settlements",
+  "11": "India: People and Economy Ch 3: Land Resources and Agriculture",
+  "12": "India: People and Economy Ch 4: Water Resources",
+  "13": "India: People and Economy Ch 5: Mineral and Energy Resources",
+  "14": "India: People and Economy Ch 6: Planning and Sustainable Development in Indian Context",
+  "15": "India: People and Economy Ch 7: Transport and Communication",
+  "16": "India: People and Economy Ch 8: International Trade",
+  "17": "India: People and Economy Ch 9: Geographical Perspective on Selected Issues and Problems",
+  "18": "Map work: world political map",
+  "19": "Map work: political map of India"
+ },
+ "chAvg": {
+  "0": {
+   "2022": 0,
+   "2023": 0,
+   "2024": 0.2,
+   "2025": 0,
+   "2026": 0
+  },
+  "1": {
+   "2022": 0,
+   "2023": 3,
+   "2024": 3,
+   "2025": 3,
+   "2026": 3
+  },
+  "2": {
+   "2022": 0,
+   "2023": 4.8,
+   "2024": 3.8,
+   "2025": 4.2,
+   "2026": 4.2
+  },
+  "3": {
+   "2022": 0.6,
+   "2023": 2.8,
+   "2024": 4.2,
+   "2025": 4.3,
+   "2026": 4.8
+  },
+  "4": {
+   "2022": 0,
+   "2023": 3,
+   "2024": 5.4,
+   "2025": 4.2,
+   "2026": 4.6
+  },
+  "5": {
+   "2022": 5,
+   "2023": 4.8,
+   "2024": 2.8,
+   "2025": 3.7,
+   "2026": 3.4
+  },
+  "6": {
+   "2022": 4.6,
+   "2023": 3.2,
+   "2024": 3,
+   "2025": 3.7,
+   "2026": 3.8
+  },
+  "7": {
+   "2022": 5.4,
+   "2023": 5.8,
+   "2024": 5.8,
+   "2025": 5.5,
+   "2026": 5
+  },
+  "8": {
+   "2022": 0,
+   "2023": 3.6,
+   "2024": 2,
+   "2025": 3,
+   "2026": 1.6
+  },
+  "9": {
+   "2022": 1,
+   "2023": 5.2,
+   "2024": 5,
+   "2025": 4.7,
+   "2026": 3.6
+  },
+  "10": {
+   "2022": 1,
+   "2023": 3.8,
+   "2024": 4,
+   "2025": 3.8,
+   "2026": 3.6
+  },
+  "11": {
+   "2022": 0,
+   "2023": 2.6,
+   "2024": 3.6,
+   "2025": 3.3,
+   "2026": 5
+  },
+  "12": {
+   "2022": 2,
+   "2023": 3.6,
+   "2024": 2.2,
+   "2025": 4.5,
+   "2026": 2.4
+  },
+  "13": {
+   "2022": 1.6,
+   "2023": 2.8,
+   "2024": 3.8,
+   "2025": 3,
+   "2026": 2.8
+  },
+  "14": {
+   "2022": 2.8,
+   "2023": 3.8,
+   "2024": 2,
+   "2025": 1.3,
+   "2026": 2.4
+  },
+  "15": {
+   "2022": 5,
+   "2023": 3.2,
+   "2024": 5,
+   "2025": 2.8,
+   "2026": 4
+  },
+  "16": {
+   "2022": 0,
+   "2023": 2.4,
+   "2024": 2,
+   "2025": 3.2,
+   "2026": 3.6
+  },
+  "17": {
+   "2022": 1,
+   "2023": 1.6,
+   "2024": 2.2,
+   "2025": 1.8,
+   "2026": 2.2
+  },
+  "18": {
+   "2022": 0,
+   "2023": 5,
+   "2024": 5,
+   "2025": 5,
+   "2026": 5
+  },
+  "19": {
+   "2022": 5,
+   "2023": 5,
+   "2024": 5,
+   "2025": 5,
+   "2026": 5
+  }
+ },
+ "topics": [
+  {
+   "name": "Factors of world population distribution",
+   "ch": 2,
+   "years": 4,
+   "papers": 15,
+   "recent": 12,
+   "avg": 2
+  },
+  {
+   "name": "Approaches to human development",
+   "ch": 3,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.5
+  },
+  {
+   "name": "Population growth, change and most populous countries",
+   "ch": 2,
+   "years": 4,
+   "papers": 11,
+   "recent": 8,
+   "avg": 0.9
+  },
+  {
+   "name": "Dairy, mixed farming, market gardening, Mediterranean",
+   "ch": 4,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1.1
+  },
+  {
+   "name": "Human Development Index and country groups",
+   "ch": 3,
+   "years": 4,
+   "papers": 13,
+   "recent": 11,
+   "avg": 1.5
+  },
+  {
+   "name": "Communication and the digital divide",
+   "ch": 7,
+   "years": 5,
+   "papers": 6,
+   "recent": 4,
+   "avg": 0.5
+  },
+  {
+   "name": "Migration: push and pull factors",
+   "ch": 2,
+   "years": 4,
+   "papers": 8,
+   "recent": 6,
+   "avg": 0.2
+  },
+  {
+   "name": "Phases of population growth in India",
+   "ch": 9,
+   "years": 4,
+   "papers": 14,
+   "recent": 11,
+   "avg": 1.3
+  },
+  {
+   "name": "Linguistic composition of India",
+   "ch": 9,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.3
+  },
+  {
+   "name": "Common property resources",
+   "ch": 11,
+   "years": 2,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0.3
+  },
+  {
+   "name": "Sea ports of India as gateways",
+   "ch": 16,
+   "years": 4,
+   "papers": 15,
+   "recent": 12,
+   "avg": 1.4
+  },
+  {
+   "name": "Indian Railways and Konkan Railway",
+   "ch": 15,
+   "years": 5,
+   "papers": 13,
+   "recent": 9,
+   "avg": 0.9
+  },
+  {
+   "name": "Migration in India: causes and consequences",
+   "ch": 9,
+   "years": 3,
+   "papers": 3,
+   "recent": 2,
+   "avg": 0.2
+  },
+  {
+   "name": "Tertiary activities and services",
+   "ch": 6,
+   "years": 5,
+   "papers": 16,
+   "recent": 13,
+   "avg": 1.5
+  },
+  {
+   "name": "Urbanisation trends and urban schemes",
+   "ch": 10,
+   "years": 5,
+   "papers": 13,
+   "recent": 12,
+   "avg": 1.4
+  },
+  {
+   "name": "Nature-human relationship: determinism, possibilism, neo-determinism",
+   "ch": 1,
+   "years": 4,
+   "papers": 21,
+   "recent": 18,
+   "avg": 2.4
+  },
+  {
+   "name": "Problems of Indian agriculture",
+   "ch": 11,
+   "years": 4,
+   "papers": 10,
+   "recent": 9,
+   "avg": 1.5
+  },
+  {
+   "name": "Mineral belts and distribution of minerals",
+   "ch": 13,
+   "years": 5,
+   "papers": 16,
+   "recent": 10,
+   "avg": 0.9
+  },
+  {
+   "name": "Factors of industrial location",
+   "ch": 5,
+   "years": 5,
+   "papers": 14,
+   "recent": 10,
+   "avg": 1.3
+  },
+  {
+   "name": "Classification of industries (footloose, ownership, raw material)",
+   "ch": 5,
+   "years": 5,
+   "papers": 18,
+   "recent": 12,
+   "avg": 0.7
+  },
+  {
+   "name": "Pipelines",
+   "ch": 7,
+   "years": 2,
+   "papers": 2,
+   "recent": 2,
+   "avg": 0.3
+  },
+  {
+   "name": "Types, benefits and problems of international trade",
+   "ch": 8,
+   "years": 4,
+   "papers": 7,
+   "recent": 4,
+   "avg": 0.6
+  },
+  {
+   "name": "Indira Gandhi Canal command area",
+   "ch": 14,
+   "years": 5,
+   "papers": 10,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "Road network and transport in India",
+   "ch": 15,
+   "years": 5,
+   "papers": 9,
+   "recent": 6,
+   "avg": 0.5
+  },
+  {
+   "name": "Map work: world map (5 marks)",
+   "ch": 18,
+   "years": 4,
+   "papers": 25,
+   "recent": 21,
+   "avg": 5
+  },
+  {
+   "name": "Map work: India map (5 marks)",
+   "ch": 19,
+   "years": 5,
+   "papers": 31,
+   "recent": 21,
+   "avg": 5
+  },
+  {
+   "name": "Trade services: retail, wholesale, marketing centres",
+   "ch": 6,
+   "years": 5,
+   "papers": 14,
+   "recent": 10,
+   "avg": 0.7
+  },
+  {
+   "name": "Bharmaur tribal region",
+   "ch": 14,
+   "years": 5,
+   "papers": 11,
+   "recent": 7,
+   "avg": 0.6
+  },
+  {
+   "name": "Cottage, small-scale and large-scale manufacturing",
+   "ch": 5,
+   "years": 5,
+   "papers": 9,
+   "recent": 7,
+   "avg": 1.2
+  },
+  {
+   "name": "National Waterways",
+   "ch": 15,
+   "years": 3,
+   "papers": 9,
+   "recent": 7,
+   "avg": 0.5
+  },
+  {
+   "name": "Trans-continental railways and rail transport",
+   "ch": 7,
+   "years": 5,
+   "papers": 13,
+   "recent": 9,
+   "avg": 1.6
+  },
+  {
+   "name": "Road transport",
+   "ch": 7,
+   "years": 2,
+   "papers": 6,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Border Roads Organisation",
+   "ch": 15,
+   "years": 4,
+   "papers": 8,
+   "recent": 6,
+   "avg": 0.3
+  },
+  {
+   "name": "National highways: Golden Quadrilateral, corridors, Bharatmala",
+   "ch": 15,
+   "years": 5,
+   "papers": 11,
+   "recent": 10,
+   "avg": 0.8
+  },
+  {
+   "name": "Waterways, shipping canals and sea routes",
+   "ch": 7,
+   "years": 5,
+   "papers": 17,
+   "recent": 12,
+   "avg": 1.8
+  },
+  {
+   "name": "Water pollution and Namami Gange",
+   "ch": 12,
+   "years": 5,
+   "papers": 17,
+   "recent": 11,
+   "avg": 1.2
+  },
+  {
+   "name": "Land degradation",
+   "ch": 11,
+   "years": 4,
+   "papers": 10,
+   "recent": 7,
+   "avg": 0.3
+  },
+  {
+   "name": "Planning, target-area and sustainable development",
+   "ch": 14,
+   "years": 5,
+   "papers": 10,
+   "recent": 8,
+   "avg": 1
+  },
+  {
+   "name": "Tourism and medical tourism",
+   "ch": 6,
+   "years": 2,
+   "papers": 5,
+   "recent": 2,
+   "avg": 0.1
+  },
+  {
+   "name": "High-technology and modern manufacturing",
+   "ch": 5,
+   "years": 3,
+   "papers": 9,
+   "recent": 5,
+   "avg": 0.4
+  },
+  {
+   "name": "Communication networks in India",
+   "ch": 15,
+   "years": 3,
+   "papers": 4,
+   "recent": 2,
+   "avg": 0.2
+  },
+  {
+   "name": "Air and noise pollution",
+   "ch": 17,
+   "years": 5,
+   "papers": 9,
+   "recent": 7,
+   "avg": 1
+  },
+  {
+   "name": "Growth vs development; meaning of human development",
+   "ch": 3,
+   "years": 5,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1.1
+  },
+  {
+   "name": "Importance of transport and communication; air transport",
+   "ch": 7,
+   "years": 4,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.6
+  },
+  {
+   "name": "Non-conventional energy and nuclear power",
+   "ch": 13,
+   "years": 4,
+   "papers": 12,
+   "recent": 7,
+   "avg": 0.5
+  },
+  {
+   "name": "Quaternary and quinary activities, outsourcing",
+   "ch": 6,
+   "years": 5,
+   "papers": 14,
+   "recent": 13,
+   "avg": 1.1
+  },
+  {
+   "name": "Pipelines in India",
+   "ch": 15,
+   "years": 5,
+   "papers": 6,
+   "recent": 4,
+   "avg": 0.6
+  },
+  {
+   "name": "Conservation of mineral resources",
+   "ch": 13,
+   "years": 2,
+   "papers": 3,
+   "recent": 2,
+   "avg": 0.5
+  },
+  {
+   "name": "Water pollution and other environmental problems",
+   "ch": 17,
+   "years": 2,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.2
+  },
+  {
+   "name": "Composition and direction of India's trade",
+   "ch": 16,
+   "years": 4,
+   "papers": 15,
+   "recent": 12,
+   "avg": 1.4
+  },
+  {
+   "name": "Types of rural settlements",
+   "ch": 10,
+   "years": 4,
+   "papers": 16,
+   "recent": 12,
+   "avg": 1
+  },
+  {
+   "name": "Water resources: availability, groundwater and use",
+   "ch": 12,
+   "years": 4,
+   "papers": 8,
+   "recent": 6,
+   "avg": 0.5
+  },
+  {
+   "name": "Plantation agriculture",
+   "ch": 4,
+   "years": 3,
+   "papers": 5,
+   "recent": 5,
+   "avg": 1
+  },
+  {
+   "name": "Distribution and density of population in India",
+   "ch": 9,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 1.2
+  },
+  {
+   "name": "Hunting and gathering",
+   "ch": 4,
+   "years": 3,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.5
+  },
+  {
+   "name": "Urban settlements: evolution and functional classification of towns",
+   "ch": 10,
+   "years": 4,
+   "papers": 13,
+   "recent": 11,
+   "avg": 1.4
+  },
+  {
+   "name": "Nomadic herding and commercial livestock rearing",
+   "ch": 4,
+   "years": 4,
+   "papers": 11,
+   "recent": 7,
+   "avg": 0.7
+  },
+  {
+   "name": "Dryland, rainfed and irrigated farming",
+   "ch": 11,
+   "years": 4,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.3
+  },
+  {
+   "name": "Mining: methods and conditions",
+   "ch": 4,
+   "years": 3,
+   "papers": 5,
+   "recent": 5,
+   "avg": 0.4
+  },
+  {
+   "name": "Conventional energy: coal, petroleum, refineries",
+   "ch": 13,
+   "years": 4,
+   "papers": 9,
+   "recent": 9,
+   "avg": 1.2
+  },
+  {
+   "name": "World Trade Organization",
+   "ch": 8,
+   "years": 4,
+   "papers": 6,
+   "recent": 6,
+   "avg": 0.6
+  },
+  {
+   "name": "Bases of international trade",
+   "ch": 8,
+   "years": 4,
+   "papers": 9,
+   "recent": 8,
+   "avg": 0.8
+  },
+  {
+   "name": "Watershed management case studies",
+   "ch": 12,
+   "years": 4,
+   "papers": 12,
+   "recent": 10,
+   "avg": 1.2
+  },
+  {
+   "name": "Types of ports and airports",
+   "ch": 7,
+   "years": 4,
+   "papers": 10,
+   "recent": 9,
+   "avg": 0.8
+  },
+  {
+   "name": "Demographic transition theory",
+   "ch": 2,
+   "years": 4,
+   "papers": 12,
+   "recent": 9,
+   "avg": 1.1
+  },
+  {
+   "name": "Water conservation and rainwater harvesting",
+   "ch": 12,
+   "years": 3,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.3
+  },
+  {
+   "name": "Pillars of human development",
+   "ch": 3,
+   "years": 4,
+   "papers": 8,
+   "recent": 6,
+   "avg": 0.7
+  },
+  {
+   "name": "Nature, scope and approaches of human geography",
+   "ch": 1,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 0.6
+  },
+  {
+   "name": "Adolescents, youth and skill policy",
+   "ch": 9,
+   "years": 3,
+   "papers": 5,
+   "recent": 5,
+   "avg": 0.7
+  },
+  {
+   "name": "Land use categories and changes",
+   "ch": 11,
+   "years": 3,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.7
+  },
+  {
+   "name": "Balance of trade",
+   "ch": 8,
+   "years": 2,
+   "papers": 2,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Subsistence, grain and co-operative farming",
+   "ch": 4,
+   "years": 3,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.5
+  },
+  {
+   "name": "Free trade and dumping",
+   "ch": 8,
+   "years": 3,
+   "papers": 7,
+   "recent": 7,
+   "avg": 0.6
+  },
+  {
+   "name": "Unreadable or outside the chapter list",
+   "ch": 0,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Gender and human development",
+   "ch": 3,
+   "years": 3,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0.2
+  },
+  {
+   "name": "Urban waste disposal",
+   "ch": 17,
+   "years": 2,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.6
+  },
+  {
+   "name": "Crops and cropping in India",
+   "ch": 11,
+   "years": 3,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.5
+  },
+  {
+   "name": "Slums",
+   "ch": 17,
+   "years": 2,
+   "papers": 3,
+   "recent": 2,
+   "avg": 0.1
+  },
+  {
+   "name": "Occupational and rural-urban composition",
+   "ch": 9,
+   "years": 3,
+   "papers": 6,
+   "recent": 5,
+   "avg": 1
+  }
+ ]
+}

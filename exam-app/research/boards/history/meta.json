@@ -1,0 +1,676 @@
+{
+ "id": "history",
+ "name": "History",
+ "board": "CBSE",
+ "cls": 12,
+ "code": "027",
+ "stream": "Humanities",
+ "max": 80,
+ "checked": "8 Dec 2026",
+ "syllabus": {
+  "label": "CBSE History syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/History_SrSec_2025-26.pdf"
+ },
+ "pages": {
+  "qp": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+  "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme.html"
+ },
+ "units": [
+  {
+   "id": "I",
+   "name": "Themes in Indian History Part I",
+   "ch": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "II",
+   "name": "Themes in Indian History Part II",
+   "ch": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "III",
+   "name": "Themes in Indian History Part III",
+   "ch": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "MAP",
+   "name": "Map work (map items from Parts I, II and III)",
+   "ch": [
+    13
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "I"
+   ],
+   "marks": 25
+  },
+  {
+   "units": [
+    "II"
+   ],
+   "marks": 25
+  },
+  {
+   "units": [
+    "III"
+   ],
+   "marks": 25
+  },
+  {
+   "units": [
+    "MAP"
+   ],
+   "marks": 5
+  }
+ ],
+ "chapters": {
+  "1": "Bricks, Beads and Bones: The Harappan Civilisation",
+  "2": "Kings, Farmers and Towns: Early States and Economies (c. 600 BCE-600 CE)",
+  "3": "Kingship, Caste and Class: Early Societies (c. 600 BCE-600 CE)",
+  "4": "Thinkers, Beliefs and Buildings: Cultural Developments (c. 600 BCE-600 CE)",
+  "5": "Through the Eyes of Travellers: Perceptions of Society (c. tenth to seventeenth centuries)",
+  "6": "Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts (c. eighth to eighteenth centuries)",
+  "7": "An Imperial Capital - Vijayanagar (c. fourteenth to sixteenth centuries)",
+  "8": "Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire (c. sixteenth-seventeenth centuries)",
+  "9": "Colonialism and the Countryside: Exploring Official Archives",
+  "10": "Rebels and the Raj: 1857 Revolt and its Representations",
+  "11": "Mahatma Gandhi and the National Movement: Civil Disobedience and Beyond",
+  "12": "Framing of the Constitution: The Beginning of a New Era",
+  "13": "Map work"
+ },
+ "years": {
+  "2022": {
+   "max": 40,
+   "note": "40-mark Term II paper (reduced syllabus), 10 questions; not used for the ranking"
+  },
+  "2023": {
+   "max": 80
+  },
+  "2024": {
+   "max": 80
+  },
+  "2025": {
+   "max": 80
+  },
+  "2026": {
+   "max": 80
+  }
+ },
+ "rankFrom": 2023,
+ "files": {
+  "2022": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/History.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/History.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/HISTORY.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/History.zip"
+  },
+  "2023": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/HISTORY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/History_Eng.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/History.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/History.zip"
+  },
+  "2024": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/HISTORY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/History.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/History.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/History.zip"
+  },
+  "2025": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/HISTORY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/History.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/History.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/HISTORY.zip"
+  },
+  "2026": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/History.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/HISTORY.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/HISTORY.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/HISTORY.zip"
+  }
+ },
+ "families": [
+  [
+   [
+    13
+   ],
+   "^map",
+   "Map work (5 marks)"
+  ],
+  [
+   [
+    0
+   ],
+   "vietnam|reformer|italy",
+   "Questions outside the chapter list (world history, reformers)"
+  ],
+  [
+   [
+    13
+   ],
+   "location|territory|capital|place|state|empire|city|century|kanpur",
+   "Map work (5 marks)"
+  ],
+  [
+   [
+    0
+   ],
+   "mughal|abul ?fazl|akbar|badshah|taswir|darbar|shah ?jahan|ibadat|sulh",
+   "Kings and Chronicles: Mughal courts (2022 only, not in 2025-26 syllabus)"
+  ],
+  [
+   [
+    1
+   ],
+   "cunningham|marshall|wheeler|archaeolog|\\basi\\b|author|prehistoric|archaeogenetic|rakhigarhi",
+   "Archaeologists and the discovery of Harappa"
+  ],
+  [
+   [
+    1
+   ],
+   "drainage|planning|mohenjodaro|wells|architecture|granar|urban|town|settlement",
+   "Harappan town planning and drainage"
+  ],
+  [
+   [
+    1
+   ],
+   "seal|script|religion|proto ?shiva|priest|weights",
+   "Harappan seals, script, weights and religion"
+  ],
+  [
+   [
+    1
+   ],
+   "agricultur|food|diet|irrigation|canal|shortughai",
+   "Harappan agriculture and subsistence"
+  ],
+  [
+   [
+    1
+   ],
+   "craft|bead|raw ?material|trade|meluhha|artefact|jewel",
+   "Harappan crafts, raw materials and trade"
+  ],
+  [
+   [
+    1
+   ],
+   "decline|collapse|migration",
+   "Decline of the Harappan civilisation"
+  ],
+  [
+   [
+    1
+   ],
+   "burial|social|authority|administration",
+   "Harappan society, burials and authority"
+  ],
+  [
+   [
+    1
+   ],
+   ".",
+   "Harappan sites and features"
+  ],
+  [
+   [
+    2
+   ],
+   "coin",
+   "Coins as sources"
+  ],
+  [
+   [
+    2
+   ],
+   "prinsep|inscription|epigraph|prashasti|limitation|rudradaman|silk ?weaver|evidence",
+   "Inscriptions and epigraphy"
+  ],
+  [
+   [
+    2
+   ],
+   "maurya|ashoka|megasthenes|arthashastra|pativedaka|kalinga|lion ?capital|dhamma|chandragupta",
+   "Mauryan Empire and Ashoka"
+  ],
+  [
+   [
+    2
+   ],
+   "magadha|mahajanapada|pataliputra|sixth ?century",
+   "Mahajanapadas and the rise of Magadha"
+  ],
+  [
+   [
+    2
+   ],
+   "land ?grant|agricultur",
+   "Agrarian change and land grants"
+  ],
+  [
+   [
+    2
+   ],
+   "chronolog|dynast|rulers|order|shunga|kushana|gupta|tamilakam",
+   "Early dynasties and chronology"
+  ],
+  [
+   [
+    2
+   ],
+   ".",
+   "Early states, cities and trade"
+  ],
+  [
+   [
+    3
+   ],
+   "mahabharata|critical ?edition|dhritarashtra|draupadi|gandhari|hidimba|eklavya|ekalavya|ghatotkacha|kaurava|pandava",
+   "The Mahabharata as a source"
+  ],
+  [
+   [
+    3
+   ],
+   "prabhavati|satavahana|gotami|vakataka|matronym",
+   "Women, kinship and Satavahana/Vakataka evidence"
+  ],
+  [
+   [
+    3
+   ],
+   "marriage|polygyn|patrilin|gotra|stridhana|manusmriti|familial|family|kinship",
+   "Kinship, marriage rules and patriliny"
+  ],
+  [
+   [
+    3
+   ],
+   ".",
+   "Varna, social differences and kingship"
+  ],
+  [
+   [
+    4
+   ],
+   "sanchi|begum|stupa|amravati",
+   "Sanchi and the stupa"
+  ],
+  [
+   [
+    4
+   ],
+   "puranic|temple|deogarh|kailash|gandhara|mathura|sculpt|bodhisattva|image",
+   "Puranic Hinduism, temples and sculpture"
+  ],
+  [
+   [
+    4
+   ],
+   "jain",
+   "Jainism"
+  ],
+  [
+   [
+    4
+   ],
+   "buddh|sangha|tipitaka|tripitaka|sigala|therigatha|sermon",
+   "The Buddha, his teachings and the Sangha"
+  ],
+  [
+   [
+    4
+   ],
+   ".",
+   "Mid-first millennium BCE thinkers and traditions"
+  ],
+  [
+   [
+    5
+   ],
+   "bernier|montesquieu|asiatic|despotism",
+   "Bernier and the Mughal Empire"
+  ],
+  [
+   [
+    5
+   ],
+   "ibn ?battuta",
+   "Ibn Battuta"
+  ],
+  [
+   [
+    5
+   ],
+   "biruni|kitab",
+   "Al-Biruni and Kitab-ul-Hind"
+  ],
+  [
+   [
+    5
+   ],
+   ".",
+   "Foreign travellers and their countries"
+  ],
+  [
+   [
+    6
+   ],
+   "kabir",
+   "Kabir"
+  ],
+  [
+   [
+    6
+   ],
+   "nanak|sikh|granth|gobind",
+   "Guru Nanak and the Sikh tradition"
+  ],
+  [
+   [
+    6
+   ],
+   "sufi|chishti|nizamuddin|khusrau|dargah|salim|ajmer|islamic|silsila",
+   "Sufi traditions and dargahs"
+  ],
+  [
+   [
+    6
+   ],
+   "alvar|nayanar|karaikkal|appar|divyaprabandham|chola|nataraja",
+   "Alvars, Nayanars and Chola patronage"
+  ],
+  [
+   [
+    6
+   ],
+   "mira",
+   "Mirabai"
+  ],
+  [
+   [
+    6
+   ],
+   "virashaiva|basavanna|lingayat",
+   "Virashaiva tradition"
+  ],
+  [
+   [
+    6
+   ],
+   ".",
+   "Bhakti traditions and regions"
+  ],
+  [
+   [
+    7
+   ],
+   "mackenzie|hampi",
+   "Colin Mackenzie and the rediscovery of Hampi"
+  ],
+  [
+   [
+    7
+   ],
+   "temple|virupaksha|vitthala|pampa|religious",
+   "Vijayanagara temples"
+  ],
+  [
+   [
+    7
+   ],
+   "fortif|water|tank|site",
+   "Fortifications, water resources and site"
+  ],
+  [
+   [
+    7
+   ],
+   "mahanavami|royal ?centre",
+   "Royal Centre and Mahanavami Dibba"
+  ],
+  [
+   [
+    7
+   ],
+   "amara|nayaka",
+   "Amara-nayaka system"
+  ],
+  [
+   [
+    7
+   ],
+   ".",
+   "Vijayanagara rulers, history and decline"
+  ],
+  [
+   [
+    8
+   ],
+   "ain ?i ?akbari|\\bain\\b|abul ?fazl",
+   "Ain-i-Akbari as a source"
+  ],
+  [
+   [
+    8
+   ],
+   "panchayat",
+   "Village panchayats"
+  ],
+  [
+   [
+    8
+   ],
+   "women",
+   "Women in agrarian society"
+  ],
+  [
+   [
+    8
+   ],
+   "zamindar",
+   "Zamindars"
+  ],
+  [
+   [
+    8
+   ],
+   "forest|tribal|tribe|ahom|lohani|hill",
+   "Forest dwellers and tribes"
+  ],
+  [
+   [
+    8
+   ],
+   "revenue|land|mansab|officer",
+   "Land revenue and classification"
+  ],
+  [
+   [
+    8
+   ],
+   ".",
+   "Mughal agrarian society and agriculture"
+  ],
+  [
+   [
+    9
+   ],
+   "permanent|zamindar|jotedar|sunset|regulating",
+   "Permanent Settlement, zamindars and jotedars"
+  ],
+  [
+   [
+    9
+   ],
+   "paharia|santhal|buchanan|rajmahal|damin",
+   "Paharias, Santhals and Buchanan"
+  ],
+  [
+   [
+    9
+   ],
+   "deccan|ryot|cotton|civil ?war|limitation|ricardo|rent|bombay",
+   "Deccan: Ryotwari, cotton boom and the 1875 riots"
+  ],
+  [
+   [
+    9
+   ],
+   "fifth ?report",
+   "The Fifth Report (1813)"
+  ],
+  [
+   [
+    9
+   ],
+   ".",
+   "Colonial land policy and chronology"
+  ],
+  [
+   [
+    10
+   ],
+   "awadh|taluqdar|subsidiary|hanwant|bentinck",
+   "Awadh, Subsidiary Alliance and taluqdars"
+  ],
+  [
+   [
+    10
+   ],
+   "laxmibai|jhansi|\\bart\\b|literature|imagery|poem|memory",
+   "Images and memory of 1857"
+  ],
+  [
+   [
+    10
+   ],
+   "unity|rumour|cartridge|planning|cause|outbreak|meerut|red ?fort|arzi",
+   "Causes, rumours and spread of the revolt"
+  ],
+  [
+   [
+    10
+   ],
+   "suppression|threat",
+   "British suppression of the revolt"
+  ],
+  [
+   [
+    10
+   ],
+   ".",
+   "Leaders and centres of 1857"
+  ],
+  [
+   [
+    11
+   ],
+   "non ?cooperation|khilafat|rowlatt|jallianwala|1919|1922",
+   "Non-Cooperation and Khilafat"
+  ],
+  [
+   [
+    11
+   ],
+   "salt|dandi|civil ?disobedience|irwin|lahore|1930",
+   "Salt Satyagraha and Civil Disobedience"
+  ],
+  [
+   [
+    11
+   ],
+   "quit ?india",
+   "Quit India Movement"
+  ],
+  [
+   [
+    11
+   ],
+   "source",
+   "Sources for Gandhi and the national movement"
+  ],
+  [
+   [
+    11
+   ],
+   "charkha|reformer",
+   "Gandhi as social reformer; charkha"
+  ],
+  [
+   [
+    11
+   ],
+   "chronolog",
+   "National movement chronology"
+  ],
+  [
+   [
+    11
+   ],
+   ".",
+   "Gandhi's early career and nationalism before him"
+  ],
+  [
+   [
+    12
+   ],
+   "objectives ?resolution|preamble|vision|flag",
+   "Objectives Resolution and the national flag"
+  ],
+  [
+   [
+    12
+   ],
+   "centre|federal|state|lists",
+   "Centre-State powers and federalism"
+  ],
+  [
+   [
+    12
+   ],
+   "language",
+   "National language debate"
+  ],
+  [
+   [
+    12
+   ],
+   "pant|separate ?electorate|loyal|minorit",
+   "Rights of minorities and separate electorates"
+  ],
+  [
+   [
+    12
+   ],
+   "women|hansa",
+   "Women in the Constituent Assembly"
+  ],
+  [
+   [
+    12
+   ],
+   ".",
+   "Constituent Assembly: members, committees and working"
+  ]
+ ]
+}

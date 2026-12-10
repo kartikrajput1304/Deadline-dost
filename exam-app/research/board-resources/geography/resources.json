@@ -1,0 +1,3625 @@
+{
+ "subject": "geography",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE Geography syllabus 2025-26",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Geography_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "en",
+   "why": "Shows the exact map items and unit weightage.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Geography sample paper 2026-27",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-SQP.pdf",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "Practise the latest paper pattern.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Geography marking scheme 2026-27",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-MS.pdf",
+   "source": "CBSE",
+   "type": "marking-scheme",
+   "lang": "en",
+   "why": "See how marks are given, point by point.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE sample papers and marking schemes page, Class XII 2026-27",
+   "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "both",
+   "why": "All sample papers in English and Hindi in one place.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Practical Work in Geography Part II, chapter 1 (English)",
+   "url": "https://ncert.nic.in/textbook/pdf/legy301.pdf",
+   "source": "NCERT",
+   "type": "lab",
+   "lang": "en",
+   "why": "Data, maps and practical-skill chapters used in the practical paper.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Practical Work in Geography Part II, chapter 1 (Hindi)",
+   "url": "https://ncert.nic.in/textbook/pdf/lhgy301.pdf",
+   "source": "NCERT",
+   "type": "lab",
+   "lang": "hi",
+   "why": "Hindi-medium version of the practical book.",
+   "pick": "official"
+  },
+  {
+   "title": "Class 12 Geography - Complete MAPS In One Shot | Tricks For Board Exam",
+   "url": "https://www.youtube.com/watch?v=BWsJYdY14VM",
+   "source": "Humanities Wallah - Class 12th",
+   "type": "video",
+   "lang": "en",
+   "why": "Popular one-video map revision for both maps.",
+   "pick": "popular",
+   "popular": "187,386 views"
+  },
+  {
+   "title": "Human Geography: Nature And Scope Full Chapter |Class 12 Geography Chapter 1 | CBSE NCERT (2022-23)",
+   "url": "https://www.youtube.com/watch?v=lsp7oXb7b7w",
+   "source": "Magnet Brains",
+   "type": "video",
+   "lang": "en",
+   "why": "Most-watched free lesson to start the first chapter; the channel covers every chapter.",
+   "pick": "popular",
+   "popular": "1,403,915 views"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Geography: Nature and Scope (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Geography: Nature and Scope (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Human Geography: Nature And Scope Full Chapter |Class 12 Geography Chapter 1 | CBSE NCERT (2022-23)",
+     "url": "https://www.youtube.com/watch?v=lsp7oXb7b7w",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "1,403,915 views"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "NCERT textbook: The World Population: Distribution, Density and Growth (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: The World Population: Distribution, Density and Growth (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "The World Population - Distribution, Density and Growth | Class 12 | Geography",
+     "url": "https://www.youtube.com/watch?v=pTKO4MeQ2tk",
+     "source": "Padhaku Vimaan",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "341,815 views"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Development (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Human Development Class 12 Geography One Shot | Rapid Revision 2024-25",
+     "url": "https://www.youtube.com/watch?v=BtPo8Mu5O4g",
+     "source": "The Twin Bros - Humanities Ka Ghar",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "113,919 views"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Primary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Primary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Primary Activities - Full Chapter Explanation | Class 12 Geography Chapter 5 | 2022-23",
+     "url": "https://www.youtube.com/watch?v=M-_Z5Xl9HTM",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "435,338 views"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Secondary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Secondary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geography | Secondary Activities | Full Chapter Explanation | Digraj Singh Rajput",
+     "url": "https://www.youtube.com/watch?v=BsUTqdNvuyE",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "365,394 views"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Tertiary and Quaternary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Tertiary and Quaternary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geography | Tertiary & Quaternary Activities | Full Chapter Explanation | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=g5sTfwMKht4",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "320,672 views"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geography | Transport and Communications | Full Chapter Explanation | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=aoM7ZaixSSA",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "479,413 views"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT textbook: International Trade (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: International Trade (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "International Trade Class 12 Geography One Shot | Rapid Revision 2024-25",
+     "url": "https://www.youtube.com/watch?v=Evi524qzdQY",
+     "source": "The Twin Bros - Humanities Ka Ghar",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "108,823 views"
+    }
+   ]
+  },
+  "9": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Population: Distribution, Density, Growth and Composition - Full Chapter | Class 12 Geography Ch 1",
+     "url": "https://www.youtube.com/watch?v=zNnAbPw0SqQ",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "486,579 views"
+    }
+   ]
+  },
+  "10": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Settlements (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Settlements (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography Chapter 4 | Human Settlements Full Chapter Explanation (2022-23)",
+     "url": "https://www.youtube.com/watch?v=pfQpfP0KebA",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "364,953 views"
+    }
+   ]
+  },
+  "11": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Land Resources and Agriculture Class 12 One Shot | CBSE Class 12th Geography CBSE 2027",
+     "url": "https://www.youtube.com/watch?v=XAj8MU5M0m8",
+     "source": "Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "83,022 views"
+    }
+   ]
+  },
+  "12": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Water Resources (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Water Resources (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography Chapter 6 | Water Resources Full Chapter Explanation (2022-23)",
+     "url": "https://www.youtube.com/watch?v=kcP38lUPYZg",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "351,111 views"
+    }
+   ]
+  },
+  "13": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Mineral and Energy Resources (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Mineral and Energy Resources (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Mineral and Energy Resources | Geography | Digraj Singh Rajput | Social School",
+     "url": "https://www.youtube.com/watch?v=00uADKQd1KQ",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "282,513 views"
+    }
+   ]
+  },
+  "14": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Planning and Sustainable Development in Indian Context (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Planning and Sustainable Development in Indian Context (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Planning & Sustainable Development in Indian Context | Full Chapter | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=I_6GkYajCE0",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "221,179 views"
+    }
+   ]
+  },
+  "15": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport and Communication (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport and Communication (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th- Geography | Transport and Communication | Full Chapter Explanation | Book 2 | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=kINtbSdyTFc",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "265,295 views"
+    }
+   ]
+  },
+  "16": {
+   "resources": [
+    {
+     "title": "NCERT textbook: International Trade (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: International Trade (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "International Trade Class 12 One Shot: India - People and Economy | Geography Full Chapter Revision",
+     "url": "https://www.youtube.com/watch?v=jSQCOfzOuUc",
+     "source": "Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "29,904 views"
+    }
+   ]
+  },
+  "17": {
+   "resources": [
+    {
+     "title": "NCERT textbook: Geographical Perspective on Selected Issues and Problems (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy209.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Geographical Perspective on Selected Issues and Problems (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy209.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th- Geographical Perspective on Selected Issues and Problems| Full Chapter | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=aU4-0KQeHUU",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson for revision.",
+     "pick": "popular",
+     "popular": "158,048 views"
+    }
+   ]
+  },
+  "18": {
+   "resources": [
+    {
+     "title": "CBSE Geography syllabus 2025-26",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Geography_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Shows the exact map items and unit weightage.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Geography sample paper 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-SQP.pdf",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Practise the latest paper pattern.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Geography marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "See how marks are given, point by point.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography - Complete MAPS In One Shot | Tricks For Board Exam",
+     "url": "https://www.youtube.com/watch?v=BWsJYdY14VM",
+     "source": "Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular map-work revision video with practice tips.",
+     "pick": "popular",
+     "popular": "187,386 views"
+    }
+   ]
+  },
+  "19": {
+   "resources": [
+    {
+     "title": "CBSE Geography syllabus 2025-26",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Geography_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Shows the exact map items and unit weightage.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Geography sample paper 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-SQP.pdf",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Practise the latest paper pattern.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Geography marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "See how marks are given, point by point.",
+     "pick": "official"
+    },
+    {
+     "title": "Complete Map Work in One Video 🔥 | Class 12 Geography | Boards 2026",
+     "url": "https://www.youtube.com/watch?v=DWTW7gpmDV8",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular map-work revision video with practice tips.",
+     "pick": "popular",
+     "popular": "41,517 views"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "Factors of world population distribution",
+   "ch": 2,
+   "tip": "Sort factors into geographic, economic and social-cultural groups; give one named region as example for each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: The World Population: Distribution, Density and Growth (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: The World Population: Distribution, Density and Growth (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "The World Population - Distribution, Density and Growth | Class 12 | Geography",
+     "url": "https://www.youtube.com/watch?v=pTKO4MeQ2tk",
+     "source": "Padhaku Vimaan",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "341,815 views"
+    }
+   ]
+  },
+  {
+   "name": "Approaches to human development",
+   "ch": 3,
+   "tip": "Learn the four approaches (income, welfare, basic needs, capability) with one line each; do not mix them up.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Development (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Approaches to Human Development - Human Development | Class 12 Geography Chapter 3 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=LMhDd11joP4",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "52,839 views"
+    }
+   ]
+  },
+  {
+   "name": "Population growth, change and most populous countries",
+   "ch": 2,
+   "tip": "Separate natural increase from migration; memorise the most populous countries and the growth-rate formula.",
+   "resources": [
+    {
+     "title": "NCERT textbook: The World Population: Distribution, Density and Growth (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: The World Population: Distribution, Density and Growth (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "The World Population - Distribution, Density and Growth | Class 12 | Geography",
+     "url": "https://www.youtube.com/watch?v=pTKO4MeQ2tk",
+     "source": "Padhaku Vimaan",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "341,815 views"
+    },
+    {
+     "title": "The World Population Distribution, Density and Growth Class 12 Geography One Shot | Rapid Revision",
+     "url": "https://www.youtube.com/watch?v=DrUyYII_Q6Q",
+     "source": "The Twin Bros - Humanities Ka Ghar",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "115,982 views"
+    }
+   ]
+  },
+  {
+   "name": "Dairy, mixed farming, market gardening, Mediterranean",
+   "ch": 4,
+   "tip": "Compare each type by region, crops, climate and inputs in a table; Mediterranean is famous for citrus and grapes.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Primary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Primary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Dairy Farming - Primary Activities | Class 12 Geography Chapter 4 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=WXr1rE-2Irg",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "67,352 views"
+    },
+    {
+     "title": "Mixed Farming - Primary Activities | Class 12 Geography Chapter 4 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=-a3e6L3dl2o",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "67,171 views"
+    }
+   ]
+  },
+  {
+   "name": "Human Development Index and country groups",
+   "ch": 3,
+   "tip": "Know the three HDI dimensions and the four country groups with one example country each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Development (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Human Development Index in India - Human Development | Class 12 Geography (2025-26)",
+     "url": "https://www.youtube.com/watch?v=ZkQMNpvGQBM",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "78,202 views"
+    },
+    {
+     "title": "Human Development | Geography | Class 12",
+     "url": "https://www.youtube.com/watch?v=Bm5ODFQsXzI",
+     "source": "Padhaku Vimaan",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "49,303 views"
+    }
+   ]
+  },
+  {
+   "name": "Communication and the digital divide",
+   "ch": 7,
+   "tip": "Define digital divide with one cause and one remedy; link satellite and internet to everyday examples.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th - Tertiary and Quaternary Activities | The Digital Divide  | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=ZvHI8awvFMk",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "14,345 views"
+    }
+   ]
+  },
+  {
+   "name": "Migration: push and pull factors",
+   "ch": 2,
+   "tip": "List push and pull factors in two columns; remember that economic reasons usually dominate.",
+   "resources": [
+    {
+     "title": "NCERT textbook: The World Population: Distribution, Density and Growth (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: The World Population: Distribution, Density and Growth (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Migration - The World Population: Distribution Density & Growth | Unit 2 Class 12 Geography 2023-24",
+     "url": "https://www.youtube.com/watch?v=XQQEChPaT-s",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "72,635 views"
+    }
+   ]
+  },
+  {
+   "name": "Phases of population growth in India",
+   "ch": 9,
+   "tip": "Memorise the four phases with years and the key turning point of 1921, the Great Divide.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Growth of Population Class 12 - Population | Class 12 Geography (2025-26)",
+     "url": "https://www.youtube.com/watch?v=hzjGZ6D1oMk",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "88,555 views"
+    }
+   ]
+  },
+  {
+   "name": "Linguistic composition of India",
+   "ch": 9,
+   "tip": "Remember the main language families and which states they dominate; the scheduled languages count is a common question.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Linguistic Composition and Classification - Population | Class 12 Geography (2025-26)",
+     "url": "https://www.youtube.com/watch?v=uXMfr_9EfY0",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "45,907 views"
+    }
+   ]
+  },
+  {
+   "name": "Common property resources",
+   "ch": 11,
+   "tip": "Give a clear definition, two examples and why they are shrinking; link with land use.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Common Property Resources | Types of Land  | Land Resources and Agriculture | Class 12 Geography",
+     "url": "https://www.youtube.com/watch?v=8HX6DWE-XRM",
+     "source": "Lucky Education",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "6,262 views"
+    }
+   ]
+  },
+  {
+   "name": "Sea ports of India as gateways",
+   "ch": 16,
+   "tip": "Practise locating major ports on the map and linking each with its hinterland and traffic.",
+   "resources": [
+    {
+     "title": "NCERT textbook: International Trade (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: International Trade (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Sea Ports As Gateways of International Trade |  Class 12 Geography",
+     "url": "https://www.youtube.com/watch?v=rPk_K7i_gxc",
+     "source": "Digraj Singh Rajput",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "47,873 views"
+    }
+   ]
+  },
+  {
+   "name": "Indian Railways and Konkan Railway",
+   "ch": 15,
+   "tip": "Remember zones, gauges and why the Konkan route was difficult; give three key facts about it.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport and Communication (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport and Communication (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th- Geography | Transport and Communication | Full Chapter Explanation | Book 2 | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=kINtbSdyTFc",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "265,295 views"
+    }
+   ]
+  },
+  {
+   "name": "Migration in India: causes and consequences",
+   "ch": 9,
+   "tip": "Write causes and consequences under economic, social and demographic heads; use stream types for short answers.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Migration: Types, Causes and Consequences - Introduction | Class 12 Geography (2025-26)",
+     "url": "https://www.youtube.com/watch?v=6qQt6qd0xSI",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "110,076 views"
+    }
+   ]
+  },
+  {
+   "name": "Tertiary activities and services",
+   "ch": 6,
+   "tip": "Be able to list service types and tell tertiary from quaternary using clear examples.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Tertiary and Quaternary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Tertiary and Quaternary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geography | Tertiary & Quaternary Activities | Full Chapter Explanation | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=g5sTfwMKht4",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "320,672 views"
+    },
+    {
+     "title": "Tertiary and Quaternary Activities Class 12 Geography One Shot | Rapid Revision 2024-25",
+     "url": "https://www.youtube.com/watch?v=4OOjuqtmWv0",
+     "source": "The Twin Bros - Humanities Ka Ghar",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "107,494 views"
+    }
+   ]
+  },
+  {
+   "name": "Urbanisation trends and urban schemes",
+   "ch": 10,
+   "tip": "Know the census urban share trend and the aims of schemes such as AMRUT and Smart Cities.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Settlements (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Settlements (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography Chapter 4 | Urbanisation In India - Human Settlements (2025-26)",
+     "url": "https://www.youtube.com/watch?v=ji0NT4XyPaA",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "106,914 views"
+    }
+   ]
+  },
+  {
+   "name": "Nature-human relationship: determinism, possibilism, neo-determinism",
+   "ch": 1,
+   "tip": "Learn each view with its thinker and one example; neo-determinism is the middle path, a favourite question.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Geography: Nature and Scope (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Geography: Nature and Scope (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography: Possibilism vs Determinism | Neo-Determinism Explained with Examples",
+     "url": "https://www.youtube.com/watch?v=jGrXaNlJXow",
+     "source": "Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "14,985 views"
+    },
+    {
+     "title": "Naturalisation of Humans Humanisation of Nature Human - Unit 1 | Class 12 Geography Ch 1 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=K8mWEXWMARY",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "91,312 views"
+    }
+   ]
+  },
+  {
+   "name": "Problems of Indian agriculture",
+   "ch": 11,
+   "tip": "Group problems as physical, economic, institutional; add a remedy for each in your answer.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Problems of Indian Agriculture  - Land Resources and Agriculture | Class 12 Geography",
+     "url": "https://www.youtube.com/watch?v=giaUDZRU8vM",
+     "source": "Lucky Education",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "6,893 views"
+    }
+   ]
+  },
+  {
+   "name": "Mineral belts and distribution of minerals",
+   "ch": 13,
+   "tip": "Practise marking the three main belts and naming key minerals found in each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Mineral and Energy Resources (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Mineral and Energy Resources (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th - Geography - Mineral and Energy Resources | Distribution of Minerals in India | Digraj",
+     "url": "https://www.youtube.com/watch?v=0UyL1it0WkM",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "24,165 views"
+    }
+   ]
+  },
+  {
+   "name": "Factors of industrial location",
+   "ch": 5,
+   "tip": "Cover raw material, power, labour, market, transport, government policy; add one example industry for each factor.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Secondary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Secondary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geography | Secondary Activities | Full Chapter Explanation | Digraj Singh Rajput",
+     "url": "https://www.youtube.com/watch?v=BsUTqdNvuyE",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "365,394 views"
+    }
+   ]
+  },
+  {
+   "name": "Classification of industries (footloose, ownership, raw material)",
+   "ch": 5,
+   "tip": "Classify by size, ownership, raw material and output; footloose means free of a fixed raw material location.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Secondary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Secondary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Classification of Manufacturing Industries - Secondary Activities |Class 12 Geography Ch 5 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=8xNkkrb6HY4",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "24,218 views"
+    }
+   ]
+  },
+  {
+   "name": "Pipelines",
+   "ch": 7,
+   "tip": "Know uses, advantages and limits of pipelines; note major oil and gas lines on the map.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geography | Transport and Communication | Pipelines | Digraj Sir | Social School",
+     "url": "https://www.youtube.com/watch?v=GvRUnmqWFPs",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "9,469 views"
+    }
+   ]
+  },
+  {
+   "name": "Types, benefits and problems of international trade",
+   "ch": 8,
+   "tip": "Write benefits and problems in two short lists; add one example each from recent trade patterns.",
+   "resources": [
+    {
+     "title": "NCERT textbook: International Trade (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: International Trade (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Basics of International Trade | International Trade | Class 12 Geography 2023-24",
+     "url": "https://www.youtube.com/watch?v=yGyi_94ot74",
+     "source": "Digraj Singh Rajput",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "75,846 views"
+    }
+   ]
+  },
+  {
+   "name": "Indira Gandhi Canal command area",
+   "ch": 14,
+   "tip": "Know the two stages, crops grown and the ecological problems like waterlogging and salinity.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Planning and Sustainable Development in Indian Context (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Planning and Sustainable Development in Indian Context (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Case Study: Indira Gandhi Canal Command Area | Class 12 Geography Chapter 9 (2025-26)",
+     "url": "https://www.youtube.com/watch?v=sB3x55HMAJc",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "20,194 views"
+    },
+    {
+     "title": "Class 12th-Planning & Sustainable Development | Indira Gandhi Canal Nahar Command Area | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=QyIDisrE-0o",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "28,620 views"
+    }
+   ]
+  },
+  {
+   "name": "Road network and transport in India",
+   "ch": 15,
+   "tip": "Memorise the road classes and their authorities; compare roads with railways for short answers.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport and Communication (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport and Communication (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th- Geography | Transport and Communication | Full Chapter Explanation | Book 2 | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=kINtbSdyTFc",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "265,295 views"
+    }
+   ]
+  },
+  {
+   "name": "Map work: world map (5 marks)",
+   "ch": 18,
+   "tip": "Practise marking items on a blank map every day; spelling and exact position both earn marks.",
+   "resources": [
+    {
+     "title": "CBSE Geography syllabus 2025-26",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Geography_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Shows the exact map items and unit weightage.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Geography sample paper 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-SQP.pdf",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Practise the latest paper pattern.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography - Complete MAPS In One Shot | Tricks For Board Exam",
+     "url": "https://www.youtube.com/watch?v=BWsJYdY14VM",
+     "source": "Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "187,386 views"
+    },
+    {
+     "title": "Complete Map Work in One Video 🔥 | Class 12 Geography | Boards 2026",
+     "url": "https://www.youtube.com/watch?v=DWTW7gpmDV8",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "41,517 views"
+    }
+   ]
+  },
+  {
+   "name": "Map work: India map (5 marks)",
+   "ch": 19,
+   "tip": "Practise marking and labelling listed features on blank maps; neat labels and correct location decide marks.",
+   "resources": [
+    {
+     "title": "CBSE Geography syllabus 2025-26",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Geography_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Shows the exact map items and unit weightage.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Geography sample paper 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-SQP.pdf",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Practise the latest paper pattern.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography - Complete MAPS In One Shot | Tricks For Board Exam",
+     "url": "https://www.youtube.com/watch?v=BWsJYdY14VM",
+     "source": "Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "187,386 views"
+    },
+    {
+     "title": "Complete Map Work in One Video 🔥 | Class 12 Geography | Boards 2026",
+     "url": "https://www.youtube.com/watch?v=DWTW7gpmDV8",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "41,517 views"
+    }
+   ]
+  },
+  {
+   "name": "Trade services: retail, wholesale, marketing centres",
+   "ch": 6,
+   "tip": "Differentiate retail and wholesale trade with examples; link marketing centres to trade flow.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Tertiary and Quaternary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Tertiary and Quaternary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Retail Trading and Wholesale Trading - Tertiary and Quaternary Activities | Class 12 Geography Ch 6",
+     "url": "https://www.youtube.com/watch?v=CdKpwaNxqcs",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "12,182 views"
+    }
+   ]
+  },
+  {
+   "name": "Bharmaur tribal region",
+   "ch": 14,
+   "tip": "Remember the Gaddi tribe, ITDP aims and the improvements in literacy, health and roads.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Planning and Sustainable Development in Indian Context (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Planning and Sustainable Development in Indian Context (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th - Integrated Tribal Development Project in Bharmour Region | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=sE3lHeGnB2s",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "16,430 views"
+    },
+    {
+     "title": "Integrated Tribal Development Project in Bharmaur Region | Class 12 Geography Chapter 6 | CBSE 2024",
+     "url": "https://www.youtube.com/watch?v=dYFKmRAzj7c",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "7,410 views"
+    }
+   ]
+  },
+  {
+   "name": "Cottage, small-scale and large-scale manufacturing",
+   "ch": 5,
+   "tip": "Give size, capital, labour and examples for each type; keep a comparison table ready.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Secondary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Secondary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Classification of Manufacturing Industries - Secondary Activities |Class 12 Geography Ch 5 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=8xNkkrb6HY4",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "24,218 views"
+    }
+   ]
+  },
+  {
+   "name": "National Waterways",
+   "ch": 15,
+   "tip": "Memorise the numbers and routes of the main national waterways, starting with the one on the Ganga.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport and Communication (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport and Communication (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "National Waterways of India | Map & Tricks | By Dewashish Sir",
+     "url": "https://www.youtube.com/watch?v=fRha1mItdMc",
+     "source": "Current Affairs Updated",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "110,589 views"
+    }
+   ]
+  },
+  {
+   "name": "Trans-continental railways and rail transport",
+   "ch": 7,
+   "tip": "Learn the named trans-continental lines with end points and countries crossed.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geography | Transport and Communication | Trans-Continental Railways | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=Rfr_IBKevt8",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "30,841 views"
+    }
+   ]
+  },
+  {
+   "name": "Road transport",
+   "ch": 7,
+   "tip": "Know advantages and limits of roads, plus major highways of the world.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Transport and Communication - Full Revision | Class 12 Geography Chapter 7 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=uKTK3fIMYkk",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "125,321 views"
+    }
+   ]
+  },
+  {
+   "name": "Border Roads Organisation",
+   "ch": 15,
+   "tip": "Remember founding year, purpose and the high-altitude roads it builds.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport and Communication (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport and Communication (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th - Transport and Communication | Border Roads | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=nlbwj-sIRqM",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "10,596 views"
+    }
+   ]
+  },
+  {
+   "name": "National highways: Golden Quadrilateral, corridors, Bharatmala",
+   "ch": 15,
+   "tip": "Name the four metros joined by the Golden Quadrilateral and the corridors under later projects.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport and Communication (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport and Communication (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th- Geography | Transport and Communication | Full Chapter Explanation | Book 2 | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=kINtbSdyTFc",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "265,295 views"
+    }
+   ]
+  },
+  {
+   "name": "Waterways, shipping canals and sea routes",
+   "ch": 7,
+   "tip": "Learn Suez and Panama canals with what they link and the major sea routes on the map.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geography | Transport and Communication | Sea Routes | Digraj Sir | Social School",
+     "url": "https://www.youtube.com/watch?v=xuDJVkC9UlU",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "33,898 views"
+    }
+   ]
+  },
+  {
+   "name": "Water pollution and Namami Gange",
+   "ch": 12,
+   "tip": "Give causes of river pollution and name the aims and components of the Namami Gange programme.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Water Resources (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Water Resources (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th- Geographical Perspective on Selected Issues and Problems| Full Chapter | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=aU4-0KQeHUU",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "158,048 views"
+    }
+   ]
+  },
+  {
+   "name": "Land degradation",
+   "ch": 11,
+   "tip": "Link causes (erosion, salinity, deforestation) with remedies; add a regional example.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th |Geographical Perspective on Selected Issues & Problems| Land Degradation |Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=iLkaC2oz5TY",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "11,569 views"
+    }
+   ]
+  },
+  {
+   "name": "Planning, target-area and sustainable development",
+   "ch": 14,
+   "tip": "Differentiate target area planning from other planning and define sustainable development with an example.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Planning and Sustainable Development in Indian Context (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Planning and Sustainable Development in Indian Context (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Planning & Sustainable Development in Indian Context | Full Chapter | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=I_6GkYajCE0",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "221,179 views"
+    }
+   ]
+  },
+  {
+   "name": "Tourism and medical tourism",
+   "ch": 6,
+   "tip": "Know why India attracts medical tourists and the benefits and concerns of tourism.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Tertiary and Quaternary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Tertiary and Quaternary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th Tertiary and Quaternary Activities|Medical Services for Overseas Patients in India|Digraj",
+     "url": "https://www.youtube.com/watch?v=GLVj0kvCPXY",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "6,603 views"
+    }
+   ]
+  },
+  {
+   "name": "High-technology and modern manufacturing",
+   "ch": 5,
+   "tip": "Define high-tech industry with features and examples, and know the term technopolis.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Secondary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Secondary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Concept of High Technology Industry - Secondary Activities | Class 12 Geography Ch 5 | CBSE 2024-25",
+     "url": "https://www.youtube.com/watch?v=qBIpvJcfb-A",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "8,805 views"
+    }
+   ]
+  },
+  {
+   "name": "Communication networks in India",
+   "ch": 15,
+   "tip": "Cover postal network, telecom, mass media and satellites in short points.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport and Communication (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport and Communication (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Transport and Communication | Communication Network | Class 12 Geography | Digraj Singh Rajput",
+     "url": "https://www.youtube.com/watch?v=8uxQdSsaVZc",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "6,542 views"
+    }
+   ]
+  },
+  {
+   "name": "Air and noise pollution",
+   "ch": 17,
+   "tip": "List sources, effects and control measures for each; give one Indian city example.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Geographical Perspective on Selected Issues and Problems (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy209.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Geographical Perspective on Selected Issues and Problems (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy209.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geographical Perspective on Selected Issues and Problems | Air Pollution | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=o5ZNs4yYzpA",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "6,996 views"
+    },
+    {
+     "title": "Noise Pollution - Geographical Perspective on Selected Issues & Problems | Class 12 Geography Ch 9",
+     "url": "https://www.youtube.com/watch?v=2gs7oYUEguo",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "2,403 views"
+    }
+   ]
+  },
+  {
+   "name": "Growth vs development; meaning of human development",
+   "ch": 3,
+   "tip": "State the difference between growth and development in two lines; define human development with its key goals.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Development (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Human Development | Geography | Class 12",
+     "url": "https://www.youtube.com/watch?v=Bm5ODFQsXzI",
+     "source": "Padhaku Vimaan",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "49,303 views"
+    }
+   ]
+  },
+  {
+   "name": "Importance of transport and communication; air transport",
+   "ch": 7,
+   "tip": "Know why transport matters and the merits and limits of air transport, with the world's busy air routes.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geography | Transport and Communications | Full Chapter Explanation | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=aoM7ZaixSSA",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "479,413 views"
+    }
+   ]
+  },
+  {
+   "name": "Non-conventional energy and nuclear power",
+   "ch": 13,
+   "tip": "Learn solar, wind, tidal, geothermal and biogas with one site each; nuclear fuel minerals and plants as well.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Mineral and Energy Resources (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Mineral and Energy Resources (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th - Geography-Mineral and Energy Resources | Non Conventional Energy Resources| Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=_WRycoSksVw",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "18,432 views"
+    }
+   ]
+  },
+  {
+   "name": "Quaternary and quinary activities, outsourcing",
+   "ch": 6,
+   "tip": "Remember what KPO and BPO mean; quaternary and quinary are knowledge-based, so give examples.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Tertiary and Quaternary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Tertiary and Quaternary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th - Tertiary and Quaternary Activities | Quaternary Activities | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=8oIkgB3JJsk",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "16,748 views"
+    }
+   ]
+  },
+  {
+   "name": "Pipelines in India",
+   "ch": 15,
+   "tip": "Remember the key oil and gas pipelines and their start and end points.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport and Communication (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport and Communication (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Oil and Gas Pipelines - Transport and Communication | Class 12 Geography Chapter 7 | CBSE 2025-26",
+     "url": "https://www.youtube.com/watch?v=kgp2wWT4dAM",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "4,016 views"
+    }
+   ]
+  },
+  {
+   "name": "Conservation of mineral resources",
+   "ch": 13,
+   "tip": "Give four or five conservation methods such as recycling and substitutes, linked to why minerals are limited.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Mineral and Energy Resources (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Mineral and Energy Resources (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th - Geography-Mineral and Energy Resources | Conservation of Mineral Resources | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=8GGswMcILTs",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "14,726 views"
+    }
+   ]
+  },
+  {
+   "name": "Water pollution and other environmental problems",
+   "ch": 17,
+   "tip": "Link pollutants to sources and health effects; add a control step for each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Geographical Perspective on Selected Issues and Problems (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy209.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Geographical Perspective on Selected Issues and Problems (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy209.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th- Geographical Perspective on Selected Issues and Problems| Full Chapter | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=aU4-0KQeHUU",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "158,048 views"
+    }
+   ]
+  },
+  {
+   "name": "Composition and direction of India's trade",
+   "ch": 16,
+   "tip": "Know leading exports and imports and top trading partners; note the shift in composition over time.",
+   "resources": [
+    {
+     "title": "NCERT textbook: International Trade (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: International Trade (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "International Trade  Changing Pattern of the Composition of India’s Exports | Class 12 Geography",
+     "url": "https://www.youtube.com/watch?v=v7RPR9biyZc",
+     "source": "Digraj Singh Rajput",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "33,282 views"
+    },
+    {
+     "title": "Direction Of Trade | International Trade | Class 12 Geography",
+     "url": "https://www.youtube.com/watch?v=dHR3RJEElCI",
+     "source": "Digraj Singh Rajput",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "27,083 views"
+    }
+   ]
+  },
+  {
+   "name": "Types of rural settlements",
+   "ch": 10,
+   "tip": "Describe compact, semi-compact, hamleted and dispersed with a sketch and regional example.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Settlements (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Settlements (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography Chapter 4 | Types of Rural Settlement - Human Settlements (2025-26)",
+     "url": "https://www.youtube.com/watch?v=L4KmUsR0Xt0",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "125,979 views"
+    }
+   ]
+  },
+  {
+   "name": "Water resources: availability, groundwater and use",
+   "ch": 12,
+   "tip": "Remember surface and groundwater shares, state-wise use and why demand is rising.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Water Resources (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Water Resources (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography Chapter 6 | Water Resources Full Chapter Explanation (2022-23)",
+     "url": "https://www.youtube.com/watch?v=kcP38lUPYZg",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "351,111 views"
+    }
+   ]
+  },
+  {
+   "name": "Plantation agriculture",
+   "ch": 4,
+   "tip": "List features, major plantation crops and regions; remember foreign capital and single crop focus.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Primary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Primary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Plantation Agriculture - Primary Activities | Class 12 Geography Chapter 4 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=IJnqpCvAzRo",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "77,542 views"
+    }
+   ]
+  },
+  {
+   "name": "Distribution and density of population in India",
+   "ch": 9,
+   "tip": "Know the most and least populous states and what causes uneven density.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Population: Distribution, Density, Growth and Composition - Full Chapter | Class 12 Geography Ch 1",
+     "url": "https://www.youtube.com/watch?v=zNnAbPw0SqQ",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "486,579 views"
+    }
+   ]
+  },
+  {
+   "name": "Hunting and gathering",
+   "ch": 4,
+   "tip": "Tell the primitive features and the regions where it survives; say why it is declining.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Primary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Primary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Hunting and Gathering - Primary Activities | Class 12 Geography Chapter 4 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=eMAKM3PmCU0",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "90,387 views"
+    }
+   ]
+  },
+  {
+   "name": "Urban settlements: evolution and functional classification of towns",
+   "ch": 10,
+   "tip": "Learn the stages of urban evolution and the function types with an example town for each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Settlements (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Settlements (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography Chapter 4 | Functional Classification of Towns - Human Settlements (2025-26)",
+     "url": "https://www.youtube.com/watch?v=GU670zHrp74",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "39,061 views"
+    },
+    {
+     "title": "Class 12 Geography Chapter 4 | Urban Settlements - Human Settlements (2025-26)",
+     "url": "https://www.youtube.com/watch?v=gc1ofCGphBQ",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "68,620 views"
+    }
+   ]
+  },
+  {
+   "name": "Nomadic herding and commercial livestock rearing",
+   "ch": 4,
+   "tip": "Contrast the two: movement, purpose, regions and animals; a comparison table is the best prep.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Primary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Primary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Primary Activities - Full Chapter Explanation | Class 12 Geography Chapter 5 | 2022-23",
+     "url": "https://www.youtube.com/watch?v=M-_Z5Xl9HTM",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "435,338 views"
+    }
+   ]
+  },
+  {
+   "name": "Dryland, rainfed and irrigated farming",
+   "ch": 11,
+   "tip": "Distinguish dryland and wetland rainfed farming and name crops grown in each.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Types of Farming - Rainfed and Irrigated Farming - Class 12 Geography",
+     "url": "https://www.youtube.com/watch?v=hzrVQdfzG18",
+     "source": "Lucky Education",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "13,006 views"
+    }
+   ]
+  },
+  {
+   "name": "Mining: methods and conditions",
+   "ch": 4,
+   "tip": "Know open-cast, shaft and quarrying with when each is used; note the factors affecting mining.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Primary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Primary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Mining - Primary Activities | Class 12 Geography Chapter 1 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=L9zqJteBfMM",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "64,008 views"
+    }
+   ]
+  },
+  {
+   "name": "Conventional energy: coal, petroleum, refineries",
+   "ch": 13,
+   "tip": "Memorise coal types and fields, oil fields and major refineries; map practice helps.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Mineral and Energy Resources (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Mineral and Energy Resources (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Mineral and Energy Resources | Geography | Digraj Singh Rajput | Social School",
+     "url": "https://www.youtube.com/watch?v=00uADKQd1KQ",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "282,513 views"
+    }
+   ]
+  },
+  {
+   "name": "World Trade Organization",
+   "ch": 8,
+   "tip": "Remember year of formation, headquarters, aims and a point of criticism.",
+   "resources": [
+    {
+     "title": "NCERT textbook: International Trade (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: International Trade (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "World Trade Organization | International Trade| Class 12 Geography 2023-24",
+     "url": "https://www.youtube.com/watch?v=SI3n7-wYKPk",
+     "source": "Digraj Singh Rajput",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "80,831 views"
+    }
+   ]
+  },
+  {
+   "name": "Bases of international trade",
+   "ch": 8,
+   "tip": "Link trade to national resource differences, population and stages of economic development.",
+   "resources": [
+    {
+     "title": "NCERT textbook: International Trade (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: International Trade (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Basics of International Trade | International Trade | Class 12 Geography 2023-24",
+     "url": "https://www.youtube.com/watch?v=yGyi_94ot74",
+     "source": "Digraj Singh Rajput",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "75,846 views"
+    }
+   ]
+  },
+  {
+   "name": "Watershed management case studies",
+   "ch": 12,
+   "tip": "Learn the aims and two named success stories, with measures used and results.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Water Resources (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Water Resources (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography Chapter 6 | Watershed Management - Water Resources (2025-26)",
+     "url": "https://www.youtube.com/watch?v=xkPtS_K11J0",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "159,535 views"
+    }
+   ]
+  },
+  {
+   "name": "Types of ports and airports",
+   "ch": 7,
+   "tip": "Classify ports by function and give one example each; do the same for airports.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Transport, Communication and Trade (content section: Transport and Communication) (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th | Geography | Transport and Communications | Full Chapter Explanation | Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=aoM7ZaixSSA",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "479,413 views"
+    }
+   ]
+  },
+  {
+   "name": "Demographic transition theory",
+   "ch": 2,
+   "tip": "Draw the three stage curve and name a country example for each stage.",
+   "resources": [
+    {
+     "title": "NCERT textbook: The World Population: Distribution, Density and Growth (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: The World Population: Distribution, Density and Growth (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Demographic Transition - The World Population | Unit 2 Class 12 Geography (2023-24)",
+     "url": "https://www.youtube.com/watch?v=FmFJbQlwj-A",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "249,633 views"
+    }
+   ]
+  },
+  {
+   "name": "Water conservation and rainwater harvesting",
+   "ch": 12,
+   "tip": "Know the methods like roof-top harvesting and the benefits; use a regional example.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Water Resources (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Water Resources (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Geography Chapter 6 | Rainwater Harvesting - Water Resources (2025-26)",
+     "url": "https://www.youtube.com/watch?v=r3h01QzKTkY",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "188,372 views"
+    }
+   ]
+  },
+  {
+   "name": "Pillars of human development",
+   "ch": 3,
+   "tip": "Define equity, sustainability, productivity and empowerment in one line each with an example.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Development (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "The Four Pillars of Human Development - Human Development | Class 12 Geography Chapter 3 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=5B5JX1C0Kuw",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "53,424 views"
+    }
+   ]
+  },
+  {
+   "name": "Nature, scope and approaches of human geography",
+   "ch": 1,
+   "tip": "Know definitions, fields and sub-fields, and the time-line of approaches such as areal differentiation.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Geography: Nature and Scope (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Geography: Nature and Scope (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Human Geography: Nature And Scope Full Chapter |Class 12 Geography Chapter 1 | CBSE NCERT (2022-23)",
+     "url": "https://www.youtube.com/watch?v=lsp7oXb7b7w",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "1,403,915 views"
+    },
+    {
+     "title": "Human Geography Nature and Scope  Class 12 Geography Chapter 1 | One Shot by animation ",
+     "url": "https://www.youtube.com/watch?v=Y74r4yKhi6I",
+     "source": "𝐀𝐚𝐤𝐚𝐬𝐡 𝐘𝐚𝐝𝐚𝐯",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "444,204 views"
+    }
+   ]
+  },
+  {
+   "name": "Adolescents, youth and skill policy",
+   "ch": 9,
+   "tip": "Remember the adolescent share, its meaning and aims of the national youth policy and skill efforts.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Population: Distribution, Density, Growth and Composition - Full Chapter | Class 12 Geography Ch 1",
+     "url": "https://www.youtube.com/watch?v=zNnAbPw0SqQ",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "486,579 views"
+    }
+   ]
+  },
+  {
+   "name": "Land use categories and changes",
+   "ch": 11,
+   "tip": "Memorise the nine categories and which ones grew or shrank over time.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Land Use Categories  - Land Resources and Agriculture | Class 12 Geography",
+     "url": "https://www.youtube.com/watch?v=SJu9Xhwki9w",
+     "source": "Lucky Education",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "5,408 views"
+    }
+   ]
+  },
+  {
+   "name": "Balance of trade",
+   "ch": 8,
+   "tip": "Define favourable and unfavourable balance and apply it to India's recent figures.",
+   "resources": [
+    {
+     "title": "NCERT textbook: International Trade (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: International Trade (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Balance of Trade | International Trade | Class 12 Geography 2023-24",
+     "url": "https://www.youtube.com/watch?v=wC4fuH_Os40",
+     "source": "Digraj Singh Rajput",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "41,130 views"
+    }
+   ]
+  },
+  {
+   "name": "Subsistence, grain and co-operative farming",
+   "ch": 4,
+   "tip": "Differentiate primitive and intensive subsistence, and cooperative from collective farming.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Primary Activities (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Primary Activities (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Agriculture: Subsistence Agriculture - Primary Activities | Class 12 Geography Chapter 4 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=xJoRwhZ4q-8",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "94,577 views"
+    },
+    {
+     "title": "Co-operative Farming - Primary Activities | Class 12 Geography Chapter 4 (2023-24)",
+     "url": "https://www.youtube.com/watch?v=3dX7YFWKLWE",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "77,230 views"
+    }
+   ]
+  },
+  {
+   "name": "Free trade and dumping",
+   "ch": 8,
+   "tip": "Give one argument for free trade and define dumping with an example.",
+   "resources": [
+    {
+     "title": "NCERT textbook: International Trade (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: International Trade (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy108.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Case For Free Trade | International Trade  | Class 12 Geography 2023-24",
+     "url": "https://www.youtube.com/watch?v=HCkqcZ8Not4",
+     "source": "Digraj Singh Rajput",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "41,094 views"
+    }
+   ]
+  },
+  {
+   "name": "Unreadable or outside the chapter list",
+   "ch": 0,
+   "tip": "This group has no single chapter; use the syllabus and sample papers to check coverage.",
+   "resources": [
+    {
+     "title": "CBSE Geography syllabus 2025-26",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Geography_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Shows the exact map items and unit weightage.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Geography sample paper 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-SQP.pdf",
+     "source": "CBSE",
+     "type": "sample-paper",
+     "lang": "en",
+     "why": "Practise the latest paper pattern.",
+     "pick": "official"
+    },
+    {
+     "title": "CBSE Geography marking scheme 2026-27",
+     "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Geography-MS.pdf",
+     "source": "CBSE",
+     "type": "marking-scheme",
+     "lang": "en",
+     "why": "See how marks are given, point by point.",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Gender and human development",
+   "ch": 3,
+   "tip": "Use gender indicators like literacy and workforce share to argue the case; link to empowerment.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Human Development (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Human Development (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Human Development Class 12 Geography One Shot | Rapid Revision 2024-25",
+     "url": "https://www.youtube.com/watch?v=BtPo8Mu5O4g",
+     "source": "The Twin Bros - Humanities Ka Ghar",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "113,919 views"
+    }
+   ]
+  },
+  {
+   "name": "Urban waste disposal",
+   "ch": 17,
+   "tip": "Describe the main case study, waste types and disposal methods in short points.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Geographical Perspective on Selected Issues and Problems (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy209.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Geographical Perspective on Selected Issues and Problems (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy209.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12th |Geographical Perspective on Selected Issues & Problems| Urban Waste Disposal| Digraj Sir",
+     "url": "https://www.youtube.com/watch?v=Gu2J7gXiaoM",
+     "source": "Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "12,523 views"
+    }
+   ]
+  },
+  {
+   "name": "Crops and cropping in India",
+   "ch": 11,
+   "tip": "Group crops by season and region and keep a table of leading producer states.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Land Resources and Agriculture (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Major Crops of India - Rabi, Kharif, Zaid crops | Indian Agriculture, Geography",
+     "url": "https://www.youtube.com/watch?v=IrwRM244lPQ",
+     "source": "Amit Sengupta",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "728,910 views"
+    }
+   ]
+  },
+  {
+   "name": "Slums",
+   "ch": 17,
+   "tip": "Give causes of slum growth and three problems with remedies; use an Indian city example.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Geographical Perspective on Selected Issues and Problems (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy209.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Geographical Perspective on Selected Issues and Problems (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy209.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Problems of Slums | Class 12 Geography Chapter 9 | CBSE 2025-26",
+     "url": "https://www.youtube.com/watch?v=QjyCyyH-Cxc",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "7,825 views"
+    }
+   ]
+  },
+  {
+   "name": "Occupational and rural-urban composition",
+   "ch": 9,
+   "tip": "Remember the share of primary, secondary and tertiary workers and what rural-urban ratios show.",
+   "resources": [
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (English)",
+     "url": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The exam is based on this chapter; read it fully once.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT textbook: Population: Distribution, Density, Growth and Composition (Hindi)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhgy201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Occupational Structure - Population Composition | Chapter 3 Class 12 Geography (2022-23)",
+     "url": "https://www.youtube.com/watch?v=uYX_wi8di-I",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular free lesson in Hinglish/English; check it matches your NCERT edition.",
+     "pick": "popular",
+     "popular": "25,166 views"
+    },
+    {
+     "title": "Population Composition: Rural-Urban Composition - Population | Class 12 Geography (2025-26)",
+     "url": "https://www.youtube.com/watch?v=5PCTrdFiBW4",
+     "source": "Magnet Brains",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular lesson on this topic.",
+     "pick": "popular",
+     "popular": "47,154 views"
+    }
+   ]
+  }
+ ],
+ "notes": "NCERT Fundamentals of Human Geography is legy1 (Hindi lhgy1, 8 chapters) and India People and Economy is legy2 (Hindi lhgy2, 9 chapters); legy3 is Practical Work in Geography. Hindi-medium NCERT chapters exist for every chapter. No NCERT Exemplar exists for Geography. NCERT textbook index pages (textbook.php) return a generic menu, so chapter PDFs are linked directly. epathshala.nic.in and nroer.gov.in did not respond to automated checks, and were left out. Khan Academy and PhET do not cover this syllabus. Video titles keep the creators' own chapter numbers (older editions); content matches the current NCERT chapters but ask students to follow topic names. View counts were read from the watch pages on 9 Dec 2026 and will change. Most popular videos are Hinglish; Hindi-medium videos exist (for example Magnet Brains Hindi Medium) but were not individually verified. Web explainers (BYJU'S, Toppr, Vedantu) were not added because they could not be checked reliably. Topics sharing one video: those inside the same chapter reuse the best full-chapter or sub-topic lesson; \"Unreadable or outside the chapter list\" has syllabus and sample papers only. Map-work topics (ch 18, 19) have no NCERT chapter, so CBSE syllabus and sample papers are given with map videos."
+}

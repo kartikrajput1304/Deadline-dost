@@ -1,0 +1,838 @@
+year	exam	paper_code	source	q_no	section	marks	type	chapter	concept	gist	nature	choice	or_chapter	or_concept	flag
+2022	main	57/2/1	text	1	A	2	VSA	7	Filariasis	Name two helminth species causing filariasis and two chronic manifestations	recall	N			
+2022	main	57/2/1	text	2	A	2	VSA	8	Curd vs milk digestion	Justify that curd is easier to digest than milk, two reasons (LAB, vitamin B12)	conceptual	N			English stem partly garbled; reasons inferred as LAB-related, topic from Hindi text
+2022	main	57/2/1	text	3	A	2	VSA	7	AIDS opportunistic infections	AIDS: opportunistic infection reason, bacterium and parasite attacking patient, full form of diagnostic test	recall	Y	7	Smoking health hazards	OR: four health hazards of smoking
+2022	main	57/2/1	text	4	A	2	VSA	8	Biogas plant design	Two biogas plant diagrams; which can give gas fuel and electricity and why	conceptual	N			
+2022	main	57/2/1	text	5	A	2	VSA	11	Kangaroo rat adaptations	Two physiological attributes helping kangaroo rat survive in desert	recall	N			
+2022	main	57/2/1	text	6	A	2	VSA	13	Latitudinal diversity gradient	Solar radiation graphs: identify tropical and temperate; which has higher diversity, two reasons	conceptual	Y	11	Prickly pear invasion	OR: prickly pear spread in Australia; predator-prey importance in a habitat
+2022	main	57/2/1	text	7	B	3	SA	7	Plasmodium life cycle	Sexual stages of Plasmodium in female Anopheles up to infective sporozoites	recall	N			
+2022	main	57/2/1	text	8	B	3	SA	7	Passive immunity	Immunity acting as protective shield for foetus (passive); or why breast-fed infants resist infection	conceptual	Y	7	Colostrum passive immunity	OR: infants free from infections 3 months after birth if breast fed
+2022	main	57/2/1	text	9	B	3	SA	9	Gel electrophoresis DNA isolation	Steps in separating and isolating DNA fragments after restriction digestion	recall	N			
+2022	main	57/2/1	text	10	B	3	SA	13	Rivet popper hypothesis	Paul Ehrlich rivet popper hypothesis explained for species role in ecosystem	conceptual	Y	13	Invasive alien species	OR: Nile perch in Lake Victoria; two invasive weeds
+2022	main	57/2/1	text	11	B	3	SA	13	Habitat fragmentation	Picture of habitat broken into patches: agree with statement, two reasons, term for patches	conceptual	N			Hindi garbled so exact choice sub-part wording unclear
+2022	main	57/2/1	text	12	B	3	SA	10	Bt toxin Cry proteins	Bacterium giving Cry genes for pest-resistant crops; why toxin does not kill the bacterium	conceptual	N			English text partly lost; read from Hindi and fragments
+2022	main	57/2/1	text	13	C	5	CASE	9	Recombinant DNA technology steps	Diagram of cloning steps: restriction enzymes, ligase, amplification, pBR322 diagram, rop gene	conceptual	Y	10	RNA interference	OR: RNAi in monkeys with siRNA; graph; principle of RNAi
+2022	main	57/4/1	text	1	A	2	VSA	7	Vaccination vs antitoxin immunity	Compare immune response via vaccination with that from antitoxin/antibody injection, two reasons	conceptual	N			English stem lost; exact comparison inferred from Hindi fragments
+2022	main	57/4/1	text	2	A	2	VSA	8	Methanobacterium biogas	Bacterium common to anaerobic sludge and cattle rumen; its commercial use	recall	Y	8	Baculovirus biocontrol	OR: viral biocontrol agents of plant pathogens and environmental benefit
+2022	main	57/4/1	text	3	A	2	VSA	8	Cyanobacteria biofertilizer	Taxonomic group of prokaryote biofertilizers; one example and how it acts	recall	N			
+2022	main	57/4/1	text	4	A	2	VSA	8	Trichoderma roles	Justify Trichoderma usefulness to humans and plants with one instance each	recall	N			
+2022	main	57/4/1	text	5	A	2	VSA	11	Competitive exclusion	Growth graphs of two species of one genus grown alone and together; conclusion on interaction	conceptual	N			
+2022	main	57/4/1	text	6	A	2	VSA	11	Population growth patterns	Elephant population graphs A and B: growth pattern and reason in nature	conceptual	Y	11	Declining population growth rate	OR: two likely reasons for a country's declining population growth rate
+2022	main	57/4/1	text	7	B	3	SA	13	Species-area relationship	Species-area graph explained; effect on richness when road divides region	conceptual	Y	13	Tilman stability richness	OR: Tilman experiment relating community stability to species richness
+2022	main	57/4/1	text	8	B	3	SA	13	Biodiversity loss consequences	Consequences of loss of biodiversity in a region	recall	N			
+2022	main	57/4/1	text	9	B	3	SA	10	Bt in pest management	Role of Bacillus thuringiensis in IPM; two crops protected	recall	N			
+2022	main	57/4/1	text	10	B	3	SA	10	Recombinant human insulin	Flowchart or storyboard of stages of rDNA production of human insulin	diagram/graph	N			flowchart-only answer
+2022	main	57/4/1	text	11	B	3	SA	7	Lymphoid organs	Roles of primary and secondary lymphoid organs in defence	recall	Y	7	Tonsils surgery advice	OR: why doctors advise against tonsil surgery
+2022	main	57/4/1	text	12	B	3	SA	9	PCR and RT-PCR	COVID-19 diagnosis by RT-PCR: what RT-PCR means; steps of PCR	recall	N			part (a) wording lost; read from fragments
+2022	main	57/4/1	text	13	C	5	CASE	10	Bt cotton vs non-Bt	Bar graph of pesticide use, water, yield for Bt vs non-Bt cotton: interpret, choose crop	conceptual	Y	9	Cloning vector pBR322	OR: pBR322 diagram: restriction sites, selectable marker, ori, insertional inactivation, Hind III ligation
+2022	main	57/5/1	text	1	A	2	VSA	7	Ringworm fungi	Two fungal genera causing ringworm and two symptoms	recall	N			
+2022	main	57/5/1	text	2	A	2	VSA	8	Biogas from excreta slurry	Can human excreta slurry replace cow dung slurry in biogas plant; reasons	conceptual	N			
+2022	main	57/5/1	text	3	A	2	VSA	7	Cocaine action	Mode of action of cocaine and its source plant	recall	Y	7	Drug abuse warning signs	OR: four common warning signs of drug and alcohol abuse in youth
+2022	main	57/5/1	text	4	A	2	VSA	8	Sewage treatment plant	Diagram of two STPs: which treats excreta better; steps in step Z till anaerobic sludge digester	conceptual	N			
+2022	main	57/5/1	text	5	A	2	VSA	11	Population density measurement	Best method to measure density of one banyan tree versus 20 Parthenium weeds, justify	conceptual	N			
+2022	main	57/5/1	text	6	A	2	VSA	11	Connell barnacle competition	Observations of Connell's barnacle experiment; two organism categories hurt by competition	recall	Y	13	Latitudinal diversity gradient	OR: solar radiation graphs June and December; tropical vs temperate; which has higher diversity
+2022	main	57/5/1	text	7	B	3	SA	7	AIDS opportunistic infections	Agree that HIV patient dies of other infections not AIDS itself; reasons	conceptual	N			
+2022	main	57/5/1	text	8	B	3	SA	7	Organ transplant rejection	Why many tests to select organ donor; drug taken lifelong after transplant	conceptual	N			Hindi garbled so treated as one question with two parts, not OR
+2022	main	57/5/1	text	9	B	3	SA	9	PCR	Cell-free DNA amplification method from mid-1980s; name and basic steps	recall	N			
+2022	main	57/5/1	text	10	B	3	SA	13	Species-area relationship	S = CA^Z: draw graph, meaning of S, Z value for frugivores in tropical forests	conceptual	Y	13	Biodiversity pie chart	OR: global biodiversity pie chart identify X, Y; vertebrate most prone to extinction; recent extinctions in Russia, Mauritius, Australia
+2022	main	57/5/1	text	11	B	3	SA	10	Gene therapy ADA	Gene therapy using direct modification of cells to treat ADA deficiency	conceptual	Y	9	Competent host cell	OR: why host cell must be made competent to take up rDNA; OR inferred from topic mismatch; wording garbled
+2022	main	57/5/1	text	12	B	3	SA	13	Biodiversity hotspots	Two criteria for identifying biodiversity hotspot; name two Indian hotspots	recall	N			OR not visible; read as one two-part question
+2022	main	57/5/1	text	13	C	5	CASE	9	Cloning vector pBR322	pBR322 diagram: host, identify rop and ori with function, fragments cut by enzyme at site GAATTC	conceptual	Y	10	RNA interference	OR: RNAi in monkeys, ApoB siRNA doses graph; natural dsRNA sources; RNAi against Meloidogyne in tobacco
+2022	compartment	57/6/1	text	1	A	2	VSA	7	Pneumonia	Acute lower respiratory infection affecting alveoli in infants: disease, causative bacterium, two symptoms	recall	N			
+2022	compartment	57/6/1	text	2	A	2	VSA	8	Cyanobacteria biofertilizer paddy	Cyanobacterium spread in paddy fields; two advantages	recall	N			
+2022	compartment	57/6/1	text	3	A	2	VSA	7	AIDS awareness NACO	NACO/NGO AIDS education: expansion of terms and how infection occurs	recall	Y	7	Opioids morphine	OR: plant and part yielding opioids; effect on body; AIDS part garbled
+2022	compartment	57/6/1	text	4	A	2	VSA	8	Sewage treatment plant	STP diagrams: which treats human excreta better; primary effluent treatment in aeration tanks to lower BOD	conceptual	N			
+2022	compartment	57/6/1	text	5	A	2	VSA	11	Ophrys bee coevolution	Pollination mechanism in co-evolution of Ophrys orchid and bee (sexual deceit)	conceptual	N			
+2022	compartment	57/6/1	text	6	A	2	VSA	11	Regulators and conformers	Graph of organismic response to temperature: cat vs lizard line; how animals differ	conceptual	Y	11	Exponential growth dN/dt=rN	OR: growth model for dN/dt = rN, curve shape, resources unlimited or limited
+2022	compartment	57/6/1	text	7	B	3	SA	7	Cancer imaging techniques	Name two techniques giving 3D images to detect internal cancers; explain one (CT, MRI)	recall	N			
+2022	compartment	57/6/1	text	8	B	3	SA	7	Lymphoid organs	Diagram of immune system: identify organs X and Y; two functions of each organ	recall	N			
+2022	compartment	57/6/1	text	9	B	3	SA	9	Stirred-tank bioreactor	Four other advantages of stirred-tank bioreactor; why product needs downstream processing, two reasons	recall	N			Treated as one two-part question; Hindi garbled so OR not ruled out
+2022	compartment	57/6/1	text	10	B	3	SA	13	Biodiversity pie chart	Global species pie chart: identify X, Y; most species-rich group and percentage	recall	N			
+2022	compartment	57/6/1	text	11	B	3	SA	10	Gene therapy ADA	Gene therapy as remedy for ADA deficiency in child/embryo	conceptual	Y	10	Human insulin rDNA	OR: natural formation of mature insulin vs rDNA production with diagram
+2022	compartment	57/6/1	text	12	B	3	SA	13	Causes of biodiversity loss	Effect of habitat loss and fragmentation, and over-exploitation on biodiversity	conceptual	N			
+2022	compartment	57/6/1	text	13	C	5	CASE	9	Restriction endonuclease	Restriction enzyme: name, palindrome sequence and cut site; principle of gel electrophoresis	conceptual	Y	10	RNA interference	OR: RNAi in monkeys with siRNA, graph; tobacco plant protected from Meloidogyne
+2023	main	57/1/1	text	1	A	1	MCQ	4	Recombination sources	Which processes produce recombinants: mutation, independent assortment I and II, crossing over	recall	N			
+2023	main	57/1/1	text	2	A	1	MCQ	5	Transcription in prokaryotes	Identify region, sigma factor and enzyme in transcription schematic	recall	N			
+2023	main	57/1/1	text	3	A	1	MCQ	11	Age pyramid	Population status from human age pyramid (declining)	conceptual	N			
+2023	main	57/1/1	text	4	A	1	MCQ	8	Sewage BOD river	Dissolved oxygen graph of river: point where untreated sewage enters	conceptual	N			stem lost; read from marking scheme and fragments
+2023	main	57/1/1	text	5	A	1	MCQ	9	Enzymes in rDNA technology	Match ligase, exonuclease, Taq polymerase, endonuclease with functions	recall	N			
+2023	main	57/1/1	text	6	A	1	MCQ	5	DNA fingerprinting	DNA profiles of a child and three individuals: who are possible parents	conceptual	N			
+2023	main	57/1/1	text	7	A	1	MCQ	6	Natural selection types	Giraffe neck length: type of selection, directional	conceptual	N			options garbled in text
+2023	main	57/1/1	text	8	A	1	MCQ	1	Microsporogenesis pollen count	Number of pollen grains from 325 microspore mother cells	numerical	N			
+2023	main	57/1/1	text	9	A	1	MCQ	3	Contraceptive devices	Match Lippes loop, Multiload, Norplant, Saheli with modes of action	recall	N			
+2023	main	57/1/1	text	10	A	1	MCQ	2	Endocrine glands hormones	Match gland with hormone and function (Leydig cells, androgen)	recall	N			
+2023	main	57/1/1	text	11	A	1	MCQ	9	First recombinant DNA	Organism used by Cohen and Boyer in 1972 first recombinant DNA (Salmonella typhimurium)	recall	N			
+2023	main	57/1/1	text	12	A	1	MCQ	10	Biopiracy patent challenge	Who challenged patent granted to a US university (turmeric/haldi)	recall	N			stem partly lost
+2023	main	57/1/1	text	13	A	1	AR	10	ADA gene therapy	A: ADA patient needs periodic infusion of engineered lymphocytes; R: lymphocytes immortal	conceptual	N			
+2023	main	57/1/1	text	14	A	1	AR	11	Commensalism cattle egret	A: egret-cattle is commensalism; R: grazing cattle flush out insects	conceptual	N			
+2023	main	57/1/1	text	15	A	1	AR	1	Ex-albuminous seeds	A: endosperm fully consumed in ex-albuminous seeds; R: castor, pea, beans are examples	conceptual	N			
+2023	main	57/1/1	text	16	A	1	AR	4	ZW sex determination	A: pigeon females heterogametic males homogametic; R: females ZW males ZZ	conceptual	N			
+2023	main	57/1/1	text	17	B	2	VSA	2	Blastocyst	Embryo diagram: name stage, its location in uterus, function of trophoblast and inner cell mass	recall	N			
+2023	main	57/1/1	text	18	B	2	VSA	1	Pollen tube entry and double fertilisation	Pollen tube entry end of ovule in Hibiscus and fate of male nuclei	recall	N			
+2023	main	57/1/1	text	19	B	2	VSA	9	Cloning vectors plasmid and phage	Identify plasmid and bacteriophage in image, importance in experiments	recall	Y	9	Competent bacterial cell	OR: making bacterial cell competent by divalent cations and heat shock
+2023	main	57/1/1	text	20	B	2	VSA	12	Limitations of ecological pyramids	List two limitations of ecological pyramids	recall	N			
+2023	main	57/1/1	text	21	B	2	VSA	13	India megadiversity	Percent of world land area for India; why one of 12 megadiverse countries	recall	N			
+2023	main	57/1/1	text	22	C	3	SA	9	Recombinant DNA formation	Schematic in three steps of rDNA formation using EcoRI and DNA ligase	diagram/graph	N			
+2023	main	57/1/1	text	23	C	3	SA	4	Pedigree analysis	Pedigree chart: dominant or recessive, autosomal or sex-linked, genotypes of children	conceptual	N			
+2023	main	57/1/1	text	24	C	3	SA	2	Stem cells	What stem cells are, where obtained in humans, two applications	recall	N			chapter uncertain: stem cells in NCERT ch2 and ch10; stem partly garbled
+2023	main	57/1/1	text	25	C	3	SA	7	Cancer tumours	Malignant vs benign tumour; most feared property (metastasis)	recall	N			
+2023	main	57/1/1	text	26	C	3	SA	8	Sewage sludge types	Primary sludge, activated sludge, anaerobic sludge digesters in sewage treatment	recall	N			
+2023	main	57/1/1	text	27	C	3	SA	6	Human evolution	Two primate ancestors 15 mya; when and where Australopithecines lived; Homo habilis vs erectus	recall	N			
+2023	main	57/1/1	text	28	C	3	SA	3	ART techniques	Expand ZIFT ICSI IUT GIFT; which is not IVF procedure and why	recall	Y	1	Seed and fruit terms	OR: differentiate perisperm-pericarp, syncarpous-apocarpous, plumule-radicle
+2023	main	57/1/1	text	29	D	4	CASE	5	Lac operon	Lac operon case: transcriptional regulation, basal expression, i gene, diagram without or with inducer	conceptual	Y	5	Lac operon	OR: diagram of lac operon in presence of inducer instead of absence
+2023	main	57/1/1	text	30	D	4	CASE	13	Latitudinal diversity gradient	Earth diagram with regions: diversity trend and reasons, bird species in India; or richest region	conceptual	Y	13	Amazon rainforest biodiversity	OR: region with greatest biodiversity and why
+2023	main	57/1/1	text	31	E	5	LA	5	Meselson Stahl experiment	Nitrogen isotopes used, sampling intervals, CsCl gradient, conclusion	conceptual	Y	4	Dihybrid cross	OR: tall round x dwarf wrinkled pea cross to F2 and law derived
+2023	main	57/1/1	text	32	E	5	LA	7	Vaccination and immunity types	Antibody graph after vaccine and reinfection; types of immunity table	conceptual	Y	7	Drugs of abuse	OR: smack as abuse; source plant and effect of marijuana, cocaine, morphine
+2023	main	57/1/1	text	33	E	5	LA	1	Pollination types	Diagram of three pollen transfer methods; water lily, Vallisneria; devices against inbreeding	conceptual	Y	2	Menstrual cycle	OR: menstrual cycle diagram: phase terms and hormone roles in days 8-12, 13-15, 16-28
+2022	main	57/1/1	image	1	A	2	VSA	7	Pneumonia and common cold	Body parts affected by pneumonia and common cold; causative agents of both	recall	N			
+2022	main	57/1/1	image	2	A	2	VSA	8	Aeration tank activated sludge	Impact of mechanical agitation and air pumping in aeration tank on sewage	conceptual	Y	8	Biogas composition	OR: cattle-dung fuel name and components; biological process producing it
+2022	main	57/1/1	image	3	A	2	VSA	8	Baculovirus biocontrol	Example of viral biocontrol agent; why preferred in ecologically sensitive areas	recall	N			
+2022	main	57/1/1	image	4	A	2	VSA	7	Plasmodium life cycle	Importance of female Anopheles in life of Plasmodium	recall	N			
+2022	main	57/1/1	image	5	A	2	VSA	11	Logistic growth carrying capacity	Growth curves A and B graph: meaning of carrying capacity for B; natural forces behind curve B	conceptual	N			
+2022	main	57/1/1	image	6	A	2	VSA	13	Over-exploitation shark harvest	Histogram of rising annual shark catch in Great Barrier Reef: interpretation and biodiversity impact	conceptual	Y	13	Tilman stability richness	OR: how Tilman showed community stability depends on species richness
+2022	main	57/1/1	image	7	B	3	SA	13	Latitudinal diversity gradient	Bar graph mammal richness polar temperate tropic: locate Panama Canada Denmark; term for pattern and why	conceptual	N			
+2022	main	57/1/1	image	8	B	3	SA	13	Mass extinctions	Number of mass extinctions so far and ongoing one; how current one differs and why	recall	N			
+2022	main	57/1/1	image	9	B	3	SA	10	Ti plasmid and retrovirus vectors	Natural gene transfer agents into plant and animal cells and how biotechnologists use them	recall	N			
+2022	main	57/1/1	image	10	B	3	SA	8	Biofertilisers	Main sources of biofertilisers with one example each	recall	N			
+2022	main	57/1/1	image	11	B	3	SA	8	Organic farming biodiversity	Action plan of organic farmers supporting belief biodiversity furthers crop land health	conceptual	N			chapter uncertain: organic farming sits in ch8 or ch13
+2022	main	57/1/1	image	12	B	3	SA	9	Selectable marker	Role of selectable marker in rDNA; one marker for E. coli; why useful	recall	Y	9	Plasmid and cloning vectors	OR: what plasmids are, difference from cloning vectors, viral and bacterial vector examples
+2022	main	57/1/1	image	13	C	5	CASE	10	Bt corn pest resistance	Bar graph of leaf damage by corn borers A B C on Bt and non-Bt corn: best controlled species, least affected, advice, Bt gene	conceptual	Y	9	Gene isolation and amplification	OR: steps to isolate a fungal gene and amplify it for research
+2022	main	57/3/1	image	1	A	2	VSA	7	Allergy	Boy gets allergic reaction entering AC room after football: two symptoms and how body combats	recall	N			
+2022	main	57/3/1	image	2	A	2	VSA	7	Cannabinoids	Plant source of cannabinoids, part used, effect on body	recall	Y	7	Lymphoid organs MALT	OR: justify intestinal epithelial lining as secondary lymphoid organ
+2022	main	57/3/1	image	3	A	2	VSA	8	Rhizobium and Anabaena biofertilisers	Explain how Rhizobium and Anabaena improve soil fertility	conceptual	N			
+2022	main	57/3/1	image	4	A	2	VSA	8	Trichoderma and Baculovirus	Explain use of Trichoderma and Baculovirus as biocontrol agents by organic farmers	conceptual	N			
+2022	main	57/3/1	image	5	A	2	VSA	11	Thermoregulation in polar regions	Why few small animals survive in polar regions despite mammalian homeostasis (surface area to volume)	conceptual	N			
+2022	main	57/3/1	image	6	A	2	VSA	11	Natality mortality growth rate	Schematic of population D with immigration emigration: identify A and B; growth rate of bacteria doubling in one hour	numerical	Y	11	Age pyramid	OR: identify type of age pyramid shown and identifying feature; part (i) is recall
+2022	main	57/3/1	image	7	B	3	SA	7	ELISA AIDS test	Full name and principle of AIDS diagnostic test; genetic material of HIV	recall	N			
+2022	main	57/3/1	image	8	B	3	SA	7	Amoebiasis	Patient with amoebiasis symptoms: microbe name, how contracted, preventive suggestions	recall	N			
+2022	main	57/3/1	image	9	B	3	SA	10	Cry proteins Bt	What cry proteins are and how one acts as biological pesticide	recall	N			
+2022	main	57/3/1	image	10	B	3	SA	13	Species-area relationship	Humboldt inference after South American exploration; meaning of S A Z C in species-area graph	recall	N			
+2022	main	57/3/1	image	11	B	3	SA	13	Co-extinction	Explain co-extinction with two examples	conceptual	Y	13	Intangible benefits of forests	OR: forests give intangible benefits, explain through three areas
+2022	main	57/3/1	image	12	B	3	SA	9	Gel electrophoresis	Electrophoresis schematic: identify anode end, smallest DNA fragment, agarose gel; elution and its importance	diagram/graph	N			
+2022	main	57/3/1	image	13	C	5	CASE	9	Taq polymerase PCR	Taq polymerase from Thermus aquaticus: why replaced E. coli polymerase, primer role, PCR as diagnostic tool	conceptual	Y	10	Gene therapy ADA	OR: first disease treated by gene therapy, lymphocyte therapy steps, why not permanent, permanent cure
+2023	main	57/3/1	text	1	A	1	MCQ	4	Sex determination systems	Pick correct statement on sex chromosomes (ZZ birds, XO grasshopper, Turner, Drosophila)	recall	N			
+2023	main	57/3/1	text	2	A	1	MCQ	5	Meselson Stahl experiment	Order steps proving semi-conservative DNA replication with N15/N14 media	conceptual	N			
+2023	main	57/3/1	text	3	A	1	MCQ	6	Convergent evolution	Mouse and marsupial mouse in same Australian habitat: type of evolution	conceptual	N			
+2023	main	57/3/1	text	4	A	1	MCQ	2	Vasectomy	Diagram of male reproductive tract: point cut and tied for surgical contraception	diagram/graph	N			
+2023	main	57/3/1	text	5	A	1	MCQ	2	Hormones and source organs	Match oxytocin, relaxin, hCG, progesterone with sites of production	recall	N			
+2023	main	57/3/1	text	6	A	1	MCQ	1	Seed longevity	Which seed species has stayed viable longest (Phoenix, Striga, Mangifera, Yucca)	recall	N			
+2023	main	57/3/1	text	7	A	1	MCQ	7	T lymphocytes	Pick incorrect statements on T cells (origin, maturation, always active)	recall	N			
+2023	main	57/3/1	text	8	A	1	MCQ	13	Habitat fragmentation	Statements on how a small habitat patch differs from large patch	conceptual	N			
+2023	main	57/3/1	text	9	A	1	MCQ	11	Parasitism	Option that is not a parasitic relationship (lice, Cuscuta, female Anopheles, ticks)	recall	N			
+2023	main	57/3/1	text	10	A	1	MCQ	8	Microbes in household and industrial products	Identify fungus/microbe from names incl Saccharomyces cerevisiae and Monascus	recall	N			Question stem garbled in text; gist inferred from options
+2023	main	57/3/1	text	11	A	1	MCQ	9	PCR steps	Correct statements on diagram of three PCR steps (denaturation, annealing, extension)	conceptual	N			
+2023	main	57/3/1	text	12	A	1	MCQ	5	DNA fingerprinting	Band profiles of child and three individuals: identify real parents	conceptual	N			
+2023	main	57/3/1	text	13	A	1	AR	4	Polygenic inheritance	Skin colour darkest with AABBCC; each allele contributes to phenotype	conceptual	N			
+2023	main	57/3/1	text	14	A	1	AR	6	Industrial melanism	White-winged moths declined after industrialisation; effect stronger in rural England	conceptual	N			
+2023	main	57/3/1	text	15	A	1	AR	7	Allergies and immunity	Metro-city children more allergic due to protected early life lowering immunity	conceptual	N			
+2023	main	57/3/1	text	16	A	1	AR	11	Pollination by sexual deceit	Ophrys orchid and bee; female bee changes colour with temperature	conceptual	N			
+2023	main	57/3/1	text	17	B	2	VSA	1	Male gametophyte development	Microspore to pollen grain development in angiosperm; why called male gametophyte	recall	N			
+2023	main	57/3/1	text	18	B	2	VSA	8	Sewage treatment plant	First step of secondary treatment and its purpose; BOD level meaning	conceptual	N			Chapter 8 used (sewage treatment is under Microbes in Human Welfare)
+2023	main	57/3/1	text	19	B	2	VSA	12	Food web and ecological pyramid	From nine-organism food web name two producers and carnivores; can pyramid be drawn	conceptual	N			
+2023	main	57/3/1	text	20	B	2	VSA	13	Alien invasive species	Example showing alien species turning invasive and causing decline of native species	conceptual	N			
+2023	main	57/3/1	text	21	B	2	VSA	9	Insertional inactivation	Explain insertional inactivation to detect recombinant DNA	conceptual	Y	10	Early disease detection by rDNA	OR: how recombinant DNA tech detects disease before symptoms
+2023	main	57/3/1	text	22	C	3	SA	5	Transcription in eukaryotes	Types of RNA polymerases, which makes hnRNA, processing of hnRNA into mRNA	recall	Y	5	DNA packaging nucleosome	OR: packaging of long DNA in eukaryotic nucleus
+2023	main	57/3/1	text	23	C	3	SA	3	ART techniques	Expand and explain GIFT, ZIFT and IUI	recall	N			
+2023	main	57/3/1	text	24	C	3	SA	2	Spermatogenesis	Seminiferous tubule section diagram: process of development of labelled cells and identify parts	diagram/graph	N			
+2023	main	57/3/1	text	25	C	3	SA	6	Darwinian theory limitations	Limitations of Darwin natural selection, most accepted modern theory, two ways of explaining evolution	recall	N			
+2023	main	57/3/1	text	26	C	3	SA	7	Drugs opioids morphine	Drug class from chemical structure, acetyl derivative, natural source, harmful effects	recall	N			Structure not visible; deduced as morphine and heroin from text
+2023	main	57/3/1	text	27	C	3	SA	10	RNAi nematode resistance	Meloidogyne in tobacco roots and Agrobacterium use to protect plant	conceptual	N			
+2023	main	57/3/1	text	28	C	3	SA	11	Species interactions	Explain brood parasitism and co-evolution of mutualists with an example each	conceptual	N			
+2023	main	57/3/1	text	29	D	4	CASE	4	Pedigree analysis	Pedigree: sex-linked or autosomal, recessive or dominant, genotypes, probability for daughter	conceptual	Y	4	Pedigree analysis	OR: probability of daughter affected if mother is carrier; Pedigree image and some sub-part text unreadable
+2023	main	57/3/1	text	30	D	4	CASE	7	Plasmodium life cycle	Life cycle diagram: host transfer, changes in liver and RBC, toxin haemozoin and symptoms	recall	Y	7	Malaria symptoms haemozoin	OR: stage causing chill and fever, disease and toxin
+2023	main	57/3/1	text	31	E	5	LA	9	Plasmid as cloning vector	Why plasmid is key tool, sources, vector features, need for restriction enzymes	conceptual	Y	10	Bt crops	OR: Bt cotton advantage, insects killed, mechanism of Bt toxin action; Sub-part (ii) text partly garbled
+2023	main	57/3/1	text	32	E	5	LA	5	Protein synthesis RNAs	Roles of tRNA, mRNA, rRNA in prokaryotic translation	recall	Y	4	Dihybrid cross	OR: tall green x dwarf yellow pea cross F1, laws, F2 ratio, gametes
+2023	main	57/3/1	text	33	E	5	LA	2	Human ovum structure	Label ovum diagram, completion of meiosis II, block to polyspermy	diagram/graph	Y	1	Double fertilisation	OR: double fertilisation; polyembryony in orange; cashew false fruit vs guava
+2023	main	57/5/1	image	1	A	1	MCQ	6	Human evolution	Stage when humans used hides for body cover and buried dead (Neanderthal)	recall	N			
+2023	main	57/5/1	image	2	A	1	MCQ	3	ART techniques	Match GIFT, ICSI, ZIFT, IUI with their procedures	recall	N			
+2023	main	57/5/1	image	3	A	1	MCQ	7	T lymphocytes	Effect of decreased T-cell count on antibodies and antigens	conceptual	N			
+2023	main	57/5/1	image	4	A	1	MCQ	5	Genetic code translation	Amino acids at codon positions 3 and 5 of given 3-5 bacterial mRNA	numerical	N			
+2023	main	57/5/1	image	5	A	1	MCQ	11	Species interactions	Fig tree and wasp tight one-to-one relationship is mutualism	recall	N			
+2023	main	57/5/1	image	6	A	1	MCQ	7	Common human diseases	Pathogen mismatched with symptoms (Entamoeba, Epidermophyton, Wuchereria, Haemophilus)	recall	N			
+2023	main	57/5/1	image	7	A	1	MCQ	12	Primary productivity	Correct units for primary productivity	recall	N			
+2023	main	57/5/1	image	8	A	1	MCQ	9	Restriction enzymes	Fragments produced by Pst-I cut on given sequence	conceptual	N			
+2023	main	57/5/1	image	9	A	1	MCQ	13	Biodiversity loss and extinctions	IUCN 2004 list: 784 extinctions including how many invertebrates	recall	N			
+2023	main	57/5/1	image	10	A	1	MCQ	8	Microbial bioactive molecules	Match cyclosporin A, statins, streptokinase, penicillin with source microbes	recall	N			
+2023	main	57/5/1	image	11	A	1	MCQ	11	Population attributes	Attributes of a population but not of an individual (birth rate, sex ratio)	recall	N			
+2023	main	57/5/1	image	12	A	1	MCQ	1	Dicot embryo structure	Identify suspensor, plumule, radicle, cotyledon and ploidy in labelled dicot embryo	diagram/graph	N			
+2023	main	57/5/1	image	13	A	1	AR	3	Amniocentesis and MTP	Sex determination followed by MTP illegal; amniocentesis tests genetic disorders	conceptual	N			
+2023	main	57/5/1	image	14	A	1	AR	9	PCR steps	Primers used in annealing; primers bind double-stranded DNA at complementary regions	conceptual	N			
+2023	main	57/5/1	image	15	A	1	AR	12	Decomposition	Lignin and cutin rich detritus decomposes slowly; process needs oxygen	conceptual	N			
+2023	main	57/5/1	image	16	A	1	AR	4	Thalassemia	Thalassemia abnormal myoglobin chain; alpha-thalassemia genes HBA1 HBA2 on chromosome 16	conceptual	N			
+2023	main	57/5/1	image	17	B	2	VSA	2	Menopause and oogenesis	Graph of primordial follicles vs age: average age of menopause and age of maximum follicles	diagram/graph	N			
+2023	main	57/5/1	image	18	B	2	VSA	11	Plant defence against herbivory	Why cattle and goats do not browse Calotropis	conceptual	N			
+2023	main	57/5/1	image	19	B	2	VSA	4	Test cross	Punnett square for test cross of green pod (G) pea with unknown genotype	derivation	N			
+2023	main	57/5/1	image	20	B	2	VSA	8	Biocontrol agents	Genus of virus as narrow spectrum insecticide and its role in IPM	recall	Y	7	Cancer benign and malignant	OR: why malignant tumour more damaging than benign
+2023	main	57/5/1	image	21	B	2	VSA	9	Taq polymerase in PCR	Source organism of thermostable DNA polymerase and its advantage	recall	N			
+2023	main	57/5/1	image	22	C	3	SA	3	Vasectomy	Name and explain surgical contraceptive method for male partner	recall	N			
+2023	main	57/5/1	image	23	C	3	SA	5	Human Genome Project	Four main goals of HGP and one non-human model organism sequenced	recall	N			
+2023	main	57/5/1	image	24	C	3	SA	6	Industrial melanism	Explain how industrial melanism in England after 1850 shows natural selection	conceptual	N			
+2023	main	57/5/1	image	25	C	3	SA	1	Artificial hybridisation steps	Emasculation and bagging steps ensuring only desired pollen reaches stigma of bisexual flower	conceptual	N			
+2023	main	57/5/1	image	26	C	3	SA	7	Plasmodium life cycle	Why Plasmodium needs both mosquito and human host	conceptual	Y	7	Maintaining good health	OR: six ways of achieving good health
+2023	main	57/5/1	image	27	C	3	SA	10	Bt toxin mechanism	Why Bt toxin kills pests but not Bacillus thuringiensis that makes it	conceptual	N			
+2023	main	57/5/1	image	28	C	3	SA	13	Biodiversity value arguments	Two utilitarian arguments and one ethical reason for conserving biodiversity	recall	N			
+2023	main	57/5/1	image	29	D	4	CASE	7	Pathogenesis and incubation period	Graph of infection stages: maximum transmission period, incubation, STD and lymphocytes attacked, antibody producing cells	conceptual	Y	7	Antibody structure	OR: labelled diagram of antibody (sub-part b)
+2023	main	57/5/1	image	30	D	4	CASE	4	Aneuploidy and chromosomal disorders	Passage on chromosome number: aneuploidy, nondisjunction gametes, 22+Y sperm with 22+XX ovum, autosomal aneuploidy	conceptual	Y	4	Down syndrome	OR: commonest autosomal aneuploidy and two symptoms
+2023	main	57/5/1	image	31	E	5	LA	1	Embryo sac development	Monosporic embryo sac development and labelled mature embryo sac diagram	diagram/graph	Y	2	Placenta formation	OR: placenta formation after implantation and labelled foetus in uterus diagram
+2023	main	57/5/1	image	32	E	5	LA	5	DNA fingerprinting	Name and steps of forensic technique used in paternity testing	recall	Y	4	Incomplete dominance	OR: intermediate F1 phenotype example worked to F2
+2023	main	57/5/1	image	33	E	5	LA	9	Bioreactors	Operational guidelines for bioreactor optimisation, growth phase, downstream processing need	conceptual	Y	9	Restriction enzymes	OR: EcoRI naming, recognition and cleavage site, sticky ends role; Header says OR in 1 Section E question but Q31, Q32 and Q33 all show OR
+2023	compartment	57/C/1	text	1	A	1	MCQ	1	False fruit apple	Labelled T.S. of apple: part (thalamus) showing it is a false fruit	diagram/graph	N			
+2023	compartment	57/C/1	text	2	A	1	MCQ	3	ART techniques	Technique used in test tube baby programme (ZIFT)	recall	N			
+2023	compartment	57/C/1	text	3	A	1	MCQ	4	Dihybrid cross	Frequency of RrYY among F2 when heterozygous round yellow pea selfed	numerical	N			
+2023	compartment	57/C/1	text	4	A	1	MCQ	0	Plant growth exponential equation	Choose expression for exponential growth in plants	recall	N			Class XI plant growth topic, not in the Class XII chapter list
+2023	compartment	57/C/1	text	5	A	1	MCQ	5	DNA sequencing Sanger	Automated sequencers work on method developed by whom (Sanger)	recall	N			
+2023	compartment	57/C/1	text	6	A	1	MCQ	7	Drugs and plant sources	Match plant diagram (Datura) with drug type obtained from it	recall	N			
+2023	compartment	57/C/1	text	7	A	1	MCQ	4	Pedigree symbols	Meaning of a given pedigree symbol (consanguineous mating)	recall	N			Symbol not visible in text
+2023	compartment	57/C/1	text	8	A	1	MCQ	9	Taq polymerase source	Source organism of thermostable enzyme (Thermus aquaticus)	recall	N			Stem garbled; inferred from options and marking scheme
+2023	compartment	57/C/1	text	9	A	1	MCQ	9	Plasmids as vectors	Why plasmids suit gene cloning (own origin of replication)	recall	N			
+2023	compartment	57/C/1	text	10	A	1	MCQ	11	Population growth asymptote	State of population at asymptote (stabilised)	recall	N			
+2023	compartment	57/C/1	text	11	A	1	MCQ	13	Sacred groves and hotspots	Pick incorrectly matched pair of region and Indian state	recall	N			Stem garbled; theme inferred from options
+2023	compartment	57/C/1	text	12	A	1	MCQ	10	RNA interference nematode	Nematode resistant tobacco made by introducing DNA producing sense and antisense RNA	recall	N			
+2023	compartment	57/C/1	text	13	A	1	AR	6	Evolutionary trees	Trees show relationship on horizontal axis and time on vertical axis	conceptual	N			
+2023	compartment	57/C/1	text	14	A	1	AR	3	Barrier contraceptives	Cervical caps and vaults barrier methods; claimed to work by phagocytosis of sperms	conceptual	N			
+2023	compartment	57/C/1	text	15	A	1	AR	7	Drugs and tobacco	Cocaine gives euphoria; interferes with dopamine transport	conceptual	N			
+2023	compartment	57/C/1	text	16	A	1	AR	1	Parthenocarpy	Banana parthenocarpic; develops only from ovary	conceptual	N			
+2023	compartment	57/C/1	text	17	B	2	VSA	1	Wind pollination adaptations	Justify adaptation of maize male and female flowers to wind pollination	conceptual	N			
+2023	compartment	57/C/1	text	18	B	2	VSA	5	Genetic material criteria	Four criteria a molecule must meet to be genetic material	recall	N			
+2023	compartment	57/C/1	text	19	B	2	VSA	7	Lymphoid organs	Lymphoid organ producing blood cells; cells migrating to another organ and changes (T cells)	recall	N			
+2023	compartment	57/C/1	text	20	B	2	VSA	10	Transgenic animals	Benefits of transgenic animals in studying physiology and chemical safety testing	recall	Y	10	GM plants applications	OR: four applications of genetically altered plants
+2023	compartment	57/C/1	text	21	B	2	VSA	2	Menstrual cycle phases	Follicular vs luteal phase: days, follicle stage, hormones, endometrium	conceptual	N			
+2023	compartment	57/C/1	text	22	C	3	SA	1	Embryo sac structure	Draw mature embryo sac, label four parts; function of filiform apparatus	diagram/graph	N			
+2023	compartment	57/C/1	text	23	C	3	SA	4	Sex determination	Heterogametic male fruit fly and female fowl; honey bee male with grandfather but no father	conceptual	N			
+2023	compartment	57/C/1	text	24	C	3	SA	6	Natural selection types	Diagram of how selection acts on different traits in a population	diagram/graph	N			
+2023	compartment	57/C/1	text	25	C	3	SA	5	Griffith experiment	Difference between R and S strains; Griffith steps and conclusion	recall	N			Part (a) text lost in extraction; read from marking scheme
+2023	compartment	57/C/1	text	26	C	3	SA	12	Pond ecosystem	Components of pond ecosystem and how they act as a unit	conceptual	Y	11	Pollination by sexual deceit and brood parasitism	OR: Ophrys bee pollination without reward; population interaction in diagram (brood parasitism)
+2023	compartment	57/C/1	text	27	C	3	SA	8	Penicillin discovery	Antibiotic used for soldiers in WWII, Fleming chance discovery, Nobel scientists	recall	N			
+2023	compartment	57/C/1	text	28	C	3	SA	9	Gel electrophoresis	Identify technique and purpose; agarose matrix, staining and DNA extraction	conceptual	N			
+2023	compartment	57/C/1	text	29	D	4	CASE	10	Recombinant insulin production	Illustration of rDNA technique: name it or enzymes to isolate DNA; Eli Lilly insulin steps	conceptual	Y	9	Enzymes for DNA isolation	OR: enzymes to isolate DNA from bacteria and fungi; also 9
+2023	compartment	57/C/1	text	30	D	4	CASE	13	Latitudinal diversity gradient	Figures of biodiversity pattern; identify pattern or bird species; three reasons for tropical richness	conceptual	Y	13	Latitudinal diversity gradient	OR: Figure B bird species countries
+2023	compartment	57/C/1	text	31	E	5	LA	2	Fertilisation and ovum	Labelled mature ovum, events to zygote formation; sex decided at fertilisation	diagram/graph	Y	3	Reproductive health and sterilisation	OR: four steps to improve reproductive health in India; vasectomy and tubectomy in diagram
+2023	compartment	57/C/1	text	32	E	5	LA	4	Monohybrid cross and incomplete dominance	Monohybrid cross to F2 in pea and Antirrhinum, compare inheritance patterns	derivation	Y	5	hnRNA processing and mRNA tRNA	OR: expand hnRNA, processing to mRNA, mRNA vs tRNA
+2023	compartment	57/C/1	text	33	E	5	LA	7	Cancer	Contact inhibition, proto-oncogenes, carcinogens, benign vs malignant tumours	conceptual	Y	8	Sewage treatment	OR: need and steps of sewage treatment, biogas, river action plan of MoEF
+2024	main	57/1/1	text	1	A	1	MCQ	1	Pollination types monoecious plants	Plant with male and female flowers on same plant allowing geitonogamy or xenogamy (maize)	recall	N			
+2024	main	57/1/1	text	2	A	1	MCQ	2	Placental hormones	Hormone from placenta maintaining pregnancy (hCG)	recall	N			
+2024	main	57/1/1	text	3	A	1	MCQ	3	Periodic abstinence	Days of menstrual cycle to abstain for family planning	recall	N			
+2024	main	57/1/1	text	4	A	1	MCQ	4	Chromosomal disorders	Pick incorrect match of karyotype and characters (Down, Klinefelter, Turner)	recall	N			
+2024	main	57/1/1	text	5	A	1	MCQ	5	Genetic code	Minimum codon length with 96 amino acids and 12 bases	numerical	N			
+2024	main	57/1/1	text	6	A	1	MCQ	5	DNA structure bonds	Bond shown by dotted line in schematic polynucleotide chain	recall	N			Figure not visible; bond type left unverified
+2024	main	57/1/1	text	7	A	1	MCQ	7	Allergy and mast cells	Condition with increased mast cell activity (allergy)	recall	N			
+2024	main	57/1/1	text	8	A	1	MCQ	8	Lactic acid bacteria curd	Category of Lactobacillus that sets milk into curd	recall	N			
+2024	main	57/1/1	text	9	A	1	MCQ	10	Transgenic animals	Transgenic animal used to test safety of polio vaccine (mice)	recall	N			
+2024	main	57/1/1	text	10	A	1	MCQ	9	Restriction enzymes	Number of base pairs recognised by Hind II	recall	N			
+2024	main	57/1/1	text	11	A	1	MCQ	10	Golden rice	Improved trait of Golden rice (vitamin A)	recall	N			
+2024	main	57/1/1	text	12	A	1	MCQ	12	Secondary productivity	Rate of new organic matter by consumers and biomass for herbivores and decomposers	recall	N			
+2024	main	57/1/1	text	13	A	1	AR	3	Infertility and adoption	Legal adoption for childless couples; no deterrents to adoption in India	conceptual	N			
+2024	main	57/1/1	text	14	A	1	AR	4	Linkage and recombination	Linked genes do not show 9:3:3:1; they do not assort independently	conceptual	N			
+2024	main	57/1/1	text	15	A	1	AR	10	Agrobacterium vector	Agrobacterium pathogen of monocots; T-DNA transforms plant cells into tumour	conceptual	N			
+2024	main	57/1/1	text	16	A	1	AR	10	GEAC and biosafety	GEAC set up to validate GM research; GM organisms have no ecosystem effect	conceptual	N			
+2024	main	57/1/1	text	17	B	2	VSA	1	Seed and fruit structure	Fill table naming parts: pericarp, scutellum, embryonal axis, perisperm	recall	N			
+2024	main	57/1/1	text	18	B	2	VSA	6	Lamarckism	Naturalist in picture (giraffe neck) and his use and disuse explanation	recall	N			Picture not visible; naturalist taken from marking scheme
+2024	main	57/1/1	text	19	B	2	VSA	3	ART techniques	Basic steps of ART programme; why called test tube baby programme	recall	N			
+2024	main	57/1/1	text	20	B	2	VSA	7	Passive immunity antivenom	Snakebite: what injected and why; type of immunity	conceptual	Y	8	Organic farming pest control	OR: why organic farmers do not want pests completely eradicated
+2024	main	57/1/1	text	21	B	2	VSA	12	Ecological pyramids	Identify labels in inverted pyramid of biomass, name pyramid and ecosystem (sea)	conceptual	N			
+2024	main	57/1/1	text	22	C	3	SA	3	Oral contraceptive pills	Mode of action of pills and 21-day schedule	recall	N			
+2024	main	57/1/1	text	23	C	3	SA	5	DNA fingerprinting	Satellite DNA and two features; two applications of fingerprinting	recall	N			
+2024	main	57/1/1	text	24	C	3	SA	6	Miller experiment origin of life	Significance of Miller experiment, Oparin and Haldane, meteorite analysis support	recall	N			
+2024	main	57/1/1	text	25	C	3	SA	7	Common human diseases	Fill table of pneumonia, typhoid, common cold, ringworm, ascariasis, amoebiasis causes and symptoms	recall	N			
+2024	main	57/1/1	text	26	C	3	SA	4	Colour blindness cross	Father, son and daughter colour blind, mother normal: cross to show inheritance	derivation	N			
+2024	main	57/1/1	text	27	C	3	SA	10	Transgenic animals	What are transgenic animals; first transgenic cow Rosie and importance	recall	Y	9	Restriction enzymes	OR: EcoRI naming convention and illustration of its action
+2024	main	57/1/1	text	28	C	3	SA	11	Pollination by sexual deceit	How Ophrys is pollinated by specific bee; co-evolution with this example	conceptual	N			
+2024	main	57/1/1	text	29	D	4	CASE	13	Species diversity patterns	Bar graph of mammal species richness in three regions, latitudinal gradient, why prokaryote diversity is not estimated	conceptual	Y	13	Latitudinal diversity gradient	OR: why richness minimum in Region I (sub-part a)
+2024	main	57/1/1	text	30	D	4	CASE	9	Insertional inactivation	Selection of transformed bacterial colonies, antibiotic resistance sites, enzymes in genetic engineering	conceptual	Y	9	Insertional inactivation	OR: role of beta-galactosidase in insertional inactivation (sub-part c)
+2024	main	57/1/1	text	31	E	5	LA	1	Male gametophyte development	Development of male gametophyte and labelled diagram of three-celled pollen	diagram/graph	Y	2	Ovary structure and ovulation	OR: labelled ovary section, stage of primary follicle formation, events at ovulation to next menses
+2024	main	57/1/1	text	32	E	5	LA	5	Griffith experiment	Scientist and experiment showing stability of genetic material, conclusion	recall	Y	4	Test cross selfing	OR: find genotype of tall violet pea by selfing, ratios; Scientist inferred from marking scheme
+2024	main	57/1/1	text	33	E	5	LA	7	Cancer	Contact inhibition, proto-oncogenes, biopsy histopathology and MRI in cancer detection	conceptual	Y	8	Sewage treatment	OR: STP flow diagram steps, sludge, two biofertilisers
+2024	main	57/2/1	text	1	A	1	MCQ	1	Embryo sac structure	Location of angiosperm embryo sac (within nucellus)	recall	N			
+2024	main	57/2/1	text	2	A	1	MCQ	4	Mendelian ratios	Match monohybrid, dihybrid, incomplete dominance, test cross with phenotypic ratios	recall	N			
+2024	main	57/2/1	text	3	A	1	MCQ	2	Fertilisation	When secondary oocyte completes meiosis (sperm penetration)	recall	N			
+2024	main	57/2/1	text	4	A	1	MCQ	6	Homologous and analogous organs	Incorrect statement about homologous organs (not due to convergent evolution)	conceptual	N			
+2024	main	57/2/1	text	5	A	1	MCQ	6	Hardy-Weinberg principle	Percentage answer for population in Hardy-Weinberg equilibrium (25/50/75/100)	numerical	N			Stem garbled; exact setup unreadable
+2024	main	57/2/1	text	6	A	1	MCQ	5	DNA structure	DNA strands are anti-parallel and complementary	recall	N			
+2024	main	57/2/1	text	7	A	1	MCQ	5	Transcription unit	Location of terminator relative to template and coding strand	recall	N			
+2024	main	57/2/1	text	8	A	1	MCQ	4	Colour blindness cross	Normal woman with colour blind father marries normal man: percent colour blind progeny	numerical	N			
+2024	main	57/2/1	text	9	A	1	MCQ	7	Common human diseases	Vector for dengue fever (female Aedes)	recall	N			
+2024	main	57/2/1	text	10	A	1	MCQ	8	Microbial bioactive molecules	Pick wrongly matched microbe and product (Monascus citric acid)	recall	N			
+2024	main	57/2/1	text	11	A	1	MCQ	9	Plasmids	Which is not a plasmid feature (single stranded)	recall	N			
+2024	main	57/2/1	text	12	A	1	MCQ	12	Ecological pyramids	Why pyramid of biomass in sea is inverted	conceptual	N			
+2024	main	57/2/1	text	13	A	1	AR	5	DNA vs RNA stability	RNA unstable and mutates faster; 2 OH group makes it labile	conceptual	N			
+2024	main	57/2/1	text	14	A	1	AR	7	Interferons	Virus infected cells produce interferons; interferons cause inflammation	conceptual	N			
+2024	main	57/2/1	text	15	A	1	AR	9	DNA isolation enzymes	Enzymes degrade cell wall to isolate DNA; fungal wall degraded by cellulase	conceptual	N			
+2024	main	57/2/1	text	16	A	1	AR	13	Causes of biodiversity loss	Overexploitation causes loss; Clarias gariepinus introduction declined native fishes	conceptual	N			
+2024	main	57/2/1	text	17	B	2	VSA	3	Intrauterine devices	Two copper releasing IUDs and two reasons they are effective	recall	Y	1	Outbreeding devices	OR: two outbreeding devices in flowering plants and how they promote cross-pollination
+2024	main	57/2/1	text	18	B	2	VSA	4	Mendelian disorders	Two differences in inheritance of haemophilia and sickle cell anaemia	conceptual	N			
+2024	main	57/2/1	text	19	B	2	VSA	7	Drugs and tobacco	Fill table: Papaver, Cannabis, Erythroxylum coca drugs and effects	recall	N			
+2024	main	57/2/1	text	20	B	2	VSA	9	Cloning vector features	Role of ori and restriction site in a cloning vector	recall	N			Question stem garbled; identified from marking scheme
+2024	main	57/2/1	text	21	B	2	VSA	12	Decomposition	Effect of detritus nature and temperature on decomposition rate	conceptual	N			
+2024	main	57/2/1	text	22	C	3	SA	3	ART techniques	Why IVF is so named and its importance; distinguish GIFT and ZIFT	recall	N			Part (a) partly garbled
+2024	main	57/2/1	text	23	C	3	SA	4	Chromosomal disorders	Karyotype and disorder of XXY individual, two symptoms, cause (nondisjunction)	recall	Y	5	DNA fingerprinting	OR: how a tiny tissue sample or blood drop establishes paternity
+2024	main	57/2/1	text	24	C	3	SA	5	Translation	Charging of tRNA, termination of translation, UTR expansion and location	recall	N			
+2024	main	57/2/1	text	25	C	3	SA	7	Humoral and cell-mediated immunity	Differentiate humoral and cell-mediated response; labelled antibody diagram	recall	N			
+2024	main	57/2/1	text	26	C	3	SA	10	RNA interference nematode	Explain how transgenic tobacco resisted nematode infection (picture of roots)	conceptual	N			
+2024	main	57/2/1	text	27	C	3	SA	13	Species diversity of vertebrates	Redraw pie chart placing groups; two recently extinct animals	diagram/graph	N			
+2024	main	57/2/1	text	28	C	3	SA	11	Predation	Three positive roles of predators with an example each	conceptual	N			
+2024	main	57/2/1	text	29	D	4	CASE	2	Spermatogenesis hormones	Passage on spermatogenesis: FSH site and action, cells in mitosis and meiosis, accessory ducts	recall	Y	2	Spermatogenesis hormones	OR: role of LH in spermatogenesis (sub-part a)
+2024	main	57/2/1	text	30	D	4	CASE	7	AIDS	Passage on AIDS: cells HIV attacks, ELISA and treatment, WHO prevention steps	recall	Y	7	AIDS	OR: why AIDS patient dies of other infections (sub-part c)
+2024	main	57/2/1	text	31	E	5	LA	1	Double fertilisation	Pollen germination to double fertilisation with ploidy, role of synergids, endosperm before embryo	conceptual	Y	2	Fertilisation and implantation	OR: site and process of fertilisation, polyspermy block, implantation
+2024	main	57/2/1	text	32	E	5	LA	4	Incomplete dominance	Compare pea and snapdragon flower colour inheritance; ABO blood group features	conceptual	Y	5	Lac operon	OR: labelled lac operon switched on; why negative regulation
+2024	main	57/2/1	text	33	E	5	LA	9	Competent cells and gel electrophoresis	Making cells competent with calcium; gel electrophoresis use, principle, ethidium bromide	conceptual	Y	10	Bt toxin mechanism	OR: how Bt cotton made bollworm resistant; mechanism killing bollworm
+2024	main	57/3/1	text	1	A	1	MCQ	1	Seed coat from integuments	Ovule part forming protective seed coats (integuments)	recall	N			
+2024	main	57/3/1	text	2	A	1	MCQ	5	Chargaff base pairing	DNA of 2000 nucleotides with 140 adenine: count of bases with triple hydrogen bonds	numerical	N			
+2024	main	57/3/1	text	3	A	1	MCQ	6	Industrial melanism	Expected change in dark vs white moths in pre-industrial 1850s England	conceptual	N			
+2024	main	57/3/1	text	4	A	1	MCQ	1	Polyembryony	Plant in which many embryos form without fertilisation (citrus)	recall	N			
+2024	main	57/3/1	text	5	A	1	MCQ	4	Incomplete dominance	Pink snapdragon crossed with white: expected phenotypic percentages	numerical	N			
+2024	main	57/3/1	text	6	A	1	MCQ	4	Chromosomal disorders	Disorder with tall stature and feminised characters (Klinefelter)	recall	N			Options partly garbled; answer from marking scheme
+2024	main	57/3/1	text	7	A	1	MCQ	6	Miller experiment origin of life	Gas mixture and temperature in Miller closed flask	recall	N			
+2024	main	57/3/1	text	8	A	1	MCQ	5	Meselson Stahl experiment	E. coli shifted to 15N for six generations: DNA band types and ratio in CsCl	numerical	N			
+2024	main	57/3/1	text	9	A	1	MCQ	7	Common human diseases	Identify disease from sustained fever, stomach pain, constipation (typhoid)	recall	N			
+2024	main	57/3/1	text	10	A	1	MCQ	9	Recombinant DNA history	Native plasmid source used by Cohen and Boyer for first rDNA	recall	N			
+2024	main	57/3/1	text	11	A	1	MCQ	9	PCR steps	Choose correct annealing of primers to DNA in PCR (diagram)	diagram/graph	N			Diagram not readable
+2024	main	57/3/1	text	12	A	1	MCQ	11	Population growth models	Growth curve for geometric growth with unlimited resources (J curve)	diagram/graph	N			Curves not readable
+2024	main	57/3/1	text	13	A	1	AR	5	Splicing in eukaryotes	Primary transcripts spliced to remove introns; introns non-functional	conceptual	N			
+2024	main	57/3/1	text	14	A	1	AR	7	Alcohol abuse	Chronic alcohol use leads to cirrhosis; addiction causes family distress	conceptual	N			
+2024	main	57/3/1	text	15	A	1	AR	1	Embryo development in angiosperms	Zygote gives heart-shaped embryo then proembryo; zygote at micropylar end	conceptual	N			
+2024	main	57/3/1	text	16	A	1	AR	9	Bioreactors	Stirrer evens oxygen availability; stirred-tank has flat base	conceptual	N			
+2024	main	57/3/1	text	17	B	2	VSA	3	Oral contraceptive pills	Two components of oral contraceptives and a once-a-week pill for women (Saheli)	recall	N			Stem partly garbled
+2024	main	57/3/1	text	18	B	2	VSA	7	Vaccination	What is a vaccine and basis of immune memory on which it acts	recall	N			
+2024	main	57/3/1	text	19	B	2	VSA	5	Genetic code and point mutation	Short mRNA: amino acids after U to C at 5th codon; effect of change creating stop codon at 4th	numerical	N			
+2024	main	57/3/1	text	20	B	2	VSA	9	Gel electrophoresis	Three set-ups: which separates DNA and why; which bands are longer fragments	conceptual	N			
+2024	main	57/3/1	text	21	B	2	VSA	12	Humus	Features of humus in terrestrial decomposition cycle	recall	Y	13	Species area relationship	OR: log-log graph of species richness vs area for bats and fishes, equation; Stem of part (a) partly lost; read from marking scheme
+2024	main	57/3/1	text	22	C	3	SA	1	Pollen tube growth in pistil	Draw L.S. of pistil with pollen tube; label passage (style) and cell releasing contents (synergid)	diagram/graph	N			
+2024	main	57/3/1	text	23	C	3	SA	3	ART techniques	Explain IUI and IUT methods	recall	N			
+2024	main	57/3/1	text	24	C	3	SA	4	Dihybrid test cross data	Three pea crosses of flower colour and position with progeny fractions: deduce genotypes and pattern	derivation	N			Table partly garbled; exact question lost
+2024	main	57/3/1	text	25	C	3	SA	6	Hardy-Weinberg principle	Desert snakes with recessive 9%: frequencies of AA and Aa; mechanism of evolution (natural selection)	numerical	N			
+2024	main	57/3/1	text	26	C	3	SA	8	Biogas plant	Two reasons for cow dung in biogas plant; use of unspent slurry	recall	Y	8	Microbial bioactive molecules	OR: bioactive molecule and microbe for heart attack, cholesterol, organ transplant
+2024	main	57/3/1	text	27	C	3	SA	10	Bt cotton	Scientific name of Bt bacterium and how GM cotton resists bollworm	conceptual	N			
+2024	main	57/3/1	text	28	C	3	SA	11	Mutualism fig wasp	How fig tree and wasp relationship is mutualism	conceptual	N			
+2024	main	57/3/1	text	29	D	4	CASE	9	Restriction enzymes BamHI AluI	Cut given DNA with Alu I fragments, choose enzyme for rDNA, cleavage site and palindrome term	numerical	Y	9	Restriction enzymes	OR: recognition sequence of EcoRI (sub-part c)
+2024	main	57/3/1	text	30	D	4	CASE	11	Age pyramids	Sweden and Rwanda age distributions: pyramid type, meaning of equal width base and apex	conceptual	Y	11	Age pyramids	OR: type of pyramid for Rwanda (sub-part c)
+2024	main	57/3/1	text	31	E	5	LA	1	Outbreeding devices	Four devices for cross-pollination and one reason plants avoid self-pollination	conceptual	Y	2	Menstrual cycle	OR: ovarian and uterine events and hormones in follicular, luteal and menstrual phases
+2024	main	57/3/1	text	32	E	5	LA	4	ABO blood group multiple alleles	Explain inheritance of ABO blood group: three alleles, codominance	conceptual	Y	5	Lac operon	OR: lac operon switching on and role of its genes; Stem partly garbled; read from marking scheme
+2024	main	57/3/1	text	33	E	5	LA	7	Plasmodium life cycle	Life cycle in human to mosquito bite; two events inside female Anopheles	recall	Y	7	Cancer	OR: two differences benign vs malignant tumour and three cancer diagnostic techniques
+2024	main	57/4/1	text	1	A	1	MCQ	1	Ploidy in fertilised ovule	Cells with n, 2n and 3n in fertilised ovule: antipodal, zygote, endosperm	recall	N			
+2024	main	57/4/1	text	2	A	1	MCQ	2	Early embryo stages	Identify ovum, morula and blastocyst on diagram of human female tract	diagram/graph	N			
+2024	main	57/4/1	text	3	A	1	MCQ	3	Contraceptive methods	Match pill, condom, vasectomy, Copper-T with mode of action	recall	N			
+2024	main	57/4/1	text	4	A	1	MCQ	4	Pedigree analysis	Identify genetic disorder category from pedigree chart	diagram/graph	N			Pedigree figure not visible in text
+2024	main	57/4/1	text	5	A	1	MCQ	5	Human Genome Project	Last of the 24 human chromosomes to be sequenced (chromosome 1)	recall	N			
+2024	main	57/4/1	text	6	A	1	MCQ	1	Anther structure	Identify parts in T.S. of young anther (connective, endothecium, pollen grain)	diagram/graph	N			
+2024	main	57/4/1	text	7	A	1	MCQ	4	Chromosomal disorders	Turner syndrome arises from aneuploidy	recall	N			
+2024	main	57/4/1	text	8	A	1	MCQ	5	Central dogma	Identify replication, mRNA, transcription, translation in central dogma illustration	diagram/graph	N			
+2024	main	57/4/1	text	9	A	1	MCQ	6	Mutation theory	Who proposed mutation theory of evolution (Hugo de Vries)	recall	N			
+2024	main	57/4/1	text	10	A	1	MCQ	8	Microbial bioactive molecules	Match statin, cyclosporin A, streptokinase, lipase with roles	recall	N			
+2024	main	57/4/1	text	11	A	1	MCQ	9	Restriction enzymes	Molecular scissors fall in which category (restriction enzymes)	recall	N			
+2024	main	57/4/1	text	12	A	1	MCQ	7	ELISA	ELISA technique principle (antigen-antibody interaction)	recall	N			
+2024	main	57/4/1	text	13	A	1	AR	11	Mutualism fig wasp	Fig species pollinated only by partner wasp while seeking egg-laying sites	conceptual	N			
+2024	main	57/4/1	text	14	A	1	AR	9	Plasmids	Plasmids autonomously replicating circular DNA; usually present in eukaryotic cells	conceptual	N			
+2024	main	57/4/1	text	15	A	1	AR	10	Patents and biopiracy	Patents granted to inventors; they prevent others from commercial use	conceptual	N			
+2024	main	57/4/1	text	16	A	1	AR	12	Ecological pyramids	Some aquatic ecosystems have inverted biomass pyramids; higher trophic levels need more energy	conceptual	N			
+2024	main	57/4/1	text	17	B	2	VSA	2	Menstrual cycle	Graph of uterine wall thickness for women X and Y over a month: what it indicates	diagram/graph	N			
+2024	main	57/4/1	text	18	B	2	VSA	3	Lactational amenorrhea and MTP	Why lactating mothers rarely conceive; why strict MTP conditions	conceptual	N			
+2024	main	57/4/1	text	19	B	2	VSA	10	Recombinant insulin	Early insulin source and why unused now; why Eli Lilly insulin needs no processing	conceptual	N			
+2024	main	57/4/1	text	20	B	2	VSA	12	Food chains	Differentiate grazing and detritus food chain	recall	Y	11	Brood parasitism	OR: explain brood parasitism with example
+2024	main	57/4/1	text	21	B	2	VSA	13	Biodiversity hotspots	Why protecting hotspots reduces extinctions; two Indian hotspots	recall	N			
+2024	main	57/4/1	text	22	C	3	SA	1	Male gametophyte structure	Labelled section of microspore or male gametophyte and functions of two parts	diagram/graph	N			
+2024	main	57/4/1	text	23	C	3	SA	4	ABO blood group inheritance	Man A and woman AB with child B: father genotype, possible children; basis of ABO grouping	derivation	N			
+2024	main	57/4/1	text	24	C	3	SA	6	Human evolution	Identify hominid skulls A B C, which two are similar; ape-like and man-like primates 1.5 mya	recall	N			Skull figure not visible
+2024	main	57/4/1	text	25	C	3	SA	7	Drugs and tobacco	Drug group from skeletal molecule, how consumed, organ affected	recall	Y	7	Antibody structure	OR: labelled antibody diagram, chemical nature, producing cells
+2024	main	57/4/1	text	26	C	3	SA	8	Sewage treatment plant	Role of flocs and anaerobic sludge digester in sewage treatment	recall	N			
+2024	main	57/4/1	text	27	C	3	SA	9	PCR steps	Identify steps in technique diagram, what B and C are, source organism, diagnostic use	conceptual	N			Figure not visible
+2024	main	57/4/1	text	28	C	3	SA	10	Transgenic animals	Role of transgenic animals in biological products, disease studies, chemical safety testing	recall	N			
+2024	main	57/4/1	text	29	D	4	CASE	11	Population growth curves	Identify exponential and logistic curves, dotted line meaning, realistic curve, human population in India	conceptual	Y	11	Population growth curves	OR: why curve B differs from A (sub-part b)
+2024	main	57/4/1	text	30	D	4	CASE	5	hnRNA processing	8000 nucleotide transcript yielding 400 amino acid polypeptide: RNA name, enzyme, splicing, RNA polymerases	conceptual	Y	5	Transcription site prokaryote eukaryote	OR: difference in transcription site in prokaryote and eukaryote (sub-part c)
+2024	main	57/4/1	text	31	E	5	LA	2	Spermatogenesis	Seminiferous tubule diagram: spermatogenesis process and Sertoli cell function	diagram/graph	Y	1	Chasmogamy cleistogamy outbreeding	OR: Commelina two flower types, compare, outbreeding devices
+2024	main	57/4/1	text	32	E	5	LA	5	Translation and tRNA charging	mRNA segment polarity, amino acids more, start codon and anticodon, tRNA charging	conceptual	Y	4	Sickle cell anaemia	OR: why named sickle cell, genetic basis, cross showing normal parents with affected child
+2024	main	57/4/1	text	33	E	5	LA	7	HIV life cycle	Life cycle of HIV from entry to AIDS	recall	Y	7	Malaria symptoms and Plasmodium life cycle	OR: malaria symptoms, cause, sexual reproduction steps of parasite
+2024	main	57/5/1	text	1	A	1	MCQ	4	Pleiotropy	Single gene controlling several traits is called what	recall	N			
+2024	main	57/5/1	text	2	A	1	MCQ	4	Down syndrome features	Select features of trisomy 21 from four listed traits	recall	N			
+2024	main	57/5/1	text	3	A	1	MCQ	3	ART techniques	Identify ART technique (IUT/IUI/ICSI/ZIFT) from schematic	recall	N			Figure not in text; question only
+2024	main	57/5/1	text	4	A	1	MCQ	7	Interferons	Which cell type secretes interferons	recall	N			
+2024	main	57/5/1	text	5	A	1	MCQ	8	Sewage treatment flocs	Name of bacteria masses held by fungal filaments in biological sewage treatment	recall	N			
+2024	main	57/5/1	text	6	A	1	MCQ	9	Gel electrophoresis EtBr	Correct statement on viewing DNA bands: ethidium bromide stained DNA under UV	recall	N			
+2024	main	57/5/1	text	7	A	1	MCQ	1	Pseudocopulation	Orchid mimicking female insect so male pollinates it; term	recall	N			
+2024	main	57/5/1	text	8	A	1	MCQ	1	Fertilised embryo sac	Label zygote, PEN, degenerating synergids and antipodals in figure	recall	N			Figure not in text
+2024	main	57/5/1	text	9	A	1	MCQ	4	Pedigree analysis	Identify inheritance mode of trait from pedigree chart	conceptual	N			Figure not in text
+2024	main	57/5/1	text	10	A	1	MCQ	5	lac operon genes	Match i, z, y, a genes with their products	recall	N			
+2024	main	57/5/1	text	11	A	1	MCQ	4	Thalassaemia inheritance	Chance of affected child when both parents are carriers	numerical	N			
+2024	main	57/5/1	text	12	A	1	MCQ	5	Transcription	RNA transcript sequence from given coding strand 5'-ATGAATG-3'	numerical	N			
+2024	main	57/5/1	text	13	A	1	AR	7	HIV and AIDS	Assertion AIDS caused by HIV; reason HIV has DNA genome (false)	conceptual	N			
+2024	main	57/5/1	text	14	A	1	AR	10	Molecular diagnosis probe	Radiolabelled ssDNA/RNA probe hybridises with complementary DNA in clone	conceptual	N			
+2024	main	57/5/1	text	15	A	1	AR	4	Sex determination in birds	Sex of bird offspring decided by males; males homogametic (ZW system)	conceptual	N			
+2024	main	57/5/1	text	16	A	1	AR	13	Species richness and stability	More species gives more stable community; less variation in biomass	conceptual	N			
+2024	main	57/5/1	text	17	B	2	VSA	1	Apomictic seeds	Justify farmers prefer apomictic seeds over hybrid seeds, two reasons	conceptual	Y	3	Amniocentesis	OR: one advantage and one disadvantage of amniocentesis
+2024	main	57/5/1	text	18	B	2	VSA	9	Restriction enzyme EcoRI	Name enzyme for GAATTC site, term for such sequence, and meaning of arrows	recall	N			
+2024	main	57/5/1	text	19	B	2	VSA	11	Population growth curves	Conditions for exponential vs logistic curves; meaning of K	conceptual	N			
+2024	main	57/5/1	text	20	B	2	VSA	8	Mycorrhiza Glomus	How plants benefit from Glomus association	conceptual	N			
+2024	main	57/5/1	text	21	B	2	VSA	5	Chargaff's rule	Adenine 31% so cytosine percentage, with explanation	numerical	N			
+2024	main	57/5/1	text	22	C	3	SA	8	Bioactive molecules of microbes	Fill table: Monascus statin use, antibiotic producer, cyclosporin A source and use	recall	N			
+2024	main	57/5/1	text	23	C	3	SA	13	Latitudinal diversity gradient	Explain hypotheses for more species in tropics than temperate regions	conceptual	Y	12	Ecological pyramids	OR: meaning of ecological pyramid; upright and inverted examples
+2024	main	57/5/1	text	24	C	3	SA	10	Transgenic animals	Define; most common transgenic animal (mice); three reasons for producing them	recall	N			
+2024	main	57/5/1	text	25	C	3	SA	1	Double fertilisation	Maize leaf 10 chromosomes: endosperm and zygote numbers; name and explain process	numerical	N			
+2024	main	57/5/1	text	26	C	3	SA	5	DNA replication fork	Why replication occurs at fork; continuous and discontinuous strands with scheme	diagram/graph	N			
+2024	main	57/5/1	text	27	C	3	SA	5	hnRNA processing	Splicing, capping, tailing of hnRNA to mRNA; site in cell	recall	N			
+2024	main	57/5/1	text	28	C	3	SA	13	Causes of species extinction	Explain three human activities causing accelerated extinction (evil quartet)	conceptual	N			
+2024	main	57/5/1	text	29	D	4	CASE	2	Menstrual cycle	Graph-based case: hormones at puberty, IUT timing with reason, proliferative phase event	conceptual	Y	2	Menstruation and fertilisation	OR (c): why menstruation occurs only if ovum unfertilised
+2024	main	57/5/1	text	30	D	4	CASE	7	Malaria	Passage on mosquito diseases: Plasmodium infective stages, symptom delay, other vector disease	recall	Y	7	Plasmodium life cycle in mosquito	OR (b): events in female Anopheles after sucking infected blood
+2024	main	57/5/1	text	31	E	5	LA	9	pBR322 vector	Draw pBR322 with labels, role of rop, selectable marker, insertional inactivation	diagram/graph	Y	10	RNA interference nematode	OR: Meloidogyne incognita, Agrobacterium vector, sense antisense RNA, parasite death in transgenic tobacco
+2024	main	57/5/1	text	32	E	5	LA	2	Human sperm structure	Draw sperm label four parts and functions; why polyspermy impossible	diagram/graph	Y	1	Dicot embryo development	OR: diagram of dicot embryo stages; endosperm precedes embryo
+2024	main	57/5/1	text	33	E	5	LA	6	Natural selection types	Graph type of selection, industrial melanism moth, anthropogenic evolution example	conceptual	Y	5	Hershey Chase experiment	OR: 35S and 32P use, blending and centrifugation, conclusion
+2024	compartment	57/S/1	text	1	A	1	MCQ	1	Pollen grain types	Plants in which long ribbon-like pollen grains occur	recall	N			
+2024	compartment	57/S/1	text	2	A	1	MCQ	2	Hormones of ovary	Source of estrogen secretion in ovary	recall	N			
+2024	compartment	57/S/1	text	3	A	1	MCQ	3	Amniocentesis	Purpose of amniocentesis	recall	N			
+2024	compartment	57/S/1	text	4	A	1	MCQ	4	Down syndrome	Condition from non-disjunction of chromosome 21	recall	N			
+2024	compartment	57/S/1	text	5	A	1	MCQ	5	Genetic code codons	Codon with dual function (AUG)	recall	N			
+2024	compartment	57/S/1	text	6	A	1	MCQ	6	Miller experiment	Gas mixture and temperature used by Miller 1953	recall	N			
+2024	compartment	57/S/1	text	7	A	1	MCQ	7	Filariasis	Mosquito-borne disease with lymphatic inflammation	recall	N			
+2024	compartment	57/S/1	text	8	A	1	MCQ	8	Mycorrhiza Glomus	Plant microbe helping phosphorus absorption	recall	N			
+2024	compartment	57/S/1	text	9	A	1	MCQ	6	Human evolution	Most primitive human ancestor among four	recall	N			
+2024	compartment	57/S/1	text	10	A	1	MCQ	9	Cloning vector ori	Sequence controlling copy number of linked DNA	recall	N			
+2024	compartment	57/S/1	text	11	A	1	MCQ	10	Bt toxin	Why Bt crystals do not kill producing bacteria (inactive protoxin)	conceptual	N			
+2024	compartment	57/S/1	text	12	A	1	MCQ	11	Population interactions	Interaction where one species harmed, other unaffected (amensalism)	recall	N			
+2024	compartment	57/S/1	text	13	A	1	AR	3	Periodic abstinence	Avoid coitus day 10-17; limited effectiveness as cycles irregular	conceptual	N			
+2024	compartment	57/S/1	text	14	A	1	AR	7	Respiratory pathogens	Streptococcus and Haemophilus cause infection through droplets	conceptual	N			
+2024	compartment	57/S/1	text	15	A	1	AR	10	Transgenic microorganisms	Transgenic microbes as microfactories for proteins like insulin	conceptual	N			
+2024	compartment	57/S/1	text	16	A	1	AR	12	Productivity	Claim GPP always less than NPP; secondary productivity definition	conceptual	N			
+2024	compartment	57/S/1	text	17	B	2	VSA	2	Uterine layers	Cellular nature and functions of myometrium and endometrium	recall	N			
+2024	compartment	57/S/1	text	18	B	2	VSA	3	Contraceptive implants	How implants prevent pregnancy; one advantage over pills	conceptual	N			
+2024	compartment	57/S/1	text	19	B	2	VSA	5	Central dogma	Identify A, B, C in DNA to RNA to protein; statement and exception (retroviruses)	recall	N			
+2024	compartment	57/S/1	text	20	B	2	VSA	9	Competent host cells	Why competence needed in rDNA technology; two methods	conceptual	N			
+2024	compartment	57/S/1	text	21	B	2	VSA	11	Fig and wasp mutualism	Interaction of fig tree and wasp, coevolution	conceptual	Y	11	Brood parasitism	OR: explain brood parasitism with example
+2024	compartment	57/S/1	text	22	C	3	SA	2	Female reproductive system	Diagram: identify Y and function, Z events, oogenesis arrest stage and cells at birth	diagram/graph	N			
+2024	compartment	57/S/1	text	23	C	3	SA	4	ABO blood group pedigree	Father O, mother AB: genotype of offspring 1; possible groups of offspring 2 and 3	numerical	N			
+2024	compartment	57/S/1	text	24	C	3	SA	5	Initiator tRNA	Enzyme for tRNA transcription, diagram of charged initiator tRNA, role in initiation	diagram/graph	N			
+2024	compartment	57/S/1	text	25	C	3	SA	6	Darwinism vs mutation theory	Three differences between Darwin and de Vries explanations of evolution	conceptual	N			
+2024	compartment	57/S/1	text	26	C	3	SA	10	Gene therapy	Define; permanent-cure procedure and disease (ADA deficiency)	recall	N			
+2024	compartment	57/S/1	text	27	C	3	SA	12	Food chains and pyramids	Differentiate grazing vs detritus chain and upright vs inverted pyramid	conceptual	N			
+2024	compartment	57/S/1	text	28	C	3	SA	13	Biodiversity hotspots	Define hotspot, two criteria, two Indian hotspots	recall	Y	13	Latitudinal diversity gradient	OR: three reasons tropics show highest species diversity
+2024	compartment	57/S/1	text	29	D	4	CASE	9	Restriction endonucleases	Passage: first enzyme isolated, EcoRI palindrome, enzyme working or naming convention	recall	Y	9	Restriction enzyme naming	OR (c): naming convention with example
+2024	compartment	57/S/1	text	30	D	4	CASE	7	Allergy	Sneezing after deodorant spray: symptoms, confirmation test, mast cells and drugs	conceptual	Y	7	Rise in allergies	OR (c): agree on rise in urban allergies, three reasons
+2024	compartment	57/S/1	text	31	E	5	LA	1	Embryo sac and double fertilisation	Diagram fertilised embryo sac and explain double fertilisation	diagram/graph	Y	2	Seminiferous tubule and spermatogenesis	OR: tubule cross-section diagram; hormonal regulation of spermatogenesis
+2024	compartment	57/S/1	text	32	E	5	LA	5	lac operon	Effect of absent lactose on lac operon; two eukaryotic regulation ways	conceptual	Y	4	Dihybrid cross	OR: dihybrid pea cross to F2 and Mendel law derived
+2024	compartment	57/S/1	text	33	E	5	LA	8	Sewage treatment	Primary and secondary wastewater treatment	recall	Y	8	Biogas plant	OR: biogas plant events, components, three advantages of cow dung
+2025	main	57/4/1	text	1	A	1	MCQ	5	Nucleosome structure	Identify beads-on-string structure of chromatin from figure	recall	N			Figure not in text
+2025	main	57/4/1	text	2	A	1	MCQ	2	Male accessory ducts	Choose option with all true statements on male reproductive ducts	recall	N			
+2025	main	57/4/1	text	3	A	1	MCQ	5	DNA replication substrate	Substrate used by DNA-dependent DNA polymerase (deoxyribonucleoside triphosphate)	recall	N			
+2025	main	57/4/1	text	4	A	1	MCQ	4	Haemophilia pedigree	Pedigree with haemophilic son and grandson: identify sex-linked recessive	conceptual	N			Figure not in text
+2025	main	57/4/1	text	5	A	1	MCQ	7	Autoimmune diseases	Disease where immune system attacks self cells (rheumatoid arthritis)	recall	N			
+2025	main	57/4/1	text	6	A	1	MCQ	1	Dicot embryo structure	Choose true statements for dicot embryo (epicotyl, radicle)	recall	N			
+2025	main	57/4/1	text	7	A	1	MCQ	6	Human evolution	Primates 15 mya walking like gorillas and chimps (Dryopithecus, Ramapithecus)	recall	N			
+2025	main	57/4/1	text	8	A	1	MCQ	5	Translation tRNA amino acid	Coding strand TAC: find amino acid at tRNA 3' end from codon list	numerical	N			
+2025	main	57/4/1	text	9	A	1	MCQ	10	ELISA	Early disease detection technique based on antigen-antibody interaction	recall	N			
+2025	main	57/4/1	text	10	A	1	MCQ	5	Meselson Stahl experiment	Pick correct centrifugation depiction of semi-conservative replication after 40 minutes	conceptual	N			Options are figures not in text
+2025	main	57/4/1	text	11	A	1	MCQ	8	Cyclosporin A source	Microbe from which cyclosporin A is obtained (Trichoderma polysporum)	recall	N			
+2025	main	57/4/1	text	12	A	1	MCQ	4	Monohybrid cross ratio	Pea inflated pod heterozygous cross: expected phenotypic ratio	numerical	N			
+2025	main	57/4/1	text	13	A	1	AR	10	Meristem tissue culture	Virus-free plants in vitro from meristem; apical meristem is virus free	conceptual	N			Assertion partly garbled in text
+2025	main	57/4/1	text	14	A	1	AR	7	Malaria symptoms	Recurring chill and fever; parasite ruptures RBC releasing haemozoin	conceptual	N			
+2025	main	57/4/1	text	15	A	1	AR	3	Contraceptive devices	Assertion on device increasing phagocytosis of sperm; reason non-steroidal preparation	conceptual	N			Assertion first half unreadable in text (likely IUD)
+2025	main	57/4/1	text	16	A	1	AR	4	Multiple allelism ABO	ABO groups show multiple allelism; more than two alleles govern the trait	conceptual	N			
+2025	main	57/4/1	text	17	B	2	VSA	7	Thymus and immunity	Effect on immunity of early thymus atrophy	conceptual	Y	7	Interferons	OR: what interferons are, their role, and innate barrier category
+2025	main	57/4/1	text	18	B	2	VSA	5	Reading frames	Count amino acids from given mRNA read in frame 1 vs frame 2 with justification	numerical	N			
+2025	main	57/4/1	text	19	B	2	VSA	3	MTP	Meaning of MTP and reason for legalising it	recall	Y	3	Sexually transmitted infections	OR: two STIs in females with two early symptoms
+2025	main	57/4/1	text	20	B	2	VSA	9	rDNA technology steps	Flow diagram: ligase, transformation, why same EcoRI cuts vector and alien DNA	conceptual	N			
+2025	main	57/4/1	text	21	B	2	VSA	11	Commensalism sea anemone clownfish	Explain interaction as commensalism	conceptual	Y	12	Pyramid of biomass	OR: draw sea biomass pyramid phytoplankton 40, zooplankton 90, fish 120 with trophic levels
+2025	main	57/4/1	text	22	C	3	SA	2	Placenta formation	Explain formation of placenta after blastocyst implantation	recall	N			
+2025	main	57/4/1	text	23	C	3	SA	4	Mendel's experiments	Two reasons for Mendel's success; law of independent assortment	recall	N			
+2025	main	57/4/1	text	24	C	3	SA	5	DNA polynucleotide structure	Name phosphodiester and glycosidic bonds in diagram; draw chemical structure of chain	diagram/graph	N			Parts (b) text garbled
+2025	main	57/4/1	text	25	C	3	SA	8	Sewage treatment STP	Biological treatment of primary effluent in aeration tanks	recall	N			
+2025	main	57/4/1	text	26	C	3	SA	1	Wind pollination	Flower with feathery stigma: mode of pollination, stigma need, pollen adaptations, small petals	conceptual	N			
+2025	main	57/4/1	text	27	C	3	SA	13	Invasive alien species Lantana	Mudumalai Tiger Reserve: how Lantana removal helped; why its invasion is a concern	conceptual	N			
+2025	main	57/4/1	text	28	C	3	SA	10	Green revolution	One advantage and two disadvantages of green revolution	recall	N			Chapter uncertain; could also fit ch13
+2025	main	57/4/1	text	29	D	4	CASE	6	Molecular homology haemoglobin	Table of Hb amino acid differences: divergent or convergent, relatedness reasoning	conceptual	Y	6	Molecular homology haemoglobin	OR (c): another comparison of closeness to humans with reason (garbled)
+2025	main	57/4/1	text	30	D	4	CASE	7	Drug abuse	Passage on drug deaths: opioids and hepatitis B, direct drug disease, Papaver source or warning signs	conceptual	Y	7	Drug abuse warning signs	OR (c): two warning signs of drug abuse in youth
+2025	main	57/4/1	text	31	E	5	LA	1	Double fertilisation	Explain double fertilisation and fate of its products	recall	Y	2	Testicular lobules and GnRH	OR: seminiferous tubule structure, Sertoli and spermatogenic cells, GnRH role
+2025	main	57/4/1	text	32	E	5	LA	10	RNAi nematode resistance	Strategy using Agrobacterium and RNA interference against Meloidogyne in tobacco	conceptual	Y	9	PCR amplification	OR: amplification of gene of interest by PCR
+2025	main	57/4/1	text	33	E	5	LA	11	Logistic growth	Population growth with limited resources, equation, graph	diagram/graph	Y	13	Species-area relationship	OR: species-area relationship, graph, log equation
+2025	main	57/5/1	text	1	A	1	MCQ	5	Nucleosome histone core	Histone core of a nucleosome is how many subunits (octamer)	recall	N			
+2025	main	57/5/1	text	2	A	1	MCQ	2	Female uterus structure	Choose option with all true statements about uterus, cervix, vagina	recall	N			
+2025	main	57/5/1	text	3	A	1	MCQ	5	Transcription	RNA polymerase binds promoter; template bases pair with ribonucleoside triphosphates	recall	N			
+2025	main	57/5/1	text	4	A	1	MCQ	4	Aneuploidy	Which listed condition is not an example of aneuploidy	recall	N			Options partly garbled in text
+2025	main	57/5/1	text	5	A	1	MCQ	7	Colostrum antibody	Antibody class rich in colostrum (IgA)	recall	N			
+2025	main	57/5/1	text	6	A	1	MCQ	1	Water pollination	Choose true statements on pollination by water (Vallisneria, Zostera)	recall	N			
+2025	main	57/5/1	text	7	A	1	MCQ	6	Convergent evolution marsupials	Correct marsupial and placental convergent pair	recall	N			
+2025	main	57/5/1	text	8	A	1	MCQ	9	DNA isolation fungal cell	Enzyme to break fungal cell wall (chitinase)	recall	N			
+2025	main	57/5/1	text	9	A	1	MCQ	4	Test cross genotypes	Tall x dwarf pea gives equal tall and dwarf; parent genotypes	numerical	N			Question stem partly garbled
+2025	main	57/5/1	text	10	A	1	MCQ	5	Mutation effect on polypeptide	Gene for 50 amino acid polypeptide altered; predicted polypeptide length (options 49, 25, 24, 50)	numerical	N			Stem mostly unreadable; likely stop-codon mutation
+2025	main	57/5/1	text	11	A	1	MCQ	8	Butyric acid production	Microbe used for industrial butyric acid (Clostridium)	recall	N			
+2025	main	57/5/1	text	12	A	1	MCQ	5	Hershey Chase experiment	Pick correct depiction of centrifugation results with 35S and 32P phages	conceptual	N			Options partly figures
+2025	main	57/5/1	text	13	A	1	AR	10	Totipotency tissue culture	Generating only part of plant from cell is totipotency; media and sterile conditions needed	conceptual	N			
+2025	main	57/5/1	text	14	A	1	AR	8	Biogas plants	Biogas plants in rural areas; cattle dung rich in Methanobacterium	conceptual	N			
+2025	main	57/5/1	text	15	A	1	AR	4	Linkage and recombination	Genes on same chromosome tightly or loosely linked; recombination frequency measures distance	conceptual	N			
+2025	main	57/5/1	text	16	A	1	AR	3	Copper IUDs	Cu-T, Cu-7 and LNG-20 as copper releasing IUDs; Cu ions suppress sperm motility	conceptual	N			
+2025	main	57/5/1	text	17	B	2	VSA	7	Antibody structure	Generalised structure of antibody produced by B cells	recall	Y	7	HIV prevention measures	OR: four measures by NACO, WHO, NGOs to prevent HIV spread
+2025	main	57/5/1	text	18	B	2	VSA	5	DNA replication fork	Choose correct fork diagram and justify; enzyme joining fragments (DNA ligase)	diagram/graph	N			
+2025	main	57/5/1	text	19	B	2	VSA	3	Amniocentesis misuse	Meaning of amniocentesis and its misuse in India	recall	Y	3	Venereal diseases in females	OR: two VDs in females and two complications if untreated
+2025	main	57/5/1	text	20	B	2	VSA	9	rDNA technology steps	Flow diagram: enzyme for copies of foreign DNA (Taq/PCR), EcoRI sticky ends aid ligase, usual host	conceptual	N			
+2025	main	57/5/1	text	21	B	2	VSA	11	Fig wasp mutualism	Fig and wasp one-to-one relation as mutualism	conceptual	Y	12	Pyramid of numbers	OR: draw pyramid of numbers with 32 birds, 20 insects, one banyan tree with trophic levels
+2025	main	57/5/1	text	22	C	3	SA	2	Parturition neuroendocrine	Neuroendocrine mechanism leading to expulsion of baby at childbirth	recall	N			
+2025	main	57/5/1	text	23	C	3	SA	4	Down syndrome	Extra chromosome 21: disorder identified and later symptoms	recall	N			
+2025	main	57/5/1	text	24	C	3	SA	8	BOD	Full form, definition and why BOD measures organic matter in water	recall	N			
+2025	main	57/5/1	text	25	C	3	SA	10	GM plants advantages	Three advantages of genetically modified plants	recall	N			
+2025	main	57/5/1	text	26	C	3	SA	4	ABO blood groups	Table: number of alleles, type of inheritance, cross example (garbled)	conceptual	N			Sub-parts partly garbled in text
+2025	main	57/5/1	text	27	C	3	SA	13	Habitat loss fragmentation	Habitat loss in tropical rainforest example and fragmentation effect on populations	conceptual	N			
+2025	main	57/5/1	text	28	C	3	SA	1	Dioecy outbreeding device	Picture of staggered stigma and anther on different plants: advantage and geitonogamy	conceptual	N			Concept inferred from figure text
+2025	main	57/5/1	text	29	D	4	CASE	6	Cytochrome-C evolution	Nucleotide substitution data human vs kangaroo, cow, rodent: separation time, divergent or convergent	conceptual	Y	6	Convergent vs divergent evolution	OR (c): define convergent or divergent evolution
+2025	main	57/5/1	text	30	D	4	CASE	7	Cannabis and drug abuse	Passage on adolescent drug use: vulnerable age, cannabinoid source, coca scientific name	recall	Y	7	Cocaine plant and effects	OR (c)(ii): coca plant name and effect of excess cocaine
+2025	main	57/5/1	text	31	E	5	LA	10	Transgenic animals	Define and four human-benefit uses	recall	Y	9	Stirred-tank bioreactor	OR: structure and working of sparged stirred-tank bioreactor
+2025	main	57/5/1	text	32	E	5	LA	11	Exponential growth	Growth curve with unlimited resources, equation, graph	diagram/graph	Y	13	Species-area relationship	OR: Humboldt conclusion, equation, graph for taxa
+2025	main	57/5/1	text	33	E	5	LA	1	Monocot embryo and polyembryony	Structure of monocot embryo; multiple embryos in citrus by polyembryony	diagram/graph	Y	2	Male accessory ducts and FSH	OR: male accessory ducts organisation and FSH role in spermatogenesis
+2025	main	57/6/1	text	1	A	1	MCQ	5	RNA world splicing	Eukaryotic splicing represents dominance of which world (RNA)	recall	N			
+2025	main	57/6/1	text	2	A	1	MCQ	5	lac operon regulation	Regulation of lac operon by repressor termed negative regulation	recall	N			
+2025	main	57/6/1	text	3	A	1	MCQ	5	SNPs Human Genome Project	Meaning of SNPs (single-base DNA differences)	recall	N			
+2025	main	57/6/1	text	4	A	1	MCQ	6	Hardy-Weinberg equilibrium	Population of 50, frequency of A 0.6: genotype frequency of Aa	numerical	N			
+2025	main	57/6/1	text	5	A	1	MCQ	2	Spermatogenesis	Choose all true statements on spermatogenesis and spermiogenesis	recall	N			
+2025	main	57/6/1	text	6	A	1	MCQ	4	Sickle cell pedigree	Identify trait from pedigree (autosomal recessive)	conceptual	N			Figure not in text
+2025	main	57/6/1	text	7	A	1	MCQ	1	Seed structure	Choose true statements about angiosperm seeds, perisperm and dormancy	recall	N			
+2025	main	57/6/1	text	8	A	1	MCQ	4	Independent assortment exceptions	Which case does not follow independent assortment (linked genes)	conceptual	N			
+2025	main	57/6/1	text	9	A	1	MCQ	7	Cancer	Property distinguishing malignant from benign tumour (metastasis)	recall	N			
+2025	main	57/6/1	text	10	A	1	MCQ	9	pBR322 cloning sites	Cloning site in tetracycline resistance gene of pBR322	recall	N			
+2025	main	57/6/1	text	11	A	1	MCQ	8	Industrial enzymes	Enzymes used to clarify bottled fruit juices (pectinases and proteases)	recall	N			
+2025	main	57/6/1	text	12	A	1	MCQ	6	Darwin finches	Original ancestor of Galapagos finches (seed-eating)	recall	N			
+2025	main	57/6/1	text	13	A	1	AR	4	Linkage in Drosophila	Dihybrid sex-linked crosses give non-parental combinations; linkage on different chromosomes	conceptual	N			
+2025	main	57/6/1	text	14	A	1	AR	3	Condom contraception	Barrier method avoiding ovum and sperm meeting; rubber sheath over penis	conceptual	N			Assertion first half garbled
+2025	main	57/6/1	text	15	A	1	AR	10	Somatic hybridisation	Isolated single cells fused to produce somatic hybrids	conceptual	N			
+2025	main	57/6/1	text	16	A	1	AR	7	Filariasis	Inflammation in lower limbs; worms live in lymphatic vessels	conceptual	N			
+2025	main	57/6/1	text	17	B	2	VSA	11	Ophrys bee coevolution	How Ophrys and its bee pollinator exemplify co-evolution	conceptual	Y	12	Decomposition steps	OR: arrange decomposition steps and explain fourth (humification)
+2025	main	57/6/1	text	18	B	2	VSA	9	rDNA technology steps	Flow diagram: term for step 4 (cloning); choose EcoRI with HindIII or EcoRI for both and justify	conceptual	N			Part (a) partly garbled
+2025	main	57/6/1	text	19	B	2	VSA	2	Colostrum	Why colostrum is essential for newborn; term for first milk	recall	Y	7	Allergy	OR: allergy term, antibody IgE, mast cell chemicals histamine and serotonin
+2025	main	57/6/1	text	20	B	2	VSA	5	DNA double helix structure	Diagram: phosphodiester bonds count, base pairs per turn and pitch distance, other stabilising force	recall	N			Figure not in text
+2025	main	57/6/1	text	21	B	2	VSA	3	MTP restrictions	Why MTP restricted in India; safe period in weeks or trimesters	recall	Y	3	PID and viral STIs	OR: expand PID, two viral STIs in females
+2025	main	57/6/1	text	22	C	3	SA	1	Self-incompatibility	Table of pollen germination on stigmas: name and define device, disadvantage without it	conceptual	N			
+2025	main	57/6/1	text	23	C	3	SA	13	Alien species and hotspots	Two examples of invasive aliens; two criteria for hotspots	recall	N			
+2025	main	57/6/1	text	24	C	3	SA	4	Honey bee sex determination	Haplo-diploidy: gametes in males, chromosome numbers, sex of unfertilised egg progeny	conceptual	N			
+2025	main	57/6/1	text	25	C	3	SA	5	lac operon induction	How lactose switches on lac operon	recall	N			
+2025	main	57/6/1	text	26	C	3	SA	2	Uterus walls and fimbriae	Role of inner and middle uterine walls; location and function of fimbriae	recall	N			
+2025	main	57/6/1	text	27	C	3	SA	8	Activated sludge STP	Meaning of activated sludge; anaerobic digestion of sludge	recall	N			
+2025	main	57/6/1	text	28	C	3	SA	10	Biotechnology products	Role of cow Rosie and alpha-1-antitrypsin for humans	recall	N			
+2025	main	57/6/1	text	29	D	4	CASE	6	DNA similarity evolution	Table of human DNA similarity with vertebrates: term for gene substitution, trend, divergent evolution	conceptual	Y	6	Convergent vs divergent evolution	OR (c)(ii): differentiate convergent and divergent evolution
+2025	main	57/6/1	text	30	D	4	CASE	7	Drug use disorders	Figures: inference, Hep C and HIV link with injecting drugs, scientific name of drug source plant	conceptual	Y	7	Drug source plants	OR (c): scientific name of plant (p) versus (q)
+2025	main	57/6/1	text	31	E	5	LA	10	Bt toxin and Bt cotton	Why Bt protein does not kill Bacillus; use in Bt cotton	conceptual	Y	9	PCR amplification	OR: PCR amplification of gene and two applications
+2025	main	57/6/1	text	32	E	5	LA	1	Embryo sac and triple fusion	Structure of mature embryo sac; how triple fusion occurs	diagram/graph	Y	2	Menstrual cycle hormones	OR: ovary and uterus changes with pituitary and ovarian hormones
+2025	main	57/6/1	text	33	E	5	LA	13	Species-area relationship	Humboldt species-area relationship, graph for S=CAZ, meaning of Z	diagram/graph	Y	11	Logistic growth	OR: logistic curve with graph and Verhulst-Pearl equation
+2025	main	57/1/1	image	1	A	1	MCQ	4	Sex-linked colour blindness	Man with colour-blind father marries woman with colour-blind mother: percent colour-blind sons	numerical	N			
+2025	main	57/1/1	image	2	A	1	MCQ	10	GEAC	Expansion of GEAC (Genetic Engineering Approval Committee)	recall	N			
+2025	main	57/1/1	image	3	A	1	MCQ	8	Biocontrol agents and biogas	Match ladybird, mycorrhiza, biological control and biogas with organisms	recall	N			
+2025	main	57/1/1	image	4	A	1	MCQ	12	Mineralisation in decomposition	What mineralisation by microbes releases (inorganic nutrients from humus)	recall	N			
+2025	main	57/1/1	image	5	A	1	MCQ	7	Graft rejection	Type of immune response causing organ transplant rejection (cell-mediated)	recall	N			
+2025	main	57/1/1	image	6	A	1	MCQ	2	Early embryo terms	Match trophoblast, implantation, inner cell mass, morula with descriptions	recall	N			
+2025	main	57/1/1	image	7	A	1	MCQ	1	Dicot embryo development	Label zygote, suspensor, cotyledon, radicle in embryo stage diagram	diagram/graph	N			
+2025	main	57/1/1	image	8	A	1	MCQ	9	PCR amplification	Gene amplification by DNA polymerase may go up to how many times (billion)	recall	N			
+2025	main	57/1/1	image	9	A	1	MCQ	5	Transcription	mRNA sequence from coding strand 5'-AATGCTAGGCAC-3'	numerical	N			
+2025	main	57/1/1	image	10	A	1	MCQ	1	Microsporogenesis megasporogenesis	Pollen grains and ovules formed from 50 MMCs and 50 megaspore mother cells	numerical	N			
+2025	main	57/1/1	image	11	A	1	MCQ	6	Human evolution sequence	Correct series of man-like primates leading to modern man	recall	N			
+2025	main	57/1/1	image	12	A	1	MCQ	10	RNA interference	How RNAi gives nematode resistance in tobacco (blocks translation of nematode mRNA)	conceptual	N			
+2025	main	57/1/1	image	13	A	1	AR	3	Saheli pill	Saheli first non-steroidal oral contraceptive; developed by National Institute of Immunology	conceptual	N			
+2025	main	57/1/1	image	14	A	1	AR	5	Genetic code degeneracy	Degeneracy is property of code; some amino acids coded by more than one codon	conceptual	N			
+2025	main	57/1/1	image	15	A	1	AR	9	Bioreactors	Bioreactor gives optimal conditions; stirring type most common	conceptual	N			
+2025	main	57/1/1	image	16	A	1	AR	4	Linkage	Same-chromosome genes give more parental combinations; reason given as crossing over	conceptual	N			
+2025	main	57/1/1	image	17	B	2	VSA	7	Morphine and heroin	How morphine and heroin are related; effects on human body	recall	Y	8	Alcoholic drinks and cyanobacteria	OR: alcoholic drink with and without distillation; cyanobacteria as biofertiliser
+2025	main	57/1/1	image	18	B	2	VSA	12	Primary productivity	Compare productivity of young forest, old forest, shallow polluted lake	conceptual	Y	12	NPP vs GPP	OR: differentiate net and gross primary productivity
+2025	main	57/1/1	image	19	B	2	VSA	4	Klinefelter and Turner syndromes	Cross diagram with XY and XX gametes: identify abnormalities 1 and 2 and distinguish	conceptual	N			
+2025	main	57/1/1	image	20	B	2	VSA	4	ABO pedigree	Pedigree: possible genotypes of parents 1 and 2; antigens on RBCs of individuals 5 and 8	conceptual	N			
+2025	main	57/1/1	image	21	B	2	VSA	10	ADA deficiency gene therapy	Why periodic infusion of engineered lymphocytes needed; permanent cure	conceptual	Y	9	Direct gene transfer methods	OR: two vector-free techniques to put rDNA in host cell
+2025	main	57/1/1	image	22	C	3	SA	9	EcoRI palindrome	Palindrome of GAATTC, enzyme name, sticky end production and role	recall	N			
+2025	main	57/1/1	image	23	C	3	SA	7	Plasmodium life cycle	Diagram: infective stage in mosquito, site of fertilisation, label P and Q, two hosts	recall	N			
+2025	main	57/1/1	image	24	C	3	SA	13	Biodiversity loss and conservation	Alien species, fragmentation, habitat loss examples; IUCN Red List and hotspots importance	recall	N			
+2025	main	57/1/1	image	25	C	3	SA	5	Nucleosome and chromatin	Identify nucleosome figure and labels, nature of histones, euchromatin vs heterochromatin	recall	N			
+2025	main	57/1/1	image	26	C	3	SA	3	Prenatal diagnosis and MTP	Couple with cystic fibrosis and Down syndrome history: amniocentesis test, MTP safety, illegal conditions	conceptual	N			
+2025	main	57/1/1	image	27	C	3	SA	9	Gel electrophoresis	Basis of gel electrophoresis; two uses of products	recall	N			
+2025	main	57/1/1	image	28	C	3	SA	6	Convergent and divergent evolution	Compare and contrast convergent and divergent evolution	conceptual	N			
+2025	main	57/1/1	image	29	D	4	CASE	2	Hormone graphs of cycle and pregnancy	Case 1 and 2 graphs: peak hormone LH, follicular phase changes, hormone Q progesterone or corpus luteum	conceptual	Y	2	Corpus luteum	OR (d): structure remaining functional in Case 2 and its formation
+2025	main	57/1/1	image	30	D	4	CASE	11	Population attributes	Passage on populations: Monarch chemical, density calculation from natality mortality migration, density methods	numerical	Y	11	Population density methods	OR (d): two methods to measure tiger density
+2025	main	57/1/1	image	31	E	5	LA	7	Immune system	MALT, cytokine barriers, ELISA principle, role of bone marrow and thymus	recall	Y	8	Microbial bioactive molecules	OR: fill table for butyric acid, statins, cyclosporin A; baculovirus as biocontrol
+2025	main	57/1/1	image	32	E	5	LA	1	Pollination types	Male gametophyte cells, modes of pollen transfer from diagram, water lily and Vallisneria, advantage of xenogamy	diagram/graph	Y	2	Fertilisation in humans	OR: ovum and sperms diagram, zona pellucida, changes after entry, acrosome and middle piece
+2025	main	57/1/1	image	33	E	5	LA	4	Sickle cell cross and incomplete dominance	Carrier cross ratio and base substituted; pea vs snapdragon colour inheritance	numerical	Y	5	lac operon	OR: lac operon with and without inducer using diagrams
+2025	main	57/2/1	image	1	A	1	MCQ	1	Monocot seed structure	Label pericarp, endosperm, scutellum in T.S. of monocot seed	diagram/graph	N			
+2025	main	57/2/1	image	2	A	1	MCQ	2	Spermatogenesis chromosome count	Number of autosomes in human secondary spermatocyte	numerical	N			
+2025	main	57/2/1	image	3	A	1	MCQ	4	ABO blood group genotypes	Child A, father B, mother AB: choose correct genotypes	numerical	N			
+2025	main	57/2/1	image	4	A	1	MCQ	4	Pedigree symbols	Meaning of pedigree symbol of linked circle and square (consanguineous mating)	recall	N			
+2025	main	57/2/1	image	5	A	1	MCQ	6	Plant evolution order	Order of ferns, Ginkgo, Zosterophyllum, Gnetales	recall	N			
+2025	main	57/2/1	image	6	A	1	MCQ	5	Phosphoester linkage	Phosphate group bonds to which OH of nucleoside in nucleotide linkage	recall	N			
+2025	main	57/2/1	image	7	A	1	MCQ	5	hnRNA introns and exons	Count introns and exons in a drawn hnRNA	diagram/graph	N			Figure interpreted; counts not verified
+2025	main	57/2/1	image	8	A	1	MCQ	5	RNA polymerases	Match RNA polymerase I, II, III with rRNA, hnRNA, snRNA products	recall	N			
+2025	main	57/2/1	image	9	A	1	MCQ	8	Citric acid production	Microbe for industrial citric acid (Aspergillus niger)	recall	N			
+2025	main	57/2/1	image	10	A	1	MCQ	5	Meselson Stahl experiment	Ratio of N15/N15, N15/N14, N14/N14 DNA after III generation (80 minutes)	numerical	N			
+2025	main	57/2/1	image	11	A	1	MCQ	9	Biotechnology procedures	Pick correct statement on polymerase, gel electrophoresis, PCR and plasmid vector	recall	N			
+2025	main	57/2/1	image	12	A	1	MCQ	7	T lymphocytes and immunity	Fall in T cell count finally causes decrease in antibodies	conceptual	N			
+2025	main	57/2/1	image	13	A	1	AR	2	Corpus luteum progesterone	Corpus luteum secretes progesterone; essential to maintain endometrium	conceptual	N			
+2025	main	57/2/1	image	14	A	1	AR	6	Industrial melanism	White moths decreased after industrialisation; effects more marked in rural areas (false)	conceptual	N			
+2025	main	57/2/1	image	15	A	1	AR	7	Bacterial respiratory pathogens	Streptococcus and Haemophilus infect via inhaled aerosols	conceptual	N			
+2025	main	57/2/1	image	16	A	1	AR	9	Restriction endonuclease	Recognises palindromic sequence; reason of PstI and PvuI recognition sites (false)	conceptual	N			
+2025	main	57/2/1	image	17	B	2	VSA	1	Seed maturity and dormancy	Two changes in maturing seed for viability; oldest viable Arctic seed (Lupinus)	recall	Y	1	Autogamy and polyembryony	OR: pea assured seed set reason; ploidy of embryos from synergid and nucellus
+2025	main	57/2/1	image	18	B	2	VSA	4	Pedigree autosomal recessive	Unaffected parents with affected sons and daughters: explain trait, give example	conceptual	N			Figure not text
+2025	main	57/2/1	image	19	B	2	VSA	7	Passive immunity antitoxins	Two situations for injecting pre-formed antibodies	conceptual	Y	7	Malaria latent period	OR: why malaria symptoms are delayed after sporozoite entry
+2025	main	57/2/1	image	20	B	2	VSA	9	EcoRI cutting	DNA fragment: enzyme, sequence after cut, why sticky ends so called	conceptual	N			
+2025	main	57/2/1	image	21	B	2	VSA	12	Ecological pyramids	Identify pyramid type from figure and two features	conceptual	Y	12	Pyramid of energy	OR: construct energy pyramid from 10,00,000 J sunlight; fourth level energy (10 percent law); figure interpreted
+2025	main	57/2/1	image	22	C	3	SA	1	Microsporogenesis and pollen wall	200 microspore mother cells per microsporangium in dithecous anther: gametophytes; intine and exine composition	numerical	N			
+2025	main	57/2/1	image	23	C	3	SA	3	Contraceptive methods	Two reasons Cu IUDs are effective; how oral pills prevent pregnancy	recall	N			
+2025	main	57/2/1	image	24	C	3	SA	4	Monohybrid Punnett square	Homozygous female x heterozygous male single locus F1 distribution	numerical	N			
+2025	main	57/2/1	image	25	C	3	SA	6	Natural selection and Hardy-Weinberg	How natural selection disturbs HW equilibrium, with graphs	diagram/graph	N			
+2025	main	57/2/1	image	26	C	3	SA	7	Drug abuse and sports	Need for drug tests on sportspersons, drugs looked for, two source plants	recall	N			
+2025	main	57/2/1	image	27	C	3	SA	10	Recombinant human insulin	Difference between body insulin and rDNA insulin; why animal insulin not used	conceptual	N			
+2025	main	57/2/1	image	28	C	3	SA	11	Population growth curves	Graph at carrying capacity; realistic curve and why; exponential curve with equation	diagram/graph	N			
+2025	main	57/2/1	image	29	D	4	CASE	7	Innate and acquired immunity	Passage: cells of primary and secondary response, humoral immunity meaning, graft rejection or active vs passive	conceptual	Y	7	Active vs passive immunity	OR (d): how active immunity differs from passive
+2025	main	57/2/1	image	30	D	4	CASE	5	Transcription unit	Diagram: main enzyme, coding and template strands, identify promoter and terminator or their location	conceptual	Y	5	Promoter and terminator location	OR (d): location of C and D in transcription unit
+2025	main	57/2/1	image	31	E	5	LA	1	Megasporogenesis and embryo sac	Describe megasporogenesis; draw mature embryo sac labelling four parts	diagram/graph	Y	2	Menstrual cycle	OR: four phases, menstrual phase duration, estrogen and progesterone peaks, LH surge
+2025	main	57/2/1	image	32	E	5	LA	9	Competent cells and PCR	Making bacterial cells competent; steps of PCR amplification	recall	Y	10	Transgenic animals	OR: define transgenic animals; four reasons for producing them
+2025	main	57/2/1	image	33	E	5	LA	13	Latitudinal gradient and species-area	Three reasons tropics have greatest diversity; species-area graph, naturalist and observation	diagram/graph	Y	13	Extinction causes and ex situ conservation	OR: three causes of biodiversity loss; ex situ approach with two examples
+2025	main	57/7/1	text	1	A	1	MCQ	5	Minisatellites VNTR	Identify what minisatellites are (short non-coding repeats)	recall	N			
+2025	main	57/7/1	text	2	A	1	MCQ	9	PCR steps	Pick the incorrect statement about PCR (primers, Taq, annealing)	conceptual	N			
+2025	main	57/7/1	text	3	A	1	MCQ	7	Drugs and tobacco	Select correct statement on cocaine, tobacco, barbiturates, morphine	recall	N			
+2025	main	57/7/1	text	4	A	1	MCQ	1	Artificial hybridisation steps	Order events: selection, bagging, emasculation, pollen collection, dusting, rebagging	recall	N			
+2025	main	57/7/1	text	5	A	1	MCQ	4	Sex determination types	Which option correctly describes sex determination (ZZ birds, XO grasshopper, etc.)	recall	N			
+2025	main	57/7/1	text	6	A	1	MCQ	1	Gynoecium of Michelia	Choose carpel number and type (apocarpous/syncarpous) of Michelia	recall	N			
+2025	main	57/7/1	text	7	A	1	MCQ	6	Disruptive selection	Predict distribution of multigene trait after disruptive selection from given graph	diagram/graph	N			
+2025	main	57/7/1	text	8	A	1	MCQ	7	Immune system components	Find mismatched component and role (interferon, macrophage, B cell, IgA)	recall	N			
+2025	main	57/7/1	text	9	A	1	MCQ	10	Transgenic products	Which is not a transgenic product	recall	N			
+2025	main	57/7/1	text	10	A	1	MCQ	11	Population growth natality mortality	Net increase from natality 280, mortality 200, immigration 40, emigration 50	numerical	N			
+2025	main	57/7/1	text	11	A	1	MCQ	13	Species diversity percentage	Choose percentage figure for species diversity; stem text lost in extraction	recall	N			Question stem unreadable in text (only options 8.1/12.9/7.3/5.1%); chapter inferred
+2025	main	57/7/1	text	12	A	1	MCQ	10	Biotech applications matching	Select correct match: transgenic cow milk, ELISA, Cry gene, Meloidogyne	recall	N			
+2025	main	57/7/1	text	13	A	1	AR	8	Swiss cheese ripening	A: holes in Swiss cheese from CO2; R: ripened by specific fungi	conceptual	N			
+2025	main	57/7/1	text	14	A	1	AR	5	DNA replication S phase	A: DNA replication in S phase; R: replication and cell division coordinated	conceptual	N			
+2025	main	57/7/1	text	15	A	1	AR	4	X-linked haemophilia	A: male inherits haemophilia from mother; R: gene on X chromosome	conceptual	N			
+2025	main	57/7/1	text	16	A	1	AR	9	Origin of replication	A: foreign DNA not in chromosome does not replicate; R: ori is where replication starts	conceptual	N			
+2025	main	57/7/1	text	17	B	2	VSA	10	Biopiracy and GEAC	(a) Indian crop patented by US firm in 1997 and justify biopiracy; OR (b) two purposes of GEAC	recall	Y	10	GEAC	OR: two purposes of GEAC
+2025	main	57/7/1	text	18	B	2	VSA	2	Female reproductive physiology	(a) text lost; OR (b) why no conception after 50; why polar bodies only in oogenesis	conceptual	Y	2	Menopause and polar bodies	Part (a) text unreadable; chapter inferred
+2025	main	57/7/1	text	19	B	2	VSA	6	Human evolution timeline	Name primates/hominids from flowchart: 15 mya, 3-4 mya Eastern Africa, 2 mya, 1.5 mya	recall	N			
+2025	main	57/7/1	text	20	B	2	VSA	7	Vaccination and innate barriers	(a) body response to vaccine and why vaccination needed; OR (b) two gut barriers of innate immunity	conceptual	Y	7	Innate immunity barriers	
+2025	main	57/7/1	text	21	B	2	VSA	4	Karyotype disorder	Identify disorder from karyotype, give symptoms and cause	conceptual	N			Figure not seen; sub-part marks partly lost
+2025	main	57/7/1	text	22	C	3	SA	3	Contraception methods	Oral pills vs surgical methods merits and demerits; how copper IUD prevents pregnancy	conceptual	N			
+2025	main	57/7/1	text	23	C	3	SA	6	Adaptive radiation	(a) define adaptive radiation; (b) example of multiple radiations in isolated area, type of evolution	conceptual	N			Part (a) partly unreadable
+2025	main	57/7/1	text	24	C	3	SA	5	Genetic code and translation	Codons for Lys Ser Pro Tyr; effect of A to G substitution; anticodons	derivation	N			
+2025	main	57/7/1	text	25	C	3	SA	7	Typhoid pneumonia malaria	Symptoms distinguishing typhoid, pneumonia, malaria in high fever patient	recall	N			
+2025	main	57/7/1	text	26	C	3	SA	10	Transgenic animals	(a) why called transgenic; (b) examples in vaccine safety and biological products	conceptual	N			
+2025	main	57/7/1	text	27	C	3	SA	10	Micropropagation	Two advantages, lab procedure, two food plants grown by tissue culture	recall	N			No class 12 chapter lists micropropagation; chapter 0; tissue culture: placed in ch 10 as nearest fit (moved from ch 0 when merging)
+2025	main	57/7/1	text	28	C	3	SA	12	Grazing and detritus food chains	Food chain carrying most energy in aquatic vs terrestrial ecosystem; two differences	conceptual	N			
+2025	main	57/7/1	text	29	D	4	CASE	8	Sewage treatment plant	Identify figure of sewage treatment; why air in aerator; settling tank changes OR BOD and organic matter	conceptual	Y	8	BOD and organic matter	
+2025	main	57/7/1	text	30	D	4	CASE	1	Pollination types	Figures A and B: name processes; conditions for B; advantage and disadvantage OR plant with B in some flowers	conceptual	Y	1	Cleistogamy chasmogamy	
+2025	main	57/7/1	text	31	E	5	LA	5	Genetic material properties	(a) features of genetic material, justify DNA as ideal; OR (b) polygenic vs pleiotropy, dominance types	conceptual	Y	4	Polygenic pleiotropy dominance	
+2025	main	57/7/1	text	32	E	5	LA	2	Spermatogenesis seminiferous tubule	(a) label tubule diagram; chromosome numbers; spermiogenesis, spermiation; OR (b) female gametophyte formation stages	diagram/graph	Y	1	Embryo sac development	Parts (a) and (b) from different chapters possible; (b) is plant embryo sac, ch 1
+2025	main	57/7/1	text	33	E	5	LA	13	Alien species and biodiversity loss	(a) alien invasion effects, Nile perch, Lantana, Clarias, hotspots; OR (b) logistic growth equation, graphs	conceptual	Y	11	Logistic growth curve	
+2025	compartment	57/S/1	text	1	A	1	MCQ	7	Pneumonia vs common cold	Choose option correctly differentiating pneumonia from common cold	recall	N			
+2025	compartment	57/S/1	text	2	A	1	MCQ	1	Ovule structure labelling	Identify parts a, b, c in ovule diagram	diagram/graph	N			
+2025	compartment	57/S/1	text	3	A	1	MCQ	2	Chorionic villi	Select true statements on chorionic villi in humans	recall	N			
+2025	compartment	57/S/1	text	4	A	1	MCQ	4	Pedigree sex-linked inheritance	Affected father, all daughters affected, son normal: mode of inheritance	conceptual	N			
+2025	compartment	57/S/1	text	5	A	1	MCQ	6	Human evolution order	Correct chronological order of Ramapithecus, Australopithecines, Homo species	recall	N			
+2025	compartment	57/S/1	text	6	A	1	MCQ	4	Test cross 1:1 ratio	Parental genotypes giving F1 phenotypes in 1:1; stem partly garbled	conceptual	N			Stem and options unreadable in text; reading inferred
+2025	compartment	57/S/1	text	7	A	1	MCQ	9	DNA isolation precipitation	Identify chilled ethanol as DNA precipitant from diagram	recall	N			
+2025	compartment	57/S/1	text	8	A	1	MCQ	4	Male heterogamety	Which animals show male heterogamety: fruit fly, fowl, human, honey bee	recall	N			
+2025	compartment	57/S/1	text	9	A	1	MCQ	5	Nonsense mutation	Codon 32 UAU changed to UGA in 51-amino-acid gene; polypeptide length	conceptual	N			
+2025	compartment	57/S/1	text	10	A	1	MCQ	3	Assisted reproductive technologies	Match GIFT, ICSI, ZIFT, IUI with procedures	recall	N			
+2025	compartment	57/S/1	text	11	A	1	MCQ	9	PCR annealing	Name process of primer binding to denatured strand	recall	N			
+2025	compartment	57/S/1	text	12	A	1	MCQ	10	Golden rice	Benefit of golden rice (vitamin A enrichment)	recall	N			
+2025	compartment	57/S/1	text	13	A	1	AR	9	Bioreactors	A: raw materials converted to products in bioreactor; R: optimum growth conditions available	conceptual	N			
+2025	compartment	57/S/1	text	14	A	1	AR	1	Pollen-pistil interaction	A: events from landing to tube entering ovule; R: only suitable pollen germinates	conceptual	N			
+2025	compartment	57/S/1	text	15	A	1	AR	5	DNA vs RNA stability	A: DNA more stable than RNA; R: DNA has 2'-OH at each nucleotide	conceptual	N			
+2025	compartment	57/S/1	text	16	A	1	AR	11	Interspecific competition	A: competition when resources limited; R: special adaptations allow coexistence	conceptual	N			
+2025	compartment	57/S/1	text	17	B	2	VSA	1	Gametogenesis counting	(a) meiotic divisions for 100 wheat zygotes; OR (b) pollen grains and ovules from 35 MMC and 35 megaspore MC	numerical	Y	1	Pollen and ovule count	Part (b) mark split partly garbled
+2025	compartment	57/S/1	text	18	B	2	VSA	1	Apple fruit parts	Label two parts in apple T.S. and give functions (pericarp/thalamus type)	diagram/graph	N			Figure not seen
+2025	compartment	57/S/1	text	19	B	2	VSA	4	ABO blood group cross	(a) wife A husband B child O, can baby be theirs with cross; OR (b) lac operon i gene, beta-galactosidase gene, when transcription stops	conceptual	Y	5	Lac operon	
+2025	compartment	57/S/1	text	20	B	2	VSA	9	Gel electrophoresis	Why DNA moves toward anode, matrix agarose role, visualising fragments	conceptual	N			
+2025	compartment	57/S/1	text	21	B	2	VSA	12	Ecological pyramids	(a) pyramid of numbers on tree with insects and energy pyramid; OR (b) fast decomposition in tropics, label vertebrate taxa chart	conceptual	Y	13	Decomposition and taxa	
+2025	compartment	57/S/1	text	22	C	3	SA	3	Oral contraceptive pills	Contents of pills, why contraceptive, schedule to take them	recall	N			
+2025	compartment	57/S/1	text	23	C	3	SA	7	Primary and secondary immune response	Interpret graph of two vaccine doses and body response	conceptual	N			
+2025	compartment	57/S/1	text	24	C	3	SA	5	DNA replication fork	Draw labelled replication fork; role of two enzymes	diagram/graph	N			
+2025	compartment	57/S/1	text	25	C	3	SA	9	Cloning vector features	Three features of vector for cloning: ori, selectable marker, cloning sites; explain	recall	N			
+2025	compartment	57/S/1	text	26	C	3	SA	7	Cocaine and opioids	(a) why sportspersons take cocaine, plant, mode of action; (b) poppy latex drug and harm	recall	N			
+2025	compartment	57/S/1	text	27	C	3	SA	11	Species interactions	(a) Ophrys orchid pollination by deceit; (b) name interactions: Ascaris parasitism, clown fish commensalism	conceptual	N			
+2025	compartment	57/S/1	text	28	C	3	SA	10	Bt cotton	Technique and mode of action for pest-resistant cotton	conceptual	N			
+2025	compartment	57/S/1	text	29	D	4	CASE	4	Aneuploidy and nondisjunction	Passage: define aneuploidy; Turner/Klinefelter from 22+Y with 22+XX; trisomy and Down syndrome symptoms	conceptual	Y	4	Down syndrome symptoms	Sub-part (c)(i)/(ii) choice
+2025	compartment	57/S/1	text	30	D	4	CASE	13	Latitudinal gradient biodiversity	Passage and graph: what graph shows, species-area relation and log equation, correlation, why tropics stable	conceptual	Y	13	Tropics stability	
+2025	compartment	57/S/1	text	31	E	5	LA	7	Cancer and pneumonia	(a) loss of contact inhibition: disease, causes, detection; pneumonia vs cold symptoms, precautions; OR (b) biogas plant	conceptual	Y	8	Biogas plant	OR text: label x,y, biogas components, microorganism, two institutes
+2025	compartment	57/S/1	text	32	E	5	LA	6	Natural selection and mutation theory	(a) industrial melanism moths, selection type from graph, de Vries vs Darwin; OR (b) Hershey-Chase, tRNA clover leaf for tyrosine	conceptual	Y	5	Hershey Chase and tRNA	Which of (a)/(b) is which inferred from layout; OR part garbled
+2025	compartment	57/S/1	text	33	E	5	LA	1	Microsporangium and pollen	(a) draw T.S. microsporangium with labels, tapetum function, pollen fossils and tablets; OR (b) spermatogenesis and sperm path to ejaculatory duct	diagram/graph	Y	2	Spermatogenesis	
+2026	main	57/1/1	text	1	A	1	MCQ	1	Emasculation not required	Which plant needs no emasculation for artificial hybridisation (papaya, unisexual)	recall	N			
+2026	main	57/1/1	text	2	A	1	MCQ	7	Immune system components	Which is not a component of immune system	recall	N			
+2026	main	57/1/1	text	3	A	1	MCQ	2	Menstrual cycle hormones	Select correct statements on corpus luteum, FSH peak, LH surge, luteal phase	recall	N			
+2026	main	57/1/1	text	4	A	1	MCQ	13	Biodiversity facts	Find mismatched pair among megadiversity countries, rice strains, May's estimate, zoos	recall	N			
+2026	main	57/1/1	text	5	A	1	MCQ	10	Pomato protoplast fusion	Pomato formed by fusing protoplasts of which plants	recall	N			Protoplast fusion not in listed class 12 chapters; chapter 0; tissue culture: placed in ch 10 as nearest fit (moved from ch 0 when merging)
+2026	main	57/1/1	text	6	A	1	MCQ	12	Stratification	Vertical distribution of species in ecosystem is called what	recall	N			Could also be ch 11
+2026	main	57/1/1	text	7	A	1	MCQ	13	Sacred groves	Sacred grove found in Meghalaya	recall	N			
+2026	main	57/1/1	text	8	A	1	MCQ	4	Independent assortment	Figure of two homologous pair arrangements: identify phenomenon	diagram/graph	N			
+2026	main	57/1/1	text	9	A	1	MCQ	9	Tools of recombinant DNA matching	Match biolistic gun, chitinase, Ti, Ca++ with cell types	recall	N			Options partly garbled
+2026	main	57/1/1	text	10	A	1	MCQ	6	Use and disuse	Who proposed use and disuse of organs (Lamarck)	recall	N			
+2026	main	57/1/1	text	11	A	1	MCQ	9	Plasmids	Select incorrect statement about plasmids	recall	N			
+2026	main	57/1/1	text	12	A	1	MCQ	2	Ovary ligaments	Connective tissue joining ovary to pelvic wall and uterus	recall	N			
+2026	main	57/1/1	text	13	A	1	AR	6	Industrial melanism	A: melanic moths increased in industrial areas; R: soot trees gave camouflage	conceptual	N			
+2026	main	57/1/1	text	14	A	1	AR	10	Transgenic cow Rosie	A: Rosie milk more balanced; R: contained human alpha-lactalbumin	conceptual	N			
+2026	main	57/1/1	text	15	A	1	AR	8	Flocs in sewage treatment	A: flocs are bacteria with fungal filaments; R: flocs digest solids anaerobically	conceptual	N			
+2026	main	57/1/1	text	16	A	1	AR	12	Grazing food chain energy flow	A: larger fraction through grazing chain in terrestrial ecosystem; R: chains may connect	conceptual	N			
+2026	main	57/1/1	text	17	B	2	VSA	7	Humoral immune response	Define humoral response; two antibody types	recall	N			Sub-parts (a) and (b) of one question, not OR
+2026	main	57/1/1	text	18	B	2	VSA	1	Seed dormancy and seed types	(a) farmer use of dormancy; pea vs castor seed; OR (b) follicle stage of first meiosis and its products	conceptual	Y	2	Oogenesis follicle stage	
+2026	main	57/1/1	text	19	B	2	VSA	9	Restriction enzymes	Palindromic EcoRI site: name sequences and enzyme, how it functions	recall	N			
+2026	main	57/1/1	text	20	B	2	VSA	4	Heterogamety and nucleotides	(a) XO and ZW heterogamety with examples; OR (b) DNA vs RNA nucleotide, bonds in nucleotide	conceptual	Y	5	DNA vs RNA nucleotide	
+2026	main	57/1/1	text	21	B	2	VSA	12	Ecological pyramids limits	(a) inverted pyramid of biomass identification, limitations; OR (b) biodiversity loss effects and causes	conceptual	Y	13	Causes of biodiversity loss	
+2026	main	57/1/1	text	22	C	3	SA	1	Pollen viability and banks	Pollen viability examples; storage in pollen banks (cryopreservation)	recall	N			Marks 2.5 + 0.5
+2026	main	57/1/1	text	23	C	3	SA	4	Pedigree analysis	Define pedigree analysis, importance; analyse given pedigree for pattern and disease example	conceptual	N			Marks 1+1+0.5+0.5
+2026	main	57/1/1	text	24	C	3	SA	6	Hardy-Weinberg principle	Derive p2+2pq+q2=1; two factors disturbing equilibrium	derivation	N			
+2026	main	57/1/1	text	25	C	3	SA	1	Megasporangium diagram	Draw ovule and label any six parts	diagram/graph	N			
+2026	main	57/1/1	text	26	C	3	SA	7	Opioids morphine heroin	Source plant and part of opioids; relation of morphine and heroin and effects	recall	N			
+2026	main	57/1/1	text	27	C	3	SA	10	Bt corn borer	Bt gene name, effect of Bt toxin on insect, how GM corn gets resistance	conceptual	N			
+2026	main	57/1/1	text	28	C	3	SA	9	Agarose gel electrophoresis	Ethidium bromide result for 100-1800 bp mixture; change in setup to get 100 bp band at X	conceptual	N			
+2026	main	57/1/1	text	29	D	4	CASE	11	Competitive exclusion barnacles	Barnacle Chthamalus and Balanus: phenomenon, Gause principle, another example, avoiding competition	conceptual	Y	11	Gause principle	(a) has two alternatives
+2026	main	57/1/1	text	30	D	4	CASE	4	Mendelian crosses bar graphs	Infer parental genotypes, test cross importance, conclusion and principle	conceptual	Y	4	Test cross	(a) and (b) alternatives partly garbled
+2026	main	57/1/1	text	31	E	5	LA	2	Fertilisation to implantation	(a) events from fertilisation to implantation, site; OR (b) suggest ART for three cases, two copper IUDs	conceptual	Y	3	ART and copper IUD	
+2026	main	57/1/1	text	32	E	5	LA	5	DNA structure	(a) Watson Crick findings, three double helix features; OR (b) template strand, mRNA, splicing, polypeptide length	derivation	Y	5	Transcription and splicing	
+2026	main	57/1/1	text	33	E	5	LA	7	Malaria	(a) Plasmodium falciparum, sexual stage in mosquito, damage, prevention; OR (b) biofertilizers types and advantages	recall	Y	8	Biofertilizers	
+2026	main	57/2/1	text	1	A	1	MCQ	5	Repetitive DNA separation	Method to separate repetitive DNA from bulk genomic DNA (density gradient centrifugation)	recall	N			
+2026	main	57/2/1	text	2	A	1	MCQ	13	Latitudinal diversity gradient	Select correct option on tropics and bird species counts	recall	N			
+2026	main	57/2/1	text	3	A	1	MCQ	4	Dihybrid cross ratio	F2 of 2400: how many resemble parental phenotypes	numerical	N			Options not readable
+2026	main	57/2/1	text	4	A	1	MCQ	11	Abingdon tortoise extinction	Cause of extinction of Abingdon tortoise in Galapagos (goat competition)	recall	N			
+2026	main	57/2/1	text	5	A	1	MCQ	6	Homologous structures	Similar forelimb structure in aquatic and terrestrial animal implies what	conceptual	N			
+2026	main	57/2/1	text	6	A	1	MCQ	3	Nirodh condom features	Count features related to Nirodh condoms	recall	N			
+2026	main	57/2/1	text	7	A	1	MCQ	5	Semiconservative replication	Radioactive thymidine bacterium grown two generations: percentage with label	numerical	N			Options not readable
+2026	main	57/2/1	text	8	A	1	MCQ	7	Histamine role	Role of histamine from mast cells	recall	N			
+2026	main	57/2/1	text	9	A	1	MCQ	9	DNA visualisation	Stain to see DNA under UV after electrophoresis	recall	N			
+2026	main	57/2/1	text	10	A	1	MCQ	1	Embryo sac formation divisions	Identify divisions a,b,c,d from MMC to embryo sac	diagram/graph	N			
+2026	main	57/2/1	text	11	A	1	MCQ	10	Agrobacterium vector	Property of Agrobacterium for carrying nematode genes into tobacco	recall	N			
+2026	main	57/2/1	text	12	A	1	MCQ	12	Decomposition rate	Which soil sample shows faster decomposition from content graph	diagram/graph	N			Graph not seen
+2026	main	57/2/1	text	13	A	1	AR	1	Apomixis	A: apomixis gives identical offspring; R: involves fertilisation of similar plants	conceptual	N			
+2026	main	57/2/1	text	14	A	1	AR	8	Microbes in alcohol production	A: microbes make alcohol; R: yeast converts glucose to ethanol and CO2	conceptual	N			
+2026	main	57/2/1	text	15	A	1	AR	13	IUCN Red List	A: Red List helps protect endangered species; R: lists species at risk	conceptual	N			
+2026	main	57/2/1	text	16	A	1	AR	9	DNA ligase	A: ligase joins DNA fragments; R: forms glycosidic bonds	conceptual	N			
+2026	main	57/2/1	text	17	B	2	VSA	4	Sickle cell mutation	(a) T* to A in CTT of haemoglobin DNA effect, condition; OR (b) why DNA more stable than RNA	conceptual	Y	5	DNA vs RNA stability	
+2026	main	57/2/1	text	18	B	2	VSA	9	Microinjection and gene gun	How microinjection and gene gun are used in biotechnology	recall	N			
+2026	main	57/2/1	text	19	B	2	VSA	8	Sewage treatment after secondary	Further processes after BOD reduction and one outcome	recall	N			Marks 1.5+0.5
+2026	main	57/2/1	text	20	B	2	VSA	11	Population density measures	(a) two alternative parameters to counts with examples; OR (b) why Amazon is most biodiverse	conceptual	Y	13	Amazon biodiversity	
+2026	main	57/2/1	text	21	B	2	VSA	2	Placenta and gametogenesis	(a) organ linking foetus-uterus, nutrition and hormones; OR (b) why not all copulation leads to pregnancy, meiosis I contrast	conceptual	Y	2	Pregnancy and meiosis I	
+2026	main	57/2/1	text	22	C	3	SA	10	Micropropagation	Two advantages of micropropagation, two commercial examples	recall	N			No class 12 chapter lists micropropagation; chapter 0; tissue culture: placed in ch 10 as nearest fit (moved from ch 0 when merging)
+2026	main	57/2/1	text	23	C	3	SA	4	Morgan Drosophila	Scientific name of Drosophila, four reasons it was ideal	recall	N			
+2026	main	57/2/1	text	24	C	3	SA	1	Microsporangium wall	Draw young anther microsporangium, wall layers, functions of outermost and innermost	diagram/graph	N			
+2026	main	57/2/1	text	25	C	3	SA	3	Contraceptive methods	(a) name procedure from diagram with advantage/disadvantage; (b) Saheli composition and advantage	recall	N			Figure not seen
+2026	main	57/2/1	text	26	C	3	SA	6	Miller experiment	Aim of Miller 1953 experiment; gases and energy source	recall	N			
+2026	main	57/2/1	text	27	C	3	SA	5	Genetic code	Define genetic code, why proposed, why universal	recall	N			
+2026	main	57/2/1	text	28	C	3	SA	7	Innate immunity barriers	How body resists dust and pathogens; two barriers described	conceptual	N			
+2026	main	57/2/1	text	29	D	4	CASE	9	rDNA technology plasmids	Passage on Cohen and Boyer: core technique, plasmid, gene isolated; exo vs endonuclease	conceptual	Y	9	Exonuclease vs endonuclease	
+2026	main	57/2/1	text	30	D	4	CASE	12	Pond ecosystem	Pond diagram: abiotic parts, producers vs decomposers, food chain; OR energy transfer loss	conceptual	Y	12	Energy transfer efficiency	
+2026	main	57/2/1	text	31	E	5	LA	1	Pollen-pistil and double fertilisation	(a) stigma role, post-pollination events to double fertilisation; OR (b) menstrual phase, proliferative phase, ovulation, Graafian follicle diagram	conceptual	Y	2	Menstrual cycle	
+2026	main	57/2/1	text	32	E	5	LA	5	hnRNA processing	(a) steps making processed hnRNA, effect of RNA pol I and III mutation; OR (b) cattle coat colour codominance vs incomplete dominance crosses	derivation	Y	4	Codominance incomplete dominance	Part (a) iii marks unclear, counted 5
+2026	main	57/2/1	text	33	E	5	LA	7	HIV AIDS	(a) AIDS and HIV, effect on T cells, transmission; OR (b) biocontrol agents bacterium fungus virus	conceptual	Y	8	Biocontrol agents	
+2026	main	57/3/1	text	1	A	1	MCQ	2	Parturition hormone	Foetal ejection reflex triggers which hormone (maternal oxytocin)	recall	N			
+2026	main	57/3/1	text	2	A	1	MCQ	12	Functional units of ecosystem	Which is not a functional unit: energy flow, decomposition, stratification, productivity	recall	N			
+2026	main	57/3/1	text	3	A	1	MCQ	9	Biotech terms matching	Match primers, insertional inactivation, bioreactor, downstream processing	recall	N			
+2026	main	57/3/1	text	4	A	1	MCQ	10	Golden rice	Golden rice helps reduce vitamin A deficiency	recall	N			
+2026	main	57/3/1	text	5	A	1	MCQ	5	Transcription unit	Choose correct image of transcription unit (promoter, structural gene, terminator)	diagram/graph	N			Images not seen
+2026	main	57/3/1	text	6	A	1	MCQ	6	Antibiotic resistance evolution	Antibiotic-resistant bacteria as example of evolution due to what	conceptual	N			
+2026	main	57/3/1	text	7	A	1	MCQ	6	Darwin's theory	Identify statements correctly describing Darwin's theory	recall	N			
+2026	main	57/3/1	text	8	A	1	MCQ	7	Ascariasis symptoms	Which is not a symptom of ascariasis	recall	N			
+2026	main	57/3/1	text	9	A	1	MCQ	12	Standing crop	Term for mass of living material at a trophic level at a time	recall	N			
+2026	main	57/3/1	text	10	A	1	MCQ	5	Point mutation unit	Smallest DNA part changed by point mutation (nucleotide)	recall	N			
+2026	main	57/3/1	text	11	A	1	MCQ	7	Drugs and alcohol statements	Choose correct statements on adolescents, tolerance, alcohol, anabolic steroids	recall	N			
+2026	main	57/3/1	text	12	A	1	MCQ	1	Water pollination	Pair of plants pollinated by water (Vallisneria and Hydrilla)	recall	N			
+2026	main	57/3/1	text	13	A	1	AR	8	Activated sludge	A: sludge has many bacteria; R: they digest waste anaerobically in biogas plant	conceptual	N			
+2026	main	57/3/1	text	14	A	1	AR	12	Energy and second law	A: ecosystems need constant energy; R: counters disorder per second law	conceptual	N			
+2026	main	57/3/1	text	15	A	1	AR	9	DNA entry into bacteria	A: DNA cannot pass bacterial membrane; R: DNA is hydrophilic	conceptual	N			
+2026	main	57/3/1	text	16	A	1	AR	5	Repetitive DNA	A: repetitive sequences have no coding function; R: they show chromosome structure and evolution	conceptual	N			
+2026	main	57/3/1	text	17	B	2	VSA	7	Ringworm and allergy	(a) itching groin, scaly lesions: disease, agents, transmission; OR (b) sneezing in garden: allergy, IgE, histamine, drug	recall	Y	7	Allergy	
+2026	main	57/3/1	text	18	B	2	VSA	6	Hominids and Hardy-Weinberg	(a) Neanderthal traits, identify hominids from brain size; OR (b) 36% blue eyes: allele frequency, heterozygotes, homozygous dominant	numerical	Y	6	Hardy-Weinberg calculation	
+2026	main	57/3/1	text	19	B	2	VSA	4	Henking and sex chromosomes	Henking's observation in insects and contribution to sex determination	recall	N			
+2026	main	57/3/1	text	20	B	2	VSA	9	Gel electrophoresis	(a) schematic: anode end, smallest DNA, agarose gel; OR (b) invisible fragments reason, elution of a fragment	conceptual	Y	9	Elution of DNA	
+2026	main	57/3/1	text	21	B	2	VSA	10	GEAC	Full form of GEAC and two functions	recall	N			
+2026	main	57/3/1	text	22	C	3	SA	1	Apomixis	Ways apomictic seeds develop; one advantage to farmers	conceptual	N			
+2026	main	57/3/1	text	23	C	3	SA	5	Translation and tRNA charging	Define translation; aminoacylation of tRNA and importance	conceptual	N			
+2026	main	57/3/1	text	24	C	3	SA	11	Logistic growth	Carrying capacity definition; growth curve accounting for it	conceptual	N			
+2026	main	57/3/1	text	25	C	3	SA	3	IVF and GIFT	Steps in IVF; is GIFT a type of IVF	conceptual	N			
+2026	main	57/3/1	text	26	C	3	SA	1	Maize grain diagram	Draw maize grain internal structure, label five parts	diagram/graph	N			
+2026	main	57/3/1	text	27	C	3	SA	8	Biogas plant	Need for inoculum in cow dung biogas; digestion changes; by-products and uses	conceptual	N			
+2026	main	57/3/1	text	28	C	3	SA	4	Morgan linkage in Drosophila	Morgan's eye and body colour experiment, deviation from Mendel, two genetic terms	conceptual	N			
+2026	main	57/3/1	text	29	D	4	CASE	7	Nicotine smoking	Graph of nicotine in blood: concentration at 10 min, CO and haem oxygen, blood pressure, nicotine class	conceptual	Y	7	Nicotine alkaloid class	
+2026	main	57/3/1	text	30	D	4	CASE	13	Biodiversity conservation methods	India megadiverse; bar graph: method with most species, opposite methods, hotspots or sacred groves	conceptual	Y	13	Sacred groves	
+2026	main	57/3/1	text	31	E	5	LA	5	Griffith and Avery experiments	(a) Griffith experiments and significance, Avery-MacLeod-McCarty; OR (b) haemophilia crosses and conclusions	derivation	Y	4	Haemophilia crosses	
+2026	main	57/3/1	text	32	E	5	LA	9	Biotechnology principles and rDNA tools	(a) two core techniques, three rDNA tools; OR (b) conventional diagnosis and three biotech techniques	conceptual	Y	10	Molecular diagnosis	
+2026	main	57/3/1	text	33	E	5	LA	2	Oogenesis	(a) development of gamete mother cell to ovulation, two pituitary hormones; OR (b) male gametophyte diagram, layers, sporopollenin	conceptual	Y	1	Pollen grain structure	
+2026	main	57/4/1	text	1	A	1	MCQ	1	Microsporogenesis counting	Number of pollen grains from 325 microspore mother cells	numerical	N			Options not readable
+2026	main	57/4/1	text	2	A	1	MCQ	2	Corpus luteum formation	Menstrual phase where Graafian follicle remnants become corpus luteum	recall	N			
+2026	main	57/4/1	text	3	A	1	MCQ	3	ZIFT embryo transfer	Technique transferring embryo with over 8 blastomeres in blocked fallopian tube case	recall	N			
+2026	main	57/4/1	text	4	A	1	MCQ	4	Linkage group	Select correct statement about genes on same chromosome	recall	N			
+2026	main	57/4/1	text	5	A	1	MCQ	5	Transcription and translation facts	Choose correct statements on polycistronic mRNA, RNA pol II, ribosome, stop codons	recall	N			
+2026	main	57/4/1	text	6	A	1	MCQ	6	Human ancestors	Extinct ancestor that ate fruits and hunted with stone weapons	recall	N			Question wording as read; answer options listed
+2026	main	57/4/1	text	7	A	1	MCQ	7	Nicotine and adrenal hormones	Adrenal hormones released by nicotine (adrenaline, noradrenaline)	recall	N			
+2026	main	57/4/1	text	8	A	1	MCQ	8	Biocontrol of caterpillars	Microbe used against butterfly caterpillars (Bt)	recall	N			
+2026	main	57/4/1	text	9	A	1	MCQ	6	Chimpanzee vs human skull	Compare two skull diagrams and choose correct description	diagram/graph	N			Figure not seen
+2026	main	57/4/1	text	10	A	1	MCQ	10	RNA interference	Biomolecule that silences genes in RNAi (dsRNA)	recall	N			
+2026	main	57/4/1	text	11	A	1	MCQ	11	Connell barnacle experiment	Balanus removing Chthamalus is due to which interaction	recall	N			
+2026	main	57/4/1	text	12	A	1	MCQ	10	Cry gene target	Pest controlled by Cry I Ab protein	recall	N			
+2026	main	57/4/1	text	13	A	1	AR	1	Cleistogamy	A: cleistogamous flowers assure seed set; R: autogamous, no pollinator needed	conceptual	N			
+2026	main	57/4/1	text	14	A	1	AR	4	ABO codominance	A: AB blood group is codominance; R: three alleles IA, IB, i	conceptual	N			
+2026	main	57/4/1	text	15	A	1	AR	8	Baculovirus biocontrol	A: nucleopolyhedrovirus good biocontrol agent; R: species-specific narrow spectrum	conceptual	N			
+2026	main	57/4/1	text	16	A	1	AR	12	Pyramid of biomass in pond	A: pond biomass pyramid always inverted; R: fish biomass exceeds phytoplankton	conceptual	N			
+2026	main	57/4/1	text	17	B	2	VSA	3	Contraceptive implants	How implants prevent pregnancy; one advantage over pills	recall	N			
+2026	main	57/4/1	text	18	B	2	VSA	1	Apomictic seeds	One way apomictic seeds develop; why farmers prefer them over hybrid seeds	recall	N			Sub-parts (a)(b), not OR
+2026	main	57/4/1	text	19	B	2	VSA	8	BOD of water samples	BOD 30, 8, 400 mg/L: most polluted; assign river, sewage, effluent labels	numerical	N			
+2026	main	57/4/1	text	20	B	2	VSA	9	pBR322 vector	Role of ori and restriction site in cloning vector pBR322	recall	N			
+2026	main	57/4/1	text	21	B	2	VSA	13	Ecosystem services	(a) two ecosystem services of biodiversity; OR (b) standing crop meaning and two measures	recall	Y	12	Standing crop	
+2026	main	57/4/1	text	22	C	3	SA	1	Wind vs insect pollinated flowers	Differences between wind and insect pollinated flowers with examples	recall	N			
+2026	main	57/4/1	text	23	C	3	SA	5	Transcription unit construction	Build transcription unit with promoter, terminator from coding strand; write RNA strand with polarity	derivation	N			Coding strand sequence not readable
+2026	main	57/4/1	text	24	C	3	SA	6	Types of natural selection	Three modes of natural selection with graphs	diagram/graph	N			
+2026	main	57/4/1	text	25	C	3	SA	7	Cancer biology	How viruses cause cancer; benign to malignant, harm by malignant tumours	conceptual	N			
+2026	main	57/4/1	text	26	C	3	SA	10	Recombinant insulin	Insulin vs proinsulin; stages of making human insulin by rDNA	conceptual	N			
+2026	main	57/4/1	text	27	C	3	SA	11	Predator-prey and growth curves	Graph of curves a and b: food and space, prey in absence of predators, dotted line; predation definition and role	conceptual	N			
+2026	main	57/4/1	text	28	C	3	SA	13	Ex situ conservation	Type of conservation for extinct-in-wild animals in zoos; two other ways; another place	recall	N			
+2026	main	57/4/1	text	29	D	4	CASE	5	Lac operon	Passage: why lac operon active at low level, activation of structural genes, negative regulation, transcriptional regulation	conceptual	Y	5	Negative regulation lac	
+2026	main	57/4/1	text	30	D	4	CASE	7	Immunity types	Passage: cells for primary and secondary response, innate barriers, graft rejection or alternative, active vs passive	conceptual	Y	7	Graft rejection	Alternative to (b)(ii) garbled
+2026	main	57/4/1	text	31	E	5	LA	2	Hormonal flow chart	(a) hormones at hypothalamus, pituitary, ovary, pregnancy stages; OR (b) draw maize grain, perisperm vs endosperm	conceptual	Y	1	Maize grain structure	
+2026	main	57/4/1	text	32	E	5	LA	4	Thalassemia and sickle cell	(a) thalassemia gene types, locations, cause, symptoms; vs sickle cell; OR (b) HGP goals, methodologies, YAC	conceptual	Y	5	Human Genome Project	
+2026	main	57/4/1	text	33	E	5	LA	9	EcoRI and recombinant DNA	(a) EcoRI naming, recognition site, sticky ends; OR (b) insertional inactivation, Agrobacterium Ti plasmid	conceptual	Y	9	Insertional inactivation	
+2026	main	57/5/1	text	1	A	1	MCQ	1	Fruit structure	Identify parts P,Q,R,S in fruit figure (thalamus, seed, mesocarp, endocarp)	diagram/graph	N			Figure not seen; options garbled
+2026	main	57/5/1	text	2	A	1	MCQ	2	Parturition hormone	Foetal ejection reflex releases which hormone from where (maternal pituitary oxytocin)	recall	N			
+2026	main	57/5/1	text	3	A	1	MCQ	5	Chargaff base pairing	160 bp DNA with 30% guanine: number of adenine bases	numerical	N			Options not readable
+2026	main	57/5/1	text	4	A	1	MCQ	4	Monohybrid cross proportion	VV x vv: proportion of offspring that are violet	numerical	N			
+2026	main	57/5/1	text	5	A	1	MCQ	2	Menstrual cycle phases	Select correct statement from 28-day cycle diagram	diagram/graph	N			Figure not seen
+2026	main	57/5/1	text	6	A	1	MCQ	6	Evolution sequence	Order seaweed, invertebrates, jawless fish	recall	N			
+2026	main	57/5/1	text	7	A	1	MCQ	8	Monascus purpureus	Commercial product of Monascus (statins)	recall	N			
+2026	main	57/5/1	text	8	A	1	MCQ	9	PstI restriction cleavage	Resultant fragments from PstI cleavage sites on given DNA	derivation	N			Figure not seen
+2026	main	57/5/1	text	9	A	1	MCQ	11	Commensalism	Option where one species benefits and other unaffected	recall	N			
+2026	main	57/5/1	text	10	A	1	MCQ	10	Transgenic animals	Correct statement: foreign DNA present in all cells	recall	N			
+2026	main	57/5/1	text	11	A	1	MCQ	6	Convergent evolution odd one	Odd option among convergent evolution examples (thorns and tendrils homologous)	conceptual	N			
+2026	main	57/5/1	text	12	A	1	MCQ	13	Nile perch Lake Victoria	Fish that caused extinction of cichlids in Lake Victoria	recall	N			
+2026	main	57/5/1	text	13	A	1	AR	2	Morula	A: 8-16 blastomere embryo is morula; R: morula transforms into trophoblast	conceptual	N			
+2026	main	57/5/1	text	14	A	1	AR	5	Repetitive sequences	A: repeats form large part of human genome; R: no direct coding function	conceptual	N			
+2026	main	57/5/1	text	15	A	1	AR	8	Trichoderma	A: Trichoderma common in root ecosystems; R: biocontrol of pathogens	conceptual	N			
+2026	main	57/5/1	text	16	A	1	AR	9	Chitinase in DNA isolation	A: chitinase needed for yeast not Spirogyra; R: fungal wall of chitin	conceptual	N			
+2026	main	57/5/1	text	17	B	2	VSA	1	Corn cob tassels and scutellum	(a) functions of tassels and scutellum; OR (b) two reasons farmers prefer apomictic seeds	recall	Y	1	Apomictic seeds	
+2026	main	57/5/1	text	18	B	2	VSA	3	Amniocentesis	Define amniocentesis; why statutory ban despite importance	conceptual	N			
+2026	main	57/5/1	text	19	B	2	VSA	7	Spleen as lymphoid organ	Organ acting as reservoir of erythrocytes and its lymphoid role	recall	N			
+2026	main	57/5/1	text	20	B	2	VSA	10	Meristem culture virus-free plant	(a) virus-free sugarcane from diseased plant; OR (b) making bacteria competent for recombinant DNA	conceptual	Y	9	Competent cells	Part (a) tissue culture not in chapter list; chapter 0; tissue culture: placed in ch 10 as nearest fit (moved from ch 0 when merging)
+2026	main	57/5/1	text	21	B	2	VSA	12	Food chains and pyramids	(a) grazing vs detritus food chain; OR (b) two limitations of ecological pyramids	conceptual	Y	12	Limitations of pyramids	
+2026	main	57/5/1	text	22	C	3	SA	1	Outbreeding devices	Three outbreeding devices in flowering plants and how they promote cross-pollination	conceptual	N			
+2026	main	57/5/1	text	23	C	3	SA	5	Replication fork	Labelled replication fork with polarity; why replication in fork	diagram/graph	N			
+2026	main	57/5/1	text	24	C	3	SA	6	Plant evolution chart	Chart: ancestor of ferns and conifers, ancestors of flowering plants, psilophyton, primitive group	recall	N			Plant evolution not in listed class 12 chapters; chapter 6 used; sub-parts partly garbled
+2026	main	57/5/1	text	25	C	3	SA	8	Microbial products	Product from Saccharomyces, Propionibacterium, Aspergillus, Trichoderma, Acetobacter, Streptococcus	recall	N			
+2026	main	57/5/1	text	26	C	3	SA	10	Transgenic animals benefits	Three ways transgenic animals benefit humans	conceptual	N			
+2026	main	57/5/1	text	27	C	3	SA	11	Competitive exclusion	Explain Gause's principle with an example	conceptual	N			
+2026	main	57/5/1	text	28	C	3	SA	13	Levels of biodiversity	Genetic, species and ecological diversity with one example each	conceptual	N			
+2026	main	57/5/1	text	29	D	4	CASE	5	Transcription	Passage: why 3'-5' strand transcribed, splicing need, two post-splicing steps, why one strand	conceptual	Y	5	hnRNA processing	(b) has two alternatives
+2026	main	57/5/1	text	30	D	4	CASE	9	pBR322 cloning vector	Passage and diagram: why plasmids as vectors, rop gene, selectable markers, restriction sites	conceptual	Y	9	Selectable markers	(b) alternatives partly garbled
+2026	main	57/5/1	text	31	E	5	LA	2	Fertilisation and pregnancy hormones	(a) fertilisation and implantation; OR (b) order and source/function of hCG, LH, FSH, relaxin	recall	Y	2	Pregnancy hormones	
+2026	main	57/5/1	text	32	E	5	LA	4	Monohybrid cross patterns	(a) crosses in pea and Antirrhinum to F2 with comment; OR (b) chromosomal vs Mendelian disorders, Turner syndrome	derivation	Y	4	Turner syndrome	
+2026	main	57/5/1	text	33	E	5	LA	7	Antibody and immunity	(a) antibody structure, active vs passive immunity; OR (b) filarial worms, histamine and interferons	conceptual	Y	7	Filariasis and chemical defences	
+2026	compartment	57/7/1	text	1	A	1	MCQ	1	Monocot embryo coleorrhiza	Sheath enclosing radicle and root cap in monocot embryo	recall	N			
+2026	compartment	57/7/1	text	2	A	1	MCQ	2	Sperm transport path	Identify P and Q in sperm path (vasa efferentia, vas deferens)	diagram/graph	N			
+2026	compartment	57/7/1	text	3	A	1	MCQ	4	Morgan linkage	White-eyed yellow-bodied cross: conclusion about the two genes (linked)	conceptual	N			
+2026	compartment	57/7/1	text	4	A	1	MCQ	5	Termination codons	Option with only stop codons (UAA, UGA, UAG)	recall	N			
+2026	compartment	57/7/1	text	5	A	1	MCQ	6	Adaptive radiation	Choose correct description of adaptive radiation	recall	N			
+2026	compartment	57/7/1	text	6	A	1	MCQ	9	PCR extension step	Fill blanks: dNTPs and thermostable DNA polymerase in extension	recall	N			
+2026	compartment	57/7/1	text	7	A	1	MCQ	8	Swiss cheese microbe	Microbe producing large holes in Swiss cheese	recall	N			
+2026	compartment	57/7/1	text	8	A	1	MCQ	7	Tetanus antitoxin	Kind of immunity from injected tetanus antitoxin (passive)	recall	N			
+2026	compartment	57/7/1	text	9	A	1	MCQ	10	Cry IAb target	Pest controlled by Cry IAb protein	recall	N			
+2026	compartment	57/7/1	text	10	A	1	MCQ	11	Population density factors	Two factors increasing density in newly colonised habitat	conceptual	N			
+2026	compartment	57/7/1	text	11	A	1	MCQ	12	Decomposition mineralisation	Nutrients released by mineralisation during decomposition	recall	N			
+2026	compartment	57/7/1	text	12	A	1	MCQ	10	Agrobacterium vector	Properties of Agrobacterium for carrying nematode genes into tobacco	recall	N			
+2026	compartment	57/7/1	text	13	A	1	AR	1	Apomixis	A: apomictic embryos identical to parent; R: seeds without fertilisation	conceptual	N			
+2026	compartment	57/7/1	text	14	A	1	AR	3	Sex determination and MTP	A: sex determination then MTP illegal; R: amniocentesis tests genetic disorders	conceptual	N			
+2026	compartment	57/7/1	text	15	A	1	AR	7	MALT	A: MALT are immune barriers on skin; R: MALT is 50 percent of lymphoid tissue	conceptual	N			
+2026	compartment	57/7/1	text	16	A	1	AR	9	Restriction enzyme sticky ends	A: vector and foreign DNA cut by same enzyme; R: complementary sticky ends produced	conceptual	N			
+2026	compartment	57/7/1	text	17	B	2	VSA	1	Cleistogamy and embryo sac ploidy	(a) assured seed set in Oxalis and Viola; OR (b) ploidy of nucellus, MMC, functional megaspore, gametophyte	conceptual	Y	1	Ploidy of ovule cells	
+2026	compartment	57/7/1	text	18	B	2	VSA	3	ART GIFT and ICSI	How GIFT and ICSI help childless couples	recall	N			
+2026	compartment	57/7/1	text	19	B	2	VSA	5	Central dogma	(a) scientist and schematic of central dogma; OR (b) four criteria for genetic material	recall	Y	5	Genetic material criteria	
+2026	compartment	57/7/1	text	20	B	2	VSA	12	Stratification	Define stratification; how represented in forest ecosystem	recall	N			Sub-parts (a)(b), not OR
+2026	compartment	57/7/1	text	21	B	2	VSA	7	Heroin and withdrawal	(a) source plant of heroin, how obtained, effects; OR (b) withdrawal syndrome and two symptoms	recall	Y	7	Withdrawal syndrome	
+2026	compartment	57/7/1	text	22	C	3	SA	1	Anatropous ovule diagram	Draw L.S. ovule labelling nucellus, outer integument, antipodals, polar nuclei; why endosperm triploid	diagram/graph	N			
+2026	compartment	57/7/1	text	23	C	3	SA	4	Test cross	Define test cross, use in finding genotype, example	conceptual	N			
+2026	compartment	57/7/1	text	24	C	3	SA	6	Hardy-Weinberg principle	Explain principle with algebraic equation	derivation	N			
+2026	compartment	57/7/1	text	25	C	3	SA	7	Allergy	Body response to allergen and antibody type; drugs; chemicals released	recall	N			
+2026	compartment	57/7/1	text	26	C	3	SA	10	ADA deficiency treatment	Three approaches to treat adenosine deaminase deficiency	conceptual	N			
+2026	compartment	57/7/1	text	27	C	3	SA	11	Species interactions	Name interactions: orchid on mango (commensalism), fig wasp (mutualism); explain	conceptual	N			
+2026	compartment	57/7/1	text	28	C	3	SA	13	Biodiversity hotspots	Define hotspots, two criteria, two Indian hotspots (Indo-Burma example)	recall	N			
+2026	compartment	57/7/1	text	29	D	4	CASE	4	Haemophilia pedigree	Pedigree: why sex-linked recessive, rare in females, sons of affected father, genotypes of 2 and 5	conceptual	Y	4	Mendelian disorder	
+2026	compartment	57/7/1	text	30	D	4	CASE	8	Sewage treatment plant	Flow chart: products of primary treatment, sludge digester, microbes in aeration tank, BOD definition	conceptual	Y	8	BOD and organic load	(c) alternatives
+2026	compartment	57/7/1	text	31	E	5	LA	2	Male hormonal control	(a) flow chart of hormonal control of male reproduction; OR (b) primary oocyte changes through follicular stages	diagram/graph	Y	2	Oogenesis follicle stages	
+2026	compartment	57/7/1	text	32	E	5	LA	5	tRNA charging and translation	(a) tRNA charging, ribosome catalyst, subunit binding, UTRs; OR (b) operon, lac operon illustration, role of lactose	conceptual	Y	5	Lac operon	
+2026	compartment	57/7/1	text	33	E	5	LA	9	Selectable markers and vectors	(a) selectable markers, ori significance, Agrobacterium and retrovirus vectors; OR (b) gel electrophoresis and elution	conceptual	Y	9	Gel electrophoresis	

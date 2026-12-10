@@ -1,0 +1,297 @@
+{
+ "items": [
+  {
+   "id": "neet",
+   "checks": [
+    {
+     "path": "successRate",
+     "old": "NEET-UG 2025: ~22.7 lakh registered, 12.36 lakh qualified, ~1.18 lakh MBBS seats (Careers360 citing health ministry; another report 1.159 lakh). Roughly 1 in 10 qualifiers gets MBBS. NEET-PG 2025: ~2.3-2.4 lakh appeared, 1.28 lakh qualified, ~40,000 MD/MS seats filled in counselling.",
+     "new": "NEET-UG 2025: not confirmed from an official source. Secondary reports citing NTA give 22,76,069 registered (about 22.8 lakh, not 22.7), 22,09,318 appeared, 12,36,531 qualified. MBBS seat total unverified: reports range from 1.159 lakh to 1.29 lakh depending on date.",
+     "status": "unverified",
+     "source": {
+      "title": "NTA NEET(UG)-2025 public notices (result notice is a scanned PDF)",
+      "url": "https://neet.nta.nic.in/document-category/neetug-2025-public-notices/"
+     },
+     "note": "Could not read NTA result notice text or PIB/NMC totals. Secondary: Careers360 (12.36 lakh qualify), Medical Dialogues. A Lok Sabha answer reported by Medical Dialogues gives 1,28,976 MBBS seats for 2025-26; NMC seat matrix (Oct 2025) about 1.23 lakh; 1.18 lakh could not be confirmed. 'About 1 in 10 qualifiers' depends on that unverified seat figure. NEET-PG figures not checked."
+    },
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "approx ₹6,000-8,000 for 5.5 yr (first-year ~₹1,389 per Collegedunia; not verified from AIIMS notice)",
+     "new": "approx ₹6,000-8,000 for 5.5 yr (not verified from AIIMS notice)",
+     "status": "unverified",
+     "source": {
+      "title": "AIIMS MBBS course page (old), aiims.edu",
+      "url": "https://www.aiims.edu/aiims/academic/mbbs/mbbs2k.htm"
+     },
+     "note": "No current AIIMS Delhi MBBS prospectus found. A search snippet of an old aiims.edu MBBS page showed tuition Rs 1,350 and hostel Rs 990 (historical, subject to revision); I did not read it directly. INI-CET prospectus is PG only. Drop the Collegedunia reference."
+    },
+    {
+     "path": "institutes[0].minPackage",
+     "old": "Intern stipend/JR: ~₹56,100 basic + allowances (Level 10)",
+     "new": "JR: ₹56,100 basic + allowances (Level 10, 7th CPC); intern stipend unverified",
+     "status": "corrected",
+     "source": {
+      "title": "AIIMS Nagpur JR advertisement 15/05/2026 (Level 10, Rs 56,100)",
+      "url": "https://aiimsnagpur.edu.in/upload/recruitment/JR_Advt_2026.pdf"
+     },
+     "note": "JR Level 10 basic Rs 56,100 confirmed from the AIIMS Nagpur notice (7th CPC, plus usual allowances); notice is for AIIMS Nagpur, not Delhi. Intern stipend is not Level 10; secondary reports say AIIMS Delhi interns get Rs 30,070/month (OM Aug 2023, via Medical Dialogues), not confirmed from an AIIMS notice."
+    },
+    {
+     "path": "institutes[1].feeTotal",
+     "old": "varies widely by state, roughly ₹1-10 lakh total (not verified; state-specific)",
+     "new": "varies widely by state, roughly ₹1-10 lakh total (not verified; state-specific)",
+     "status": "unverified",
+     "source": {
+      "title": "",
+      "url": ""
+     },
+     "note": "State fees not checked; state-specific, no official source."
+    },
+    {
+     "path": "institutes[2].feeTotal",
+     "old": "Deemed: crosses ₹1 crore (4.5-yr tuition) at 32 of 54 deemed univs; guides cite ₹80 lakh-1.25 crore; private ₹50 lakh-1.5 crore",
+     "new": "Deemed: crosses ₹1 crore (4.5-yr tuition) at 32 of 54 deemed univs per Careers360 (not checked against MCC); ₹80 lakh-1.25 crore and ₹50 lakh-1.5 crore are guide estimates",
+     "status": "unverified",
+     "source": {
+      "title": "Careers360 on MCC fee list (secondary)",
+      "url": "https://news.careers360.com/mcc-neet-ug-counselling-2025-mbbs-fees-cross-rs-1-crore-32-private-medical-colleges-deemed-university-tamil-nadu-maharashtra/amp"
+     },
+     "note": "MCC fee list (mcc.nic.in) not read; the 32 of 54 count is from a secondary report only."
+    },
+    {
+     "path": "flow[0].salary",
+     "old": "Intern stipend varies by state, approx ₹20,000-30,000/month (not verified)",
+     "new": "Intern stipend varies by state, approx ₹20,000-30,000/month (not verified)",
+     "status": "unverified",
+     "source": {
+      "title": "Medical Dialogues: Rs 30,070 stipend for central institute interns (secondary)",
+      "url": "https://medicaldialogues.in/news/health/doctors/mbbs-interns-of-central-govt-institutes-to-get-rs-30070-monthly-stipend-117887"
+     },
+     "note": "No official AIIMS Delhi stipend notice read. Secondary: Rs 30,070/month at central institutes since 2022. State stipends unverified."
+    },
+    {
+     "path": "flow[1].salary",
+     "old": "JR (AIIMS) Level 10 basic ₹56,100; ~₹90,000-1.1 lakh/month with allowances (secondary, approx)",
+     "new": "JR (AIIMS) Level 10 basic ₹56,100 (confirmed); total with allowances ~₹90,000-1.1 lakh/month unverified",
+     "status": "corrected",
+     "source": {
+      "title": "AIIMS Nagpur JR advertisement 15/05/2026 (Level 10, Rs 56,100)",
+      "url": "https://aiimsnagpur.edu.in/upload/recruitment/JR_Advt_2026.pdf"
+     },
+     "note": "Basic Rs 56,100 confirmed (AIIMS Nagpur notice dated 15/05/2026, 'plus usual allowances'). The with-allowances range is in no official document read."
+    },
+    {
+     "path": "flow[2].salary",
+     "old": "Stipend/SR approx ₹90,000-1.3 lakh/month; SR Level 11 basic ₹67,700",
+     "new": "SR Level 11 basic ₹67,700 (confirmed); total/PG stipend ~₹90,000-1.3 lakh/month unverified",
+     "status": "corrected",
+     "source": {
+      "title": "AIIMS Raipur SR advertisement 24.06.2025 (Level 11, Rs 67,700)",
+      "url": "https://www.aiimsraipur.edu.in/upload/vacancies/685a513db4966_Advertisement for Recruitement of SR (Non-acad) - June 2025 - 24.06.2025.pdf"
+     },
+     "note": "Basic Rs 67,700 confirmed (AIIMS Raipur notice dated 24.06.2025, plus usual allowances incl. NPA). Monthly totals unverified."
+    },
+    {
+     "path": "flow[3].salary",
+     "old": "approx ₹1.5-5 lakh+/month depending on branch and sector (estimate, not sourced)",
+     "new": "approx ₹1.5-5 lakh+/month depending on branch and sector (estimate, not sourced)",
+     "status": "unverified",
+     "source": {
+      "title": "",
+      "url": ""
+     },
+     "note": "Self-declared estimate; no source."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "igrua",
+   "checks": [
+    {
+     "path": "institutes[0].feeTotal",
+     "old": "approx Rs 45 lakh (Lok Sabha reply, Dec 2023); other sources Rs 40-55 lakh",
+     "new": "Rs 55 lakh (current, IGRUA website) plus about Rs 2.5 lakh extras; was Rs 45 lakh in the 2024 entrance advertisement",
+     "status": "corrected",
+     "source": {
+      "title": "IGRUA approved courses (Ab-initio to CPL fee)",
+      "url": "https://igrua.gov.in/approved-courses"
+     },
+     "note": "IGRUA site states Rs 55,00,000 for Ab-initio to CPL with I/R and multi-engine endorsement (page updated 2026), with about Rs 2.5 lakh extra for uniform etc. GST wording on the page is inconsistent. IGRUA Entrance 2024 advertisement (read directly) said Rs 45 lakh, plus Rs 2.5 lakh extras and type training Rs 17-19 lakh extra. The Dec 2023 Lok Sabha reply could not be located; do not cite it."
+    },
+    {
+     "path": "flow[0].salary",
+     "old": "cost approx Rs 45 lakh+",
+     "new": "cost approx Rs 55 lakh + about Rs 2.5 lakh extras (IGRUA)",
+     "status": "corrected",
+     "source": {
+      "title": "IGRUA approved courses",
+      "url": "https://igrua.gov.in/approved-courses"
+     },
+     "note": "Same as institutes[0].feeTotal."
+    },
+    {
+     "path": "flow[1].salary",
+     "old": "extra cost; income nil to cadet pay",
+     "new": "extra cost (type training Rs 17-19 lakh per IGRUA 2024 advertisement); income nil to cadet pay",
+     "status": "unverified",
+     "source": {
+      "title": "IGRUA Entrance 2024 advertisement",
+      "url": "https://igrua.gov.in/sites/default/files/2024-03/Advertisement%20CPL.pdf"
+     },
+     "note": "Type-training add-on Rs 17 lakh (A320/B737) or Rs 19 lakh (ATR-72/Q400) is official (2024); 'income nil to cadet pay' is unsourced."
+    },
+    {
+     "path": "flow[2].salary",
+     "old": "approx Rs 1.5-3 lakh/month (secondary estimate)",
+     "new": "approx Rs 1.5-3 lakh/month (secondary estimate)",
+     "status": "unverified",
+     "source": {
+      "title": "",
+      "url": ""
+     },
+     "note": "No airline/DGCA/Parliament figure found; only a pilot-training blog."
+    },
+    {
+     "path": "flow[3].salary",
+     "old": "approx Rs 3-4 lakh/month (approximate)",
+     "new": "approx Rs 3-4 lakh/month (approximate)",
+     "status": "unverified",
+     "source": {
+      "title": "",
+      "url": ""
+     },
+     "note": "No official source."
+    },
+    {
+     "path": "flow[4].salary",
+     "old": "approx Rs 5-7 lakh/month (secondary estimate)",
+     "new": "approx Rs 5-7 lakh/month (secondary estimate)",
+     "status": "unverified",
+     "source": {
+      "title": "",
+      "url": ""
+     },
+     "note": "No official source."
+    },
+    {
+     "path": "successRate",
+     "old": "CPL completion and airline hiring rates not found. IGRUA has no bank tie-up for loans (per its site).",
+     "new": "CPL completion and airline hiring rates not found. IGRUA has no bank tie-up for loans (per its site).",
+     "status": "unverified",
+     "source": {
+      "title": "IGRUA financial assistance",
+      "url": "https://igrua.gov.in/financial-assistance"
+     },
+     "note": "Loan/tie-up statement not re-read this pass; contains no numeric figures to check."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  },
+  {
+   "id": "cafnd",
+   "checks": [
+    {
+     "path": "institutes[0].avgPackage",
+     "old": "Rs 12.49 lakh",
+     "new": "Rs 12.49 lakh",
+     "status": "unverified",
+     "source": {
+      "title": "Careers360 on ICAI 60th placement (secondary)",
+      "url": "https://finance.careers360.com/articles/icai-60th-campus-placement-2024-4782-cas-placed-highest-salary-2670-lpa"
+     },
+     "note": "ICAI placement page (ccc.icai.org) shows only the latest programme (highest domestic Rs 32.33 LPA, Dec 2025-Jan 2026), no average or 60th-programme data. 12.49 lakh is secondary only."
+    },
+    {
+     "path": "institutes[0].highestPackage",
+     "old": "Rs 26.70 lakh domestic (PFC)",
+     "new": "Rs 26.70 lakh domestic (PFC)",
+     "status": "unverified",
+     "source": {
+      "title": "ICAI Career Counselling placement page",
+      "url": "https://ccc.icai.org/index.php/placement"
+     },
+     "note": "Official page now lists Rs 32.33 LPA for the Dec 2025-Jan 2026 programme; 26.70 lakh for 2024 is from Careers360/Taxscan only. Consider showing the newer official figure."
+    },
+    {
+     "path": "institutes[0].placementRate",
+     "old": "4,782 offers across about 241 companies",
+     "new": "4,782 offers across about 241 companies",
+     "status": "unverified",
+     "source": {
+      "title": "Careers360 (secondary)",
+      "url": "https://finance.careers360.com/articles/icai-60th-campus-placement-2024-4782-cas-placed-highest-salary-2670-lpa"
+     },
+     "note": "No official ICAI document read."
+    },
+    {
+     "path": "successRate",
+     "old": "Pass rates: Foundation Sept 2025 14.78% (98,827 appeared); Inter Sept 2025 10.06% (both groups); Final May 2024 both groups 19.88%, Nov 2024 Group I 16.8%, Group II 21.36%. Final Sept 2025 about 18.74%.",
+     "new": "Pass rates: Foundation Sept 2025 14.78% (98,827 appeared); Inter Sept 2025 10.06% (both groups); Final May 2024 both groups 19.88%; Final Sept 2025 both groups 16.23%.",
+     "status": "corrected",
+     "source": {
+      "title": "ICAI Sept 2025 result release",
+      "url": "https://icai.org/post/icai-sep-ca-exam-result-declared-03110205"
+     },
+     "note": "ICAI release: Foundation 14.78% (98,827 appeared) and Inter both groups 10.06% confirmed. Final Sept 2025 both groups is 16.23% (Group I 24.66%, Group II 25.26%), so 18.74% is wrong. Final May 2024 both groups 19.88% confirmed at icai.org/post/prc-result-final-intermediate-may2024. Nov 2024 Group I 16.8% / Group II 21.36% not found in any ICAI release read; removed as unverified."
+    },
+    {
+     "path": "flow[0].salary",
+     "old": "stipend approx Rs 9,000-15,000/month (approximate)",
+     "new": "Regulation 48 minimum stipend Rs 1,000-3,000/month by city size and training year (ICAI page last updated 2017); actual firm stipends vary",
+     "status": "corrected",
+     "source": {
+      "title": "ICAI Regulation 48 - stipend to articled clerks",
+      "url": "https://icai.org/post/781"
+     },
+     "note": "ICAI page: 20 lakh+ cities Rs 2,000/2,500/3,000 (year 1/year 2/remaining); 4-20 lakh Rs 1,500/2,000/2,500; below 4 lakh Rs 1,000/1,500/2,000. Page is dated 9 Nov 2017 and may be stale; a 2026 draft amendment (secondary report) proposes about Rs 3,000-6,000. Rs 9,000-15,000 has no official source and exceeds the regulatory minimum. Verify current rate with ICAI before publishing."
+    },
+    {
+     "path": "flow[1].salary",
+     "old": "avg Rs 12.49 lakh/yr (ICAI 2024)",
+     "new": "avg Rs 12.49 lakh/yr (ICAI 2024)",
+     "status": "unverified",
+     "source": {
+      "title": "Careers360 (secondary)",
+      "url": "https://finance.careers360.com/articles/icai-60th-campus-placement-2024-4782-cas-placed-highest-salary-2670-lpa"
+     },
+     "note": "Same as avgPackage; the ICAI average is not in any official document read."
+    },
+    {
+     "path": "flow[2].salary",
+     "old": "approx Rs 15-25 lakh (approximate)",
+     "new": "approx Rs 15-25 lakh (approximate)",
+     "status": "unverified",
+     "source": {
+      "title": "",
+      "url": ""
+     },
+     "note": "No source."
+    },
+    {
+     "path": "flow[3].salary",
+     "old": "approx Rs 25-50 lakh (approximate)",
+     "new": "approx Rs 25-50 lakh (approximate)",
+     "status": "unverified",
+     "source": {
+      "title": "",
+      "url": ""
+     },
+     "note": "No source."
+    },
+    {
+     "path": "flow[4].salary",
+     "old": "Rs 50 lakh to Rs 1 crore+ (approximate)",
+     "new": "Rs 50 lakh to Rs 1 crore+ (approximate)",
+     "status": "unverified",
+     "source": {
+      "title": "",
+      "url": ""
+     },
+     "note": "No source."
+    }
+   ],
+   "allKeyFiguresVerified": false
+  }
+ ]
+}

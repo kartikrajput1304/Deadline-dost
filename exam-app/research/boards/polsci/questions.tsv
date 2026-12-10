@@ -1,0 +1,829 @@
+year	exam	paper_code	source	q_no	section	marks	type	chapter	concept	gist	nature	choice	or_chapter	or_concept	flag
+2022	main	59/2/1	text	1	A	2	VSA	2	ASEAN or EU members	Name any four founding countries of ASEAN	recall	Y	2	EU member countries	OR: name any four EU member countries
+2022	main	59/2/1	text	2	A	2	VSA	2	Marshall Plan purpose	Highlight the purpose of the Marshall Plan	recall	N			
+2022	main	59/2/1	text	3	A	2	VSA	7	Political consequences of globalisation	Two political consequences of globalisation	recall	N			
+2022	main	59/2/1	text	4	A	2	VSA	7	Resistance to globalisation	Analyse two reasons for resistance to globalisation	conceptual	N			
+2022	main	59/2/1	text	5	A	2	VSA	7	Advantages of globalisation to India	Two advantages of globalisation for India	recall	N			
+2022	main	59/2/1	text	6	A	2	VSA	15	Integral Humanism	Meaning of Integral Humanism propounded by Deendayal Upadhyaya	recall	N			
+2022	main	59/2/1	text	7	A	2	VSA	13	Emergency 1975	Assess impact of 1975 national emergency on the people	conceptual	N			
+2022	main	59/2/1	text	8	A	2	VSA	13	Economic crisis after 1971	Two reasons for economic crisis after 1971 election	conceptual	N			
+2022	main	59/2/1	text	9	B	4	SA	2	ASEAN objectives	Evaluate importance of any two ASEAN objectives	conceptual	N			
+2022	main	59/2/1	text	10	B	4	SA	15	Politics 1989-1993 events	Describe four important events in Indian politics 1989 to 1993	recall	N			
+2022	main	59/2/1	text	11	B	4	SA	15	Map of India states	Identify four marked states: Mandal's state, Somnath temple state, state concerned about Sri Lanka Tamils, BSP government state	diagram/graph	N			map question; also 14 and 3; alternate version for visually impaired
+2022	main	59/2/1	text	12	C	6	LA	3	Democracy in Pakistan	Analyse three reasons why democracy could not succeed in Pakistan	conceptual	Y	3	Democracy in Asian countries	OR: support statement of wide democratic support in Asia with three countries
+2022	main	59/2/1	text	13	C	6	LA	12	1971 election results	Explain three factors influencing results of 1971 election	conceptual	Y	12	Congress split 1969	OR: three reasons for Congress split in 1969
+2022	main	59/4/1	text	1	A	2	VSA	7	Culture and globalisation	Justify that cultures are not static things	conceptual	Y	7	State power and globalisation	OR: support statement that states became more powerful through globalisation
+2022	main	59/4/1	text	2	A	2	VSA	12	Defection Aya Ram Gaya Ram	Support claim that floor-crossing persists despite anti-defection law, with two examples	conceptual	N			chapter 12 vs 15 uncertain (defection after 1967)
+2022	main	59/4/1	text	3	A	2	VSA	15	Mandal Commission recommendations	Two recommendations of the Mandal Commission	recall	N			
+2022	main	59/4/1	text	4	A	2	VSA	11	India-Pakistan problems	Describe two problems between India and Pakistan	recall	N			also 3
+2022	main	59/4/1	text	5	A	2	VSA	15	NDA III surplus majority coalition	Why NDA III is called a surplus majority coalition	conceptual	N			
+2022	main	59/4/1	text	6	A	2	VSA	7	Negative effects of globalisation	Two negative effects of globalisation	recall	N			
+2022	main	59/4/1	text	7	A	2	VSA	7	Flows of globalisation	Describe two flows related to globalisation	recall	N			
+2022	main	59/4/1	text	8	A	2	VSA	7	Protest against MNCs	Two reasons Indian organisations protested against entry of multinational companies	conceptual	N			
+2022	main	59/4/1	text	9	B	4	SA	15	Mandal Commission implementation	Why implementing Mandal recommendations helps remove social and economic backwardness; two reasons	conceptual	N			
+2022	main	59/4/1	text	10	B	4	SA	3	Democracy in South Asia	Explain statement that democracy is an accepted norm across South Asia	conceptual	N			
+2022	main	59/4/1	text	11	B	4	SA	12	Map of India states	Identify marked states: state with most Assembly seats, first Governor General's state, 1967 non-majority Congress state forming government, present Union Territory region	diagram/graph	N			map question; mixed chapters (also 8 and 14); alternate version for visually impaired
+2022	main	59/4/1	text	12	C	6	LA	2	China economic reforms	Highlight three steps China took to improve its economy	recall	Y	2	European Union strengths	OR: three strengths of EU as a centre of power
+2022	main	59/4/1	text	13	C	6	LA	13	Janata Party 1977	Three reasons opposition parties united to form Janata Party in 1977	conceptual	Y	13	Necessity of Emergency 1975	OR: was Emergency necessary; three arguments
+2022	compartment	59/6/1	text	1	A	2	VSA	15	Coalition governments democracy	How coalition governments are more democratic than one-party governments	conceptual	Y	15	Coalition Prime Ministers	OR: name four Prime Ministers who led coalition governments
+2022	compartment	59/6/1	text	2	A	2	VSA	15	BAMCEF	Explain two features of BAMCEF	recall	N			
+2022	compartment	59/6/1	text	3	A	2	VSA	12	Congress defeat 1967	Two reasons for Congress defeat in 1967 State Assembly elections	conceptual	N			
+2022	compartment	59/6/1	text	4	A	2	VSA	12	Congress Syndicate	Explain the term Congress Syndicate	recall	N			
+2022	compartment	59/6/1	text	5	A	2	VSA	9	Changes in voting methods	Two changes in methods of voting in India since Independence	recall	N			
+2022	compartment	59/6/1	text	6	A	2	VSA	2	Israel emerging power	Two strengths making 21st century Israel an emerging global power	recall	N			
+2022	compartment	59/6/1	text	7	A	2	VSA	3	India-Maldives relations	Two features of India and Maldives relationship	recall	N			
+2022	compartment	59/6/1	text	8	A	2	VSA	7	Globalisation and food	Four examples of change in food items in India due to globalisation	recall	N			
+2022	compartment	59/6/1	text	9	B	4	SA	7	Causes of globalisation	Identify and explain two factors responsible for emergence of globalisation	conceptual	N			
+2022	compartment	59/6/1	text	10	B	4	SA	3	Sri Lanka ethnic conflict	Two main causes of ethnic conflict in Sri Lanka	recall	N			
+2022	compartment	59/6/1	text	11	B	4	SA	15	Map of India states	Identify marked states: BSP's first government, Kamaraj's state, latest Union Territory region, BJP Rath Yatra starting state	diagram/graph	N			map question; mixed chapters (also 12 and 14); alternate non-map question for visually impaired
+2022	compartment	59/6/1	text	12	C	6	LA	2	European Union influence	Analyse three factors making EU a highly influential regional organisation	conceptual	Y	2	ASEAN economic role	OR: assess ASEAN as an economic association
+2022	compartment	59/6/1	text	13	C	6	LA	13	Executive-judiciary conflict 1970s	Three 1970s developments causing Union Government and Judiciary confrontation	recall	Y	13	Lessons of Emergency	OR: three lessons learnt from 1975 Emergency
+2023	main	59/1/1	text	1	A	1	MCQ	1	Gorbachev	Identify Mikhail Gorbachev's role in the USSR	recall	N			
+2023	main	59/1/1	text	2	A	1	MCQ	1	Arab Spring	Classify the Arab Spring as a type of movement	recall	N			chapter assignment uncertain; Arab Spring paired with Soviet disintegration in Q27
+2023	main	59/1/1	text	3	A	1	MCQ	4	UN Security Council role	Which organisation works to prevent international conflicts	recall	N			
+2023	main	59/1/1	text	4	A	1	MCQ	5	Threats to global security	Pick item that is not a threat to global security	recall	N			
+2023	main	59/1/1	text	5	A	1	MCQ	6	Rio Earth Summit 1992	Pick correct statements about environment, Rio summit and UN programmes	recall	N			
+2023	main	59/1/1	text	6	A	1	MCQ	7	Causes of globalisation	Main cause of globalisation: new technology	recall	N			
+2023	main	59/1/1	text	7	A	1	MCQ	14	North-East states	Choose set of states belonging only to North-East India	recall	N			
+2023	main	59/1/1	text	8	A	1	MCQ	10	Five Year Plans policy	Five Year Plans adopted as a policy of planned development	recall	N			
+2023	main	59/1/1	text	9	A	1	MCQ	13	Railway strike 1974	Who called the nationwide railway strike in 1974	recall	N			
+2023	main	59/1/1	text	10	A	1	MCQ	14	Kashmir chronology	Arrange four Jammu and Kashmir events in time order	recall	N			
+2023	main	59/1/1	text	11	A	1	MCQ	15	Economic reforms in India	First Prime Minister to begin economic reforms	recall	N			chapter 15 vs 10 uncertain
+2023	main	59/1/1	text	12	A	1	AR	13	Shah Commission	Assertion-reason on Shah Commission appointed by Janata government to inquire into Emergency	recall	N			
+2023	main	59/1/1	text	13	B	2	VSA	2	ASEAN way	Two features of the ASEAN way	recall	N			
+2023	main	59/1/1	text	14	B	2	VSA	4	Strength of United Nations	Show UN's strength with two examples	conceptual	N			
+2023	main	59/1/1	text	15	B	2	VSA	5	Meaning of security	Explain the term security	recall	N			
+2023	main	59/1/1	text	16	B	2	VSA	15	Regional parties in government	Name four regional parties that have formed a State government	recall	N			also 14
+2023	main	59/1/1	text	17	B	2	VSA	15	Mandal Commission recommendations	Two recommendations of the Mandal Commission	recall	N			
+2023	main	59/1/1	text	18	B	2	VSA	15	First coalition government	Year first coalition government formed in India and why	recall	N			also 12
+2023	main	59/1/1	text	19	C	4	SA	4	UNICEF	Write full form of UNICEF and two of its functions	recall	N			
+2023	main	59/1/1	text	20	C	4	SA	7	Globalisation and daily life	Analyse two effects of globalisation on daily life	conceptual	N			
+2023	main	59/1/1	text	21	C	4	SA	6	Conserving natural resources	Suggest two measures to conserve natural resources	conceptual	N			
+2023	main	59/1/1	text	22	C	4	SA	11	India-Israel relations	Explain four features of India-Israel relations	recall	N			also 2
+2023	main	59/1/1	text	23	C	4	SA	12	Indira Gandhi anti-poverty steps	Four steps by Indira Gandhi to remove poverty	recall	N			
+2023	main	59/1/1	text	24	D	4	CASE	14	North-East after 1962 war	Passage on North-East after China war; four MCQs on NE states, war effect, new state, party split	recall	N			also 11
+2023	main	59/1/1	text	25	D	4	SA	15	Map of India states	Identify marked states/UT: Mandal's state, BSP first government state, UT formed 2019, DMK's home state	diagram/graph	N			map question; mixed chapters (also 14); alternate version for visually impaired
+2023	main	59/1/1	text	26	D	4	CASE	3	Sri Lanka ethnic conflict cartoon	Cartoon on Sri Lanka conflict: LTTE, 1983 discrimination between communities, India accord, message of cartoon	conceptual	N			cartoon-based; alternate version for visually impaired
+2023	main	59/1/1	text	27	E	6	LA	1	Soviet disintegration	Analyse three reasons for disintegration of Soviet Union	conceptual	Y	1	Arab Spring	OR: two reasons for beginning and two outcomes of Arab Spring
+2023	main	59/1/1	text	28	E	6	LA	8	Challenges after independence	Three challenges India faced after independence	recall	Y	8	Patel and princely states	OR: Patel's role in integrating princely states with three examples
+2023	main	59/1/1	text	29	E	6	LA	2	European Union strength	Evaluate EU as most effective regional organisation using three facts	conceptual	Y	3	Democracy in South Asia	OR: justify that South Asians share support for democracy with three examples
+2023	main	59/1/1	text	30	E	6	LA	9	Congress dominance	Three reasons for Congress dominance in first twenty years after independence	conceptual	Y	13	Reasons for Emergency 1975	OR: three reasons for declaring Emergency in 1975
+2022	main	59/1/1	image	1	A	2	VSA	2	US steps aiding European integration	Two US steps that helped integrate European states after World War II	recall	Y	2	ASEAN Vision 2020	OR: explain ASEAN Vision 2020
+2022	main	59/1/1	image	2	A	2	VSA	3	Military in Pakistan	Show military interference in Pakistan's administration with two examples	conceptual	N			
+2022	main	59/1/1	image	3	A	2	VSA	3	Sri Lanka ethnic conflict	Two reasons for ethnic conflict in Sri Lanka	recall	N			
+2022	main	59/1/1	image	4	A	2	VSA	3	South Asia countries	Name four countries included in South Asia	recall	N			
+2022	main	59/1/1	image	5	A	2	VSA	7	Causes of globalisation	Analyse two causes of globalisation	conceptual	N			
+2022	main	59/1/1	image	6	A	2	VSA	12	Congress split 1969	Two reasons for Congress Party split in 1969	conceptual	N			
+2022	main	59/1/1	image	7	A	2	VSA	13	Total Revolution	Analyse Jayaprakash Narayan's concept of Total Revolution in 1975	conceptual	N			
+2022	main	59/1/1	image	8	A	2	VSA	13	First coalition government instability	Why the first coalition government at the Centre was not stable; main reason	conceptual	N			chapter 13 vs 15 uncertain
+2022	main	59/1/1	image	9	B	4	SA	7	Economic consequences of globalisation	Explain two economic consequences of globalisation	conceptual	N			
+2022	main	59/1/1	image	10	B	4	SA	13	Excesses during Emergency	Four excesses by Union Government during 1975 Emergency	recall	N			
+2022	main	59/1/1	image	11	B	4	SA	9	Map of India states	Identify marked states: no Congress rule 1952, no Congress majority 1957, Kamaraj lost 1967, origin of Aaya Ram Gaya Ram	diagram/graph	N			map question; also 12; mixed; items read from English page 9; alternate version for visually impaired
+2022	main	59/1/1	image	12	C	6	LA	2	China economic development	Explain four steps China took to develop its economy	recall	Y	2	European Union strengths	OR: four factors making EU a strong organisation
+2022	main	59/1/1	image	13	C	6	LA	15	Consensus after 1989	Three areas of consensus among most Indian parties after 1989	recall	Y	15	Indian politics after 2014	OR: two major changes after 2014 and two welfare programmes benefiting women
+2022	main	59/3/1	image	1	A	2	VSA	2	China reforms and people	Why Chinese people did not get reform benefits despite economic growth; two reasons	conceptual	Y	2	ASEAN Way	OR: explain the term ASEAN Way
+2022	main	59/3/1	image	2	A	2	VSA	2	EU as nation state	Two factors that make the European Union resemble a nation state	conceptual	N			
+2022	main	59/3/1	image	3	A	2	VSA	3	South Asia countries	Name four countries included in South Asia	recall	N			
+2022	main	59/3/1	image	4	A	2	VSA	9	First general election 1952	Two problems the Election Commission faced in holding the first general election in 1952	recall	N			
+2022	main	59/3/1	image	5	A	2	VSA	9	Congress dominance first elections	Two reasons for Congress dominance in first three general elections	conceptual	N			
+2022	main	59/3/1	image	6	A	2	VSA	12	Non-Congressism Lohia	Importance of Lohia's strategy of Non-Congressism in 1967 election	conceptual	N			
+2022	main	59/3/1	image	7	A	2	VSA	13	Effects of Emergency	Two effects of the 1975 Emergency on Indian politics	conceptual	N			
+2022	main	59/3/1	image	8	A	2	VSA	15	Why coalition governments form	Explain why coalition governments are formed	conceptual	N			
+2022	main	59/3/1	image	9	B	4	SA	2	China economic policy decisions	Two major policy decisions by China to open and develop its economy	conceptual	N			
+2022	main	59/3/1	image	10	B	4	SA	3	Nepal monarchy to democracy	Explain transition from monarchy to democracy in Nepal	conceptual	N			
+2022	main	59/3/1	image	11	B	4	SA	13	Map of India states	Identify marked states: JP Narayan's state, Congress won most seats in 1977, Raj Narain vs Indira Gandhi seat state, Janata won all seats 1977	diagram/graph	N			map question; mixed; alternate version for visually impaired
+2022	main	59/3/1	image	12	C	6	LA	15	NDA victory 2019	Three factors behind NDA winning 2019 election second time	conceptual	Y	15	Issues in politics after 1989	OR: three issues affecting Indian politics after 1989
+2022	main	59/3/1	image	13	C	6	LA	7	Benefits of globalisation	Evaluate three benefits of globalisation	conceptual	Y	7	Globalisation and state role	OR: three effects of globalisation on state's role in developing countries
+2022	main	59/5/1	image	1	A	2	VSA	13	Emergency excesses	Two excesses by Government during the 1975 Emergency	recall	N			
+2022	main	59/5/1	image	2	A	2	VSA	2	EU member countries	Name four members of the European Union	recall	N			
+2022	main	59/5/1	image	3	A	2	VSA	15	Shah Bano case	Why the Shah Bano judgement was challenged	conceptual	N			
+2022	main	59/5/1	image	4	A	2	VSA	15	Capitalist individualism opposition	Who opposed Capitalist Individualism and why	recall	Y	12	Chaubhurja Rajneeti	OR: explain Lohia's concept of Chaubhurja Rajneeti
+2022	main	59/5/1	image	5	A	2	VSA	3	South Asia as geopolitical space	Justify that South Asia is one geo-political space yet diverse	conceptual	N			
+2022	main	59/5/1	image	6	A	2	VSA	12	Presidential election 1969	Why the 1969 Presidential election is considered historical; two reasons	conceptual	N			
+2022	main	59/5/1	image	7	A	2	VSA	2	ASEAN objectives	Explain that ASEAN's objective goes beyond economic growth	conceptual	N			
+2022	main	59/5/1	image	8	A	2	VSA	13	Total Revolution	Explain JP Narayan's concept of Total Revolution	recall	N			
+2022	main	59/5/1	image	9	B	4	SA	3	South Asia conflict prone	Why South Asia would remain a conflict-prone zone	conceptual	N			
+2022	main	59/5/1	image	10	B	4	SA	11	India-Russia cooperation	Four areas of cooperation between India and Russia	recall	N			
+2022	main	59/5/1	image	11	B	4	SA	12	Map of India states	Identify marked states: Rajkumari Amrit Kaur's state, S. Nijalingappa's state, Karpoori Thakur's state, DMK's state	diagram/graph	N			map question; mixed (also 15); alternate version for visually impaired
+2022	main	59/5/1	image	12	C	6	LA	15	Multi-party alliances since 1989	Three factors leading to multi-party alliance system since 1989	conceptual	Y	15	Rise of BJP after 1991	OR: three factors for rise of BJP after 1991
+2022	main	59/5/1	image	13	C	6	LA	7	Globalisation interconnectedness	Analyse that globalisation is about worldwide interconnectedness	conceptual	Y	7	Technology in globalisation	OR: evaluate role of technology in globalisation
+2023	main	59/3/1	text	1	A	1	MCQ	13	Emergency aftermath election 1977	Pair of states where Congress still won in 1977 (answer by options: Orissa and Assam)	recall	N			
+2023	main	59/3/1	text	2	A	1	MCQ	4	BRICS objectives	Identify the statement that is not an objective of BRICS	recall	N			BRICS chapter placement uncertain; could be 2
+2023	main	59/3/1	text	3	A	1	MCQ	15	New economic reforms 1991	Which PM initiated new economic reforms in India	recall	N			chapter judgement; also 10; options list Rajeev Gandhi, Manmohan Singh, V.P. Singh, Deve Gowda
+2023	main	59/3/1	text	4	A	1	MCQ	2	Chronology ASEAN EU SAARC China	Order SAARC, EU, ASEAN and China agriculture privatisation chronologically	recall	N			also 3
+2023	main	59/3/1	text	5	A	1	AR	3	South Asia democracy	South Asia diverse yet countries share similar political system; aspiration for democracy	conceptual	N			
+2023	main	59/3/1	text	6	A	1	AR	11	India nuclear policy NPT CTBT	India sought disarmament but opposed indefinite NPT extension and refused CTBT	conceptual	N			also 5
+2023	main	59/3/1	text	7	A	1	MCQ	3	India borders South Asian states	Country sharing borders with most South Asian countries	recall	N			
+2023	main	59/3/1	text	8	A	1	MCQ	13	JP movement Parliament March 1975	Which party was not part of JP-led Parliament march 1975 (answer by options: CPI(M))	recall	N			question stem partly garbled in text
+2023	main	59/3/1	text	9	A	1	MCQ	14	Punjab Accord 1985	Who signed the Punjab Accord July 1985 with Rajiv Gandhi	recall	N			
+2023	main	59/3/1	text	10	A	1	MCQ	11	India-China relations	Select correct statements about India-China relations, boundary dispute and resolution	recall	N			
+2023	main	59/3/1	text	11	A	1	MCQ	10	Planning Commission and NITI Aayog	Common features of Planning Commission and NITI Aayog	recall	N			
+2023	main	59/3/1	text	12	A	1	MCQ	8	Princely states integration	Princely state that initially opposed joining Indian Union	recall	N			
+2023	main	59/3/1	text	13	B	2	VSA	15	Coalition governments	Why coalition governments are more democratic	conceptual	N			
+2023	main	59/3/1	text	14	B	2	VSA	11	India first nuclear test	Explain domestic politics aspect around India's first nuclear test	conceptual	N			question text garbled; reading from partial English
+2023	main	59/3/1	text	15	B	2	VSA	10	NITI Aayog functions	State two main functions of NITI Aayog	recall	N			
+2023	main	59/3/1	text	16	B	2	VSA	13	Emergency 1975 constitutional crisis	Why period around Emergency is called constitutional crisis; one reason	conceptual	N			
+2023	main	59/3/1	text	17	B	2	VSA	1	Republics of former USSR	Name four republics of erstwhile USSR	recall	N			
+2023	main	59/3/1	text	18	B	2	VSA	15	Integral Humanism	Two principles of Integral Humanism of Deen Dayal Upadhyaya	recall	N			chapter judgement; also 9
+2023	main	59/3/1	text	19	C	4	SA	5	Traditional vs non-traditional security	Differentiate traditional and non-traditional notions of security	conceptual	N			
+2023	main	59/3/1	text	20	C	4	SA	14	Mizoram separatism	Two reasons for separatist movement in Mizoram	recall	N			
+2023	main	59/3/1	text	21	C	4	SA	3	India and smaller South Asian neighbours	Analyse mutual relations of smaller South Asian countries with India	conceptual	N			
+2023	main	59/3/1	text	22	C	4	SA	15	Changes after 2014 elections	Four changes in Indian politics after 2014 elections	recall	N			
+2023	main	59/3/1	text	23	C	4	SA	7	Globalisation and culture	Four effects of globalisation on culture of India	recall	N			
+2023	main	59/3/1	text	24	D	4	CASE	11	Nehru foreign policy non-alignment	Passage on first PM's foreign policy aims, non-alignment, parties favouring US bloc; 4 MCQs	recall	N			
+2023	main	59/3/1	text	25	D	4	SA	8	Map linguistic states	Map: identify four states from clues (Madras state, imbalanced development, partitioned 1947, first state 1952); map question	diagram/graph	N			map item; also 9; visually impaired alternative question given separately
+2023	main	59/3/1	text	26	D	4	CASE	2	European Union cartoon	Cartoon of EU stars circle: failure to draft common constitution, year established; 4 MCQs	conceptual	N			cartoon; visually impaired alternative on Marshall Plan, Maastricht, China 1978, ASEAN founders
+2023	main	59/3/1	text	27	E	6	LA	1	Soviet republics conflicts	Three factors making former Soviet republics prone to conflicts and threats	conceptual	Y	1	Gorbachev reforms	OR: three reasons forcing Gorbachev to initiate reforms
+2023	main	59/3/1	text	28	E	6	LA	6	Environmental concerns global politics	Four environmental concerns important in global politics	recall	Y	7	Economic consequences of globalisation	OR: four economic consequences of globalisation
+2023	main	59/3/1	text	29	E	6	LA	9	One-party dominance India vs elsewhere	How India's one-party dominance differs from other countries' single-party systems with examples	conceptual	Y	12	Presidential election 1969 Congress split	OR: aspects of 1969 Presidential election leading to Congress split
+2023	main	59/3/1	text	30	E	6	LA	4	UN Security Council reform criteria	Four criteria proposed for new UNSC members	conceptual	Y	4	UN reform 2005 steps	OR: four steps suggested by heads of states in 2005 to make UN relevant
+2023	main	59/4/1	text	1	A	1	MCQ	1	Arab Spring	Select statements about Arab Spring that are not correct (began 2008, against terrorism, corruption, demand for democracy)	recall	N			chapter placement judgement (Arab Spring); consistent with other agents
+2023	main	59/4/1	text	2	A	1	MCQ	10	NITI Aayog chairperson	Ex-officio chairman of NITI Aayog	recall	N			
+2023	main	59/4/1	text	3	A	1	MCQ	10	Consensus on development after independence	Correct statements on political decisions about development: state role, consulting parties and public	recall	N			
+2023	main	59/4/1	text	4	A	1	MCQ	11	1962 India-China war	Statement not related to Chinese invasion of 1962 (answer by options: China used atomic weapons)	recall	N			
+2023	main	59/4/1	text	5	A	1	AR	1	US invasion of Iraq 2003	US invaded Iraq 19 March 2003 as Operation Iraqi Freedom; Iraq developing WMD	conceptual	N			assertion operation name garbled in text; Iraq invasion placed in chapter 1
+2023	main	59/4/1	text	6	A	1	AR	11	Bangladesh war refugees 1971	Refugees came in 1971; Pakistan planned refugee flow to hurt Indian economy	conceptual	N			also 3; assertion partly garbled
+2023	main	59/4/1	text	7	A	1	MCQ	11	Tashkent Agreement mediator	Who mediated Tashkent Agreement between India and Pakistan	recall	N			
+2023	main	59/4/1	text	8	A	1	MCQ	5	Confidence-building measures	Process of exchanging defence information regularly between nations	recall	N			
+2023	main	59/4/1	text	9	A	1	MCQ	5	Non-traditional security threats	Which is a non-traditional security threat (answer by options: terrorism)	recall	N			
+2023	main	59/4/1	text	10	A	1	MCQ	12	Chronology Shastri Emergency Congress split	Order Congress split, Emergency, fifth general election, Shastri as PM	recall	N			also 13
+2023	main	59/4/1	text	11	A	1	MCQ	12	Shastri period crises	Two major crises India faced under Lal Bahadur Shastri	recall	N			
+2023	main	59/4/1	text	12	A	1	MCQ	3	Population growth control in South Asia	Developing country first to control population growth successfully	recall	N			
+2023	main	59/4/1	text	13	B	2	VSA	3	India-Pakistan relations	Suggest two measures to improve India-Pakistan relations	conceptual	N			also 11
+2023	main	59/4/1	text	14	B	2	VSA	10	NITI Aayog functions	Evaluate two functions of NITI Aayog	conceptual	N			
+2023	main	59/4/1	text	15	B	2	VSA	5	Traditional security	Explain the notion of traditional security	recall	N			
+2023	main	59/4/1	text	16	B	2	VSA	15	Coalition governments interests	Why coalition governments must accommodate and aggregate varied interests	conceptual	N			
+2023	main	59/4/1	text	17	B	2	VSA	4	UNICEF	Two functions of UNICEF making it important part of UN	recall	N			
+2023	main	59/4/1	text	18	B	2	VSA	13	Congress win in South 1977	Two reasons for Congress victory in Southern states in 1977 election	conceptual	N			
+2023	main	59/4/1	text	19	C	4	SA	7	Globalisation and state power	Globalisation shifted power of nation-states to global consumers; give two arguments for the statement	conceptual	N			
+2023	main	59/4/1	text	20	C	4	SA	14	Regional movements and separatism	Justify that not every regional movement goes toward separatism	conceptual	N			
+2023	main	59/4/1	text	21	C	4	SA	4	Veto power UNSC	Meaning of veto power; name four countries having it	recall	N			
+2023	main	59/4/1	text	22	C	4	SA	11	India technology and US partnership	India's technological growth made it an attractive partner of America; four examples	conceptual	N			chapter judgement; also 2; statement partly garbled
+2023	main	59/4/1	text	23	C	4	SA	13	Janata Party victory 1977	Four reasons for grand Janata Party victory in 1977 election	recall	N			
+2023	main	59/4/1	text	24	D	4	CASE	8	Partition and Muslim League	Passage on two-nation theory rejection and Muslim League; 4 MCQs on Bengal, princely state, League aim, interim govt stand	recall	N			
+2023	main	59/4/1	text	25	D	4	SA	12	Map states Giri Kamaraj Aaya Ram food crisis	Map: identify four states from clues (V.V. Giri, Kamaraj, Aaya Ram Gaya Ram origin, acute food crisis 1965-67); map question	diagram/graph	N			map item; also 13; clue (iii) partly garbled
+2023	main	59/4/1	text	26	D	4	CASE	3	Dhaka University memorial picture	Picture of memorial in Bangladesh: country, location, year, military ruler responsible; 4 MCQs	recall	N			picture-based; also SAARC option in alternative
+2023	main	59/4/1	text	27	E	6	LA	15	NDA III and IV developments	Three major developments in Indian politics during NDA III and NDA IV	recall	Y	15	Consensus after 2004 elections	OR: three points of consensus among parties after 2004 Lok Sabha elections
+2023	main	59/4/1	text	28	E	6	LA	6	Environmental concerns global politics	Three environmental concerns important to global politics	recall	Y	6	International environmental movements	OR: three international environmental movements and their importance
+2023	main	59/4/1	text	29	E	6	LA	1	Disintegration of USSR	Three reasons for disintegration of Soviet Union in 1991	conceptual	Y	1	Shock Therapy consequences	OR: three consequences of Shock Therapy collapsing Second World economies
+2023	main	59/4/1	text	30	E	6	LA	2	Role of ASEAN	Evaluate role of ASEAN in contemporary world	conceptual	Y	2	China economy uneven benefits	OR: three arguments that not everyone benefited from Chinese economic improvement
+2023	compartment	59/C/1	text	1	A	1	MCQ	3	South Asia membership	Which country is not part of South Asia (answer by options: China)	recall	N			
+2023	compartment	59/C/1	text	2	A	1	MCQ	2	EU flag stars	Meaning of circle of gold stars on EU flag	recall	N			
+2023	compartment	59/C/1	text	3	A	1	MCQ	2	ASEAN founding members	Which country was not a founder of ASEAN	recall	N			
+2023	compartment	59/C/1	text	4	A	1	MCQ	2	Chinese economy Soviet model	Identify false statement on Soviet-model Chinese economy	recall	N			
+2023	compartment	59/C/1	text	5	A	1	MCQ	4	UN agencies	Which is not a UN agency (ICJ is an organ)	recall	N			
+2023	compartment	59/C/1	text	6	A	1	MCQ	5	Traditional security	Greatest danger to security in traditional concept	recall	N			
+2023	compartment	59/C/1	text	7	A	1	MCQ	8	First Deputy PM	Who was India's first Deputy Prime Minister	recall	N			
+2023	compartment	59/C/1	text	8	A	1	MCQ	8	States Reorganisation Commission	Purpose of States Reorganisation Commission 1953	recall	N			
+2023	compartment	59/C/1	text	9	A	1	MCQ	11	First NAM summit 1961	Venue of first NAM summit in September 1961	recall	N			
+2023	compartment	59/C/1	text	10	A	1	MCQ	11	China takeover of Tibet	Year China took control of Tibet	recall	N			
+2023	compartment	59/C/1	text	11	A	1	MCQ	15	Chronology UPA BSP Mandal Deve Gowda	Arrange UPA government, BSP breakthrough, Mandal recommendations, Deve Gowda as PM	recall	N			also 13
+2023	compartment	59/C/1	text	12	A	1	AR	15	Politics after 2014	Shift from caste-religion politics to development after 2014; NDA III welfare schemes	conceptual	N			
+2023	compartment	59/C/1	text	13	B	2	VSA	4	BRICS	Write full form of BRICS and highlight its main objective	recall	N			chapter placement uncertain; could be 2
+2023	compartment	59/C/1	text	14	B	2	VSA	1	Second World countries	Name any four Second World countries	recall	N			
+2023	compartment	59/C/1	text	15	B	2	VSA	2	European Union as political union	Two arguments supporting statement that EU has evolved as a political union	conceptual	N			
+2023	compartment	59/C/1	text	16	B	2	VSA	8	Two-nation theory	Explain Two-Nation Theory advanced by Muslim League	recall	N			
+2023	compartment	59/C/1	text	17	B	2	VSA	9	CPI split 1964	Cause of split in Communist Party of India in 1964	recall	N			
+2023	compartment	59/C/1	text	18	B	2	VSA	9	First non-Congress government	When and where first non-Congress party formed government; name the party	recall	N			also 12
+2023	compartment	59/C/1	text	19	C	4	SA	4	UN principal organs	Name four principal organs of UN; describe composition of one	recall	N			
+2023	compartment	59/C/1	text	20	C	4	SA	4	Veto power UNSC permanent members	Is veto only for five permanent members justified; two arguments	conceptual	N			
+2023	compartment	59/C/1	text	21	C	4	SA	7	Globalisation and culture	Analyse two effects of globalisation on Indian culture	conceptual	N			
+2023	compartment	59/C/1	text	22	C	4	SA	8	Post-partition challenges	Two challenges faced by free India after 1947 partition	recall	N			
+2023	compartment	59/C/1	text	23	C	4	SA	12	Decade of dangers 1960s	Apprehensions behind calling 1960s a decade of dangers	conceptual	N			
+2023	compartment	59/C/1	text	24	D	4	CASE	11	Janata government foreign policy	Passage on genuine non-alignment under Janata govt, ties with China and US; 4 MCQs	recall	N			sub-questions iii and iv partly garbled
+2023	compartment	59/C/1	text	25	D	4	SA	14	Map states Periyar Punjab Accord Laldenga Deve Gowda	Map: identify four states from clues (Periyar, Rajiv-Longowal Accord, Laldenga, Deve Gowda); map question	diagram/graph	N			map item; also 12; Deve Gowda state clue partly garbled
+2023	compartment	59/C/1	text	26	D	4	CASE	3	SAARC cartoon	Cartoon on SAARC: organisation, missing member country, objective, member without elected government; 4 MCQs	conceptual	N			cartoon; visually impaired alternative on SAARC, SAFTA, Nepal constitution
+2023	compartment	59/C/1	text	27	E	6	LA	1	Gorbachev reforms adverse effects	Three adverse effects of reforms begun by Gorbachev in USSR	conceptual	Y	1	Consequences of USSR disintegration	OR: three consequences of disintegration of Soviet Union
+2023	compartment	59/C/1	text	28	E	6	LA	9	Election Commission first elections	Problems faced by Election Commission in holding free fair first elections	conceptual	Y	9	Role of opposition parties	OR: role of opposition parties in first two decades after Independence
+2023	compartment	59/C/1	text	29	E	6	LA	14	Jammu and Kashmir politics	Three factors for controversial conflict-ridden politics of J&K since Independence	conceptual	Y	15	Developments 1980 to 1990	OR: three major developments 1980-1990 with long lasting impact on Indian politics
+2023	compartment	59/C/1	text	30	E	6	LA	7	Political consequences of globalisation	Three political consequences of globalisation	recall	Y	6	Environmental concerns global politics	OR: three environmental concern issues in global politics
+2024	main	59/1/1	text	1	A	1	MCQ	2	ASEAN Way	ASEAN way of interaction: informal, non-confrontational, cooperative	recall	N			
+2024	main	59/1/1	text	2	A	1	MCQ	2	ASEAN founding members	Which country is not a founder-member of ASEAN (Myanmar)	recall	N			
+2024	main	59/1/1	text	3	A	1	MCQ	3	South Asia membership	Country not counted in South Asia (answer by options: China)	recall	N			
+2024	main	59/1/1	text	4	A	1	MCQ	3	Pakistan rulers chronology	Order Zulfikar Ali Bhutto, Zia-ul-Haq, Benazir Bhutto, Musharraf by rule	recall	N			
+2024	main	59/1/1	text	5	A	1	MCQ	5	New threats to security	Which is not a new source of threat (war)	recall	N			
+2024	main	59/1/1	text	6	A	1	AR	5	Alliances	Alliance is coalition of states to deter attack; countries form alliances to raise power	conceptual	N			
+2024	main	59/1/1	text	7	A	1	MCQ	11	Indo-US relations 1950s	Reason for unease in Indo-US relations in 1950s	recall	N			
+2024	main	59/1/1	text	8	A	1	MCQ	11	Nehru foreign policy objectives	Which was not a major objective of Nehru's foreign policy (nuclear power)	recall	N			
+2024	main	59/1/1	text	9	A	1	MCQ	12	Lal Bahadur Shastri	Identify false statement about Shastri career	recall	N			
+2024	main	59/1/1	text	10	A	1	MCQ	12	Problems before fourth general election	Problems India faced before 1967 elections: monsoon failure, food crisis, forex depletion	recall	N			
+2024	main	59/1/1	text	11	A	1	MCQ	15	Chronology of Prime Ministers	Order V.P. Singh, Chandra Shekhar, Narasimha Rao, Deve Gowda	recall	N			
+2024	main	59/1/1	text	12	A	1	MCQ	15	Coalition governments match list	Match 17th Lok Sabha majority, Mandal, Deve Gowda, Manmohan Singh with governments	recall	N			also 13
+2024	main	59/1/1	text	13	B	2	VSA	3	Democracy in Pakistan	Two factors for failure to establish stable democracy in Pakistan	conceptual	N			
+2024	main	59/1/1	text	14	B	2	VSA	3	Bangladesh constitution	Two features of the Constitution of Bangladesh	recall	N			
+2024	main	59/1/1	text	15	B	2	VSA	4	Advantages of UN	Two advantages of international organisations like the UNO	recall	N			
+2024	main	59/1/1	text	16	B	2	VSA	10	Second Five Year Plan	Main architect of Second Plan and its emphasis	recall	N			
+2024	main	59/1/1	text	17	B	2	VSA	12	Politics of defection	Explain meaning of defection in politics	recall	N			chapter judgement; also 15
+2024	main	59/1/1	text	18	B	2	VSA	15	Changes after 2014 vs 1989-2014	Two changes in Indian politics after 2014 compared with 1989-2014	conceptual	N			
+2024	main	59/1/1	text	19	C	4	SA	2	Economic importance of EU	Assess economic importance of the European Union	conceptual	Y	2	EU as supranational organisation	OR: role of EU as supranational organisation with examples
+2024	main	59/1/1	text	20	C	4	SA	4	UNSC membership criteria 1997	Four criteria proposed in 1997 for new UNSC members	recall	N			
+2024	main	59/1/1	text	21	C	4	SA	5	Human security	Primary goal of human security; narrow vs broad concept	conceptual	Y	5	Security challenges of new Asian African states	OR: security challenges of newly independent Asian and African countries
+2024	main	59/1/1	text	22	C	4	SA	8	Democratic route chosen after independence	Which route national leaders chose for newly independent India given role of politics; two points	conceptual	N			
+2024	main	59/1/1	text	23	C	4	SA	11	Nehru in foreign policy	Highlight Nehru's role in India's foreign policy	recall	N			
+2024	main	59/1/1	text	24	D	4	CASE	7	Dimensions of globalisation	Passage on multi-dimensional globalisation and uneven impact; 4 MCQs	recall	N			
+2024	main	59/1/1	text	25	D	4	SA	13	Map states Charan Singh Jagjivan Ram Naxalites 1977	Map: identify four states from clues (Charan Singh, Jagjivan Ram, Naxalites, state with no Congress seat in 1977); map question	diagram/graph	N			map item; also 14
+2024	main	59/1/1	text	26	D	4	CASE	15	Coalition era cartoon	Cartoon on coalition governments: rath yatra leader, party organising it, name two PMs; marks 1+1+2	conceptual	N			cartoon; sub-part wording partly garbled; also 13
+2024	main	59/1/1	text	27	E	6	LA	1	India-Russia relations trust	Support statement that India-Russia relations are a history of trust and shared interests with three arguments	conceptual	Y	1	Shock therapy effects	OR: three effects of shock therapy after Soviet disintegration; chapter for main part judgement; could be 11
+2024	main	59/1/1	text	28	E	6	LA	6	Environmental concerns beyond one government	Three environmental concerns no single government can solve	conceptual	Y	6	Common but differentiated responsibilities	OR: explain principle of shared but differentiated responsibilities
+2024	main	59/1/1	text	29	E	6	LA	8	Challenges after independence	Three major challenges faced by independent India immediately after independence	recall	Y	8	Gandhi and communal violence 1947	OR: Gandhi's role in reducing communal violence at partition
+2024	main	59/1/1	text	30	E	6	LA	14	Assam movement against outsiders	Three reasons for movement against outsiders in Assam 1979-85	conceptual	Y	14	Regional aspirations and democracy	OR: justify that regional aspirations are integral part of democratic politics
+2024	main	59/2/1	text	1	A	1	MCQ	1	Chronology Russian Revolution to Berlin Wall	Order Russian Revolution, Soviet invasion of Afghanistan, fall of Berlin Wall, Tajikistan civil war end	recall	N			
+2024	main	59/2/1	text	2	A	1	MCQ	1	Secessionist movements in Russia	Which two Russian republics had violent secessionist movements (Chechnya, Dagestan)	recall	N			
+2024	main	59/2/1	text	3	A	1	MCQ	5	Balance of power	Balance of power requires countries to maintain favourable balance with others	recall	N			
+2024	main	59/2/1	text	4	A	1	MCQ	5	Internally displaced people	People fleeing homes but remaining within national borders	recall	N			
+2024	main	59/2/1	text	5	A	1	MCQ	6	Environment match list	Match Kyoto Protocol, Electricity Act 2003, Agenda 21, sustainable development with descriptions	recall	N			
+2024	main	59/2/1	text	6	A	1	AR	6	Oil as global resource	Oil most important resource in global strategy; its wealth creates political struggles	conceptual	N			
+2024	main	59/2/1	text	7	A	1	MCQ	14	Jammu and Kashmir 1952	Party that came to power in J&K in 1952 (National Conference)	recall	N			
+2024	main	59/2/1	text	8	A	1	MCQ	9	Election Commission set up	Year Election Commission of India was set up	recall	N			
+2024	main	59/2/1	text	9	A	1	MCQ	11	Dalai Lama asylum	Country where Dalai Lama obtained political asylum	recall	N			
+2024	main	59/2/1	text	10	A	1	AR	14	Assam anti-foreigner movement	Assam movement as anti-foreigner movement; against illegal migration	conceptual	N			assertion partly garbled
+2024	main	59/2/1	text	11	A	1	MCQ	11	First NAM summit	Venue of first NAM summit	recall	N			
+2024	main	59/2/1	text	12	A	1	MCQ	14	Khasi Hills	State in which Khasi Hills are located	recall	N			
+2024	main	59/2/1	text	13	B	2	VSA	3	East Pakistan 1970 elections	Party winning all East Pakistan seats in 1970 and its leader	recall	N			also 11
+2024	main	59/2/1	text	14	B	2	VSA	5	Global security	Explain meaning of global security	recall	N			
+2024	main	59/2/1	text	15	B	2	VSA	10	First Five Year Plan	Two features of the First Five Year Plan	recall	N			
+2024	main	59/2/1	text	16	B	2	VSA	9	First general election 1952	Why 1952 elections became landmark in history of democracy worldwide	conceptual	N			question stem partly garbled
+2024	main	59/2/1	text	17	B	2	VSA	5	International norms and India security	How strengthening international norms and institutions helped India protect its security interests	conceptual	N			
+2024	main	59/2/1	text	18	B	2	VSA	15	Coalition government advantages	Two advantages of coalition governments at the Centre	conceptual	N			
+2024	main	59/2/1	text	19	C	4	SA	3	Bangladesh War 1971	Circumstances leading to the 1971 Bangladesh War	recall	N			also 11
+2024	main	59/2/1	text	20	C	4	SA	1	Disintegration of USSR	Two reasons for disintegration of Soviet Union	conceptual	N			
+2024	main	59/2/1	text	21	C	4	SA	3	Improving Indo-Pak relations	Two measures to improve India-Pakistan relations	conceptual	Y	11	Improving Indo-China relations	OR: two measures to improve Indo-China relations
+2024	main	59/2/1	text	22	C	4	SA	7	Causes of globalisation	Two causes of globalisation	recall	Y	7	Positive effects of globalisation	OR: two positive effects of globalisation
+2024	main	59/2/1	text	23	C	4	SA	14	Regional aspirations and negotiation	Democratic negotiation better than suppression for regional aspirations; justify with examples	conceptual	N			
+2024	main	59/2/1	text	24	D	4	CASE	6	Kyoto Protocol and India	Passage on India's view of emission responsibility of developed countries; 4 MCQs on Kyoto ratification, exemption, Earth Summit, global commons	recall	N			
+2024	main	59/2/1	text	25	D	4	SA	12	Map states Shastri Nijalingappa DMK 1967	Map: identify four states from clues (Shastri, Nijalingappa, DMK win 1967, Congress without majority 1967); map question	diagram/graph	N			map item; also 8
+2024	main	59/2/1	text	26	D	4	CASE	13	Janata government cartoon	Cartoon: leader who toppled Janata government, the Janata PM shown, two reasons for 1980 defeat; marks 1+1+2	conceptual	N			cartoon
+2024	main	59/2/1	text	27	E	6	LA	2	EU as regional organisation	Four factors making EU an influential regional organisation	conceptual	Y	2	ASEAN growing importance	OR: justify that ASEAN is rapidly growing into an important regional organisation
+2024	main	59/2/1	text	28	E	6	LA	4	India's claim to UNSC seat	Grounds on which India seeks permanent UNSC membership	conceptual	Y	4	UNGA 1992 resolution complaints	OR: three main complaints in 1992 UNGA resolution on reforming UNSC
+2024	main	59/2/1	text	29	E	6	LA	8	Integration of princely states	Difficulties India faced in merging all princely states into Union	conceptual	Y	8	Hyderabad accession	OR: events leading to accession of Hyderabad to Indian Union
+2024	main	59/2/1	text	30	E	6	LA	15	Developments since 1989	Four major developments in Indian politics since 1989	recall	Y	15	Consensus among parties	OR: three issues of general consensus among most Indian political parties
+2024	main	59/3/1	text	1	A	1	MCQ	3	SAARC initiative	SAARC as a regional initiative for mutual cooperation among South Asian states	recall	N			
+2024	main	59/3/1	text	2	A	1	MCQ	14	Seven Sisters North-East	Which region of India is called the Seven Sisters (North-East); stem in Hindi only	recall	N			English stem not printed in text; read from Hindi
+2024	main	59/3/1	text	3	A	1	MCQ	13	JP Parliament march 1975	Who led the march to Parliament in 1975	recall	N			
+2024	main	59/3/1	text	4	A	1	MCQ	13	1974 agitation against food prices	Students of which two states agitated in 1974 (Bihar and Gujarat)	recall	N			
+2024	main	59/3/1	text	5	A	1	MCQ	4	Chronology of international institutions	Order UN, World Bank, IAEA, WTO establishment	recall	N			
+2024	main	59/3/1	text	6	A	1	AR	3	Nepal monarchy and democracy	King kept control and restricted democracy; accepted demand for new constitution in 2001	conceptual	N			
+2024	main	59/3/1	text	7	A	1	MCQ	14	North-East regional movements	Which movement was not started by people of North-East (answer by options)	recall	N			
+2024	main	59/3/1	text	8	A	1	MCQ	2	Match list Euro SEZ France ASEAN	Match European currency, SEZ, UNSC permanent member and regional organisation with Euro, China, France, ASEAN	recall	N			also 4
+2024	main	59/3/1	text	9	A	1	MCQ	9	First general election second party	Party second in Lok Sabha seats in first general election	recall	N			
+2024	main	59/3/1	text	10	A	1	AR	9	First general elections postponed	First elections postponed twice held 1951-52; could not argue elections impossible under poverty	conceptual	N			
+2024	main	59/3/1	text	11	A	1	MCQ	3	Sri Lanka ethnic conflict	False statement on Sri Lanka ethnic conflict (LTTE supported by SAARC countries)	recall	N			
+2024	main	59/3/1	text	12	A	1	MCQ	4	UN objectives	Objective for which UN was established	recall	N			
+2024	main	59/3/1	text	13	B	2	VSA	3	Bangladesh constitution	Two features of Constitution of Bangladesh	recall	N			
+2024	main	59/3/1	text	14	B	2	VSA	2	ASEAN objectives	Two objectives of ASEAN	recall	N			
+2024	main	59/3/1	text	15	B	2	VSA	11	India-China differences 1962	Two differences between India and China that led to 1962 conflict	conceptual	N			
+2024	main	59/3/1	text	16	B	2	VSA	10	NITI Aayog formation	Year NITI Aayog was formed and which body it replaced	recall	N			stem read from Hindi
+2024	main	59/3/1	text	17	B	2	VSA	9	Congress ideological coalition	Nature of Congress as ideological coalition during freedom movement	conceptual	N			
+2024	main	59/3/1	text	18	B	2	VSA	13	Effects of national emergency	Two effects of imposing national emergency	recall	N			
+2024	main	59/3/1	text	19	C	4	SA	14	Regional aspirations in democracy	Support statement that regional aspirations are integral to Indian democratic politics with two arguments	conceptual	N			
+2024	main	59/3/1	text	20	C	4	SA	3	Sri Lanka economic growth	Two factors behind Sri Lanka's economic growth despite internal conflict	conceptual	N			
+2024	main	59/3/1	text	21	C	4	SA	7	Political consequences of globalisation	Two political consequences of globalisation	recall	N			
+2024	main	59/3/1	text	22	C	4	SA	15	Coalition governments boon	How coalition governments proved a boon for democracy in India	conceptual	Y	15	2014 stable government verdict	OR: two reasons people favoured stable government at Centre in 2014
+2024	main	59/3/1	text	23	C	4	SA	4	UN restructuring	India supports UN restructuring on various grounds; justify with arguments	conceptual	Y	4	Meaning of UN reform	OR: reform of UN means restructuring Security Council; justify. Both parts partly garbled; read from Hindi
+2024	main	59/3/1	text	24	D	4	CASE	15	Dalit politics BSP	Passage on 1980s Dalit organisations, BAMCEF and rise of BSP; 4 MCQs	recall	N			also 14
+2024	main	59/3/1	text	25	D	4	SA	12	Map states 1967 Lohia Giri	Map: identify four states from clues (Congress without majority 1967 twice, Lohia, V.V. Giri); map question	diagram/graph	N			map item; also 13
+2024	main	59/3/1	text	26	D	4	CASE	1	Berlin Wall picture	Picture of Berlin Wall: what it symbolised, countries, two outcomes of its fall; marks 1+1+2	conceptual	N			picture-based
+2024	main	59/3/1	text	27	E	6	LA	6	Common but differentiated responsibilities	How common but differentiated responsibilities has shaped environmental issues	conceptual	Y	6	Indian environmental programmes	OR: three Government of India programmes to protect and conserve environment
+2024	main	59/3/1	text	28	E	6	LA	5	Security challenges of new states	Three security challenges of newly independent Asian and African countries after WWII	conceptual	Y	5	Indian security strategy	OR: three components of Indian security strategy
+2024	main	59/3/1	text	29	E	6	LA	11	Non-alignment justified	Justify India's non-alignment with three arguments	conceptual	Y	11	Peaceful world foreign policy	OR: India's foreign policy pursued dream of peaceful world; three arguments
+2024	main	59/3/1	text	30	E	6	LA	8	Challenges at independence	Three major challenges India faced at independence 1947	recall	Y	8	Difficulties in partition	OR: three difficulties in partition of British India
+2023	main	59/2/1	image	1	A	1	MCQ	1	Soviet Union republics	Which country was not part of the Soviet Union (Italy)	recall	N			
+2023	main	59/2/1	image	2	A	1	MCQ	1	US invasion of Iraq 2003	Code name of US invasion of Iraq on 19 March 2003	recall	N			
+2023	main	59/2/1	image	3	A	1	MCQ	4	UN objective	Main objective of United Nations (prevent international conflicts)	recall	N			
+2023	main	59/2/1	image	4	A	1	MCQ	5	Traditional security concern	Which is a concern under traditional security	recall	N			
+2023	main	59/2/1	image	5	A	1	MCQ	6	Global commons	Resource that is not a global common (forests)	recall	N			
+2023	main	59/2/1	image	6	A	1	MCQ	7	Globalisation nature	True statement about globalisation (multidimensional phenomenon)	recall	N			
+2023	main	59/2/1	image	7	A	1	MCQ	8	Two Nation Theory	Who advanced Two Nation Theory leading to partition	recall	N			
+2023	main	59/2/1	image	8	A	1	MCQ	10	Planning Commission origin	Planning Commission was set up by a resolution of Government of India	recall	N			
+2023	main	59/2/1	image	9	A	1	AR	12	Congress split 1969	Congress split in 1969; factional rivalry between Syndicate and Indira Gandhi	conceptual	N			
+2023	main	59/2/1	image	10	A	1	MCQ	13	JP satyagraha 25 June 1975	Who announced nationwide satyagraha on 25 June 1975 for PM's resignation	recall	N			
+2023	main	59/2/1	image	11	A	1	MCQ	15	Chronology Mandal Punjab Accord Rajiv Manmohan	Order Rajiv as PM, Punjab Accord, Mandal implementation, Manmohan Singh as PM	recall	N			also 14
+2023	main	59/2/1	image	12	A	1	MCQ	15	OBC reservation policy first	Who first introduced reservations for OBCs (Karpoori Thakur)	recall	N			chapter judgement; also 13
+2023	main	59/2/1	image	13	B	2	VSA	5	Traditional security	Explain the notion of traditional security	recall	N			
+2023	main	59/2/1	image	14	B	2	VSA	4	UN agencies	Name any four agencies of the United Nations	recall	N			
+2023	main	59/2/1	image	15	B	2	VSA	3	India-Nepal relations	Highlight speciality of India-Nepal relations	recall	N			
+2023	main	59/2/1	image	16	B	2	VSA	15	NDA women programmes after 2014	Two NDA government programmes since 2014 for women's help and progress	recall	N			
+2023	main	59/2/1	image	17	B	2	VSA	15	Short-tenure Prime Ministers	Name two PMs who stayed in power less than a year	recall	N			chapter judgement; also 13
+2023	main	59/2/1	image	18	B	2	VSA	14	Separatist movements and leaders	Two states with separatist movements and names of leaders who led them	recall	N			
+2023	main	59/2/1	image	19	C	4	SA	5	Measures against traditional security threats	Two measures to deal with threats to traditional security	conceptual	N			
+2023	main	59/2/1	image	20	C	4	SA	7	Globalisation and technology	Globalisation as outcome of developed technology; support with two examples	conceptual	N			
+2023	main	59/2/1	image	21	C	4	SA	6	Development and environment degradation	Development mostly degrades environment; justify citing two environmental movements	conceptual	N			
+2023	main	59/2/1	image	22	C	4	SA	3	India-Pakistan relationship	Evaluate India-Pakistan relationship with examples	conceptual	N			also 11
+2023	main	59/2/1	image	23	C	4	SA	13	Effects of Emergency 1975	Four effects of the Emergency declared in 1975	recall	N			
+2023	main	59/2/1	image	24	D	4	CASE	11	India nuclear tests and treaties	Passage on Indian and Pakistani nuclear tests, sanctions; 4 MCQs on year, CTBT, peaceful aims, Bhabha	recall	N			
+2023	main	59/2/1	image	25	D	4	SA	14	Map states J&K Punjab Mizoram Tamil Nadu	Map: identify four states (bifurcated into two UTs, Rajiv-Longowal Accord, Laldenga, Dravidian movement); map question	diagram/graph	N			map item; visually impaired alternative on Article 370, Rajiv Gandhi assassination, 1966 state, Laldenga
+2023	main	59/2/1	image	26	D	4	CASE	2	China cartoon Mao and Hu	Then and now cartoon on Mao Red Book and Hu capitalist power tie: country, ideology, meaning, difference; 4 MCQs	conceptual	N			cartoon
+2023	main	59/2/1	image	27	E	6	LA	1	Gorbachev era and USSR disintegration	Three happenings in Gorbachev's period leading to Soviet disintegration	conceptual	Y	1	Consequences of USSR disintegration	OR: three consequences of disintegration of USSR
+2023	main	59/2/1	image	28	E	6	LA	10	First Five Year Plan	Three features of the First Five Year Plan	recall	Y	8	Displaced population problems	OR: three problems of Government of India after independence related to displaced population
+2023	main	59/2/1	image	29	E	6	LA	13	Emergency strengthening democracy	Assess three effects of the 1975 Emergency in strengthening democracy in India	conceptual	Y	15	Democratic upsurges	OR: impact of three democratic upsurges in post-independence India; chapter judgement
+2023	main	59/2/1	image	30	E	6	LA	2	Chinese economic growth steps	Evaluate three steps by Chinese leadership for growth of the Chinese economy	conceptual	Y	3	Bangladesh democracy support	OR: three happenings in Bangladesh showing people's support for democracy
+2023	main	59/5/1	image	1	A	1	MCQ	3	India-Nepal relations	Statement about India-Nepal relations that is not correct (Nepal always follows India's policies)	recall	N			
+2023	main	59/5/1	image	2	A	1	MCQ	7	MNC investment motive	Main reason behind MNC investments in developing countries	recall	N			
+2023	main	59/5/1	image	3	A	1	MCQ	6	Sustainable development	Term for progress meeting present needs without compromising future generations	recall	N			
+2023	main	59/5/1	image	4	A	1	MCQ	4	India claim to UNSC seat	Basis on which India claims permanent UNSC membership	recall	N			
+2023	main	59/5/1	image	5	A	1	AR	3	Nepal democracy in 1990s	Nepal's parties and people wanted open government; king with army retained control	conceptual	N			
+2023	main	59/5/1	image	6	A	1	AR	4	UN in unipolar world	UN expected to cope better with unipolar world; many new countries joined after USSR collapse	conceptual	N			
+2023	main	59/5/1	image	7	A	1	MCQ	10	Second Five Year Plan	What was expected from the Second Five Year Plan (industrialisation)	recall	N			
+2023	main	59/5/1	image	8	A	1	MCQ	10	NITI Aayog objectives	Which is not an objective of NITI Aayog (arrange funds)	recall	N			
+2023	main	59/5/1	image	9	A	1	MCQ	12	Chronology Shastri Tashkent 1967 election Giri	Order Shastri as PM, Tashkent Agreement, fourth general election, Giri as President	recall	N			also 11
+2023	main	59/5/1	image	10	A	1	MCQ	15	First democratic upsurge	Time period of First Democratic Upsurge in India	recall	N			chapter judgement
+2023	main	59/5/1	image	11	A	1	MCQ	14	Bodo community	State to which Bodo community belongs	recall	N			
+2023	main	59/5/1	image	12	A	1	MCQ	14	Article 370 abolition	Date when Article 370 of J&K was abolished	recall	N			
+2023	main	59/5/1	image	13	B	2	VSA	3	Improving India-Pakistan relations	Two measures to improve relations between India and Pakistan	conceptual	N			also 11
+2023	main	59/5/1	image	14	B	2	VSA	4	ILO functions	Two functions of International Labour Organisation	recall	N			
+2023	main	59/5/1	image	15	B	2	VSA	11	Non-alignment policy	Analyse India's policy of non-alignment	conceptual	N			
+2023	main	59/5/1	image	16	B	2	VSA	3	South Asian democracy	South Asian experience of democracy expanded global imagination of democracy; justify	conceptual	N			
+2023	main	59/5/1	image	17	B	2	VSA	10	NITI Aayog replacing Planning Commission	Two reasons for forming NITI Aayog in place of Planning Commission	conceptual	N			
+2023	main	59/5/1	image	18	B	2	VSA	11	India and NPT CTBT	Two reasons India did not sign NPT and CTBT	conceptual	N			also 5
+2023	main	59/5/1	image	19	C	4	SA	1	Arab Spring	Support statement that Arab Spring was people's revolution against injustice with two examples	conceptual	N			chapter placement judgement
+2023	main	59/5/1	image	20	C	4	SA	12	Congress split 1969	Two reasons for the 1969 split in Congress Party	recall	N			
+2023	main	59/5/1	image	21	C	4	SA	6	Earth Summit 1992	Four outcomes of Earth Summit at Rio June 1992	recall	N			
+2023	main	59/5/1	image	22	C	4	SA	14	Akali Dal in Punjab	Assess role of Akali Dal as regional party in Punjab politics	conceptual	N			
+2023	main	59/5/1	image	23	C	4	SA	8	Patel and princely states	Evaluate Sardar Patel's role in integrating princely states	conceptual	N			
+2023	main	59/5/1	image	24	D	4	CASE	7	Globalisation as flows	Passage on globalisation as flows of ideas, capital, commodities, people; 4 MCQs	recall	N			
+2023	main	59/5/1	image	25	D	4	SA	11	Map countries and state China 1962 Kashmir 1971	Map: identify China (1962), Pakistan (Kashmir dispute), Bangladesh (1971), Indian state bordering China; map question	diagram/graph	N			map item; also 3 and 14; visually impaired alternative given separately
+2023	main	59/5/1	image	26	D	4	CASE	1	US soldier cartoon Gulf region	Cartoon of US soldier made of West Asian map: country, Operation Iraqi Freedom year, Gulf country, First Gulf War name; 4 MCQs	conceptual	N			cartoon
+2023	main	59/5/1	image	27	E	6	LA	2	EU evolution economic to political	Explain evolution of EU from economic union to increasingly political one	conceptual	Y	2	India as new centre of power	OR: three factors that led India to emerge as a new centre of power
+2023	main	59/5/1	image	28	E	6	LA	5	Terrorism as new threat	Explain terrorism as new source of security threat with two examples	conceptual	Y	4	UNSC membership criteria	OR: four criteria proposed for new permanent and non-permanent UNSC members
+2023	main	59/5/1	image	29	E	6	LA	13	Emergency 1975 controversial	Why 1975 Emergency is most controversial episode; three reasons	conceptual	Y	13	Congress downfall 1977	OR: three factors for Congress downfall in 1977 elections
+2023	main	59/5/1	image	30	E	6	LA	15	Mandal Commission recommendations	How three Mandal Commission recommendations address OBC problems	conceptual	Y	15	Rise of OBCs	OR: three factors for rise of OBCs in Indian politics
+2024	compartment	59/S/1	text	1	A	1	MCQ	1	Chronology Soviet events	Order Russian Revolution, Gorbachev, Berlin Wall fall, Soviet disbanding	recall	N			
+2024	compartment	59/S/1	text	2	A	1	MCQ	1	Central Asian republics	Which Central Asian presidents extended own rule from ten to twenty years	recall	N			
+2024	compartment	59/S/1	text	3	A	1	MCQ	5	Disarmament meaning	What disarmament requires of states	recall	N			
+2024	compartment	59/S/1	text	4	A	1	MCQ	5	Refugees definition	Term for people fleeing war or disaster or persecution	recall	N			
+2024	compartment	59/S/1	text	5	A	1	MCQ	6	Environment laws and dates	Match Energy Conservation Act, Electricity Act, Earth Summit, indigenous council with years	recall	N			
+2024	compartment	59/S/1	text	6	A	1	AR	6	Common property resources	Assertion on shrinking common property for the poor; reason lists privatisation and degradation	conceptual	N			
+2024	compartment	59/S/1	text	7	A	1	MCQ	9	First Lok Sabha opposition	Main opposition party in the first Lok Sabha	recall	N			
+2024	compartment	59/S/1	text	8	A	1	MCQ	15	EVM nationwide use	Year EVMs used across whole country	recall	N			
+2024	compartment	59/S/1	text	9	A	1	MCQ	11	Panchsheel Agreement	Year India and China signed Panchsheel	recall	N			
+2024	compartment	59/S/1	text	10	A	1	AR	14	Tribal states from Assam	Assertion several states carved from Assam; reason tribal leaders wanted separation	conceptual	N			
+2024	compartment	59/S/1	text	11	A	1	MCQ	11	Bandung Conference 1955	Venue of 1955 Afro-Asian Conference	recall	N			
+2024	compartment	59/S/1	text	12	A	1	MCQ	14	Dimasa community	State to which Dimasa community belongs	recall	N			
+2024	compartment	59/S/1	text	13	B	2	VSA	3	East Pakistan protests	Two reasons East Pakistanis protested against West Pakistan before Bangladesh creation	conceptual	N			
+2024	compartment	59/S/1	text	14	B	2	VSA	5	Global poverty as security threat	How global poverty is a new source of threat	conceptual	N			
+2024	compartment	59/S/1	text	15	B	2	VSA	10	Planned development consensus	Two factors building consensus on planned development	recall	N			
+2024	compartment	59/S/1	text	16	B	2	VSA	9	First general elections 1952	Why 1952 elections were a challenge for Election Commission	conceptual	N			
+2024	compartment	59/S/1	text	17	B	2	VSA	5	Economic growth and security	How growth and democracy give India greater security	conceptual	N			
+2024	compartment	59/S/1	text	18	B	2	VSA	15	Short-tenure Prime Ministers	Name four PMs who served under a year	recall	N			
+2024	compartment	59/S/1	text	19	C	4	SA	11	1962 Chinese invasion impact	Impact of 1962 invasion on Indian political situation	conceptual	N			
+2024	compartment	59/S/1	text	20	C	4	SA	1	Soviet disintegration reasons	Two reasons for disintegration of Soviet Union	conceptual	N			
+2024	compartment	59/S/1	text	21	C	4	SA	3	India-Bhutan relations	Support statement of special India-Bhutan relationship with two examples	conceptual	Y	3	Problems with smaller neighbours	OR: two reasons for India's problems with smaller neighbours
+2024	compartment	59/S/1	text	22	C	4	SA	7	India resisting globalisation	Explain India's role in resisting globalisation	conceptual	Y	7	Changing role of states	OR: changing role of states under globalisation
+2024	compartment	59/S/1	text	23	C	4	SA	14	Regional aspirations and democracy	Justify that regional aspirations are part of democratic politics	conceptual	N			
+2024	compartment	59/S/1	text	24	D	4	CASE	6	Global Commons	Passage on commons; four MCQs on global commons, Rio Summit, cooperation, Kyoto exemption	conceptual	N			
+2024	compartment	59/S/1	text	25	D	4	SA	15	Map of Indian states	Identify four states from leaders Shastri, Karpoori Thakur, Annadurai, V.V. Giri on map	diagram/graph	N			Visually impaired alternative given
+2024	compartment	59/S/1	text	26	D	4	CASE	2	China Red Book to Red Tie	Cartoon on China: identify leader, ideological change, two economic changes	conceptual	N			
+2024	compartment	59/S/1	text	27	E	6	LA	2	EU evolution	Evolution of EU from economic union to political and military bloc	conceptual	Y	2	ASEAN objectives	OR: three objectives of ASEAN
+2024	compartment	59/S/1	text	28	E	6	LA	4	UN relevance	Relevance of UN in contemporary world	conceptual	Y	4	UN restructuring	OR: need to restructure UN due to Security Council representation
+2024	compartment	59/S/1	text	29	E	6	LA	8	Partition consequences	Four consequences of 1947 partition of British India	conceptual	Y	8	Merger of Manipur	OR: events leading to Manipur merger into India
+2024	compartment	59/S/1	text	30	E	6	LA	15	Political developments 1989-1999	Four major political developments in India 1989 to 1999	recall	Y	15	Party consensus issues	OR: four issues of consensus among parties
+2025	main	59/4/1	text	1	A	1	MCQ	1	Soviet system features	Which statement about the Soviet system is not true	recall	N			
+2025	main	59/4/1	text	2	A	1	MCQ	1	Chronology Soviet events	Order Soviet revolution, Gorbachev, Soviet disbanding, Indo-Russian Strategic Agreement	recall	N			
+2025	main	59/4/1	text	3	A	1	MCQ	4	UN principal organs	Which listed body is not an organ of the UN	recall	N			
+2025	main	59/4/1	text	4	A	1	MCQ	4	Security Council permanent members	Country that is not a permanent UNSC member	recall	N			
+2025	main	59/4/1	text	5	A	1	AR	7	Resistance to globalisation India	Assertion trade unions resisted globalisation, reason MNCs hurt small industry and agriculture	conceptual	N			
+2025	main	59/4/1	text	6	A	1	MCQ	7	Globalisation flows	Globalisation relates to flow of which item (ideas)	recall	N			
+2025	main	59/4/1	text	7	A	1	MCQ	9	First general elections	Year of first general elections in India	recall	N			
+2025	main	59/4/1	text	8	A	1	MCQ	9	Communist Party leaders	Which leader belonged to Communist Party of India	recall	N			
+2025	main	59/4/1	text	9	A	1	MCQ	10	Planning Commission	Which statement about Planning Commission is wrong	recall	N			
+2025	main	59/4/1	text	10	A	1	MCQ	10	Aims of early planners	Basic aim of early planners	recall	N			
+2025	main	59/4/1	text	11	A	1	MCQ	15	New economic reforms	Prime Minister during whose tenure economic reforms began	recall	N			
+2025	main	59/4/1	text	12	A	1	MCQ	15	UPA alliance 2004	Name of Congress-led alliance in 2004 elections	recall	N			
+2025	main	59/4/1	text	13	B	2	VSA	3	Military rulers of Pakistan	Name four military rulers of Pakistan	recall	N			
+2025	main	59/4/1	text	14	B	2	VSA	6	Indigenous peoples	Define indigenous people	recall	N			
+2025	main	59/4/1	text	15	B	2	VSA	7	Political consequences of globalisation	Two political consequences of globalisation	conceptual	N			
+2025	main	59/4/1	text	16	B	2	VSA	9	Congress dominance	Two reasons for Congress dominance in first three general elections	conceptual	N			
+2025	main	59/4/1	text	17	B	2	VSA	11	1962 Chinese invasion impact	Impact of 1962 Chinese invasion on India	conceptual	N			
+2025	main	59/4/1	text	18	B	2	VSA	14	Mizoram secessionist movement	Result of the secessionist movement in Mizoram	conceptual	N			
+2025	main	59/4/1	text	19	C	4	SA	1	Shock therapy	Was shock therapy necessary for socialist to capitalist shift; two arguments	conceptual	N			
+2025	main	59/4/1	text	20	C	4	SA	4	UN reform 2005	Four steps agreed by member heads in September 2005 to make UN relevant	recall	Y	1	World changes after Cold War	OR: four changes in the world after the Cold War
+2025	main	59/4/1	text	21	C	4	SA	6	Environmental concerns global politics	Four environmental concerns important for global politics	conceptual	N			
+2025	main	59/4/1	text	22	C	4	SA	12	Politics before fifth general elections	Two political happenings in India before the fifth general elections	conceptual	N			
+2025	main	59/4/1	text	23	C	4	SA	13	Lessons of Emergency 1975	Two lessons learnt from the 1975 Emergency	conceptual	Y	13	Reasons for Emergency	OR: two reasons government gave for imposing Emergency
+2025	main	59/4/1	text	24	D	4	CASE	11	Tibet and India-China	Passage on Tibet, MCQs on plateau location, Zhou Enlai 1956, Dalai Lama asylum, treaty year	recall	N			
+2025	main	59/4/1	text	25	D	4	SA	14	Map of Indian states	Identify four states: Longowal Accord, merged 1975, E.V. Ramasami, Laldenga	diagram/graph	N			Map, Visually impaired alternative given
+2025	main	59/4/1	text	26	D	4	CASE	3	Sri Lanka ethnic conflict cartoon	Cartoon on Sri Lanka, communities, LTTE full name, discriminated community, problem depicted	recall	N			
+2025	main	59/4/1	text	27	E	6	LA	2	EU as regional organisation	Three factors making EU an effective regional organisation	conceptual	Y	2	China economic growth	OR: three changes in China that raised growth
+2025	main	59/4/1	text	28	E	6	LA	5	Non-traditional security threats	Three new sources of non-traditional security threats	conceptual	Y	5	Traditional security policy	OR: three components of traditional security policy
+2025	main	59/4/1	text	29	E	6	LA	8	Partition consequences	Four consequences of 1947 partition of British India	conceptual	Y	8	Hyderabad accession	OR: four events on Hyderabad before accession
+2025	main	59/4/1	text	30	E	6	LA	15	Party consensus issues	Support claim of broad agreement among parties with three examples	conceptual	Y	15	Mandal Commission and OBC politics	OR: Mandal implementation shaped OBC politics with three examples. Text of Q30 stem partly garbled, wording taken from marking scheme
+2024	main	59/4/1	image	1	A	1	MCQ	1	Chronology Cold War events	Order Russian Revolution, Afghanistan invasion, Soviet disintegration, end of World War II	recall	N			
+2024	main	59/4/1	image	2	A	1	MCQ	1	Central Asian civil war	Which Central Asian republic had ten-year civil war till 2001	recall	N			
+2024	main	59/4/1	image	3	A	1	MCQ	5	Confidence building	Process of sharing ideas and information with rivals	recall	N			
+2024	main	59/4/1	image	4	A	1	MCQ	5	Migrants definition	Term for people seeking better economic opportunities abroad	recall	N			
+2024	main	59/4/1	image	5	A	1	MCQ	6	Environment treaties and years	Match Antarctic Treaty, Montreal Protocol, Antarctic Environmental Protocol, Kyoto with years	recall	N			
+2024	main	59/4/1	image	6	A	1	AR	6	Kyoto exemption developing countries	Assertion India and China exempted from Kyoto, reason low historical emissions	conceptual	N			
+2024	main	59/4/1	image	7	A	1	MCQ	9	Communist rule in Kerala	State where communists first won power by elections	recall	N			
+2024	main	59/4/1	image	8	A	1	MCQ	9	First Chief Election Commissioner	Name of first CEC of India	recall	N			
+2024	main	59/4/1	image	9	A	1	MCQ	11	China annexation of Tibet	Year China annexed Tibet	recall	N			
+2024	main	59/4/1	image	10	A	1	AR	14	Mizo National Front	Assertion MNF began armed campaign, reason Mizo Hills was autonomous district in Assam	conceptual	N			
+2024	main	59/4/1	image	11	A	1	MCQ	11	India and Indonesia freedom	Colonial power from which India sought Indonesia freedom	recall	N			
+2024	main	59/4/1	image	12	A	1	MCQ	14	Karbis community	State to which Karbis belong	recall	N			
+2024	main	59/4/1	image	13	B	2	VSA	3	East Pakistan resentment	Reason East Pakistanis resented West Pakistan domination	conceptual	N			
+2024	main	59/4/1	image	14	B	2	VSA	5	Terrorism as new threat	Support statement that terrorism is a new security threat	conceptual	N			
+2024	main	59/4/1	image	15	B	2	VSA	10	Development models	Name two models of development before India at independence	recall	N			
+2024	main	59/4/1	image	16	B	2	VSA	9	Universal adult franchise	Why adult franchise experiment was called bold and risky	conceptual	N			
+2024	main	59/4/1	image	17	B	2	VSA	5	Balance of power	Explain balance of power as traditional security component	conceptual	N			
+2024	main	59/4/1	image	18	B	2	VSA	15	Mandal Commission recommendations	Two recommendations of Mandal Commission	recall	N			
+2024	main	59/4/1	image	19	C	4	SA	11	World conditions at independence	Challenging world conditions when India became independent	conceptual	N			
+2024	main	59/4/1	image	20	C	4	SA	11	India-Russia relations	Justify good India-Russia ties after Cold War with four examples	conceptual	N			
+2024	main	59/4/1	image	21	C	4	SA	13	Emergency 1975 lessons	Two lessons learnt from Emergency	conceptual	Y	13	Emergency 1975 consequences	OR: four consequences of Emergency
+2024	main	59/4/1	image	22	C	4	SA	7	Cultural homogenisation	Difference between cultural homogenisation and heterogenisation	conceptual	Y	7	Economic consequences of globalisation	OR: two economic consequences of globalisation
+2024	main	59/4/1	image	23	C	4	SA	14	Addressing regional aspirations	How India addressed regional aspirations, two examples	conceptual	N			
+2024	main	59/4/1	image	24	D	4	CASE	6	Earth Summit Rio	Passage on Rio Earth Summit, MCQs on year, Kyoto exemption, Rio outcomes, ozone hole	recall	N			
+2024	main	59/4/1	image	25	D	4	SA	12	Map of Indian states	Identify four states from Kamraj, Aya Ram Gaya Ram, Shastri, 1967 Congress setback	diagram/graph	N			Map, Visually impaired alternative given
+2024	main	59/4/1	image	26	D	4	CASE	3	Sri Lanka cartoon Rajapaksa	Cartoon of Rajapaksa balancing lion and tiger, communities represented and balancing act aim	conceptual	N			
+2024	main	59/4/1	image	27	E	6	LA	2	EU as regional organisation	Four factors making EU an influential regional organisation	conceptual	Y	2	Objectives of regional organisations	OR: four objectives of establishing regional organisations
+2024	main	59/4/1	image	28	E	6	LA	4	UN Security Council reform	Composition of UNSC and suggested reforms	conceptual	Y	1	World politics after Cold War	OR: four changes in world politics after Cold War
+2024	main	59/4/1	image	29	E	6	LA	8	Partition consequences	Four consequences of 1947 partition of British India	conceptual	Y	8	Problems of partition process	OR: three problems during partition of British India
+2024	main	59/4/1	image	30	E	6	LA	15	Party consensus issues	Three issues on which parties reached consensus	conceptual	Y	15	Coalition governments benefits	OR: three benefits of coalition governments since 1989
+2024	main	59/5/1	image	1	A	1	MCQ	1	Chronology Soviet events	Order Indo-Russian agreement, Afghanistan invasion, Soviet disintegration, Russian revolution	recall	N			
+2024	main	59/5/1	image	2	A	1	MCQ	10	Planning Commission	Body formed for planned development just after independence	recall	N			
+2024	main	59/5/1	image	3	A	1	MCQ	8	Princely states integration	Which princely state initially opposed joining Indian Union	recall	N			
+2024	main	59/5/1	image	4	A	1	MCQ	6	Renewable energy laws	Which act or policy encourages renewable energy	recall	N			
+2024	main	59/5/1	image	5	A	1	MCQ	3	South Asian countries features	Match four country descriptions such as first to liberalise, landlocked, sultan to republic	recall	N			
+2024	main	59/5/1	image	6	A	1	AR	12	Protests before fourth general elections	Assertion price rise and scarcity protests, reason monsoon failure and drought	conceptual	N			
+2024	main	59/5/1	image	7	A	1	MCQ	3	Population control in South Asia	Developing country first to control population growth	recall	N			
+2024	main	59/5/1	image	8	A	1	MCQ	10	Planning Commission replaced by NITI Aayog	Reason for replacing Planning Commission	conceptual	N			
+2024	main	59/5/1	image	9	A	1	MCQ	12	Succession after Shastri	Rival of Indira Gandhi for Prime Minister after Shastri death	recall	N			
+2024	main	59/5/1	image	10	A	1	AR	6	Global warming and ozone	Assertion global atmosphere warming, reason ozone decline in stratosphere	conceptual	N			
+2024	main	59/5/1	image	11	A	1	MCQ	1	End of Soviet communism	Event marking end of communism in Soviet Union	recall	N			
+2024	main	59/5/1	image	12	A	1	MCQ	14	Chhattisgarh formation	State from which Chhattisgarh was carved out	recall	N			
+2024	main	59/5/1	image	13	B	2	VSA	6	Earth Summit outcomes	Two outcomes of June 1992 Rio Earth Summit	recall	N			
+2024	main	59/5/1	image	14	B	2	VSA	6	Environment in world politics	Two reasons environment issues entered world politics	conceptual	N			
+2024	main	59/5/1	image	15	B	2	VSA	4	UNSC complaints 1992	Two complaints about Security Council in 1992 General Assembly resolution	conceptual	N			
+2024	main	59/5/1	image	16	B	2	VSA	12	Landmark year 1967	Two reasons 1967 was a landmark in Indian electoral history	conceptual	N			
+2024	main	59/5/1	image	17	B	2	VSA	14	Punjab Accord 1985	Two provisions of Rajiv Gandhi-Longowal accord	recall	N			
+2024	main	59/5/1	image	18	B	2	VSA	15	Coalition governments advantages	Two advantages of coalition governments	conceptual	N			
+2024	main	59/5/1	image	19	C	4	SA	7	Consequences of globalisation	Four consequences of globalisation	conceptual	N			
+2024	main	59/5/1	image	20	C	4	SA	11	India-Russia relations	Justify cordial India-Russia ties after Soviet breakup with two examples	conceptual	Y	1	Soviet system features	OR: evaluate two special features of Soviet system versus US
+2024	main	59/5/1	image	21	C	4	SA	3	Pakistan democracy challenges	Two challenges to democracy in Pakistan	conceptual	Y	3	SAARC cooperation	OR: justify SAARC as multilateral regional initiative with two examples
+2024	main	59/5/1	image	22	C	4	SA	13	Protests 1974-75	Four circumstances behind protests against Congress government 1974-75	conceptual	N			
+2024	main	59/5/1	image	23	C	4	SA	14	Sikkim merger	Events in Sikkim from independence to merger with India	recall	N			
+2024	main	59/5/1	image	24	D	4	CASE	8	Princely states integration passage	Passage on Sardar Patel and princely states, MCQs on partition principle, Deputy PM, number of states, wrong statement	recall	N			
+2024	main	59/5/1	image	25	D	4	SA	9	Map of Indian states	Identify four states from Namboodiripad, Mookerjee, Nehru, Amrit Kaur	diagram/graph	N			Map, Visually impaired alternative given
+2024	main	59/5/1	image	26	D	4	CASE	4	UN cartoon Israel Lebanon 2006	Cartoon on Israel attack on Lebanon, UN logos, person identified, reason for attack	conceptual	N			
+2024	main	59/5/1	image	27	E	6	LA	5	Traditional security spending	Three reasons India spends more on traditional than non-traditional security	conceptual	Y	5	New sources of threat	OR: three new sources of security threat with examples
+2024	main	59/5/1	image	28	E	6	LA	2	China reforms inequality	Three reasons not everyone in China benefited from reforms	conceptual	Y	2	EU evolution	OR: evolution of EU from economic to political union
+2024	main	59/5/1	image	29	E	6	LA	15	1990s Indian politics	Three major developments in Indian politics in 1990s	recall	Y	15	Party consensus issues	OR: three points of consensus among parties after 1989
+2024	main	59/5/1	image	30	E	6	LA	11	Foreign policy peaceful world	Support that India foreign policy pursued peaceful world, three arguments	conceptual	Y	11	Decolonization and anti-racism	OR: India supported decolonization and opposed racism, three arguments
+2025	main	59/1/1	image	1	A	1	MCQ	3	Nepal democracy	Two statements on Nepal Hindu kingdom and 2006 pro-democracy victory	recall	N			
+2025	main	59/1/1	image	2	A	1	MCQ	3	South Asia post Cold War	Event that made South Asia a focus after Cold War	recall	N			
+2025	main	59/1/1	image	3	A	1	MCQ	4	International organisations types	Match HRW, IMF, WHO, General Assembly with their kind	recall	N			
+2025	main	59/1/1	image	4	A	1	MCQ	4	Formation order of organisations	Order WTO, World Bank, IAEA, UNO by formation	recall	N			
+2025	main	59/1/1	image	5	A	1	MCQ	7	Social safety nets	Safeguards for economically weak against globalisation effects	recall	N			
+2025	main	59/1/1	image	6	A	1	AR	7	MNCs and state capacity	Assertion MNCs reduce government decision capacity, reason state keeps essential functions	conceptual	N			
+2025	main	59/1/1	image	7	A	1	MCQ	10	NITI Aayog objectives	Statement that is not an objective of NITI Aayog	recall	N			
+2025	main	59/1/1	image	8	A	1	MCQ	10	Left view on planning	Correct statement about left wing planning ideology	conceptual	N			
+2025	main	59/1/1	image	9	A	1	MCQ	12	1969 Congress split	Main reason for 1969 split in Congress	recall	N			
+2025	main	59/1/1	image	10	A	1	MCQ	12	Syndicate and slogans	Identify incorrect pair among leaders, slogans, Syndicate, Grand Alliance	recall	N			
+2025	main	59/1/1	image	11	A	1	MCQ	15	NDA 2019	Name of BJP-led alliance in 2019	recall	N			
+2025	main	59/1/1	image	12	A	1	MCQ	15	Government after 1999	Who led Centre after 1999 Lok Sabha elections	recall	N			
+2025	main	59/1/1	image	13	B	2	VSA	1	Shock therapy	Was shock therapy the best transition to capitalism after Soviet collapse	conceptual	N			
+2025	main	59/1/1	image	14	B	2	VSA	7	Causes of globalisation	Two major causes of globalisation	conceptual	N			
+2025	main	59/1/1	image	15	B	2	VSA	8	National movement goals	Two agreed goals of national movement achieved after independence	conceptual	N			
+2025	main	59/1/1	image	16	B	2	VSA	6	Global commons	Name four global commons	recall	N			
+2025	main	59/1/1	image	17	B	2	VSA	12	Economic crisis before 1967	State severe economic crisis before fourth general elections 1967	recall	N			
+2025	main	59/1/1	image	18	B	2	VSA	14	Regionalism versus communalism	Justify regionalism is not as dangerous as communalism	conceptual	N			
+2025	main	59/1/1	image	19	C	4	SA	1	Soviet economic stagnation	Four reasons for economic stagnation in Soviet Union	conceptual	N			
+2025	main	59/1/1	image	20	C	4	SA	3	SAARC cooperation	Assess SAARC as regional initiative for multilateral cooperation	conceptual	Y	3	Democracy in South Asia	OR: justify shared aspiration for democracy in South Asia with two arguments
+2025	main	59/1/1	image	21	C	4	SA	6	Pollution control steps	Four steps for Indian government to check pollution and save environment	conceptual	N			
+2025	main	59/1/1	image	22	C	4	SA	9	One-party dominance	Justify one-party dominance did not affect essence of democracy, two arguments	conceptual	N			
+2025	main	59/1/1	image	23	C	4	SA	13	Jayaprakash Narayan role	Describe JP role in national politics	conceptual	Y	13	Janata Party 1977 victory	OR: two reasons for Janata Party victory in 1977
+2025	main	59/1/1	image	24	D	4	CASE	14	Regional aspirations and democracy	Passage on democracy and regional aspirations, MCQs on period, diversity, handling problems, Sikkim 1975	conceptual	N			
+2025	main	59/1/1	image	25	D	4	SA	8	Map of Indian states	Identify four states: princely state that resisted, partition-hit, carved from MP, formed 1952	diagram/graph	N			Map, Visually impaired alternative given
+2025	main	59/1/1	image	26	D	4	CASE	4	UN cartoon war and relevance	Cartoon of US leader with UN target and war fist, four MCQs on message and UN aim	conceptual	N			
+2025	main	59/1/1	image	27	E	6	LA	11	India-China issues	Two contentious India-China issues and two measures to resolve them	conceptual	Y	2	ASEAN three pillars	OR: importance of three pillars of ASEAN community
+2025	main	59/1/1	image	28	E	6	LA	5	Security challenges new states	Three security challenges of newly independent Asian and African states	conceptual	Y	5	Traditional vs non-traditional security	OR: three differences between non-traditional and traditional security
+2025	main	59/1/1	image	29	E	6	LA	11	Foreign policy peaceful world	Support India foreign policy pursuing peaceful world with three arguments	conceptual	Y	11	Afro-Asian unity	OR: India role in Afro-Asian unity with three examples
+2025	main	59/1/1	image	30	E	6	LA	15	1990s Indian politics	Three major developments in Indian politics in 1990s	recall	Y	15	Mandal Commission recommendations	OR: three recommendations of Mandal Commission for OBCs
+2025	main	59/2/1	image	1	A	1	MCQ	1	Gorbachev reforms	Two statements on Gorbachev reforms and unintended effects	recall	N			
+2025	main	59/2/1	image	2	A	1	MCQ	1	Berlin Wall	Symbol of division between capitalist and communist worlds	recall	N			
+2025	main	59/2/1	image	3	A	1	MCQ	5	Security terms	Match balance of power, disarmament, migration, freedom from threats with categories	recall	N			
+2025	main	59/2/1	image	4	A	1	MCQ	5	Chronology security events	Order India-China war, India first nuclear test, 9/11, ABM Treaty	recall	N			
+2025	main	59/2/1	image	5	A	1	MCQ	6	Greenhouse gas agreement	Agreement meant to cut greenhouse gas emissions (Kyoto)	recall	N			
+2025	main	59/2/1	image	6	A	1	AR	13	Press censorship Emergency	Assertion press freedom suspended in 1975, reason newspapers protested via cartoons only	conceptual	N			
+2025	main	59/2/1	image	7	A	1	MCQ	11	India nuclear policy	Correct statement about India nuclear policy	recall	N			
+2025	main	59/2/1	image	8	A	1	MCQ	11	Pro-US foreign policy party	Which party wanted pro-US foreign policy	recall	N			
+2025	main	59/2/1	image	9	A	1	MCQ	9	First general election results	Party with 16 seats in second place in first election	recall	N			
+2025	main	59/2/1	image	10	A	1	MCQ	15	EVM full form	Expansion of EVM	recall	N			
+2025	main	59/2/1	image	11	A	1	MCQ	13	Basis of Emergency 1975	Ground on which Emergency was declared	recall	N			
+2025	main	59/2/1	image	12	A	1	MCQ	6	Indigenous opposition to mining	Country where Australian company WMC was opposed	recall	N			
+2025	main	59/2/1	image	13	B	2	VSA	2	ASEAN objectives	State two main objectives of ASEAN	recall	N			
+2025	main	59/2/1	image	14	B	2	VSA	9	Congress dominance and new parties	Analyse one reason Congress leaders never formed new parties	conceptual	N			
+2025	main	59/2/1	image	15	B	2	VSA	10	First and Second Plans	Two differences between First and Second Five Year Plans	conceptual	N			
+2025	main	59/2/1	image	16	B	2	VSA	13	Janata Party split 1979	Two reasons for split in Janata Party	conceptual	N			
+2025	main	59/2/1	image	17	B	2	VSA	5	Global economic disparity	Two ways to reduce rich-poor country disparity	conceptual	N			
+2025	main	59/2/1	image	18	B	2	VSA	5	Arms control treaties	Name two arms control treaties between US and USSR	recall	N			
+2025	main	59/2/1	image	19	C	4	SA	2	China overtaking US economy	Analyse basis for projecting China to overtake US as largest economy	conceptual	Y	2	China reforms inequality	OR: two reasons not everyone in China gained from reforms
+2025	main	59/2/1	image	20	C	4	SA	12	Dangerous decade 1960s	Two reasons 1960s called dangerous decade in India	conceptual	N			
+2025	main	59/2/1	image	21	C	4	SA	7	Globalisation and Indian culture	Describe impact of globalisation on Indian culture	conceptual	N			
+2025	main	59/2/1	image	22	C	4	SA	15	Coalition politics since 1989	Two reasons for long phase of coalition politics	conceptual	Y	15	OBCs in Indian politics	OR: role of Other Backward Classes in politics
+2025	main	59/2/1	image	23	C	4	SA	11	India nuclear policy	Four features of India nuclear policy	recall	N			
+2025	main	59/2/1	image	24	D	4	CASE	1	Soviet disintegration passage	Passage on Central Asian republics and 1991 disbanding, MCQs on ideology, successor, country, hydrocarbons	recall	N			
+2025	main	59/2/1	image	25	D	4	SA	15	Map of Indian states	Identify four states: Rajiv Gandhi assassination, Karpoori Thakur, UPA 2004, BSP rise	diagram/graph	N			Map, Visually impaired alternative given
+2025	main	59/2/1	image	26	D	4	CASE	6	Oil and US invasion cartoon	Cartoon on US invasion of Gulf country for oil, four MCQs on oil resources	conceptual	N			
+2025	main	59/2/1	image	27	E	6	LA	3	Bangladesh and Pakistan democracy	Two commonalities and two differences in democratic experience	conceptual	Y	3	India-Bangladesh relations	OR: two cooperation issues and two confrontation issues
+2025	main	59/2/1	image	28	E	6	LA	4	Importance of international organisations	Importance of UN and similar bodies in contemporary world	conceptual	Y	1	Post Cold War changes	OR: four changes after Cold War affecting world politics
+2025	main	59/2/1	image	29	E	6	LA	14	Regional demands and democracy	Justify that regional demands show democratic accommodation of diversity	conceptual	Y	14	Jammu and Kashmir problems	OR: three problems related to Jammu and Kashmir
+2025	main	59/2/1	image	30	E	6	LA	8	State Reorganisation Commission	Three circumstances for constituting State Reorganisation Commission	conceptual	Y	8	Manipur accession 1949	OR: circumstances and events leading to Manipur accession
+2025	main	59/5/1	text	1	A	1	MCQ	2	Chronological order of events	Order EEC formation, ASEAN, China agriculture privatisation, India-China war	recall	N			also 11; marking scheme says no option correct so all given 1 mark
+2025	main	59/5/1	text	2	A	1	MCQ	2	World economy rankings	Third largest economy in 2017 (Japan)	recall	N			
+2025	main	59/5/1	text	3	A	1	MCQ	5	Security terms matching	Match terrorism, disarmament, alliance, security with meanings	recall	N			
+2025	main	59/5/1	text	4	A	1	AR	5	Health epidemics as security threat	HIV-AIDS, bird flu, coronavirus as new non-traditional threats	conceptual	N			
+2025	main	59/5/1	text	5	A	1	MCQ	7	Causes of globalisation	Which option is not a cause of globalisation (poverty of poor countries)	recall	N			
+2025	main	59/5/1	text	6	A	1	MCQ	7	World Social Forum	Country that hosted first WSF in 2001 (Brazil)	recall	N			
+2025	main	59/5/1	text	7	A	1	MCQ	9	Jammu and Kashmir early politics	Party ruling J&K 1952-57 (National Conference)	recall	N			chapter inferred from book page ref (II/31)
+2025	main	59/5/1	text	8	A	1	MCQ	9	Bharatiya Jana Sangh	Founder of Bharatiya Jana Sangh (Shyama Prasad Mukherjee)	recall	N			
+2025	main	59/5/1	text	9	A	1	MCQ	10	NITI Aayog	Correct full form of NITI Aayog	recall	N			
+2025	main	59/5/1	text	10	A	1	MCQ	10	Planning Commission	Who chaired the Planning Commission (Prime Minister)	recall	N			
+2025	main	59/5/1	text	11	A	1	MCQ	15	UPA alliance 2004	Name of Congress-led alliance in 2004 elections	recall	N			
+2025	main	59/5/1	text	12	A	1	MCQ	15	BJP Gandhian socialism	Party that adopted Gandhian Socialism as ideology	recall	N			
+2025	main	59/5/1	text	13	B	2	VSA	3	Democracy in Sri Lanka and India	One basic difference between Sri Lankan and Indian democracy	conceptual	N			
+2025	main	59/5/1	text	14	B	2	VSA	6	Global commons	Name any four elements of global commons	recall	N			
+2025	main	59/5/1	text	15	B	2	VSA	7	Globalisation and local markets	Impact of globalisation on nearby markets, two examples	conceptual	N			
+2025	main	59/5/1	text	16	B	2	VSA	8	Two-nation theory	Explain Muslim League two-nation theory	conceptual	N			
+2025	main	59/5/1	text	17	B	2	VSA	9	Jana Sangh ideology	Two ideological differences between Jana Sangh and other parties	conceptual	N			
+2025	main	59/5/1	text	18	B	2	VSA	14	Regional aspirations and democracy	Assess India democratic approach to regional aspirations	conceptual	N			
+2025	main	59/5/1	text	19	C	4	SA	3	India-Bangladesh relations	Analyse India-Bangladesh relations	conceptual	Y	3	Nepal monarchy to democracy	OR: transition from monarchy to democracy in Nepal
+2025	main	59/5/1	text	20	C	4	SA	5	India security strategy	Explain India strategy to strengthen its security	conceptual	N			question text partly lost in extraction; filled from marking scheme
+2025	main	59/5/1	text	21	C	4	SA	6	Geo-politics of resources	Resource geopolitics using water as crucial resource	conceptual	N			
+2025	main	59/5/1	text	22	C	4	SA	12	Congress split 1969	Two events behind 1969 Congress split	conceptual	Y	12	Garibi Hatao steps	OR: four steps by Indira Gandhi against poverty
+2025	main	59/5/1	text	23	C	4	SA	14	National integration	Two steps to strengthen national integration and unity	conceptual	N			
+2025	main	59/5/1	text	24	D	4	CASE	13	1977 Lok Sabha elections	Passage on Congress defeat 1977: election number, seats, deputy PM, state	recall	N			
+2025	main	59/5/1	text	25	D	4	SA	8	Map of Indian states	Identify four states: Manipur, Haryana, Chhattisgarh, Telangana from clues	diagram/graph	N			map question
+2025	main	59/5/1	text	26	D	4	CASE	2	China economy cartoon	Cartoon of cycle with dollar wheel: China opening to US economy	conceptual	N			
+2025	main	59/5/1	text	27	E	6	LA	1	Disintegration of Soviet Union	Three reasons for Soviet disintegration	conceptual	Y	1	India-Russia relations	OR: three reasons for India-Russia friendly ties after Soviet collapse
+2025	main	59/5/1	text	28	E	6	LA	4	Importance of United Nations	Three arguments for UN importance today	conceptual	Y	4	UN Security Council	OR: composition and functions of UNSC
+2025	main	59/5/1	text	29	E	6	LA	11	India foreign policy features	Three important features of India foreign policy	conceptual	Y	11	1971 India-Pakistan war	OR: three events around 1971 war
+2025	main	59/5/1	text	30	E	6	LA	15	Political developments 1988-1993	Four political developments in India 1988-1993	conceptual	Y	15	Coalition era consequences	OR: four consequences of coalition governments 1989-2004
+2025	main	59/6/1	text	1	A	1	MCQ	1	Chronological order of events	Order Gorbachev becoming General Secretary, Russian revolution, Berlin Wall fall, USSR disintegration	recall	N			
+2025	main	59/6/1	text	2	A	1	MCQ	1	Disbanding of USSR	Three republics that declared Soviet Union disbanded (Russia, Ukraine, Belarus)	recall	N			
+2025	main	59/6/1	text	3	A	1	MCQ	4	Establishment of United Nations	Two statements: UN set up 1945, successor to League of Nations	recall	N			
+2025	main	59/6/1	text	4	A	1	MCQ	4	UN agencies	Which is not a UN agency (WTO)	recall	N			
+2025	main	59/6/1	text	5	A	1	MCQ	15	Economic reforms 1991	PM who radically changed direction of Indian economy (Narasimha Rao)	recall	N			also 7
+2025	main	59/6/1	text	6	A	1	AR	8	Unity of India after independence	First challenge was keeping India united; Patel role in integration	conceptual	N			
+2025	main	59/6/1	text	7	A	1	MCQ	5	Refugees and displaced people	Region hosting largest number of displaced people	recall	N			
+2025	main	59/6/1	text	8	A	1	MCQ	8	Linguistic reorganisation of states	Language basis for forming Andhra Pradesh (Telugu)	recall	N			
+2025	main	59/6/1	text	9	A	1	MCQ	8	Adoption of Constitution	Date Constitution of India was adopted	recall	N			
+2025	main	59/6/1	text	10	A	1	MCQ	9	Bharatiya Jana Sangh	Which statement about Jana Sangh is not true	recall	N			
+2025	main	59/6/1	text	11	A	1	MCQ	15	National Front government 1989	PM who led National Front government in 1989 (V.P. Singh)	recall	N			
+2025	main	59/6/1	text	12	A	1	MCQ	5	Arms control treaties	Which is not an example of arms control (military alliance)	recall	N			
+2025	main	59/6/1	text	13	B	2	VSA	10	First Five Year Plan	Did First Plan help development; support with two examples	conceptual	N			
+2025	main	59/6/1	text	14	B	2	VSA	2	European Union	Two reasons EU is effective regional organisation	conceptual	N			
+2025	main	59/6/1	text	15	B	2	VSA	5	Health epidemics as security threat	Two measures to deal with epidemics as new threat	conceptual	N			
+2025	main	59/6/1	text	16	B	2	VSA	5	Traditional security	Explain traditional notion of security	conceptual	N			
+2025	main	59/6/1	text	17	B	2	VSA	11	India foreign policy features	Two features of India foreign policy	recall	N			
+2025	main	59/6/1	text	18	B	2	VSA	9	Congress dominance first three elections	Two reasons for Congress dominance in first three general elections	conceptual	N			
+2025	main	59/6/1	text	19	C	4	SA	13	Mid-term elections 1980	Two reasons leading to mid-term Lok Sabha elections 1980	conceptual	N			
+2025	main	59/6/1	text	20	C	4	SA	8	Gandhi and partition violence	Gandhi role in reducing communal tension at partition	conceptual	N			
+2025	main	59/6/1	text	21	C	4	SA	7	Causes of globalisation	Two major causes of globalisation	conceptual	N			
+2025	main	59/6/1	text	22	C	4	SA	4	NGOs for human rights	Contribution of two NGOs protecting human rights	conceptual	Y	4	International orgs for development and trade	OR: two international organisations for human development and trade
+2025	main	59/6/1	text	23	C	4	SA	1	Indo-Russian relations	Four examples of growing Indo-Russian ties after Soviet collapse	conceptual	Y	1	Soviet superpower status	OR: four arguments Soviet Union was superpower after World War II
+2025	main	59/6/1	text	24	D	4	CASE	11	Non-alignment	Passage on NAM balance, Suez and Hungary: Nehru, Belgrade summit, blocs, NAM supporter	recall	N			
+2025	main	59/6/1	text	25	D	4	SA	12	Map of Indian states	Identify Tamil Nadu, Bihar, Andhra Pradesh, Uttar Pradesh from leader clues	diagram/graph	N			map question; chapter inferred (leaders and 1967-69 events)
+2025	main	59/6/1	text	26	D	4	CASE	2	China economy cartoon	Cartoon of cycle with dollar wheel: China opening to US economy	conceptual	N			
+2025	main	59/6/1	text	27	E	6	LA	3	SAARC cooperation and conflict	Two areas of cooperation and two of conflict among SAARC members	conceptual	Y	3	Democracy in South Asia	OR: three events showing South Asians want democracy
+2025	main	59/6/1	text	28	E	6	LA	6	Common but differentiated responsibilities	Four reasons environmental problems grow despite CBDR	conceptual	Y	6	India role in global environment	OR: four steps by India to protect global environment
+2025	main	59/6/1	text	29	E	6	LA	14	Assam movement against outsiders	Three reasons for movement against outsiders in Assam 1979-85	conceptual	Y	14	Punjab unrest 1967-85	OR: three reasons for Punjab unrest and violence 1967-1985
+2025	main	59/6/1	text	30	E	6	LA	15	New trends in 1990s politics	Four new trends in Indian politics in 1990s	conceptual	Y	15	Developments after 1989	OR: four long-lasting developments after 1989
+2025	main	59/7/1	text	1	A	1	MCQ	2	ASEAN	Ten paddy stalks in ASEAN logo represent what bond among members	recall	N			
+2025	main	59/7/1	text	2	A	1	MCQ	2	South Korea economy	Rank of South Korea economy in world in 2017	recall	N			
+2025	main	59/7/1	text	3	A	1	AR	10	Modernisation and NITI Aayog	Modernisation tied to growth; Planning Commission replaced by NITI Aayog	conceptual	N			
+2025	main	59/7/1	text	4	A	1	MCQ	12	Chief Ministers and defectors 1960s	Match Nijalingappa, Kamaraj, Gaya Lal, Karpoori Thakur with posts	recall	N			
+2025	main	59/7/1	text	5	A	1	MCQ	7	Globalisation concept	Two statements: multidimensional; leads to cultural homogenisation	conceptual	N			
+2025	main	59/7/1	text	6	A	1	MCQ	7	Resistance to globalisation in India	Group that has not resisted globalisation (multinational companies)	recall	N			
+2025	main	59/7/1	text	7	A	1	MCQ	6	Sustainable development	Meaning of sustainable development	recall	N			
+2025	main	59/7/1	text	8	A	1	MCQ	10	First Five Year Plan	Person associated with drafting First Plan	recall	N			
+2025	main	59/7/1	text	9	A	1	MCQ	11	Chronological order of events	Order Indo-China war, Bangladesh, first NAM summit, Rann of Kutch attack	recall	N			
+2025	main	59/7/1	text	10	A	1	MCQ	6	Ozone layer	Atmospheric layer where ozone is found	recall	N			
+2025	main	59/7/1	text	11	A	1	MCQ	12	Garibi Hatao slogan	Lok Sabha election before which Garibi Hatao slogan was given	recall	N			
+2025	main	59/7/1	text	12	A	1	MCQ	0	Indian National Army	Who created the INA during Second World War	recall	N			no matching chapter; pre-independence history
+2025	main	59/7/1	text	13	B	2	VSA	3	India-Pakistan relations	Two measures to reduce India-Pakistan tensions	conceptual	N			
+2025	main	59/7/1	text	14	B	2	VSA	5	Responses to threat of war	Basic choices a government has when facing war threat	recall	N			
+2025	main	59/7/1	text	15	B	2	VSA	7	Globalisation impact on life	Impact on own life with two examples	conceptual	N			
+2025	main	59/7/1	text	16	B	2	VSA	9	Congress dominance first three elections	Two reasons for Congress dominance	conceptual	N			
+2025	main	59/7/1	text	17	B	2	VSA	15	Short-tenure Prime Ministers	Name four PMs who served under a year	recall	N			
+2025	main	59/7/1	text	18	B	2	VSA	12	Abolition of Privy Purses	Justify Indira Gandhi abolishing Privy Purses	conceptual	N			
+2025	main	59/7/1	text	19	C	4	SA	13	JP movement Bihar 1974	Objectives and means of student movement in Bihar under JP	conceptual	N			
+2025	main	59/7/1	text	20	C	4	SA	5	Traditional notions of security	Two differences between external and internal security notions	conceptual	N			
+2025	main	59/7/1	text	21	C	4	SA	2	China economic policies	Economic policies behind rise of Chinese economy	conceptual	Y	2	South Korea Miracle on Han River	OR: two reasons for South Korea economic rise 1960s-80s
+2025	main	59/7/1	text	22	C	4	SA	11	India contributions to world peace	Four contributions by India to international peace and security	conceptual	Y	11	Principles of India foreign policy	OR: four principles of India foreign policy
+2025	main	59/7/1	text	23	C	4	SA	15	Post-1989 developments	Two developments after 1989 with lasting impact on politics	conceptual	N			
+2025	main	59/7/1	text	24	D	4	CASE	3	SAFTA	Passage on SAFTA: effective date, parent body, spirit, promise	recall	N			
+2025	main	59/7/1	text	25	D	4	SA	9	Map of Indian states	Identify states from clues: A.K. Gopalan, Rafi Ahmed Kidwai, Congress dominance, National Conference 1952	diagram/graph	N			map question; chapter inferred
+2025	main	59/7/1	text	26	D	4	CASE	6	Oil and resource wars cartoon	Cartoon on oil: attacker country, Gulf War, message of big powers grabbing oil	conceptual	N			
+2025	main	59/7/1	text	27	E	6	LA	1	Former Soviet republics conflicts	Reasons for tensions in three former Soviet republics	conceptual	Y	1	Disintegration of Soviet Union	OR: four reasons for Soviet disintegration 1991
+2025	main	59/7/1	text	28	E	6	LA	4	India UNSC permanent seat	Justify India claim with four criteria	conceptual	Y	4	Relevance of UN today	OR: four examples showing UN relevance
+2025	main	59/7/1	text	29	E	6	LA	8	States Reorganisation Commission	Two reasons for SRC and basis of creating new states	conceptual	Y	8	Challenges at independence	OR: three challenges India faced at independence
+2025	main	59/7/1	text	30	E	6	LA	14	Dravidian movement	Reasons for Dravidian movement and its outcomes	conceptual	Y	14	Regional aspirations since 1980	OR: why regional aspirations rose since 1980 and India response
+2025	compartment	59/S/1	text	1	A	1	MCQ	1	Central Asian republics	Which listed country lies in Central Asia (Tajikistan)	recall	N			
+2025	compartment	59/S/1	text	2	A	1	MCQ	1	Chronological order of events	Order Berlin Wall, Soviet invasion of Afghanistan, Indo-Russian agreement, USSR disintegration	recall	N			also 11
+2025	compartment	59/S/1	text	3	A	1	MCQ	4	UN agencies	Which is not a UN agency (Security Council)	recall	N			
+2025	compartment	59/S/1	text	4	A	1	MCQ	4	World Bank	Which statement about World Bank is not true	recall	N			
+2025	compartment	59/S/1	text	5	A	1	AR	7	Cultural consequences of globalisation	Cultural effects always negative; globalisation widens choice and modifies culture	conceptual	N			
+2025	compartment	59/S/1	text	6	A	1	MCQ	7	Globalisation features	Which statement about globalisation is true (caused by technology)	recall	N			
+2025	compartment	59/S/1	text	7	A	1	MCQ	8	Linguistic states	State created in 1952 (listed options)	recall	N			chapter inferred
+2025	compartment	59/S/1	text	8	A	1	AR	8	States Reorganisation Commission	SRC appointed 1953; linguistic state demand	conceptual	N			
+2025	compartment	59/S/1	text	9	A	1	MCQ	8	Drafting Committee chairman	Chairman of Constituent Assembly Drafting Committee	recall	N			chapter inferred; Constitution making
+2025	compartment	59/S/1	text	10	A	1	MCQ	9	Leaders and parties	Match Upadhyay, Ashok Mehta, Patel, Gopalan with parties	recall	N			
+2025	compartment	59/S/1	text	11	A	1	MCQ	10	First Five Year Plan	Focus of First Five Year Plan (agriculture)	recall	N			
+2025	compartment	59/S/1	text	12	A	1	MCQ	10	NITI Aayog	Which statement about NITI Aayog is correct	recall	N			
+2025	compartment	59/S/1	text	13	B	2	VSA	2	ASEAN Way	Explain term ASEAN Way	conceptual	N			
+2025	compartment	59/S/1	text	14	B	2	VSA	5	Balance of power	Need of balance of power in traditional security	conceptual	N			
+2025	compartment	59/S/1	text	15	B	2	VSA	7	Economic consequences of globalisation	Two economic consequences of globalisation	conceptual	N			
+2025	compartment	59/S/1	text	16	B	2	VSA	9	Congress as social coalition	Why Congress called rainbow-like social coalition	conceptual	N			
+2025	compartment	59/S/1	text	17	B	2	VSA	15	Multiple-term Prime Ministers	Two PMs appointed three times after 1989	recall	N			chapter inferred
+2025	compartment	59/S/1	text	18	B	2	VSA	11	Bangladesh war 1971	Two consequences of 1971 Bangladesh war	conceptual	N			
+2025	compartment	59/S/1	text	19	C	4	SA	1	Shock Therapy	Meaning and purpose of Shock Therapy	conceptual	Y	1	Shock Therapy consequences	OR: four consequences of Shock Therapy
+2025	compartment	59/S/1	text	20	C	4	SA	1	Post-Cold War changes	Four changes in world after end of Cold War	conceptual	N			
+2025	compartment	59/S/1	text	21	C	4	SA	5	Human security	Justify non-traditional security is human security with two arguments	conceptual	N			
+2025	compartment	59/S/1	text	22	C	4	SA	11	Non-alignment policy	Two features of policy of non-alignment	conceptual	Y	11	India nuclear policy	OR: explain Nuclear Policy of India
+2025	compartment	59/S/1	text	23	C	4	SA	12	Indira Gandhi popularity	Four reasons for Indira Gandhi popularity in early 1970s	conceptual	N			
+2025	compartment	59/S/1	text	24	D	4	CASE	13	Emergency 1975	Passage on JP Ramlila rally: parties, resignation demand, 26 June 1975, mood against Congress	recall	N			
+2025	compartment	59/S/1	text	25	D	4	SA	8	Map of Indian states	Identify states: partitioned state, carved from Assam, Patel home state, 1966 creation	diagram/graph	N			map question
+2025	compartment	59/S/1	text	26	D	4	CASE	2	China cartoon Mao to capitalist	Then-and-now cartoon: Mao little red book to capitalist power tie	conceptual	N			
+2025	compartment	59/S/1	text	27	E	6	LA	3	India-Pakistan conflict issues	Three issues of conflict between India and Pakistan	conceptual	Y	3	Sri Lanka ethnic conflict	OR: three features of ethnic conflict in Sri Lanka
+2025	compartment	59/S/1	text	28	E	6	LA	6	Common but differentiated responsibilities	Explain CBDR principle in environment	conceptual	Y	6	International environmental movements	OR: three international movements to protect environment
+2025	compartment	59/S/1	text	29	E	6	LA	14	Assam movement against outsiders	Three reasons for movement against outsiders in Assam	conceptual	Y	8	Threats to unity after independence	OR: three issues of tension after independence threatening integration
+2025	compartment	59/S/1	text	30	E	6	LA	15	Consensus among Indian parties	Three issues with broad agreement among parties	conceptual	Y	15	Rise of BJP	OR: emergence of BJP as significant force
+2026	main	59/1/1	text	1	A	1	MCQ	2	China economic policies	Two statements: reforms ended stagnation; growth caused environmental damage and corruption	conceptual	N			
+2026	main	59/1/1	text	2	A	1	MCQ	8	Andhra state formation	Reason that led to formation of Andhra state in 1952	recall	N			
+2026	main	59/1/1	text	3	A	1	MCQ	2	China economic reforms	Measure China adopted for economic crisis (gradual privatisation)	recall	N			
+2026	main	59/1/1	text	4	A	1	MCQ	12	Aaya Ram Gaya Ram	State linked with the defection phrase (Haryana)	recall	N			
+2026	main	59/1/1	text	5	A	1	AR	7	Globalisation and welfare state	Welfare state gaining importance; state withdraws due to globalisation	conceptual	N			
+2026	main	59/1/1	text	6	A	1	MCQ	8	Princely states integration	Which statement about princely states is not correct	recall	N			
+2026	main	59/1/1	text	7	A	1	MCQ	5	Security issues matching	Match human rights violation, mad-cow, disarmament treaty, 9/11 with examples	recall	N			
+2026	main	59/1/1	text	8	A	1	MCQ	15	Chronological order of events	Order Rajiv assassination, first non-Congress coalition, 16th Lok Sabha, Mandal report	recall	N			also 13
+2026	main	59/1/1	text	9	A	1	MCQ	12	Abolition of Privy Purse	PM who abolished Privy Purse (Indira Gandhi)	recall	N			
+2026	main	59/1/1	text	10	A	1	MCQ	7	Meaning of globalisation	Statement best describing globalisation	recall	N			
+2026	main	59/1/1	text	11	A	1	MCQ	15	Party performance 2009-2019	Party with continuous seat growth 2009 to 2019 (BJP)	recall	N			
+2026	main	59/1/1	text	12	A	1	MCQ	5	Nuclear Non-Proliferation Treaty	What NPT refers to	recall	N			
+2026	main	59/1/1	text	13	B	2	VSA	10	Planning Commission	Two objectives of establishing Planning Commission	recall	N			
+2026	main	59/1/1	text	14	B	2	VSA	3	South Asia insularity	How natural insularity gives South Asia cultural distinctiveness	conceptual	N			
+2026	main	59/1/1	text	15	B	2	VSA	6	Environmental degradation causes	Two human activities degrading environment	conceptual	N			
+2026	main	59/1/1	text	16	B	2	VSA	7	Globalisation multi-dimensional	Why globalisation is multi-dimensional, with example	conceptual	N			
+2026	main	59/1/1	text	17	B	2	VSA	11	Shastri era challenges	Two challenges faced during Lal Bahadur Shastri term	conceptual	N			also 10
+2026	main	59/1/1	text	18	B	2	VSA	14	Regional aspirations 1980s	Support claim that 1980s regional demands aided nation building	conceptual	N			
+2026	main	59/1/1	text	19	C	4	SA	9	Socialist and Communist ideologies	Two ideological differences between Socialist party and CPI	conceptual	N			
+2026	main	59/1/1	text	20	C	4	SA	5	Traditional security measures	Two traditional measures countries use to maintain security	conceptual	N			
+2026	main	59/1/1	text	21	C	4	SA	6	Environmental awareness initiatives	Four global initiatives to raise environment protection awareness	recall	N			
+2026	main	59/1/1	text	22	C	4	SA	14	Regional aspirations and integrity	Support: accepting regional aspirations strengthens integrity, two examples	conceptual	Y	14	Assam Accord	OR: was Assam Accord successful in peace and stability, two arguments
+2026	main	59/1/1	text	23	C	4	SA	2	ASEAN Way	Analyse ASEAN way as unique peace initiative	conceptual	Y	2	ASEAN security community	OR: contribution of ASEAN security community to economic progress
+2026	main	59/1/1	text	24	D	4	CASE	3	SAARC and SAFTA	Passage on SAARC: founder members, external power, objective, SAFTA aim	recall	N			
+2026	main	59/1/1	text	25	D	4	CASE	8	Princely states cartoon	Cartoon of prince on poor man back: leader speaking, meaning, message	conceptual	N			cartoon image not visible in text; chapter inferred from Visually Impaired substitute questions
+2026	main	59/1/1	text	26	D	4	SA	13	Map of Indian states	Identify states: 1974 student movement, Charan Singh, Jag Jeevan Ram, no Congress seat 1977	diagram/graph	N			map question
+2026	main	59/1/1	text	27	E	6	LA	4	UN organs	Composition and one function of any three UN organs	recall	Y	4	UN agencies	OR: name three UN agencies with one function each
+2026	main	59/1/1	text	28	E	6	LA	1	Disintegration of Soviet Union	Three reasons for Soviet disintegration	conceptual	Y	1	Shock Therapy consequences	OR: three consequences of Shock Therapy
+2026	main	59/1/1	text	29	E	6	LA	11	India foreign policy national interest	Three arguments that foreign policy protected national interests	conceptual	Y	11	Article 51 and foreign policy	OR: justify foreign policy follows Article 51 with three examples
+2026	main	59/1/1	text	30	E	6	LA	15	Coalition governments after 1989	Four factors for rise of coalition governments after 1989	conceptual	Y	15	Consensus among parties	OR: four issues of broad agreement among parties
+2026	main	59/2/1	text	1	A	1	AR	10	Five Year Plans and Plan Holiday	FYP idea inspired by USSR; Plan Holiday 1966 after economic crisis	conceptual	N			
+2026	main	59/2/1	text	2	A	1	MCQ	5	Traditional security example	Which listed event relates to traditional security	recall	N			
+2026	main	59/2/1	text	3	A	1	MCQ	10	First two Five Year Plans	Which statement about first and second Plans is not correct	recall	N			
+2026	main	59/2/1	text	4	A	1	MCQ	1	Baltic Republics	Correct trio of Baltic republics (Estonia, Latvia, Lithuania)	recall	N			
+2026	main	59/2/1	text	5	A	1	MCQ	4	IMF	Two statements: IMF oversees financial institutions; 189 members equal say	recall	N			
+2026	main	59/2/1	text	6	A	1	MCQ	5	Co-operative security	True statement about co-operative security	recall	N			
+2026	main	59/2/1	text	7	A	1	MCQ	4	Veto power in UNSC	Best description of veto power	recall	N			
+2026	main	59/2/1	text	8	A	1	MCQ	15	Rajiv Gandhi assassination	Last state toured by Rajiv Gandhi in May 1991 campaign	recall	N			chapter inferred
+2026	main	59/2/1	text	9	A	1	MCQ	13	Emergency era leaders matching	Match Congress for Democracy, Garibi Hatao, Gujarat student movement, Total Revolution with names	recall	N			
+2026	main	59/2/1	text	10	A	1	MCQ	1	Shock Therapy consequences	Which is not a consequence of Shock Therapy	recall	N			
+2026	main	59/2/1	text	11	A	1	MCQ	13	Chronological order of events	Order railway strike, basic structure case, Emergency, sixth general election	recall	N			
+2026	main	59/2/1	text	12	A	1	MCQ	15	Alliance governments at centre	Alliance forming government most times at centre (NDA)	recall	N			
+2026	main	59/2/1	text	13	B	2	VSA	5	Non-traditional security threats	Name four non-traditional security threats	recall	N			
+2026	main	59/2/1	text	14	B	2	VSA	3	Outside powers in South Asia	Impact of outside powers on South Asian countries	conceptual	N			
+2026	main	59/2/1	text	15	B	2	VSA	14	North-East regional demands	How geographical location of North-East shaped regional demands	conceptual	N			
+2026	main	59/2/1	text	16	B	2	VSA	5	Refugees and migrants	Two differences between refugees and migrants	conceptual	N			
+2026	main	59/2/1	text	17	B	2	VSA	13	Janata Party formation	Name four parties merged to form Janata Party	recall	N			question text partly lost in extraction
+2026	main	59/2/1	text	18	B	2	VSA	15	Coalition governments after 1989	Main reason for formation of coalition governments after 1989	conceptual	N			
+2026	main	59/2/1	text	19	C	4	SA	15	Coalition governments	Four differences between early one-party governments and post-1989 coalitions	conceptual	Y	15	Advantages of coalition governments	OR: four advantages of coalition governments in India; also 9
+2026	main	59/2/1	text	20	C	4	SA	1	Gorbachev reforms	Two reasons why Gorbachev reforms could not save USSR	conceptual	N			
+2026	main	59/2/1	text	21	C	4	SA	3	India-Pakistan cooperation and conflict	Two areas of cooperation and two conflict reasons India-Pakistan	conceptual	Y	3	India-Nepal relations	OR: two cooperation areas and two conflicts India-Nepal
+2026	main	59/2/1	text	22	C	4	SA	9	Bharatiya Jana Sangh ideology	Agree Jana Sangh aimed progressive strong India; four arguments	conceptual	N			
+2026	main	59/2/1	text	23	C	4	SA	12	Congress succession 1960s	How Congress resolved political succession challenge in 1960s	conceptual	N			
+2026	main	59/2/1	text	24	D	4	CASE	4	UN Security Council reform	Passage on UNSC reform: five permanent members, top budget contributor, expansion year, incorrect reform statement	recall	N			
+2026	main	59/2/1	text	25	D	4	CASE	7	Globalisation cartoon	Cartoon on change in US attitude to developing countries; positive and negative globalisation impact	conceptual	N			cartoon image not visible in text
+2026	main	59/2/1	text	26	D	4	SA	14	Map of Indian states	Identify states: E.V. Ramasami, Master Tara Singh, anti-outsider movement, Rajiv-Laldenga accord	diagram/graph	N			map question
+2026	main	59/2/1	text	27	E	6	LA	2	Japan as centre of power	Four factors in Japan emerging as power after atom bombs	conceptual	Y	2	China economic policies	OR: four policies China used to speed economic growth
+2026	main	59/2/1	text	28	E	6	LA	6	India greenhouse gas steps	Four government steps to cut greenhouse gas emissions	recall	Y	6	Geo-politics of natural resources	OR: how resource geopolitics shapes balance of power
+2026	main	59/2/1	text	29	E	6	LA	11	India foreign policy principles	Three principles of foreign policy one would alter now	conceptual	Y	11	India nuclear policy	OR: nuclear policy blends strategic autonomy and disarmament, three arguments
+2026	main	59/2/1	text	30	E	6	LA	8	Princely states and security	How princely states threatened national security	conceptual	Y	8	Problems of partition	OR: four problems during partition
+2026	main	59/3/1	text	1	A	1	MCQ	4	World Bank	Two statements: World Bank created 1945; focuses on developing countries	recall	N			
+2026	main	59/3/1	text	2	A	1	MCQ	6	Kyoto Protocol	Major objective of Kyoto Protocol	recall	N			
+2026	main	59/3/1	text	3	A	1	MCQ	6	Sustainable development	What sustainable development emphasises	recall	N			
+2026	main	59/3/1	text	4	A	1	MCQ	8	Creation of states	Match Gujarat, Haryana, Meghalaya, Chhattisgarh with parent states	recall	N			
+2026	main	59/3/1	text	5	A	1	AR	2	European Union	EU has flag, anthem, currency; influence in economic, political, military fields	conceptual	N			
+2026	main	59/3/1	text	6	A	1	MCQ	8	States Reorganisation Commission	Why SRC was appointed in 1953	recall	N			
+2026	main	59/3/1	text	7	A	1	MCQ	4	India UNSC permanent membership	Best argument supporting India claim for permanent UNSC seat	conceptual	N			
+2026	main	59/3/1	text	8	A	1	MCQ	11	Chronological order of nuclear events	Order China atomic test, India first explosion, NPT, India atomic programme	recall	N			also 5
+2026	main	59/3/1	text	9	A	1	MCQ	13	Railway strike 1974	Year of the Railways strike	recall	N			options not read; topic from stem
+2026	main	59/3/1	text	10	A	1	MCQ	13	Indira Gandhi election case 1975	Supreme Court decision on 24 June 1975	recall	N			
+2026	main	59/3/1	text	11	A	1	MCQ	2	ASEAN founders	Country not a founder of ASEAN	recall	N			
+2026	main	59/3/1	text	12	A	1	MCQ	11	First NAM summit	City of first Non-Aligned Movement summit	recall	N			
+2026	main	59/3/1	text	13	B	2	VSA	1	Soviet republics	Name four republics of Soviet Union	recall	N			
+2026	main	59/3/1	text	14	B	2	VSA	7	Globalisation and India economy	Support: globalisation boon for India despite resistance	conceptual	N			
+2026	main	59/3/1	text	15	B	2	VSA	10	First and Second Five Year Plans	Two differences between First and Second Plans	conceptual	N			
+2026	main	59/3/1	text	16	B	2	VSA	13	Emergency 1975 reasons	Two reasons government gave for declaring Emergency	recall	N			
+2026	main	59/3/1	text	17	B	2	VSA	7	Information Technology and globalisation	How IT accelerated globalisation with two examples	conceptual	N			
+2026	main	59/3/1	text	18	B	2	VSA	15	Coalition governments after 2014	Two factors changing nature of coalitions after 2014 elections	conceptual	N			
+2026	main	59/3/1	text	19	C	4	SA	8	Linguistic reorganisation of states	Two government concerns about reorganising states on language	conceptual	N			
+2026	main	59/3/1	text	20	C	4	SA	1	Shock Therapy effects	Four effects of shock therapy after Soviet collapse	recall	N			
+2026	main	59/3/1	text	21	C	4	SA	9	First general elections challenges	Two challenges Election Commission faced before first general election	conceptual	N			chapter inferred
+2026	main	59/3/1	text	22	C	4	SA	4	UN as hope of humanity	Support statement UN great hope for peace and progress, two arguments	conceptual	Y	4	UN reform measures	OR: four measures to make UN more relevant
+2026	main	59/3/1	text	23	C	4	SA	6	Global environmental efforts	Why global environment protection efforts fell short	conceptual	Y	6	Rio Declaration efforts	OR: evaluate efforts toward Rio Declaration by developed and developing countries
+2026	main	59/3/1	text	24	D	4	CASE	11	Afro-Asian unity and NAM	Passage on Bandung Conference, Indonesia freedom, apartheid; leader, year, intention, first NAM summit	recall	N			
+2026	main	59/3/1	text	25	D	4	CASE	2	East Asia cartoon	Cartoon: two East Asian countries, leader shown, meaning of sentence in cartoon	conceptual	N			cartoon image not visible in text; chapter inferred from Visually Impaired substitute (Euro, ARF)
+2026	main	59/3/1	text	26	D	4	SA	12	Map of Indian states	Identify states: Shastri, Kamaraj mid-day meal, Congress minority 1967, non-Congress coalition 1967	diagram/graph	N			map question
+2026	main	59/3/1	text	27	E	6	LA	3	Democracy in Nepal	Sequence of events leading to democracy in Nepal	conceptual	Y	3	Democracy in Bangladesh	OR: events ending military rule and establishing democracy in Bangladesh
+2026	main	59/3/1	text	28	E	6	LA	14	Punjab peace efforts	Efforts of Punjab and Indian governments to foster peace in Punjab	conceptual	Y	14	North-East autonomy demands	OR: factors behind autonomy demands in north-eastern states
+2026	main	59/3/1	text	29	E	6	LA	15	Mandal Commission and OBCs	How Mandal recommendations addressed OBC problems	conceptual	Y	15	Regional parties and coalitions	OR: three grounds regional parties support coalition governments
+2026	main	59/3/1	text	30	E	6	LA	5	External and internal security	Differences between external and internal notions of security	conceptual	Y	5	Non-traditional security	OR: non-traditional notions more comprehensive than traditional, with examples
+2026	main	59/4/1	text	1	A	1	MCQ	3	SAARC membership	Which listed country is not a SAARC member (China)	recall	N			
+2026	main	59/4/1	text	2	A	1	MCQ	3	Maldives multi-party system	Year multi-party system introduced in Maldives	recall	N			
+2026	main	59/4/1	text	3	A	1	MCQ	4	UN organs	Which UN organ is suspended at present (Trusteeship Council)	recall	N			
+2026	main	59/4/1	text	4	A	1	MCQ	4	Chronological order of events	Order World Bank, UN, WTO, IAEA creation	recall	N			
+2026	main	59/4/1	text	5	A	1	AR	6	India and Kyoto Protocol	India ratified Kyoto in 2002; reluctant to join environment efforts	conceptual	N			
+2026	main	59/4/1	text	6	A	1	MCQ	6	Global commons	True statement about global commons	recall	N			
+2026	main	59/4/1	text	7	A	1	MCQ	8	Leaders and facts matching	Match Patel, Bodhchandra Singh, Potti Sriramulu, Nehru with facts	recall	N			
+2026	main	59/4/1	text	8	A	1	MCQ	8	State boundaries and language	Statements on colonial boundaries and linguistic redrawing after independence	conceptual	N			
+2026	main	59/4/1	text	9	A	1	MCQ	9	Communist government in Kerala	State with CPI-led government in 1957 (Kerala)	recall	N			
+2026	main	59/4/1	text	10	A	1	MCQ	9	Rafi Ahmed Kidwai	Party Rafi Ahmed Kidwai belonged to	recall	N			
+2026	main	59/4/1	text	11	A	1	MCQ	10	NITI Aayog	Full form of NITI	recall	N			
+2026	main	59/4/1	text	12	A	1	MCQ	10	Second Five Year Plan	Focus of Second Plan (heavy industries)	recall	N			
+2026	main	59/4/1	text	13	B	2	VSA	2	European Union economy	How EU economy can threaten US economy	conceptual	N			
+2026	main	59/4/1	text	14	B	2	VSA	6	Global commons	Name any four global commons	recall	N			
+2026	main	59/4/1	text	15	B	2	VSA	6	Water as resource	Justify water is crucial to global politics with one example	conceptual	N			
+2026	main	59/4/1	text	16	B	2	VSA	9	CPI abandons violent revolution	Why CPI gave up violent revolution in 1951	conceptual	N			
+2026	main	59/4/1	text	17	B	2	VSA	11	Asian and Afro-Asian unity	Two steps taken by India for Afro-Asian unity	recall	N			
+2026	main	59/4/1	text	18	B	2	VSA	15	Problems of Indian politics post-1989	Two major problems of Indian politics from 1989	conceptual	N			question text partly lost in extraction
+2026	main	59/4/1	text	19	C	4	SA	11	India-China relations	Analyse India-China relations since independence	conceptual	N			
+2026	main	59/4/1	text	20	C	4	SA	3	Sri Lanka ethnic conflict	Reasons for ethnic conflict in Sri Lanka and impact on India	conceptual	Y	3	India-Nepal relations	OR: four reasons for good Nepal-India relations
+2026	main	59/4/1	text	21	C	4	SA	7	Flows in globalisation	Show ideas, capital, commodities, people flows drive globalisation, with examples	conceptual	N			
+2026	main	59/4/1	text	22	C	4	SA	8	Partition of British India	Four consequences of partition	recall	Y	8	Partition problems	OR: four problems in process of partition
+2026	main	59/4/1	text	23	C	4	SA	13	Emergency opposition control	Four steps government took to control opposition to Emergency	recall	N			
+2026	main	59/4/1	text	24	D	4	CASE	11	India-China relations passage	Passage: Tibet annexation year, Dalai Lama, Panchsheel, cause of 1962 invasion	recall	N			
+2026	main	59/4/1	text	25	D	4	SA	12	Map of Indian states	Identify states: Indira 1971 seat, Annadurai, Aya Ram Gaya Ram, Karpoori Thakur	diagram/graph	N			map question; chapter inferred
+2026	main	59/4/1	text	26	D	4	CASE	4	UN cartoon	Cartoon with UN logo: country represented, missing element, message	conceptual	N			cartoon image not visible in text
+2026	main	59/4/1	text	27	E	6	LA	1	Shock Therapy painful transition	Three reasons Shock Therapy was painful	conceptual	Y	1	Disintegration of Soviet Union	OR: four reasons for Soviet disintegration
+2026	main	59/4/1	text	28	E	6	LA	5	Human security	Analyse non-traditional security as human security	conceptual	Y	5	India and non-traditional security	OR: India prioritised non-traditional security in last two decades, with examples
+2026	main	59/4/1	text	29	E	6	LA	14	Punjab dissatisfaction and violence	Three developments in Punjab causing dissatisfaction and violence	conceptual	Y	14	Addressing regional movements	OR: three measures by Union government for regional demands
+2026	main	59/4/1	text	30	E	6	LA	15	1990s political happenings	Four major political happenings of 1990s with wide impact	conceptual	Y	15	Consensus among parties	OR: four issues of broad agreement among parties
+2026	main	59/5/1	text	1	A	1	MCQ	1	Soviet republics	Which listed country was not a Soviet republic (Afghanistan)	recall	N			
+2026	main	59/5/1	text	2	A	1	MCQ	1	Gorbachev	General Secretary of Soviet Communist Party in 1985	recall	N			
+2026	main	59/5/1	text	3	A	1	AR	3	Nepal pro-democracy protests 2006	April 2006 protests; king abolished parliament in 2002	conceptual	N			
+2026	main	59/5/1	text	4	A	1	MCQ	3	South Asian leaders and countries	Match Zia-ul-Haq, Ziaur Rahman, Rajapaksa, Seven Party Alliance with countries	recall	N			
+2026	main	59/5/1	text	5	A	1	MCQ	5	SALT treaty	Correct full form of SALT	recall	N			
+2026	main	59/5/1	text	6	A	1	MCQ	5	New sources of threat	Which is not a new source of threat (war)	recall	N			
+2026	main	59/5/1	text	7	A	1	MCQ	8	Two-nation theory	Who advanced the Two-nation theory (Muslim League)	recall	N			
+2026	main	59/5/1	text	8	A	1	AR	8	Partition violence	Killings on both sides in 1947; planned population transfer failed	conceptual	N			
+2026	main	59/5/1	text	9	A	1	MCQ	10	NITI Aayog	Date NITI Aayog came into existence	recall	N			
+2026	main	59/5/1	text	10	A	1	MCQ	10	Planning chronology	Order Bombay Plan, Planning Commission, K.N. Raj plan, Mahalanobis plan	recall	N			
+2026	main	59/5/1	text	11	A	1	MCQ	15	Mandal Commission implementation	Government that implemented Mandal recommendations (National Front)	recall	N			
+2026	main	59/5/1	text	12	A	1	MCQ	15	BJP ideology	Party with Gandhian Socialism and cultural nationalism	recall	N			
+2026	main	59/5/1	text	13	B	2	VSA	4	Principal organs of UN	Name four principal organs of UN	recall	N			
+2026	main	59/5/1	text	14	B	2	VSA	7	Meaning of globalisation	Explain meaning of globalisation	recall	N			
+2026	main	59/5/1	text	15	B	2	VSA	7	Resistance to globalisation in India	Two reasons for resistance to globalisation in India	conceptual	N			
+2026	main	59/5/1	text	16	B	2	VSA	9	Jana Sangh ideology	Ideology distinguishing Jana Sangh from other parties	conceptual	N			
+2026	main	59/5/1	text	17	B	2	VSA	9	Congress as social coalition	Two features of Congress as social and ideological coalition	conceptual	N			
+2026	main	59/5/1	text	18	B	2	VSA	15	Mandal Commission consequences	Two immediate consequences of implementing Mandal in 1990	conceptual	N			
+2026	main	59/5/1	text	19	C	4	SA	1	Indo-Russian relations	Support: Indo-Russian ties rest on trust, four examples	conceptual	Y	1	Soviet system welfare	OR: support that Soviet system ensured people welfare, four examples
+2026	main	59/5/1	text	20	C	4	SA	1	Post-Cold War changes	Four changes in world after end of Cold War	conceptual	N			
+2026	main	59/5/1	text	21	C	4	SA	5	Responses to threat of war	Four choices a state has when threatened by war	recall	N			
+2026	main	59/5/1	text	22	C	4	SA	12	Congress split after 1967	Two reasons for Congress split after 1967 elections	conceptual	Y	12	Indira Gandhi popularity before 1971	OR: four reasons for Indira popularity before fifth general elections
+2026	main	59/5/1	text	23	C	4	SA	13	Necessity of Emergency	Was 1975 Emergency necessary; two arguments	conceptual	N			
+2026	main	59/5/1	text	24	D	4	CASE	15	End of Congress dominance 1989	Passage: setback year, first coalition 1989, party never in state government, largest party	recall	N			
+2026	main	59/5/1	text	25	D	4	SA	8	Map of Indian states	Identify states: partitioned state, created 1966, Patel home state, Bodhchandra Singh state	diagram/graph	N			map question
+2026	main	59/5/1	text	26	D	4	CASE	3	Musharraf cartoon	Cartoon on President and General Musharraf: messages of three lines and overall point on Pakistan politics	conceptual	N			
+2026	main	59/5/1	text	27	E	6	LA	2	China economic decisions	Four decisions of Chinese leadership behind economic rise	conceptual	Y	2	European Union influence	OR: four reasons EU is influential regional organisation
+2026	main	59/5/1	text	28	E	6	LA	6	Common but differentiated responsibilities	Explain CBDR concept for environment health	conceptual	Y	6	India steps against degradation	OR: four steps by India to save environment
+2026	main	59/5/1	text	29	E	6	LA	11	India-China strained relations	Three reasons for strained India-China relations	conceptual	Y	11	India nuclear policy	OR: three features of India nuclear policy
+2026	main	59/5/1	text	30	E	6	LA	14	Regional aspirations and democracy	Support: regional demands part of democratic politics, three examples	conceptual	Y	14	Unity in diversity	OR: three measures to strengthen unity in diversity; also 8
+2026	compartment	59/7/1	text	1	A	1	MCQ	2	European Union symbols	Number of stars on EU flag	recall	N			options not seen
+2026	compartment	59/7/1	text	2	A	1	MCQ	2	ASEAN membership	Country not an ASEAN member (Sri Lanka)	recall	N			
+2026	compartment	59/7/1	text	3	A	1	MCQ	3	Chronological order of South Asian events	Order Musharraf presidency, Bangladesh creation, Nepal democracy, LTTE defeat	recall	N			
+2026	compartment	59/7/1	text	4	A	1	AR	3	Nepal monarchy and parliament	King forced to restore House dissolved 2002; Nepal Hindu kingdom	conceptual	N			
+2026	compartment	59/7/1	text	5	A	1	MCQ	1	Events and years matching	Match Berlin Wall, Indo-Russia agreement, Afghan invasion, USSR disintegration with years	recall	N			
+2026	compartment	59/7/1	text	6	A	1	MCQ	1	Shock Therapy	Name of transition in Russia from socialism to capitalism	recall	N			
+2026	compartment	59/7/1	text	7	A	1	MCQ	9	Bharatiya Jana Sangh founder	Founder of Bharatiya Jana Sangh	recall	N			
+2026	compartment	59/7/1	text	8	A	1	MCQ	9	Communist leader from Kerala	Communist leader from Kerala MP in 1952 (A.K. Gopalan)	recall	N			
+2026	compartment	59/7/1	text	9	A	1	MCQ	10	Bombay Plan	Plan drafted by industrialists in 1944	recall	N			
+2026	compartment	59/7/1	text	10	A	1	MCQ	10	Early planning ideas	Which idea was never part of early planning (capitalism)	recall	N			
+2026	compartment	59/7/1	text	11	A	1	MCQ	15	Governments and policies matching	Match 2019 government, Mandal implementation, Gandhian Socialism, economic reforms	recall	N			
+2026	compartment	59/7/1	text	12	A	1	MCQ	15	Longest-serving Prime Minister	PM with longest tenure among options	recall	N			chapter inferred
+2026	compartment	59/7/1	text	13	B	2	VSA	3	South Asian countries	Name four countries of South Asia	recall	N			
+2026	compartment	59/7/1	text	14	B	2	VSA	3	Sri Lanka ethnic conflict	Two reasons for ethnic conflict in Sri Lanka	conceptual	N			
+2026	compartment	59/7/1	text	15	B	2	VSA	6	Kyoto Protocol	Explain meaning of Kyoto Protocol	recall	N			
+2026	compartment	59/7/1	text	16	B	2	VSA	9	Congress dominance nature	Nature of Congress dominance in early years	conceptual	N			
+2026	compartment	59/7/1	text	17	B	2	VSA	11	Foreign policy principles	Two principles of Indian foreign policy	recall	N			
+2026	compartment	59/7/1	text	18	B	2	VSA	14	Rajiv Gandhi-Longowal Accord	Two provisions of Punjab Accord	recall	N			
+2026	compartment	59/7/1	text	19	C	4	SA	6	Global environmental concerns	Four environmental concerns in global politics	recall	Y	6	Rio Summit outcomes	OR: two outcomes of 1992 Rio Summit
+2026	compartment	59/7/1	text	20	C	4	SA	7	Resistance to globalisation	Two reasons for resistance to globalisation in India	conceptual	N			
+2026	compartment	59/7/1	text	21	C	4	SA	1	Shock Therapy consequences	Four consequences of shock therapy	recall	N			
+2026	compartment	59/7/1	text	22	C	4	SA	12	Congress split consequences	Two consequences of Congress split	conceptual	Y	12	Indira Gandhi popularity after 1971	OR: two reasons for Indira popularity after 1971 elections; split year partly lost in extraction
+2026	compartment	59/7/1	text	23	C	4	SA	13	Janata Party instability	Reasons Janata Party failed to give stable government after 1977	conceptual	N			
+2026	compartment	59/7/1	text	24	D	4	CASE	11	Nehru foreign policy	Passage on Nehru foreign policy: first Foreign Minister, non-principle, pro-US party, first NAM summit city	recall	N			
+2026	compartment	59/7/1	text	25	D	4	SA	14	Map of Indian states	Identify states: Dravidian movement, Longowal, Sikkim leader, Laldenga secession	diagram/graph	N			map question
+2026	compartment	59/7/1	text	26	D	4	CASE	2	China wall and dragon cartoon	Cartoon: country shown by wall and dragon, dragon expression, message	conceptual	N			cartoon image not visible in text
+2026	compartment	59/7/1	text	27	E	6	LA	4	UNSC membership qualifications	Four qualifications for new UNSC member	conceptual	Y	4	UN reforms	OR: four reforms for effective UN
+2026	compartment	59/7/1	text	28	E	6	LA	5	Human security	Non-traditional security is all about human security	conceptual	Y	5	India security strategy	OR: four components of India present security strategy
+2026	compartment	59/7/1	text	29	E	6	LA	8	Challenges after independence	Three challenges India faced just after independence	conceptual	Y	8	Integration of princely states	OR: process and approach to integrate princely states
+2026	compartment	59/7/1	text	30	E	6	LA	15	Rise of OBCs	Three reasons for political rise of OBCs	conceptual	Y	15	Rise of BJP	OR: three reasons for political rise of BJP

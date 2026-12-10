@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MAH-AAC-CET (BFA\, Maharashtra) dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aaccet-exam-exam-20270411@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:MAH-AAC-CET (BFA\, Maharashtra): exam (Reported)
+DESCRIPTION:11 Apr 2027 (tentative\; reported from CET Cell's 16 Nov 2026 
+ press release). Reported date: confirm on the official website. https://c
+ etcell.mahacet.org Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MAH-AAC-CET (BFA\, Maharashtra): exam (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MAH-AAC-CET (BFA\, Maharashtra): exam (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

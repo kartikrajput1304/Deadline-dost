@@ -1,0 +1,847 @@
+{
+ "id": "physics",
+ "name": "Physics",
+ "code": "042",
+ "syllabus": {
+  "label": "CBSE Physics syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Physics_SrSec_2025-26.pdf"
+ },
+ "units": [
+  {
+   "id": "I",
+   "name": "Electrostatics",
+   "ch": [
+    1,
+    2
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 9.6,
+    "2024": 10.4,
+    "2025": 9,
+    "2026": 10.4
+   }
+  },
+  {
+   "id": "II",
+   "name": "Current Electricity",
+   "ch": [
+    3
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 6.6,
+    "2024": 5.8,
+    "2025": 7.2,
+    "2026": 6.4
+   }
+  },
+  {
+   "id": "III",
+   "name": "Magnetic Effects & Magnetism",
+   "ch": [
+    4,
+    5
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 8,
+    "2024": 8.8,
+    "2025": 9,
+    "2026": 7.2
+   }
+  },
+  {
+   "id": "IV",
+   "name": "EMI & AC",
+   "ch": [
+    6,
+    7
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 9.4,
+    "2024": 8.4,
+    "2025": 8,
+    "2026": 9.2
+   }
+  },
+  {
+   "id": "V",
+   "name": "EM Waves",
+   "ch": [
+    8
+   ],
+   "avg": {
+    "2022": 2.4,
+    "2023": 3,
+    "2024": 4,
+    "2025": 3.5,
+    "2026": 3.6
+   }
+  },
+  {
+   "id": "VI",
+   "name": "Optics",
+   "ch": [
+    9,
+    10
+   ],
+   "avg": {
+    "2022": 14.6,
+    "2023": 14.6,
+    "2024": 14,
+    "2025": 14,
+    "2026": 14.4
+   }
+  },
+  {
+   "id": "VII",
+   "name": "Dual Nature",
+   "ch": [
+    11
+   ],
+   "avg": {
+    "2022": 3,
+    "2023": 4.4,
+    "2024": 4.4,
+    "2025": 5.7,
+    "2026": 5.4
+   }
+  },
+  {
+   "id": "VIII",
+   "name": "Atoms & Nuclei",
+   "ch": [
+    12,
+    13
+   ],
+   "avg": {
+    "2022": 8,
+    "2023": 7.6,
+    "2024": 7.4,
+    "2025": 6.5,
+    "2026": 6.6
+   }
+  },
+  {
+   "id": "IX",
+   "name": "Electronic Devices",
+   "ch": [
+    14
+   ],
+   "avg": {
+    "2022": 7,
+    "2023": 6.8,
+    "2024": 6.8,
+    "2025": 7,
+    "2026": 6.8
+   }
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "I",
+    "II"
+   ],
+   "marks": 16
+  },
+  {
+   "units": [
+    "III",
+    "IV"
+   ],
+   "marks": 17
+  },
+  {
+   "units": [
+    "V",
+    "VI"
+   ],
+   "marks": 18
+  },
+  {
+   "units": [
+    "VII",
+    "VIII"
+   ],
+   "marks": 12
+  },
+  {
+   "units": [
+    "IX"
+   ],
+   "marks": 7
+  }
+ ],
+ "chapters": {
+  "1": "Electric Charges & Fields",
+  "2": "Electrostatic Potential & Capacitance",
+  "3": "Current Electricity",
+  "4": "Moving Charges & Magnetism",
+  "5": "Magnetism & Matter",
+  "6": "Electromagnetic Induction",
+  "7": "Alternating Current",
+  "8": "Electromagnetic Waves",
+  "9": "Ray Optics & Optical Instruments",
+  "10": "Wave Optics",
+  "11": "Dual Nature of Radiation & Matter",
+  "12": "Atoms",
+  "13": "Nuclei",
+  "14": "Semiconductor Electronics"
+ },
+ "chAvg": {
+  "0": {
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0.2,
+   "2026": 0
+  },
+  "1": {
+   "2022": 0,
+   "2023": 5.8,
+   "2024": 2.4,
+   "2025": 1.5,
+   "2026": 3
+  },
+  "2": {
+   "2022": 0,
+   "2023": 3.8,
+   "2024": 8,
+   "2025": 7.5,
+   "2026": 7.4
+  },
+  "3": {
+   "2022": 0,
+   "2023": 6.6,
+   "2024": 5.8,
+   "2025": 7.2,
+   "2026": 6.4
+  },
+  "4": {
+   "2022": 0,
+   "2023": 6.6,
+   "2024": 8.4,
+   "2025": 8.3,
+   "2026": 6.6
+  },
+  "5": {
+   "2022": 0,
+   "2023": 1.4,
+   "2024": 0.4,
+   "2025": 0.7,
+   "2026": 0.6
+  },
+  "6": {
+   "2022": 0,
+   "2023": 5.4,
+   "2024": 3.2,
+   "2025": 5.7,
+   "2026": 4.6
+  },
+  "7": {
+   "2022": 0,
+   "2023": 4,
+   "2024": 5.2,
+   "2025": 2.3,
+   "2026": 4.6
+  },
+  "8": {
+   "2022": 2.4,
+   "2023": 3,
+   "2024": 4,
+   "2025": 3.5,
+   "2026": 3.6
+  },
+  "9": {
+   "2022": 9,
+   "2023": 7.4,
+   "2024": 10.2,
+   "2025": 10,
+   "2026": 9.4
+  },
+  "10": {
+   "2022": 5.6,
+   "2023": 7.2,
+   "2024": 3.8,
+   "2025": 4,
+   "2026": 5
+  },
+  "11": {
+   "2022": 3,
+   "2023": 4.4,
+   "2024": 4.4,
+   "2025": 5.7,
+   "2026": 5.4
+  },
+  "12": {
+   "2022": 5.2,
+   "2023": 4,
+   "2024": 5,
+   "2025": 3.2,
+   "2026": 2.2
+  },
+  "13": {
+   "2022": 2.8,
+   "2023": 3.6,
+   "2024": 2.4,
+   "2025": 3.3,
+   "2026": 4.4
+  },
+  "14": {
+   "2022": 7,
+   "2023": 6.8,
+   "2024": 6.8,
+   "2025": 7,
+   "2026": 6.8
+  }
+ },
+ "topics": [
+  {
+   "name": "Energy bands; conductors, insulators, semiconductors",
+   "ch": 14,
+   "years": 4,
+   "papers": 13,
+   "recent": 9,
+   "avg": 0.8
+  },
+  {
+   "name": "Rutherford alpha-scattering, distance of closest approach",
+   "ch": 12,
+   "years": 5,
+   "papers": 21,
+   "recent": 12,
+   "avg": 0.9
+  },
+  {
+   "name": "Photoelectric effect / Einstein equation, graphs",
+   "ch": 11,
+   "years": 5,
+   "papers": 30,
+   "recent": 21,
+   "avg": 3.2
+  },
+  {
+   "name": "Rectifiers (half/full wave)",
+   "ch": 14,
+   "years": 5,
+   "papers": 18,
+   "recent": 12,
+   "avg": 1.2
+  },
+  {
+   "name": "Refraction at a spherical surface",
+   "ch": 9,
+   "years": 5,
+   "papers": 9,
+   "recent": 5,
+   "avg": 0.4
+  },
+  {
+   "name": "Fission, fusion, Q-value",
+   "ch": 13,
+   "years": 5,
+   "papers": 13,
+   "recent": 7,
+   "avg": 0.9
+  },
+  {
+   "name": "Total internal reflection / critical angle",
+   "ch": 9,
+   "years": 5,
+   "papers": 20,
+   "recent": 14,
+   "avg": 1.9
+  },
+  {
+   "name": "Single-slit diffraction",
+   "ch": 10,
+   "years": 5,
+   "papers": 17,
+   "recent": 10,
+   "avg": 1.2
+  },
+  {
+   "name": "Lenses: lens maker, thin lens, combinations",
+   "ch": 9,
+   "years": 5,
+   "papers": 26,
+   "recent": 17,
+   "avg": 2.5
+  },
+  {
+   "name": "Optoelectronic devices (LED, solar cell, photodiode)",
+   "ch": 14,
+   "years": 1,
+   "papers": 4,
+   "recent": 0,
+   "avg": 0
+  },
+  {
+   "name": "Interference / Young's double slit (fringes, intensity)",
+   "ch": 10,
+   "years": 5,
+   "papers": 28,
+   "recent": 19,
+   "avg": 2.7
+  },
+  {
+   "name": "Prism: deviation, minimum deviation",
+   "ch": 9,
+   "years": 5,
+   "papers": 13,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "p-n junction: formation, biasing, I-V",
+   "ch": 14,
+   "years": 5,
+   "papers": 28,
+   "recent": 19,
+   "avg": 3.4
+  },
+  {
+   "name": "EM wave properties",
+   "ch": 8,
+   "years": 5,
+   "papers": 18,
+   "recent": 12,
+   "avg": 1
+  },
+  {
+   "name": "EM spectrum: identify waves, uses, order",
+   "ch": 8,
+   "years": 5,
+   "papers": 23,
+   "recent": 16,
+   "avg": 1.7
+  },
+  {
+   "name": "Microscope & telescope",
+   "ch": 9,
+   "years": 5,
+   "papers": 25,
+   "recent": 16,
+   "avg": 2
+  },
+  {
+   "name": "Bohr model: radius, energy, angular momentum",
+   "ch": 12,
+   "years": 5,
+   "papers": 23,
+   "recent": 17,
+   "avg": 1.9
+  },
+  {
+   "name": "Binding energy per nucleon, mass defect",
+   "ch": 13,
+   "years": 5,
+   "papers": 15,
+   "recent": 13,
+   "avg": 1.2
+  },
+  {
+   "name": "de Broglie wavelength",
+   "ch": 11,
+   "years": 5,
+   "papers": 20,
+   "recent": 13,
+   "avg": 1.3
+  },
+  {
+   "name": "Intrinsic & doped semiconductors, carrier concentration",
+   "ch": 14,
+   "years": 5,
+   "papers": 20,
+   "recent": 18,
+   "avg": 1.5
+  },
+  {
+   "name": "Isotopes isobars",
+   "ch": 13,
+   "years": 1,
+   "papers": 1,
+   "recent": 0,
+   "avg": 0
+  },
+  {
+   "name": "Hydrogen spectrum (series, lines)",
+   "ch": 12,
+   "years": 5,
+   "papers": 15,
+   "recent": 13,
+   "avg": 0.8
+  },
+  {
+   "name": "Huygens' principle (wavefronts)",
+   "ch": 10,
+   "years": 5,
+   "papers": 16,
+   "recent": 11,
+   "avg": 1
+  },
+  {
+   "name": "Photon energy and momentum",
+   "ch": 11,
+   "years": 5,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.5
+  },
+  {
+   "name": "Electric dipole: field, potential, torque, PE",
+   "ch": 1,
+   "years": 4,
+   "papers": 14,
+   "recent": 13,
+   "avg": 2
+  },
+  {
+   "name": "Resistivity and its temperature dependence",
+   "ch": 3,
+   "years": 4,
+   "papers": 10,
+   "recent": 9,
+   "avg": 0.5
+  },
+  {
+   "name": "Cells: emf, internal resistance, combinations",
+   "ch": 3,
+   "years": 4,
+   "papers": 16,
+   "recent": 14,
+   "avg": 1.1
+  },
+  {
+   "name": "Drift velocity, current density, I = neAv_d",
+   "ch": 3,
+   "years": 4,
+   "papers": 22,
+   "recent": 18,
+   "avg": 2
+  },
+  {
+   "name": "Magnetic materials (dia/para/ferro), bar magnet",
+   "ch": 5,
+   "years": 4,
+   "papers": 12,
+   "recent": 10,
+   "avg": 0.5
+  },
+  {
+   "name": "AC generator, emf in a rotating coil",
+   "ch": 6,
+   "years": 4,
+   "papers": 12,
+   "recent": 9,
+   "avg": 0.7
+  },
+  {
+   "name": "Faraday's law, motional emf, flux",
+   "ch": 6,
+   "years": 4,
+   "papers": 16,
+   "recent": 12,
+   "avg": 0.9
+  },
+  {
+   "name": "Displacement current",
+   "ch": 8,
+   "years": 4,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "Mirror formula, magnification",
+   "ch": 9,
+   "years": 4,
+   "papers": 9,
+   "recent": 9,
+   "avg": 1
+  },
+  {
+   "name": "Nuclear size and density",
+   "ch": 13,
+   "years": 4,
+   "papers": 10,
+   "recent": 9,
+   "avg": 0.6
+  },
+  {
+   "name": "Charged particle in a magnetic field (path, radius, cyclotron)",
+   "ch": 4,
+   "years": 4,
+   "papers": 19,
+   "recent": 15,
+   "avg": 1.6
+  },
+  {
+   "name": "Electrostatic potential, equipotentials, E-V relation",
+   "ch": 2,
+   "years": 4,
+   "papers": 13,
+   "recent": 11,
+   "avg": 1.7
+  },
+  {
+   "name": "AC circuits: reactance, series LCR, phasors, resonance, power",
+   "ch": 7,
+   "years": 4,
+   "papers": 23,
+   "recent": 19,
+   "avg": 3.1
+  },
+  {
+   "name": "Self / mutual inductance",
+   "ch": 6,
+   "years": 4,
+   "papers": 20,
+   "recent": 18,
+   "avg": 2.4
+  },
+  {
+   "name": "Coulomb's law, superposition, field of charge distributions",
+   "ch": 1,
+   "years": 4,
+   "papers": 14,
+   "recent": 11,
+   "avg": 1.2
+  },
+  {
+   "name": "Biot-Savart law (loop, wire, current element)",
+   "ch": 4,
+   "years": 4,
+   "papers": 12,
+   "recent": 11,
+   "avg": 1.4
+  },
+  {
+   "name": "Force between parallel currents",
+   "ch": 4,
+   "years": 4,
+   "papers": 12,
+   "recent": 11,
+   "avg": 1.1
+  },
+  {
+   "name": "Kirchhoff's rules (network problems)",
+   "ch": 3,
+   "years": 4,
+   "papers": 13,
+   "recent": 11,
+   "avg": 1.4
+  },
+  {
+   "name": "Ampere's circuital law (wire, solenoid)",
+   "ch": 4,
+   "years": 4,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.1
+  },
+  {
+   "name": "AC: rms/peak values, waveforms",
+   "ch": 7,
+   "years": 3,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.3
+  },
+  {
+   "name": "Current loop / magnetic dipole: moment, torque",
+   "ch": 4,
+   "years": 4,
+   "papers": 17,
+   "recent": 14,
+   "avg": 1.5
+  },
+  {
+   "name": "Gauss's law (sheet, shell, line, flux)",
+   "ch": 1,
+   "years": 4,
+   "papers": 17,
+   "recent": 13,
+   "avg": 0.8
+  },
+  {
+   "name": "Capacitors: energy, dielectric, combinations",
+   "ch": 2,
+   "years": 4,
+   "papers": 23,
+   "recent": 19,
+   "avg": 3.2
+  },
+  {
+   "name": "Moving coil galvanometer; conversion to ammeter/voltmeter",
+   "ch": 4,
+   "years": 4,
+   "papers": 18,
+   "recent": 15,
+   "avg": 1.8
+  },
+  {
+   "name": "Electric power and heating",
+   "ch": 3,
+   "years": 4,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.5
+  },
+  {
+   "name": "Refraction at a plane surface, apparent depth",
+   "ch": 9,
+   "years": 4,
+   "papers": 8,
+   "recent": 5,
+   "avg": 0.5
+  },
+  {
+   "name": "Potential energy of a system of charges",
+   "ch": 2,
+   "years": 4,
+   "papers": 9,
+   "recent": 6,
+   "avg": 0.5
+  },
+  {
+   "name": "Lenz's law",
+   "ch": 6,
+   "years": 4,
+   "papers": 12,
+   "recent": 11,
+   "avg": 1.2
+  },
+  {
+   "name": "Nuclear force, PE vs separation",
+   "ch": 13,
+   "years": 4,
+   "papers": 9,
+   "recent": 7,
+   "avg": 0.5
+  },
+  {
+   "name": "Resistor combinations",
+   "ch": 3,
+   "years": 2,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.4
+  },
+  {
+   "name": "Force on a current-carrying conductor",
+   "ch": 4,
+   "years": 3,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.2
+  },
+  {
+   "name": "Wheatstone bridge / meter bridge",
+   "ch": 3,
+   "years": 2,
+   "papers": 5,
+   "recent": 5,
+   "avg": 0.3
+  },
+  {
+   "name": "Transformer",
+   "ch": 7,
+   "years": 3,
+   "papers": 9,
+   "recent": 7,
+   "avg": 0.1
+  },
+  {
+   "name": "Charge moving in a uniform electric field",
+   "ch": 1,
+   "years": 3,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.5
+  },
+  {
+   "name": "Magnetic field straight wire direction",
+   "ch": 4,
+   "years": 2,
+   "papers": 2,
+   "recent": 2,
+   "avg": 0.1
+  },
+  {
+   "name": "Isotopes isobars isotones",
+   "ch": 13,
+   "years": 1,
+   "papers": 1,
+   "recent": 0,
+   "avg": 0
+  },
+  {
+   "name": "Nuclear mass of alpha particle",
+   "ch": 13,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0.1
+  },
+  {
+   "name": "X-ray production",
+   "ch": 0,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Nuclear composition isotopes isotones",
+   "ch": 13,
+   "years": 2,
+   "papers": 2,
+   "recent": 2,
+   "avg": 0.1
+  },
+  {
+   "name": "Ohm law circuit potential difference",
+   "ch": 3,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0.1
+  },
+  {
+   "name": "Current due to revolving charge",
+   "ch": 3,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Ammeter voltmeter resistance measurement",
+   "ch": 3,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0.2
+  },
+  {
+   "name": "Ohm law limitations",
+   "ch": 2,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Beta decay neutron",
+   "ch": 13,
+   "years": 1,
+   "papers": 1,
+   "recent": 0,
+   "avg": 0
+  }
+ ]
+}

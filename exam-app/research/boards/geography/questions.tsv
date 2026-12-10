@@ -1,0 +1,811 @@
+year	exam	paper_code	source	q_no	section	marks	type	chapter	concept	gist	nature	choice	or_chapter	or_concept	flag
+2023	main	64/1/1	text	1	A	1	MCQ	2	Economic factors of population distribution	Which one is an economic factor affecting world population distribution (urbanization)	recall	N			
+2023	main	64/1/1	text	2	A	1	MCQ	3	Approaches to human development	ILO approach to human development stressed which aspect (basic need)	recall	N			English stem damaged in text; read from options and marking scheme
+2023	main	64/1/1	text	3	A	1	MCQ	2	Family planning objectives	Choose correct objectives of family planning from four statements (control birth rate, spacing, women health)	recall	N			chapter inferred from textbook page 15 in marking scheme
+2023	main	64/1/1	text	4	A	1	MCQ	4	Market gardening	Truck farming is related to which production (vegetables)	recall	N			English stem damaged; answer from marking scheme and options
+2023	main	64/1/1	text	5	A	1	MCQ	4	Dairy farming regions	Region of commercial dairy farming (North Western Europe)	recall	N			English stem damaged; answer from marking scheme
+2023	main	64/1/1	text	6	A	1	MCQ	4	Mixed farming	Fodder crops are an important part of which type of agriculture (mixed)	recall	N			
+2023	main	64/1/1	text	7	A	1	MCQ	3	HDI ranking	Which country has highest HDI rank among Germany, Sweden, Australia, Denmark	recall	N			
+2023	main	64/1/1	text	8	A	1	MCQ	7	Internet and telecommunication	Two statements on digitisation merging telecom with computers into Internet; judge both and link	conceptual	N			
+2023	main	64/1/1	text	9	A	1	MCQ	2	Push and pull factors of migration	Identify the push factor of migration (natural disasters)	recall	N			
+2023	main	64/1/1	text	10	A	1	MCQ	9	Population growth rate by state	State with highest growth rate 2001-2011 among Manipur, Nagaland, Mizoram, Sikkim	recall	N			
+2023	main	64/1/1	text	11	A	1	MCQ	9	Language families of India	Order language families by number of speakers (Indo-European, Dravidian, Austric, Sino-Tibetan)	recall	N			
+2023	main	64/1/1	text	12	A	1	MCQ	11	Common property resources	Pick which village resources are common property (water bodies, pasture)	recall	N			
+2023	main	64/1/1	text	13	A	1	MCQ	16	Sea ports of India	Port designed for petroleum products and fertilizers (Kandla)	recall	N			
+2023	main	64/1/1	text	14	A	1	MCQ	15	Railway zones	Match railway zones with headquarters (North Central, East Central, West Central, South Central)	recall	N			
+2023	main	64/1/1	text	15	A	1	MCQ	9	Migration remittances	Case on a migrant welder from Odisha: meaning of remittance (money sent by migrants)	recall	N			case Q15-17 separate 1-mark rows; chapter assumed 9 (migration in India)
+2023	main	64/1/1	text	16	A	1	MCQ	9	Rural-urban migration causes	Main cause of rural-urban migration in India (employment)	recall	N			Hindi/English mixed in text; from case passage
+2023	main	64/1/1	text	17	A	1	MCQ	9	Consequences of migration	Demographic consequence of rural-urban migration (age and sex imbalance)	conceptual	N			
+2023	main	64/1/1	text	18	B	3	CASE	6	Tertiary activities passage	Passage on service sector: difference from secondary, link to production and exchange, name two tertiary activities	conceptual	N			Visually impaired alternative not counted
+2023	main	64/1/1	text	19	B	3	CASE	10	Urbanisation trends table	Table of India towns, urban population, share and decadal growth 1901-2011: peak growth year, 2001 population, rise in towns	numerical	N			Visually impaired alternative (three features of urban settlements) not counted
+2023	main	64/1/1	text	20	C	3	SA	1	Naturalisation of humans	Evaluate statement that technology developed after humans understood nature's laws (naturalisation)	conceptual	Y	1	Humanisation of nature	OR: humanisation of nature
+2023	main	64/1/1	text	21	C	3	SA	9	Population explosion India	Why phase III 1951-81 is called population explosion; three arguments	conceptual	N			
+2023	main	64/1/1	text	22	C	3	SA	11	National Mission for Sustainable Agriculture	Objectives of NMSA in Indian agriculture	recall	N			
+2023	main	64/1/1	text	23	C	3	SA	13	Mineral belts of India	Characteristics of South-Western plateau mineral belt	recall	Y	13	Mineral belts of India	OR: North-Western belt
+2023	main	64/1/1	text	24	D	5	LA	5	Industrial location factors	Analyse five factors affecting location of industries in the world	conceptual	Y	5	Classification of industries	OR: classification by raw material into five heads
+2023	main	64/1/1	text	25	D	5	LA	7	Pipeline transport	Justify that pipelines widely used for liquids and gases	conceptual	N			
+2023	main	64/1/1	text	26	D	5	LA	8	Types of international trade	Define international trade; describe bilateral and multilateral trade	recall	N			
+2023	main	64/1/1	text	27	D	5	LA	14	Indira Gandhi Canal command area	Evaluate need for ecological sustainability measures in the command area	conceptual	N			
+2023	main	64/1/1	text	28	D	5	LA	15	Road network India	Support statement India has one of the largest road networks	conceptual	Y	15	Indian Railways network	OR: Indian Railways among longest networks
+2023	main	64/1/1	text	29	E	5	LA	18	World map identification	Identify five of seven: largest African country, grain farming area, seaport, canal, airport, Perth terminus, largest S American country (map)	diagram/graph	N			map work, no chapter
+2023	main	64/1/1	text	30	E	5	LA	19	India map locating	Locate five of seven: densest state, easternmost million city, cotton state, UP refinery, TN coal, Odisha port, Punjab airport (map)	diagram/graph	N			map work, no chapter
+2022	main	64/2/1	text	1	A	2	VSA	5	Industrial location factors	Why access to transport and communication matters for industries	conceptual	N			
+2022	main	64/2/1	text	2	A	2	VSA	6	Rural marketing centres	Explain that rural marketing centres serve nearby settlements	conceptual	N			
+2022	main	64/2/1	text	3	A	2	VSA	13	Mineral belts of India	Four features of the North-Western mineral belt	recall	Y	13	Metallic minerals	OR: four characteristics of metallic minerals
+2022	main	64/2/1	text	4	B	3	CASE	14	Bharmaur tribal development	Source on Integrated Tribal Development Project: two priorities, effect on Gaddi life, why pastoralism declining	conceptual	N			
+2022	main	64/2/1	text	5	C	3	SA	6	Tertiary activities	Why more workers in services in developed countries; examples	conceptual	N			
+2022	main	64/2/1	text	6	C	3	SA	5	Concentration of manufacturing	Support statement that modern manufacturing is concentrated in few places	conceptual	Y	5	Cottage industries	OR: cottage industry as smallest manufacturing unit
+2022	main	64/2/1	text	7	D	5	LA	10	Urban waste disposal	Why urban waste disposal is a serious problem in India; suggest measures	conceptual	N			chapter judged 10 (urban problems)
+2022	main	64/2/1	text	8	D	5	LA	15	National waterways	Examine problems faced by inland waterways in India	conceptual	N			
+2022	main	64/2/1	text	9	D	5	LA	7	Trans-continental railways	Define trans-continental railways; four characteristics of Trans-Canadian Railway	recall	Y	7	Highways in North America	OR: define highway; importance of highways in North America
+2022	main	64/2/1	text	10	E	5	LA	19	India map locating	Locate five of six: Ratnagiri iron ore, Shimoga manganese, Jamnagar refinery, East-West Corridor east end, Neyveli coal, southernmost metro (map)	diagram/graph	N			map work, no chapter
+2022	main	64/4/1	text	1	A	2	VSA	15	Railway gauge conversion	Why Indian Railways is converting metre and narrow gauge to broad gauge	conceptual	N			
+2022	main	64/4/1	text	2	A	2	VSA	5	Manufacturing process	Explain any two features of the manufacturing process	recall	N			English stem from text; answer points read from Hindi marking scheme
+2022	main	64/4/1	text	3	A	2	VSA	6	Retail trade	Two differences between departmental stores and chain stores	recall	Y	7	Telecommunication	OR: two differences between telecommunication and services
+2022	main	64/4/1	text	4	B	3	CASE	5	Steel industry location	Source on integrated and mini steel mills: main location factor, mini mill priority, scrap raw material	recall	N			
+2022	main	64/4/1	text	5	C	3	SA	6	Periodic markets	Examine activities of periodic markets in rural areas	conceptual	N			
+2022	main	64/4/1	text	6	C	3	SA	15	Border Roads Organisation	Support statement that BRO is a pioneering multi-faceted construction agency	conceptual	Y	15	National Highways Authority of India	OR: functions of NHAI
+2022	main	64/4/1	text	7	D	5	LA	7	Rhine waterway	Assess significance of the Rhine waterway as most used inland waterway	conceptual	N			English stem partly damaged; read from Hindi marking scheme
+2022	main	64/4/1	text	8	D	5	LA	12	Water quality degradation	Analyse how population growth and industry misuse have degraded water quality	conceptual	Y	11	Land degradation	OR: pressure on agricultural land is due to limited availability and poor quality
+2022	main	64/4/1	text	9	D	5	LA	14	Drought prone area development	Analyse any five objectives of Drought Prone Area Development Programme	conceptual	N			English stem damaged; read from Hindi marking scheme
+2022	main	64/4/1	text	10	E	5	LA	19	India map locating	Locate five of six: Bihar refinery, Jharkhand copper mines, Katni bauxite, West Bengal coal, East-West Corridor west end, easternmost Golden Quadrilateral metro (map)	diagram/graph	N			map work, no chapter; 10.2 and 10.3 stems partly garbled
+2022	compartment	64/6/1	text	1	A	2	VSA	15	Water transport India	Explain any two characteristics of water transport in India	recall	N			
+2022	compartment	64/6/1	text	2	A	2	VSA	5	Secondary activities	How secondary activities add value to natural resources	conceptual	N			
+2022	compartment	64/6/1	text	3	A	2	VSA	6	Tourism	How transport affects tourism	conceptual	Y	6	Tourism	OR: how economy attracts tourists
+2022	compartment	64/6/1	text	4	B	3	CASE	5	High technology industry	Source on high-tech industry: landscape, local development schemes, two examples of technopolies	recall	N			
+2022	compartment	64/6/1	text	5	C	3	SA	6	Urban marketing centres	Support statement that urban centres provide more specialised services; examples	conceptual	N			Hindi stem only; read from Hindi
+2022	compartment	64/6/1	text	6	C	3	SA	15	Konkan Railway	Support statement that Konkan Railway is an important achievement of Indian Railways	conceptual	Y	15	Satellite communication India	OR: satellite communication role in India
+2022	compartment	64/6/1	text	7	D	5	LA	7	Road transport world	Examine statement that road transport is more economical than railways over short distances	conceptual	N			English stem partly unreadable in text; read as road vs railways from matching 2022 64/3/1 Q9
+2022	compartment	64/6/1	text	8	D	5	LA	12	Industrial water pollution	How industries cause water pollution in India with examples	conceptual	Y	17	Air pollution India	OR: define air pollution; causes and effects
+2022	compartment	64/6/1	text	9	D	5	LA	14	Bharmaur tribal region	Describe geographical features of Bharmaur Tribal Region	recall	N			
+2022	compartment	64/6/1	text	10	E	5	LA	19	India map locating	Locate five of six: UP refinery, Khetri copper, Odisha bauxite, North-South Corridor north end, Ballari iron ore, westernmost Golden Quadrilateral metro (map)	diagram/graph	N			map work, no chapter
+2022	main	64/1/1	image	1	A	2	VSA	5	Industrial location factors	Why access to market is essential for setting up industries	conceptual	N			
+2022	main	64/1/1	image	2	A	2	VSA	6	Tertiary activities	Support statement that tertiary activities include both production and exchange	conceptual	N			
+2022	main	64/1/1	image	3	A	2	VSA	13	Mineral belts of India	Four features of the North-Eastern plateau mineral belt	recall	Y	13	Mineral belts of India	OR: South-Western plateau belt
+2022	main	64/1/1	image	4	B	3	CASE	3	Concept of development	Source on evolution of development concept: multidimensional meaning, growth vs development, define sustainable development	conceptual	N			also 14
+2022	main	64/1/1	image	5	C	3	SA	6	Tourism	How tourism became the largest tertiary activity by revenue; examples	conceptual	N			
+2022	main	64/1/1	image	6	C	3	SA	5	Iron and steel industry	Support statement that iron and steel is a basic industry; examples	conceptual	Y	5	High technology industry	OR: high technology as latest generation of manufacturing
+2022	main	64/1/1	image	7	D	5	LA	12	Water pollution	How pollutants from human activities cause water pollution; examples	conceptual	N			
+2022	main	64/1/1	image	8	D	5	LA	15	Road network India	Examine statement that India has one of the largest road networks	conceptual	N			
+2022	main	64/1/1	image	9	D	5	LA	7	Road transport world	Define transport network; main features of road transport in the world	recall	Y	7	Trans-continental railways	OR: define trans-continental railways; trans-Siberian railway features
+2022	main	64/1/1	image	10	E	5	LA	19	India map locating	Locate five of six: Odisha bauxite, Ratnagiri iron ore, UP refinery, Hazaribagh copper, East-West Corridor east end, southernmost Golden Quadrilateral metro (map)	diagram/graph	N			map work, no chapter
+2022	main	64/3/1	image	1	A	2	VSA	5	Technological innovation in industry	Why technological innovation is essential for industries	conceptual	N			
+2022	main	64/3/1	image	2	A	2	VSA	7	Transport as organised industry	Support statement that transport is an organised industry satisfying the need for mobility	conceptual	N			
+2022	main	64/3/1	image	3	A	2	VSA	13	Non-metallic minerals	Four features of non-metallic minerals in India	recall	Y	13	Geothermal energy	OR: four features of geothermal energy in India
+2022	main	64/3/1	image	4	B	3	CASE	14	Bharmaur tribal development	Source on tribal sub-plan: need for infrastructure, main aim of ITDP, outcome of sub-plan	conceptual	N			
+2022	main	64/3/1	image	5	C	3	SA	6	Quaternary activities	Support statement that quaternary and tertiary sectors have replaced much primary and secondary employment	conceptual	N			
+2022	main	64/3/1	image	6	C	3	SA	5	Classification of industries	How large scale industries differ from cottage industries	conceptual	Y	5	Classification of industries	OR: small scale versus household industries
+2022	main	64/3/1	image	7	D	5	LA	9	Rural-urban migration India	Examine five factors behind rural to urban population flow in India	conceptual	N			chapter judged 9 per migration convention
+2022	main	64/3/1	image	8	D	5	LA	15	Pipeline transport	Examine statement that pipelines are the most convenient mode for liquids and gases over long distances in India	conceptual	N			
+2022	main	64/3/1	image	9	D	5	LA	7	Road transport world	Support statement that road transport is most economical over short distances compared to railways	conceptual	Y	7	Waterways	OR: importance of waterways as a mode of transport
+2022	main	64/3/1	image	10	E	5	LA	19	India map locating	Locate five of six: Raniganj coal, Balaghat manganese, Khetri copper, Jamnagar refinery, North-South Corridor south end, easternmost Golden Quadrilateral metro (map)	diagram/graph	N			map work, no chapter
+2022	main	64/5/1	image	1	A	2	VSA	7	Great Lakes St Lawrence Seaway	Important features of the Great Lakes-St. Lawrence Seaway	recall	N			
+2022	main	64/5/1	image	2	A	2	VSA	15	Personal communication systems	How the internet became the most advanced personal communication system in India	conceptual	N			
+2022	main	64/5/1	image	3	A	2	VSA	13	Mineral conservation	Two ways to conserve minerals in India	recall	Y	13	Non-conventional energy sources	OR: why non-conventional energy sources should be promoted
+2022	main	64/5/1	image	4	B	3	CASE	7	Road transport world	Passage on roads: why road freight is gaining importance, when unmetalled roads fail, continent with highest road density	recall	N			
+2022	main	64/5/1	image	5	C	3	SA	14	Indira Gandhi Canal command area	Support statement that canal irrigation transformed the regional agricultural economy	conceptual	N			
+2022	main	64/5/1	image	6	C	3	SA	15	Television in India	Explain that television is the most effective audio-visual medium in India	conceptual	Y	15	Konkan Railway	OR: Konkan Railway as important achievement of Indian Railways
+2022	main	64/5/1	image	7	D	5	LA	6	Tourism	Why demand for holidays rose rapidly; attractions promoting tourism globally	conceptual	N			
+2022	main	64/5/1	image	8	D	5	LA	5	High technology industry	Examine statement that high technology is the latest generation of manufacturing	conceptual	N			
+2022	main	64/5/1	image	9	D	5	LA	17	Air pollution India	Explain causes and consequences of air pollution	conceptual	Y	12	Water pollution	OR: causes and consequences of water pollution
+2022	main	64/5/1	image	10	E	5	LA	19	India map locating	Locate five of six: Bokaro coal, Singhbhoom copper, Jamnagar refinery, Bailadila iron ore, northernmost Golden Quadrilateral metro, East-West Corridor east terminal (map)	diagram/graph	N			map work, no chapter
+2023	main	64/3/1	text	1	A	1	MCQ	5	Cottage industries	Correct feature of cottage industries: finished goods sold in the open market (low commercial significance is wrong)	recall	N			
+2023	main	64/3/1	text	2	A	1	MCQ	5	Large scale industries	Correct feature of large scale industries: need large capital investment	recall	N			
+2023	main	64/3/1	text	3	A	1	MCQ	5	Basic or key industries	Industries that supply raw material to other industries	recall	N			
+2023	main	64/3/1	text	4	A	1	MCQ	6	Tertiary activities	Pick the tertiary activity from gathering, hunting, herding, trading	recall	N			
+2023	main	64/3/1	text	5	A	1	MCQ	6	Quaternary activities	Pick the quaternary activity (software developing)	recall	N			
+2023	main	64/3/1	text	6	A	1	MCQ	6	Transport as tertiary sector	Sector under which transport activities fall	recall	N			
+2023	main	64/3/1	text	7	A	1	MCQ	17	Acid rain and air pollution	Cause of acid rain (air pollution)	recall	N			
+2023	main	64/3/1	text	8	A	1	MCQ	12	Polluted rivers of India	Most polluted river among Kosi, Ravi, Narmada, Yamuna	recall	N			chapter judged 12 (river pollution as in water pollution); also 17
+2023	main	64/3/1	text	9	A	1	MCQ	17	Polluting industries	Major polluting industry (chemical industry)	recall	N			also 5
+2023	main	64/3/1	text	10	A	1	MCQ	15	NHAI	Which statement on National Highways Authority of India is not true (village link roads)	recall	N			
+2023	main	64/3/1	text	11	A	1	MCQ	15	East-West Corridor	Westernmost station of East-West corridor (Porbandar)	recall	N			
+2023	main	64/3/1	text	12	A	1	MCQ	16	Ports of India	Seaport on Mahanadi delta (Paradwip)	recall	N			
+2023	main	64/3/1	text	13	A	1	MCQ	16	Kolkata port decline	Reason Kolkata port lost significance (silting of Hugli)	recall	N			
+2023	main	64/3/1	text	14	A	1	MCQ	16	Routes of foreign trade	Routes through which India mainly conducts foreign trade (land and sea) ; stem partly unreadable	recall	N			English stem damaged in text; answer from marking scheme
+2023	main	64/3/1	text	15	A	1	MCQ	14	Indira Gandhi Canal command area	Passage MCQ: Main objective of Indira Gandhi Canal (irrigation in command area)	recall	N			separate 1-mark MCQ on shared passage; chapter 14 as per sustainable development case study
+2023	main	64/3/1	text	16	A	1	MCQ	14	Indira Gandhi Canal command area	Passage MCQ: Major benefit of the canal in the command area (ecology and economy transformed)	recall	N			separate 1-mark MCQ on shared passage; chapter 14 as per sustainable development case study
+2023	main	64/3/1	text	17	A	1	MCQ	14	Indira Gandhi Canal command area	Passage MCQ: Negative impact of the canal (waterlogging and salinity)	recall	N			separate 1-mark MCQ on shared passage; chapter 14 as per sustainable development case study
+2023	main	64/3/1	text	18	B	3	CASE	7	Suez Canal map	Picture of Nile delta canal: identify the canal, name terminal ports, state its main characteristic (VI: Northern Atlantic sea route)	diagram/graph	N			
+2023	main	64/3/1	text	19	B	3	CASE	17	Daurala pollution case study	Passage on groundwater pollution in Daurala: meaning of water pollution, industrialists role, NGO contribution	conceptual	N			also 12
+2023	main	64/3/1	text	20	C	3	SA	1	Environmental determinism	Examine statement that strong forces of nature controlled human life in primitive societies	conceptual	N			
+2023	main	64/3/1	text	21	C	3	SA	10	Rural-urban linkages	Examine statement that cities connect with villages and each other (three points)	conceptual	Y	10	Compact rural settlements	OR: three causes of compact rural settlements
+2023	main	64/3/1	text	22	C	3	SA	3	Causes of low human development	Three causes of low human development in some countries	conceptual	Y	3	Causes of high human development	OR: three causes of high human development
+2023	main	64/3/1	text	23	C	3	SA	12	Depletion of water resources	Three factors depleting water resources in India	conceptual	N			
+2023	main	64/3/1	text	24	D	5	LA	2	Factors of population distribution	Examine statement that economic and cultural factors influence world population distribution	conceptual	N			
+2023	main	64/3/1	text	25	D	5	LA	4	Plantation agriculture	Five features of plantation agriculture (OR market gardening and horticulture)	recall	Y	4	Market gardening	English text partly missing; filled from marking scheme
+2023	main	64/3/1	text	26	D	5	LA	7	Railways and water transport	Development of railways in Europe and Russia (3+2) (OR benefits of water transport over railways)	conceptual	Y	7	Water transport benefits	
+2023	main	64/3/1	text	27	D	5	LA	9	Density of population India	Factors affecting population density in India	conceptual	N			
+2023	main	64/3/1	text	28	D	5	LA	13	Minerals of peninsular plateau	Examine statement that minerals occur in old crystalline rocks of peninsular plateau	conceptual	N			English text missing; read from marking scheme
+2023	main	64/3/1	text	29	E	5	LA	18	World map features	World outline map: identify five of seven features (Australian airport, Trans-Canadian terminus, subsistence gathering, Trans-Siberian terminus etc.)	diagram/graph	N			map work, no chapter
+2023	main	64/3/1	text	30	E	5	LA	19	India map features	India outline map: locate five of seven (urbanised state, Maharashtra city, tea state, Mayurbhanj, Balaghat, Kochi, Ahmedabad airport)	diagram/graph	N			map work, no chapter
+2023	main	64/4/1	text	1	A	1	MCQ	2	Least populous country	Least populous among Mexico, Nigeria, Brazil, Indonesia (Mexico)	recall	N			
+2023	main	64/4/1	text	2	A	1	MCQ	2	Push factors of migration	Identify the push factor (unpleasant climate)	recall	N			
+2023	main	64/4/1	text	3	A	1	MCQ	2	Densely populated regions	Thickly populated region (Osaka-Kobe)	recall	N			
+2023	main	64/4/1	text	4	A	1	MCQ	4	Gathering and hunting	Correct feature of gathering and hunting (primitive societies)	recall	N			
+2023	main	64/4/1	text	5	A	1	MCQ	10	Functional classification of towns	Match town types (transport, mining, garrison, administrative) with examples	recall	N			
+2023	main	64/4/1	text	6	A	1	MCQ	5	Cottage manufacturing	Choose correct set of statements on cottage manufacturing	recall	N			
+2023	main	64/4/1	text	7	A	1	MCQ	4	Nomadic herding	Correct feature of nomadic herding (variety of cattle)	recall	N			
+2023	main	64/4/1	text	8	A	1	MCQ	15	East-West Corridor	Easternmost station of East-West corridor (Silchar)	recall	N			
+2023	main	64/4/1	text	9	A	1	MCQ	6	Retail trade as tertiary	Sector of retail trading (tertiary)	recall	N			
+2023	main	64/4/1	text	10	A	1	MCQ	15	Border roads	Statement not true on border roads (large scale industries)	recall	N			
+2023	main	64/4/1	text	11	A	1	MCQ	9	Population by state	State with highest population (Uttar Pradesh)	recall	N			
+2023	main	64/4/1	text	12	A	1	MCQ	9	Linguistic groups of India	Smallest linguistic group (Sino-Tibetan)	recall	N			
+2023	main	64/4/1	text	13	A	1	MCQ	11	Dryland farming	Statement not a feature of dryland farming (black soil areas)	recall	N			
+2023	main	64/4/1	text	14	A	1	MCQ	10	Clustered rural settlements	Feature of clustered settlements (closely built houses)	recall	N			
+2023	main	64/4/1	text	15	A	1	MCQ	14	Bharmaur tribal development	Passage MCQ: State of Bharmaur region (Himachal Pradesh)	recall	N			separate 1-mark MCQ on shared passage
+2023	main	64/4/1	text	16	A	1	MCQ	14	Bharmaur tribal development	Passage MCQ: Tribal community of Bharmaur (Gaddis)	recall	N			separate 1-mark MCQ on shared passage
+2023	main	64/4/1	text	17	A	1	MCQ	14	Bharmaur tribal development	Passage MCQ: Main aim of ITDP (quality of life of Gaddis)	recall	N			separate 1-mark MCQ on shared passage
+2023	main	64/4/1	text	18	B	3	CASE	16	India export import gap	Bar graph of exports and imports 2012-13 to 2016-17: year of max gap, min gap, highest rise in exports (VI: items of export)	diagram/graph	N			
+2023	main	64/4/1	text	19	B	3	CASE	4	Mining methods	Passage on surface and underground mining: main difference, why open-cast easiest, why shaft mining risky	conceptual	N			
+2023	main	64/4/1	text	20	C	3	SA	1	Nature and human relationship	Examine statement on emphasis on relationship between nature and humans in human geography	conceptual	N			English statement partly missing in text; read from marking scheme
+2023	main	64/4/1	text	21	C	3	SA	7	Transport as communication line	Why all transport forms are lines of communication (OR why modern society needs speedy transport)	conceptual	Y	7	Need for speedy transport	
+2023	main	64/4/1	text	22	C	3	SA	13	Petroleum importance	Examine statement that petroleum is essential energy for transport and industry	conceptual	N			English statement missing in text; read from marking scheme
+2023	main	64/4/1	text	23	C	3	SA	9	Population growth phases India	Causes of negative growth 1911-21 (OR rapid growth 1951-81)	conceptual	Y	9	Rapid growth 1951-81	
+2023	main	64/4/1	text	24	D	5	LA	3	Approaches to human development	Describe income and welfare approaches to human development (2.5+2.5)	conceptual	N			
+2023	main	64/4/1	text	25	D	5	LA	5	Large scale manufacturing	Major characteristics of modern large scale manufacturing (OR high-tech industry as latest generation)	conceptual	Y	5	High technology industry	
+2023	main	64/4/1	text	26	D	5	LA	8	Balance of trade and WTO	Explain balance of trade with examples and role of WTO (2+3) (OR five bases of international trade)	conceptual	Y	8	Bases of international trade	
+2023	main	64/4/1	text	27	D	5	LA	12	Watershed management	Watershed management and rainwater harvesting in conserving water, with examples (2.5+2.5)	conceptual	N			
+2023	main	64/4/1	text	28	D	5	LA	10	Urban waste problem	Justify with examples statement that waste disposal is a major urban problem in India	conceptual	N			statement partly read from marking scheme; chapter judged 10 (urban problems)
+2023	main	64/4/1	text	29	E	5	LA	18	World map features	World outline map: identify five of seven (South American airport, Panama canal, Australian port, Trans-Siberian terminus, livestock area, grain farming, Asian port)	diagram/graph	N			map work, no chapter
+2023	main	64/4/1	text	30	E	5	LA	19	India map features	India outline map: locate five of seven (lowest density state, Kolkata, cotton state, Bailadila, Mathura refinery, Marmagao, Assam airport)	diagram/graph	N			map work, no chapter
+2023	compartment	64/C/1	text	1	A	1	MCQ	7	Ports of Europe	Port that acts as outport of Athens (Piraeus)	recall	N			
+2023	compartment	64/C/1	text	2	A	1	MCQ	2	Push factors of migration	Push factor compelling migration (natural disasters)	recall	N			
+2023	compartment	64/C/1	text	3	A	1	MCQ	8	Bases of international trade	Which is not a base of trade (population)	recall	N			
+2023	compartment	64/C/1	text	4	A	1	MCQ	2	Demographic transition theory	Feature of the theory (predicts future population)	recall	N			
+2023	compartment	64/C/1	text	5	A	1	MCQ	16	Mumbai port	Feature of Mumbai harbour (natural harbour)	recall	N			
+2023	compartment	64/C/1	text	6	A	1	MCQ	13	Iron ore mining centres	Correctly matched state and iron-ore centre (Karnataka-Bellary)	recall	N			
+2023	compartment	64/C/1	text	7	A	1	MCQ	16	Jawaharlal Nehru Port	Main feature of JNPT (largest container port)	recall	N			
+2023	compartment	64/C/1	text	8	A	1	MCQ	13	Copper deposits India	East to west order of copper deposits (Singhbhum, Balaghat, Alwar, Jhunjhunu)	recall	N			
+2023	compartment	64/C/1	text	9	A	1	MCQ	10	Rural settlements India	Feature of rural settlements (people less mobile)	recall	N			
+2023	compartment	64/C/1	text	10	A	1	MCQ	13	Mining towns of India	Choose the mining towns (Raniganj, Jharia, Singrauli)	recall	N			also 10
+2023	compartment	64/C/1	text	11	A	1	MCQ	13	Nuclear power plants	State of Kakrapara nuclear power project (Gujarat)	recall	N			
+2023	compartment	64/C/1	text	12	A	1	MCQ	8	International trade meaning	Two statements on trade: exchange across borders and need to obtain unavailable goods; both correct with reason	recall	N			
+2023	compartment	64/C/1	text	13	A	1	AR	2	Soil and population density	Fertile loamy soils have more people because they support intensive agriculture	conceptual	N			
+2023	compartment	64/C/1	text	14	A	1	AR	10	Fragmented settlements	Large village fragments into units with common name due to social and ethnic factors	conceptual	N			
+2023	compartment	64/C/1	text	15	A	1	MCQ	15	Border Roads Organisation	Passage MCQ: Main objective of Border Roads Organisation (defence preparedness)	recall	N			separate 1-mark MCQ on shared passage
+2023	compartment	64/C/1	text	16	A	1	MCQ	15	Border Roads Organisation	Passage MCQ: Reasons for difficulty of roads on north-eastern border (relief, climate, lack of infrastructure)	recall	N			separate 1-mark MCQ on shared passage
+2023	compartment	64/C/1	text	17	A	1	MCQ	15	Border Roads Organisation	Passage MCQ: Authority under which BRO works (Central Government)	recall	N			separate 1-mark MCQ on shared passage
+2023	compartment	64/C/1	text	18	B	3	CASE	12	Rainwater harvesting	Passage: how to harvest rainwater, saving pumping energy, one outcome of river interlinking	conceptual	N			
+2023	compartment	64/C/1	text	19	B	3	CASE	7	Trans-Siberian Railway map	Rail line map: name the line, stations A and B, one economic significance (VI: Trans-Siberian)	diagram/graph	N			map not visible; line identified from the VI alternative
+2023	compartment	64/C/1	text	20	C	3	SA	9	Population growth phases India	Stagnant growth 1901-21 with examples (OR steady growth 1921-51)	conceptual	Y	9	Steady growth 1921-51	
+2023	compartment	64/C/1	text	21	C	3	SA	5	Industries by ownership	Examine classification of industries by ownership	conceptual	N			
+2023	compartment	64/C/1	text	22	C	3	SA	3	Pillars of human development	Explain equity as a pillar of human development (OR why some countries have medium human development)	conceptual	Y	3	Medium human development causes	
+2023	compartment	64/C/1	text	23	C	3	SA	10	Urban settlements features	Three features of urban settlements in India	recall	N			
+2023	compartment	64/C/1	text	24	D	5	LA	7	Importance of transport	Define transport and describe importance in modern times (1+4)	recall	N			
+2023	compartment	64/C/1	text	25	D	5	LA	12	Namami Gange Programme	Analyse five objectives of Namami Gange Programme	conceptual	N			also 17
+2023	compartment	64/C/1	text	26	D	5	LA	4	Gathering	Gathering has become commercial in modern times (OR nomadic herding features)	conceptual	Y	4	Nomadic herding	English OR text partly missing; read from marking scheme
+2023	compartment	64/C/1	text	27	D	5	LA	1	Geography as a discipline	Explain geography as integrative, empirical and practical	conceptual	N			
+2023	compartment	64/C/1	text	28	D	5	LA	11	Problems of Indian agriculture	Dependence on erratic monsoon (OR vast underemployment)	conceptual	Y	11	Agricultural underemployment	
+2023	compartment	64/C/1	text	29	E	5	LA	18	World map features	World map: identify five of seven (nomadic herding area, port, airport, Trans-Siberian east terminus, largest European country, canal, livestock area)	diagram/graph	N			map work, no chapter
+2023	compartment	64/C/1	text	30	E	5	LA	19	India map features	India map: locate five of seven (highest density state, Karnataka mega city, sugarcane state, Hazaribagh copper, Neyveli coal, Odisha port, Assam airport)	diagram/graph	N			map work, no chapter
+2024	main	64/1/1	text	1	A	1	MCQ	9	Linguistic groups of India	Smallest language group (Sanskrit, Bodo, Manipuri)	recall	N			
+2024	main	64/1/1	text	2	A	1	MCQ	6	Retail trade types	Which type buys goods economically by ordering to specification (chain stores)	recall	N			
+2024	main	64/1/1	text	3	A	1	MCQ	5	Industries by raw material	Synthetic fibre and plastic as chemical-based industry	recall	N			
+2024	main	64/1/1	text	4	A	1	MCQ	14	Target area planning	Correctly matched programme and area (Indira Gandhi Canal Command: Ganganagar, Hanumangarh)	recall	N			
+2024	main	64/1/1	text	5	A	1	MCQ	9	National skill development policy	Choose correct objectives of 2015 skill development policy (II, III, IV)	recall	N			chapter judged 9 (human resource)
+2024	main	64/1/1	text	6	A	1	MCQ	11	Rainfed farming	Other name of rainfed farming (Barani)	recall	N			
+2024	main	64/1/1	text	7	A	1	MCQ	12	Namami Gange Programme	Which is not an objective of Namami Gange (diverting river flow)	recall	N			
+2024	main	64/1/1	text	8	A	1	MCQ	15	National Waterways	Correct stretch of a National Waterway (Allahabad-Haldia); stem partly unreadable	recall	N			English stem partly damaged; answer from marking scheme
+2024	main	64/1/1	text	9	A	1	MCQ	10	Satellite towns	Statements on satellite towns around metropolitan cities and Delhi example	recall	N			
+2024	main	64/1/1	text	10	A	1	MCQ	10	Clustered settlements Rajasthan	Reason for clustered settlements in Rajasthan (use of limited water resources)	recall	N			
+2024	main	64/1/1	text	11	A	1	MCQ	15	Indian Railways	Biggest government undertaking (Indian Railways)	recall	N			
+2024	main	64/1/1	text	12	A	1	MCQ	13	Mining towns	Correct mining towns group (Ankaleshwar, Singrauli, Digboi)	recall	N			also 10
+2024	main	64/1/1	text	13	A	1	MCQ	12	Industries polluting water	Group of industries that are major sources of water pollution	recall	N			chapter judged 12; also 17
+2024	main	64/1/1	text	14	A	1	MCQ	8	WTO	Organisation that sets rules of global trade (WTO)	recall	N			
+2024	main	64/1/1	text	15	A	1	MCQ	2	Demographic transition theory	Passage MCQ: Stages with high population growth (second stage)	recall	N			separate 1-mark MCQ on shared passage
+2024	main	64/1/1	text	16	A	1	MCQ	2	Demographic transition theory	Passage MCQ: Components of population change (births, deaths, migration)	recall	N			separate 1-mark MCQ on shared passage
+2024	main	64/1/1	text	17	A	1	MCQ	2	Demographic transition theory	Passage MCQ: Stages with slow growth (first and last)	recall	N			separate 1-mark MCQ on shared passage
+2024	main	64/1/1	text	18	B	3	CASE	6	Services	Passage on services: example of common service, who supervises marketing of services, support that services occur at many levels	conceptual	N			
+2024	main	64/1/1	text	19	B	3	CASE	11	Land use change India	Bar diagram of land use 1950-51 vs 2014-15: highest increase, highest decline, two reasons for decline of culturable wasteland (VI: land use and economy)	diagram/graph	N			diagram not visible; answers from marking scheme
+2024	main	64/1/1	text	20	C	3	SA	8	WTO criticisms	Explain criticisms faced by WTO (OR define balance of trade and its characteristics)	conceptual	Y	8	Balance of trade	
+2024	main	64/1/1	text	21	C	3	SA	9	Population growth phases India	Three characteristics of Phase II growth of population (1921-51)	recall	N			
+2024	main	64/1/1	text	22	C	3	SA	1	Environmental determinism	Explain environmental determinism with example (OR physical-human dichotomy not valid)	conceptual	Y	1	Physical-human dichotomy	
+2024	main	64/1/1	text	23	C	3	SA	10	Slums in India	Three problems of slums in India	recall	N			
+2024	main	64/1/1	text	24	D	5	LA	3	Human Development Index	How HDI is measured and key areas of human development (2+3)	recall	N			question stem partly missing; read from marking scheme
+2024	main	64/1/1	text	25	D	5	LA	7	Panama Canal	Name canal linking Atlantic and Pacific and explain its features (1+4) (OR features of Rhine Waterways)	recall	Y	7	Rhine waterway	
+2024	main	64/1/1	text	26	D	5	LA	4	Plantation agriculture	Main features of plantation agriculture (OR extensive commercial grain cultivation)	conceptual	Y	4	Commercial grain farming	
+2024	main	64/1/1	text	27	D	5	LA	16	Indian seaports as gateways	Explain Indian sea ports as gateways of international trade	conceptual	N			
+2024	main	64/1/1	text	28	D	5	LA	13	Mineral conservation	Conservation of minerals and sustainable development (OR advantages of non-conventional energy, solar example)	conceptual	Y	13	Non-conventional energy advantages	
+2024	main	64/1/1	text	29	E	5	LA	18	World map features	World map: identify five of seven (grain farming area, canal, Australian port, Japan airport, S American port, gathering area, inland waterway)	diagram/graph	N			map work, no chapter
+2024	main	64/1/1	text	30	E	5	LA	19	India map features	India map: locate five of seven (Tuticorin, Khetri copper, Punjab airport, rice state, highest density state, UP refinery, Jharia)	diagram/graph	N			map work, no chapter
+2024	main	64/2/1	text	1	A	1	MCQ	2	Pull factors of migration	Select pull factors among peace and stability, climate, property protection (I and III)	recall	N			
+2024	main	64/2/1	text	2	A	1	MCQ	3	Approaches to human development	Which is an approach of human development (capability)	recall	N			
+2024	main	64/2/1	text	3	A	1	MCQ	4	Nomadic herding animals	Match region with animal reared (Africa-cattle, Asiatic deserts-camel, Tibet-llamas, sub-Arctic-reindeer)	recall	N			
+2024	main	64/2/1	text	4	A	1	AR	5	Foot loose industries	Foot loose industries can locate in wide variety of places; reason about accessibility by transport	conceptual	N			
+2024	main	64/2/1	text	5	A	1	MCQ	6	Quaternary activities	Sector of production of information (quaternary)	recall	N			
+2024	main	64/2/1	text	6	A	1	MCQ	6	Retail trading	Choose correct characteristics of retail trading (I, II and IV)	recall	N			
+2024	main	64/2/1	text	7	A	1	MCQ	7	Pipelines	Identify the pipeline route (Gulf of Mexico to northeastern USA); stem damaged	recall	N			English stem partly damaged; answer from marking scheme
+2024	main	64/2/1	text	8	A	1	AR	8	Dumping of goods	Countries need caution about dumped goods; dumping harms domestic producers	conceptual	N			
+2024	main	64/2/1	text	9	A	1	MCQ	12	Groundwater utilisation	State with very high groundwater use (Punjab)	recall	N			
+2024	main	64/2/1	text	10	A	1	MCQ	13	Minerals flow chart	Fill flow chart blank with a mineral (graphite); chart not visible	recall	N			flow chart content not readable; answer from marking scheme
+2024	main	64/2/1	text	11	A	1	MCQ	15	East-West Corridor	Terminal point/station of corridor (Silchar); stem partly damaged	recall	N			stem partly damaged
+2024	main	64/2/1	text	12	A	1	MCQ	15	Bharatmala project	Correct programmes under Bharatmala umbrella scheme (I, III, IV)	recall	N			
+2024	main	64/2/1	text	13	A	1	MCQ	0	Unreadable stem	Initiative launched by Government of India (stem unreadable)	recall	N			English stem missing in text; chapter left 0 as the topic cannot be identified
+2024	main	64/2/1	text	14	A	1	MCQ	12	Water-borne diseases	Disease caused by water pollution (hepatitis)	recall	N			also 17
+2024	main	64/2/1	text	15	A	1	MCQ	11	Land use change India	Diagram MCQ: category that decreased most 1950-51 to 2014-15 (barren and unculturable wasteland)	diagram/graph	N			separate 1-mark MCQ on shared diagram
+2024	main	64/2/1	text	16	A	1	MCQ	11	Land use change India	Diagram MCQ: category with highest increase (area under non-agricultural uses)	diagram/graph	N			separate 1-mark MCQ on shared diagram
+2024	main	64/2/1	text	17	A	1	MCQ	11	Land use change India	Diagram MCQ: a land-use share between the two years; stem damaged (answer 3.8 percent of reporting area)	diagram/graph	N			separate 1-mark MCQ on shared diagram
+2024	main	64/2/1	text	18	B	3	CASE	11	Land degradation	Passage: meaning of land degradation, one man-made process, two measures to solve it	conceptual	N			
+2024	main	64/2/1	text	19	B	3	CASE	7	Trans-Canadian Railway map	Rail map: name the line, stations A and B, importance (VI: Australian Trans-Continental)	diagram/graph	N			map not visible; line identified from the marking scheme
+2024	main	64/2/1	text	20	C	3	SA	1	Environmental determinism and possibilism	Technology helping overcome nature obstacles (OR neo-determinism balancing two concepts)	conceptual	Y	1	Neo-determinism	English stem partly missing; read from marking scheme
+2024	main	64/2/1	text	21	C	3	SA	2	Economic factors of population distribution	Three economic factors affecting world population distribution with examples	conceptual	N			
+2024	main	64/2/1	text	22	C	3	SA	10	Rural vs urban settlements	Three basic differences between rural and urban settlements in India	recall	N			
+2024	main	64/2/1	text	23	C	3	SA	3	Measuring human development	Ways to measure human development keep being refined (OR support equity as pillar)	conceptual	Y	3	Equity in human development	OR stem partly missing
+2024	main	64/2/1	text	24	D	5	LA	4	Plantation agriculture	Five features of plantation agriculture (OR extensive commercial grain farming)	recall	Y	4	Commercial grain farming	
+2024	main	64/2/1	text	25	D	5	LA	5	Cottage vs large scale industries	Difference between cottage and large scale industries with examples	conceptual	N			
+2024	main	64/2/1	text	26	D	5	LA	9	Youth problems	Major problems of youth population in India and two measures (3+2) (OR gender discrimination as crime and two measures)	conceptual	Y	3	Gender discrimination	chapter for youth problems judged 9; gender part judged 3
+2024	main	64/2/1	text	27	D	5	LA	13	Nuclear power India	Examine statement that nuclear power has emerged as viable source in recent years	conceptual	N			
+2024	main	64/2/1	text	28	D	5	LA	15	Rail transport India	Importance of rail transport in India (OR sea ports as gateways of trade)	conceptual	Y	16	Seaports as trade gateways	
+2024	main	64/2/1	text	29	E	5	LA	18	World map features	World map: identify five of seven (grain farming area, Trans-Siberian terminus, livestock area, Asian port, European airport, shipping canal, nomadic herding area)	diagram/graph	N			map work, no chapter
+2024	main	64/2/1	text	30	E	5	LA	19	India map features	India map: locate five of seven (highest density state, cotton state, rice state, Maharashtra iron-ore, UP refinery, Odisha port, Assam airport)	diagram/graph	N			map work, no chapter
+2024	main	64/3/1	text	1	A	1	MCQ	2	Push and pull factors of migration	Choose correct set of push factors (epidemics, unpleasant climate)	recall	N			
+2024	main	64/3/1	text	2	A	1	MCQ	3	Approaches to human development	Approach initiated by International Labour Organisation (basic needs)	recall	N			
+2024	main	64/3/1	text	3	A	1	MCQ	4	Plantation agriculture	Agriculture type growing a single crop (plantation)	recall	N			
+2024	main	64/3/1	text	4	A	1	MCQ	5	Industries by raw material	Match industry type with example (agro-based vegetable oil, forest-based lac, chemical salts, product soaps)	recall	N			
+2024	main	64/3/1	text	5	A	1	AR	6	Service sector manpower	Manpower important in services; reason that tertiary work is done by skilled labour	conceptual	N			
+2024	main	64/3/1	text	6	A	1	MCQ	6	Quaternary activities	Statements: quaternary activities can be outsourced and are not resource-based	recall	N			
+2024	main	64/3/1	text	7	A	1	MCQ	7	Sea routes	Sea route connecting Vancouver and Yokohama (North Pacific)	recall	N			
+2024	main	64/3/1	text	8	A	1	MCQ	7	Types of ports	Port among Abadan, Maracaibo, Singapore, Tripoli (Singapore); stem unreadable	recall	N			English stem missing in text; answer from marking scheme; type of port inferred
+2024	main	64/3/1	text	9	A	1	MCQ	15	Railway zones	Match railway zones with headquarters	recall	N			
+2024	main	64/3/1	text	10	A	1	MCQ	16	Composition of India exports	Arrange export items in descending order of percentage (manufactured goods first)	recall	N			stem partly missing; answer from marking scheme
+2024	main	64/3/1	text	11	A	1	MCQ	16	Indian seaports	Port developed for petroleum and fertilizer imports (Kandla)	recall	N			
+2024	main	64/3/1	text	12	A	1	MCQ	15	North-South Corridor	Terminal places of North-South corridor (Srinagar and Kanyakumari); stem partly damaged	recall	N			stem partly damaged
+2024	main	64/3/1	text	13	A	1	MCQ	17	Solid waste	Example of solid waste (polythene bags)	recall	N			
+2024	main	64/3/1	text	14	A	1	MCQ	17	Land pollution	Sources of land pollution (I, II and IV)	recall	N			
+2024	main	64/3/1	text	15	A	1	MCQ	15	National Waterways	Diagram MCQ: which National Waterway the diagram shows (NW-3)	diagram/graph	N			separate 1-mark MCQ on shared diagram
+2024	main	64/3/1	text	16	A	1	MCQ	15	National Waterways	Diagram MCQ: place marked A on the diagram (Kottapuram)	diagram/graph	N			separate 1-mark MCQ on shared diagram
+2024	main	64/3/1	text	17	A	1	MCQ	15	National Waterways	Diagram MCQ: place marked B on the diagram (Kollam)	diagram/graph	N			separate 1-mark MCQ on shared diagram
+2024	main	64/3/1	text	18	B	3	CASE	10	Dharavi slum	Passage on Dharavi: physical condition, one major problem, objective of Swachh Bharat Mission there	conceptual	N			
+2024	main	64/3/1	text	19	B	3	CASE	7	Rhine Waterway diagram	Diagram: identify waterway, places A and B, importance (VI: Suez Canal features)	diagram/graph	N			diagram not visible; identified from marking scheme
+2024	main	64/3/1	text	20	C	3	SA	1	Neo-determinism	Neo-determinism balances two concepts of human-environment relationship, with examples	conceptual	N			
+2024	main	64/3/1	text	21	C	3	SA	2	Factors of population growth	How science and technology increased world population	conceptual	N			
+2024	main	64/3/1	text	22	C	3	SA	10	Rural settlement types	Three factors for development of rural settlement types in India (OR three features of hamleted settlements)	conceptual	Y	10	Hamleted settlements	
+2024	main	64/3/1	text	23	C	3	SA	3	Sustainable human development	Misuse of resources reduces future opportunities, with examples (OR welfare approach to human development)	conceptual	Y	3	Welfare approach	
+2024	main	64/3/1	text	24	D	5	LA	7	Types of ports	Five port types by specialised function (OR five bases of international trade)	recall	Y	8	Bases of international trade	
+2024	main	64/3/1	text	25	D	5	LA	4	Mixed farming	Five features of mixed farming with examples (OR dairy farming)	recall	Y	4	Dairy farming	
+2024	main	64/3/1	text	26	D	5	LA	9	Population distribution India	Five factors of uneven population distribution in India (OR characteristics of Phase III 1951-81 growth)	conceptual	Y	9	Population growth phases India	
+2024	main	64/3/1	text	27	D	5	LA	14	Indira Gandhi Canal sustainability	Five measures for ecological balance in Indira Gandhi Canal command area	conceptual	N			
+2024	main	64/3/1	text	28	D	5	LA	11	Problems of Indian agriculture	Analyse five problems of Indian agriculture	conceptual	N			
+2024	main	64/3/1	text	29	E	5	LA	18	World map features	World map: identify five of seven (gathering area, nomadic herding area, Trans-Siberian terminus, S American port, Asian airport, inland waterway, canal)	diagram/graph	N			map work, no chapter
+2024	main	64/3/1	text	30	E	5	LA	19	India map features	India map: locate five of seven (lowest density state, sugarcane state, coffee state, Katni bauxite, Barauni refinery, Paradwip, Hyderabad airport)	diagram/graph	N			map work, no chapter
+2023	main	64/2/1	image	1	A	1	MCQ	1	Definition of human geography	Who defined human geography as synthetic study of societies and earth surface (Paul Vidal de la Blache)	recall	N			
+2023	main	64/2/1	image	2	A	1	MCQ	1	Approaches in human geography	Chronological order of approaches (exploration, regional analysis, areal differentiation, spatial organisation)	recall	N			
+2023	main	64/2/1	image	3	A	1	MCQ	1	Sub-fields of human geography	Sub-field of social geography (behavioural geography)	recall	N			
+2023	main	64/2/1	image	4	A	1	MCQ	5	Mineral-based industries	Which is not a mineral-based industry (salt among iron-steel, aluminium, cement)	recall	N			
+2023	main	64/2/1	image	5	A	1	MCQ	4	Open-cast mining	Choose correct statements on open-cast mining (cheapest, large output)	recall	N			
+2023	main	64/2/1	image	6	A	1	MCQ	6	Quaternary activities	Sector of collection of information (quaternary)	recall	N			
+2023	main	64/2/1	image	7	A	1	MCQ	2	Population growth conditions	Conditions for positive population growth in a place (high births, low deaths, high immigration)	recall	N			
+2023	main	64/2/1	image	8	A	1	MCQ	2	Demographic transition theory	Two statements on last stage of demographic transition (fertility and mortality decline, stable population)	recall	N			
+2023	main	64/2/1	image	9	A	1	MCQ	7	Longest railway	Longest railway in the world (Trans-Siberian)	recall	N			
+2023	main	64/2/1	image	10	A	1	MCQ	3	Gender discrimination and Beti Bachao	Two statements on society acknowledging discrimination and Beti Bachao Beti Padhao campaign	recall	N			chapter judged 3 (gender, as agent D)
+2023	main	64/2/1	image	11	A	1	MCQ	10	Rural settlements features	Which is not a feature of rural settlements (complex fast life)	recall	N			
+2023	main	64/2/1	image	12	A	1	MCQ	10	Types of towns India	Correct pair of town type and town (mining-Singrauli)	recall	N			
+2023	main	64/2/1	image	13	A	1	MCQ	10	Garrison towns	Which is a garrison cantonment town (Mhow)	recall	N			
+2023	main	64/2/1	image	14	A	1	MCQ	15	Border Roads	Choose correct statements on border roads (strategic, defence, economic development)	recall	N			
+2023	main	64/2/1	image	15	A	1	MCQ	12	Jhabua watershed management	Passage MCQ: meaning of land degradation (declining productivity)	recall	N			separate 1-mark MCQ on shared case study; chapter 12 as agent D for watershed cases; also 11
+2023	main	64/2/1	image	16	A	1	MCQ	12	Jhabua watershed management	Passage MCQ: main cause of land degradation (soil erosion)	recall	N			separate 1-mark MCQ on shared case study; chapter 12 as agent D for watershed cases; also 11
+2023	main	64/2/1	image	17	A	1	MCQ	12	Jhabua watershed management	Passage MCQ: statement not correct about Jhabua (state government funded programme)	recall	N			separate 1-mark MCQ on shared case study; chapter 12 as agent D for watershed cases; also 11
+2023	main	64/2/1	image	18	B	3	CASE	17	Noise pollution	Passage: meaning of noise pollution, why hazardous in Indian metros, why it is location specific	conceptual	N			
+2023	main	64/2/1	image	19	B	3	CASE	7	Suez Canal map	Picture of Nile delta ship canal: name waterway, seas connected, ports A and B (VI: Panama Canal)	diagram/graph	N			
+2023	main	64/2/1	image	20	C	3	SA	2	World population distribution	90 percent of people live on 10 percent of land: patterns of distribution (OR migration as balance of people and resources, push and pull)	conceptual	Y	2	Push and pull factors	
+2023	main	64/2/1	image	21	C	3	SA	9	Population distribution India	Three causes of uneven spatial distribution of population in India	conceptual	N			
+2023	main	64/2/1	image	22	C	3	SA	11	Problems of Indian agriculture	Support statement that dependence on erratic monsoon is a big problem	conceptual	N			
+2023	main	64/2/1	image	23	C	3	SA	13	Conventional energy coal	Describe coal as conventional energy in India (OR importance of solar energy)	recall	Y	13	Solar energy	
+2023	main	64/2/1	image	24	D	5	LA	5	High technology industry	High technology as latest generation of manufacturing (OR five factors of industrial location)	conceptual	Y	5	Factors of industrial location	
+2023	main	64/2/1	image	25	D	5	LA	6	Services at different levels	Support statement that services occur at different levels with examples	conceptual	N			
+2023	main	64/2/1	image	26	D	5	LA	8	Bases of international trade	Analyse five bases of international trade	conceptual	N			
+2023	main	64/2/1	image	27	D	5	LA	14	Bharmaur tribal project	Examine ITDP priority on transport, agriculture and social services in Bharmaur	conceptual	N			
+2023	main	64/2/1	image	28	D	5	LA	15	Pipelines India	How pipelines are efficient for liquids and gases, with examples (OR Indian ports as gateways of trade)	conceptual	Y	16	Seaports as trade gateways	
+2023	main	64/2/1	image	29	E	5	LA	18	World map features	World map: identify five of seven (largest S American country, grain farming area, Trans-Siberian east terminus, sea port, canal, Asian airport, European airport)	diagram/graph	N			map work, no chapter
+2023	main	64/2/1	image	30	E	5	LA	19	India map features	India map: locate five of seven (urbanised state, lowest density state, coffee state, Khetri copper, Jamnagar refinery, North-South corridor north end, Tuticorin)	diagram/graph	N			map work, no chapter
+2023	main	64/5/1	image	1	A	1	MCQ	3	Human Development Index origin	Economist who created HDI in 1990 (Mahbub-ul-Haq)	recall	N			
+2023	main	64/5/1	image	2	A	1	MCQ	3	Approaches to human development	Approach initially proposed by ILO (basic needs)	recall	N			
+2023	main	64/5/1	image	3	A	1	MCQ	3	Key areas of human development	Which is not a key area (economic disadvantage)	recall	N			
+2023	main	64/5/1	image	4	A	1	MCQ	6	Employment by sector	Sector employing most workers in developed economy (tertiary)	recall	N			
+2023	main	64/5/1	image	5	A	1	MCQ	6	Quaternary activities	Activity that is quaternary (production of information)	recall	N			
+2023	main	64/5/1	image	6	A	1	MCQ	6	Retail trading	Which is not a characteristic of retail trading (bulk business via intermediaries)	recall	N			
+2023	main	64/5/1	image	7	A	1	MCQ	5	Modern manufacturing	Which is not a characteristic of modern manufacturing (small organisations)	recall	N			
+2023	main	64/5/1	image	8	A	1	MCQ	4	Mixed farming	Feature of mixed farming (equal emphasis on crops and animals)	recall	N			
+2023	main	64/5/1	image	9	A	1	MCQ	10	Functional towns	Example of an educational town (Pilani)	recall	N			
+2023	main	64/5/1	image	10	A	1	MCQ	14	Bharmaur tribal region	Which statement is not true (it is not a notified tribal area)	recall	N			
+2023	main	64/5/1	image	11	A	1	MCQ	14	Indira Gandhi Canal	Which statement is not true (Rajasthan least benefited)	recall	N			
+2023	main	64/5/1	image	12	A	1	MCQ	14	NITI Aayog	Body that replaced Planning Commission (NITI Aayog)	recall	N			
+2023	main	64/5/1	image	13	A	1	MCQ	10	Functional classification of towns	Correct pair of town type and town (administrative-Bhopal)	recall	N			
+2023	main	64/5/1	image	14	A	1	MCQ	10	Types of rural settlements	Match settlement types with features (clustered, semi-clustered, hamleted, dispersed)	recall	N			
+2023	main	64/5/1	image	15	A	1	MCQ	12	Jhabua watershed management	Passage MCQ: why Jhabua tribals are poor; option not correct (watershed management)	recall	N			separate 1-mark MCQ on shared case study; chapter 12 as agent D for watershed cases; also 14
+2023	main	64/5/1	image	16	A	1	MCQ	12	Jhabua watershed management	Passage MCQ: how people developed pasture lands (common property resource)	recall	N			separate 1-mark MCQ on shared case study; chapter 12 as agent D for watershed cases; also 14
+2023	main	64/5/1	image	17	A	1	MCQ	12	Jhabua watershed management	Passage MCQ: how Bhils revived common property resources (controlled open grazing)	recall	N			separate 1-mark MCQ on shared case study; chapter 12 as agent D for watershed cases; also 14
+2023	main	64/5/1	image	18	B	3	CASE	7	Transport and communication	Passage: utility of transportation, define communication, difference between transport and communication	conceptual	N			
+2023	main	64/5/1	image	19	B	3	CASE	2	Most populous countries	Bar graph of populous countries: highest populous country, number of Asian countries shown, how landforms affect density in Asia (VI: climate factor)	diagram/graph	N			
+2023	main	64/5/1	image	20	C	3	SA	1	Definition of human geography	Support statement: study of changing relationship between unresting man and unstable earth	conceptual	N			
+2023	main	64/5/1	image	21	C	3	SA	5	Modern manufacturing and R and D	Technological innovation and R and D in modern manufacturing (OR speedy transport essential for industry)	conceptual	Y	7	Transport and industry	
+2023	main	64/5/1	image	22	C	3	SA	8	Bases of international trade	Geological structure, minerals and climate as bases of trade	conceptual	N			
+2023	main	64/5/1	image	23	C	3	SA	12	Water conservation need	Declining fresh water and rising demand need conservation (OR many watershed programmes initiated)	conceptual	Y	12	Watershed programmes	
+2023	main	64/5/1	image	24	D	5	LA	2	Factors of population distribution	Geographical factors affecting world population distribution (OR economic and social factors 3+2)	conceptual	Y	2	Economic and social factors of distribution	
+2023	main	64/5/1	image	25	D	5	LA	7	Road and rail transport	Problems of road transport in mountains and hot deserts (OR benefits of rail transport)	recall	Y	7	Benefits of rail transport	
+2023	main	64/5/1	image	26	D	5	LA	9	Population growth phases India	Aspects of population growth in India in 1951-81 and 1981-2021	conceptual	N			
+2023	main	64/5/1	image	27	D	5	LA	16	Indian seaports and trade	Significance of sea ports in promoting India foreign trade	conceptual	N			
+2023	main	64/5/1	image	28	D	5	LA	11	Problems of Indian agriculture	Explain five major problems of Indian agriculture	conceptual	N			
+2023	main	64/5/1	image	29	E	5	LA	18	World map features	World map: identify five of seven (Asian airport, Suez canal, North American port, Trans-Australian terminus, African nomadic herding, grain farming, European airport)	diagram/graph	N			map work, no chapter
+2023	main	64/5/1	image	30	E	5	LA	19	India map features	India map: locate five of seven (highest density state, urbanised state, jute state, Koraput bauxite, Jharia coal, Mangaluru, Punjab airport)	diagram/graph	N			map work, no chapter
+2024	compartment	64/S/1	text	1	A	1	MCQ	2	Components of population change	Pick the component of population change (migration)	recall	N			
+2024	compartment	64/S/1	text	2	A	1	MCQ	14	Indira Gandhi Canal command area	Positive impact of irrigation in canal command area (higher productivity)	recall	N			
+2024	compartment	64/S/1	text	3	A	1	MCQ	3	Sustainable development report	Brundtland Report known as Our Common Future	recall	N			
+2024	compartment	64/S/1	text	4	A	1	MCQ	14	Bharmaur tribal region	Tribe dominating Bharmaur region (Gaddi)	recall	N			
+2024	compartment	64/S/1	text	5	A	1	MCQ	11	Tea plantation in India	Area where tea plantation began first (Brahmaputra Valley of Assam)	recall	N			
+2024	compartment	64/S/1	text	6	A	1	MCQ	11	Cotton producing states	Leading pair of cotton producing states (Gujarat and Maharashtra)	recall	N			
+2024	compartment	64/S/1	text	7	A	1	MCQ	12	Water use by sector	Sector using most surface and groundwater (agriculture)	recall	N			
+2024	compartment	64/S/1	text	8	A	1	MCQ	12	Haryali project	Sponsor of Haryali watershed project (Central Government)	recall	N			
+2024	compartment	64/S/1	text	9	A	1	MCQ	16	Indian sea ports	Natural harbour and biggest port of India (Mumbai)	recall	N			
+2024	compartment	64/S/1	text	10	A	1	MCQ	16	Composition of India's exports	Commodity group with highest exports in 2016-17 (manufactured goods)	recall	N			
+2024	compartment	64/S/1	text	11	A	1	MCQ	17	Land pollution sources	Choose correct sources of land pollution from four statements	recall	N			
+2024	compartment	64/S/1	text	12	A	1	AR	2	Factors of population distribution	Mineral and industrial areas densely populated because of jobs	conceptual	N			
+2024	compartment	64/S/1	text	13	A	1	MCQ	6	Tertiary activities	Identify tertiary activity (work of plumbers)	recall	N			
+2024	compartment	64/S/1	text	14	A	1	AR	17	Slum settlements	Slums are least-choice residential areas with poor amenities	conceptual	N			
+2024	compartment	64/S/1	text	15	A	1	MCQ	2	Demographic transition theory	Graph: true statement about Stage I (high fertility and mortality)	recall	N			
+2024	compartment	64/S/1	text	16	A	1	MCQ	2	Demographic transition theory	Graph: feature of Stage II (fall in mortality)	recall	N			
+2024	compartment	64/S/1	text	17	A	1	MCQ	2	Demographic transition theory	Graph: feature of last stage (fertility and mortality decline)	recall	N			
+2024	compartment	64/S/1	text	18	B	3	CASE	17	Water pollution and ecological restoration	Daurala passage: groundwater contamination, one problem, restoration measure, NGO role in health	conceptual	N			
+2024	compartment	64/S/1	text	19	B	3	CASE	7	Suez Canal map	Map: country of Suez Canal, ports at both ends, two reasons of importance for trade (VI alternative)	diagram/graph	N			
+2024	compartment	64/S/1	text	20	C	3	SA	1	Naturalisation of humans	Examine how nature gives opportunities and gets humanised	conceptual	N			
+2024	compartment	64/S/1	text	21	C	3	SA	3	Approaches to human development	Basic needs approach main aspects	conceptual	Y	3	Welfare approach	OR: welfare approach aspects
+2024	compartment	64/S/1	text	22	C	3	SA	10	Rural settlements India	Features of clustered settlements	conceptual	Y	10	Dispersed settlements	OR: dispersed settlements features
+2024	compartment	64/S/1	text	23	C	3	SA	13	Solar energy potential	Examine solar energy potential in India	conceptual	N			
+2024	compartment	64/S/1	text	24	D	5	LA	4	Subsistence agriculture	Features of primitive subsistence agriculture	conceptual	Y	4	Commercial livestock rearing	OR: commercial livestock rearing features
+2024	compartment	64/S/1	text	25	D	5	LA	5	Large scale manufacturing	Characteristics of large scale manufacturing industries	conceptual	N			
+2024	compartment	64/S/1	text	26	D	5	LA	8	Trade dependence	Justify that trade can harm nations through dependence on others	conceptual	N			
+2024	compartment	64/S/1	text	27	D	5	LA	9	India population distribution	Uneven distribution linked to physical, social, economic, historical factors with examples	conceptual	N			
+2024	compartment	64/S/1	text	28	D	5	LA	15	Role of transport in development	Role of Indian Railways in economic development	conceptual	Y	15	Metalled roads	OR: role of metalled roads
+2024	compartment	64/S/1	text	29	E	5	LA	18	World map identification	Identify five of seven: sea port, airport, canal, gathering area, nomadic herding, rail terminal, grain farming (VI alternative)	diagram/graph	N			map work has no chapter
+2024	compartment	64/S/1	text	30	E	5	LA	19	India map locating	Locate five of seven: cotton state, Bihar refinery, Odisha bauxite, AP port, Kerala airport, TN coal, densest state (VI alternative)	diagram/graph	N			map work has no chapter
+2025	main	64/4/1	text	1	A	1	AR	5	Footloose industries	Footloose industries locate widely; reason cites transport network accessibility	conceptual	N			
+2025	main	64/4/1	text	2	A	1	MCQ	4	Crop regions of world and India	Choose correct statements on wheat, millets and northern China crops	recall	N			
+2025	main	64/4/1	text	3	A	1	MCQ	7	Transport services	Identify correct statement on transport services (organised industry meeting mobility needs)	recall	N			
+2025	main	64/4/1	text	4	A	1	MCQ	7	Sea routes before Suez Canal	Arrange ports Cape Town, Mombasa, London, Mumbai in route order Europe to India	recall	N			
+2025	main	64/4/1	text	5	A	1	MCQ	7	Types of sea ports	Correctly matched port type and example (oil port Tripoli)	recall	N			
+2025	main	64/4/1	text	6	A	1	MCQ	13	Iron ore reserves by state	Order of states by iron ore reserves (Odisha, Jharkhand, Chhattisgarh)	recall	N			
+2025	main	64/4/1	text	7	A	1	MCQ	11	Coffee cultivation	Identify crop from features: tropical plantation, three varieties, Karnataka over two-thirds (coffee)	recall	N			
+2025	main	64/4/1	text	8	A	1	MCQ	15	Border Roads Organisation	Objective of BRO (roads in high altitude mountain terrain)	recall	N			
+2025	main	64/4/1	text	9	A	1	AR	16	Kolkata port decline	Kolkata port significance fell due to silt in Hugli	conceptual	N			
+2025	main	64/4/1	text	10	A	1	MCQ	9	Adolescent population challenges	Pick what is not a challenge (high marriage age)	recall	N			
+2025	main	64/4/1	text	11	A	1	MCQ	9	Phases of population growth India	Choose correct features of the stagnant phase (statement set)	recall	N			
+2025	main	64/4/1	text	12	A	1	MCQ	9	Density and worker terms	Find incorrectly matched term and meaning (marginal worker)	recall	N			
+2025	main	64/4/1	text	13	A	1	MCQ	9	Occupational structure shift	Choose correct statements on structural shift in workforce	recall	N			
+2025	main	64/4/1	text	14	A	1	MCQ	9	Reason for population growth after 1951	Cause of rapid population growth in India (better medical facilities)	recall	N			
+2025	main	64/4/1	text	15	A	1	MCQ	2	Demographic transition theory	Graph: stage that indicates primitive society (Stage I)	recall	N			
+2025	main	64/4/1	text	16	A	1	MCQ	2	Demographic transition theory	Graph: stage with highest birth rate minus death rate gap (end of first part of Stage II)	recall	N			
+2025	main	64/4/1	text	17	A	1	MCQ	2	Demographic transition theory	Graph: reason for low net increase in third stage (low birth and low death rates)	recall	N			
+2025	main	64/4/1	text	18	B	3	CASE	8	Basis of international trade	Passage on industrial and agricultural nations: exports of industrialised nations, boosting trade, markets for finished goods	recall	N			
+2025	main	64/4/1	text	19	B	3	CASE	7	Rhine waterway map	Map: two terminal ports, two countries on the route, eastern tributary (VI alternative)	diagram/graph	N			
+2025	main	64/4/1	text	20	C	3	SA	1	Nature of human geography	Analyse human geography as highly interdisciplinary	conceptual	Y	1	Human geography and physical environment	English stem damaged in text; question wording taken from marking scheme
+2025	main	64/4/1	text	21	C	3	SA	6	Tertiary activities	Explain that tertiary activities include both production and exchange	conceptual	N			English stem damaged in text; question wording taken from marking scheme
+2025	main	64/4/1	text	22	C	3	SA	13	Metallic and non-metallic minerals	Distinguish metallic from non-metallic minerals with examples	conceptual	N			
+2025	main	64/4/1	text	23	C	3	CASE	10	Urbanisation trends table	Table of India towns and urban population: decade of largest rise in towns, trend, decade of lowest rise in urban share	numerical	N			
+2025	main	64/4/1	text	24	D	5	LA	3	Growth and development	Differentiate growth and development with examples	conceptual	N			
+2025	main	64/4/1	text	25	D	5	LA	4	Market gardening and horticulture	Justify market gardening and horticulture grow high value crops	conceptual	Y	5	High-tech industries	English stem damaged in text; question wording taken from marking scheme
+2025	main	64/4/1	text	26	D	5	LA	12	Water demand and irrigation	Evaluate that India's water demand is dominated by irrigation	conceptual	Y	12	Water pollution	English stem damaged in text; question wording taken from marking scheme
+2025	main	64/4/1	text	27	D	5	LA	16	Sea ports as trade gateways	Substantiate that Indian ports are gateways of international trade	conceptual	Y	15	Satellite communication	English stem damaged in text; question wording taken from marking scheme
+2025	main	64/4/1	text	28	D	5	LA	17	Urban waste disposal	Evaluate impact of urban waste disposal problem and suggest two measures (3+2)	conceptual	Y	17	Land degradation	OR: five measures against land degradation in India
+2025	main	64/4/1	text	29	E	5	LA	18	World map identification	Identify five of seven: sea port, airport, rail terminal, nomadic herding, grain farming, livestock rearing, gathering (VI alternative)	diagram/graph	N			map work has no chapter
+2025	main	64/4/1	text	30	E	5	LA	19	India map locating	Locate five of seven: wheat state, Bihar refinery, AP port, Bengal coal, Odisha iron ore, Karnataka manganese, Punjab airport (VI alternative)	diagram/graph	N			map work has no chapter
+2024	main	64/4/1	image	1	A	1	MCQ	6	Wholesale trade	Choose correct characteristics of wholesale trading from four statements	recall	N			
+2024	main	64/4/1	image	2	A	1	MCQ	8	World Trade Organisation	Headquarters of WTO (Geneva)	recall	N			
+2024	main	64/4/1	image	3	A	1	AR	5	Industrial location near raw materials	Ore-based industries near raw material sources; reason is lower transport cost	conceptual	N			
+2024	main	64/4/1	image	4	A	1	MCQ	9	Urban population growth in India	Pick the false reason for rapid urban population growth	recall	N			chapter 9 (rural-urban composition) from textbook page in marking scheme; also 10
+2024	main	64/4/1	image	5	A	1	MCQ	9	Urbanisation by state	State with highest percentage of urban population (Goa)	recall	N			chapter 9 (rural-urban composition) from textbook page in marking scheme; also 10
+2024	main	64/4/1	image	6	A	1	MCQ	11	Rice cultivation	Identify crop from features: tropical humid, three crops in West Bengal, kharif (rice)	recall	N			
+2024	main	64/4/1	image	7	A	1	AR	14	Resource base and economic development	Regional development depends on resources; needs technology and investment	conceptual	N			
+2024	main	64/4/1	image	8	A	1	MCQ	15	National waterways	Match National Waterway numbers 1,2,4,5 with rivers	recall	N			
+2024	main	64/4/1	image	9	A	1	MCQ	10	Modern cities of India	Example of a modern city (Surat)	recall	N			
+2024	main	64/4/1	image	10	A	1	MCQ	10	Garrison towns	Identify garrison towns (Mhow, Babina, Udhampur)	recall	N			
+2024	main	64/4/1	image	11	A	1	MCQ	10	Dispersed rural settlements	Identify settlement type from isolated huts on hill slopes (dispersed)	recall	N			
+2024	main	64/4/1	image	12	A	1	MCQ	15	Indian Railways history	1853 first railway line from Mumbai to Thane, 34 km	recall	N			
+2024	main	64/4/1	image	13	A	1	MCQ	17	Effects of water pollution	Body system most affected by water pollution (digestive)	recall	N			
+2024	main	64/4/1	image	14	A	1	MCQ	12	Watershed management Jhabua	Tribe in majority in Jhabua district (Bhil)	recall	N			
+2024	main	64/4/1	image	15	A	1	MCQ	2	Demographic transition theory	Passage: stages with almost stagnant natural growth (Stage I and last)	recall	N			
+2024	main	64/4/1	image	16	A	1	MCQ	2	Demographic transition theory	Passage: stage where death rate declined most (Stage II)	recall	N			
+2024	main	64/4/1	image	17	A	1	MCQ	2	Demographic transition theory	Passage: example country of second stage (Kenya)	recall	N			
+2024	main	64/4/1	image	18	B	3	CASE	6	Tertiary activities	Passage on services: why manpower matters, secondary versus tertiary activities, tertiary includes production and exchange	conceptual	N			
+2024	main	64/4/1	image	19	B	3	CASE	9	Occupational structure of India	Stacked bar chart 2011 by state: two top cultivator states, two UTs with most other workers, Tripura cultivator share (VI alternative essay)	diagram/graph	N			
+2024	main	64/4/1	image	20	C	3	SA	8	Basis of international trade	Explain how resource differences form basis of trade with examples	conceptual	Y	7	Inland ports and out-ports	OR: differences between inland and out-ports with examples
+2024	main	64/4/1	image	21	C	3	SA	12	Water conservation policy	Analyse three objectives of Jal Kranti Abhiyan	conceptual	Y	12	National Water Policy	OR: three key features of National Water Policy
+2024	main	64/4/1	image	22	C	3	SA	1	Humanisation of nature	Explain humanisation of nature with examples	conceptual	N			
+2024	main	64/4/1	image	23	C	3	SA	17	Urban waste disposal	Suggest and explain three measures for urban waste disposal in India	conceptual	N			
+2024	main	64/4/1	image	24	D	5	LA	3	Human development concept	Body publishing Human Development Report and four pillars (1+4)	conceptual	Y	3	Approaches to human development	OR: top HDI country in 2020 and four approaches (1+4)
+2024	main	64/4/1	image	25	D	5	LA	4	Commercial livestock rearing	Five features of commercial livestock rearing in world	conceptual	N			
+2024	main	64/4/1	image	26	D	5	LA	7	Satellite communication	Importance of satellite communication in the world with examples	conceptual	N			
+2024	main	64/4/1	image	27	D	5	LA	13	Mineral conservation	Five measures to conserve mineral resources in India	conceptual	Y	13	Solar energy	OR: importance of solar energy in India
+2024	main	64/4/1	image	28	D	5	LA	15	Pipelines in India	Examine pipelines as convenient efficient transport with examples	conceptual	Y	15	Road networks	OR: India has second largest road network
+2024	main	64/4/1	image	29	E	5	LA	18	World map identification	Identify five of seven: grain farming, livestock rearing, Trans-Canadian eastern station, Asian seaport, European airport, canal, nomadic herding (VI alternative)	diagram/graph	N			map work has no chapter
+2024	main	64/4/1	image	30	E	5	LA	19	India map locating	Locate five of seven: densest state, coffee state, Hazaribagh copper, Neyveli coal, Ratnagiri iron ore, Haldia port, Ahmedabad airport (VI alternative)	diagram/graph	N			map work has no chapter
+2024	main	64/5/1	image	1	A	1	MCQ	12	Watershed management programmes	State of Neeru-Meeru watershed programme (Andhra Pradesh)	recall	N			
+2024	main	64/5/1	image	2	A	1	MCQ	12	Water conservation awareness	Means of mass awareness on water conservation (TV and print media)	recall	N			
+2024	main	64/5/1	image	3	A	1	MCQ	12	Jal Kranti Abhiyan	Main objective of Jal Kranti Abhiyan (per capita water availability assurance)	recall	N			
+2024	main	64/5/1	image	4	A	1	AR	8	Free trade and developing countries	Free trade harms under-developed countries as they cannot compete	conceptual	N			
+2024	main	64/5/1	image	5	A	1	MCQ	11	Jute cultivation	True fact on jute in India (West Bengal leading producer)	recall	N			
+2024	main	64/5/1	image	6	A	1	MCQ	11	Cotton cultivation	Identify crop: kharif, semi-arid, Gujarat and Maharashtra leading (cotton)	recall	N			
+2024	main	64/5/1	image	7	A	1	MCQ	13	Manganese production	Leading manganese producing state (Odisha)	recall	N			
+2024	main	64/5/1	image	8	A	1	MCQ	13	Coalfields of India	Largest coalfield in India (Jharia)	recall	N			
+2024	main	64/5/1	image	9	A	1	MCQ	15	National waterways	Correctly matched waterway and stretch (NW 2 Sadiya-Dhubri)	recall	N			
+2024	main	64/5/1	image	10	A	1	MCQ	15	Railway zones	Match railway zones with headquarters	recall	N			
+2024	main	64/5/1	image	11	A	1	MCQ	15	Golden Quadrilateral	Metro city not linked by the Golden Quadrilateral (Hyderabad)	recall	N			
+2024	main	64/5/1	image	12	A	1	AR	7	Sea ports as trade gateways	Ports are gateways of trade; reason says only heavy cargo moves through them	conceptual	N			
+2024	main	64/5/1	image	13	A	1	MCQ	7	Types of sea ports	Example of an oil port (Abadan)	recall	N			
+2024	main	64/5/1	image	14	A	1	AR	15	Waterways in India	Waterway important for passengers and cargo; fuel-efficient and eco-friendly	conceptual	N			
+2024	main	64/5/1	image	15	A	1	MCQ	3	High human development countries	Passage: priority of high HDI countries (education and healthcare)	recall	N			
+2024	main	64/5/1	image	16	A	1	MCQ	3	High human development countries	Passage: what sets high HDI countries apart (investment in social sector)	recall	N			
+2024	main	64/5/1	image	17	A	1	MCQ	3	High human development countries	Passage: number of countries in high HDI group (53)	recall	N			
+2024	main	64/5/1	image	18	B	3	CASE	14	Bharmaur tribal development	Passage on Bharmaur region: location, cause of harsh climate, reason for economic backwardness	conceptual	N			
+2024	main	64/5/1	image	19	B	3	CASE	7	Rhine waterway map	Map: name of waterway, two eastern tributaries, terminal ports (VI alternative essay on inland waterways)	diagram/graph	N			
+2024	main	64/5/1	image	20	C	3	SA	1	Nature-human relationship	Examine that nature and humans are inseparable in geography	conceptual	Y	1	Environmental determinism	OR: main aspects of environmental determinism
+2024	main	64/5/1	image	21	C	3	SA	6	Periodic rural markets	Main features of periodic markets in rural areas	conceptual	N			
+2024	main	64/5/1	image	22	C	3	SA	10	Smart Cities Mission	Main objectives of Smart Cities Mission	conceptual	Y	10	Dispersed settlements	OR: dispersed settlements features in India
+2024	main	64/5/1	image	23	C	3	SA	16	Composition of India's trade	Examine changing composition of India's exports and imports with examples	conceptual	N			
+2024	main	64/5/1	image	24	D	5	LA	2	Factors of population distribution	Five factors affecting world population distribution	conceptual	N			
+2024	main	64/5/1	image	25	D	5	LA	4	Co-operative farming	Main characteristics of co-operative farming	conceptual	Y	4	Dairy farming	OR: dairy farming characteristics
+2024	main	64/5/1	image	26	D	5	LA	5	Small and large scale industries	Differentiate small and large scale manufacturing industries	conceptual	N			
+2024	main	64/5/1	image	27	D	5	LA	9	Urban population distribution India	Examine wide variation of urban population distribution over India	conceptual	Y	14	Inclusive development	OR is inclusive development (chapter 14); chapter 9 from marking scheme page for part (a)
+2024	main	64/5/1	image	28	D	5	LA	17	Air and water pollution	Two sources of air pollution and three control measures (2+3)	conceptual	Y	17	Water pollution	OR: two sources of water pollution and three measures (2+3)
+2024	main	64/5/1	image	29	E	5	LA	18	World map identification	Identify five of seven: sea port, airport, canal, gathering area, nomadic herding, rail terminal, grain farming (VI alternative)	diagram/graph	N			map work has no chapter
+2024	main	64/5/1	image	30	E	5	LA	19	India map locating	Locate five of seven: coffee state, UP refinery, Bengal coal, Goa port, densest state, Gujarat airport, Chhattisgarh iron ore (VI alternative)	diagram/graph	N			map work has no chapter
+2025	main	64/1/1	image	1	A	1	AR	5	Raw materials and manufacturing	Manufacturing industries linked with raw materials; reason says resources essential for survival	conceptual	N			
+2025	main	64/1/1	image	2	A	1	MCQ	4	Mining	Choose correct statements about mining (ancient tools, industrial revolution, stages)	recall	N			
+2025	main	64/1/1	image	3	A	1	MCQ	6	Quaternary activities	Main characteristic of quaternary activity (research and development)	recall	N			
+2025	main	64/1/1	image	4	A	1	MCQ	7	Airports of Asia	Arrange Beijing, Tokyo, Aden, Mumbai airports west to east	recall	N			
+2025	main	64/1/1	image	5	A	1	MCQ	7	Types of sea ports	Port that first brings in goods from many countries for re-export (entrepot)	recall	N			
+2025	main	64/1/1	image	6	A	1	MCQ	13	Oil refineries of India	Arrange Mumbai, Kochchi, Kayali, Mangaluru refineries south to north	recall	N			
+2025	main	64/1/1	image	7	A	1	MCQ	14	Indira Gandhi Canal command area	District of first phase of Rajasthan canal (Ganganagar)	recall	N			
+2025	main	64/1/1	image	8	A	1	MCQ	15	GAIL and pipelines	Main objective of GAIL (transport, process and market natural gas)	recall	N			
+2025	main	64/1/1	image	9	A	1	AR	16	Water transport and trade	Water transport vital to India's trade; reason says east coast has more ports	conceptual	N			
+2025	main	64/1/1	image	10	A	1	MCQ	17	Swachh Bharat Mission	Choose correct facts about Swachh Bharat Mission	recall	N			chapter 17 from textbook page in marking scheme; could also fit chapter 10
+2025	main	64/1/1	image	11	A	1	MCQ	17	Noise pollution	Unit of sound measurement (decibel)	recall	N			
+2025	main	64/1/1	image	12	A	1	MCQ	12	Case studies of regions	Correctly matched area and feature (Jhabua with Bhil tribe)	recall	N			also 14 and 17 (options cover Daurala, Bharmaur, Dharavi)
+2025	main	64/1/1	image	13	A	1	MCQ	17	Wastelands and land degradation	Wastelands unfit due to human activity: shifting cultivation and degraded pastures	recall	N			chapter 17 is my judgement
+2025	main	64/1/1	image	14	A	1	MCQ	17	Urban growth and waste	Share of world population in urban areas by 2050 (two third)	recall	N			
+2025	main	64/1/1	image	15	A	1	MCQ	3	High human development countries	Table and passage: key factor in high HDI countries (investment in social sector)	recall	N			
+2025	main	64/1/1	image	16	A	1	MCQ	3	Medium human development countries	Table and passage: reason for improvement in medium HDI countries (society oriented policies)	recall	N			
+2025	main	64/1/1	image	17	A	1	MCQ	3	Human development index ranges	Table: HDI score range for the medium category	recall	N			
+2025	main	64/1/1	image	18	B	3	CASE	8	Free trade and globalisation	Passage on trade liberalisation: meaning, effect on developing economies, two protective steps	conceptual	N			
+2025	main	64/1/1	image	19	B	3	CASE	7	Australian Trans-Continental Railway map	Map: part of continent, stations marked A and B, eastern and western end stations (VI alternative three characteristics)	diagram/graph	N			
+2025	main	64/1/1	image	20	C	3	SA	1	Nature-human relationship	Analyse that nature and humans are intertwined	conceptual	Y	1	Humanisation of nature	OR: humans use opportunities provided by nature
+2025	main	64/1/1	image	21	C	3	SA	6	Marketing centres	Differentiate rural and urban marketing centres with examples	conceptual	N			
+2025	main	64/1/1	image	22	C	3	SA	13	Non-conventional energy sources	Why India should use non-conventional energy for sustainable development	conceptual	N			
+2025	main	64/1/1	image	23	C	3	CASE	10	Urbanisation trends table	Table 1961-2011 of towns, urban population and growth: highest growth census year, trend of urban population, rise in number of towns	numerical	N			
+2025	main	64/1/1	image	24	D	5	LA	2	Migration and demographic transition	Define immigration and emigration, analyse demographic transition theory (2+3)	conceptual	N			
+2025	main	64/1/1	image	25	D	5	LA	5	Industrial location and transport cost	Justify cost of transport as key to industry location with examples	conceptual	Y	4	Dairy farming	OR: dairy farming near urban and industrial centres
+2025	main	64/1/1	image	26	D	5	LA	14	Target area planning	Meaning of target area planning and its need (1+4)	conceptual	Y	14	Regional planning and Bharmaur	OR: meaning of regional planning, outcomes of Bharmaur tribal project (1+4)
+2025	main	64/1/1	image	27	D	5	LA	15	Indian Railways	Support that railways moved freight and passengers and boosted economy	conceptual	Y	16	Indian ports	OR: Indian ports growing for successful international trade
+2025	main	64/1/1	image	28	D	5	LA	9	National Youth Policy	Evaluate National Youth Policy for overall development of youth and adolescents	conceptual	Y	9	Youth development measures	OR: measures for overall development of youth and adolescents
+2025	main	64/1/1	image	29	E	5	LA	18	World map identification	Identify five of seven: sea port, airport, inland waterway, nomadic herding, livestock rearing, grain farming, mixed farming (VI alternative)	diagram/graph	N			map work has no chapter
+2025	main	64/1/1	image	30	E	5	LA	19	India map locating	Locate five of seven: lowest density state, sugarcane state, Gujarat port, Jharkhand copper, MP manganese, Maharashtra iron ore, Karnataka airport (VI alternative)	diagram/graph	N			map work has no chapter
+2025	main	64/2/1	image	1	A	1	MCQ	1	Definitions of human geography	Scholar who defined human geography as synthetic study of human societies and earth surface	recall	N			
+2025	main	64/2/1	image	2	A	1	MCQ	1	Core concern of geography	Core concern of geography as a discipline (earth as home of humans and sustainability)	recall	N			
+2025	main	64/2/1	image	3	A	1	MCQ	1	Neodeterminism	Scholar who introduced neodeterminism (Griffith Taylor)	recall	N			
+2025	main	64/2/1	image	4	A	1	MCQ	7	Sea ports	Choose correct statements on ports, hinterland and gateways of trade	recall	N			
+2025	main	64/2/1	image	5	A	1	AR	8	World Trade Organisation	WTO widening rich-poor gulf; influential nations focus on own commercial interests	conceptual	N			
+2025	main	64/2/1	image	6	A	1	MCQ	8	Free trade	Fill blank: opening economies for trading is free trade	recall	N			
+2025	main	64/2/1	image	7	A	1	MCQ	10	Evolution of Indian towns	Arrange Jaipur, Chandigarh, Madurai, Jamshedpur oldest to newest	recall	N			
+2025	main	64/2/1	image	8	A	1	MCQ	10	Smart Cities Mission	Choose correct objectives of Smart Cities Mission	recall	N			
+2025	main	64/2/1	image	9	A	1	MCQ	10	Rural settlement types	Local names Panna, Para, Palli, Nagla, Dhani indicate hamleted settlement	recall	N			
+2025	main	64/2/1	image	10	A	1	AR	12	Groundwater depletion	Punjab, Haryana, west UP face groundwater crisis; use exceeds recharge	conceptual	N			
+2025	main	64/2/1	image	11	A	1	MCQ	14	Indira Gandhi Canal command area	Choose correct statements on Indira Gandhi Canal project and crop changes	recall	N			
+2025	main	64/2/1	image	12	A	1	MCQ	16	India's international trade	Choose correct statements on coastline, ports, Kandla, water transport cost	recall	N			
+2025	main	64/2/1	image	13	A	1	MCQ	17	Slum settlements	Reasons slums are areas of least choice (poor houses, amenities, hygiene)	recall	N			
+2025	main	64/2/1	image	14	A	1	MCQ	12	Watershed management Jhabua	Ministry funding Jhabua watershed programme (Rural Development)	recall	N			
+2025	main	64/2/1	image	15	A	1	MCQ	16	Composition of India's exports	Table 2009-17: category with continuous rise in export share	recall	N			
+2025	main	64/2/1	image	16	A	1	MCQ	16	Composition of India's exports	Table: category with largest fall 2015-16 to 2016-17	recall	N			
+2025	main	64/2/1	image	17	A	1	MCQ	16	Composition of India's exports	Table: category showing rise from 2010-11 to 2016-17	recall	N			
+2025	main	64/2/1	image	18	B	3	CASE	4	Hunting and gathering	Passage: impact of poaching, why early hunting was limited, why early man relied on nearby environment	conceptual	N			
+2025	main	64/2/1	image	19	B	3	CASE	11	Land use categories	Table 1950-51 vs 2014-15: reasons for fall in culturable waste, rise in current fallow, rise in net area sown	conceptual	N			
+2025	main	64/2/1	image	20	C	3	SA	2	World population distribution	Role of climate, water availability, soil fertility in distribution	conceptual	Y	2	Demographic transition theory	OR: three stages of demographic transition theory
+2025	main	64/2/1	image	21	C	3	CASE	7	Rhine waterway map	Map: country with most of Rhine, two countries linked, why heavily used (VI alternative)	diagram/graph	N			
+2025	main	64/2/1	image	22	C	3	SA	15	Rural roads	Main characteristics of rural roads in India	conceptual	N			
+2025	main	64/2/1	image	23	C	3	SA	12	Namami Gange Programme	Measures to achieve objectives of Namami Gange Programme	conceptual	N			also 17 (river pollution)
+2025	main	64/2/1	image	24	D	5	LA	3	Human development concept	Explain human development and four approaches (1+4)	conceptual	N			
+2025	main	64/2/1	image	25	D	5	LA	5	Large scale manufacturing	Main features of large scale manufacturing industries	conceptual	Y	5	High-tech industries	OR: features of high tech industries
+2025	main	64/2/1	image	26	D	5	LA	6	Service sector growth	Assess growth and significance of service sector in world economy	conceptual	Y	7	Transport and communication services	OR: transport and communication in world economy
+2025	main	64/2/1	image	27	D	5	LA	9	Rural-urban characteristics	Analyse rural-urban characteristics of India's population	conceptual	Y	9	Working population composition	OR: composition of working population in India
+2025	main	64/2/1	image	28	D	5	LA	13	Petroleum and byproducts	Petroleum as energy source with refining byproducts, with examples	conceptual	Y	13	Non-conventional energy	OR: non-conventional energy for sustainable development
+2025	main	64/2/1	image	29	E	5	LA	18	World map identification	Identify five of seven: German port, Trans-Siberian terminal, airport, gathering area, waterway, nomadic herding, grain farming (VI alternative)	diagram/graph	N			map work has no chapter
+2025	main	64/2/1	image	30	E	5	LA	19	India map locating	Locate five of seven: Odisha iron ore, Kerala port, Rajasthan copper, Bihar refinery, Punjab airport, densest state, jute state (VI alternative)	diagram/graph	N			map work has no chapter
+2025	main	64/5/1	text	1	A	1	AR	5	Industrial location near raw materials	Cheap bulky weight-losing raw material industries sit near sources; reason is cost reduction	conceptual	N			
+2025	main	64/5/1	text	2	A	1	MCQ	4	Gathering	Choose correct statements on gathering (harsh climate, market-oriented, primitive societies; Denmark wrongly cited)	recall	N			
+2025	main	64/5/1	text	3	A	1	MCQ	6	Retail trade	Identify true statement about retail trade (sale directly to consumers)	recall	N			
+2025	main	64/5/1	text	4	A	1	MCQ	7	Sea routes and canals	Pick the ocean route stem unreadable; answer San Francisco-New York (Panama route)	recall	N			stem not readable in English text; concept inferred from answer in marking scheme
+2025	main	64/5/1	text	5	A	1	MCQ	7	Ports by function	Ports specialised in bulk cargo called industrial ports	recall	N			
+2025	main	64/5/1	text	6	A	1	MCQ	13	Bauxite production states	Arrange Odisha, Gujarat, Chhattisgarh, Madhya Pradesh by bauxite output	recall	N			
+2025	main	64/5/1	text	7	A	1	MCQ	12	Groundwater utilisation	Group of states using groundwater moderately (Gujarat, UP, Bihar)	recall	N			
+2025	main	64/5/1	text	8	A	1	MCQ	15	Himalayan ranges	Stem unreadable; asks which Himalayan range (answer Pir Panjal)	recall	N			stem not readable; chapter uncertain (likely routes/passes through Himalayas)
+2025	main	64/5/1	text	9	A	1	AR	8	Benefits of international trade	Trade mutually beneficial; reason is obtaining needed items from other countries	conceptual	N			
+2025	main	64/5/1	text	10	A	1	MCQ	12	Yamuna pollution	Main polluter of Yamuna water in Delhi (domestic waste)	recall	N			
+2025	main	64/5/1	text	11	A	1	MCQ	12	Water-borne diseases	Identify set of water-borne diseases (hepatitis, diarrhoea, intestinal worms)	recall	N			
+2025	main	64/5/1	text	12	A	1	MCQ	9	Rural-urban migration push factors	Pick push factors among unemployment, jobs, backwardness, lack of medical facilities	recall	N			
+2025	main	64/5/1	text	13	A	1	MCQ	11	Land degradation	Reasons for pressure on agricultural land: erosion, salinisation, falling productivity	recall	N			
+2025	main	64/5/1	text	14	A	1	MCQ	12	Namami Gange objectives	Choose an objective of Namami Gange (monitor industrial effluents)	recall	N			
+2025	main	64/5/1	text	15	A	1	MCQ	3	HDI table reading	Table of eight countries with HDI 2021; which continent has most countries	recall	N			part of 15-17 table set
+2025	main	64/5/1	text	16	A	1	MCQ	3	HDI ranking	Arrange Singapore, Germany, Mexico, Israel low to high HDI	recall	N			part of 15-17 table set
+2025	main	64/5/1	text	17	A	1	MCQ	3	Countries and continents	Correctly matched country-continent pair (Austria-Europe)	recall	N			part of 15-17 table set
+2025	main	64/5/1	text	18	B	3	CASE	6	Tertiary activities passage	Passage on professional services; availing services, secondary vs tertiary difference, primary-secondary link example	conceptual	N			
+2025	main	64/5/1	text	19	B	3	CASE	7	Trans-Canadian Railway map	Map of rail line: terminal stations, oceans on either side, economic importance (VI alternative)	diagram/graph	N			map-based; VI candidates get a 3-mark description instead
+2025	main	64/5/1	text	20	C	3	SA	1	Naturalisation of humans	Examine naturalisation of humans (OR humanistic approach)	conceptual	Y	1	Humanistic approach	
+2025	main	64/5/1	text	21	C	3	SA	8	Importance of international trade	Explain importance of international trade in modern times	conceptual	N			
+2025	main	64/5/1	text	22	C	3	SA	13	Solar thermal energy	Why solar thermal energy has advantage over non-renewable energy in India	conceptual	N			English stem from marking scheme
+2025	main	64/5/1	text	23	C	3	CASE	10	Urbanisation trends table	Table of India urban towns, population, share, growth 1931-2001: increase in towns, minimum decade rise, decennial growth	numerical	N			
+2025	main	64/5/1	text	24	D	5	LA	2	Factors of population distribution	Analyse any five factors influencing world population distribution	conceptual	N			
+2025	main	64/5/1	text	25	D	5	LA	4	Ranching	Livestock ranching organised on scientific basis (OR mixed economy industries)	conceptual	Y	5	Mixed economy industries	OR chapter 5 mixed economy; stems from marking scheme
+2025	main	64/5/1	text	26	D	5	LA	7	Personal communication systems	How personal communication links user to world of information (OR changing pattern of India imports)	conceptual	Y	16	India import pattern	
+2025	main	64/5/1	text	27	D	5	LA	11	Common property resources	Define CPR, four characteristics (OR irrigated vs rainfed agriculture with examples)	conceptual	Y	11	Irrigated vs rainfed agriculture	CPR likely under land resources; also 11 for both
+2025	main	64/5/1	text	28	D	5	LA	9	India population density	Spatial variation in density in India with examples (OR uneven distribution of population)	conceptual	Y	9	Population distribution India	
+2025	main	64/5/1	text	29	E	5	LA	18	World map identification	Identify five of seven features: nomadic herding, sea port, grain farming, airport, inland waterway, rail terminus	diagram/graph	N			map work FHG-MAP; world map
+2025	main	64/5/1	text	30	E	5	LA	19	India map locating	Locate five of seven: rice state, UP refinery, Vembanad port, Odisha bauxite, Assam airport, Chhattisgarh iron ore, Rajasthan copper	diagram/graph	N			map work IPE-MAP
+2025	main	64/6/1	text	1	A	1	MCQ	6	Quaternary activities	Information-based services consumption belongs to which sector (quaternary)	recall	N			
+2025	main	64/6/1	text	2	A	1	MCQ	3	Human development concept	Who saw increased freedom of people as the aim of human development (Amartya Sen)	recall	N			
+2025	main	64/6/1	text	3	A	1	MCQ	2	Population theories	Concept attributed to Thomas Malthus; stem unreadable in English text	recall	N			stem not readable; chapter inferred from answer and book page
+2025	main	64/6/1	text	4	A	1	MCQ	6	Tertiary activities characteristics	Pick correct characteristics of tertiary activities (services, specialised, electrician doctor lawyer)	recall	N			
+2025	main	64/6/1	text	5	A	1	MCQ	8	Basis of international trade	Match geology, minerals, climate, culture with their features in trade	recall	N			
+2025	main	64/6/1	text	6	A	1	MCQ	6	Outsourcing	Characteristics of workforce in outsourcing (cheap skilled, English, call centres)	recall	N			
+2025	main	64/6/1	text	7	A	1	MCQ	8	Dumping in trade	Developed countries selling goods at low price to developing countries called goods dumping	recall	N			
+2025	main	64/6/1	text	8	A	1	MCQ	12	Watershed management Jhabua	Funding of Jhabua watershed programme (Central Government)	recall	N			chapter 12 judged (watershed case studies sit in water resources)
+2025	main	64/6/1	text	9	A	1	MCQ	8	World Trade Organisation	Correct fact about WTO (GATT its predecessor)	recall	N			
+2025	main	64/6/1	text	10	A	1	AR	17	Slum settlements	Slums lack housing, health, water; reason statement unreadable	conceptual	N			reason text not readable in English
+2025	main	64/6/1	text	11	A	1	MCQ	15	Road development plans	Plan introduced to improve roads in India (Twenty-Year Road Plan)	recall	N			
+2025	main	64/6/1	text	12	A	1	MCQ	10	Evolution of Indian towns	Arrange Lucknow, Varanasi, Bhilai, Jamshedpur oldest to newest	recall	N			
+2025	main	64/6/1	text	13	A	1	MCQ	10	Industrial towns	Which is an industrial town (Salem)	recall	N			
+2025	main	64/6/1	text	14	A	1	MCQ	10	Functional classification of towns	Correctly matched town type and example (mining-Singrauli)	recall	N			
+2025	main	64/6/1	text	15	A	1	MCQ	1	Nature and human interaction	Passage on human-environment relation; what is inseparable for understanding earth surface	recall	N			part of passage set Q15-17
+2025	main	64/6/1	text	16	A	1	MCQ	1	Core concern of geography	Passage: core concern of geography is earth as home of humans	recall	N			part of passage set Q15-17
+2025	main	64/6/1	text	17	A	1	MCQ	1	Technology and natural laws	Passage: technology developed through better understanding of natural laws	recall	N			part of passage set Q15-17
+2025	main	64/6/1	text	18	B	3	CASE	3	Human development choices	Passage: two areas of human development, reasons for lack of capability, conditions restricting choices	conceptual	N			
+2025	main	64/6/1	text	19	B	3	CASE	7	Rhine waterway map	Map: name waterway, ports Rotterdam and another, economic significance as inland waterway (VI alternative on waterways)	diagram/graph	N			map-based
+2025	main	64/6/1	text	20	C	3	SA	12	Water pollution measures	Suggest measures to overcome water pollution in India	conceptual	N			
+2025	main	64/6/1	text	21	C	3	SA	15	Bharatmala Project	Explain main features of Bharatmala road project	recall	N			
+2025	main	64/6/1	text	22	C	3	CASE	2	Demographic transition theory	Graph: reason for high growth in stage II, stage I vs III, conditions in stage III	conceptual	N			VI alternative asks main characteristics
+2025	main	64/6/1	text	23	C	3	SA	16	Indian sea ports	Characteristics of Kolkata port and hinterland (OR Mumbai port)	recall	Y	16	Mumbai port hinterland	
+2025	main	64/6/1	text	24	D	5	LA	11	Problems of Indian agriculture	Explain any five problems faced by agricultural sector in India	conceptual	N			
+2025	main	64/6/1	text	25	D	5	LA	4	Plantation agriculture	Main features of plantation agriculture (OR nomadic herding)	conceptual	Y	4	Nomadic herding	
+2025	main	64/6/1	text	26	D	5	LA	5	Industry cost and profit	Industries maximise profits by reducing costs, with examples (OR classification by raw material)	conceptual	Y	5	Classification of industries	
+2025	main	64/6/1	text	27	D	5	LA	12	Jal Kranti Abhiyan	Main objectives of Jal Kranti Abhiyan (OR methods of rainwater harvesting)	recall	Y	12	Rainwater harvesting	
+2025	main	64/6/1	text	28	D	5	LA	9	Population growth variation India	Regional variation in population growth in India (OR factors of uneven distribution)	conceptual	Y	9	Uneven population distribution	
+2025	main	64/6/1	text	29	E	5	LA	18	World map identification	Identify five of seven: grain farming, gathering, two sea ports, airport, nomadic herding, inland waterway	diagram/graph	N			map work FHG-MAP
+2025	main	64/6/1	text	30	E	5	LA	19	India map locating	Locate five of seven: cotton state, Chhattisgarh iron ore, Jharkhand copper, Goa port, Gujarat airport, Kolkata relief port, tea state	diagram/graph	N			map work IPE-MAP
+2025	main	64/7/1	text	1	A	1	MCQ	9	Dravidian language branches	Identify branches of Dravidian languages in India (central, south, north)	recall	N			
+2025	main	64/7/1	text	2	A	1	AR	13	Mineral quality and quantity	Inverse relation between quality and quantity of minerals; good minerals scarcer	conceptual	N			
+2025	main	64/7/1	text	3	A	1	MCQ	15	Border Roads Organisation	Which body built Chandigarh-Manali road (BRO)	recall	N			
+2025	main	64/7/1	text	4	A	1	MCQ	14	Indira Gandhi Canal command area	Command area stated relative to main canal in Rajasthan (left side); stem partly unreadable	recall	N			stem not fully readable; chapter inferred from book page
+2025	main	64/7/1	text	5	A	1	AR	9	Uneven population distribution India	India has uneven distribution; linked to physical, socio-economic, historical factors	conceptual	N			
+2025	main	64/7/1	text	6	A	1	MCQ	15	Air pollution control in metros	Practical measure to control urban air pollution (metro rail with CNG buses)	recall	N			
+2025	main	64/7/1	text	7	A	1	MCQ	3	Approaches to human development	Approach where humans are targets of development (welfare approach)	recall	N			
+2025	main	64/7/1	text	8	A	1	MCQ	4	Commercial grain farming	Agriculture type in Australian Downs (extensive commercial grain)	recall	N			
+2025	main	64/7/1	text	9	A	1	MCQ	5	Secondary activities	Sector converting raw materials to finished goods (secondary)	recall	N			
+2025	main	64/7/1	text	10	A	1	MCQ	6	Retail trade types	Vending machines and internet as retail trading examples	recall	N			
+2025	main	64/7/1	text	11	A	1	MCQ	3	Growth and development	Correct statement: growth may be negative or positive, development always positive	recall	N			
+2025	main	64/7/1	text	12	A	1	MCQ	6	Quaternary activities workers	Stem unreadable; options job roles, answer policy formulator	recall	N			stem not readable; chapter inferred
+2025	main	64/7/1	text	13	A	1	MCQ	3	Pillars of human development	Match equity, sustainability, productivity, empowerment with characteristics	recall	N			
+2025	main	64/7/1	text	14	A	1	MCQ	6	Tertiary activities characteristics	Choose correct features of tertiary activities (services, trade, teachers lawyers)	recall	N			
+2025	main	64/7/1	text	15	A	1	MCQ	8	Free trade liberalisation	Passage on free trade; term for opening economies (trade liberalisation)	recall	N			part of passage set Q15-17
+2025	main	64/7/1	text	16	A	1	MCQ	8	Free trade effects	Passage: group most adversely affected by free trade (developing countries)	recall	N			part of passage set Q15-17
+2025	main	64/7/1	text	17	A	1	MCQ	8	Transport impact on trade	Passage: transport and communication make goods travel faster and farther	recall	N			part of passage set Q15-17
+2025	main	64/7/1	text	18	B	3	CASE	3	Gender and human development	Passage on gender discrimination: one ill-effect, meaning of 'development if not engendered is endangered', Beti Bachao Beti Padhao objective	conceptual	N			chapter uncertain (could sit in human development)
+2025	main	64/7/1	text	19	B	3	CASE	4	Mining methods figure	Figure of open-cast and shaft mining: name methods, differentiate, which is more life-threatening	diagram/graph	N			figure-based; VI alternative on mining definition
+2025	main	64/7/1	text	20	C	3	SA	5	Industry location distribution	Reasons for uneven distribution of modern manufacturing industries (OR classify industries by product)	conceptual	Y	5	Classification of industries	
+2025	main	64/7/1	text	21	C	3	SA	1	Human dependence on resources	Humans directly dependent on natural resources, explain with examples	conceptual	N			chapter judgement (naturalisation idea); English stem from marking scheme
+2025	main	64/7/1	text	22	C	3	CASE	10	Urbanisation trends table	India urbanisation table: percent change 1951 to 1991, urban population trend, reason for rise in towns 1961-2001	numerical	N			
+2025	main	64/7/1	text	23	C	3	SA	12	Water quality	Define water quality and explain reasons for deteriorating surface water quality in India	conceptual	N			
+2025	main	64/7/1	text	24	D	5	LA	10	Urban differentiation India	Evaluate urban centres being differentiated by socio-economic indicators (OR land degradation human vs natural)	conceptual	Y	11	Land degradation	
+2025	main	64/7/1	text	25	D	5	LA	16	India imports composition	Explain changing pattern of composition of India's imports	conceptual	N			English stem from marking scheme
+2025	main	64/7/1	text	26	D	5	LA	11	Farming by moisture source	Classify Indian farming by moisture source (OR Common Property Resources and livelihood of landless)	conceptual	Y	11	Common property resources	
+2025	main	64/7/1	text	27	D	5	LA	2	Population distribution factors	Factors affecting world population distribution (OR define migration, pull vs push)	conceptual	Y	2	Migration pull and push factors	
+2025	main	64/7/1	text	28	D	5	LA	7	Trans-continental railways	Characteristics of Trans-Canadian Railway (OR Trans-Siberian Railway)	recall	Y	7	Trans-Siberian railway	English stem from marking scheme
+2025	main	64/7/1	text	29	E	5	LA	18	World map identification	Identify five of seven: sea ports, airport, Trans-Siberian terminal, waterway, livestock rearing, nomadic herding	diagram/graph	N			map work FHG-MAP
+2025	main	64/7/1	text	30	E	5	LA	19	India map locating	Locate five of seven: densest state, rice state, Maharashtra iron ore, Tamil Nadu coal, Gujarat port, Punjab airport, UP refinery	diagram/graph	N			map work IPE-MAP
+2025	compartment	64/S/1	text	1	A	1	MCQ	1	Definition of human geography	Who defined human geography as relation between unresting man and unstable earth (Semple)	recall	N			
+2025	compartment	64/S/1	text	2	A	1	MCQ	1	Environmental determinism and possibilism	Which statement indicates non-environmental determinism (creation of cultural landscapes)	conceptual	N			
+2025	compartment	64/S/1	text	3	A	1	MCQ	1	Human-nature metaphors	Which metaphor does not describe relation of humans with nature	recall	N			
+2025	compartment	64/S/1	text	4	A	1	MCQ	3	Aspects of human development	Choose important aspects: long healthy life, knowledge, resources	recall	N			
+2025	compartment	64/S/1	text	5	A	1	MCQ	3	Gross National Happiness	Concept advocating spiritual non-material aspects of life (GNH)	recall	N			
+2025	compartment	64/S/1	text	6	A	1	MCQ	3	Growth and development	Correct statements about development as qualitative positive change	recall	N			
+2025	compartment	64/S/1	text	7	A	1	MCQ	9	Census of India	Year of first complete census in India; options not readable	recall	N			options not readable in text
+2025	compartment	64/S/1	text	8	A	1	AR	9	Population explosion India	1951-81 period of population explosion; reason falling mortality and high fertility	conceptual	N			
+2025	compartment	64/S/1	text	9	A	1	MCQ	10	Evolution of Indian towns	Arrange Kolkata, Prayagraj, Dispur, Agra oldest to newest	recall	N			
+2025	compartment	64/S/1	text	10	A	1	MCQ	10	Rural settlement patterns	Compact geometric rural settlements in plains (clustered)	recall	N			
+2025	compartment	64/S/1	text	11	A	1	MCQ	10	Ancient towns of India	Correct statements about ancient towns (religious centres, Indus, 2000 years old)	recall	N			
+2025	compartment	64/S/1	text	12	A	1	AR	12	Per capita water availability	Per capita water falling; reason population growth and degradation of resources	conceptual	N			
+2025	compartment	64/S/1	text	13	A	1	MCQ	12	Water availability enhancement	Points that increase water availability: recycle, low quality water for cooling	recall	N			
+2025	compartment	64/S/1	text	14	A	1	MCQ	16	Sea ports of India	Port at entrance of Zuari estuary (Marmagao)	recall	N			
+2025	compartment	64/S/1	text	15	A	1	MCQ	11	Land use change India	Graph of land use 1950-51 to 2014-15; reason for rise in net area sown	conceptual	N			part of graph set Q15-17
+2025	compartment	64/S/1	text	16	A	1	MCQ	11	Land use change India	Graph: land use category with largest absolute increase (net area sown)	recall	N			part of graph set Q15-17
+2025	compartment	64/S/1	text	17	A	1	MCQ	11	Land use change India	Graph: land use category with largest absolute decrease	recall	N			part of graph set Q15-17
+2025	compartment	64/S/1	text	18	B	3	CASE	7	Digital divide	Passage: define digital divide, cause of uneven ICT development, why divide exists within countries	conceptual	N			chapter 7 judged (digital divide in communication); could be 6
+2025	compartment	64/S/1	text	19	B	3	CASE	15	India road network table	Table of road lengths 2016: highways difference, district vs state roads difference, why rural roads are longest	numerical	N			
+2025	compartment	64/S/1	text	20	C	3	SA	2	Economic factors of population distribution	Three economic factors affecting world population distribution (OR three components of population change)	conceptual	Y	2	Components of population change	
+2025	compartment	64/S/1	text	21	C	3	CASE	7	Suez Canal map	Map of Nile delta waterway: identify canal, ports at both ends, water bodies joined (VI alternative Panama Canal)	diagram/graph	N			map-based
+2025	compartment	64/S/1	text	22	C	3	SA	9	Physical features and population	Physical characteristics of India and population distribution go together, analyse	conceptual	N			
+2025	compartment	64/S/1	text	23	C	3	SA	16	India imports composition	Changing composition of India's imports since 1950s	conceptual	N			
+2025	compartment	64/S/1	text	24	D	5	LA	5	Industrial location factors	Factors influencing industrial location to cut costs and maximise profit	conceptual	N			
+2025	compartment	64/S/1	text	25	D	5	LA	4	Nomadic herding decline	Fewer nomadic herders and shrinking areas, with examples (OR Mediterranean agriculture)	conceptual	Y	4	Mediterranean agriculture	
+2025	compartment	64/S/1	text	26	D	5	LA	8	International trade benefits and harms	Trade may harm some nations yet continues (OR mutually beneficial to partners)	conceptual	Y	8	Benefits of international trade	
+2025	compartment	64/S/1	text	27	D	5	LA	13	Mineral resources India	Characteristics of Indian minerals and conservation measures (OR future of non-conventional energy)	conceptual	Y	13	Non-conventional energy	
+2025	compartment	64/S/1	text	28	D	5	LA	12	Water quality degradation	Indiscriminate water use degrades quality, examine and suggest remedies (OR urban waste disposal)	conceptual	Y	17	Urban waste disposal	OR chapter 17 judged (environmental issue)
+2025	compartment	64/S/1	text	29	E	5	LA	18	World map identification	Identify five of seven: sea port, rail terminus, airport, gathering area, waterway, nomadic herding, mixed farming	diagram/graph	N			map work FHG-MAP
+2025	compartment	64/S/1	text	30	E	5	LA	19	India map locating	Locate five of seven: Maharashtra iron ore, AP port, Odisha bauxite, Bihar refinery, Tamil Nadu airport, lowest density state, tea state	diagram/graph	N			map work IPE-MAP
+2026	main	64/1/1	text	1	A	1	MCQ	3	Growth and development	Correct statements about concept of development (positive change, relative to value)	recall	N			
+2026	main	64/1/1	text	2	A	1	MCQ	3	Approaches to human development	Match income, welfare, basic needs, capability approaches with characteristics	recall	N			
+2026	main	64/1/1	text	3	A	1	MCQ	4	Subsistence gathering regions	Low-latitude zone of subsistence gathering (Southeast Asia)	recall	N			
+2026	main	64/1/1	text	4	A	1	MCQ	7	Oil tanker ports	Correct group of oil tanker ports (Maracaibo, Esskhira, Tripoli)	recall	N			
+2026	main	64/1/1	text	5	A	1	AR	8	WTO and market access	Developed countries opened markets to developing; WTO handles global trade rules	conceptual	N			
+2026	main	64/1/1	text	6	A	1	MCQ	6	Tertiary activities	Correct statements on tertiary activities (services, plumber doctor publisher)	recall	N			
+2026	main	64/1/1	text	7	A	1	MCQ	6	Collar worker categories	Correctly matched collar colour and worker type	recall	N			
+2026	main	64/1/1	text	8	A	1	MCQ	6	Medical tourism	True statement on medical tourism in India (cheap treatment travel)	recall	N			
+2026	main	64/1/1	text	9	A	1	MCQ	9	Language families of India	States where Dravidian languages are mainly spoken	recall	N			
+2026	main	64/1/1	text	10	A	1	MCQ	9	Phases of population growth India	Phase with negative decadal growth (Phase I)	recall	N			
+2026	main	64/1/1	text	11	A	1	MCQ	15	Golden Quadrilateral	Clockwise order of cities from Delhi on Golden Quadrilateral	recall	N			
+2026	main	64/1/1	text	12	A	1	MCQ	15	Railway zones	City headquartering two railway zones (Bilaspur)	recall	N			
+2026	main	64/1/1	text	13	A	1	MCQ	11	Land degradation natural process	Which is a natural land degradation process (gully erosion)	recall	N			
+2026	main	64/1/1	text	14	A	1	MCQ	17	Noise pollution	Unit measuring loudness of sound (decibel)	recall	N			chapter judgement (urban noise pollution)
+2026	main	64/1/1	text	15	A	1	MCQ	2	Most populous countries table	Table of nine populous countries; count Asian countries	numerical	N			part of table set Q15-17
+2026	main	64/1/1	text	16	A	1	MCQ	2	Most populous countries table	Table: which continents are not represented	recall	N			part of table set Q15-17
+2026	main	64/1/1	text	17	A	1	MCQ	2	Most populous countries table	Table: combined world share of China and Brazil	numerical	N			part of table set Q15-17
+2026	main	64/1/1	text	18	B	3	CASE	4	Commercial grain farming map	Map of extensive commercial grain areas: name area A, crops of A, importance of area B (VI alternative on characteristics)	diagram/graph	N			map-based; sub-part 18.2 text not readable but question has three parts
+2026	main	64/1/1	text	19	B	3	CASE	12	Industrial water pollution	Passage: how industries pollute water, minimising measures, two highly polluted rivers	conceptual	N			
+2026	main	64/1/1	text	20	C	3	SA	1	Man and earth relationship	Examine relationship between unresting man and unstable earth	conceptual	N			
+2026	main	64/1/1	text	21	C	3	SA	3	Sustainability pillar	Importance of sustainability as pillar of human development	conceptual	N			
+2026	main	64/1/1	text	22	C	3	SA	10	Urban settlements India	Characteristics of urban settlements in India (OR evolution of towns)	recall	Y	10	Evolution of towns	
+2026	main	64/1/1	text	23	C	3	CASE	9	Workforce composition table	Sectoral workforce India 2011: female primary vs tertiary gap, male variation, low secondary share	conceptual	N			also 6
+2026	main	64/1/1	text	24	D	5	LA	5	Industrial location cost	Industries should be at minimum production cost points, examine	conceptual	N			
+2026	main	64/1/1	text	25	D	5	LA	7	Land transport significance	Significance of railways in the world (OR road transport)	conceptual	Y	7	Road transport	
+2026	main	64/1/1	text	26	D	5	LA	11	Land use patterns	Land use influenced by economic activities with examples (OR Indian agricultural problems physical and institutional)	conceptual	Y	11	Problems of Indian agriculture	
+2026	main	64/1/1	text	27	D	5	LA	13	Petroleum and iron ore	Significance and distribution of petroleum in India (OR iron ore)	conceptual	Y	13	Iron ore distribution	
+2026	main	64/1/1	text	28	D	5	LA	16	Indian seaports and trade	Importance of Indian seaports for trade (OR changing pattern of India's trade)	conceptual	Y	16	India trade pattern	
+2026	main	64/1/1	text	29	E	5	LA	18	World map identification	Identify five of seven: Trans-Siberian terminus, sea port, airport, shipping canal, gathering, livestock rearing, dairy farming	diagram/graph	N			map work FHG-MAP
+2026	main	64/1/1	text	30	E	5	LA	19	India map locating	Locate five of seven: densest state, tea state, Chhattisgarh iron ore, Odisha bauxite, UP refinery, Kandla port, Punjab airport	diagram/graph	N			map work IPE-MAP
+2026	main	64/2/1	text	1	A	1	AR	1	Nature-human dichotomy	Dichotomy between physical elements and humans; reason says nature and humans are intertwined	conceptual	N			
+2026	main	64/2/1	text	2	A	1	MCQ	1	Neo-determinism	Statement of no absolute necessity or freedom relates to neo-determinism	recall	N			
+2026	main	64/2/1	text	3	A	1	MCQ	1	Sub-fields of human geography	Which listed fields belong to social geography (leisure, gender)	recall	N			
+2026	main	64/2/1	text	4	A	1	MCQ	4	Intensive farming	Most labour-intensive farming type (subsistence agriculture)	recall	N			
+2026	main	64/2/1	text	5	A	1	MCQ	5	Mineral-based industries	Example of non-metallic mineral based industry (cement)	recall	N			
+2026	main	64/2/1	text	6	A	1	AR	14	Sustainable development origin	Sustainable development concept emerged; awareness of environment in 1960s West	conceptual	N			assertion text partly unreadable
+2026	main	64/2/1	text	7	A	1	MCQ	13	Coal mining areas of India	Arrange Singareni, Neyveli, Jharia, Talcher south to north	recall	N			
+2026	main	64/2/1	text	8	A	1	MCQ	14	Hill area development	What to keep in mind for hill area programme (ecosystem, topography)	conceptual	N			
+2026	main	64/2/1	text	9	A	1	MCQ	13	Mineral and mine match	Match iron ore, manganese, bauxite, copper with mining places	recall	N			
+2026	main	64/2/1	text	10	A	1	MCQ	13	Bauxite identification	Identify non-ferrous ore, Odisha leading, used for aluminium (bauxite)	recall	N			options partly unreadable
+2026	main	64/2/1	text	11	A	1	MCQ	16	India exports composition	Largest contributor to India's exports (manufactured goods)	recall	N			
+2026	main	64/2/1	text	12	A	1	MCQ	15	Airport regulation	Body regulating air traffic at major airports (Airports Authority of India)	recall	N			
+2026	main	64/2/1	text	13	A	1	MCQ	16	Sea ports of India	Port on Zuari estuary (Marmagao)	recall	N			
+2026	main	64/2/1	text	14	A	1	MCQ	15	National waterways	Correctly matched national waterway and stretch	recall	N			
+2026	main	64/2/1	text	15	A	1	MCQ	3	HDI table 2022	Table of nine countries HDI; count countries in low category	numerical	N			part of table set Q15-17
+2026	main	64/2/1	text	16	A	1	MCQ	3	HDI categories	Table: category of Congo (low)	recall	N			part of table set Q15-17
+2026	main	64/2/1	text	17	A	1	MCQ	3	HDI categories	Table: European country in very high category	recall	N			part of table set Q15-17
+2026	main	64/2/1	text	18	B	3	CASE	6	Quaternary sector passage	Passage: define outsourcing, sector employing over half of developed workers, service demanded by fund managers	recall	N			
+2026	main	64/2/1	text	19	B	3	CASE	7	Trans-Siberian Railway map	Map: eastern terminus, agro centre on route, sea near western terminus (VI alternative three features)	diagram/graph	N			map-based
+2026	main	64/2/1	text	20	C	3	SA	8	Benefits of international trade	Trade mutually beneficial to nations (OR sea ports as gateways of trade)	conceptual	Y	8	Sea ports and trade	
+2026	main	64/2/1	text	21	C	3	SA	7	North Atlantic sea route	Explain importance of Northern Atlantic sea route	recall	N			
+2026	main	64/2/1	text	22	C	3	CASE	10	Urbanisation trends table	Urbanisation 1961-2011: decade with lowest rise in towns, net increase 1981-91, decennial growth rate	numerical	N			
+2026	main	64/2/1	text	23	C	3	SA	15	National highways	Need to extend national highway network in India	conceptual	N			
+2026	main	64/2/1	text	24	D	5	LA	2	Population distribution factors	Landforms and urbanisation effect on world population distribution (OR water availability and industrialisation)	conceptual	Y	2	Population distribution factors	
+2026	main	64/2/1	text	25	D	5	LA	4	Hunting gathering and ranching	Earliest humans depended on environment, hunting and gathering (OR commercial livestock vs nomadic herding)	conceptual	Y	4	Commercial livestock rearing	
+2026	main	64/2/1	text	26	D	5	LA	11	Problems of Indian agriculture	Low productivity and National Mission for Sustainable Agriculture (OR indebtedness and farmer's portal)	conceptual	Y	11	Farmer indebtedness	
+2026	main	64/2/1	text	27	D	5	LA	3	Women empowerment campaign	Beti Bachao Beti Padhao as effective step to empower women, justify	conceptual	N			chapter judgement (gender in human development)
+2026	main	64/2/1	text	28	D	5	LA	17	Air and noise pollution	Causes of air pollution and three measures (OR noise pollution causes and measures)	conceptual	Y	17	Noise pollution	
+2026	main	64/2/1	text	29	E	5	LA	18	World map identification	Identify five of seven: sea port, airport, shipping canal, gathering, nomadic herding, livestock rearing, grain farming	diagram/graph	N			map work FHG-MAP
+2026	main	64/2/1	text	30	E	5	LA	19	India map locating	Locate five of seven: sugarcane state, Bihar refinery, Bengal coal, Maharashtra iron ore, MP manganese, Odisha port, Telangana airport	diagram/graph	N			map work IPE-MAP
+2026	main	64/3/1	text	1	A	1	MCQ	3	Objectives of human development	Main objective of human development (long, healthy, meaningful life options)	recall	N			
+2026	main	64/3/1	text	2	A	1	MCQ	3	Low human development countries	True aspects of countries with low human development (turmoil, poor health)	recall	N			
+2026	main	64/3/1	text	3	A	1	MCQ	7	Types of ports by function	Port type categorised on function (oil port)	recall	N			
+2026	main	64/3/1	text	4	A	1	MCQ	5	Cottage manufacturing	True characteristics of cottage manufacturing (local raw material, family labour)	recall	N			
+2026	main	64/3/1	text	5	A	1	MCQ	5	Forest-based industry	Product of forest-based industry (paper)	recall	N			
+2026	main	64/3/1	text	6	A	1	MCQ	5	Large-scale manufacturing	Factors in large-scale manufacturing (technology, large investment)	recall	N			
+2026	main	64/3/1	text	7	A	1	MCQ	8	Bases of international trade	Which is not a base of international trade (social diversity)	recall	N			
+2026	main	64/3/1	text	8	A	1	MCQ	7	Types of ports	Match packet station, naval port, port of call, entrepot with examples	recall	N			
+2026	main	64/3/1	text	9	A	1	MCQ	9	Population growth phases India	Decade with negative population growth in India; options not readable	recall	N			options not readable in text
+2026	main	64/3/1	text	10	A	1	MCQ	10	Urbanisation by state	States with lowest urban population percentage (Bihar and Himachal)	recall	N			
+2026	main	64/3/1	text	11	A	1	MCQ	15	Atal Tunnel	Places connected by Atal Tunnel (Manali and Lahaul-Spiti)	recall	N			
+2026	main	64/3/1	text	12	A	1	MCQ	15	Gas pipeline	Organisation that built Hazira-Vijaipur-Jagdishpur pipeline (GAIL)	recall	N			
+2026	main	64/3/1	text	13	A	1	MCQ	12	Jhabua watershed management	Ministry funding Jhabua watershed programme (Ministry of Agriculture)	recall	N			chapter 12 judged (watershed case studies sit in water resources)
+2026	main	64/3/1	text	14	A	1	MCQ	11	Wastelands classification	Body that classified wastelands in India (National Remote Sensing Centre)	recall	N			
+2026	main	64/3/1	text	15	A	1	MCQ	3	HDI table 2022	Table of six countries HDI; best ranked country	recall	N			part of table set Q15-17
+2026	main	64/3/1	text	16	A	1	MCQ	3	HDI ranking	Arrange Mauritius, Singapore, Sweden, Venezuela by descending HDI	recall	N			part of table set Q15-17
+2026	main	64/3/1	text	17	A	1	MCQ	3	Countries and continents	Continent with most countries in HDI table	recall	N			part of table set Q15-17
+2026	main	64/3/1	text	18	B	3	CASE	4	Nomadic herding map	Map: identify area A, animal reared in B, main characteristic (VI alternative hunting and gathering)	diagram/graph	N			map-based
+2026	main	64/3/1	text	19	B	3	CASE	12	Water pollution and Namami Gange	Passage: main cause of water pollution, two Namami Gange features, health impact	conceptual	N			
+2026	main	64/3/1	text	20	C	3	SA	1	Neo-determinism	Explain concept of neo-determinism	conceptual	N			
+2026	main	64/3/1	text	21	C	3	CASE	2	Demographic transition Stage I	Diagram: stage I traits by birth rate, death rate, growth (VI alternative demographic cycle)	conceptual	N			diagram-based
+2026	main	64/3/1	text	22	C	3	SA	9	Adolescents and skill policy	Adolescents have potential but are vulnerable (OR need for National Skill Development Policy)	conceptual	Y	9	National Skill Development Policy	
+2026	main	64/3/1	text	23	C	3	SA	10	Clustered rural settlements	Characteristics of clustered rural settlements in India	recall	N			
+2026	main	64/3/1	text	24	D	5	LA	6	Quaternary activities	Quaternary activities need specialised knowledge and skill, justify	conceptual	N			
+2026	main	64/3/1	text	25	D	5	LA	7	Roads and railways world	Roads in trade and commerce (OR railways for bulky goods and long distances)	conceptual	Y	7	Railways	
+2026	main	64/3/1	text	26	D	5	LA	15	Urban transport and communication	Metro rail revolutionised urban transport (OR internet most advanced personal communication)	conceptual	Y	15	Internet communication India	
+2026	main	64/3/1	text	27	D	5	LA	11	Indian agriculture	Agricultural development since independence (OR problems of Indian agriculture)	conceptual	Y	11	Problems of Indian agriculture	
+2026	main	64/3/1	text	28	D	5	LA	13	Energy resources India	Non-conventional energy equitably distributed (OR conventional sources need replacing)	conceptual	Y	13	Conventional energy exhaustibility	
+2026	main	64/3/1	text	29	E	5	LA	18	World map identification	Identify five of seven: Trans-Australian terminus, sea port, airport, waterway, gathering, grain farming, mixed farming	diagram/graph	N			map work FHG-MAP
+2026	main	64/3/1	text	30	E	5	LA	19	India map locating	Locate five of seven: rice state, wheat state, Odisha iron ore, Tamil Nadu coal, Bihar refinery, Gujarat port, Assam airport	diagram/graph	N			map work IPE-MAP
+2026	main	64/4/1	text	1	A	1	MCQ	2	Population distribution of Asia	Who said Asia has many places with few people and few with very many (Cressey)	recall	N			
+2026	main	64/4/1	text	2	A	1	AR	2	River valleys and population	River valleys said to be sparsely populated; reason water is vital for life	conceptual	N			
+2026	main	64/4/1	text	3	A	1	MCQ	4	Dairy farming regions	Region where dairy farming is well developed (New Zealand)	recall	N			
+2026	main	64/4/1	text	4	A	1	MCQ	5	Cottage industries	Correct characteristics of cottage industries (smallest units, local raw material, local markets)	recall	N			
+2026	main	64/4/1	text	5	A	1	MCQ	5	Forest-based industry	Example of forest-based industry (lac)	recall	N			
+2026	main	64/4/1	text	6	A	1	MCQ	11	Kharif crops North India	Correct set of kharif crops of North India (rice, jowar, bajra)	recall	N			
+2026	main	64/4/1	text	7	A	1	MCQ	11	Crops and leading states	Correctly matched crop and leading producer state (jute-West Bengal)	recall	N			
+2026	main	64/4/1	text	8	A	1	AR	10	Urban growth India	Urban population grew rapidly; workforce shifting from farm to non-farm work	conceptual	N			
+2026	main	64/4/1	text	9	A	1	MCQ	9	Indo-European languages	Major speech areas of Indo-European family	recall	N			
+2026	main	64/4/1	text	10	A	1	MCQ	13	Oil refineries of Assam	Arrange Guwahati, Numaligarh, Bongaigaon, Digboi west to east	recall	N			
+2026	main	64/4/1	text	11	A	1	MCQ	12	Haryali project	Main objective of Haryali project (water conservation for irrigation and fisheries)	recall	N			chapter 12 judged (watershed case studies sit in water resources)
+2026	main	64/4/1	text	12	A	1	MCQ	12	Ralegan Siddhi water conservation	Measures adopted in Ralegan Siddhi (percolation tanks, embankments, stall-feeding)	recall	N			chapter 12 judged (watershed case studies sit in water resources)
+2026	main	64/4/1	text	13	A	1	MCQ	15	Golden Quadrilateral	Institution that built Golden Quadrilateral (NHAI)	recall	N			
+2026	main	64/4/1	text	14	A	1	MCQ	15	National waterways	Kottapuram-Kollam stretch belongs to which National Waterway	recall	N			
+2026	main	64/4/1	text	15	A	1	MCQ	9	Phases of population growth	Table of birth, death, natural increase rates 1901-2011; duration of Phase III	recall	N			part of table set Q15-17
+2026	main	64/4/1	text	16	A	1	MCQ	9	Birth rate decades	Table: decade with lowest crude birth rate	recall	N			part of table set Q15-17
+2026	main	64/4/1	text	17	A	1	MCQ	9	Phases of population growth	Table: phase with continuously rising natural increase	recall	N			part of table set Q15-17
+2026	main	64/4/1	text	18	B	3	CASE	8	Free trade passage	Passage: define globalisation, role of transport in trade, why free trade hurts domestic producers	conceptual	N			
+2026	main	64/4/1	text	19	B	3	CASE	7	Shipping canal map	Map of canal: seas connected, northernmost and southernmost ports, bay A (VI alternative Panama Canal)	diagram/graph	N			map-based; canal identity not shown in text
+2026	main	64/4/1	text	20	C	3	SA	1	Human dependence on nature	Humans directly depend on nature for resources, justify with an example	conceptual	N			
+2026	main	64/4/1	text	21	C	3	SA	3	Pillars of human development	Concept of productivity as a pillar (OR empowerment)	conceptual	Y	3	Empowerment pillar	
+2026	main	64/4/1	text	22	C	3	SA	10	Rural settlements India	Difference between hamleted and dispersed rural settlements with examples	conceptual	N			
+2026	main	64/4/1	text	23	C	3	CASE	2	Demographic transition Stage III	Diagram: third stage by birth rate, death rate, growth (VI alternative characteristics)	conceptual	N			diagram-based
+2026	main	64/4/1	text	24	D	5	LA	17	Air pollution India	Main causes of air pollution in India and measures	conceptual	N			
+2026	main	64/4/1	text	25	D	5	LA	4	Mixed and market gardening	Mixed agriculture in developed world (OR market gardening labour and capital intensive)	conceptual	Y	4	Market gardening	
+2026	main	64/4/1	text	26	D	5	LA	6	Outsourcing and digital divide	Define outsourcing, benefits to developing countries (OR digital divide developed vs developing)	conceptual	Y	7	Digital divide	OR chapter judged 7
+2026	main	64/4/1	text	27	D	5	LA	14	Regional development India	Benefits of Indira Gandhi Canal in command area (OR Bharmaur Integrated Tribal Development Project)	conceptual	Y	14	Bharmaur tribal development	
+2026	main	64/4/1	text	28	D	5	LA	16	India trade composition	Changing export composition 2009-2017 (OR import composition)	conceptual	Y	16	India import composition	
+2026	main	64/4/1	text	29	E	5	LA	18	World map identification	Identify five of seven: gathering, grain farming, nomadic herding, livestock rearing, rail terminus, sea port, airport	diagram/graph	N			map work FHG-MAP
+2026	main	64/4/1	text	30	E	5	LA	19	India map locating	Locate five of seven: tea state, Maharashtra iron ore, Bihar refinery, Bengal coal, Andhra port, Telangana airport, lowest density state	diagram/graph	N			map work IPE-MAP
+2026	main	64/5/1	text	1	A	1	MCQ	3	Human development levels	Why some countries keep high human development (invest more in social sector)	conceptual	N			
+2026	main	64/5/1	text	2	A	1	MCQ	3	Levels of human development	Match very high, high, medium, low with countries (Switzerland, Bulgaria, Venezuela, Nigeria)	recall	N			
+2026	main	64/5/1	text	3	A	1	MCQ	3	Growth and development	True characteristics of growth (quantitative, value neutral)	recall	N			
+2026	main	64/5/1	text	4	A	1	AR	6	Tourism attractions	History and art attract tourists; tourists visit archaeological sites and palaces	conceptual	N			
+2026	main	64/5/1	text	5	A	1	MCQ	6	Rural marketing centres	True statements on rural marketing centres (rudimentary, retail services)	recall	N			
+2026	main	64/5/1	text	6	A	1	MCQ	6	Quinary activities	Sector with highest level of decision making (quinary)	recall	N			
+2026	main	64/5/1	text	7	A	1	AR	4	Mining in developing countries	Developing countries more in mining; reason claims service economies (flawed)	conceptual	N			
+2026	main	64/5/1	text	8	A	1	MCQ	5	Footloose industries	Factor most affecting location of footloose industries (road accessibility)	recall	N			
+2026	main	64/5/1	text	9	A	1	MCQ	15	Railway zones	Correctly matched railway zone and headquarters (South Central-Secunderabad)	recall	N			
+2026	main	64/5/1	text	10	A	1	MCQ	15	Konkan Railway	States partnering in Konkan Railway	recall	N			
+2026	main	64/5/1	text	11	A	1	MCQ	15	National waterways	Match National Waterways 1 to 4 with stretches	recall	N			
+2026	main	64/5/1	text	12	A	1	MCQ	15	Grand Trunk Road	Present extent of Grand Trunk Road between two cities	recall	N			
+2026	main	64/5/1	text	13	A	1	MCQ	10	Swachh Bharat Mission	Mission under which Swachh Bharat falls (Urban Renewal Mission)	recall	N			
+2026	main	64/5/1	text	14	A	1	MCQ	11	Land degradation in irrigated desert	Main cause of degradation in irrigated desert area (soil salinity)	recall	N			
+2026	main	64/5/1	text	15	A	1	MCQ	16	Direction of India's imports	Table of imports by region 2010-11 and 2016-17; region with lowest difference	numerical	N			part of table set Q15-17
+2026	main	64/5/1	text	16	A	1	MCQ	16	Direction of India's imports	Table: increase in imports from Africa between two years	numerical	N			part of table set Q15-17
+2026	main	64/5/1	text	17	A	1	MCQ	16	Direction of India's imports	Table: arrange regions by 2016-17 imports low to high	numerical	N			part of table set Q15-17
+2026	main	64/5/1	text	18	B	3	CASE	12	Agricultural water pollution	Passage: role of farming in water pollution, how to check it by changing practices, two ways to reduce	conceptual	N			
+2026	main	64/5/1	text	19	B	3	CASE	4	Dairy farming map	Map: largest dairy region, southern hemisphere dairy region, main characteristic (VI alternative)	diagram/graph	N			map-based
+2026	main	64/5/1	text	20	C	3	SA	1	Physical and socio-cultural environment	Explain inter-relationship between physical and socio-cultural environment	conceptual	N			
+2026	main	64/5/1	text	21	C	3	CASE	7	Rhine waterway map	Map of waterway: location, terminal points, significance (VI alternative Volga waterway)	diagram/graph	N			map-based
+2026	main	64/5/1	text	22	C	3	SA	10	Towns of India	Many towns are multifunctional (OR Smart Cities Mission objective)	conceptual	Y	10	Smart Cities Mission	
+2026	main	64/5/1	text	23	C	3	SA	16	Petroleum imports	Reasons for rise in India's petroleum imports	conceptual	N			also 13
+2026	main	64/5/1	text	24	D	5	LA	2	Population change factors	Factors affecting population change in the world	conceptual	N			
+2026	main	64/5/1	text	25	D	5	LA	5	Classification of industries	Classify industries by size, significance of manufacturing (OR need for industries and ownership classification)	conceptual	Y	5	Industries by ownership	
+2026	main	64/5/1	text	26	D	5	LA	9	Population distribution India	India's uneven population distribution (OR rapid growth in phase III)	conceptual	Y	9	Phases of population growth	
+2026	main	64/5/1	text	27	D	5	LA	11	Green revolution impacts	Intensive irrigation in green revolution areas has positive and negative impacts (OR high groundwater use there)	conceptual	Y	12	Groundwater utilisation	
+2026	main	64/5/1	text	28	D	5	LA	14	Sustainable development cases	Measures for ecological sustainability in Indira Gandhi Canal command (OR Bharmaur tribal project benefits)	conceptual	Y	14	Bharmaur tribal development	
+2026	main	64/5/1	text	29	E	5	LA	18	World map identification	Identify five of seven: rail terminus, sea port, airport, Suez canal, gathering, nomadic herding, grain farming	diagram/graph	N			map work FHG-MAP
+2026	main	64/5/1	text	30	E	5	LA	19	India map locating	Locate five of seven: lowest density state, coffee state, Maharashtra iron ore, MP bauxite, Bihar refinery, Mahanadi delta port, Kerala airport	diagram/graph	N			map work IPE-MAP
+2026	compartment	64/7/1	text	1	A	1	MCQ	2	Crude birth rate	Correct formula for crude birth rate (live births per estimated midyear population x1000)	recall	N			
+2026	compartment	64/7/1	text	2	A	1	MCQ	5	Footloose industries	True characteristics of footloose industries (wide location, component parts, transport access)	recall	N			
+2026	compartment	64/7/1	text	3	A	1	MCQ	4	Dairy farming regions	Region suited to dairy farming as products perishable (North-Western Europe)	recall	N			
+2026	compartment	64/7/1	text	4	A	1	AR	2	Migration to mega cities	Mega cities attract migrants; reason about mineral areas attracting workers	conceptual	N			
+2026	compartment	64/7/1	text	5	A	1	MCQ	5	Metal based industries	Non-ferrous metallic mineral-based industry (aluminium)	recall	N			
+2026	compartment	64/7/1	text	6	A	1	MCQ	11	Dryland farming crops	Dryland crops of India (gram, moong, ragi)	recall	N			
+2026	compartment	64/7/1	text	7	A	1	MCQ	11	Crops and leading states	Match groundnut, arhar, jute, maize with leading states	recall	N			
+2026	compartment	64/7/1	text	8	A	1	AR	9	Rural-urban distribution India	Uneven rural-urban population; more than half workforce in primary sector	conceptual	N			
+2026	compartment	64/7/1	text	9	A	1	MCQ	9	Sino-Tibetan languages	States where Sino-Tibetan language is prominent (Himachal, Sikkim, Meghalaya)	recall	N			
+2026	compartment	64/7/1	text	10	A	1	MCQ	13	Bauxite mining areas	Arrange Bilaspur, Koraput, Katni, Amarkantak north to south	recall	N			
+2026	compartment	64/7/1	text	11	A	1	MCQ	12	Arvari Pani Sansad	Main task of Arvari Pani Sansad (water harvesting structures)	recall	N			chapter 12 judged
+2026	compartment	64/7/1	text	12	A	1	MCQ	12	Ralegan Siddhi evils	Evils stopped in Ralegan Siddhi (open grazing, felling trees, liquor)	recall	N			chapter 12 judged
+2026	compartment	64/7/1	text	13	A	1	MCQ	15	Konkan Railway	States partnering in Konkan Railway	recall	N			
+2026	compartment	64/7/1	text	14	A	1	MCQ	15	Oil pipelines India	First oil pipeline in India (Naharkatiya to Barauni)	recall	N			also 13
+2026	compartment	64/7/1	text	15	A	1	MCQ	9	Phases of population growth	Table of birth, death, natural increase 1901-2011; time interval of Phase I	recall	N			part of table set Q15-17
+2026	compartment	64/7/1	text	16	A	1	MCQ	9	Natural growth of population	Formula for natural growth (births minus deaths)	recall	N			part of table set Q15-17
+2026	compartment	64/7/1	text	17	A	1	MCQ	9	Phases of population growth	Phase known as population explosion (Phase III)	recall	N			part of table set Q15-17
+2026	compartment	64/7/1	text	18	B	3	CASE	8	Balance of trade	Passage: positive trade balance, impact on developed economies, impact of negative balance on developing countries	conceptual	N			
+2026	compartment	64/7/1	text	19	B	3	CASE	7	Trans-Canadian Railway map	Map: oceans connected, industrial region on route, why economic artery (VI alternative significance)	diagram/graph	N			map-based
+2026	compartment	64/7/1	text	20	C	3	SA	1	Technology and natural laws	Technology came after understanding natural laws, justify with example	conceptual	N			
+2026	compartment	64/7/1	text	21	C	3	CASE	2	Demographic transition Stage II	Diagram: stage II by birth rate, death rate, growth with example (VI alternative whole theory)	conceptual	N			diagram-based
+2026	compartment	64/7/1	text	22	C	3	SA	10	Urban and rural settlements	Difference between urban and rural settlements in India with examples	conceptual	N			
+2026	compartment	64/7/1	text	23	C	3	SA	3	Approaches to human development	Welfare approach characteristics (OR basic needs approach)	conceptual	Y	3	Basic needs approach	
+2026	compartment	64/7/1	text	24	D	5	LA	11	Land degradation	Human-created processes of land degradation and measures	conceptual	N			
+2026	compartment	64/7/1	text	25	D	5	LA	4	Gathering and ranching	Gathering has become commercial, support with examples (OR commercial livestock vs nomadic herding)	conceptual	Y	4	Commercial livestock rearing	
+2026	compartment	64/7/1	text	26	D	5	LA	6	Marketing centres and trade	Rural vs urban marketing centres (OR retail vs wholesale trading)	conceptual	Y	6	Retail and wholesale trade	
+2026	compartment	64/7/1	text	27	D	5	LA	14	Target area and sustainable development	Define target area planning, Bharmaur achievements (OR sustainable development in Indira Gandhi Canal area)	conceptual	Y	14	Sustainable development IGNP	
+2026	compartment	64/7/1	text	28	D	5	LA	16	India's trade transport	Role of seaports in India's international trade (OR air transport)	conceptual	Y	16	Air transport in trade	
+2026	compartment	64/7/1	text	29	E	5	LA	18	World map identification	Identify five of seven: gathering, livestock rearing, grain farming, two sea ports, rail terminus, airport	diagram/graph	N			map work FHG-MAP
+2026	compartment	64/7/1	text	30	E	5	LA	19	India map locating	Locate five of seven: coffee state, Odisha bauxite, Maharashtra iron ore, UP refinery, Jharkhand copper, Odisha iron ore port, Gujarat airport	diagram/graph	N			map work IPE-MAP

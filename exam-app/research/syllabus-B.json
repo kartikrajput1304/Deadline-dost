@@ -1,0 +1,474 @@
+[
+ {
+  "id": "mhtcet",
+  "year": "2027",
+  "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 180 min (Phy+Chem 90 min, then Maths or Bio 90 min) · PCM 150 Q: P50+C50 @1, M50 @2 · PCB 200 Q: P50+C50+B100 @1 · 100 marks/paper · no negative marking",
+  "basis": "Maharashtra SCERT: ~20% Std XI (listed chapters only) + ~80% whole Std XII; JEE Main-level (PCM), NEET-level (Biology)",
+  "subjects": [
+   {
+    "n": "Physics",
+    "t": "Std XI: Vectors, Error Analysis, Motion in a plane, Laws of Motion, Gravitation, Thermal properties of matter, Sound, Optics, Electrostatics, Semiconductors. Plus whole Std XII Physics (SCERT)."
+   },
+   {
+    "n": "Chemistry",
+    "t": "Std XI: Basic concepts, Structure of atom, Chemical bonding, Redox, Group 1 & 2 elements, States of matter, Adsorption & colloids, Hydrocarbons, Basic organic principles, Chemistry in everyday life. + all Std XII."
+   },
+   {
+    "n": "Mathematics",
+    "t": "Std XI: Trigonometry II, Straight Line, Circle, Probability, Complex Numbers, Permutations & Combinations, Functions, Limits, Continuity, Conics. Plus whole Std XII Mathematics (SCERT)."
+   },
+   {
+    "n": "Biology",
+    "t": "Std XI: Biomolecules, Respiration and Energy Transfer, Human Nutrition, Excretion and Osmoregulation. Plus whole Std XII Biology (SCERT)."
+   }
+  ],
+  "note": "Official CET Cell 'Syllabus & Marking Scheme MHT-CET 2027' (Nov 2026; scanned PDF, text read via OCR layer). Group timing/marks per question cross-checked with MHT CET 2026 brochure (section 7). Std XII chapter names are not listed in the doc ('whole syllabus')."
+ },
+ {
+  "id": "wbjee",
+  "year": "2026",
+  "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/03/202603101506582412.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "OMR (offline) · Paper I Maths 2 h, Paper II Phy+Chem 2 h · Maths 75 Q/100, Phy 40 Q/50, Chem 40 Q/50 · Cat-1 +1/−¼, Cat-2 +2/−½, Cat-3 (multi-correct) +2, no negative, partial credit",
+  "basis": "Class 11–12 curricula of recognised Indian boards (bulletin syllabus appendix)",
+  "subjects": [
+   {
+    "n": "Mathematics",
+    "t": "AP/GP/HP, logarithms, complex numbers, quadratic & polynomial equations, P&C, induction, binomial theorem, matrices & determinants, sets/relations/mappings, statistics & probability, trigonometry"
+   },
+   {
+    "n": "Mathematics (contd.)",
+    "t": "2D coordinate geometry (lines, circles, conics), 3D geometry, functions/limits/continuity/differentiability, Rolle's & LMVT, integral calculus, differential equations, applications of calculus, vectors"
+   },
+   {
+    "n": "Physics",
+    "t": "Units & measurement, kinematics, laws of motion, work-energy-power, rotational motion, gravitation, bulk properties, viscosity, heat & thermodynamics, kinetic theory, oscillations & waves"
+   },
+   {
+    "n": "Physics (contd.)",
+    "t": "Electrostatics, current electricity, magnetism & magnetic effect of current, EMI & AC, EM waves, ray & wave optics, dual nature, atomic & nuclear physics, solid-state electronics, semiconductor diodes"
+   },
+   {
+    "n": "Chemistry",
+    "t": "Basic concepts & stoichiometry, atomic structure, periodicity, thermodynamics, equilibrium, solutions, kinetics, redox, electrochemistry, s-, p-, d- & f-block elements, coordination compounds"
+   },
+   {
+    "n": "Chemistry (contd.)",
+    "t": "Organic basics, hydrocarbons, haloalkanes/haloarenes, alcohols/phenols/ethers, aldehydes/ketones/acids, nitrogen compounds, biomolecules (carbohydrates, proteins, nucleic acids), polymers"
+   }
+  ],
+  "note": "Information Bulletin WBJEE-2026 (WBJEEB, linked from wbjeeb.nic.in/wbjee). Category counts: Maths 50/15/10, Phy 30/5/5, Chem 30/5/5. Exam held 24 May 2026. WBJEE 2027 bulletin not yet on the site when checked (6 Dec 2026)."
+ },
+ {
+  "id": "kcet",
+  "year": "2027",
+  "url": "https://cetonline.karnataka.gov.in/kea/ugcet2027",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "Offline OMR (reported) · 3 papers of 60 MCQs each (Maths, Physics, Chemistry; Biology paper also listed in syllabus) · 80 min per paper · +1 per correct, no negative marking (reported)",
+  "basis": "NCERT Class XI & XII textbooks (latest editions); KEA CET-2027 syllabus dated 11-11-2026",
+  "subjects": [
+   {
+    "n": "Physics",
+    "t": "XI: units, kinematics, laws of motion, work-energy-power, rotational motion, gravitation, solids & fluids (incl. thermal properties), thermodynamics, kinetic theory, oscillations & waves, experimental skills"
+   },
+   {
+    "n": "Physics (XII)",
+    "t": "Electrostatics, current electricity, magnetic effects & magnetism, EMI & AC, EM waves, optics, dual nature, atoms & nuclei, electronic devices, experimental skills"
+   },
+   {
+    "n": "Chemistry",
+    "t": "XI: basic concepts, atom, periodicity, bonding, thermodynamics, equilibrium, redox, organic basics, hydrocarbons. XII: solutions, electrochemistry, kinetics, d/f-block, coordination, halo compounds, alcohols…"
+   },
+   {
+    "n": "Chemistry (XII contd.)",
+    "t": "Aldehydes, ketones & carboxylic acids, amines, biomolecules; principles of practical chemistry (I & II)"
+   },
+   {
+    "n": "Mathematics",
+    "t": "XI: sets, relations & functions, trigonometry, complex numbers, inequalities, P&C, binomial, sequences, lines, conics, intro 3D, limits & derivatives, statistics, probability"
+   },
+   {
+    "n": "Mathematics (XII)",
+    "t": "Relations & functions, inverse trig, matrices, determinants, continuity & differentiability, applications of derivatives, integrals & applications, differential equations, vectors, 3D, LPP, probability"
+   },
+   {
+    "n": "Biology",
+    "t": "XI ch.1–19 (living world to chemical coordination) and XII ch.1–13 (reproduction, inheritance, evolution, health, microbes, biotechnology, ecology, biodiversity), as per NCERT"
+   }
+  ],
+  "note": "Syllabus: official KEA UGCET-2027 page with subject PDFs (e.g. keawebentry456/ugcet2027/mat_2027_12112026kannada.pdf), all opened. Pattern NOT found in an English official doc (2026 bulletin is in Kannada font, unreadable); pattern per Careers360 KCET page."
+ },
+ {
+  "id": "eapcet",
+  "year": "2026",
+  "url": "https://eapcet.tgche.ac.in/TGEAPCET/Doc2026/Syllabus-E.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 3 h (180 min) · 160 MCQs (E stream: Maths 80, Physics 40, Chemistry 40) · 1 mark each · no negative marking",
+  "basis": "TG Board of Intermediate Education syllabus: 1st year 2024-25 (100%) + 2nd year 2025-26 (100%)",
+  "subjects": [
+   {
+    "n": "Mathematics",
+    "t": "Algebra (functions, induction, matrices, complex numbers, De Moivre, quadratics, theory of equations, P&C, binomial, partial fractions), trigonometry, vector algebra, probability, coordinate geometry, calculus"
+   },
+   {
+    "n": "Physics",
+    "t": "Physical world & units, motion, laws of motion, work-energy, rotation, oscillations, gravitation, solids & fluids, thermal, thermodynamics, kinetic theory, waves, ray & wave optics"
+   },
+   {
+    "n": "Physics (contd.)",
+    "t": "Electric charges & fields, potential & capacitance, current electricity, moving charges & magnetism, magnetism & matter, EMI, AC, EM waves, dual nature, atoms, nuclei, semiconductors, communication systems"
+   },
+   {
+    "n": "Chemistry",
+    "t": "Atomic structure, periodicity, bonding, states of matter, stoichiometry, thermodynamics, equilibrium & acids-bases, hydrogen, s-block, p-block (13, 14 & others), environmental chem, solid state, solutions"
+   },
+   {
+    "n": "Chemistry (contd.)",
+    "t": "Electrochemistry & kinetics, surface chemistry, metallurgy, d & f block & coordination compounds, polymers, biomolecules, chemistry in everyday life, haloalkanes, C-H-O compounds, nitrogen compounds"
+   },
+   {
+    "n": "Botany & Zoology (A&P stream)",
+    "t": "Botany: diversity, morphology, plant reproduction, systematics, cell, plant anatomy, ecology, physiology, microbiology, genetics, molecular biology, biotech. Zoology: animal diversity, human physiology, evolution"
+   }
+  ],
+  "note": "TG EAPCET 2026 (TGCHE/JNTUH): syllabus PDFs Syllabus-E.pdf and Syllabus-AP.pdf, pattern from Instruction Booklet E-2026. A&P stream subject split not verified. AP EAPCET 2026 (APSCHE): official syllabus PDF cets.apsche.ap.gov.in/EAPCET/PDF/APEAPCET2026_Syllabus_Engineering.pdf opened; its booklet (V4) states the same CBT, 3 h, 160 Q (80/40/40), no negative marking. 2027 docs not yet published."
+ },
+ {
+  "id": "comedk",
+  "year": "2026",
+  "url": "https://www.comedk.org/about-uget-and-notification-2026",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 180 MCQs (Physics 60, Chemistry 60, Mathematics 60) · +1 each, max 180 · no negative marking · duration 3 h (reported; not stated on the official page)",
+  "basis": "CBSE syllabus: Class 11 (2024-25) ~33%, Class 12 (2025-26) ~67%",
+  "subjects": [
+   {
+    "n": "Physics",
+    "t": "XI: physical world & measurement, kinematics, laws of motion, work-energy-power, rigid body, gravitation, bulk matter, thermodynamics, kinetic theory, oscillations & waves"
+   },
+   {
+    "n": "Physics (XII)",
+    "t": "Electrostatics, current electricity, magnetic effects & magnetism, EMI & AC, EM waves, optics, dual nature, atoms & nuclei, electronic devices"
+   },
+   {
+    "n": "Chemistry",
+    "t": "XI: basic concepts, atom, periodicity, bonding, thermodynamics, equilibrium, redox, organic basics, hydrocarbons. XII: solutions, electrochemistry, kinetics, d/f-block, coordination, haloalkanes"
+   },
+   {
+    "n": "Chemistry (XII contd.)",
+    "t": "Alcohols, phenols & ethers; aldehydes, ketones & carboxylic acids; amines; biomolecules"
+   },
+   {
+    "n": "Mathematics",
+    "t": "XI: sets & functions, trigonometry, complex numbers, inequalities, P&C, binomial, sequences, lines, conics, 3D intro, limits & derivatives, statistics, probability. XII: relations, inverse trig"
+   },
+   {
+    "n": "Mathematics (XII contd.)",
+    "t": "Matrices, determinants, continuity & differentiability, applications of derivatives, integrals & applications, differential equations, vectors, 3D geometry, linear programming, probability"
+   }
+  ],
+  "note": "Official COMEDK page + subject PDFs (uploads/Physics-syllabus-2026.pdf, Chemistry-syllabus-2026.pdf, Mathematics-syllabus-2026_final.pdf) opened. Exam held 9 May 2026. Duration from secondary sources (Careers360/CollegeDekho)."
+ },
+ {
+  "id": "viteee",
+  "year": "2027",
+  "url": "https://viteee.vit.ac.in/",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 2 h · 100 MCQs (English only): Maths/Biology 40, Physics 25, Chemistry 25, Aptitude 5, English 5 · +4 / −1, 0 for unanswered · sectional timers (M/B 50, P 30, C 30, Eng+Apt 10 min)",
+  "basis": "Class 11–12 level PCM/PCB (VIT subject syllabi for VITEEE-2027)",
+  "subjects": [
+   {
+    "n": "Mathematics",
+    "t": "Matrices & applications, trigonometry & complex numbers, 2D analytical geometry, vector algebra, 3D geometry, differential calculus, integral calculus & applications, ODEs, probability & statistics, discrete maths"
+   },
+   {
+    "n": "Physics",
+    "t": "Units & measurements, kinematics & Newtonian dynamics, work-energy-momentum, rotation & gravitation, properties of matter, oscillations & waves, thermal physics, electrostatics, current electricity, magnetism"
+   },
+   {
+    "n": "Physics (contd.)",
+    "t": "Electromagnetic induction & EM waves, optics, modern physics, electronics"
+   },
+   {
+    "n": "Chemistry",
+    "t": "Physical chemistry, analytical chemistry, inorganic chemistry, coordination & material chemistry, basic organic & functionalised compounds, carboxylic acids, organic nitrogen compounds, biomolecules & polymers"
+   },
+   {
+    "n": "Biology (for B-stream)",
+    "t": "Taxonomy, cell & molecular biology, reproduction, genetics & evolution, human health & diseases, biochemistry, plant physiology, human physiology, biotechnology, biodiversity, ecology & environment"
+   },
+   {
+    "n": "Aptitude & English",
+    "t": "Aptitude: data interpretation, data sufficiency, syllogisms, number series & coding, clocks/calendars/directions. English: comprehension, grammar, pronunciation (higher secondary level)"
+   }
+  ],
+  "note": "Official VITEEE site (pattern) + subject PDFs at vit.ac.in/sites/default/files/VITEEE-2027/ (Maths, Physics, Chemistry, Biology, English_and_Aptitude) all opened. Exam tentatively 27 Apr–2 May 2027. Pattern differs from older 125-Q format seen on secondary sites."
+ },
+ {
+  "id": "met",
+  "year": "2026",
+  "url": "https://mahe-ci-edu-prod-media-ep-eha8cxagb0awagaa.a01.azurefd.net/app/uploads/btech_met_syllabus_2026_MIT_Manipal_de35fb91c9.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT (online) · 120 min · 60 Q: MCQ Maths 15, Phy 10, Chem 10, English 10 + NAT Maths 5, Phy 5, Chem 5 · max 240 · MCQ +4/−1; NAT +4, no negative",
+  "basis": "Class 11–12 level PCM + English (MET 2026 B.Tech syllabus, MAHE)",
+  "subjects": [
+   {
+    "n": "Mathematics",
+    "t": "Sets/relations/functions, complex numbers & quadratics, matrices & determinants, P&C, binomial, sequences & series, limits/continuity/differentiability, integral calculus, differential equations"
+   },
+   {
+    "n": "Mathematics (contd.)",
+    "t": "Coordinate geometry, three-dimensional geometry, vector algebra, statistics & probability, trigonometry"
+   },
+   {
+    "n": "Physics",
+    "t": "Units & measurements, kinematics, laws of motion, work-energy-power, rotational motion, gravitation, properties of solids & liquids, thermodynamics, kinetic theory, oscillations & waves"
+   },
+   {
+    "n": "Physics (contd.)",
+    "t": "Electrostatics, current electricity, magnetic effects & magnetism, EMI & AC, EM waves, optics, dual nature, atoms & nuclei, electronic devices, experimental skills"
+   },
+   {
+    "n": "Chemistry",
+    "t": "Physical: basic concepts, atomic structure, bonding, thermodynamics, solutions, equilibrium, redox & electrochemistry, kinetics. Inorganic: periodicity, coordination compounds and other listed units"
+   },
+   {
+    "n": "Chemistry (contd.)",
+    "t": "Organic: purification & characterisation, basic principles, hydrocarbons, halogen/oxygen/nitrogen compounds, alcohols/phenols/ethers, biomolecules; principles of practical chemistry"
+   },
+   {
+    "n": "English",
+    "t": "Grammar & language use (incl. advanced grammar), vocabulary, punctuation & usage, reading comprehension"
+   }
+  ],
+  "note": "Official MAHE 'MET 2026 Syllabus' PDF for all B.Tech programmes (MIT Manipal, SMIT Sikkim, MU Jaipur, MIT Bengaluru), linked from the Syllabus tab at manipal.edu/admissions/entrance-exams/manipal-entrance-test-met-overview/syllabus (page is client-rendered). MET 2027 syllabus not yet posted."
+ },
+ {
+  "id": "srmjeee",
+  "year": "2027",
+  "url": "https://webstor.srmist.edu.in/web_assets/downloads/2027/srmjeee-syllabus.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "Online test · 2 h 30 min · 130 Q: Physics 35, Chemistry 35, Maths/Biology 40, English & Aptitude 20 · 130 marks · no negative marking",
+  "basis": "10+2 level PCM/PCB (SRMJEEE 2027 UG syllabus)",
+  "subjects": [
+   {
+    "n": "Physics",
+    "t": "Units & measurement; gravitation & mechanics of solids/fluids; electrostatics; current electricity; magnetism & magnetic effects; EMI, AC & EM waves; optics; dual nature; nuclear physics; electronic devices"
+   },
+   {
+    "n": "Chemistry",
+    "t": "Solutions, electrochemistry, chemical kinetics, chemical thermodynamics, p-block, d & f block, coordination compounds, haloalkanes & haloarenes, alcohols/phenols/ethers, aldehydes/ketones/acids, N-compounds, biomolecules"
+   },
+   {
+    "n": "Mathematics",
+    "t": "Sets/relations/functions, complex numbers & quadratics, matrices & determinants, combinatorics, algebra, differential calculus, integral calculus, analytical geometry, vector algebra, statistics & probability, trig"
+   },
+   {
+    "n": "Biology",
+    "t": "Diversity of living world, structural organisation, cell, plant physiology, human physiology, reproduction, genetics & evolution, biology & human welfare, biotechnology, ecology & environment"
+   },
+   {
+    "n": "English & Aptitude",
+    "t": "20 questions combined; the syllabus PDF gives only the section header, no topic list"
+   }
+  ],
+  "note": "Official SRMIST 2027 PDFs linked from applications.srmist.edu.in/btech: syllabus and srmjeee-examination-pattern.pdf (both opened). Pattern PDF does not state proctoring/centre mode."
+ },
+ {
+  "id": "imucet",
+  "year": "2026",
+  "url": "https://www.imu.edu.in/imunew/uploads/files/admissions/2026/Prospectus_2026-27_19032026.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 3 h (11 AM–2 PM, single batch) · 200 MCQs · −0.25 per wrong answer · section split not given in prospectus",
+  "basis": "12th Grade / Plus 2 / Intermediate / CBSE level",
+  "subjects": [
+   {
+    "n": "English",
+    "t": "12th/CBSE level — no detailed topic list in prospectus"
+   },
+   {
+    "n": "General Aptitude",
+    "t": "No detailed topic list in prospectus"
+   },
+   {
+    "n": "Physics",
+    "t": "12th/CBSE level — no detailed topic list in prospectus"
+   },
+   {
+    "n": "Chemistry",
+    "t": "12th/CBSE level — no detailed topic list in prospectus"
+   },
+   {
+    "n": "Mathematics",
+    "t": "12th/CBSE level — no detailed topic list in prospectus"
+   }
+  ],
+  "note": "IMU Prospectus 2026-27 (section 12 'IMU CET Exam Syllabus'), for B.Sc NS, B.Tech ME/NAOE/NASB, DNS. Exam 24 May 2026. Prior-year split (Eng 40, GA 40, Phy 50, Chem 20, Maths 50) is reported only by secondary sites (CollegeBatch), unverified."
+ },
+ {
+  "id": "aiimsnur",
+  "year": "2026",
+  "url": "https://www.aiimsexams.ac.in/advertisement/69c7bcb19edaf0a2bc4ca013",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · B.Sc (Hons) Nursing: 1 paper, 2 h, 100 marks (Phy 30, Chem 30, Bio 30, GK 10) · B.Sc Allied & Health Care: 1.5 h, 30 Q each Phy, Chem + Bio or Maths · +1 / −1/3",
+  "basis": "Standard of 12th class (10+2); AIIMS states no syllabus is prescribed",
+  "subjects": [
+   {
+    "n": "Physics",
+    "t": "12th-class standard; no topic list prescribed by AIIMS"
+   },
+   {
+    "n": "Chemistry",
+    "t": "12th-class standard; no topic list prescribed by AIIMS"
+   },
+   {
+    "n": "Biology",
+    "t": "12th-class standard; no topic list prescribed by AIIMS"
+   },
+   {
+    "n": "General Knowledge",
+    "t": "B.Sc (Hons) Nursing only, 10 marks; no topic list prescribed"
+   },
+   {
+    "n": "Mathematics (Allied & Health Care, optional)",
+    "t": "Alternative to Biology part; 12th-class standard"
+   }
+  ],
+  "note": "AIIMS 'B.Sc. Courses at AIIMS for 2026 session' (Adv. No/BSC/2026) prospectus, section 12 (opened via the page's signed prospectus link). Allied & Health Care exam 4 Jul 2026 (prospectus); Hons Nursing date 27 Jun 2026 per secondary sources (date not legible in extracted prospectus text). 2027 prospectus not yet out."
+ },
+ {
+  "id": "iat",
+  "year": "2026",
+  "url": "https://www.iiseradmission.in/assets/pdfs/IISER_Aptitude_Test_Syllabus_2026.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 180 min · 60 MCQs (15 each Biology, Chemistry, Mathematics, Physics) · +4 / −1, 0 unanswered · max 240",
+  "basis": "Broadly the rationalized NCERT syllabus 2025-26 (Class XI–XII)",
+  "subjects": [
+   {
+    "n": "Biology",
+    "t": "Diversity of living world, structural organisation, cell, plant physiology, human physiology, reproduction, genetics & evolution, biology in human welfare, biotechnology, ecology"
+   },
+   {
+    "n": "Chemistry",
+    "t": "Basic concepts, atomic structure, periodicity, bonding, thermodynamics, equilibrium, redox, solutions, electrochemistry, kinetics, d- & f-block, coordination compounds, organic basics, hydrocarbons"
+   },
+   {
+    "n": "Chemistry (contd.)",
+    "t": "Haloalkanes & haloarenes, alcohols/phenols/ethers, aldehydes/ketones/carboxylic acids, organic compounds containing nitrogen, biomolecules"
+   },
+   {
+    "n": "Mathematics",
+    "t": "Sets & logic, relations & functions, P&C, binomial, complex numbers, quadratics, linear inequalities, trigonometry, vectors, 3D geometry, sequences & series, limits & continuity, differentiation"
+   },
+   {
+    "n": "Mathematics (contd.)",
+    "t": "Integration & its applications, differential equations, matrices, determinants, straight lines, conic sections, statistics, probability & linear programming"
+   },
+   {
+    "n": "Physics",
+    "t": "Units, motion in a line & plane, laws of motion, work-energy-power, rotation, gravitation, mechanical properties of solids & fluids, thermal properties, thermodynamics, kinetic theory, oscillations"
+   },
+   {
+    "n": "Physics (contd.)",
+    "t": "Electric charges & fields, potential & capacitance, current electricity, moving charges & magnetism, magnetism & matter, EMI, AC, EM waves, ray & wave optics, dual nature, nuclei, semiconductors"
+   }
+  ],
+  "note": "Official IAT 2026 syllabus PDF and Information Brochure (IB_IAT_2026_ENG.pdf, section 19) on iiseradmission.in. IAT 2026 held 7 Jun 2026; IAT 2027 info not yet posted."
+ },
+ {
+  "id": "nest",
+  "year": "2026",
+  "url": "https://www.nestexam.in/docs/26/NEST2026_Brochure_Syllabus_Updated_12Jan2026.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "CBT · 3 h · 4 sections (Bio, Chem, Maths, Phy) × 20 MCQs, 60 marks each · +3 / −1, 0 unanswered · at least 3 sections must be attempted to be scored",
+  "basis": "NCERT Class XI–XII syllabus (brochure syllabus section)",
+  "subjects": [
+   {
+    "n": "Biology",
+    "t": "XI: diversity of living organisms, structural organisation, cell, plant physiology, human physiology. XII: reproduction, genetics & evolution, biology & human welfare, biotechnology, ecology & environment"
+   },
+   {
+    "n": "Chemistry",
+    "t": "XI: basics, atom, periodicity, bonding, thermo, equilibrium, redox, organic basics, hydrocarbons. XII: solutions, electrochem, kinetics, d/f block, coordination, halo cpds, alcohols, carbonyls, amines, biomolecules"
+   },
+   {
+    "n": "Mathematics",
+    "t": "XI: sets & functions, algebra, coordinate geometry, calculus, statistics & probability. XII: relations & functions, algebra, calculus, vectors & 3D geometry, probability"
+   },
+   {
+    "n": "Physics",
+    "t": "XI: units, motion, laws of motion, work-energy-power, rotation, gravitation, solids & fluids, thermal, thermodynamics, kinetic theory, oscillations, waves"
+   },
+   {
+    "n": "Physics (XII)",
+    "t": "Electric charges & fields, potential & capacitance, current electricity, moving charges & magnetism, magnetism & matter, EMI, AC, EM waves, ray & wave optics, dual nature, atoms, nuclei, semiconductors"
+   }
+  ],
+  "note": "Official NEST 2026 brochure+syllabus (updated 12 Jan 2026) linked from nestexam.in. Exam held 6 Jun 2026. How section scores combine for merit is detailed on brochure pp. 9–12 (not summarised here)."
+ },
+ {
+  "id": "isi",
+  "year": "2026",
+  "url": "https://admission.isical.ac.in/Syllabus/BStat-BMath-Syllabus-UGA-UGB-2026.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "Written tests · UGA (multiple-choice) 10:30–12:30 + UGB (short-answer/descriptive) 14:00–16:00, 2 h each · no. of questions & marking not stated in syllabus/prospectus",
+  "basis": "Mathematics at 10+2 level",
+  "subjects": [
+   {
+    "n": "Mathematics – Algebra",
+    "t": "Sets, primes & divisibility, rational/irrational numbers, P&C, basic probability, induction, recurrences, binomial theorem, logarithms, polynomials & quadratics, AP/GP, AM-GM-HM inequalities"
+   },
+   {
+    "n": "Mathematics – Algebra (contd.)",
+    "t": "Complex numbers, matrices and determinants"
+   },
+   {
+    "n": "Mathematics – Geometry",
+    "t": "Plane geometry, 2D coordinate geometry (Cartesian & polar), lines, locus, area of triangle, circle, parabola, ellipse, hyperbola with tangents & normals, mensuration"
+   },
+   {
+    "n": "Mathematics – Trigonometry",
+    "t": "Measures of angles, trigonometric & inverse functions, identities incl. addition formulae, trigonometric equations, properties of triangles, heights & distances"
+   },
+   {
+    "n": "Mathematics – Calculus",
+    "t": "Sequences & limits, functions (one-one, onto), limits & continuity, derivatives, tangents & normals, maxima/minima, curve sketching, integration & area, first-order homogeneous differential equations"
+   }
+  ],
+  "note": "Official ISI 2026 UGA/UGB syllabus PDF (same for B.Stat & B.Math); test timings from ISI Prospectus 2026-27 Table 14. Test held May 2026. 2027 admission notice not yet out."
+ },
+ {
+  "id": "cmi",
+  "year": "2026",
+  "url": "https://www.cmi.ac.in/admissions/syllabus/ugmath-syllabus.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "Written exam · Part A 40 pts (short/objective answers, no negative marking; used for screening) + Part B 6 proof-style problems, 80 pts · duration not stated in the documents seen",
+  "basis": "NCERT Mathematics up to Class 12, plus Class 10 Euclidean geometry & basic number theory",
+  "subjects": [
+   {
+    "n": "Mathematics",
+    "t": "Relations & functions, algebra, calculus, coordinate geometry, vectors & matrices (up to 3D), counting, probability, Euclidean geometry, reasoning about standard real functions and their graphs"
+   },
+   {
+    "n": "Mathematics (contd.)",
+    "t": "Number theory (prime factorisation, GCD/Euclid & Bezout, modular arithmetic), complex numbers & roots of unity, fundamental theorem of algebra; combinatorics and logical puzzles"
+   }
+  ],
+  "note": "Official CMI 'Information about BSc Entrance Examination'. Single maths aptitude test for all BS (Hons) tracks (Maths, Maths & CS, Maths & Physics) — no separate physics paper found. Part A/B structure taken from CMI's 2025 question paper. 2026 exam was 2 May 2026; next exam 15 May 2027 (details by Feb 2027)."
+ }
+]

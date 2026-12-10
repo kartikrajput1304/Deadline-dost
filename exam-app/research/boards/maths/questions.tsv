@@ -1,0 +1,1035 @@
+year	exam	paper_code	source	q_no	section	marks	type	chapter	concept	gist	nature	choice	or_chapter	or_concept	flag
+2022	main	65/2/1	text	1	A	2	VSA	9	Order and degree	Product of order and degree of a first-order-looking DE involving d(xy^2)/dx times dy/dx; equation partly garbled	numerical	N			equation damaged in text; read as order-degree question
+2022	main	65/2/1	text	2	A	2	VSA	7	Integration of trig ratio	Find integral of sin3x over sinx	numerical	Y	7	Definite integral exponential	OR: definite integral 0 to 1 of 1/(e^x+e^-x)-type ratio with log3 limit (garbled)
+2022	main	65/2/1	text	3	A	2	VSA	10	Angle between vectors	Two unit vectors with equal magnitudes of 2a+3b and 3a-2b; find angle between them	numerical	N			
+2022	main	65/2/1	text	4	A	2	VSA	13	Conditional probability	Pair of dice, sum even given; probability at least one die shows 3	numerical	N			
+2022	main	65/2/1	text	5	A	2	VSA	13	Independent events probability	A solves with 2/3, B with 3/5, both try independently; probability problem solved	numerical	N			
+2022	main	65/2/1	text	6	A	2	VSA	11	Line through two points	Cartesian equation of line through P(2,2,1), Q(5,1,2); y-coordinate where z is 2	numerical	N			
+2022	main	65/2/1	text	7	B	3	SA	10	Parallelogram area vector	Given diagonals AC and BD as vectors find AB, AD and area of parallelogram	numerical	N			
+2022	main	65/2/1	text	8	B	3	SA	7	Integration by parts	Definite integral of inverse tan x from 0 to 1	numerical	Y	7	Integration by partial fractions	OR: integral of 2x over x^2+3x+2
+2022	main	65/2/1	text	9	B	3	SA	9	Linear differential equation	Particular solution of (y+3x^2)dx = x dy with y=1 at x=1	numerical	N			
+2022	main	65/2/1	text	10	B	3	SA	11	Plane through three points	Plane through (2,1,0),(3,2,2),(1,1,7) and its distance from origin	numerical	Y	11	Distance between skew lines	OR: distance between two given lines in symmetric form
+2022	main	65/2/1	text	11	C	4	LA	11	Line-plane intersection point	Distance of (-1,-5,-10) from point where given line meets plane x-y+z=5	numerical	N			
+2022	main	65/2/1	text	12	C	4	LA	7	Integral property reflection	Definite integral of x(1-x)^n from 0 to 1	numerical	N			
+2022	main	65/2/1	text	13	C	4	LA	8	Area between curve and line	Smaller area enclosed by circle 4x^2+4y^2=9 and line 2x+2y=3	numerical	Y	8	Area under parabola	OR: find a if area bounded by y^2=4ax and x=4a is 256/3 sq units
+2022	main	65/2/1	text	14	C	4	CASE	13	Binomial distribution	Coin toss for cricket: distribution of tails in 2 tosses; P(at least one head) in 3 tosses	numerical	N			2 sub-parts of 2 marks
+2022	main	65/4/1	text	1	A	2	VSA	13	Conditional probability	Bag 3 red 4 white, three drawn without replacement; first red, find chance remaining two red	numerical	N			
+2022	main	65/4/1	text	2	A	2	VSA	13	Probability distribution	Tails in two tosses with P as K, 6K, 9K; find K and say if coin biased	numerical	N			
+2022	main	65/4/1	text	3	A	2	VSA	11	Plane from foot of perpendicular	Foot (1,3,3) of perpendicular from point (-2,1,3); find plane equation	numerical	N			
+2022	main	65/4/1	text	4	A	2	VSA	10	Cross and dot product relation	Given sum of squares of cross and dot product is 400 and one magnitude 5, find other magnitude	numerical	Y	10	Direction cosines equally inclined	OR: all vectors of magnitude 5 root3 equally inclined to coordinate axes
+2022	main	65/4/1	text	5	A	2	VSA	9	Variable separable DE	General solution of sec^2x tan y dx + sec^2y tan x dy = 0	numerical	N			
+2022	main	65/4/1	text	6	A	2	VSA	7	Integration by parts	Definite integral of x^2 e^x from 0 to 1	numerical	N			
+2022	main	65/4/1	text	7	B	3	SA	8	Area bounded by curves	Area of region x^2 <= y <= x+2 using integration	numerical	N			
+2022	main	65/4/1	text	8	B	3	SA	7	Integration of exponential rational	Integral of 1 over e^x minus 1	numerical	Y	7	Integral of modulus function	OR: definite integral 1 to 4 of modulus expression in x and 3-x; operator between moduli garbled in text
+2022	main	65/4/1	text	9	B	3	SA	10	Mutually perpendicular vectors	Three equal perpendicular vectors; show 2a+b+2c equally inclined to a and c, find angle with a	derivation	N			
+2022	main	65/4/1	text	10	B	3	SA	11	Direction cosines of a line	Line at 60 and 45 degrees to x and z axes; find angle with y-axis and direction cosines	numerical	Y	11	Skew lines check	OR: check whether two given lines are skew
+2022	main	65/4/1	text	11	C	4	LA	11	Family of planes through intersection	Planes through intersection of two given planes at distance 1 from origin	numerical	N			
+2022	main	65/4/1	text	12	C	4	LA	9	Linear differential equation	Particular solution of x dy/dx + y - 1 + x^2 = 0 type with y(1)=0 (garbled)	numerical	Y	9	Homogeneous differential equation	OR: general solution of x(y^3+x^3)dy = (2y^4+5x^3y)dx; first equation partly garbled
+2022	main	65/4/1	text	13	C	4	LA	7	Integral property reflection	Integral 0 to pi/2 of 2 log cos x minus log sin 2x	numerical	N			
+2022	main	65/4/1	text	14	C	4	CASE	13	Independent events probability	Archers A (0.8) and B (0.9) hit ten; P(exactly one hits ten) and P(both)	numerical	N			2 sub-parts of 2 marks
+2022	compartment	65/6/1	text	1	A	2	VSA	7	Definite integral property	Integral 0 to pi/2 of 1/(1+cot^(5/2) x)	numerical	N			
+2022	compartment	65/6/1	text	2	A	2	VSA	10	Cross product perpendicular vector	Given a, b, c find vector perpendicular to both (a+b) and (b-c)	numerical	N			
+2022	compartment	65/6/1	text	3	A	2	VSA	13	Probability without replacement	Cards 1 to 25, two drawn without replacement; both multiples of 7	numerical	N			
+2022	compartment	65/6/1	text	4	A	2	VSA	13	Total probability	Ball moved from bag (4W,5B) to bag (6W,7B), then draw; probability white	numerical	N			
+2022	compartment	65/6/1	text	5	A	2	VSA	10	Dot product of unit vectors	Unit vectors a,b,c with a+b+c=0; find sum of pairwise dot products	numerical	N			
+2022	compartment	65/6/1	text	6	A	2	VSA	9	Variable separable DE	General solution of x cos y dy = (x log x + 1)e^x dx	numerical	Y	9	Order and degree	OR: find 2a-3b where a,b are order and degree of given DE (equation garbled)
+2022	compartment	65/6/1	text	7	B	3	SA	8	Area using integration	Area of region x^2+y^2 <= 9 with x+y >= 3	numerical	Y	8	Area under parabola	OR: area bounded by y^2=4x, x=0, x=3 and x-axis
+2022	compartment	65/6/1	text	8	B	3	SA	7	Integral of trig ratio	Integral of sin x over sin(x-2a)	numerical	N			
+2022	compartment	65/6/1	text	9	B	3	SA	11	Plane through three points	Plane through position vectors j, 3i+3j and i+j+k	numerical	N			
+2022	compartment	65/6/1	text	10	B	3	SA	11	Distance between parallel lines	Distance between two given parallel lines in vector form	numerical	Y	11	Line meets plane intersection	OR: point where line through (-1,1,8) and (5,2,10) crosses ZX-plane
+2022	compartment	65/6/1	text	11	C	4	LA	11	Family of planes through intersection	Plane through intersection of two given planes and the point (2,1,3)	numerical	N			
+2022	compartment	65/6/1	text	12	C	4	LA	7	Integration by parts	Integral of cos x times inverse tan of sin x	numerical	Y	7	Integration by partial fractions	OR: integral of e^x over (e^x-1)(e^x-3)
+2022	compartment	65/6/1	text	13	C	4	LA	9	Linear differential equation	Particular solution of x dy/dx - 2y = x^2 log x with y(1)=1 (sign garbled)	numerical	N			
+2022	compartment	65/6/1	text	14	C	4	CASE	13	Probability distribution	Biased die with given probabilities; find missing K; P(2 or 4 given even)	numerical	N			2 sub-parts of 2 marks
+2023	main	65/1/1	text	1	A	1	MCQ	3	Inverse using Cayley-Hamilton	Matrix satisfying A^2-3A+I=O; write A inverse as xA+yI and find x+y	numerical	N			
+2023	main	65/1/1	text	2	A	1	MCQ	4	Determinant properties	2x2 matrix with determinant 2; find determinant of 4 times A inverse	numerical	N			
+2023	main	65/1/1	text	3	A	1	MCQ	4	Adjoint determinant relation	3x3 matrix with determinant of adj A equal 64; find determinant of A	numerical	N			
+2023	main	65/1/1	text	4	A	1	MCQ	3	Matrix addition and scalar multiple	Given 2x3 matrix A and 2A+B null matrix, find B	numerical	N			
+2023	main	65/1/1	text	5	A	1	MCQ	7	Basic integration formula	Given derivative of f(x) is log x, find f(x)	recall	N			
+2023	main	65/1/1	text	6	A	1	MCQ	7	Definite integral of sec squared	Integral of sec^2(x - pi/6) from 0 to pi/6	numerical	N			
+2023	main	65/1/1	text	7	A	1	MCQ	9	Order and degree	Sum of order and degree of a second-order DE with sin y term	numerical	N			
+2023	main	65/1/1	text	8	A	1	MCQ	10	Perpendicular vectors dot product	Find p so that 2i+pj+k is perpendicular to given vector	numerical	N			
+2023	main	65/1/1	text	9	A	1	MCQ	10	Dot product of unit vectors	Value of (i-j).j + (j-i).k	numerical	N			
+2023	main	65/1/1	text	10	A	1	MCQ	10	Vector magnitude from sum	a+b=i and a given; find magnitude of b	numerical	N			
+2023	main	65/1/1	text	11	A	1	MCQ	11	Direction cosines of line	Direction cosines of line in symmetric form with 1-y and 2z-1 terms	numerical	N			
+2023	main	65/1/1	text	12	A	1	MCQ	13	Conditional probability	Given P(A given B)=0.3, P(A)=0.4, P(B)=0.8 find P(B given A)	numerical	N			
+2023	main	65/1/1	text	13	A	1	MCQ	5	Continuity of piecewise function	Find k making piecewise function continuous at x=2	numerical	N			
+2023	main	65/1/1	text	14	A	1	MCQ	3	Matrix algebra identity	Given 2x2 matrix A, (3I+4A)(3I-4A)=x^2 I; find x	numerical	N			
+2023	main	65/1/1	text	15	A	1	MCQ	9	Variable separable DE	General solution of x dy = (1+x^2)dx type equation	numerical	N			
+2023	main	65/1/1	text	16	A	1	MCQ	6	Monotonicity	Interval where a(x - cos x) is strictly decreasing	conceptual	N			function partly garbled
+2023	main	65/1/1	text	17	A	1	MCQ	12	LPP corner point method	Corner points (2,72),(15,20),(40,15); where z=18x+9y is max and min	numerical	N			
+2023	main	65/1/1	text	18	A	1	MCQ	12	Feasible region corner points	Number of corner points from constraints x-y>=0, 2y<=x+2, x,y>=0	numerical	N			inequality signs lost in text
+2023	main	65/1/1	text	19	A	1	AR	2	Range of inverse sine	Assertion: range of 2 sin^-1 x + 3pi/2 on [-1/2,1] stated; Reason: principal range of sin^-1	conceptual	N			exact assertion interval garbled
+2023	main	65/1/1	text	20	A	1	AR	11	Line through two points	Assertion on line through (1,2,3) and (3,1,3); Reason: two-point line formula	conceptual	N			
+2023	main	65/1/1	text	21	B	2	VSA	1	One-one onto function	f(x)=2x from A={1,2,3,4} is bijective; find set B	numerical	Y	2	Principal value evaluation	OR: evaluate sin^-1(sin 3pi/4)+cos^-1(cos 3pi/4)+tan^-1(1)
+2023	main	65/1/1	text	22	B	2	VSA	10	Collinear vectors magnitude	All vectors of magnitude 3 root3 collinear with i+j+k	numerical	N			
+2023	main	65/1/1	text	23	B	2	VSA	10	Section formula vectors	Points A,B,C collinear in figure with AC = 5/4 AB; express c via a and b	numerical	Y	11	Perpendicular lines check	OR: check whether two lines given by parametric equations are perpendicular; figure not in text
+2023	main	65/1/1	text	24	B	2	VSA	5	Second order derivative relation	y=(x+root(x^2-1))^2; show relation between (x^2-1), dy/dx and y	derivation	N			exact relation to show garbled
+2023	main	65/1/1	text	25	B	2	VSA	6	Strictly decreasing function	Show f(x) with 4 sin x over 2+cos x and x term is monotonic on given interval	derivation	N			function and direction garbled
+2023	main	65/1/1	text	26	C	3	SA	7	Definite integral log trig	Integral 0 to pi/2 of difference of log sin x and log 2cos x type	numerical	N			integrand partly garbled
+2023	main	65/1/1	text	27	C	3	SA	7	Integration by partial fractions	Integral of 1 over product x(x+1)(x+2)-type factors	numerical	N			factors garbled
+2023	main	65/1/1	text	28	C	3	SA	9	Linear differential equation	Particular solution of dy/dx + sec^2 x y = tan x sec^2 x with y(0)=0	numerical	Y	9	Homogeneous differential equation	OR: solve x dy - y dx = sqrt(x^2+y^2) dx
+2023	main	65/1/1	text	29	C	3	SA	12	Graphical LPP	Maximise 6x+3y under 4x+y>=80, 3x+2y<=150, x+5y>=115	numerical	N			inequality signs lost in text
+2023	main	65/1/1	text	30	C	3	SA	13	Probability distribution	Distribution with P(X)=k/2,k,k/3,k/6 style; find k, P(1<=X<3), mean	numerical	Y	13	Independent events	OR: A,B independent with P(A or B)=1 and P(A' and B')=1/6 find P(A), P(B); numbers partly garbled; labels mixed with Q31 in text
+2023	main	65/1/1	text	31	C	3	SA	7	Integration by parts	Integral of e^x sin x over a range	numerical	Y	7	Integral of trig reciprocal	OR: integral of 1 over cos(x-a)cos(x-b); limits of first part garbled
+2023	main	65/1/1	text	32	D	5	LA	1	Equivalence relation check	Test a relation on real numbers for reflexive, symmetric, transitive	derivation	N			relation definition lost in text
+2023	main	65/1/1	text	33	D	5	LA	4	Inverse of product of matrices	Given 3x3 matrices A and B(with its inverse shown), find (AB) inverse	numerical	Y	4	Solving linear equations by matrix method	OR: solve x+2y+3z=6, 2x-y+z=2, 3x+2y-2z=3 by matrix method
+2023	main	65/1/1	text	34	D	5	LA	11	Line equations and distance	Line through (1,2,4) parallel to line joining A(3,3,-5), B(-1,0,11); equations and distance between lines	numerical	Y	11	Points on line at given distance	OR: line through A(1,2,3), B(3,5,9); points at distance 14 from B; signs of coordinates partly lost
+2023	main	65/1/1	text	35	D	5	LA	8	Area bounded by curves	Area bounded by x^2=y, y=x+2 and x-axis	numerical	N			
+2023	main	65/1/1	text	36	E	4	CASE	13	Probability from Venn diagram	Venn diagram of Yoga types A,B,C with P(C)=0.44; find x, y, conditional probability or A or B not C	numerical	Y	13	Probability from Venn diagram	OR in part (iii): probability of A or B but not C; figure not in text; sub-part marks 1,1,2
+2023	main	65/1/1	text	37	E	4	CASE	6	Related rates cone tank	Cone-cylinder tank draining 2 cm^3/s, semi-vertical angle 45; volume in r, dr/dt at r=2 root2, wet surface or height rate	numerical	Y	6	Related rates	OR in part (iii): rate of change of height at height 4 cm; marks 1,1,2
+2023	main	65/1/1	text	38	E	4	CASE	6	Polynomial curve and derivatives	Roller-coaster path f(x)=a(x+9)(x+1)(x-3) through (0,1); find a, f'' at x=1, further parts lost	numerical	N			sub-parts 3 and 4 and marks distribution lost from text
+2022	main	65/1/1	image	1	A	2	VSA	9	Order and degree	Sum of order and degree of (x+dy/dx)^2 = (dy/dx)^2 + 1	numerical	N			
+2022	main	65/1/1	image	2	A	2	VSA	10	Diagonals of parallelogram	PQRS with PQ=3i-2j+2k, PS=-i-2k; find lengths of PR and QS	numerical	N			
+2022	main	65/1/1	image	3	A	2	VSA	7	Integration of trig function	dF/dx = sec^4 x / cosec^4 x with F(pi/4)=pi/4; find F	numerical	Y	7	Integral log substitution	OR: integral of (log x - 3)/(log x)^4
+2022	main	65/1/1	image	4	A	2	VSA	13	Conditional probability	P(A)=5/8, P(B)=1/2, P(A given B)=3/4; find P(B given A)	numerical	N			
+2022	main	65/1/1	image	5	A	2	VSA	13	Probability distribution	Two balls from 2 red 3 blue without replacement; distribution of number of reds	numerical	N			
+2022	main	65/1/1	image	6	A	2	VSA	11	Distance point to plane	Find lambda so that (2,1,lambda) is 2 root2 from plane 3x+5y+4z=11	numerical	N			
+2022	main	65/1/1	image	7	B	3	SA	10	Cross product vector identity	If axb=cxd and axc=4 bxd show a-2d parallel to 2b-c	derivation	Y	10	Parallelogram diagonals area	OR: adjacent sides 2i-4j-5k, 2i+2j+3k; unit vectors along diagonals and area
+2022	main	65/1/1	image	8	B	3	SA	11	Family of planes through intersection	Vector plane through intersection of two given planes and point (2,1,3)	numerical	N			
+2022	main	65/1/1	image	9	B	3	SA	7	Integration by substitution	Integral of dx over root x + cube root x	numerical	Y	7	Integration by partial fractions	OR: integral 0 to pi/2 of cos x over (1+sin x)(4+sin x)
+2022	main	65/1/1	image	10	B	3	SA	9	Homogeneous differential equation	x dy/dx + x cos^2(y/x) = y with y=pi/4 at x=1	numerical	N			
+2022	main	65/1/1	image	11	C	4	LA	8	Area of region ellipse and line	Area of 4x^2+9y^2<=36 with 2x+3y>=6	numerical	Y	8	Area between line and axis	OR: area bounded by x-y+1=0, x=-2, x=3 and x-axis
+2022	main	65/1/1	image	12	C	4	LA	13	Bayes theorem	Card lost from 52; two cards drawn are both aces; probability lost card was ace	numerical	N			
+2022	main	65/1/1	image	13	C	4	LA	7	Definite integral property	Integral 0 to pi of x/(1+sin x)	numerical	N			
+2022	main	65/1/1	image	14	C	4	CASE	11	Coplanar lines and intersection	Transmission wires along two given lines; check coplanarity and find intersection point	numerical	N			2 sub-parts of 2 marks; photo only decorative
+2022	main	65/3/1	image	1	A	2	VSA	7	Integration completing the square	Integral of dx over x^2-6x+13	numerical	N			
+2022	main	65/3/1	image	2	A	2	VSA	9	Variable separable DE	General solution of e^(dy/dx) = x^2	numerical	N			
+2022	main	65/3/1	image	3	A	2	VSA	10	Projection of vector	Projection of b+c on a for given component vectors	numerical	N			
+2022	main	65/3/1	image	4	A	2	VSA	11	Distance point to plane	Point (1,1,1) at 5/root3 from plane x-y+z+lambda=0; find lambda	numerical	N			
+2022	main	65/3/1	image	5	A	2	VSA	13	Probability distribution	Two cards with replacement from 52; distribution of number of spades	numerical	N			
+2022	main	65/3/1	image	6	A	2	VSA	13	Conditional probability	Two dice sum is 7; probability 5 appears on at least one die	numerical	Y	13	Independent events probability	OR: A hits with 1/3, B with 2/5 independently; probability target is hit
+2022	main	65/3/1	image	7	B	3	SA	7	Definite integral property	Integral 0 to 2pi of 1/(1+e^sin x)	numerical	N			
+2022	main	65/3/1	image	8	B	3	SA	9	Linear differential equation	x dy/dx - y = x^2 e^x with y(1)=0	numerical	Y	9	Homogeneous differential equation	OR: general solution of x dy/dx = y(log y - log x + 1)
+2022	main	65/3/1	image	9	B	3	SA	10	Parallelogram diagonals area	Adjacent sides 2i-4j+5k and i-2j-3k; unit vector along diagonal and area	numerical	Y	10	Perpendicular vectors dot product	OR: find lambda so a+lambda b is perpendicular to c
+2022	main	65/3/1	image	10	B	3	SA	11	Coplanar lines	Show two given lines in symmetric form are coplanar	derivation	N			
+2022	main	65/3/1	image	11	C	4	LA	8	Area between parabola and line	Area bounded by 4x^2=y and y=8x+12	numerical	N			
+2022	main	65/3/1	image	12	C	4	LA	7	Integration by partial fractions	Integral of x^2 over (x^2+1)(3x^2+4)	numerical	Y	7	Integral of root of quadratic	OR: integral from -2 to 1 of root(5-4x-x^2)
+2022	main	65/3/1	image	13	C	4	LA	11	Line-plane intersection point	Distance of (1,-2,9) from point where given line meets plane r.(i-j+k)=10	numerical	N			
+2022	main	65/3/1	image	14	C	4	CASE	13	Total probability and Bayes	Seed mix 4:4:2 with germination 45%, 60%, 35%; P(germinate), P(type A2 given germinated)	numerical	N			2 sub-parts of 2 marks; photo decorative
+2022	main	65/5/1	image	1	A	2	VSA	7	Integration completing the square	Integral of dx over root(4x-x^2)	numerical	N			
+2022	main	65/5/1	image	2	A	2	VSA	9	Variable separable DE	General solution of dy/dx = e^(x-y) + x^2 e^(-y)	numerical	N			
+2022	main	65/5/1	image	3	A	2	VSA	13	Probability distribution	X takes four values with 2P1=3P2=P3=5P4 style relation; find distribution	numerical	N			
+2022	main	65/5/1	image	4	A	2	VSA	10	Dot and cross product	a=i+j+k, a.b=1, axb=j-k; find magnitude of b	numerical	N			
+2022	main	65/5/1	image	5	A	2	VSA	11	Direction cosines identity	Line with angles alpha,beta,gamma; value of cos2a+cos2b+cos2g	numerical	N			
+2022	main	65/5/1	image	6	A	2	VSA	13	Independent events test	P(A)=1/2, P(B)=7/12, P(A' or B')=1/4; are A,B independent	numerical	Y	13	Probability two boxes same colour	OR: box B1 1W 3R, box B2 2W 3R; one ball each; both same colour
+2022	main	65/5/1	image	7	B	3	SA	7	Definite integral property	Integral 0 to pi/4 of 1/(1+tan x)	numerical	N			
+2022	main	65/5/1	image	8	B	3	SA	10	Vector proof perpendicular	If magnitude of a+b equals magnitude of b prove a+2b perpendicular to a	derivation	Y	10	Half-angle vector proof	OR: for unit vectors prove sin(theta/2) = half of magnitude of a-b
+2022	main	65/5/1	image	9	B	3	SA	11	Family of planes through intersection	Plane through intersection of r.(i+j+k)=10 and r.(2i+3j-k)+4=0 and point (-2,3,1)	numerical	N			
+2022	main	65/5/1	image	10	B	3	SA	7	Integration by parts	Integral of e^x sin2x	numerical	Y	7	Integration by partial fractions	OR: integral of 2x over (x^2+1)(x^2+2)
+2022	main	65/5/1	image	11	C	4	LA	13	Bayes theorem	Selection chances A:B:C = 1:2:4, profit-increase probs 0.8,0.5,0.3; find P(A given no increase)	numerical	N			
+2022	main	65/5/1	image	12	C	4	LA	8	Area using modulus function	Area bounded by y=modulus of (x-1) and y=1 using integration	numerical	N			
+2022	main	65/5/1	image	13	C	4	LA	9	Linear differential equation	Solve (y - sin^2 x)dx + tan x dy = 0	numerical	Y	9	Homogeneous differential equation	OR: general solution of (x^3+y^3)dy = x^2 y dx
+2022	main	65/5/1	image	14	C	4	CASE	11	Shortest distance and intersection	Two motorcycle paths as vector lines; shortest distance between lines and collision point	numerical	N			2 sub-parts of 2 marks; header page 1 not opened, 40 marks and 14 questions taken from instructions and marks shown
+2023	main	65/2/1	image	1	A	1	MCQ	3	Powers of nilpotent matrix	A=[[0,1],[0,0]]; find A^2023	numerical	N			
+2023	main	65/2/1	image	2	A	1	MCQ	3	Symmetric and skew-symmetric parts	Matrix [[2,0],[5,4]] = P+Q; find skew-symmetric Q	numerical	N			
+2023	main	65/2/1	image	3	A	1	MCQ	4	Non-singular matrix condition	3x3 determinant with a in last row; set of a for non-singular	numerical	N			
+2023	main	65/2/1	image	4	A	1	MCQ	4	Determinant scalar multiple	Modulus of A equals modulus of kA for order 2; sum of possible k	numerical	N			
+2023	main	65/2/1	image	5	A	1	MCQ	7	Basic integration	d/dx f = ax+b and f(0)=0; find f	recall	N			
+2023	main	65/2/1	image	6	A	1	MCQ	9	Degree of DE	Degree of sin x + cos(dy/dx) = y^2	conceptual	N			
+2023	main	65/2/1	image	7	A	1	MCQ	9	Integrating factor	IF of (1-y^2)dx/dy + yx = ay, -1<y<1	numerical	N			
+2023	main	65/2/1	image	8	A	1	MCQ	10	Unit vector from two points	Unit vector along PQ for P(2,1,-1), Q(4,4,-7)	numerical	N			
+2023	main	65/2/1	image	9	A	1	MCQ	10	Midpoint position vector	Midpoint of AB and A given; find B	numerical	N			
+2023	main	65/2/1	image	10	A	1	MCQ	10	Projection of vector	Projection of 2i+3j on 3i-2j	numerical	N			
+2023	main	65/2/1	image	11	A	1	MCQ	11	Line parallel to axis	Equation of line through (1,1,1) parallel to z-axis	recall	N			
+2023	main	65/2/1	image	12	A	1	MCQ	13	Conditional probability	Dice sum is 9; probability one die shows 4	numerical	N			
+2023	main	65/2/1	image	13	A	1	MCQ	7	Antiderivative of trig ratio	Antiderivative of (tan x - 1)/(tan x + 1)	numerical	N			
+2023	main	65/2/1	image	14	A	1	MCQ	4	Area of triangle by determinant	Square of 3x3 determinant of vertex coordinates in terms of triangle area	recall	N			
+2023	main	65/2/1	image	15	A	1	MCQ	5	Continuity and differentiability	Is f(x)=x times modulus x continuous and differentiable at 0	conceptual	N			
+2023	main	65/2/1	image	16	A	1	MCQ	5	Implicit differentiation	If tan((x+y)/(x-y))=k, find dy/dx	numerical	N			
+2023	main	65/2/1	image	17	A	1	MCQ	12	LPP objective function values	Z=ax+by max 42 at (4,6), min 19 at (3,2); find a,b	numerical	N			
+2023	main	65/2/1	image	18	A	1	MCQ	12	LPP corner points	Corner points (0,4),(8,0),(20/3,4/3); max Z minus min Z for 30x+24y	numerical	N			
+2023	main	65/2/1	image	19	A	1	AR	2	Range of inverse cosine	Assertion: max of (cos^-1 x)^2 is pi^2; Reason: principal range stated as [-pi/2, pi/2]	conceptual	N			
+2023	main	65/2/1	image	20	A	1	AR	11	Direction cosines identity	Assertion: sin^2 sum of direction angles is 2; Reason: sum of squares of direction cosines is 1	conceptual	N			
+2023	main	65/2/1	image	21	B	2	VSA	2	Principal value evaluation	Evaluate sin^-1(sin 3pi/4)+cos^-1(cos pi)+tan^-1(1)	numerical	Y	2	Graph of inverse cosine	OR: draw graph of cos^-1 x for x in [-1,0] and write range; OR part is graph work
+2023	main	65/2/1	image	22	B	2	VSA	6	Rate of change	Particle on 3y=ax^3+1; at x=1 y changes twice as fast as x; find a	numerical	N			
+2023	main	65/2/1	image	23	B	2	VSA	10	Dot product property	a.b=a.c for unequal non-zero vectors; angle between a and b-c	conceptual	N			
+2023	main	65/2/1	image	24	B	2	VSA	11	Points on line at given distance	Points on line x/1=(y-1)/2=(z+1)/2 at root11 from origin	numerical	N			
+2023	main	65/2/1	image	25	B	2	VSA	5	Second derivative relation	y=root(ax+b); prove y y'' + (y')^2 = 0	derivation	Y	5	Differentiability of piecewise function	OR: piecewise ax+b and 2x^2-x differentiable on (0,2); find a,b
+2023	main	65/2/1	image	26	C	3	SA	7	Definite integral property	Integral 0 to pi/4 of log(1+tan x)	numerical	Y	7	Integral by substitution trig	OR: integral of 1 over root(sin^3 x cos(x-alpha))
+2023	main	65/2/1	image	27	C	3	SA	7	Integral e^x f + f prime form	Integral of e^(cot^-1 x) times (1-x+x^2)/(1+x^2)	numerical	N			
+2023	main	65/2/1	image	28	C	3	SA	7	Definite integral of exponentials	Integral from log root2 to log root3 of 1/((e^x+e^-x)(e^x-e^-x))	numerical	N			
+2023	main	65/2/1	image	29	C	3	SA	9	Homogeneous differential equation	General solution of (xy - x^2)dy = y^2 dx	numerical	Y	9	Linear differential equation	OR: (x^2+1)dy/dx + 2xy = root(x^2+4)
+2023	main	65/2/1	image	30	C	3	SA	13	Probability distribution and mean	Two balls with replacement, equal red and green; distribution and mean of reds	numerical	Y	13	Probability of winning alternate throws	OR: A and B throw die alternately until a six; winning chances with A first
+2023	main	65/2/1	image	31	C	3	SA	12	Graphical LPP	Minimise 5x+10y with x+2y<=120, x+y>=60, x-2y>=0	numerical	N			
+2023	main	65/2/1	image	32	D	5	LA	4	Matrix product solving equations	Find AB for given 3x3 matrices and use it to solve x-2y=3, 2x-y-z=2, -2y+z=3	numerical	Y	3	Rotation matrix identity	OR: for rotation matrix f(alpha) prove f(alpha) f(-beta) = f(alpha-beta); first part also matrices
+2023	main	65/2/1	image	33	D	5	LA	11	Diagonals of parallelogram lines	Equations of diagonals of PQRS with given vertices; their intersection point	numerical	Y	11	Line perpendicular to two lines	OR: line through (-1,3,-2) perpendicular to two given lines; vector equation and distance from origin
+2023	main	65/2/1	image	34	D	5	LA	8	Area in first quadrant	Area bounded by y=root3 x, y=root(4-x^2) and y-axis in first quadrant	numerical	N			
+2023	main	65/2/1	image	35	D	5	LA	1	Onto but not one-one	f:[-4,4] to [0,4], f=root(16-x^2); show onto not one-one; find a with f(a)=root7	derivation	N			
+2023	main	65/2/1	image	36	E	4	CASE	6	Maxima and minima of volume	Open cylinder from sheet of 75pi cm^2; V in r, dV/dr, radius for max volume or check h>r	numerical	Y	6	Maxima and minima of volume	OR in (iii): state true or false that h>r at maximum volume; marks 1,1,2
+2023	main	65/2/1	image	37	E	4	CASE	13	Total probability and Bayes	Left-handed child chances by parents type A-D (24,22,17,9 percent) each prob 1/4; P(L given C), P(not L given A), P(A given L) or P(L given exactly one parent left)	numerical	Y	13	Conditional probability	OR in (iii): P(left-handed child given exactly one parent left-handed); marks 1,1,2; infographic image
+2023	main	65/2/1	image	38	E	4	CASE	6	Increasing function	Electric vehicles V(t)=t^3/5 - 5t^2/2 + 25t - 2; can model give year 2000; prove V increasing	derivation	N			marks 2 and 2; heading photo decorative
+2023	main	65/3/1	text	1	A	1	MCQ	3	Symmetric matrix	Find x+y+z when a given 3x3 matrix is symmetric	numerical	N			
+2023	main	65/3/1	text	2	A	1	MCQ	4	Adjoint and determinant	Given A.adj(A)=3I (3x3), find A + adj A	numerical	N			also 3
+2023	main	65/3/1	text	3	A	1	MCQ	3	Skew-symmetric matrices	Product of two skew-symmetric matrices symmetric when AB=BA type condition	conceptual	N			
+2023	main	65/3/1	text	4	A	1	MCQ	3	Transpose of matrix	Find x in (0,pi/2) with A + A' = root3 I for rotation-type matrix	numerical	N			
+2023	main	65/3/1	text	5	A	1	MCQ	4	Area of triangle determinant	Choose correct determinant expression for area of triangle from vertices	recall	N			
+2023	main	65/3/1	text	6	A	1	MCQ	7	Integral of exponential	Integral of 2^(x+2) dx	numerical	N			
+2023	main	65/3/1	text	7	A	1	MCQ	7	Integration of trigonometric function	Integral of a ratio with cos2x and 1+2sin x type expression (partly garbled)	numerical	N			partly garbled
+2023	main	65/3/1	text	8	A	1	MCQ	9	Variable separable DE	Solution of dx/dy type equation (x+y... ) giving relation among x and y	numerical	N			equation partly garbled
+2023	main	65/3/1	text	9	A	1	MCQ	9	Order and degree of DE	Product of order and degree for second order DE with trig powers; may be undefined	conceptual	N			
+2023	main	65/3/1	text	10	A	1	MCQ	10	Direction angles	Vector makes pi/4 with x and y axes; find angle with z-axis	numerical	N			
+2023	main	65/3/1	text	11	A	1	MCQ	10	Projection of vector	Projection of a on b is zero; angle between them	conceptual	N			
+2023	main	65/3/1	text	12	A	1	MCQ	10	Median vector	Find vector AD to midpoint of BC from AB and AC	numerical	N			
+2023	main	65/3/1	text	13	A	1	MCQ	11	Angle between lines	Find lambda so angle between two given lines is pi/2	numerical	N			
+2023	main	65/3/1	text	14	A	1	MCQ	13	Conditional probability	Given P(A and B)=1/8, P(A')=3/4 find P(B given A)	numerical	N			
+2023	main	65/3/1	text	15	A	1	MCQ	5	Differentiability piecewise	Find k making x^2 / kx piecewise function differentiable at 0	numerical	N			
+2023	main	65/3/1	text	16	A	1	MCQ	5	Derivative of trig quotient	dy/dx of (cos x - sin x)/(cos x + sin x)	numerical	N			
+2023	main	65/3/1	text	17	A	1	MCQ	12	LPP feasible solutions	Number of feasible solutions of a maximise LPP with four constraints	conceptual	N			
+2023	main	65/3/1	text	18	A	1	MCQ	12	LPP feasible region	Pick constraints matching feasible region in figure	conceptual	N			figure missing in text
+2023	main	65/3/1	text	19	A	1	AR	2	Range of inverse trig sum	A: range of sin^-1 x + 2cos^-1 x; R: principal branch of sin^-1	conceptual	N			
+2023	main	65/3/1	text	20	A	1	AR	11	Parallel lines	A: line through two point pairs parallel; R: parallel if b1.b2=0	conceptual	N			
+2023	main	65/3/1	text	21	B	2	VSA	10	Dot product vectors	Given r=3i-2j+6k find (r x j).(r x k) - 12	numerical	N			
+2023	main	65/3/1	text	22	B	2	VSA	11	Angle between lines	Angle between two lines is pi/4; find relation between lambda and mu	numerical	N			
+2023	main	65/3/1	text	23	B	2	VSA	6	Increasing decreasing function	f(x)=a(tan x - cot x), decide monotonic in domain	conceptual	N			
+2023	main	65/3/1	text	24	B	2	VSA	2	Principal value evaluation	Evaluate expression with sin^-1, cos^-1 values OR graph sin^-1 x on [-1/2,1/2] and range	numerical	Y	2	Graph of inverse sine	OR: draw graph and range
+2023	main	65/3/1	text	25	B	2	VSA	5	Logarithmic differentiation	dy/dx of x^(1/x) at x=1 OR parametric dy/dx	numerical	Y	5	Parametric differentiation	
+2023	main	65/3/1	text	26	C	3	SA	9	General solution of DE	Solve d/dx(xy^2)=2y(1+x^2) OR homogeneous x e^(y/x) - y + x dy/dx=0	numerical	Y	9	Homogeneous DE	
+2023	main	65/3/1	text	27	C	3	SA	7	Definite integral property	Integral from 1 to 3 of sqrt-type ratio using a+b-x property	numerical	N			
+2023	main	65/3/1	text	28	C	3	SA	7	Definite integral substitution	Integral 1 to e of 1/(x sqrt(4-(log x)^2)) via log substitution	numerical	N			form read from marking scheme
+2023	main	65/3/1	text	29	C	3	SA	7	Integration by substitution	Integral cos x / sin 3x OR x^2 log(x^2+1) by parts	numerical	Y	7	Integration by parts	
+2023	main	65/3/1	text	30	C	3	SA	12	LPP corner point	Minimise 500x+400y with x+y<=200, x>=20, y>=4x graphically	numerical	N			
+2023	main	65/3/1	text	31	C	3	SA	13	Probability distribution	Distribution of absolute difference on a pair of dice OR Bayes with biased coin 1:3	numerical	Y	13	Bayes theorem	
+2023	main	65/3/1	text	32	D	5	LA	1	One-one and onto	Show f(x)=(5x+3)/4 from R to R is bijective	derivation	N			
+2023	main	65/3/1	text	33	D	5	LA	8	Area under curve	Line y=mx, circle x^2+y^2=4 and x-axis give area pi/2 in first quadrant; find m	numerical	N			area value partly garbled
+2023	main	65/3/1	text	34	D	5	LA	3	Matrix polynomial identity	Show A^3-6A^2+7A+2I=O for given 3x3 matrix OR find inverse and solve 2x2 system	derivation	Y	4	Inverse of matrix solve equations	
+2023	main	65/3/1	text	35	D	5	LA	11	Intersection of lines	Find b so two lines intersect and their point OR parallelogram side equations and foot of perpendicular	numerical	Y	11	Equations of sides and foot of perpendicular	
+2023	main	65/3/1	text	36	E	4	CASE	13	Probability distribution case	Octagonal prism rolled, table of P(X) with p; find p, P(X>6), P(X=3m) OR E(X)	numerical	Y	13	Mean of distribution	
+2023	main	65/3/1	text	37	E	4	CASE	6	Optimisation cost minimum	Square-base tank 250 m3, cost in x, dC/dx, minimum cost x OR check increasing	numerical	Y	6	Increasing function	
+2023	main	65/3/1	text	38	E	4	CASE	6	Maxima of parabola	Ball height h(t) quadratic; continuity justification and time of max height	numerical	N			also 5
+2023	main	65/4/1	text	1	A	1	MCQ	3	Matrix equation	Solve a 2x2 matrix equation for x and y (statement lost in text)	numerical	N			question stem partly lost
+2023	main	65/4/1	text	2	A	1	MCQ	3	Matrix multiplication	Product of two 2x2 matrices [a b; -b a] and [a -b; b a] type	numerical	N			
+2023	main	65/4/1	text	3	A	1	MCQ	3	Idempotent matrix	A^2=A, simplify (I+A)^2 - 3A	conceptual	N			
+2023	main	65/4/1	text	4	A	1	MCQ	3	Matrix multiplication transpose	A=[1 2 3] row matrix; find A times A transpose	numerical	N			
+2023	main	65/4/1	text	5	A	1	MCQ	4	Determinant properties	Value of determinant with rows x+y, y+z, z+x and ones	numerical	N			
+2023	main	65/4/1	text	6	A	1	MCQ	5	Continuity and differentiability	Is f(x)=mod x continuous and differentiable everywhere or not at 0	conceptual	N			
+2023	main	65/4/1	text	7	A	1	MCQ	5	Chain rule derivative	dy/dx of sin^2(x^3)	numerical	N			
+2023	main	65/4/1	text	8	A	1	MCQ	7	Integral of exponential-log	Integral of e^(5 log x) dx	numerical	N			
+2023	main	65/4/1	text	9	A	1	MCQ	7	Definite integral value	Integral 0 to a of 3x^2 dx equals 8; find a	numerical	N			
+2023	main	65/4/1	text	10	A	1	MCQ	9	Integrating factor	IF of x dy/dx - y = 2x^2 type linear equation	numerical	N			equation partly garbled
+2023	main	65/4/1	text	11	A	1	MCQ	9	Order and degree of DE	Order and degree of DE with sin of derivative term	conceptual	N			
+2023	main	65/4/1	text	12	A	1	MCQ	10	Unit vector	Unit vector along 4i - 3k	numerical	N			
+2023	main	65/4/1	text	13	A	1	MCQ	10	Dot product sign	Dot product non-negative only when angle lies in 0 to pi/2	conceptual	N			
+2023	main	65/4/1	text	14	A	1	MCQ	11	Distance from axis	Distance of point (p,q,r) from y-axis	recall	N			
+2023	main	65/4/1	text	15	A	1	MCQ	12	Linear inequation region	Solution set of 3x+5y<7 as half plane	conceptual	N			
+2023	main	65/4/1	text	16	A	1	MCQ	12	Linear inequation region	Which point satisfies both 2x+y>=10 type and x+2y<=8 type inequations	numerical	N			
+2023	main	65/4/1	text	17	A	1	MCQ	11	Direction cosines	Direction cosines 1/a each; find a	numerical	N			
+2023	main	65/4/1	text	18	A	1	MCQ	13	Probability of contradiction	P(A truthful)=4/5, P(B)=3/4; probability they contradict	numerical	N			
+2023	main	65/4/1	text	19	A	1	AR	2	Inverse trigonometric functions	A: all trig functions have inverses over domains; R: tan^-1 inverse exists for some x	conceptual	N			
+2023	main	65/4/1	text	20	A	1	AR	11	Perpendicular lines	A: lines perpendicular when b1.b2=0; R: angle formula between lines	conceptual	N			
+2023	main	65/4/1	text	21	B	2	VSA	2	Domain of inverse trig	Domain of sin^-1(x^2-4) OR value of cos^-1(cos 7pi/3)	numerical	Y	2	Principal value evaluation	
+2023	main	65/4/1	text	22	B	2	VSA	5	Implicit differentiation	dy/dx if (x^2+y^2)^2 = xy	numerical	N			
+2023	main	65/4/1	text	23	B	2	VSA	6	Maximum and minimum values	Max and min of 5 + sin 2x	numerical	N			
+2023	main	65/4/1	text	24	B	2	VSA	10	Projection of vector	Projection of i+j+k on p i + j - 2k is 1/3; find p	numerical	N			
+2023	main	65/4/1	text	25	B	2	VSA	11	Vector equation of line	Line through (2,-1,3) perpendicular to two given lines OR direction cosines and a point of 5x-3=15y+7=3-10z	numerical	Y	11	Direction cosines of line	
+2023	main	65/4/1	text	26	C	3	SA	7	Partial fractions integration	Integral of (x^2+x+1)/((x+1)^2 (x+2))	numerical	N			
+2023	main	65/4/1	text	27	C	3	SA	7	Definite integral e^x(f+f')	Integral pi/4 to pi/2 of e^(2x)(1-sin2x)/(1-cos2x) OR integral of x^2/(1+5^x) symmetric limits	numerical	Y	7	Definite integral property	second integral form partly garbled
+2023	main	65/4/1	text	28	C	3	SA	7	Integration by substitution	Integral of e^x/(5-4e^x-e^(2x)) OR integral 0 to pi/2 of sin x cos^5 x type	numerical	Y	7	Definite integral substitution	
+2023	main	65/4/1	text	29	C	3	SA	9	Particular solution of DE	dy/dx=(x-y)/x with y(1)=0 OR e^x tan y dx + (1-e^x)sec^2 y dy=0	numerical	Y	9	Variable separable DE	
+2023	main	65/4/1	text	30	C	3	SA	12	LPP corner point	Minimise 3x+4y subject to x+2y>=8, 3x+2y>=12, x,y>=0	numerical	N			
+2023	main	65/4/1	text	31	C	3	SA	13	Probability distribution mean	30 bulbs, 6 defective, 2 drawn with replacement; distribution and mean of defectives	numerical	N			
+2023	main	65/4/1	text	32	D	5	LA	4	Inverse of matrix solve system	Inverse of 3x3 matrix then solve three linear equations	numerical	N			
+2023	main	65/4/1	text	33	D	5	LA	8	Area under curve	Area bounded by parabola y^2=4ax and its latus rectum	numerical	N			
+2023	main	65/4/1	text	34	D	5	LA	1	Equivalence relation	Show relation on NxN defined by ad(b+c)=bc(a+d) is equivalence OR show f(x)=4x/(3x+4) one-one and check onto	derivation	Y	1	One-one and onto	
+2023	main	65/4/1	text	35	D	5	LA	11	Skew lines	Show two given lines do not intersect OR angle between 2x=3y=z and 6x=y=4z	numerical	Y	11	Angle between lines	
+2023	main	65/4/1	text	36	E	4	CASE	5	Differentiability piecewise	LHD and RHD of piecewise f at x=1; check differentiability OR find f'(2), f'(-1)	numerical	Y	5	Derivative of piecewise function	piecewise formula partly garbled
+2023	main	65/4/1	text	37	E	4	CASE	13	Bayes theorem	Contractor builds flats; workers present vs absent affects on-time completion; find P(on time) and posterior	numerical	Y	13	Bayes theorem	case probabilities partly lost in text
+2023	main	65/4/1	text	38	E	4	CASE	6	Optimisation area	Garden with brick wall on one side, 200 m fencing; area function and maximum	numerical	N			
+2023	compartment	65/C/1	text	1	A	1	MCQ	4	Adjoint determinant	Order-3 matrix with det A=6; find det of adj A	numerical	N			
+2023	compartment	65/C/1	text	2	A	1	MCQ	7	Definite integral trig	Integral 0 to pi/6 of sin 3x dx	numerical	N			limits partly garbled
+2023	compartment	65/C/1	text	3	A	1	MCQ	10	Unit vectors angle	a, b and a+b all unit vectors; find angle between a and b	numerical	N			
+2023	compartment	65/C/1	text	4	A	1	MCQ	10	Projection of vector	Projection of i on i + j + 2k	numerical	N			
+2023	compartment	65/C/1	text	5	A	1	MCQ	13	Conditional probability	Family of 2 children, elder is girl; probability both girls	numerical	N			
+2023	compartment	65/C/1	text	6	A	1	MCQ	11	Vector equation of line	Line through (2,-4,5) parallel to a symmetric-form line; pick vector form	recall	N			
+2023	compartment	65/C/1	text	7	A	1	MCQ	4	Determinant equality	Find x for which two given 2x2 determinants are equal	numerical	N			
+2023	compartment	65/C/1	text	8	A	1	MCQ	4	Cofactor	Cofactor of element in second row third column of 3x3 matrix	numerical	N			
+2023	compartment	65/C/1	text	9	A	1	MCQ	9	Order and degree of DE	Difference of order and degree of a second order DE	conceptual	N			
+2023	compartment	65/C/1	text	10	A	1	MCQ	3	Matrix power relation	2x2 all-ones type matrix with A^2=kA; find k	numerical	N			
+2023	compartment	65/C/1	text	11	A	1	MCQ	7	Integration of trig function	Integral of cos2x / (sin^2 x cos^2 x)	numerical	N			
+2023	compartment	65/C/1	text	12	A	1	MCQ	9	Integrating factor	IF of (3x^2 + y)dx = x dy	numerical	N			
+2023	compartment	65/C/1	text	13	A	1	MCQ	12	Half plane inequation	Which point lies in half-plane 2x+y-4>0	numerical	N			
+2023	compartment	65/C/1	text	14	A	1	MCQ	5	Logarithmic differentiation	dy/dx if (cos x)^y = (cos y)^x	numerical	N			
+2023	compartment	65/C/1	text	15	A	1	MCQ	3	Matrix equation	Find X from X times a 2x2 matrix equals given matrix	numerical	N			
+2023	compartment	65/C/1	text	16	A	1	MCQ	10	Vector addition parallelogram	Diagonals AC + BD of parallelogram in terms of a side	conceptual	N			
+2023	compartment	65/C/1	text	17	A	1	MCQ	5	Second order derivative	x = a cos t + b sin t, y = a sin t - b cos t; pick the correct differential relation	derivation	N			
+2023	compartment	65/C/1	text	18	A	1	MCQ	12	LPP optimal at two corners	Max of 2ax+by at A(250,0) and B(200,50); relation of a and b	numerical	N			
+2023	compartment	65/C/1	text	19	A	1	AR	2	Principal value cot inverse	A: principal value of cot^-1(-root3)... R: domain of cot^-1	conceptual	N			
+2023	compartment	65/C/1	text	20	A	1	AR	11	Rhombus in 3D	A: quadrilateral ABCD in space is rhombus; R: rhombus condition on sides and diagonals	conceptual	N			
+2023	compartment	65/C/1	text	21	B	2	VSA	10	Dot and cross product	a.b = a.c and a x b = a x c with nonzero vectors; show b=c	derivation	N			
+2023	compartment	65/C/1	text	22	B	2	VSA	2	Simplify inverse trig	Simplify tan^-1(cos x/(1+sin x)) OR show greatest integer function neither one-one nor onto	numerical	Y	1	Greatest integer function one-one onto	
+2023	compartment	65/C/1	text	23	B	2	VSA	5	Continuity piecewise	Find k making piecewise function continuous at x=2	numerical	N			
+2023	compartment	65/C/1	text	24	B	2	VSA	6	Increasing intervals	Intervals where x^4-4x^3+4x^2+15 strictly increasing	numerical	N			
+2023	compartment	65/C/1	text	25	B	2	VSA	10	Dot product of vectors	modulus a=7, b=24, c=25, a+b+c=0; find a.b+b.c+c.a OR prove sin^2 sum of direction angles = 2	numerical	Y	11	Direction cosines identity	
+2023	compartment	65/C/1	text	26	C	3	SA	7	Definite integral property	Integral 0 to pi/2 of x sin x cos x/(sin^4+cos^4) OR integral 1 to 3 of modulus sum	numerical	Y	7	Integral of modulus function	
+2023	compartment	65/C/1	text	27	C	3	SA	9	Particular solution of DE	Homogeneous dy/dx=xy/(x^2+y^2)-type with y(0)=1 OR linear DE with y(1)=0	numerical	Y	9	Linear DE particular solution	
+2023	compartment	65/C/1	text	28	C	3	SA	13	Bayes theorem	Two bags, red ball drawn; probability from bag B OR distribution of truthful persons from 50, 20 truthful	numerical	Y	13	Probability distribution	
+2023	compartment	65/C/1	text	29	C	3	SA	7	Integration by substitution	Integral cos(theta)/(3-3 sin(theta)-cos^2(theta)) type	numerical	N			form partly garbled
+2023	compartment	65/C/1	text	30	C	3	SA	12	LPP corner point	Minimise 3x+8y with 3x+4y>=8, 5x+2y>=11, x,y>=0	numerical	N			
+2023	compartment	65/C/1	text	31	C	3	SA	7	Partial fractions integration	Integral of (2x^2-1)/(x^2(x^2-4))	numerical	N			
+2023	compartment	65/C/1	text	32	D	5	LA	4	Inverse of matrix solve system	Inverse of 3x3 matrix; solve 3x+2y+z=2000, 4x+y+3z=2500, x+y+z=900	numerical	N			
+2023	compartment	65/C/1	text	33	D	5	LA	11	Intersection of lines	Show two lines intersect and find point OR shortest distance between two lines	numerical	Y	11	Shortest distance between lines	
+2023	compartment	65/C/1	text	34	D	5	LA	8	Area of triangle by integration	Area of triangle bounded by 5x-2y-10=0, x-y-9=0, 3x-4y-6=0	numerical	N			
+2023	compartment	65/C/1	text	35	D	5	LA	1	Relation properties	Show S={(a,b): a<=b^3} neither reflexive, symmetric nor transitive OR equivalence on odd/even and class of 1	derivation	Y	1	Equivalence relation	
+2023	compartment	65/C/1	text	36	E	4	CASE	13	Probability distribution	10 students with given ages; composite age probability, distribution and mean OR conditional probability prime age	numerical	Y	13	Conditional probability	
+2023	compartment	65/C/1	text	37	E	4	CASE	6	Optimisation cost	Pool 250 cubic m, land Rs500 per sq m, digging cost 4000 h^2; cost in h, critical point, min cost OR first derivative test	numerical	Y	6	First derivative test	
+2023	compartment	65/C/1	text	38	E	4	CASE	6	Maxima minima	Plant growth f(x)=x^3/3 - 4x^2 + 15x + 2; critical points and minimum by second derivative	numerical	N			
+2024	main	65/1/1	text	1	A	1	MCQ	1	One-one and onto	f(x)=4x+3 from non-negative reals to reals; classify	conceptual	N			
+2024	main	65/1/1	text	2	A	1	MCQ	3	Order of matrix	Number of possible orders for a matrix with 36 elements	numerical	N			
+2024	main	65/1/1	text	3	A	1	MCQ	5	Continuity and differentiability	Piecewise f with x^2+3 and value 1 at 0; which statement is true	conceptual	N			
+2024	main	65/1/1	text	4	A	1	MCQ	6	Strictly increasing function	Condition for f strictly increasing on (a,b)	recall	N			
+2024	main	65/1/1	text	5	A	1	MCQ	3	Matrix equality	[x+y 2; 5 xy]=[6 2; 5 8]; find 24/x + 24/y	numerical	N			
+2024	main	65/1/1	text	6	A	1	MCQ	7	Property of definite integral	Which expression equals integral a to b f(x) dx	recall	N			
+2024	main	65/1/1	text	7	A	1	MCQ	10	Dot product of unit vectors	Unit vectors with sin of angle = 3/5; find a.b	numerical	N			
+2024	main	65/1/1	text	8	A	1	MCQ	9	Integrating factor	IF of (1-x^2)dy/dx + xy = ax, -1<x<1	numerical	N			
+2024	main	65/1/1	text	9	A	1	MCQ	11	Direction cosines	Direction cosines all 3k type; find k	numerical	N			value of cosines partly garbled
+2024	main	65/1/1	text	10	A	1	MCQ	12	LPP definition	LPP deals with optimisation of which type of function	recall	N			
+2024	main	65/1/1	text	11	A	1	MCQ	13	Conditional probability	If P(A given B) equals P(A-complement given B) which statement holds	conceptual	N			
+2024	main	65/1/1	text	12	A	1	MCQ	4	Determinant evaluation	Value of a 2x2 determinant with polynomial entries in x	numerical	N			entries partly garbled
+2024	main	65/1/1	text	13	A	1	MCQ	5	Derivative of function	Derivative of sin(x^2)-type function at a point	numerical	N			function partly garbled
+2024	main	65/1/1	text	14	A	1	MCQ	9	Order and degree of DE	Order and degree of [1+(dy/dx)^2]^3 = d2y/dx2	conceptual	N			
+2024	main	65/1/1	text	15	A	1	MCQ	10	Vector from two points	Vector with terminal A(2,-3,5), initial B(3,-4,7)	numerical	N			
+2024	main	65/1/1	text	16	A	1	MCQ	11	Distance from axis	Distance of P(a,b,c) from y-axis	recall	N			
+2024	main	65/1/1	text	17	A	1	MCQ	12	Corner points feasible region	Corner points of region x>=0,y>=0,x+y>=4	conceptual	N			
+2024	main	65/1/1	text	18	A	1	MCQ	3	Matrix algebra identity	(A+B)^2=A^2+B^2 for non-zero square matrices implies which relation	conceptual	N			
+2024	main	65/1/1	text	19	A	1	AR	4	Determinant range	A: determinant of 3x3 trig matrix lies in [2,4]; R: range of cos theta	conceptual	N			
+2024	main	65/1/1	text	20	A	1	AR	11	Direction cosines identity	A: no line perpendicular to all three axes; R: sum of squared direction cosines is 1	conceptual	N			
+2024	main	65/1/1	text	21	B	2	VSA	5	Differentiability check	Is x^2 times mod x differentiable at 0 OR prove relation x dy/dx = (1+y^4)/(4y) for inverse trig y	numerical	Y	5	Implicit differentiation	second function partly garbled
+2024	main	65/1/1	text	22	B	2	VSA	6	No extrema	Show 4x^3-18x^2+27x-7 has neither maxima nor minima	derivation	N			
+2024	main	65/1/1	text	23	B	2	VSA	7	Integration by substitution	Integral of x times root of (1+2x) OR definite integral 0 to pi/2 of 4 sin x type	numerical	Y	7	Definite integral trig	integrands partly garbled
+2024	main	65/1/1	text	24	B	2	VSA	10	Vector magnitude relation	(a+b) perpendicular to a and (2a+b) perpendicular to b; prove mod b is a constant multiple of mod a	derivation	N			relation partly garbled
+2024	main	65/1/1	text	25	B	2	VSA	10	Area of parallelogram	Given AB and DB vectors find AD and parallelogram area	numerical	N			
+2024	main	65/1/1	text	26	C	3	SA	1	Relation properties	Relation mod(x^2-y^2) < 8 on {1..5}: reflexive, symmetric, transitive OR find linear f with f(1)=1,f(2)=3 and check bijective	numerical	Y	1	One-one and onto	
+2024	main	65/1/1	text	27	C	3	SA	5	Differentiation	Prove dy/dx for sqrt(1-x^2)+sqrt(1-y^2)=a(x-y) OR dy/dx of (tan x)^x	numerical	Y	5	Logarithmic differentiation	
+2024	main	65/1/1	text	28	C	3	SA	7	Partial fractions integration	Rational integral with factors x^2+4, x^2+9 OR integral 1 to 3 of sum of three modulus terms	numerical	Y	7	Integral of modulus function	first integrand partly garbled
+2024	main	65/1/1	text	29	C	3	SA	9	Homogeneous DE	x^2 dy/dx - xy = x^2 cos(y/2x)-type with y(1)=pi/2	numerical	N			equation partly garbled
+2024	main	65/1/1	text	30	C	3	SA	12	LPP corner point	Maximise 500x+300y with x+2y<=12, 2x+y<=12, 4x+5y>=20	numerical	N			
+2024	main	65/1/1	text	31	C	3	SA	13	Independent events	E,F independent, P(E')=0.6 and union probability given; find P(F) and another probability	numerical	N			exact data partly garbled
+2024	main	65/1/1	text	32	D	5	LA	4	Inverse of matrix solve system	Inverse of 3x3 matrix, solve x-2y=10, 2x-y-z=8, -2y+z=7 OR find (a+x)-(b+y) from A and its inverse	numerical	Y	4	Inverse of matrix	
+2024	main	65/1/1	text	33	D	5	LA	7	Definite integral	Integral 0 to pi of (4 sin x+cos x)/(9+16 sin2x) OR integral 0 to pi/2 of sin2x tan^-1(sin x)	numerical	Y	7	Integration by parts	
+2024	main	65/1/1	text	34	D	5	LA	8	Area of ellipse	Area of ellipse x^2/16 + y^2/4 = 1 between x=-2 and x=2	numerical	N			
+2024	main	65/1/1	text	35	D	5	LA	11	Image of point in line	Image of P about a line is (1,0,7); find P	numerical	N			
+2024	main	65/1/1	text	36	E	4	CASE	6	Related rates	Camera 5 m high on pole, car at 20 m/s; angle of elevation as function of x, d(theta)/dx, rate at 50 m OR find speed	numerical	Y	6	Rate of change	
+2024	main	65/1/1	text	37	E	4	CASE	13	Total probability and Bayes	Turbulence severe moderate light equally likely, late 55,37,17 percent; P(late) and P(moderate given late)	numerical	N			
+2024	main	65/1/1	text	38	E	4	CASE	2	Principal value branch	Sine inverse domain, branch interval, value of expression OR graph of sin^-1 or domain range of 2 sin^-1(1-x)	diagram/graph	Y	2	Domain and range inverse trig	
+2024	main	65/2/1	text	1	A	1	MCQ	3	Scalar matrix	3x3 scalar matrix with element sum 9; product of all elements	numerical	N			
+2024	main	65/2/1	text	2	A	1	MCQ	1	One-one and onto	f(x)=9x^2+6x-5 from non-negative reals to [-5,inf); classify	conceptual	N			
+2024	main	65/2/1	text	3	A	1	MCQ	4	Determinant properties	3x3 determinant with sign pattern equals k abc; find k	numerical	N			
+2024	main	65/2/1	text	4	A	1	MCQ	5	Points of discontinuity	Number of discontinuities of three-piece function with breaks at -3 and 3	numerical	N			
+2024	main	65/2/1	text	5	A	1	MCQ	6	Monotonic function	x^3-3x^2+12x-18 increasing or decreasing on R	conceptual	N			
+2024	main	65/2/1	text	6	A	1	MCQ	7	Definite integral property	Integral 0 to pi/2 of (sin x - cos x)/(1+ sin x cos x)	numerical	N			
+2024	main	65/2/1	text	7	A	1	MCQ	9	Homogeneous DE	Which F(x,y) makes dy/dx=F not homogeneous	conceptual	N			
+2024	main	65/2/1	text	8	A	1	MCQ	10	Dot product inequality	Always-true relation between a.b and product of magnitudes	conceptual	N			
+2024	main	65/2/1	text	9	A	1	MCQ	11	Foot of perpendicular	Foot of perpendicular from (0,1,2) on x-axis	numerical	N			
+2024	main	65/2/1	text	10	A	1	MCQ	12	Feasible region	Name for common region of all LPP constraints	recall	N			
+2024	main	65/2/1	text	11	A	1	MCQ	13	Conditional probability	P(S given E) for event E in sample space S	recall	N			
+2024	main	65/2/1	text	12	A	1	MCQ	3	Matrix construction	3x3 matrix with aij=i-3j; find false statement	numerical	N			
+2024	main	65/2/1	text	13	A	1	MCQ	5	Derivative inverse trig	Derivative of tan^-1(x^2)	numerical	N			
+2024	main	65/2/1	text	14	A	1	MCQ	9	Degree of DE	Degree of DE with y'', y' and sin(y') term	conceptual	N			
+2024	main	65/2/1	text	15	A	1	MCQ	10	Unit vector perpendicular	Unit vector perpendicular to i+k and i-k	numerical	N			
+2024	main	65/2/1	text	16	A	1	MCQ	11	Direction ratios	Direction ratios of vector parallel to given symmetric-form line	numerical	N			
+2024	main	65/2/1	text	17	A	1	MCQ	3	Matrix functional equation	F(x) rotation matrix, [F(x)]^2=F(kx); find k	numerical	N			
+2024	main	65/2/1	text	18	A	1	MCQ	11	Direction angles	Line at 30 deg with x-axis and 120 deg with y-axis; angle with z-axis	numerical	N			
+2024	main	65/2/1	text	19	A	1	AR	3	Symmetric and skew-symmetric	A: B'AB skew-symmetric for symmetric A; R: definition of skew-symmetric	conceptual	N			
+2024	main	65/2/1	text	20	A	1	AR	10	Dot and cross product	A: a.b=b.a; R: a x b = b x a	conceptual	N			
+2024	main	65/2/1	text	21	B	2	VSA	2	Principal value evaluation	Value of tan^-1(-1/root3)+cot^-1(1/root3)+tan^-1[sin(-pi/2)] OR domain and range of sin^-1(x^2-4)	numerical	Y	2	Domain of inverse trig	
+2024	main	65/2/1	text	22	B	2	VSA	5	Derivative of modulus function	f'(pi/3) for f=mod tan2x OR prove relation for y=cosec(cot^-1 x)	numerical	Y	5	Differentiation of inverse trig	
+2024	main	65/2/1	text	23	B	2	VSA	6	Local maxima minima	Local max M and local min m of x+1/x; find M-m	numerical	N			
+2024	main	65/2/1	text	24	B	2	VSA	7	Integration by substitution	Integral of (e^4x - 1)/(e^4x + 1)	numerical	N			
+2024	main	65/2/1	text	25	B	2	VSA	6	Strictly increasing function	Show e^x - e^-x + x - tan^-1 x strictly increasing	derivation	N			
+2024	main	65/2/1	text	26	C	3	SA	5	Parametric differentiation	x=e^cos3t, y=e^sin3t prove dy/dx relation OR show d/dx of x^x is x^x(1+log x)	derivation	Y	5	Logarithmic differentiation	
+2024	main	65/2/1	text	27	C	3	SA	7	Definite integral	Integral -2 to 2 of root((2-x)/(2+x)) OR integral of 1/(x[(log x)^2-3 log x-4])	numerical	Y	7	Integration by substitution	
+2024	main	65/2/1	text	28	C	3	SA	9	Particular solution of DE	2xy + y^2 - 2x^2 dy/dx=0 with y=2 at x=1 OR linear DE y dx=(x+2y^2)dy	numerical	Y	9	Linear differential equation	
+2024	main	65/2/1	text	29	C	3	SA	10	Angles of triangle	Position vectors of A,B,C given; find all angles of triangle	numerical	N			
+2024	main	65/2/1	text	30	C	3	SA	13	Probability distribution	Distribution of absolute difference on pair of dice	numerical	N			
+2024	main	65/2/1	text	31	C	3	SA	7	Integration by parts	Integral of x^2 sin^-1(x^3/2) type	numerical	N			integrand partly garbled
+2024	main	65/2/1	text	32	D	5	LA	1	One-one and onto	Show 2x/(1+x^2) on R neither one-one nor onto, find A for onto OR equivalence relation on NxN with a-c=b-d	derivation	Y	1	Equivalence relation	
+2024	main	65/2/1	text	33	D	5	LA	11	Line perpendicular to two lines	Line through midpoint of AB(2,3,4),(4,5,8) perpendicular to two given lines	numerical	N			
+2024	main	65/2/1	text	34	D	5	LA	4	Solve system using matrices	2/x+3/y+10/z=4, 4/x-6/y+5/z=1, 6/x+9/y-20/z=2 OR show A'A^-1 equals rotation-like matrix	numerical	Y	3	Matrix product identity	
+2024	main	65/2/1	text	35	D	5	LA	8	Area ratio	A1 area under y^2=4x to x=1, A2 to x=4 in first quadrant; find ratio	numerical	N			A2 region definition partly lost
+2024	main	65/2/1	text	36	E	4	CASE	6	Optimisation fuel consumption	Fuel F=V^2/500 - V/4 + 14; F at 40, dF/dV, minimum speed OR fuel for 600 km	numerical	Y	6	Rate of change	
+2024	main	65/2/1	text	37	E	4	CASE	12	Feasible region constraints	Diet problem, identify constraints from unbounded region and minimise 16x+20y	numerical	N			
+2024	main	65/2/1	text	38	E	4	CASE	13	Total probability and Bayes	Plane crash 0.00001 percent, survivors 95 percent after crash; P(A) OR P(no crash given survive)	numerical	Y	13	Bayes theorem	
+2024	main	65/3/1	text	1	A	1	MCQ	3	Identity matrix	Which definition of aij describes an identity matrix	recall	N			
+2024	main	65/3/1	text	2	A	1	MCQ	1	One-one and onto	f(x)=x^2+1 from non-negative reals to non-negative reals; classify	conceptual	N			
+2024	main	65/3/1	text	3	A	1	MCQ	4	Adjoint of matrix	2x2 matrix with adj A = A; find a+b+c+d	numerical	N			
+2024	main	65/3/1	text	4	A	1	MCQ	5	Continuity with modulus	Where is f(x)=mod(1-x+mod x) discontinuous	conceptual	N			
+2024	main	65/3/1	text	5	A	1	MCQ	6	Rate of change	Side of square decreasing 1.5 cm/s; rate of decrease of perimeter	numerical	N			
+2024	main	65/3/1	text	6	A	1	MCQ	7	Property of definite integral	Condition on f making integral from -a to a zero	recall	N			
+2024	main	65/3/1	text	7	A	1	MCQ	9	Type of DE	x log x dy/dx + y = 2 log x is which kind of DE	conceptual	N			
+2024	main	65/3/1	text	8	A	1	MCQ	10	Parallel vectors	a=2i-j+k and b=i+j-k type vectors; collinear, parallel or perpendicular	conceptual	N			vector b partly garbled
+2024	main	65/3/1	text	9	A	1	MCQ	11	Direction cosines identity	Which relation among direction angles is not true	conceptual	N			
+2024	main	65/3/1	text	10	A	1	MCQ	12	LPP terminology	Restrictions on decision variables are called what	recall	N			
+2024	main	65/3/1	text	11	A	1	MCQ	13	Conditional probability	P(E)=0.1, P(F)=0.3, P(E union F)=0.4; find P(F given E)	numerical	N			
+2024	main	65/3/1	text	12	A	1	MCQ	3	Skew-symmetric matrices	A, B skew-symmetric; nature of AB+BA	conceptual	N			
+2024	main	65/3/1	text	13	A	1	MCQ	4	Determinant value	Determinant with parameter k equals plus or minus 6; find k	numerical	N			determinant partly garbled
+2024	main	65/3/1	text	14	A	1	MCQ	5	Derivative w.r.t. function	Derivative of 2^x with respect to 3^x	numerical	N			
+2024	main	65/3/1	text	15	A	1	MCQ	10	Scalar multiple of vector	Mod a = 2, k between -3 and 2; range of mod ka	numerical	N			
+2024	main	65/3/1	text	16	A	1	MCQ	11	Direction angles	Line at pi/4 with x and z axes; angle with y-axis	numerical	N			
+2024	main	65/3/1	text	17	A	1	MCQ	12	Feasible region constraints	Which constraints give the shown feasible region	conceptual	N			figure missing in text
+2024	main	65/3/1	text	18	A	1	MCQ	4	Inverse of matrix	Inverse of diagonal matrix diag(2,3,5)	numerical	N			
+2024	main	65/3/1	text	19	A	1	AR	3	Scalar and diagonal matrix	A: every scalar matrix is diagonal; R: diagonal elements are all 0	conceptual	N			
+2024	main	65/3/1	text	20	A	1	AR	10	Projection of vector	A: projection of a on b equals that of b on a; R: angle same	conceptual	N			
+2024	main	65/3/1	text	21	B	2	VSA	2	Inverse trig evaluation	Evaluate sec^2(tan^-1 1/2) + cosec^2(cot^-1 1/3)	numerical	N			
+2024	main	65/3/1	text	22	B	2	VSA	5	Implicit differentiation	If x = e^(x/y) prove dy/dx = (log x - 1)/(log x)^2 OR differentiability of piecewise at x=1	derivation	Y	5	Differentiability piecewise	
+2024	main	65/3/1	text	23	B	2	VSA	7	Definite integral trig	Integral 0 to pi/2 of sin2x cos3x OR find F(x) from F' = 1/(2x - x^2) type with F(1)=0	numerical	Y	7	Integration with initial condition	
+2024	main	65/3/1	text	24	B	2	VSA	10	Section formula	Position vector of C dividing AB externally 4:1; ratio of mod AB to mod BC	numerical	N			
+2024	main	65/3/1	text	25	B	2	VSA	10	Cross product inequality	Prove mod(a x b) <= mod a mod b; state equality condition	derivation	N			
+2024	main	65/3/1	text	26	C	3	SA	5	Implicit differentiation	x cos(p+y) + cos p sin(p+y)=0 prove relation OR find a,b for continuity of piecewise f at 2	derivation	Y	5	Continuity piecewise	
+2024	main	65/3/1	text	27	C	3	SA	6	Intervals of monotonicity	Intervals where log x / x increases or decreases OR absolute max/min of x^2 + 2/x on [1,2]	numerical	Y	6	Absolute maximum minimum	
+2024	main	65/3/1	text	28	C	3	SA	7	Partial fractions integration	Integral of (x^2+1)/((x^2+2)(x^2+4))	numerical	N			
+2024	main	65/3/1	text	29	C	3	SA	7	Integral e^x(f+f')	Integral of (2+sin2x)/(1+cos2x) times e^x OR integral 0 to pi/4 of 1/(sin x+cos x)	numerical	Y	7	Definite integral trig	
+2024	main	65/3/1	text	30	C	3	SA	12	LPP corner point	Maximise 4x+3y with x+y<=800, 2x+y<=1000, x<=400	numerical	N			
+2024	main	65/3/1	text	31	C	3	SA	13	Bayes theorem	CEO selection P:Q:R is 4:1:2, profit probabilities 0.3,0.8,0.5; probability due to R	numerical	N			
+2024	main	65/3/1	text	32	D	5	LA	1	Equivalence relation	On A={-4..4}, x+y even is equivalence; write class [2]	derivation	N			
+2024	main	65/3/1	text	33	D	5	LA	6	Local maxima minima	x^4-62x^2+ax+9 has local max at x=1; find a and other extrema OR cylinder of max volume from sheet of perimeter 300	numerical	Y	6	Maximum volume optimisation	
+2024	main	65/3/1	text	34	D	5	LA	8	Area between curve and lines	Area of circle x^2+y^2=16 between x=-2 and x=2	numerical	N			
+2024	main	65/3/1	text	35	D	5	LA	11	Line through intersection perpendicular	Line through intersection of two lines perpendicular to both OR distance between sides and area of parallelogram	numerical	Y	11	Distance between parallel lines	
+2024	main	65/3/1	text	36	E	4	CASE	13	Probability distribution mean	P(X=x)=kx^2 for 1-3, 2kx for 4-6; table, k, mean OR P(1<X<6)	numerical	Y	13	Probability distribution	
+2024	main	65/3/1	text	37	E	4	CASE	9	Exponential growth DE	dP/dt=kP general solution; P=1000 at t=0, 2000 at t=1 find k; part iii partly lost	numerical	Y	9	Variable separable DE	part iii OR text lost
+2024	main	65/3/1	text	38	E	4	CASE	3	Matrix system word problem	Scholarships Rs3000 and Rs4000, 50 students, Rs180000; matrix form, consistency, solve OR interchange amounts	numerical	Y	3	Matrix form of system	
+2024	main	65/4/1	text	1	A	1	MCQ	3	Scalar matrix	Matrix [a c 0; b d 0; 0 0 5] is scalar; find a+2b+3c+4d	numerical	N			
+2024	main	65/4/1	text	2	A	1	MCQ	4	Inverse of matrix	Given A inverse as (1/7)[2 1; -3 2]; identify A	numerical	N			
+2024	main	65/4/1	text	3	A	1	MCQ	3	Matrix powers series	A=[2 1; -4 -2]; value of I - A + A^2 - A^3 + ...	numerical	N			
+2024	main	65/4/1	text	4	A	1	MCQ	4	Determinant of A adj A	3x3 matrix; value of mod(A adj A)	numerical	N			
+2024	main	65/4/1	text	5	A	1	MCQ	3	Matrix multiplication	[1 x][4 0; -2 0]=0; find x	numerical	N			
+2024	main	65/4/1	text	6	A	1	MCQ	5	Derivative w.r.t. function	Derivative of e^(2x) with respect to e^x	numerical	N			
+2024	main	65/4/1	text	7	A	1	MCQ	5	Continuity at a point	Find k so (sqrt(4+x)-2)/x with f(0)=k is continuous at 0	numerical	N			function partly garbled
+2024	main	65/4/1	text	8	A	1	MCQ	7	Definite integral inverse trig	Definite integral of 1/root(9 - x^2) type form with limits from 0	numerical	N			integrand partly garbled
+2024	main	65/4/1	text	9	A	1	MCQ	9	General solution of DE	General solution of x dy + y dx = 0	numerical	N			
+2024	main	65/4/1	text	10	A	1	MCQ	9	Integrating factor	IF of (x+2y^2)dy/dx = y type equation, y>0	numerical	N			equation partly garbled
+2024	main	65/4/1	text	11	A	1	MCQ	10	Angle between vectors	mod a=1, mod b=2, a.b given; angle between 2a and -b	numerical	N			
+2024	main	65/4/1	text	12	A	1	MCQ	10	Vectors as triangle sides	a=2i-j+k, b=i-3j-5k, c=-3i+4j+4k represent sides of what triangle	conceptual	N			
+2024	main	65/4/1	text	13	A	1	MCQ	10	Cross product identity	Sum of squared moduli of a x i, a x j, a x k	numerical	N			
+2024	main	65/4/1	text	14	A	1	MCQ	11	Vector equation of line	Line through (1,-1,0) parallel to Y-axis	recall	N			
+2024	main	65/4/1	text	15	A	1	MCQ	11	Perpendicular lines	Two lines perpendicular; find p	numerical	N			
+2024	main	65/4/1	text	16	A	1	MCQ	12	LPP maximum value	Maximum of Z=4x+y from given feasible region	numerical	N			figure missing in text
+2024	main	65/4/1	text	17	A	1	MCQ	13	Probability distribution	X takes 0..4 with 0.1,k,2k,k,0.1; P(X=2)	numerical	N			
+2024	main	65/4/1	text	18	A	1	MCQ	6	Strictly increasing function	f(x)=kx - sin x strictly increasing for which k	conceptual	N			
+2024	main	65/4/1	text	19	A	1	AR	1	Reflexive relation	A: x+y prime relation on N not reflexive; R: 2n composite for all n	conceptual	N			
+2024	main	65/4/1	text	20	A	1	AR	12	LPP optimal points	A: max of x+2y at infinite points of bounded region; R: optimum at corner points	conceptual	N			
+2024	main	65/4/1	text	21	B	2	VSA	2	Simplify inverse trig	tan^-1(cos x/(1-sin x)) for -pi/2<x<pi/2 OR principal values sum tan^-1(1)+cos^-1(-1/2)+sin^-1(-1/2)	numerical	Y	2	Principal value evaluation	
+2024	main	65/4/1	text	22	B	2	VSA	5	Chain rule derivative	dy/dt for y=cos^3(sec^2 2t) OR prove dy/dx for x^y = e^(x-y)	numerical	Y	5	Logarithmic differentiation	
+2024	main	65/4/1	text	23	B	2	VSA	6	Strictly decreasing interval	Interval where x^4-4x^3+10 strictly decreasing	numerical	N			
+2024	main	65/4/1	text	24	B	2	VSA	6	Rate of change	Cube volume increases 6 cm3/s; surface area rate when edge is 8 cm	numerical	N			
+2024	main	65/4/1	text	25	B	2	VSA	7	Partial fractions integration	Integral of 1/(x(x^2-1))	numerical	N			
+2024	main	65/4/1	text	26	C	3	SA	5	Logarithmic differentiation	dy/dx for y=(sin x)^x * x^(sin x) + ax	numerical	N			
+2024	main	65/4/1	text	27	C	3	SA	7	Definite integral trig	Integral 0 to pi/4 of x/(1+cos2x+sin2x) type OR integral of e^x[1/(1+x^2)^2-type expression]	numerical	Y	7	Integral e^x(f+f')	integrands partly garbled
+2024	main	65/4/1	text	28	C	3	SA	7	Integration of quadratic denominator	Integral of (3x+5) over quadratic x^2+2x+4 (possibly under root)	numerical	N			root sign possibly lost
+2024	main	65/4/1	text	29	C	3	SA	9	Particular solution of DE	dy/dx=y cot 2x with y(pi/4)=2 OR homogeneous (x e^(y/x)+y)dx=x dy, y(1)=1	numerical	Y	9	Homogeneous DE	
+2024	main	65/4/1	text	30	C	3	SA	12	LPP corner point	Maximise 2x+3y with x+y<=6, x>=2, y<=3	numerical	N			
+2024	main	65/4/1	text	31	C	3	SA	13	Bayes theorem	Lost card from 52, next drawn is King; P(lost was King) OR biased die distribution of sixes and mean	numerical	Y	13	Probability distribution mean	
+2024	main	65/4/1	text	32	D	5	LA	8	Area using integration	Graph y=x mod x area with x-axis between x=-2 and 2 OR area under ellipse 9x^2+25y^2=225 between x=-2,2	numerical	Y	8	Area of ellipse	
+2024	main	65/4/1	text	33	D	5	LA	1	One-one and onto	f(x)=(x-3)/(x-5) from R-{5} to R-{1} bijective OR relation with irrational a-b+2 properties	derivation	Y	1	Relation properties	
+2024	main	65/4/1	text	34	D	5	LA	4	Inverse of matrix solve system	Inverse of 3x3 A and solve 2x+y-3z=13, 3x+2y+z=4, x+2y-z=8	numerical	N			
+2024	main	65/4/1	text	35	D	5	LA	11	Distance between parallel lines	Distance between a line and parallel line through (4,0,-5) OR find k for perpendicular lines and line through (3,-4,7)	numerical	Y	11	Perpendicular lines	
+2024	main	65/4/1	text	36	E	4	CASE	6	Revenue maximisation	Demand p=450 - x/2; units to maximise revenue and verify; rebate in price	numerical	N			
+2024	main	65/4/1	text	37	E	4	CASE	10	Position vectors case	Stars D,A,V at given position vectors; distance, unit vector, angle VDA OR projection	numerical	Y	10	Projection of vector	
+2024	main	65/4/1	text	38	E	4	CASE	13	Independent events probability	Rohit 1/5, Jaspreet 1/3, Alia 1/4 selected independently; at least one, conditional, exactly one OR exactly two	numerical	Y	13	Probability of independent events	
+2023	main	65/5/1	image	1	A	1	MCQ	1	Reflexive relations count	Number of reflexive relations on A={3,5}	numerical	N			
+2023	main	65/5/1	image	2	A	1	MCQ	2	Principal value evaluation	Value of sin[pi/3 + sin^-1(1/2)]	numerical	N			
+2023	main	65/5/1	image	3	A	1	MCQ	4	Inverse of matrix	A^2 - A + I = O; find A^-1	conceptual	N			
+2023	main	65/5/1	image	4	A	1	MCQ	3	Matrix multiplication	A=[1 0; 2 1], B=[x 0; 1 1], A=B^2; find x	numerical	N			
+2023	main	65/5/1	image	5	A	1	MCQ	4	Determinant value	3x3 determinant with alpha equals 0; find alpha	numerical	N			
+2023	main	65/5/1	image	6	A	1	MCQ	5	Logarithmic differentiation	Derivative of x^(2x)	numerical	N			
+2023	main	65/5/1	image	7	A	1	MCQ	5	Greatest integer function continuity	Point at which [x] is continuous	conceptual	N			
+2023	main	65/5/1	image	8	A	1	MCQ	5	Second order derivative	x = A cos 4t + B sin 4t; d2x/dt2	numerical	N			
+2023	main	65/5/1	image	9	A	1	MCQ	6	Decreasing interval	Interval where 2x^3+9x^2+12x-1 is decreasing	numerical	N			
+2023	main	65/5/1	image	10	A	1	MCQ	7	Integration of trig function	Integral of sec x/(sec x - tan x)	numerical	N			
+2023	main	65/5/1	image	11	A	1	MCQ	7	Definite integral modulus	Integral -1 to 1 of mod(x-2)/(x-2)	numerical	N			
+2023	main	65/5/1	image	12	A	1	MCQ	9	Order and degree of DE	Sum of order and degree of d/dx[(dy/dx)^3]	conceptual	N			
+2023	main	65/5/1	image	13	A	1	MCQ	10	Collinear vectors	Condition for two vectors a and b to be collinear	recall	N			
+2023	main	65/5/1	image	14	A	1	MCQ	10	Magnitude of vector	Magnitude of 6i - 2j + 3k	numerical	N			
+2023	main	65/5/1	image	15	A	1	MCQ	11	Direction cosines	Line at 90, 135, 45 degrees with axes; direction cosines	numerical	N			
+2023	main	65/5/1	image	16	A	1	MCQ	11	Angle between lines	Angle between 2x=3y=-z and 6x=-y=-4z	numerical	N			
+2023	main	65/5/1	image	17	A	1	MCQ	13	Conditional probability	P(A)=4/5, P(A and B)=7/10; find P(B given A)	numerical	N			
+2023	main	65/5/1	image	18	A	1	MCQ	13	Probability of at least one	Five fair coins; probability of at least one head	numerical	N			
+2023	main	65/5/1	image	19	A	1	AR	13	Conditional probability	A: two coins, P(two heads given at least one) = 1/3; R: conditional probability formula	conceptual	N			
+2023	main	65/5/1	image	20	A	1	AR	7	Property of definite integral	A: integral 2 to 8 of root(10-x)/(root x + root(10-x)) = 3; R: a+b-x property	conceptual	N			
+2023	main	65/5/1	image	21	B	2	VSA	2	Domain and range inverse trig	Domain and principal range of tan^-1 x	recall	N			
+2023	main	65/5/1	image	22	B	2	VSA	5	Differentiability check	Show piecewise x^2 / x not differentiable at 1 OR find lambda making sin^2(lambda x)/x^2 continuous at 0	derivation	Y	5	Continuity piecewise	
+2023	main	65/5/1	image	23	B	2	VSA	8	Area with sketch	Sketch region bounded by 2x+y=8, y=2, y=4 and y-axis; find area	numerical	N			
+2023	main	65/5/1	image	24	B	2	VSA	10	Cross product angle	mod a=3, mod b=2/3, a x b unit vector; angle OR area of parallelogram on given vectors	numerical	Y	10	Area of parallelogram	
+2023	main	65/5/1	image	25	B	2	VSA	11	Equation of line	Vector and cartesian equation of line through A(1,2,-1) parallel to 5x-25=14-7y=35z	numerical	N			
+2023	main	65/5/1	image	26	C	3	SA	3	Matrix polynomial identity	Show A^3 - 23A - 40I = O for given 3x3 matrix	derivation	N			
+2023	main	65/5/1	image	27	C	3	SA	5	Differentiation w.r.t. function	Differentiate sec^-1(1/root(1-x^2)) w.r.t. sin^-1(2x root(1-x^2)) OR show second derivative of tan x + sec x	numerical	Y	5	Second order derivative	
+2023	main	65/5/1	image	28	C	3	SA	7	Definite integral property	Integral 0 to 2pi of 1/(1+e^sin x) OR integral of x^4/((x-1)(x^2+1))	numerical	Y	7	Partial fractions integration	
+2023	main	65/5/1	image	29	C	3	SA	8	Area between parabola and line	Area of y^2<=2x and y>=x-4	numerical	N			
+2023	main	65/5/1	image	30	C	3	SA	11	Foot of perpendicular	Foot of perpendicular from P(0,2,3) to a line OR a+b+c=0 with magnitudes 3,4,2; find a.b+b.c+c.a	numerical	Y	10	Dot product of vectors	
+2023	main	65/5/1	image	31	C	3	SA	11	Shortest distance parallel lines	Distance between two parallel lines given in vector form	numerical	N			
+2023	main	65/5/1	image	32	D	5	LA	6	Rate of change	Median of equilateral triangle grows 2root3 cm/s; rate of side OR two numbers sum 5, cubes sum least; sum of squares	numerical	Y	6	Maxima minima optimisation	
+2023	main	65/5/1	image	33	D	5	LA	7	Integration by parts	Integral 0 to pi/2 of sin2x tan^-1(sin x)	numerical	N			
+2023	main	65/5/1	image	34	D	5	LA	12	LPP corner point	Maximise 70x+40y subject to 3x+2y<=9, 3x+y<=9	numerical	N			
+2023	main	65/5/1	image	35	D	5	LA	13	Bayes theorem	Student knows answer 3/5 or guesses 2/5 with 1/3 correct; P(knows given correct) OR mean prize from 10 tickets	numerical	Y	13	Mean of distribution	
+2023	main	65/5/1	image	36	E	4	CASE	1	Relations and functions case	Boys set B (3), girls set G (2); number of relations, functions, equivalence check OR bijective check	numerical	Y	1	One-one and onto	
+2023	main	65/5/1	image	37	E	4	CASE	4	Matrix equation word problem	Pens, bags, instrument boxes prices; form AX=B, find det A, inverse OR P=A^2-5A	numerical	Y	3	Matrix multiplication	
+2023	main	65/5/1	image	38	E	4	CASE	9	Homogeneous DE	Show (x^2-y^2)dx+2xy dy=0 is homogeneous; solve for general solution	numerical	N			
+2024	main	65/5/1	image	1	A	1	MCQ	1	One-one and onto	f(x)=x^2-4x+5 from R to R; injective or surjective	conceptual	N			
+2024	main	65/5/1	image	2	A	1	MCQ	3	Skew-symmetric matrix	3x3 skew-symmetric matrix with unknown a,b,c; find 2a-(b+c)	numerical	N			
+2024	main	65/5/1	image	3	A	1	MCQ	4	Adjoint and determinant	Order 3, det(adj A)=8; find det of A transpose	numerical	N			
+2024	main	65/5/1	image	4	A	1	MCQ	4	Inverse of matrix	Given a 3x3 matrix and its inverse containing lambda; find lambda	numerical	N			
+2024	main	65/5/1	image	5	A	1	MCQ	3	Matrix multiplication	[x 2 0] times column (5,-1,x) equals [3 1] times column (-2,x); find x	numerical	N			
+2024	main	65/5/1	image	6	A	1	MCQ	3	Matrix construction	2x2 matrix with aij = max(i,j) - min(i,j); find A^2	numerical	N			
+2024	main	65/5/1	image	7	A	1	MCQ	5	Implicit differentiation	x e^y = 1; dy/dx at x=1	numerical	N			
+2024	main	65/5/1	image	8	A	1	MCQ	5	Derivative w.r.t. function	Derivative of e^(sin^2 x) with respect to cos x	numerical	N			
+2024	main	65/5/1	image	9	A	1	MCQ	6	Local minima	Local minimum of x/2 + 2/x	numerical	N			
+2024	main	65/5/1	image	10	A	1	MCQ	6	Rate of change of slope	y=7x-x^3, x rises 2 units/s; rate of change of slope at x=5	numerical	N			
+2024	main	65/5/1	image	11	A	1	MCQ	7	Integration by substitution	Integral of 1/(x (log x)^2)	numerical	N			
+2024	main	65/5/1	image	12	A	1	MCQ	7	Definite integral odd function	Integral -1 to 1 of x mod x	numerical	N			
+2024	main	65/5/1	image	13	A	1	MCQ	8	Area under curve	Area under y^2=4x with x-axis between x=0 and 1	numerical	N			
+2024	main	65/5/1	image	14	A	1	MCQ	9	Order of DE	Order of d4y/dx4 - sin(d2y/dx2) = 5	conceptual	N			
+2024	main	65/5/1	image	15	A	1	MCQ	10	Section formula vectors	R divides PQ 3:1, S midpoint of PR; position vector of S	numerical	N			
+2024	main	65/5/1	image	16	A	1	MCQ	11	Angle with axis	Angle of line x/1=y/-1=z/0 with positive Y-axis	numerical	N			
+2024	main	65/5/1	image	17	A	1	MCQ	11	Cartesian equation of line	Line through (1,-3,2) parallel to given vector line; pick cartesian form	numerical	N			
+2024	main	65/5/1	image	18	A	1	MCQ	13	Conditional probability	P(A given B)=P(B given A) nonzero implies which relation	conceptual	N			
+2024	main	65/5/1	image	19	A	1	AR	2	Domain range inverse trig	A: domain of cos^-1 is [-1,1]; R: range of principal branch	conceptual	N			
+2024	main	65/5/1	image	20	A	1	AR	10	Triangle from vectors	A: three given vectors are sides of right triangle; R: triangle condition on vectors	conceptual	N			
+2024	main	65/5/1	image	21	B	2	VSA	2	Inverse trig evaluation	Find k from sin^-1[k tan(2 cos^-1 (root3/2))] = pi/3	numerical	N			
+2024	main	65/5/1	image	22	B	2	VSA	5	Continuity at a point	Is x sin(1/x), 0 at x=0 continuous OR differentiability of mod(x-5) at 5	conceptual	Y	5	Differentiability check	
+2024	main	65/5/1	image	23	B	2	VSA	6	Rate of change	Circle area increasing 2 cm2/s; circumference rate when r=5	numerical	N			
+2024	main	65/5/1	image	24	B	2	VSA	7	Integration by substitution	Integral cos^3 x e^(log sin x) OR integral 1/(5+4x-x^2)	numerical	Y	7	Integration by completing square	
+2024	main	65/5/1	image	25	B	2	VSA	11	Equation of line	Vector equation of line through (2,3,-5) making equal angles with axes	numerical	N			
+2024	main	65/5/1	image	26	C	3	SA	5	Logarithmic differentiation	dy/dx if (cos x)^y=(cos y)^x OR prove dy/dx for sqrt(1-x^2)+sqrt(1-y^2)=a(x-y)	numerical	Y	5	Implicit differentiation	
+2024	main	65/5/1	image	27	C	3	SA	5	Second derivative parametric	x=a sin^3 t, y=b cos^3 t; d2y/dx2 at pi/4	numerical	N			
+2024	main	65/5/1	image	28	C	3	SA	7	Definite integral property	Integral 0 to pi of e^cos x/(e^cos x+e^-cos x) OR integral of (2x+1)/((x+1)^2 (x-1))	numerical	Y	7	Partial fractions integration	
+2024	main	65/5/1	image	29	C	3	SA	9	Linear DE particular solution	dy/dx - 2xy = 3x^2 e^(x^2), y(0)=5 OR homogeneous x^2 dy + y(x+y)dx=0	numerical	Y	9	Homogeneous DE	
+2024	main	65/5/1	image	30	C	3	SA	10	Vector perpendicular to two vectors	Vector of magnitude 4 perpendicular to 2i-j+k and i+j-k; verify	numerical	N			
+2024	main	65/5/1	image	31	C	3	SA	13	Mean of distribution	X=1..5 with 0.2,a,a,0.2,b and mean 3; find a,b and P(X>=3)	numerical	N			
+2024	main	65/5/1	image	32	D	5	LA	4	Inverse of matrix solve system	Inverse of 3x3 A and solve system OR multiply two given matrices and solve system	numerical	Y	4	Matrix product solve system	
+2024	main	65/5/1	image	33	D	5	LA	8	Area of ellipse	Area bounded by 4x^2+y^2=36 using integration	numerical	N			
+2024	main	65/5/1	image	34	D	5	LA	11	Foot of perpendicular	Foot and distance from (2,3,-8) to a line OR shortest distance between two lines	numerical	Y	11	Shortest distance between lines	
+2024	main	65/5/1	image	35	D	5	LA	12	LPP corner point	Maximise 60x+40y with x+2y<=12, 2x+y<=12, 4x+5y>=20	numerical	N			
+2024	main	65/5/1	image	36	E	4	CASE	1	Relation properties case	Rail lines relation parallel: symmetric, transitive, set related to y=3x+2 OR perpendicular relation	conceptual	Y	1	Symmetric and transitive relation	
+2024	main	65/5/1	image	37	E	4	CASE	6	Optimisation area	Visiting card with 24 sq cm print and margins; area in x and minimum dimensions	numerical	N			
+2024	main	65/5/1	image	38	E	4	CASE	13	Total probability and Bayes	70 percent pay first bill on time; next-month 0.8 and 0.4; P(second paid) OR P(first given second)	numerical	Y	13	Bayes theorem	
+2024	compartment	65/S/1	text	1	A	1	MCQ	4	Determinant of A adj A	Find mod of A adj(A) for given 3x3 matrix	numerical	N			
+2024	compartment	65/S/1	text	2	A	1	MCQ	3	Inverse of scalar multiple	Given A inverse = B/4, find inverse of 4A	conceptual	N			
+2024	compartment	65/S/1	text	3	A	1	MCQ	3	Order of matrix product	X 2x3, Y m x n, XY 2x5; number of elements in Y	numerical	N			
+2024	compartment	65/S/1	text	4	A	1	MCQ	5	Discontinuities of piecewise function	Count discontinuities of three-piece function x+2, e^x, 2-x	numerical	N			
+2024	compartment	65/S/1	text	5	A	1	MCQ	5	Chain rule derivative	y=f(1/x), f'(x)=x^3; find dy/dx at x=1/2	numerical	N			
+2024	compartment	65/S/1	text	6	A	1	MCQ	5	Derivative of log sec x	dy/dx of y=log sec x at x=pi/16	numerical	N			Printed value read from garbled text
+2024	compartment	65/S/1	text	7	A	1	MCQ	5	Parametric differentiation	x=3cos t, y=5 sin t; find dy/dx	numerical	N			
+2024	compartment	65/S/1	text	8	A	1	MCQ	6	Point of inflexion	Nature of x=0 for f(x)=x^3	conceptual	N			
+2024	compartment	65/S/1	text	9	A	1	MCQ	5	Greatest integer function differentiability	Point where [x] on 1<x<3 not differentiable	conceptual	N			
+2024	compartment	65/S/1	text	10	A	1	MCQ	6	Rate of change circumference	Radius increasing 0.5 cm/s; rate of circumference increase	numerical	N			
+2024	compartment	65/S/1	text	11	A	1	MCQ	7	Definite integral odd function	Integral of x^3 cos^2 x over -pi/4 to pi/4	numerical	N			Exact integrand partly garbled
+2024	compartment	65/S/1	text	12	A	1	MCQ	7	Integral of e^x f + f'	Integral of e^x (x-3)/(x-1)^3	numerical	N			Exact form partly garbled
+2024	compartment	65/S/1	text	13	A	1	MCQ	8	Area under curve	Area bounded by y=x type curve, x-axis, x=0, x=2	numerical	N			Curve expression garbled in text
+2024	compartment	65/S/1	text	14	A	1	MCQ	9	Order and general solution constants	Number of arbitrary constants in general solution of dy/dx + y = 0	recall	N			
+2024	compartment	65/S/1	text	15	A	1	MCQ	10	Projection of vectors	Ratio of projection of a on b to projection of b on a, given vectors	numerical	N			
+2024	compartment	65/S/1	text	16	A	1	MCQ	11	Direction ratios of line	Direction ratios of line in symmetric form (x-1)/3=(2-y)/12=z/... 	recall	N			
+2024	compartment	65/S/1	text	17	A	1	MCQ	11	Line through point parallel to line	Cartesian equation of line through (1,-3,2) parallel to given vector line	numerical	N			
+2024	compartment	65/S/1	text	18	A	1	MCQ	10	Dot and cross product angle	Angle between vectors when mod(a.b) = mod(a x b) and a.b>0	numerical	N			
+2024	compartment	65/S/1	text	19	A	1	AR	2	Principal value branch	Assertion cos inverse of cos(13pi/6) = pi/6; reason range of cos inverse	conceptual	N			
+2024	compartment	65/S/1	text	20	A	1	AR	13	Conditional probability	P(R given S)=1 implies S subset of R; reason on P(A intersect B)=P(B)	conceptual	N			
+2024	compartment	65/S/1	text	21	B	2	VSA	2	Principal value evaluation	Evaluate cos inv(1/2) - tan inv(-1/sqrt3) + cosec inv(-2)	numerical	N			
+2024	compartment	65/S/1	text	22	B	2	VSA	5	Second order derivative	(a) y=(sin inv x)^2, find (1-x^2)y'' - x y'	derivation	Y	5	Logarithmic differentiation	OR: y^x = x^y find dy/dx
+2024	compartment	65/S/1	text	23	B	2	VSA	6	Local maxima	f(x)=(log x)/x; find point of local maximum	numerical	N			
+2024	compartment	65/S/1	text	24	B	2	VSA	7	Integration by partial fractions	(a) integral of (x^3-1)/(x^3-x)	numerical	Y	7	Definite integral modulus	OR: integral of mod(x+2) from -4 to 0
+2024	compartment	65/S/1	text	25	B	2	VSA	11	Angle between lines	Angle between two lines in symmetric form (5-x)/-7=(y+2)/5=z/1 and x/1=y/2=z/3	numerical	N			
+2024	compartment	65/S/1	text	26	C	3	SA	3	Matrix equation inverse	(a) find A with A[[-1,-2],[4,0]]=[[0,-16],[17,10]] and A inverse	numerical	Y	3	Inverse from A squared	OR: given A^2 of order 3, show A^3 = A inverse
+2024	compartment	65/S/1	text	27	C	3	SA	5	Implicit differentiation proof	(a) x sin(a+y) - sin y = 0 prove dy/dx = sin^2(a+y)/sin a	derivation	Y	5	Logarithmic differentiation	OR: dy/dx of (cos x)^x + cos inv x
+2024	compartment	65/S/1	text	28	C	3	SA	7	Integration of trigonometric product	(a) integral dx/(cos x cos 2x)	numerical	Y	7	Integral of linear over root quadratic	OR: integral (5x-3)/sqrt(1+4x-2x^2)
+2024	compartment	65/S/1	text	29	C	3	SA	9	Linear differential equation	General solution of y dx - x dy + (x log x) dx = 0	numerical	N			
+2024	compartment	65/S/1	text	30	C	3	SA	10	Triangle law cross product	Vectors a b c sides of triangle; show a x b = b x c = c x a	derivation	N			
+2024	compartment	65/S/1	text	31	C	3	SA	13	Bayes theorem	20% above 90% attendance, 80% irregular; A grade rates 80% and 20%; P(irregular given A)	numerical	N			
+2024	compartment	65/S/1	text	32	D	5	LA	1	Relation properties	S={(a,b): a<=b^3} on reals; check reflexive symmetric transitive	conceptual	N			
+2024	compartment	65/S/1	text	33	D	5	LA	8	Area under curve	(a) area bounded by y=4-x^2, x=-2, x=3 and x-axis	numerical	Y	8	Area bounded by parabola and lines	OR: area of y=x^2, y=1, y=3 and y-axis
+2024	compartment	65/S/1	text	34	D	5	LA	11	Shortest distance between lines	(a) SD between skew lines (x-8)/3=(y+9)/-16=(z-10)/7 and (x-15)/3=(y-29)/8=(z-5)/-5	numerical	Y	11	Intersection of lines and perpendicular line	OR: point of intersection of two vector lines and line perpendicular to both
+2024	compartment	65/S/1	text	35	D	5	LA	12	LPP corner point	Minimise Z=6x+7y under x+2y>=240 type constraints with 3x+4y, 2x+y	numerical	N			Inequality signs garbled in text
+2024	compartment	65/S/1	text	36	E	4	CASE	6	Related rates shadow	Sandbag falls from 60 m, y=60-4.9t^2, sun elevation 30 deg; relate shadow x and height, time, rates	numerical	Y	6	Rate of decrease of height	OR: (iii)(b) rate of height decrease at t=2 s
+2024	compartment	65/S/1	text	37	E	4	CASE	13	Probability distribution expectation	Salesman sales distribution with k; find k, P(X>=3), expected weekly income Y=800X+50	numerical	Y	13	Expectation for three days	OR: expected income for three-day week
+2024	compartment	65/S/1	text	38	E	4	CASE	4	Matrix method linear equations	Plot length decreased 25 breadth increased 25 area +625; second condition; form equations and solve by matrix method	numerical	N			also 3
+2025	main	65/1/1	image	1	A	1	MCQ	3	Inverse of diagonal matrix	Inverse of 3x3 diagonal matrix with entries -1,1,1	numerical	N			
+2025	main	65/1/1	image	2	A	1	MCQ	10	Vector relations	Given a=3i+2j-k, b=i-j+k; pick correct relation (parallel, perpendicular, magnitudes)	numerical	N			
+2025	main	65/1/1	image	3	A	1	MCQ	7	Definite integral modulus	Integral of mod x/x from -1 to 1	numerical	N			
+2025	main	65/1/1	image	4	A	1	MCQ	9	Homogeneous function	Identify which expression is not homogeneous in x and y	conceptual	N			
+2025	main	65/1/1	image	5	A	1	MCQ	5	Continuity and differentiability of modulus	f=mod x+mod(x-1) at x=0 and x=1	conceptual	N			
+2025	main	65/1/1	image	6	A	1	MCQ	4	Determinant of adjoint	Order 2, det A=4; find det(4 adj A)	numerical	N			
+2025	main	65/1/1	image	7	A	1	MCQ	13	Independent events	P(E)=2/3, P(F)=3/7 independent; find P(E given F complement)	numerical	N			
+2025	main	65/1/1	image	8	A	1	MCQ	6	Absolute maximum on interval	Absolute maximum of x^3-3x+2 on [0,2]	numerical	N			
+2025	main	65/1/1	image	9	A	1	MCQ	3	Matrix multiplication defined	Which of AB, AC, BA is defined for given 3x3, 3x1, 1x3 matrices	conceptual	N			
+2025	main	65/1/1	image	10	A	1	MCQ	7	Integration by substitution	Integral of 2^(1/x)/x^2 = k 2^(1/x)+C; find k	numerical	N			
+2025	main	65/1/1	image	11	A	1	MCQ	10	Vector sum zero angle	a+b+c=0 with magnitudes root37, 3, 4; angle between b and c	numerical	N			
+2025	main	65/1/1	image	12	A	1	MCQ	9	Integrating factor	IF of (x+2y^3) dy/dx = 2y	numerical	N			
+2025	main	65/1/1	image	13	A	1	MCQ	3	Scalar matrix	Scalar matrix with x and y entries; find y^x	numerical	N			
+2025	main	65/1/1	image	14	A	1	MCQ	12	LPP corner point	Corner points (2,72),(15,20),(40,15), Z=18x+9y; max and min	numerical	N			
+2025	main	65/1/1	image	15	A	1	MCQ	3	Properties of inverse	Which inverse/adjoint identity is not correct (A+B inverse)	conceptual	N			
+2025	main	65/1/1	image	16	A	1	MCQ	12	Bounded feasible region	Bounded feasible region has max and min of Z	recall	N			
+2025	main	65/1/1	image	17	A	1	MCQ	8	Area from graph	Shaded area under y^2=x up to x=4; pick correct integral	conceptual	N			Figure present
+2025	main	65/1/1	image	18	A	1	MCQ	2	Inverse trigonometric graph	Pick graph of inverse of given cosine graph	conceptual	N			Graph options
+2025	main	65/1/1	image	19	A	1	AR	1	Bijective function	f(x)=3x-5 on integers is bijective; reason on definition of bijection	conceptual	N			
+2025	main	65/1/1	image	20	A	1	AR	5	Continuity at a point	Piecewise 3x-8 / 2k continuous at 5 for k=5/2; reason on limits	conceptual	N			
+2025	main	65/1/1	image	21	B	2	VSA	5	Differentiation w.r.t. function	(a) differentiate 2^(cos^2 x) w.r.t. cos^2 x	numerical	Y	5	Implicit differentiation	OR: tan inverse(x^2+y^2)=a^2 find dy/dx
+2025	main	65/1/1	image	22	B	2	VSA	2	Principal value evaluation	Evaluate tan inverse[2 sin(2 cos inverse(root3/2))]	numerical	N			
+2025	main	65/1/1	image	23	B	2	VSA	10	Area of parallelogram diagonals	Diagonals 2i-j+k and i+3j-k; find area	numerical	N			
+2025	main	65/1/1	image	24	B	2	VSA	6	Increasing decreasing intervals	f=5x^(3/2)-3x^(5/2); find intervals of increase and decrease	numerical	N			
+2025	main	65/1/1	image	25	B	2	VSA	10	Angle between vectors	(a) angle between kite strings 3i+j+2k and 2i-2j+4k	numerical	Y	10	Unit vector in given magnitude	OR: vector of magnitude 21 opposite to AB, A(2,1,3), B(8,-1,0)
+2025	main	65/1/1	image	26	C	3	SA	6	Rate of change	Equilateral triangle side grows 3 cm/s; rate of area at side 15 cm	numerical	N			
+2025	main	65/1/1	image	27	C	3	SA	12	LPP corner point	Maximise Z=x+2y with x-y>=0, x-2y>=-2, x,y>=0	numerical	N			
+2025	main	65/1/1	image	28	C	3	SA	7	Integration trigonometric	(a) integral of (x+sin x)/(1+cos x)	numerical	Y	7	Definite integral substitution	OR: integral 0 to pi/4 dx/(cos^3 x root(2 sin 2x))
+2025	main	65/1/1	image	29	C	3	SA	11	Skew lines shortest distance	(a) verify two vector lines are skew and find shortest distance	numerical	Y	10	Section formula	OR: ratio in which wicketkeeper W divides bowler B to fielder F
+2025	main	65/1/1	image	30	C	3	SA	13	Probability distribution mean	(a) table 0,2,4,5 with p,2p,3p,p; find p and mean	numerical	Y	13	Total probability	OR: 3000 applicants, 2/3 female, distinction 0.4 male 0.35 female; P(distinction)
+2025	main	65/1/1	image	31	C	3	SA	8	Area under modulus curve	Sketch y=mod(x+3) and find area between x=-6 and 0	diagram/graph	N			
+2025	main	65/1/1	image	32	D	5	LA	5	Implicit differentiation proof	(a) given root(1-x^2)+root(1-y^2)=a(x-y) prove dy/dx	derivation	Y	5	Parametric second derivative	OR: x=a(cos t+log tan t/2), y=sin t find d2y/dx2 at pi/4
+2025	main	65/1/1	image	33	D	5	LA	6	Absolute maxima minima	Absolute max and min of 2x^3-15x^2+36x+1 on [1,5]	numerical	N			
+2025	main	65/1/1	image	34	D	5	LA	11	Image of point in line	(a) image of A(1,6,3) in line x/1=(y-1)/2=(z-2)/3 and line AA'	numerical	Y	11	Point on line at given distance	OR: point P on line (x+5)/1=(y+3)/4=(z-6)/-9 at distance 7 from Q(2,4,-1)
+2025	main	65/1/1	image	35	D	5	LA	4	Matrix method linear equations	Three clubs Sports Music Drama conditions; allocate 180 students by matrix method	numerical	N			also 3
+2025	main	65/1/1	image	36	E	4	CASE	6	Optimisation maximum area	300 m boundary solar panel with partition; area function, critical points, max area	numerical	Y	6	First derivative test	OR: (iii)(b) use first derivative test for max area
+2025	main	65/1/1	image	37	E	4	CASE	1	Types of relations	Five relations on {1,2,3}; identify reflexive/symmetric/transitive combinations	conceptual	Y	1	Equivalence relation pairs	OR: (iii)(b) pairs to add to R2 to make equivalence
+2025	main	65/1/1	image	38	E	4	CASE	13	Total probability and Bayes	Loan at fixed/floating/variable rate 10/20/70%, default 5/3/1%; P(default), P(variable given default)	numerical	N			
+2025	main	65/2/1	image	1	A	1	MCQ	10	Projection vector	Formula for projection vector of a on b	recall	N			
+2025	main	65/2/1	image	2	A	1	MCQ	6	Increasing function interval	Interval where x^2-4x+6 is increasing	numerical	N			
+2025	main	65/2/1	image	3	A	1	MCQ	7	Definite integral property	If f(2a-x)=f(x), express integral 0 to 2a of f	conceptual	N			
+2025	main	65/2/1	image	4	A	1	MCQ	3	Symmetric matrix	Given symmetric 3x3 with x,y; find 2x+y	numerical	N			
+2025	main	65/2/1	image	5	A	1	MCQ	2	Range of principal value	Range of y=sin inverse x for x in [-1,0]	recall	N			
+2025	main	65/2/1	image	6	A	1	MCQ	11	Direction cosines	Line angles 3pi/4, pi/3 with x,y axes; find angle with z-axis	numerical	N			
+2025	main	65/2/1	image	7	A	1	MCQ	13	Conditional probability complement	Expression for P(E complement given F complement)	conceptual	N			
+2025	main	65/2/1	image	8	A	1	MCQ	3	Symmetric and skew-symmetric matrix	Which matrix type is both symmetric and skew-symmetric	recall	N			
+2025	main	65/2/1	image	9	A	1	MCQ	11	Line through point parallel to vector	Parametric line through (4,-3,7) parallel to 3i+j+2k	numerical	N			
+2025	main	65/2/1	image	10	A	1	MCQ	3	Matrix algebra non-commutative	Simplify 4AB+3(AB+BA)-4BA for 2x2 matrices; which friend is right	conceptual	N			
+2025	main	65/2/1	image	11	A	1	MCQ	6	Rate of change	Cylinder radius 10 cm filled at 100pi cm3/s; rate of height rise	numerical	N			
+2025	main	65/2/1	image	12	A	1	MCQ	10	Unit vector sum	Angle between unit vectors p,q so that p+q is unit	numerical	N			
+2025	main	65/2/1	image	13	A	1	MCQ	11	Point on line	Which point lies on x=1+5m, y=-5+m, z=-6-3m	numerical	N			
+2025	main	65/2/1	image	14	A	1	MCQ	5	Continuous vs differentiable sets	Venn relation between continuous and differentiable functions	conceptual	N			Venn options
+2025	main	65/2/1	image	15	A	1	MCQ	8	Area from graph	Shaded area for y=x^2, 0<=x<=2 and y-axis; choose integral	conceptual	N			Figure present
+2025	main	65/2/1	image	16	A	1	MCQ	12	Objective function meaning	Interpret Z=5x+7y as combined profit	conceptual	N			
+2025	main	65/2/1	image	17	A	1	MCQ	3	Matrix identities	A^2-B^2=(A-B)(A+B) implies AB=BA	conceptual	N			
+2025	main	65/2/1	image	18	A	1	MCQ	9	Order and degree	Order p and degree q of d/dx (dy/dx)^3 = 0; find p-q	numerical	N			
+2025	main	65/2/1	image	19	A	1	AR	3	Scalar matrix	diag[3 5 2] scalar matrix; reason on definition	conceptual	N			
+2025	main	65/2/1	image	20	A	1	AR	12	Optimal solution at corner points	Every feasible point optimal; reason corner points	conceptual	N			
+2025	main	65/2/1	image	21	B	2	VSA	10	Vector equal angles with axes	(a) vector of magnitude 5 root3 equally inclined to axes	numerical	Y	10	Section formula external	OR: position vector of R on QP produced with QR = 3/2 QP
+2025	main	65/2/1	image	22	B	2	VSA	7	Definite integral trigonometric	Integral 0 to pi/4 of root(1+sin 2x)	numerical	N			
+2025	main	65/2/1	image	23	B	2	VSA	6	Increasing on R	Values of a for which sin x - a x + b is increasing on R	numerical	N			
+2025	main	65/2/1	image	24	B	2	VSA	10	Collinear vectors	Find x so (x-2)a+b and (3+2x)a-2b are collinear	numerical	N			
+2025	main	65/2/1	image	25	B	2	VSA	5	Implicit differentiation proof	(a) x=e^(x/y) prove dy/dx=(x-y)/(x log x)	derivation	Y	5	Differentiability of piecewise function	OR: check differentiability at x=-2 of 2x-3 / x+1
+2025	main	65/2/1	image	26	C	3	SA	9	Variable separable DE	(a) solve 2(y+3)-x y dy/dx=0 with y(1)=-2	numerical	Y	9	Linear differential equation	OR: (1+x^2)dy/dx+2xy=4x^2
+2025	main	65/2/1	image	27	C	3	SA	1	Relation properties	mRn iff m multiple of n on N; check reflexive symmetric transitive	conceptual	N			
+2025	main	65/2/1	image	28	C	3	SA	12	LPP corner point	Minimise Z=x-5y with x-y>=0, -x+2y>=2, x>=3, y<=4, y>=0	numerical	N			
+2025	main	65/2/1	image	29	C	3	SA	5	Second order derivative proof	(a) y=log(root x+1/root x)^2 show x(x+1)^2 y2+(x+1)^2 y1=2	derivation	Y	5	Implicit differentiation proof	OR: x root(1+y)+y root(1+x)=0 prove dy/dx=-1/(1+x)^2
+2025	main	65/2/1	image	30	C	3	SA	13	Mean of binomial-type distribution	(a) biased die P(2)=3/10; mean number of 2s in two throws	numerical	Y	13	Independent and mutually exclusive events	OR: two dice, A sum 9, B x not 3; check independent or exclusive
+2025	main	65/2/1	image	31	C	3	SA	7	Integration by substitution	Integral of (1/x) root((x+a)/(x-a))	numerical	N			
+2025	main	65/2/1	image	32	D	5	LA	8	Area under line	Area bounded by y=5x+2, x-axis, x=-2 and x=2	numerical	N			
+2025	main	65/2/1	image	33	D	5	LA	7	Integration by partial fractions	Integral (x^2+x+1)/((x+2)(x^2+1))	numerical	N			
+2025	main	65/2/1	image	34	D	5	LA	11	Shortest distance between lines	(a) SD between two skew symmetric lines	numerical	Y	11	Image of point in line	OR: image of A(2,1,2) in vector line, line AA', foot of perpendicular
+2025	main	65/2/1	image	35	D	5	LA	4	Matrix method linear equations	(a) given AB, solve 3x3 system x-y+z=4, x-2y-2z=9, 2x+y+3z=1	numerical	Y	4	Inverse of matrix and system	OR: find A inverse and solve x-2y=10, 2x-y-z=8, -2y+z=7
+2025	main	65/2/1	image	36	E	4	CASE	1	Relations and functions counting	Speakers S (4) to judges J (3); number of relations, bijective check, one-one functions	numerical	Y	1	Reflexive not symmetric relation	OR: (iii)(b) minimum pairs to make R1 reflexive not symmetric
+2025	main	65/2/1	image	37	E	4	CASE	13	Total probability and Bayes	Cars Amber 60% Bonzi 30% Comet 10%, electric 20/10/5%; P(electric) or P(petrol), Bayes parts	numerical	Y	13	Total probability petrol	OR: (i)(b) P(petrol car)
+2025	main	65/2/1	image	38	E	4	CASE	6	Monotonicity and extrema	Street light intensity e^x sin x on [0,pi]; intervals of increase decrease and critical points	numerical	N			
+2025	main	65/4/1	image	1	A	1	MCQ	2	Principal value of sin inverse	Principal value of sin inverse(sin(-10pi/3))	numerical	N			
+2025	main	65/4/1	image	2	A	1	MCQ	3	Idempotent matrices	AB=A and BA=B; find A^2+B^2	conceptual	N			
+2025	main	65/4/1	image	3	A	1	MCQ	1	One-one onto function	f(x)=x^3+5x+1 on R; one-one or onto	conceptual	N			
+2025	main	65/4/1	image	4	A	1	MCQ	5	Second order derivative	y=sin inverse x; expression for (1-x^2) y''	numerical	N			
+2025	main	65/4/1	image	5	A	1	MCQ	6	Decreasing function condition	Values of lambda so sin x - cos x - lambda x + C decreases everywhere	numerical	N			
+2025	main	65/4/1	image	6	A	1	MCQ	11	Section formula 3D	Point on segment (3,6,-1) to (6,2,-2) with y=4; find z	numerical	N			
+2025	main	65/4/1	image	7	A	1	MCQ	4	Determinant of order 3 matrix product	det M=m and MN=mI; find det N	numerical	N			
+2025	main	65/4/1	image	8	A	1	MCQ	5	Continuity of piecewise function	3x-2 and 2x^2+ax continuous on (0,2); find a	numerical	N			
+2025	main	65/4/1	image	9	A	1	MCQ	1	Injective surjective function	f:N to W, n/2 if even, 0 if odd; classify	conceptual	N			
+2025	main	65/4/1	image	10	A	1	MCQ	3	Skew symmetric matrix	Classify given 3x3 matrix with zero diagonal	conceptual	N			
+2025	main	65/4/1	image	11	A	1	MCQ	10	Median length using vectors	Sides AB=j+k, AC=3i-j+4k; median through A	numerical	N			
+2025	main	65/4/1	image	12	A	1	MCQ	5	Continuity of piecewise function	f=x for x<=1 and 5 for x>1; point of discontinuity	conceptual	N			
+2025	main	65/4/1	image	13	A	1	MCQ	6	Monotonicity of function	f(x)=2x+cos x; increasing or decreasing	conceptual	N			
+2025	main	65/4/1	image	14	A	1	MCQ	7	Integration trigonometric identity	Integral of (cos2x-cos2a)/(cos x-cos a)	numerical	N			
+2025	main	65/4/1	image	15	A	1	MCQ	7	Definite integral exponential	Integral 0 to 1 of dx/(e^x+e^-x)	numerical	N			
+2025	main	65/4/1	image	16	A	1	MCQ	9	Order and degree	(y'')^2+(y')^2 = x sin(y'); order and degree	conceptual	N			
+2025	main	65/4/1	image	17	A	1	MCQ	8	Area under curve	Area bounded by y=root x, x=0, x=4, x-axis	numerical	N			
+2025	main	65/4/1	image	18	A	1	MCQ	12	LPP multiple optimal points	Corner points listed; max Z at (0,2) and (3,0); relation of a and b	numerical	N			
+2025	main	65/4/1	image	19	A	1	AR	13	Independent events	P(A and B)=0 means independent; reason on independence	conceptual	N			
+2025	main	65/4/1	image	20	A	1	AR	12	Empty feasible region	Empty feasible region implies no solution; reason defines feasible region	conceptual	N			
+2025	main	65/4/1	image	21	B	2	VSA	4	Determinant properties	Order 3, det A=3, det B=-4; find det(-6AB)	numerical	N			
+2025	main	65/4/1	image	22	B	2	VSA	6	Increasing function	(a) least value of a so 2x^2-ax+3 increasing on [2,4]	numerical	Y	6	Increasing function proof	OR: show x+1/x increasing for x>=1
+2025	main	65/4/1	image	23	B	2	VSA	2	Simplify inverse trigonometric	(a) simplify sin inverse(x/root(1+x^2))	numerical	Y	2	Domain of inverse trigonometric	OR: domain of sin inverse root(x-1)
+2025	main	65/4/1	image	24	B	2	VSA	8	Area of ellipse	Area bounded by x^2/9+y^2/4=1 and x-axis	numerical	N			
+2025	main	65/4/1	image	25	B	2	VSA	6	Rate of change of slope	y=5x-2x^3, x grows 2 units/s; rate of slope change at x=2	numerical	N			
+2025	main	65/4/1	image	26	C	3	SA	1	Bijection proof	(a) prove log base a x from R+ to R is bijection	derivation	Y	1	Relation from A to B	OR: R={(x,y): x+y=6} from {1,2,3} to {4,5,6}; elements, function, domain, range
+2025	main	65/4/1	image	27	C	3	SA	5	Continuity find k	(a) find k so (x^2-2x-3)/(x+1) with k at -1 is continuous	numerical	Y	5	Differentiability at a point	OR: check differentiability of x mod x at 0
+2025	main	65/4/1	image	28	C	3	SA	7	Integration by parts e^x f+f'	Integral pi/2 to pi of e^x (1-sin x)/(1-cos x)	numerical	N			
+2025	main	65/4/1	image	29	C	3	SA	13	Probability distribution	(a) distribution of number of boys in three-child families	numerical	Y	13	Probability distribution mean	OR: coin tossed twice, X = heads minus tails; distribution and mean
+2025	main	65/4/1	image	30	C	3	SA	11	Intersection of lines distance	Distance of (-1,-5,-10) from intersection of two lines	numerical	N			
+2025	main	65/4/1	image	31	C	3	SA	12	LPP corner point	Maximise Z=100x+50y with 3x+y<=600, x+y<=300, y<=x+200	numerical	N			
+2025	main	65/4/1	image	32	D	5	LA	4	Inverse of scalar multiple	Show (kA)^-1 = A^-1/k; compute (3A)^-1 for given 3x3	derivation	N			also 3
+2025	main	65/4/1	image	33	D	5	LA	6	Rate of growth and maximum	Plant height y=4x-x^2/2; rate of growth, days to max and max height	numerical	N			Word problem; 2+3 marks
+2025	main	65/4/1	image	34	D	5	LA	7	Integration by substitution	(a) integral cos x/((4+sin^2 x)(5-4cos^2 x))	numerical	Y	7	Definite integral trigonometric	OR: integral 0 to pi dx/(a^2 cos^2 x+b^2 sin^2 x)
+2025	main	65/4/1	image	35	D	5	LA	10	Area of parallelogram diagonals	(a) show area = half mod(a x b); diagonals 2i-j+k, i+3j-k	derivation	Y	11	Line perpendicular to two lines	OR: line through (1,2,-4) perpendicular to two given lines, vector and Cartesian
+2025	main	65/4/1	image	36	E	4	CASE	13	Bayes theorem	Decimal misconception 40%; Bijoy answered 80% / 10%; joint, total, posterior probabilities	numerical	Y	13	Bayes theorem posterior	OR: (iii)(b) P(no misconception given Bijoy)
+2025	main	65/4/1	image	37	E	4	CASE	11	Lines in 3D metro tracks	Two metro lines; parallel check, parallel line through point, perpendicular line, shortest distance	numerical	Y	11	Shortest distance between lines	OR: (iii)(b) shortest distance between Line A and B
+2025	main	65/4/1	image	38	E	4	CASE	9	Newton cooling differential equation	dT/dt=-k(T-25), T(0)=85; find T(t) and time to reach 40	numerical	N			
+2025	main	65/5/1	image	1	A	1	MCQ	3	Power of diagonal matrix	A = 5I (3x3); find A^3	numerical	N			
+2025	main	65/5/1	image	2	A	1	MCQ	13	Probability of events	P(A or B)=0.9, P(A and B)=0.4; find P(A')+P(B')	numerical	N			
+2025	main	65/5/1	image	3	A	1	MCQ	3	Matrix multiplication defined	A 2x3, B 3x2; which of AB, BA defined	conceptual	N			
+2025	main	65/5/1	image	4	A	1	MCQ	4	Determinant equation	2x2 determinant with x equals given determinant; find x	numerical	N			
+2025	main	65/5/1	image	5	A	1	MCQ	5	Continuity find constant	sin^2(ax)/x^2, value 1 at 0 continuous; find a	numerical	N			
+2025	main	65/5/1	image	6	A	1	MCQ	4	Determinant of diagonal matrix	Diagonal entries 1, 5, -2; find determinant	numerical	N			
+2025	main	65/5/1	image	7	A	1	MCQ	2	Principal value of cot inverse	Principal value of cot inverse(-1/root3)	numerical	N			
+2025	main	65/5/1	image	8	A	1	MCQ	4	Singular matrix	2x2 matrix with x is singular; find x	numerical	N			
+2025	main	65/5/1	image	9	A	1	MCQ	5	Greatest integer function continuity	Continuity and differentiability of [x] at x=2	conceptual	N			
+2025	main	65/5/1	image	10	A	1	MCQ	6	Maximum slope of curve	Point where slope of y=-x^3+3x^2+8x-20 is maximum	numerical	N			
+2025	main	65/5/1	image	11	A	1	MCQ	7	Integral root of 1+sin x	Integral of root(1+sin x)	numerical	N			
+2025	main	65/5/1	image	12	A	1	MCQ	7	Definite integral substitution	Integral 0 to pi/2 of cos x e^(sin x)	numerical	N			
+2025	main	65/5/1	image	13	A	1	MCQ	8	Area under curve	Area between y=x mod x, x-axis, x=-2 and 2	numerical	N			
+2025	main	65/5/1	image	14	A	1	MCQ	9	Integrating factor	IF of (e^(-2 root x)/root x - y/root x) dx/dy = 1	numerical	N			
+2025	main	65/5/1	image	15	A	1	MCQ	9	Order and degree	Sum of order and degree of [1+(y')^2]^3 = y''	numerical	N			
+2025	main	65/5/1	image	16	A	1	MCQ	12	Feasible region identification	Constraints x+2y<=10, 3x+y<=15; choose correct feasible region from figure	conceptual	N			Figure present
+2025	main	65/5/1	image	17	A	1	MCQ	10	Position vector coordinates	Vector a with tip (2,-3), AB=a, A(-4,5); find B	numerical	N			
+2025	main	65/5/1	image	18	A	1	MCQ	10	Dot product magnitudes	(a-b).(a+b)=512 and mod a = 3 mod b; find magnitudes	numerical	N			
+2025	main	65/5/1	image	19	A	1	AR	12	Feasible region minimum Z	Shaded region for min Z=50x+70y; min 380 at B(2,4); reason on region	conceptual	N			Figure present
+2025	main	65/5/1	image	20	A	1	AR	1	Onto function	f(x)=x^2 on [-1,1] not onto; reason y=-1 has no preimage	conceptual	N			
+2025	main	65/5/1	image	21	B	2	VSA	2	Domain of inverse trigonometric	Domain of cos inverse(x^2-4)	numerical	N			
+2025	main	65/5/1	image	22	B	2	VSA	6	Rate of change	Balloon surface area grows 5 mm2/s; volume rate at radius 8 mm	numerical	N			
+2025	main	65/5/1	image	23	B	2	VSA	5	Differentiation quotient	(a) differentiate sin x / root(cos x)	numerical	Y	5	Second derivative proof	OR: y=5cos x-3 sin x prove y''+y=0
+2025	main	65/5/1	image	24	B	2	VSA	10	Vector perpendicular to two vectors	(a) vector of magnitude 5 perpendicular to 3i-2j+k and 4i+3j-2k	numerical	Y	10	Vector identity proof	OR: a.b=a.c and a x b=a x c with a nonzero show b=c
+2025	main	65/5/1	image	25	B	2	VSA	11	Section formula 3D	Points trisecting wire A(4,1,-2) to B(6,2,-3)	numerical	N			
+2025	main	65/5/1	image	26	C	3	SA	6	Decreasing function condition	Value of a so root3 sin x - cos x - 2ax + 6 decreases on R	numerical	N			
+2025	main	65/5/1	image	27	C	3	SA	7	Integration by partial fractions	(a) integral 2x/((x^2+3)(x^2-5))	numerical	Y	7	Definite integral modulus	OR: integral 1 to 4 of (mod(x-2)+mod(x-4))
+2025	main	65/5/1	image	28	C	3	SA	9	Homogeneous differential equation	Particular solution of [x sin^2(y/x) - y]dx + x dy = 0, y=pi/4 at x=1	numerical	N			
+2025	main	65/5/1	image	29	C	3	SA	12	LPP multiple optimal points	Maximise Z=5x+10y with x+2y<=120, x+y>=60, x-2y>=0	numerical	N			
+2025	main	65/5/1	image	30	C	3	SA	10	Angle from vector sum zero	(a) a+b+c=0, magnitudes 3,5,7; angle between a and b	numerical	Y	10	Unit vectors identity proof	OR: unit vectors a,b at angle t prove half mod(a-b)=sin(t/2)
+2025	main	65/5/1	image	31	C	3	SA	13	Conditional probability	(a) P(book)=0.7, P(box)=0.2, P(book given box)=0.3; joint and reverse conditional	numerical	Y	13	Probability distribution expectation	OR: 6 apples 4 oranges, three draws with replacement; distribution and expectation of oranges
+2025	main	65/5/1	image	32	D	5	LA	8	Area using integration	Sketch y=x^2; area bounded by y=9, x=0 and y=x^2	diagram/graph	N			
+2025	main	65/5/1	image	33	D	5	LA	4	Matrix method linear equations	Furniture: 45 total, beds exceed chairs by 8, beds+chairs = 2 tables; matrix method	numerical	N			also 3
+2025	main	65/5/1	image	34	D	5	LA	5	Differentiation w.r.t. function	(a) differentiate a^(t+1/t) w.r.t. (t+1/t)^a	numerical	Y	5	Logarithmic differentiation	OR: dy/dx if y^x + x^y + x^x = a^b
+2025	main	65/5/1	image	35	D	5	LA	11	Foot of perpendicular	(a) foot of perpendicular from (1,1,4) to given line	numerical	Y	11	Point on line at given distance	OR: point on line (x-1)/3=(y+1)/2=(z-4)/3 at distance 2 root2 from (-1,-1,2)
+2025	main	65/5/1	image	36	E	4	CASE	6	Optimisation minimum surface area	Square-base box fixed volume; S in terms of x, dS/dx, relation for minimum S	numerical	Y	6	Maximum volume constant surface area	OR: (iii)(b) V=(Sx-2x^3)/4 show max at x=root(S/6)
+2025	main	65/5/1	image	37	E	4	CASE	1	Function types and relation	30 students roll number function; bijective check, reasons, relation y=3x properties	conceptual	Y	1	Relation as function	OR: (iii)(b) relation y=x^3 on roll numbers, is it a function
+2025	main	65/5/1	image	38	E	4	CASE	13	Total probability and Bayes	10 brinjal 12 cabbage 8 radish seeds; germination 25/35/40%; P(germinate), P(cabbage given germinates)	numerical	N			
+2025	main	65/6/1	image	1	A	1	MCQ	3	Order of matrix product	AB' and B'A both defined, A is n x m; order of B	conceptual	N			
+2025	main	65/6/1	image	2	A	1	MCQ	3	Types of matrices	Classify diag(-1,3,5) matrix	conceptual	N			
+2025	main	65/6/1	image	3	A	1	MCQ	2	Inverse trigonometric graph	Graph shows y=x with a sine-like curve and its reflection; identify the pair of functions	conceptual	N			Graph figure
+2025	main	65/6/1	image	4	A	1	MCQ	3	Skew-symmetric matrices	Sum of two skew-symmetric matrices is always which type	conceptual	N			
+2025	main	65/6/1	image	5	A	1	MCQ	2	Principal value evaluation	sec inverse(-root2) - tan inverse(1/root3)	numerical	N			
+2025	main	65/6/1	image	6	A	1	MCQ	5	Continuity find constant	log(1+ax)+log(1-bx) over x, k at 0; find k	numerical	N			
+2025	main	65/6/1	image	7	A	1	MCQ	5	Implicit differentiation	tan inverse(x^2-y^2)=a; find dy/dx	numerical	N			
+2025	main	65/6/1	image	8	A	1	MCQ	5	Second order derivative relation	y=a cos(log x)+b sin(log x); find x^2 y2 + x y1	numerical	N			
+2025	main	65/6/1	image	9	A	1	MCQ	5	Modulus function properties	Which statement about f=mod x is incorrect (extrema, continuity, differentiability)	conceptual	N			
+2025	main	65/6/1	image	10	A	1	MCQ	7	Integration from derivative	f'(x)=3(x^2+2x)-4/x^3+5, f(1)=0; find f	numerical	N			
+2025	main	65/6/1	image	11	A	1	MCQ	7	Integral of e^x f + f'	Integral of (x+5)/(x+6)^2 e^x	numerical	N			
+2025	main	65/6/1	image	12	A	1	MCQ	9	Order and degree	Order and degree of -y'''' + 2e^(y') + y^2 = 0	conceptual	N			
+2025	main	65/6/1	image	13	A	1	MCQ	9	Variable separable DE	Solve log(dy/dx)=3x+4y	numerical	N			
+2025	main	65/6/1	image	14	A	1	MCQ	12	LPP corner point comparison	Z=x+2y; corner points P,Q,R,S given; which statement correct	conceptual	N			Figure present
+2025	main	65/6/1	image	15	A	1	MCQ	12	Unbounded feasible region	Maximise Z=2x+5y with x+y<=4, 3x+3y>=18; read graph	conceptual	N			Figure present
+2025	main	65/6/1	image	16	A	1	MCQ	10	Magnitude of scalar multiple	mod a=5, -2<=l<=1; range of mod(l a)	numerical	N			
+2025	main	65/6/1	image	17	A	1	MCQ	8	Area under curve	Area bounded by y^2=x between x=0 and x=1	numerical	N			
+2025	main	65/6/1	image	18	A	1	MCQ	13	Binomial probability	4 green 8 blue 3 red pens, 3 draws with replacement; at least one red	numerical	N			
+2025	main	65/6/1	image	19	A	1	AR	10	Cross and dot product	mod(axb)^2+mod(a.b)^2=256, mod b=8, so mod a=2; reason identities	numerical	N			
+2025	main	65/6/1	image	20	A	1	AR	1	Domain of sum of functions	e^x + log x domain claim; reason Dom(f+g)=Dom f intersect Dom g	conceptual	N			
+2025	main	65/6/1	image	21	B	2	VSA	2	Domain of inverse trigonometric	Domain of sin inverse(-x^2)	numerical	N			
+2025	main	65/6/1	image	22	B	2	VSA	5	Differentiation w.r.t. function	(a) differentiate root(e^root(2x)) w.r.t. e^root(2x)	numerical	Y	5	Logarithmic differentiation	OR: x^y = y^x find dy/dx
+2025	main	65/6/1	image	23	B	2	VSA	6	Increasing decreasing function	Where f=(x-4)/(x+1) is increasing or decreasing	numerical	N			
+2025	main	65/6/1	image	24	B	2	VSA	10	Section formula external	(a) position vector of C on BA produced with BC=3BA	numerical	Y	10	Vector equal angles with axes	OR: vector equally inclined to axes with magnitude 5 root3
+2025	main	65/6/1	image	25	B	2	VSA	11	Intersection of lines	Check whether two vector lines intersect	numerical	N			
+2025	main	65/6/1	image	26	C	3	SA	3	Matrix equation	A 3x1, C 3x3; find B with AB=C	numerical	N			
+2025	main	65/6/1	image	27	C	3	SA	5	Differentiation inverse trigonometric	(a) differentiate sin inverse(3x-4x^3) for x in [-1/2,1/2]	numerical	Y	5	Differentiation inverse trigonometric	OR: differentiate cos inverse((1-x^2)/(1+x^2)) for x in (0,1)
+2025	main	65/6/1	image	28	C	3	SA	1	Relation properties	(a) relation 2x+y=41 on N; domain range and equivalence check	conceptual	Y	1	Bijection proof	OR: f(n)=n-1 if even, n+1 if odd is bijection
+2025	main	65/6/1	image	29	C	3	SA	12	LPP corner point	Minimise Z=x+4y with 2x+y>=1000, x+2y>=800; graph and min	numerical	N			
+2025	main	65/6/1	image	30	C	3	SA	11	Distance of point from line	(a) distance of P(2,4,-1) from line (x+5)/1=(y+3)/4=(z-6)/-9	numerical	Y	11	Line through point parallel to line	OR: line through A parallel to BC in vector and Cartesian form
+2025	main	65/6/1	image	31	C	3	SA	13	Independent events probability	Two independent committees wrong selection 0.03 and 0.01; correct in both, in only one	numerical	N			
+2025	main	65/6/1	image	32	D	5	LA	7	Integration by partial fractions	(a) integral (x^2+1)/((x-1)^2 (x+3))	numerical	Y	7	Definite integral property	OR: integral 0 to pi/2 of x/(sin x+cos x)
+2025	main	65/6/1	image	33	D	5	LA	8	Area under modulus curve	Sketch y=2+mod(x+1); area with x=-4, x=3, y=0	diagram/graph	N			
+2025	main	65/6/1	image	34	D	5	LA	9	Homogeneous differential equation	(a) solve x^2 y dx - (x^3+y^3) dy = 0	numerical	Y	9	Linear differential equation	OR: (1+x^2)dy/dx+2xy-4x^2=0, y(0)=0
+2025	main	65/6/1	image	35	D	5	LA	11	Image of point in line	Image of P(1,6,3) in line x/1=(1-y)/-2=(2z-4)/6 and distance to P	numerical	N			
+2025	main	65/6/1	image	36	E	4	CASE	4	Matrix method price equations	Neha Rani Sam purchases; form AX=B, find mod A, A inverse, X formula	numerical	Y	3	Matrix power expression	OR: (iii)(b) find A^2-8I
+2025	main	65/6/1	image	37	E	4	CASE	6	Ladder optimisation and related rate	Ladder length h; area of triangle, critical point, maximum area	numerical	Y	6	Related rates ladder	OR: (iii)(b) 5 m ladder, foot pulled 2 m/s; rate height rises when foot 3 m from wall
+2025	main	65/6/1	image	38	E	4	CASE	13	Total probability and Bayes	Smartphones A/B/C defective 5/4/2%, stock 25/35/40%; P(defective), P(company B given defective)	numerical	N			
+2025	compartment	65/S/1	text	1	A	1	MCQ	3	Matrix construction	2x2 matrix with entry 1 off-diagonal and 0 on diagonal; find A plus its power/sum	numerical	N			expression garbled (A + A^2 likely); read as matrix algebra
+2025	compartment	65/S/1	text	2	A	1	MCQ	2	Domain of inverse trig	Domain of cos inverse of 2x	recall	N			
+2025	compartment	65/S/1	text	3	A	1	MCQ	4	Determinant evaluation	2x2 determinant with cos75, sin15, cos15, sin75 entries	numerical	N			
+2025	compartment	65/S/1	text	4	A	1	MCQ	3	Inverse of matrix	Non-singular X with X squared equal to I; X inverse equals what	conceptual	N			
+2025	compartment	65/S/1	text	5	A	1	MCQ	4	Minors and cofactors	Cofactor of a32 in a given 3x3 determinant	numerical	N			
+2025	compartment	65/S/1	text	6	A	1	MCQ	4	Adjoint property	A(adj A) when A is identity matrix of order n	conceptual	N			
+2025	compartment	65/S/1	text	7	A	1	MCQ	5	Second order derivative	x=t^3, y=t^2 parametric; second derivative at t=1	numerical	N			
+2025	compartment	65/S/1	text	8	A	1	MCQ	8	Area under parabola	Area between x^2=y and line y=1	numerical	N			
+2025	compartment	65/S/1	text	9	A	1	MCQ	6	Rate of change	Volume rate of sphere twice radius rate; find surface area	numerical	N			
+2025	compartment	65/S/1	text	10	A	1	MCQ	7	Integration by substitution	Integral of 3cos(root x)/root x	numerical	N			
+2025	compartment	65/S/1	text	11	A	1	MCQ	7	Integration of algebraic functions	Find f(x) from f'(x)=3x^2-3/x^4 with f(1)=0	numerical	N			f'(x) expression partly garbled
+2025	compartment	65/S/1	text	12	A	1	MCQ	12	LPP corner point condition	Corner points (1,1),(3,0),(0,3); min of Z=ax+by at two points gives relation of a,b	conceptual	N			
+2025	compartment	65/S/1	text	13	A	1	MCQ	12	LPP maximise	Max of 3x+4y subject to x+y<=1, x,y>=0	numerical	N			
+2025	compartment	65/S/1	text	14	A	1	MCQ	9	Variable separable DE	General solution of dy/dx=2x e^(x^2+y)	numerical	N			
+2025	compartment	65/S/1	text	15	A	1	MCQ	9	Order and degree	Degree m and order n of a DE (1+(dy/dx)^3)=d2y/dx2 type; find m+n	numerical	N			
+2025	compartment	65/S/1	text	16	A	1	MCQ	10	Magnitude of vector sum	Modulus a=1, modulus b=2, a.b=2; find modulus of a+b	numerical	N			
+2025	compartment	65/S/1	text	17	A	1	MCQ	10	Angle between vectors	Given modulus of axb equals a.b, angle between them	numerical	N			
+2025	compartment	65/S/1	text	18	A	1	MCQ	13	Probability coin tosses	Coin tossed three times; probability at least two heads	numerical	N			
+2025	compartment	65/S/1	text	19	A	1	AR	1	One-one onto functions	f(x)=x^3 on R is one-one; reason about codomain equal to range	conceptual	N			
+2025	compartment	65/S/1	text	20	A	1	AR	5	Differentiability greatest integer	Greatest integer function not differentiable at 2; not continuous at integers	conceptual	N			
+2025	compartment	65/S/1	text	21	B	2	VSA	2	Principal value inverse trig	a) PV of cos^-1(-1/2)+2 sin^-1(1/2)	numerical	Y	2	Inverse trig identity proof	OR: prove tan^-1 x = (1/2) cos^-1((1-x^2)/(1+x^2)) for x in [0,1] (derivation)
+2025	compartment	65/S/1	text	22	B	2	VSA	5	Implicit differentiation	Given e^y(x+1)=1 prove dy/dx=-e^y	derivation	N			
+2025	compartment	65/S/1	text	23	B	2	VSA	6	Related rates ladder	13 m ladder, foot pulled away at 2 m/s; rate height falls when foot 12 m away	numerical	N			
+2025	compartment	65/S/1	text	24	B	2	VSA	11	Collinearity of points	a) find lambda so three 3D points are collinear	numerical	Y	10	Area of parallelogram	OR: parallelogram with modulus a=10, modulus b=2, a.b=12 find area
+2025	compartment	65/S/1	text	25	B	2	VSA	11	Angle between lines	Angle between two lines in vector form with parameter-dependent first line	numerical	N			first line coefficients partly garbled
+2025	compartment	65/S/1	text	26	C	3	SA	6	Maximum slope	Find maximum slope of curve y=-x^3+3x^2+9x-30	numerical	N			
+2025	compartment	65/S/1	text	27	C	3	SA	7	Integration completing square	a) integral of 1/sqrt-or-quadratic 4x^2-4x+10	numerical	Y	7	Definite integral King property	OR: integral 0 to pi of x sinx/(1+cos^2 x); root sign lost in text in part a
+2025	compartment	65/S/1	text	28	C	3	SA	12	LPP graphical	Maximise 2x+3y with x+4y<=8,2x+3y<=12,3x+y<=9, x,y>=0	numerical	N			
+2025	compartment	65/S/1	text	29	C	3	SA	9	Homogeneous differential equation	a) general solution of (2x^2+y)dx = x dy (linear form)	numerical	Y	9	Homogeneous DE particular solution	OR: dy/dx - y/x + cosec(y/x)=0, y=0 at x=1
+2025	compartment	65/S/1	text	30	C	3	SA	10	Cross product unit vectors	Unit vectors a,b,c with a.b=a.c=0, angle b,c = pi/6; prove a = +-2(b x c)	derivation	N			
+2025	compartment	65/S/1	text	31	C	3	SA	13	Independent events probability	a) four students solve with chances 1/2,1/3,2/3,1/5; P(at most one solves)	numerical	Y	13	Mean of probability distribution	OR: distribution with k terms, E(X)=2.94 find k and P(X>=4)
+2025	compartment	65/S/1	text	32	D	5	LA	4	Inverse and linear equations	Find inverse of 3x3 matrix and solve 3x+4y+7z=14,2x-y+3z=4,x+2y-3z=0	numerical	N			also 3
+2025	compartment	65/S/1	text	33	D	5	LA	5	Derivative of composite functions	a) differentiate y = cos x^2 + cos^2 x + cos^2(x^2)+cos(x^x)	numerical	Y	6	Increasing decreasing intervals	OR: quartic f(x) strictly increasing and decreasing intervals
+2025	compartment	65/S/1	text	34	D	5	LA	8	Area using integration	Area of region 0<=y<=x^2, 0<=y<=x, 0<=x<=3	numerical	N			
+2025	compartment	65/S/1	text	35	D	5	LA	11	Shortest distance between lines	a) shortest distance between two parallel-direction skew lines in vector form	numerical	Y	11	Intersection of lines	OR: show two symmetric-form lines intersect and find point
+2025	compartment	65/S/1	text	36	E	4	CASE	6	Optimization window area	Window rectangle plus equilateral triangle, perimeter 12; area function, maximise; OR perimeter if area 50	numerical	Y	6	Optimization window area	OR part (iii)b: perimeter expression given area 50
+2025	compartment	65/S/1	text	37	E	4	CASE	1	Types of functions	Swing path x^2=y; range, injective check, prove bijective OR neither injective nor surjective on integers	conceptual	Y	1	Injective surjective functions	OR part (iii)b: f on Z neither injective nor surjective
+2025	compartment	65/S/1	text	38	E	4	CASE	13	Total probability and Bayes	Two candidates 0.5,0.6; plant introduced 0.7,0.4; P(plant), then P(first person given plant)	numerical	N			
+2026	main	65/1/1	text	1	A	1	MCQ	2	Range of inverse trig	Range of y when y equals 2 times cos inverse x	recall	N			
+2026	main	65/1/1	text	2	A	1	MCQ	3	Types of matrices	Which order cannot belong to a row matrix	recall	N			
+2026	main	65/1/1	text	3	A	1	MCQ	3	Transpose properties	Which of four transpose rules for sums, differences, products hold	conceptual	N			
+2026	main	65/1/1	text	4	A	1	MCQ	4	Determinant properties	Relation between determinants of two given 3x3 matrices (one diagonal, one row-permuted-type)	numerical	N			matrix entries partly garbled
+2026	main	65/1/1	text	5	A	1	MCQ	4	Determinant evaluation	Value of x for which a 2x2 trig determinant in cos x and sin x equals 1	numerical	N			determinant entries damaged in text
+2026	main	65/1/1	text	6	A	1	MCQ	3	Skew symmetric matrices	A and B skew symmetric same order; which combination is also skew symmetric	conceptual	N			
+2026	main	65/1/1	text	7	A	1	MCQ	6	Absolute extrema	Least value of x^3-12x on [0,3]	numerical	N			
+2026	main	65/1/1	text	8	A	1	MCQ	7	Integration substitution	Integral of 3ax/(b^2+c^2x^2) equals A log(...)+K; find A	numerical	N			
+2026	main	65/1/1	text	9	A	1	MCQ	7	Integral odd function property	Definite integral of x^3 over (x^2+2 mod x +1) from -1 to 1	numerical	N			
+2026	main	65/1/1	text	10	A	1	MCQ	8	Area under curve	Area between y=x times mod x, x-axis and ordinates x=-1,1	numerical	N			
+2026	main	65/1/1	text	11	A	1	MCQ	9	Integrating factor	IF of linear DE R dx/dy + Px = Q with functions of y	recall	N			
+2026	main	65/1/1	text	12	A	1	MCQ	9	Order and degree	Order and degree of d/dx of e^y equals zero type equation	conceptual	N			
+2026	main	65/1/1	text	13	A	1	MCQ	10	Perpendicular vectors	Value of p making i+2j+3k and 2i-pj+k perpendicular	numerical	N			
+2026	main	65/1/1	text	14	A	1	MCQ	11	Collinearity of points	Value of m so points with given position vectors are collinear	numerical	N			
+2026	main	65/1/1	text	15	A	1	MCQ	10	Cross and dot product relation	Modulus a=8, modulus b=3, modulus of cross product 12; find modulus of dot product	numerical	N			
+2026	main	65/1/1	text	16	A	1	MCQ	11	Distance point to line	Perpendicular length from (2,5,7) to a coordinate axis line	numerical	N			
+2026	main	65/1/1	text	17	A	1	MCQ	12	LPP feasible region figure	Given feasible region figure for Z=5x+7y; max Z minus min Z	numerical	N			figure not visible in text
+2026	main	65/1/1	text	18	A	1	MCQ	12	LPP objective function	Degree of objective function of an LPP	recall	N			
+2026	main	65/1/1	text	19	A	1	AR	13	Conditional probability	Die: probability of prime given odd equals 2/3; reason states formula	conceptual	N			
+2026	main	65/1/1	text	20	A	1	AR	11	Perpendicular lines condition	Lines x=py+q,z=ry+s and primed line perpendicular when pp'+rr'=1	conceptual	N			
+2026	main	65/1/1	text	21	B	2	VSA	5	Continuity at a point	a) check continuity of piecewise function at x=3	numerical	Y	5	Implicit differentiation	OR: 3(x^2+y^2)=4xy find dy/dx at (1/2, 3/2)
+2026	main	65/1/1	text	22	B	2	VSA	6	Related rates cone	Perfume cone volume falls 1 mm3/min; rate of level dropping at height 10 mm, semi-vertical angle pi/6	numerical	N			
+2026	main	65/1/1	text	23	B	2	VSA	10	Vector of given magnitude	Vector of magnitude 14 along QP for P(1,3,2), Q(-1,0,8)	numerical	N			
+2026	main	65/1/1	text	24	B	2	VSA	10	Diagonals of parallelogram	Adjacent sides 3i-2j+2k and i+2k; diagonal vectors and lengths	numerical	N			
+2026	main	65/1/1	text	25	B	2	VSA	2	Simplify inverse tan expression	a) simplify tan^-1 of (cos2x - sin2x)/(cos2x + sin2x) for 0<x<pi/4	numerical	Y	2	Principal value inverse trig	OR: evaluate tan of a sin^-1 and cos^-1 combination; OR part garbled
+2026	main	65/1/1	text	26	C	3	SA	7	Integration by parts	Definite integral 0 to 1 involving tan inverse x	numerical	N			integrand garbled in text
+2026	main	65/1/1	text	27	C	3	SA	7	Integration of rational functions	a) integral of root of (x+2)/(x-2)	numerical	Y	7	Partial fractions	OR: integral of x^2/((x^2+9)(x^2+16))
+2026	main	65/1/1	text	28	C	3	SA	7	Definite integral properties	I1 integral of 1/(1+cos2x) from -pi/4 to pi/4, I2 integral of mod x from -1/2 to 1/2; show I1-4I2=0	derivation	N			
+2026	main	65/1/1	text	29	C	3	SA	9	Homogeneous differential equation	a) general solution of x^2 dy/dx = x^2+xy+y^2	numerical	Y	9	Variable separable DE particular	OR: x y dy/dx=(x+2)(y+2), y(1)=-1
+2026	main	65/1/1	text	30	C	3	SA	12	LPP graphical	Minimise 13x-15y with x+y<=7, 2x-3y+6>=0, x,y>=0	numerical	N			
+2026	main	65/1/1	text	31	C	3	SA	13	Total probability	a) die decides bag I (3R,4W) or II (8R,6W); probability of red ball	numerical	Y	13	Probability of union and exactly one	OR: prove P(X)+P(Y)=2-2a+b given at least one a, exactly one b
+2026	main	65/1/1	text	32	D	5	LA	1	Equivalence relation	a) relation on Z, mod(x-y) divisible by prime p; check equivalence	conceptual	Y	1	One-one onto function	OR: show f(x)=(3x+2)/(5x-3) on R minus 3/5 is bijective
+2026	main	65/1/1	text	33	D	5	LA	4	Inverse and linear equations	a) inverse of 3x3 matrix and solve system -2y+z=7,2x-y-z=8,x-2y=10	numerical	Y	4	Singular matrix condition	OR: 3x3 trig determinant singular; find x in [0,pi/2]; also 3
+2026	main	65/1/1	text	34	D	5	LA	5	Second order derivative proof	x=cos t, y=cos mt; prove (1-x^2)y''-xy'+m^2y=0	derivation	N			
+2026	main	65/1/1	text	35	D	5	LA	11	Parallel or intersecting lines	Check if two symmetric-form lines are parallel; find distance or point of intersection	numerical	N			
+2026	main	65/1/1	text	36	E	4	CASE	6	Optimization revenue	Subscription fee up by x, 10 subscribers leave per rupee; revenue function and its maximum, OR intervals of increase/decrease	numerical	Y	6	Increasing decreasing intervals	OR part (iii)b: intervals where R(x) increases and decreases
+2026	main	65/1/1	text	37	E	4	CASE	13	Probability distribution jackpot	Jackpot prizes with 1,00,000 tickets; possible winnings, P(at least 2 lakh) OR P(no win), one ticket jackpot	numerical	Y	13	Probability distribution jackpot	OR part (ii)b: probability of winning nothing
+2026	main	65/1/1	text	38	E	4	CASE	8	Area of circle by integration	Roundabout x^2+y^2=64 and pond x^2+y^2=4; diagram, y as function, area by integration of either	numerical	Y	8	Area of circle by integration	OR part (iii)b: area of pond
+2026	main	65/2/1	text	1	A	1	MCQ	1	Types of relations	Relation on {1,2,3} with (1,1),(2,2),(1,2); identify reflexive, symmetric, transitive nature	conceptual	N			
+2026	main	65/2/1	text	2	A	1	MCQ	3	Matrix algebra properties	Which statements about square matrices A, B of same order always hold	conceptual	N			statements (i)-(iv) lost in text
+2026	main	65/2/1	text	3	A	1	MCQ	3	Symmetric matrix	Symmetric 3x3 matrix with unknowns; find 3a+b+c	numerical	N			matrix entries partly lost
+2026	main	65/2/1	text	4	A	1	MCQ	3	Symmetric and skew symmetric	Rotation-type matrix with A + A' = I; find x in (0,pi/2)	numerical	N			
+2026	main	65/2/1	text	5	A	1	MCQ	3	Inverse of scalar multiple	Expression for (3A) inverse for a square matrix	recall	N			
+2026	main	65/2/1	text	6	A	1	MCQ	4	Determinant evaluation	Determinant equation giving -86; sum of all values of a	numerical	N			determinant entries damaged
+2026	main	65/2/1	text	7	A	1	MCQ	5	Implicit differentiation	e^-x + e^-y = 2; find dy/dx	numerical	N			
+2026	main	65/2/1	text	8	A	1	MCQ	6	Local maxima and minima	f(x)=x+1/x; compare local max and min values	conceptual	N			
+2026	main	65/2/1	text	9	A	1	MCQ	7	Definite integral evaluation	Integral of 1/(...4x^2...) from 0 to a equal to given value; find a	numerical	N			integrand garbled
+2026	main	65/2/1	text	10	A	1	MCQ	8	Area using integration setup	Which integral gives area between y=x^2 and y=16	conceptual	N			
+2026	main	65/2/1	text	11	A	1	MCQ	9	Variable separable DE	General solution of dy/dx = y/x type equation	numerical	N			
+2026	main	65/2/1	text	12	A	1	MCQ	9	Integrating factor	IF of 2x dy/dx - y = 3 type linear equation	numerical	N			
+2026	main	65/2/1	text	13	A	1	MCQ	10	Scalar multiple of vector	Modulus a=5 and lambda in [-2,1]; sum of greatest and smallest values of modulus of lambda a	numerical	N			
+2026	main	65/2/1	text	14	A	1	MCQ	10	Unit vector and direction	Vector of magnitude 3 equally inclined to x,y axes and perpendicular to z axis	numerical	N			
+2026	main	65/2/1	text	15	A	1	MCQ	11	Direction cosines	Direction cosines of line given by 2x-1 = 1-y = -z type equations	numerical	N			
+2026	main	65/2/1	text	16	A	1	MCQ	12	LPP terminology	Name of linear function maximised or minimised in an LPP	recall	N			
+2026	main	65/2/1	text	17	A	1	MCQ	12	LPP constraints from figure	Choose non-trivial constraints for shown feasible region (x+y, x+3y bounds)	conceptual	N			figure not in text
+2026	main	65/2/1	text	18	A	1	MCQ	13	Conditional probability	P(A'/B) in terms of P(A/B) for events A and B	conceptual	N			
+2026	main	65/2/1	text	19	A	1	AR	10	Dot and cross product identity	Assertion mod(axb)^2+(a.b)^2 = mod a^2 mod b^2; reason with tan of angle	conceptual	N			
+2026	main	65/2/1	text	20	A	1	AR	11	Direction cosines of a line	Can a line have direction cosines <1,1,1>; reason cos theta=1 possible	conceptual	N			
+2026	main	65/2/1	text	21	B	2	VSA	1	Onto function	a) is f(x)=(x-2)/(x-3) on R minus 3 onto	conceptual	Y	1	One-one function	OR: f(x,y)=(2y,3x) on ZxZ injective or not
+2026	main	65/2/1	text	22	B	2	VSA	5	Parametric differentiation	x=a sin^3 t, y=b cos^3 t; dy/dx at t=pi/4	numerical	N			
+2026	main	65/2/1	text	23	B	2	VSA	6	Absolute maximum	a) absolute max of cos x + sin^2 x on [0,pi]	numerical	Y	6	Rate of change hemisphere	OR: volume of hemisphere grows uniformly; prove surface area varies inversely as radius
+2026	main	65/2/1	text	24	B	2	VSA	10	Median of triangle vectors	AB=j+k, AC=3i-j+4k; prove median AD = (AB+AC)/2 and find its length	derivation	N			
+2026	main	65/2/1	text	25	B	2	VSA	11	Point on a line	Point on given vector line with coordinate sum 3	numerical	N			
+2026	main	65/2/1	text	26	C	3	SA	7	Integration algebraic root	Integral of (x+2) over root of 9x - x^2 type	numerical	N			integrand partly garbled
+2026	main	65/2/1	text	27	C	3	SA	7	Integral trig substitution	a) definite integral 5pi/12 to pi/12 of 1/(1+cot x) type	numerical	Y	7	Integral of modulus trig	OR: integral of sin mod x + cos mod x over symmetric interval -pi/6 to pi/6 type; limits garbled
+2026	main	65/2/1	text	28	C	3	SA	7	Integration exponential	dF/dx = 1/(e^x+1) type; find F with F(0)=log(1/2)	numerical	N			
+2026	main	65/2/1	text	29	C	3	SA	9	Homogeneous differential equation	a) x dy/dx = y - x sin^2(y/x) with y(1)=pi/6	numerical	Y	9	Linear differential equation	OR: general solution of y log y dx + (x - log y) dy type linear in x; equation partly garbled
+2026	main	65/2/1	text	30	C	3	SA	12	LPP graphical	Maximise 10500x+9000y with x+y<=50, 2x+y<=80, x,y>=0	numerical	N			
+2026	main	65/2/1	text	31	C	3	SA	13	Binomial probability	a) sniper hit prob three times miss prob; two shots; P(hit), P(at least one miss)	numerical	Y	13	Conditional probability	OR: Mother, Father, Son line up; E son at end, F father middle; P(E given F)
+2026	main	65/2/1	text	32	D	5	LA	4	Inverse and linear equations	a) given P and Q find (QP) inverse; solve x-y=3,2x+3y+4z=17,y+2z=7	numerical	Y	4	Determinant in terms of variables	OR: evaluate 3x3 determinant in x,y,z; if zero show sum of reciprocals = -1; also 3 for part a
+2026	main	65/2/1	text	33	D	5	LA	6	Increasing decreasing intervals	a) intervals where f(x)=cot^-1(sin x+cos x) on (0,pi) increases/decreases	numerical	Y	6	Optimization cylinder volume	OR: rectangle perimeter 36 cm revolved to give max cylinder; find dimensions
+2026	main	65/2/1	text	34	D	5	LA	2	Domain of inverse trig	Domain of cos^-1(x^2-1); x for given value; other branch range of cos^-1	conceptual	N			
+2026	main	65/2/1	text	35	D	5	LA	11	Intersection of lines	Line via A(1,2,3), B(5,8,11) meets given line; point of intersection and perpendicular line	numerical	N			
+2026	main	65/2/1	text	36	E	4	CASE	13	Bayes theorem smokers	50 smokers (30 male); lung trouble rates 170 and 120 per 1000; P(female), P(no trouble), reverse probability	numerical	Y	13	Bayes theorem smokers	OR part (iii)b: P(male given no lung problem)
+2026	main	65/2/1	text	37	E	4	CASE	8	Area of ellipse	Racing track around ellipse 9x^2+16y^2=144 with width 3 m; y as function, integrate, area inside excluding track OR triangle POQ area	numerical	Y	8	Area using integration triangle	OR part (iii)b: area of triangle POQ by integration
+2026	main	65/2/1	text	38	E	4	CASE	5	Continuity and differentiability	Piecewise track function f(x); find f for 0<x<3, f(4), test continuity at x=3 OR differentiability at 3	conceptual	Y	5	Differentiability at a point	OR part (iii)b: differentiability at x=3; piecewise definition lost in text
+2026	main	65/3/1	text	1	A	1	MCQ	2	Domain of inverse trig	Domain of cos^-1(2x-5)	recall	N			
+2026	main	65/3/1	text	2	A	1	MCQ	3	Inverse of matrix	A^2=4A+3I and A inverse = xA+yI; find x+y	numerical	N			
+2026	main	65/3/1	text	3	A	1	MCQ	3	Skew symmetric matrices	A, B skew symmetric same order; nature of AB+BA	conceptual	N			
+2026	main	65/3/1	text	4	A	1	MCQ	3	Order of matrix	Product of unknown A with a column gives a given 3x3 matrix; find order of A	conceptual	N			left factor garbled
+2026	main	65/3/1	text	5	A	1	MCQ	3	Idempotent matrix	A^2=A and (I-A)^3 = xA+I; find x	numerical	N			
+2026	main	65/3/1	text	6	A	1	MCQ	4	Adjoint and inverse determinant	B(adj B) diagonal given; find det of B inverse	numerical	N			
+2026	main	65/3/1	text	7	A	1	MCQ	5	Continuity at a point	Find k making piecewise function (x^2 sin(1/x), k(x+1)) continuous at 0	numerical	N			
+2026	main	65/3/1	text	8	A	1	MCQ	5	Derivative of inverse trig	If sin^-1 x = y then dy/dx	recall	N			
+2026	main	65/3/1	text	9	A	1	MCQ	6	Rate of change	Rate of change of sphere volume w.r.t. diameter at radius 5 cm	numerical	N			
+2026	main	65/3/1	text	10	A	1	MCQ	7	Integration of exponentials	Integral of 1/(2^x+2^-x)	numerical	N			
+2026	main	65/3/1	text	11	A	1	MCQ	7	Definite integral modulus	Integral of (1-mod x) from -1 to 1 expressed as which integral	conceptual	N			
+2026	main	65/3/1	text	12	A	1	MCQ	8	Area of circle region	Choose integral for shaded region of a circle of radius 3	conceptual	N			figure not in text
+2026	main	65/3/1	text	13	A	1	MCQ	9	Homogeneous differential equation	Which of four F(x,y) make dy/dx = F homogeneous	conceptual	N			
+2026	main	65/3/1	text	14	A	1	MCQ	10	Vector inequalities	Which statement always true for vectors a,b (dot, triangle inequality, cross)	conceptual	N			
+2026	main	65/3/1	text	15	A	1	MCQ	10	Dot product of vectors	(a+b).(a-b)=198 and mod a = 10 mod b; find magnitudes	numerical	N			
+2026	main	65/3/1	text	16	A	1	MCQ	11	Angle between lines	Formula for acute angle between lines in direction cosines	recall	N			
+2026	main	65/3/1	text	17	A	1	MCQ	11	Parallel lines	Direction ratios <12,-3,9> and <4,q,-p> parallel; find p,q	numerical	N			
+2026	main	65/3/1	text	18	A	1	MCQ	13	Independent events	P(E)=3/10, P(E and F)=1/2... independent; find P(E given F) minus P(F given E)	numerical	N			probability values partly garbled
+2026	main	65/3/1	text	19	A	1	AR	9	Variable separable DE	dy/dx=e^(x+y); is e^x+e^-y=-2 a particular solution	conceptual	N			
+2026	main	65/3/1	text	20	A	1	AR	10	Collinear vectors	Assertion a and -2a collinear; reason a.(-2a)=0	conceptual	N			
+2026	main	65/3/1	text	21	B	2	VSA	5	Parametric differentiation	x=t+1/t, y=t-1/t; dy/dx at t=2	numerical	N			
+2026	main	65/3/1	text	22	B	2	VSA	6	Increasing function interval	Sub-intervals of (0,pi/2) where f(x)=tan x - 4x increases	numerical	N			
+2026	main	65/3/1	text	23	B	2	VSA	2	Composite inverse trig	a) value of sin of cot^-1 of 2 cos(tan^-1 1) type	numerical	Y	1	Symmetric relation and closure	OR: R={(1,1),(3,3),(1,2)} on {1,2,3}; symmetric? smallest R1 making R union R1 equivalence
+2026	main	65/3/1	text	24	B	2	VSA	10	Angle between unit vectors	Unit vectors with mod(a+2b)=mod(2a-b); angle between them	numerical	N			
+2026	main	65/3/1	text	25	B	2	VSA	11	Perpendicular lines	a) lines in symmetric form perpendicular; find p	numerical	Y	11	Line perpendicular to two lines	OR: vector equation of line through origin perpendicular to two given lines
+2026	main	65/3/1	text	26	C	3	SA	7	Integration by substitution	a) integral of 1/(x^(1/2)+x^(1/3))	numerical	Y	7	Integration inverse trig	OR: integral of tan^-1 sqrt((1-x)/(1+x))
+2026	main	65/3/1	text	27	C	3	SA	7	Definite integral King property	Integral 0 to pi/2 of sin^2026 x /(sin^2026 x + cos^2026 x)	numerical	N			
+2026	main	65/3/1	text	28	C	3	SA	7	Integration partial fractions	a) integral cos x/((2+sin x)(4+sin x))	numerical	Y	7	Integration completing square	OR: integral (x+3)/(x^2+4x+5)
+2026	main	65/3/1	text	29	C	3	SA	9	Homogeneous differential equation	a) general solution of 2x^2 dy/dx = y^2+2xy	numerical	Y	9	Variable separable DE particular	OR: (x+1)dy/dx = 2e^-y - 1, y=0 at x=0
+2026	main	65/3/1	text	30	C	3	SA	5	Logarithmic differentiation	If (sin x)^y = y^(cos x) find dy/dx	numerical	N			
+2026	main	65/3/1	text	31	C	3	SA	13	Binomial probability	Robotic knee surgery 90% success, three patients; P(exactly one success), P(at most two)	numerical	N			
+2026	main	65/3/1	text	32	D	5	LA	1	One-one onto functions	Show f(x)=x/(1+x^2) on R is one-one but not onto	derivation	N			function symbol partly lost
+2026	main	65/3/1	text	33	D	5	LA	12	LPP graphical	Maximise 600x+400y with x+2y<=12, 4x+5y>=20, 2x+y<=12	numerical	N			inequality signs lost in text
+2026	main	65/3/1	text	34	D	5	LA	4	Matrix method linear equations	a) 60 vouchers of 1000 and 500; two-variable system solved by matrix method	numerical	Y	3	Matrix multiplication	OR: find S so that PQ - RS is null matrix
+2026	main	65/3/1	text	35	D	5	LA	11	Intersection of lines	a) vector form of two lines and check intersection	numerical	Y	11	Distance between parallel lines	OR: square with opposite sides on given lines; area and value of p for third direction ratio
+2026	main	65/3/1	text	36	E	4	CASE	6	Optimization ladders	Poles 22 m and 16 m across 20 m road; l1+l2 as function of x; minimise l1^2+l2^2 OR equal poles	numerical	Y	6	Optimization ladders	OR part (iii)b: both poles 16 m, find distance for minimum sum of squares
+2026	main	65/3/1	text	37	E	4	CASE	13	Bayes theorem dropouts	40% dropouts qualify 5%, regular qualify 10%; P(regular), P(not qualify), reverse probability	numerical	Y	13	Bayes theorem dropouts	OR part (iii)b: P(regular given not qualified)
+2026	main	65/3/1	text	38	E	4	CASE	8	Area using integration	Triangle park A(0,4),B(-2,0),C(3,0); line equations AB, AC; area of OAC OR AOB	numerical	Y	8	Area using integration	OR part (iii)b: area of region AOB
+2026	main	65/4/1	text	1	A	1	MCQ	2	Graphs of inverse trig functions	Identify which inverse trig function a shown graph represents	recall	N			graph not in text
+2026	main	65/4/1	text	2	A	1	MCQ	3	Construction of matrix	2x2 matrix with a_ij = (i-3j)^2/2 type; identify matrix	numerical	N			entries garbled
+2026	main	65/4/1	text	3	A	1	MCQ	2	Principal value inverse trig	PV of sec^-1(2/root3) + 2 cosec^-1(-2) type	numerical	N			constants garbled
+2026	main	65/4/1	text	4	A	1	MCQ	4	Collinearity of points	Points (2,3),(0,4),(p,2) collinear; find p	numerical	N			determinant area method for 2D points assumed
+2026	main	65/4/1	text	5	A	1	MCQ	5	Derivative of exponential tower	Differentiate e^(e^x) with respect to x	numerical	N			
+2026	main	65/4/1	text	6	A	1	MCQ	6	Rate of change	Sphere volume changes at same rate as radius; find surface area	numerical	N			
+2026	main	65/4/1	text	7	A	1	MCQ	5	Continuity at a point	f(x)=sin x/x + cos x for x not 0, k at 0; find k for continuity	numerical	N			
+2026	main	65/4/1	text	8	A	1	MCQ	5	Differentiability greatest integer	Greatest integer function on (0,3): number of non-differentiable points	conceptual	N			
+2026	main	65/4/1	text	9	A	1	MCQ	7	Integration inverse trig form	Integral of 1/root(25-16x^2)	numerical	N			
+2026	main	65/4/1	text	10	A	1	MCQ	7	Definite integral exponential	Integral 0 to 1 of 1/(e^x+e^-x) equals tan^-1 e + k; find k	numerical	N			
+2026	main	65/4/1	text	11	A	1	MCQ	8	Area under curve	Area bounded by a line/curve y=x type and x-axis between 0 and 2	numerical	N			curve expression partly lost
+2026	main	65/4/1	text	12	A	1	MCQ	9	Order and degree	Product of order and degree of DE with (1+(dy/dx)^3) = (d3y/dx3)^2	numerical	N			
+2026	main	65/4/1	text	13	A	1	MCQ	9	Linear differential equation	Which of four equations is not linear DE	conceptual	N			
+2026	main	65/4/1	text	14	A	1	MCQ	12	Feasible region	Region of 3x+y>=3, 2x-y<=-5, x,y>=0 bounded or unbounded and quadrant	conceptual	N			
+2026	main	65/4/1	text	15	A	1	MCQ	12	LPP optimal on segment	All points on segment AB give maximum Z=px+qy; relation between p and q	conceptual	N			figure not in text
+2026	main	65/4/1	text	16	A	1	MCQ	10	Cross product vectors	Cross product of 3i-2j+5k and 4i+pj+qk is zero; find p,q	numerical	N			
+2026	main	65/4/1	text	17	A	1	MCQ	10	Area of triangle vectors	Area of triangle with A(0,1,1), B(2,0,-1), C(1,0,3)	numerical	N			
+2026	main	65/4/1	text	18	A	1	MCQ	13	Binomial probability	Box 4 red,5 blue,1 green; three draws with replacement; P(at least one red)	numerical	N			
+2026	main	65/4/1	text	19	A	1	AR	3	Matrix multiplication properties	AB need not equal BA; diagonal matrices commute	conceptual	N			
+2026	main	65/4/1	text	20	A	1	AR	1	One-one onto functions	f(x)=x^3+2 on N one-one but not onto; reason about preimage	conceptual	N			
+2026	main	65/4/1	text	21	B	2	VSA	2	Simplify inverse trig sum	Evaluate sum of tan^-1(-1/3)+cot^-1(1/3)+tan^-1(sin^-1(-1/2))+tan^-1(tan(2pi/3))	numerical	N			
+2026	main	65/4/1	text	22	B	2	VSA	5	Continuity at a point	a) show piecewise cos x/(pi-2x)-type function continuous at pi/2	numerical	Y	5	Differentiability at a point	OR: piecewise f(x)=x-1 (x<=2), 2x-3 (x>2); differentiable at 2?
+2026	main	65/4/1	text	23	B	2	VSA	6	Increasing function interval	Values of x for which f(x)=x^x, x>0 is increasing	numerical	N			
+2026	main	65/4/1	text	24	B	2	VSA	10	Position vectors triangle	A(3i+j), B(5i+6j-3k), C(4j); show triangle is isosceles	derivation	N			
+2026	main	65/4/1	text	25	B	2	VSA	10	Vector perpendicular to two vectors	a) vector of length 5 perpendicular to two rod vectors	numerical	Y	10	Direction cosines of unit vector	OR: unit vector at pi/4 with x, pi/3 with y, acute angle with z; find angle and components
+2026	main	65/4/1	text	26	C	3	SA	1	One-one onto functions	a) f(x)=(x-2)/(x-3) from R-{3} to R-{1}; one-one and onto	conceptual	Y	1	Equivalence relation	OR: R on Z with (x-y) divisible by n; equivalence relation
+2026	main	65/4/1	text	27	C	3	SA	3	Matrix polynomial	For given 3x3 matrix compute A^2 - 7A + 10I	numerical	N			
+2026	main	65/4/1	text	28	C	3	SA	5	Logarithmic differentiation	a) if x^y = e^(x-y) find dy/dx	numerical	Y	5	Differentiation w.r.t. function	OR: differentiate tan^-1 of root ratio of (1+x^2),(1-x^2) w.r.t. cos^-1 x^2
+2026	main	65/4/1	text	29	C	3	SA	12	LPP graphical	Maximise 200x+120y with x+y<=300, 3x+y<=600, x-y>=-100, x,y>=0	numerical	N			
+2026	main	65/4/1	text	30	C	3	SA	11	Point on a line at distance	a) point on a symmetric line at distance 2 from (1,2,3)	numerical	Y	11	Shortest distance between lines	OR: shortest distance between two skew lines in vector form
+2026	main	65/4/1	text	31	C	3	SA	13	Total probability	Debate prob 1/2-type, quiz otherwise; teams A (4G,6B), B (7G,3B); P(one girl one boy among two chosen)	numerical	N			probabilities of debate/quiz garbled
+2026	main	65/4/1	text	32	D	5	LA	7	Integration partial fractions	a) integral of x/((x-1)(x^2+4))	numerical	Y	7	Definite integral by parts	OR: integral 0 to 1 of x tan^-1 x /(1+x^2)^(3/2)
+2026	main	65/4/1	text	33	D	5	LA	8	Area of modulus curve	Area enclosed by y=modulus of (x-6), x-axis, between x=4 and x=8	numerical	N			
+2026	main	65/4/1	text	34	D	5	LA	9	Linear differential equation	a) solve y e^y dx = (y^3+2x e^y) dy, y(0)=1	numerical	Y	9	Homogeneous differential equation	OR: general solution of (x^3-3xy^2)dx=(y^3-3x^2y)dy
+2026	main	65/4/1	text	35	D	5	LA	11	Point of intersection of lines	Line through intersection of two lines, parallel to 3i+2j-8k; vector and cartesian forms	numerical	N			
+2026	main	65/4/1	text	36	E	4	CASE	6	Related rates cone	Conical cup 15 cm deep radius 5 cm; juice poured 0.1 cm3/s; relation h,r, level rate, surface area rate OR wetted area rate	numerical	Y	6	Related rates cone	OR part (iii)b: rate of wetted surface area increase
+2026	main	65/4/1	text	37	E	4	CASE	4	Matrix equation system	Cuboid box dimensions; form AX=B, inverse exists, find A inverse OR find A^2+7I	numerical	Y	4	Matrix polynomial	OR part (iii)b: find A^2+7I; also 3
+2026	main	65/4/1	text	38	E	4	CASE	13	Total probability and Bayes	Three boxes of caps; P(red), P(box II given green)	numerical	N			
+2026	main	65/5/1	text	1	A	1	MCQ	3	Matrix as identity square	Matrix with entries p,q,r,... satisfying A^2=I; relation among p,q,r	conceptual	N			matrix entries partly lost
+2026	main	65/5/1	text	2	A	1	MCQ	3	Idempotent matrix	A^2=A; value of (A-I)^3 - A	numerical	N			
+2026	main	65/5/1	text	3	A	1	MCQ	2	Principal value branches	Which principal value branch of an inverse trig function is wrongly stated	recall	N			
+2026	main	65/5/1	text	4	A	1	MCQ	3	Matrix addition	Given A and B with A+B+C=O; find C	numerical	N			matrix entries lost
+2026	main	65/5/1	text	5	A	1	MCQ	4	Adjoint properties	Non-singular A; which statement about adj A, its inverse and det A is not true	conceptual	N			
+2026	main	65/5/1	text	6	A	1	MCQ	5	Continuity at a point	Piecewise f continuous at x=-1; find k	numerical	N			function definition lost
+2026	main	65/5/1	text	7	A	1	MCQ	4	Area of triangle determinant	Triangle A(3,1),B(-2,1),C(0,k) with area 5; find k	numerical	N			
+2026	main	65/5/1	text	8	A	1	MCQ	5	Derivative of inverse trig	Derivative of cos^-1 expression for -pi<x<pi	numerical	N			expression lost
+2026	main	65/5/1	text	9	A	1	MCQ	6	Absolute minimum	Absolute min of f(x)=(x-2)^2+5 on [-3,2]	numerical	N			
+2026	main	65/5/1	text	10	A	1	MCQ	7	Integration of trig functions	Integral of a sec/trig expression; log of sec x +- tan x type	numerical	N			integrand lost in text
+2026	main	65/5/1	text	11	A	1	MCQ	7	Integration of rational function	Integral of 1/(x...) giving log answer; options log5, x^6	numerical	N			integrand lost in text
+2026	main	65/5/1	text	12	A	1	MCQ	8	Area under line	Ant on line y=2x-4; area bounded by axes and x=1	numerical	N			
+2026	main	65/5/1	text	13	A	1	MCQ	9	Order and degree	Order and degree of given DE; options order 3 degree 3 etc	numerical	N			equation lost
+2026	main	65/5/1	text	14	A	1	MCQ	9	Variable separable DE	General solution of dy/dx = e^(3x-y)	numerical	N			
+2026	main	65/5/1	text	15	A	1	MCQ	12	LPP corner point maximum	Corner points (0,0),(0,40),(20,40),(60,20),(60,0); max of Z=4x+3y	numerical	N			
+2026	main	65/5/1	text	16	A	1	MCQ	10	Position vector magnitude	Position vector of (24,n) has magnitude 25; find n	numerical	N			
+2026	main	65/5/1	text	17	A	1	MCQ	10	Perpendicular vectors	Vectors 3i+2j+lambda k and 2i-4j+5k as Red Cross strips (perpendicular); find lambda	numerical	N			
+2026	main	65/5/1	text	18	A	1	MCQ	13	Conditional probability	3P(A)=P(B)=... and P(A given B) given; find P(A and B)	numerical	N			values partly lost
+2026	main	65/5/1	text	19	A	1	AR	1	Equivalence relation	Relation R on {1,2,3} with (1,1),(1,2),(2,1),(2,2),(3,3) is equivalence; reason definition	conceptual	N			
+2026	main	65/5/1	text	20	A	1	AR	12	LPP multiple optimal points	Minimise x+2y with 2x+y>=3, x+2y>=6; minimum at infinitely many points	conceptual	N			
+2026	main	65/5/1	text	21	B	2	VSA	2	Composite inverse trig	Evaluate sin of tan^-1 of tan(3pi/4)	numerical	N			
+2026	main	65/5/1	text	22	B	2	VSA	5	Logarithmic differentiation	a) differentiate x^x with respect to x log x	numerical	Y	5	Second order derivative proof	OR: y=P cos ux + Q sin ux show y'' + u^2 y = 0
+2026	main	65/5/1	text	23	B	2	VSA	6	Increasing function	Values of x where f(x)=(x-3)/(x+1)-type function (x not -1) is increasing	numerical	N			function partly lost
+2026	main	65/5/1	text	24	B	2	VSA	10	Perpendicular vectors	a) three bee paths a,b,c; find lambda so a + lambda b perpendicular to c	numerical	Y	10	Area of triangle vectors	OR: AB=i+2j-k, AC=2i-3j; area of triangle ABC; part a final condition lost
+2026	main	65/5/1	text	25	B	2	VSA	11	Angle between lines	Angle between two lines given in symmetric form	numerical	N			second line not fully visible
+2026	main	65/5/1	text	26	C	3	SA	6	Related rates sphere	Balloon volume loss proportional to surface area; show radius decreases at constant rate	derivation	N			
+2026	main	65/5/1	text	27	C	3	SA	7	Integration by substitution	a) integral of (x - sin x)/(1 - cos x)	numerical	Y	7	Definite integral completing square	OR: integral of 1/(x^2+2x+3) from 0 to a upper limit; limits partly lost
+2026	main	65/5/1	text	28	C	3	SA	9	Linear differential equation	Solve (x+2y^3)dy = y dx	numerical	N			
+2026	main	65/5/1	text	29	C	3	SA	12	LPP graphical	Maximise 2x+3y with 2x+y<=1000, x+y<=800, x,y>=0 plus bound constraint	numerical	N			one constraint garbled
+2026	main	65/5/1	text	30	C	3	SA	10	Collinearity of vectors	a) toys A,B,C collinear with given position vectors; find a	numerical	Y	10	Unit vectors inequality	OR: a,b,c unit vectors prove sum of squared differences <= 9
+2026	main	65/5/1	text	31	C	3	SA	13	Conditional probability events	a) die rolled with events A,B,C; find P(A given C), P(C given A), P(A and B given C)	numerical	Y	13	Independent events	OR: two cards with replacement from 1 to 6; sum 10 and first not 4; independence
+2026	main	65/5/1	text	32	D	5	LA	4	Matrix method cost problem	Fruit prices: 4 apples+3 oranges+2 bananas cost 60 etc.; solve by matrix method	numerical	N			also 3; remaining equations lost
+2026	main	65/5/1	text	33	D	5	LA	5	Implicit differentiation proof	a) y sqrt(x^2+1)=log(sqrt(x^2+1)-x); show (x^2+1)dy/dx+xy+1=0	derivation	Y	5	Logarithmic differentiation	OR: differentiate x^cot x + (2x^2-3)^x type with respect to x; part b expression partly lost
+2026	main	65/5/1	text	34	D	5	LA	8	Area of ellipse	Sketch 100x^2+25y^2=2500 and find enclosed area by integration	numerical	N			
+2026	main	65/5/1	text	35	D	5	LA	11	Foot of perpendicular	a) foot and length of perpendicular from (0,2,3) to given line	numerical	Y	11	Shortest distance between lines	OR: find p if shortest distance between two vector lines is 3 units
+2026	main	65/5/1	text	36	E	4	CASE	1	Relations and functions case	Sustainability project; girls set A (4), boys set B (3); number of relations, injective check, equivalence of same-colony relation OR bijection claim	conceptual	Y	1	Bijective function	OR part (iii)b: verify whether any f from B to A is bijective
+2026	main	65/5/1	text	37	E	4	CASE	13	Bayes theorem vaccines	Vaccines A1,A2,A3 given to 25%,35%,other; protection 60%,55%,50%; P(infected on A2), P(protected), reverse probability	numerical	Y	13	Bayes theorem vaccines	OR part (iii)b: P(A3 given not infected)
+2026	main	65/5/1	text	38	E	4	CASE	6	Optimization cylinder	Open tumbler fixed surface area; dV/dr; relation between h and r for max volume	numerical	N			
+2026	compartment	65/7/1	text	1	A	1	MCQ	3	Trig matrix identity	A with cos and sin entries satisfying A + A transpose = I; find angle	numerical	N			matrix and expression partly lost
+2026	compartment	65/7/1	text	2	A	1	MCQ	3	Symmetric and skew symmetric	Which statement about A+A', AA', A-A' is not true	conceptual	N			
+2026	compartment	65/7/1	text	3	A	1	MCQ	4	Determinant equation	2x2 determinant equation with 3x and x+2 equal to given value; find x	numerical	N			determinant entries damaged
+2026	compartment	65/7/1	text	4	A	1	MCQ	2	Principal value inverse trig	Value of sin^-1 of a root-3 type expression	numerical	N			argument lost in text
+2026	compartment	65/7/1	text	5	A	1	MCQ	5	Continuity of modulus-type function	Which statement about continuity of f(x) built on x and its modulus is incorrect	conceptual	N			function definition lost
+2026	compartment	65/7/1	text	6	A	1	MCQ	6	Maximum of modulus function	f(x) = 5 minus mod(x+1); where is the maximum	conceptual	N			
+2026	compartment	65/7/1	text	7	A	1	MCQ	2	Principal value inverse trig	Evaluate tan^-1(root3) - sec^-1(-2)	numerical	N			
+2026	compartment	65/7/1	text	8	A	1	MCQ	4	Determinant properties	A, B order 3 with det A=4, det B=7; find det of 2AB	numerical	N			
+2026	compartment	65/7/1	text	9	A	1	MCQ	3	Matrix multiplication	A 2x3 and B 3x? product; find entry C12	numerical	N			matrices partly lost
+2026	compartment	65/7/1	text	10	A	1	MCQ	5	Derivative of inverse trig	Differentiate cos^-1(e^x) with respect to x	numerical	N			
+2026	compartment	65/7/1	text	11	A	1	MCQ	6	Rate of change	Values of x where rate of increase of x^3-5x^2+6x-7 is thrice rate of x	numerical	N			
+2026	compartment	65/7/1	text	12	A	1	MCQ	7	Definite integral	Integral of 9x^2-4x-2k equals zero over limits; find k	numerical	N			limits lost
+2026	compartment	65/7/1	text	13	A	1	MCQ	7	Integration of simple functions	Integral of (1 - 1/x^2)-type expression; choose correct form	numerical	N			integrand partly lost
+2026	compartment	65/7/1	text	14	A	1	MCQ	5	Derivative of log tan	y = log tan x; dy/dx at a given x	numerical	N			point lost
+2026	compartment	65/7/1	text	15	A	1	MCQ	10	Perpendicular vectors	a=3i-2j+4k and b=lambda i + j perpendicular; find lambda	numerical	N			
+2026	compartment	65/7/1	text	16	A	1	MCQ	7	Definite integral logarithm	Integral from 3? to 4 of 1/(x-?) equals k log 3; find k	numerical	N			integrand and limits lost
+2026	compartment	65/7/1	text	17	A	1	MCQ	13	Independent events	Which statement about independent events A and B is not correct	conceptual	N			
+2026	compartment	65/7/1	text	18	A	1	MCQ	13	Independent events probability	P(A)=0.45 and P(A or B)=0.5 independent; find P(B)	numerical	N			
+2026	compartment	65/7/1	text	19	A	1	AR	1	Equivalence relation	R same pages and S maths books on library set; intersection equivalence relation; reason intersection of equivalence relations	conceptual	N			
+2026	compartment	65/7/1	text	20	A	1	AR	11	Collinearity of points	A(6,-7,0),B(16,-19,-4),C(1,-1,2) collinear; reason midpoint condition	conceptual	N			
+2026	compartment	65/7/1	text	21	B	2	VSA	3	Matrix equation	Solve matrix equation for x and y	numerical	N			matrix equation lost in text
+2026	compartment	65/7/1	text	22	B	2	VSA	5	Continuity of piecewise function	a) find a and b so piecewise function continuous	numerical	Y	5	Second order derivative proof	OR: 2y^3+y=2x show second derivative equals a stated multiple of y (expression partly lost)
+2026	compartment	65/7/1	text	23	B	2	VSA	1	Equivalence relation	Thumb pins; relation distance less than 3 cm; equivalence relation or not	conceptual	N			
+2026	compartment	65/7/1	text	24	B	2	VSA	12	Feasible region graph	Constraints 2x+y<=70, x+y<=40, x,y>=0; shade feasible region and give corner points	diagram/graph	N			
+2026	compartment	65/7/1	text	25	B	2	VSA	13	Probability without replacement	a) cards 1 to 22, two drawn together; both even	numerical	Y	13	Conditional probability	OR: given P(A), P(B), P(A and B) find P(A' given B); values lost
+2026	compartment	65/7/1	text	26	C	3	SA	1	Relation domain and range	a) relation on N; domain, range, equivalence check	conceptual	Y	1	Bijective function	OR: f(x)=2x^3-7 on R bijective or not
+2026	compartment	65/7/1	text	27	C	3	SA	5	Derivative of composite inverse trig	y = e^(cos^-1 sqrt(1-x^2)) type; differentiate and show relation dy/dx = y/...	derivation	N			expression partly lost
+2026	compartment	65/7/1	text	28	C	3	SA	6	Critical point	Find a and b if y=ax-b... has critical point at given point through (3,1)	numerical	N			function lost in text
+2026	compartment	65/7/1	text	29	C	3	SA	11	Line parallel to axis and shortest distance	a) line through (1,-1,2) parallel to x-axis; shortest distance to given line	numerical	Y	11	Perpendicular lines	OR: lines AC and BD of four given points; show perpendicular
+2026	compartment	65/7/1	text	30	C	3	SA	3	Symmetric and skew symmetric parts	a) express matrix as symmetric plus skew symmetric	numerical	Y	4	Matrix method linear equations	OR: lines 5x-7y-2=0, 7x-5y-3=0; intersection by matrix method; also ch11 for OR as lines
+2026	compartment	65/7/1	text	31	C	3	SA	12	LPP graphical	Minimise 4x+y subject to given constraints	numerical	N			constraints lost in text
+2026	compartment	65/7/1	text	32	D	5	LA	7	Definite integral evaluation	Evaluate a 5-mark integral (expression not recovered)	numerical	N			integrand lost in text; question type unclear
+2026	compartment	65/7/1	text	33	D	5	LA	8	Area between parabola and line	a) area bounded by y=x^2 and y=2	numerical	Y	8	Area of ellipse	OR: area by 9x^2+16y^2=144 between x=-2 and x=2
+2026	compartment	65/7/1	text	34	D	5	LA	9	Homogeneous differential equation	Solve x^2 dy + y(x+y) dx = 0 with y=1 at x=1	numerical	N			
+2026	compartment	65/7/1	text	35	D	5	LA	10	Mutually perpendicular vectors	a) three non-zero vectors with a x b = c and b x c = a style; show mutually perpendicular, projection	derivation	Y	10	Parallelogram vectors	OR: quadrilateral ABCD A(3,-1,2),B(6,-3,6),C(4,-3,1),D(1,-1,-3); show parallelogram, area; part a relations partly lost
+2026	compartment	65/7/1	text	36	E	4	CASE	11	Lines in pool case	Pool breadth line; path A parallel; find p; vector equation of B through (2,4,-1); foot of perpendicular OR distance to bird path	numerical	Y	11	Shortest distance between lines	OR part (iii)b: shortest distance between bird path and path A
+2026	compartment	65/7/1	text	37	E	4	CASE	6	Optimization window area	Window rectangle plus equilateral triangle, perimeter 18 m; area as function of x; max light OR perimeter if area 100	numerical	Y	6	Optimization window area	OR part (iii)b: perimeter in x when area 100 m2
+2026	compartment	65/7/1	text	38	E	4	CASE	13	Bayes theorem companies	Companies X,Y,Z selected with prob 1/?,2/?,4/?; poor quality 20,40,30 percent; P(X given strong), P(Y or Z given part falls)	numerical	N			selection probabilities partly lost
+2025	main	65/7/1	image	1	A	1	MCQ	2	Graphs of inverse trig functions	Identify which inverse trig function a shown S-shaped graph with asymptotes at plus and minus pi/2 represents	recall	N			
+2025	main	65/7/1	image	2	A	1	MCQ	2	Domain of inverse trig	Domain of cos^-1 x + sin x	recall	N			
+2025	main	65/7/1	image	3	A	1	MCQ	3	Counting matrices	Number of 3x3 matrices with each entry root2 or root3	numerical	N			
+2025	main	65/7/1	image	4	A	1	MCQ	3	Types of matrices	Diagonal matrix with root3, root2, root5; is it scalar, identity, null or symmetric	recall	N			
+2025	main	65/7/1	image	5	A	1	MCQ	4	Determinant properties	3x3 matrices with det A=3, det B=5; find det of 2AB	numerical	N			
+2025	main	65/7/1	image	6	A	1	MCQ	4	Adjoint determinant	Order 3 matrix with det A=5; find det of adj A	numerical	N			
+2025	main	65/7/1	image	7	A	1	MCQ	3	Equality of matrices	Matrix equality with 2x-1, 3x, y^2-1; find x-y	numerical	N			
+2025	main	65/7/1	image	8	A	1	MCQ	5	Continuity piecewise	f is 1, ax+b, 7 over three ranges; continuous on R; find a,b	numerical	N			
+2025	main	65/7/1	image	9	A	1	MCQ	5	Derivative of even function	f(x)=-2x^8; relation between f'(1/2) and f'(-1/2)	conceptual	N			
+2025	main	65/7/1	image	10	A	1	MCQ	6	Rate of change	Sphere diameter (5/2)(3x+1); rate of volume change wrt x at x=1	numerical	N			
+2025	main	65/7/1	image	11	A	1	MCQ	6	Increasing decreasing function	f(x)=2x - sin x on R; increasing, decreasing or has maximum	conceptual	N			
+2025	main	65/7/1	image	12	A	1	MCQ	7	Integration of exponential log form	Integral of (e^(9logx) - e^(8logx))/(e^(6logx) - e^(5logx))	numerical	N			
+2025	main	65/7/1	image	13	A	1	MCQ	7	Properties of definite integrals	Which of four definite integral properties is true	conceptual	N			
+2025	main	65/7/1	image	14	A	1	MCQ	7	Integration inverse trig form	Integral of e^x / root(4 - e^(2x))	numerical	N			
+2025	main	65/7/1	image	15	A	1	MCQ	10	Parallel vectors	Ropes along 3i+15j+6k and 2i+10j+lambda k parallel; find lambda	numerical	N			
+2025	main	65/7/1	image	16	A	1	MCQ	10	Vector sum and difference magnitude	Given modulus a+b equals modulus a-b, the vectors are orthogonal, parallel, unit or collinear	conceptual	N			
+2025	main	65/7/1	image	17	A	1	MCQ	13	Conditional probability	P(A)=1/7, P(B)=5/7, P(A and B)=4/7; find P(A' given B)	numerical	N			
+2025	main	65/7/1	image	18	A	1	MCQ	13	Independent events probability	Coin toss and card draw; head and face card	numerical	N			
+2025	main	65/7/1	image	19	A	1	AR	5	Continuity at a point	x sin(1/x) piecewise continuous at 0; reason about sin(1/x) bounded	conceptual	N			
+2025	main	65/7/1	image	20	A	1	AR	2	Domain and range inverse trig	Set of values of sec^-1(root3/2) is null set; sec^-1 defined for R minus (-1,1)	conceptual	N			
+2025	main	65/7/1	image	21	B	2	VSA	1	One-one onto functions	f(x)=(x-2)/(x-3) from R-{3} to R-{1}; discuss bijectivity	conceptual	N			
+2025	main	65/7/1	image	22	B	2	VSA	3	Matrix polynomial	A=[[2,3],[-1,2]]; show A^2-4A+7I=0	derivation	N			
+2025	main	65/7/1	image	23	B	2	VSA	5	Derivative of power functions	a) differentiate 5^x / x^5 with respect to x	numerical	Y	5	Implicit differentiation	OR: -2x^2-5xy+y^3=76 find dy/dx
+2025	main	65/7/1	image	24	B	2	VSA	12	Feasible region graph	Maximise 5x+4y subject to 3x+y<=6, x<=1, x,y>=0; draw and shade region, mark corner points	diagram/graph	N			
+2025	main	65/7/1	image	25	B	2	VSA	13	Probability distribution mean	a) 10 blocks marked 0,1,2,3 in numbers 2,3,4,1; distribution of X and mean	numerical	Y	13	Probability of union	OR: village of 8000, 3000 work outside, 4000 women, 30% women work out; P(woman or works outside)
+2025	main	65/7/1	image	26	C	3	SA	1	One-one onto functions	a) show f(x)=4x^3-5 on R is one-one and onto	derivation	Y	1	Equivalence relation	OR: relation xy is a square on N; equivalence or not
+2025	main	65/7/1	image	27	C	3	SA	4	Matrix method linear equations	a) lines 2x+5y-1=0, 3x+2y-7=0; common point by matrix method	numerical	Y	3	Matrix multiplication application	OR: book sales over two days with prices; total sale by matrix method and profit given cost 35000
+2025	main	65/7/1	image	28	C	3	SA	5	Chain rule differentiation	Differentiate sqrt(log(sin(x^3/3 - 1)))	numerical	N			
+2025	main	65/7/1	image	29	C	3	SA	6	Maxima minima optimization	Among pairs of positive integers with product 289, find pair with least sum	numerical	N			
+2025	main	65/7/1	image	30	C	3	SA	12	LPP minimisation	Minimise 18x+10y with 4x+y>=20, 2x+3y>=30, x,y>=0	numerical	N			
+2025	main	65/7/1	image	31	C	3	SA	10	Unit vector and scalar product	a) a.(unit vector along b+c)=1 with a=i-j+2k, b=2i-4j+5k, c=lambda i-2j-3k; find lambda	numerical	Y	11	Shortest distance between lines	OR: shortest distance between two given parallel-direction vector lines
+2025	main	65/7/1	image	32	D	5	LA	7	Integration partial fractions	a) integral of (x^2+1)/((x^2+2)(2x^2+1))	numerical	Y	7	Definite integral King property	OR: integral 0 to pi of x tan x/(sec x + tan x)
+2025	main	65/7/1	image	33	D	5	LA	8	Area using integration	Circular table radius 8; scratch at pi/4 through origin; area in first quadrant between x-axis, line and circle	numerical	N			
+2025	main	65/7/1	image	34	D	5	LA	9	Linear differential equation	Solve dy/dx = cos x - 2y	numerical	N			
+2025	main	65/7/1	image	35	D	5	LA	11	Point on line at given distance	a) find Q on a line at distance 3 root2 from P(1,2,3)	numerical	Y	11	Image of a point in a line	OR: image of (-1,5,2) in given line and length joining point and image
+2025	main	65/7/1	image	36	E	4	CASE	10	Vectors triangle case	Friends A,B,C with OA=a, OB=b, OC=5a-2b; complete figure; AC, BC; angle and cross product given a.b=1 OR unit vector perpendicular to a+b and a-b	numerical	Y	10	Unit vector perpendicular to vectors	OR part (iii)b: unit vector perpendicular to a+b and a-b for given a,b
+2025	main	65/7/1	image	37	E	4	CASE	9	Differential equation camphor	Camphor tablet dV/dt=kS; order and degree; solve dr/dt=2k/3 with r(0)=5; find k and time for r=0 for given data	numerical	Y	9	Differential equation camphor	OR part (iii)b: r=1 mm at t=1 hr; find k and t
+2025	main	65/7/1	image	38	E	4	CASE	13	Total probability and Bayes	1000 people 700 healthy,200 average,100 poor; disease chances 25,35,50 percent; P(disease), P(A2 given no disease)	numerical	N			

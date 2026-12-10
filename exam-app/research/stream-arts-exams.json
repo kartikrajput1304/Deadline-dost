@@ -1,0 +1,701 @@
+{
+ "cats": {
+  "hum": [
+   "Arts, Humanities, Media & Law",
+   "admission"
+  ]
+ },
+ "exams": [
+  {
+   "id": "mhlaw5",
+   "kw": "mh cet law mhcet llb 5 year maharashtra lawyer ba llb mumbai pune",
+   "n": "MH CET Law (5-yr LLB)",
+   "c": "hum",
+   "st": "Any",
+   "by": "State CET Cell, Maharashtra",
+   "f": "5-year BA LLB / BBA LLB at govt and private law colleges in Maharashtra (via CAP)",
+   "el": "Class 12 any stream, 45% (42% OBC/VJNT/SBC, 40% SC/ST); Class 12 students can apply",
+   "d": 2,
+   "r": 4,
+   "w": "Cheap route to Mumbai/Pune law colleges; two attempts in 2027",
+   "u": "https://cetcell.mahacet.org",
+   "ev": [
+    [
+     "form",
+     "2027-01-05",
+     "2027-03-15",
+     "Expected: Jan - Mar 2027 (2026: closed 15 Mar after extension)",
+     "e"
+    ],
+    [
+     "exam1",
+     "2027-03-28",
+     "2027-03-29",
+     "Attempt 1: 28-29 Mar 2027 (tentative)",
+     "r"
+    ],
+    [
+     "exam2",
+     "2027-05-24",
+     "2027-05-24",
+     "Attempt 2 (optional): 24 May 2027 (tentative)",
+     "r"
+    ]
+   ]
+  },
+  {
+   "id": "lawcet",
+   "kw": "ap lawcet ts lawcet tg lawcet llb 5 year andhra telangana law",
+   "n": "AP LAWCET / TS LAWCET (5-yr LLB)",
+   "c": "hum",
+   "st": "Any",
+   "by": "APSCHE (AP) / TGCHE via Osmania University (TS)",
+   "f": "5-year LLB in Andhra Pradesh and Telangana law colleges",
+   "el": "Class 12 any stream, 45% (42% BC/OBC, 40% SC/ST); Class 12 students can apply",
+   "d": 2,
+   "r": 3,
+   "w": "Main route to state law colleges in AP and Telangana; low fees",
+   "u": "https://lawcet.tgche.ac.in",
+   "ev": [
+    [
+     "form1",
+     "2027-02-12",
+     "2027-03-12",
+     "AP Expected: Feb - Mar 2027 (2026: 12 Feb - 12 Mar, late fee till 28 Mar)",
+     "e"
+    ],
+    [
+     "exam1",
+     "2027-05-04",
+     "",
+     "AP Expected: May 2027 (2026: 4 May)",
+     "e"
+    ],
+    [
+     "form2",
+     "2027-02-10",
+     "2027-04-10",
+     "TS Expected: Feb - Apr 2027 (2026: 10 Feb - 10 Apr, late fee till 13 May)",
+     "e"
+    ],
+    [
+     "exam2",
+     "2027-05-18",
+     "",
+     "TS Expected: May 2027 (2026: 18 May)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "slat",
+   "kw": "slat symbiosis law sls pune noida hyderabad nagpur ba llb bba llb set",
+   "n": "SLAT (Symbiosis)",
+   "c": "hum",
+   "st": "Any",
+   "by": "Symbiosis International (Deemed University)",
+   "f": "BA LLB, BBA LLB, BCom LLB at Symbiosis Law Schools Pune, Noida, Hyderabad, Nagpur",
+   "el": "Class 12 pass/appearing, 45% (40% SC/ST)",
+   "d": 3,
+   "r": 4,
+   "w": "Top private law school; best of 2 attempts",
+   "u": "https://www.slat-test.org",
+   "ev": [
+    [
+     "form",
+     "2026-08-21",
+     "2026-12-04",
+     "Registration: 21 Aug - 4 Dec 2026 (closed)",
+     "r"
+    ],
+    [
+     "exam1",
+     "2026-12-19",
+     "2026-12-19",
+     "SLAT 01: 19 Dec 2026",
+     "o"
+    ],
+    [
+     "exam2",
+     "2026-12-26",
+     "2026-12-26",
+     "SLAT 02: 26 Dec 2026 (result 12 Jan 2027)",
+     "o"
+    ]
+   ]
+  },
+  {
+   "id": "nlat",
+   "kw": "nmims lat nlat law ba llb bba llb kirit mehta mumbai",
+   "n": "NMIMS NLAT (Law)",
+   "c": "hum",
+   "st": "Any",
+   "by": "SVKM's NMIMS (Deemed University)",
+   "f": "BA LLB (Hons) / BBA LLB (Hons) at NMIMS law schools (Mumbai, Navi Mumbai, Bengaluru, Hyderabad, Indore, Chandigarh etc.)",
+   "el": "Class 12, 50% aggregate",
+   "d": 2,
+   "r": 3,
+   "w": "Private law school with 2 phases and retakes allowed",
+   "u": "https://law.nmims.edu",
+   "ev": [
+    [
+     "form1",
+     "2026-11-30",
+     "2027-02-15",
+     "Phase 1 registration: 30 Nov 2026 - 15 Feb 2027 (open now)",
+     "o"
+    ],
+    [
+     "exam1",
+     "2027-03-06",
+     "2027-03-26",
+     "Phase 1 tests: 6, 22, 26 Mar 2027",
+     "o"
+    ],
+    [
+     "form2",
+     "2027-02-16",
+     "2027-04-30",
+     "Phase 2 registration: 16 Feb - 30 Apr 2027",
+     "o"
+    ],
+    [
+     "exam2",
+     "2027-04-09",
+     "2027-05-17",
+     "Phase 2 tests: 9, 11, 14 Apr and 9, 15, 17 May 2027",
+     "o"
+    ]
+   ]
+  },
+  {
+   "id": "klee",
+   "kw": "klee kerala law entrance llb 5 year cee kerala",
+   "n": "Kerala KLEE (5-yr LLB)",
+   "c": "hum",
+   "st": "Any",
+   "by": "Commissioner for Entrance Examinations (CEE), Kerala",
+   "f": "Integrated 5-year LLB at govt and self-financing law colleges in Kerala",
+   "el": "Class 12, 45% (42% SEBC, 40% SC/ST)",
+   "d": 2,
+   "r": 3,
+   "w": "Route to Kerala govt law colleges",
+   "u": "https://cee.kerala.gov.in",
+   "ev": [
+    [
+     "form",
+     "2027-06-10",
+     "2027-06-17",
+     "Expected: Jun 2027 (2026: 10-17 Jun)",
+     "e"
+    ],
+    [
+     "exam",
+     "2027-06-28",
+     "",
+     "Expected: late Jun 2027 (2026: 28 Jun)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "jmi",
+   "kw": "jamia millia islamia jmi entrance ba hons english psychology economics history sociology mass media bfa fine arts ba llb delhi",
+   "n": "JMI Entrance (Jamia)",
+   "c": "hum",
+   "st": "Any",
+   "by": "Jamia Millia Islamia (Central University), New Delhi",
+   "f": "BA (Hons) English, History, Economics, Sociology, Psychology, Political Science, Social Work, Mass Media (Hindi); BFA (Applied Art, Painting, Sculpture, Art Education); BA LLB (Hons); 4-yr BA Multidisciplinary",
+   "el": "Class 12 pass. Most BA (Hons) and BFA: 50% (best 5 papers or in the subject). BA LLB: 50% in core subjects + English (2026 prospectus)",
+   "d": 3,
+   "r": 4,
+   "w": "Top central university (NIRF #4 university), low fees, own test separate from CUET",
+   "u": "https://admission.jmi.ac.in",
+   "ev": [
+    [
+     "form",
+     "2027-02-20",
+     "2027-03-25",
+     "Expected: Feb - Mar 2027 (2026: 20 Feb - 25 Mar)",
+     "e"
+    ],
+    [
+     "exam",
+     "2027-04-26",
+     "2027-06-05",
+     "Expected: late Apr - early Jun 2027, date depends on course (2026: English 26 Apr, Mass Media Hindi 9 May, Economics 2 Jun, BA LLB 4 Jun)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "amu",
+   "kw": "aligarh muslim university amu admission test ba hons ba llb law entrance aligarh",
+   "n": "AMU Admission Test",
+   "c": "hum",
+   "st": "Any",
+   "by": "Aligarh Muslim University (Controller of Examinations)",
+   "f": "BA (Hons) at Aligarh; BA LLB (Hons) at Aligarh, Malappuram and Murshidabad centres",
+   "el": "Class 12 pass (subject/percentage rules in AMU Guide to Admissions; 2027-28 guide not out)",
+   "d": 3,
+   "r": 4,
+   "w": "Central university with its own test, low fees; BA LLB without CLAT",
+   "u": "https://www.amucontrollerexams.com",
+   "ev": [
+    [
+     "form",
+     "2027-02-01",
+     "2027-02-28",
+     "Expected: Feb 2027 (2026: 1 - 28 Feb, late fee till 7 Mar)",
+     "e"
+    ],
+    [
+     "exam1",
+     "2027-04-12",
+     "2027-04-19",
+     "Expected: BA (Hons) test Apr 2027 (2026: 12 and 19 Apr)",
+     "e"
+    ],
+    [
+     "exam2",
+     "2027-04-26",
+     "",
+     "Expected: BA LLB test late Apr 2027 (2026: 26 Apr)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "set",
+   "kw": "symbiosis set general entrance scmc mass communication media bba liberal arts ssla pune",
+   "n": "SET (Symbiosis Entrance Test)",
+   "c": "hum",
+   "st": "Any",
+   "by": "Symbiosis International (Deemed University)",
+   "f": "BA Mass Communication and BBA Media Management at SCMC Pune; BA/BSc Liberal Arts at SSLA Pune; BBA, BCA etc. at other Symbiosis institutes",
+   "el": "Class 12 pass, 50% (45% SC/ST) for SCMC BA Mass Communication",
+   "d": 2,
+   "r": 4,
+   "w": "Gateway to top private media and liberal arts colleges in Pune; no negative marking",
+   "u": "https://www.set-test.org",
+   "ev": [
+    [
+     "form",
+     "2026-12-12",
+     "2027-04-15",
+     "Expected: opens mid-Dec 2026, closes mid-Apr 2027 (2026 cycle: opened 12 Dec 2025, closed 15 Apr 2026)",
+     "e"
+    ],
+    [
+     "exam1",
+     "2027-05-02",
+     "",
+     "Expected: SET Test 1, early May 2027 (2026: 2 May)",
+     "e"
+    ],
+    [
+     "exam2",
+     "2027-05-10",
+     "",
+     "Expected: SET Test 2, mid-May 2027 (2026: 10 May)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "christ",
+   "kw": "christ university bangalore entrance ba journalism media english psychology liberal arts political science",
+   "n": "CHRIST University Entrance Test",
+   "c": "hum",
+   "st": "Any",
+   "by": "CHRIST (Deemed to be University), Bengaluru",
+   "f": "BA Journalism & Digital Media, Media & Journalism, Communication & Media, English, Psychology, Liberal Arts, Political Science and more at Bengaluru, Delhi NCR, Pune Lavasa campuses",
+   "el": "Class 12 (or appearing); programme-wise rules on christuniversity.in",
+   "d": 2,
+   "r": 4,
+   "w": "Well-known private university for media, English and psychology",
+   "u": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
+   "ev": [
+    [
+     "form1",
+     "2026-10-15",
+     "2026-11-25",
+     "Session 1: 15 Oct - 25 Nov 2026 (closed)",
+     "o"
+    ],
+    [
+     "exam1",
+     "2026-12-05",
+     "",
+     "Session 1: test 5 Dec 2026 (held); interviews 11-13 Dec; final list 21 Dec 2026",
+     "o"
+    ],
+    [
+     "form2",
+     "",
+     "",
+     "Expected: later sessions if seats remain (2026 cycle had Session 2 and 3)",
+     "e"
+    ],
+    [
+     "exam2",
+     "2027-04-06",
+     "2027-05-07",
+     "Expected: Session 2 around Apr 2027 (2026: 6 Apr), Session 3 around May 2027 (2026: 7 May)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "xet",
+   "kw": "st xavier's college mumbai xet bmm ba mcj mass communication journalism entrance",
+   "n": "XET - St Xavier's Mumbai (BA MCJ / BMM)",
+   "c": "hum",
+   "st": "Any",
+   "by": "St. Xavier's College (Empowered Autonomous), Mumbai",
+   "f": "BA (Mass Communication & Journalism) / BMM (also BMS) at St Xavier's College, Mumbai",
+   "el": "Class 12 passed in first attempt; 2026 rule: born on or after 1 Jun 2004",
+   "d": 3,
+   "r": 4,
+   "w": "One of the best-known BMM courses in Mumbai; no negative marking",
+   "u": "https://xaviers.edu",
+   "ev": [
+    [
+     "form",
+     "2027-02-24",
+     "2027-04-17",
+     "Expected: late Feb - mid Apr 2027 (2026: 24 Feb - 17 Apr)",
+     "e"
+    ],
+    [
+     "exam",
+     "2027-05-01",
+     "2027-05-08",
+     "Expected: early May 2027 (2026: 2-3 May in other cities, 6-8 May in Mumbai)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "sxcmc",
+   "kw": "st xavier's college kolkata mass communication videography bsc admission test media",
+   "n": "St Xavier's Kolkata Mass Comm Test",
+   "c": "hum",
+   "st": "Any",
+   "by": "St. Xavier's College (Autonomous), Kolkata",
+   "f": "BSc Mass Communication & Videography at St Xavier's College, Park Street, Kolkata",
+   "el": "Class 12 pass (stream/percentage rule not found on page)",
+   "d": 2,
+   "r": 3,
+   "w": "Respected Kolkata college; test checks media sense and writing",
+   "u": "https://admissions.sxccal.edu",
+   "ev": [
+    [
+     "form",
+     "",
+     "",
+     "Expected: opens after Class 12 results, closes early Jun 2027 (2026: last date 3 Jun)",
+     "e"
+    ],
+    [
+     "exam",
+     "2027-06-06",
+     "",
+     "Expected: early Jun 2027 (2026: 6 Jun, 1-3 PM)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "ipucet",
+   "kw": "ggsipu ip university ipu cet bjmc ba jmc journalism mass communication delhi",
+   "n": "IPU CET (BA JMC / BJMC)",
+   "c": "hum",
+   "st": "Any",
+   "by": "Guru Gobind Singh Indraprastha University, Delhi",
+   "f": "BA (Journalism & Mass Communication) at GGSIPU-affiliated Delhi colleges (CUET is a second route)",
+   "el": "Class 12 pass (percentage rule in GGSIPU brochure; not verified)",
+   "d": 2,
+   "r": 3,
+   "w": "Many BJMC seats in Delhi colleges",
+   "u": "https://ipu.ac.in",
+   "ev": [
+    [
+     "form",
+     "2027-02-02",
+     "2027-03-31",
+     "Expected: Feb - Mar 2027 (2026: 2 Feb - 31 Mar, extended to 11 Apr)",
+     "e"
+    ],
+    [
+     "exam",
+     "2027-04-25",
+     "2027-05-17",
+     "Expected: late Apr - mid May 2027 (2026 CET window: 25 Apr - 17 May)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "aaccet",
+   "kw": "bfa fine arts applied art painting sculpture drawing maharashtra cet aac",
+   "n": "MAH-AAC-CET (BFA, Maharashtra)",
+   "c": "hum",
+   "st": "Any",
+   "by": "State CET Cell, Maharashtra (Fine Art Education)",
+   "f": "BFA (4-year) at government and private art colleges in Maharashtra via CET Cell CAP",
+   "el": "Class 12 any stream with English; 45% (40% reserved Maharashtra candidates) - per Careers360, verify in brochure",
+   "d": 2,
+   "r": 3,
+   "w": "Main route into Maharashtra's state BFA colleges",
+   "u": "https://cetcell.mahacet.org",
+   "ev": [
+    [
+     "form",
+     "2027-01-25",
+     "2027-03-05",
+     "Expected: late Jan - early Mar 2027 (2026: 29 Jan - 3 Mar)",
+     "e"
+    ],
+    [
+     "exam",
+     "2027-04-11",
+     "",
+     "11 Apr 2027 (tentative; reported from CET Cell's 16 Nov 2026 press release)",
+     "r"
+    ]
+   ]
+  },
+  {
+   "id": "ashoka",
+   "kw": "ashoka university liberal arts aptitude assessment aaa sonipat ba bsc",
+   "n": "Ashoka University UG (Ashoka Aptitude Assessment)",
+   "c": "hum",
+   "st": "Any",
+   "by": "Ashoka University, Sonipat",
+   "f": "4-year liberal arts BA/BSc (Hons) at Ashoka University",
+   "el": "Class 12 (any stream); application + essays + mandatory assessment in the same round",
+   "d": 3,
+   "r": 4,
+   "w": "Top private liberal arts university; need-based aid",
+   "u": "https://www.ashoka.edu.in/undergraduate-admissions-timelines",
+   "ev": [
+    [
+     "form1",
+     "",
+     "",
+     "Round 1: forms opened 7 Oct 2026 (early AMC round from 1 Sep), deadline 23 Nov 2026 (closed)",
+     "o"
+    ],
+    [
+     "exam1",
+     "2026-12-06",
+     "",
+     "Round 1 assessment: 6 Dec 2026 (held)",
+     "o"
+    ],
+    [
+     "form2",
+     "2026-11-24",
+     "2027-01-20",
+     "Round 2: apply by 20 Jan 2027",
+     "o"
+    ],
+    [
+     "exam2",
+     "2027-01-31",
+     "",
+     "Round 2 assessment: 31 Jan 2027",
+     "o"
+    ],
+    [
+     "form3",
+     "2027-01-21",
+     "2027-04-14",
+     "Round 3: apply by 14 Apr 2027",
+     "o"
+    ],
+    [
+     "exam3",
+     "2027-04-25",
+     "",
+     "Round 3 assessment: 25 Apr 2027",
+     "o"
+    ],
+    [
+     "form4",
+     "2027-04-15",
+     "2027-05-23",
+     "Round 4: apply by 23 May 2027 (may change)",
+     "o"
+    ],
+    [
+     "exam4",
+     "2027-05-30",
+     "",
+     "Round 4 assessment: 30 May 2027 (may change)",
+     "o"
+    ]
+   ]
+  },
+  {
+   "id": "flamefeat",
+   "kw": "flame university feat pune liberal arts ba bsc bba aptitude",
+   "n": "FLAME University FEAT (UG)",
+   "c": "hum",
+   "st": "Any",
+   "by": "FLAME University, Pune",
+   "f": "BA, BSc, BBA, BBA (CM) liberal education programmes at FLAME University",
+   "el": "Class 12 (any stream); FEAT or SAT/ACT/JEE Main score + essay + online interview",
+   "d": 2,
+   "r": 3,
+   "w": "Several test dates; FEAT optional with SAT/JEE score",
+   "u": "https://www.flame.edu.in/admissions/ug/admission-schedule",
+   "ev": [
+    [
+     "form1",
+     "",
+     "",
+     "Early Decision: apply by 29 Nov 2026 (closed)",
+     "o"
+    ],
+    [
+     "exam1",
+     "2026-12-04",
+     "2026-12-06",
+     "Early Decision FEAT: 4-6 Dec 2026 (held)",
+     "o"
+    ],
+    [
+     "form2",
+     "2026-11-30",
+     "2027-01-03",
+     "Cycle I: apply by 3 Jan 2027",
+     "o"
+    ],
+    [
+     "exam2",
+     "2027-01-08",
+     "2027-01-10",
+     "Cycle I FEAT: 8-10 Jan 2027",
+     "o"
+    ],
+    [
+     "form3",
+     "2027-01-04",
+     "2027-02-01",
+     "Cycle II: apply by 1 Feb 2027",
+     "o"
+    ],
+    [
+     "exam3",
+     "2027-02-05",
+     "2027-02-07",
+     "Cycle II FEAT: 5-7 Feb 2027",
+     "o"
+    ],
+    [
+     "form4",
+     "2027-02-02",
+     "2027-03-28",
+     "Cycle III: apply by 28 Mar 2027",
+     "o"
+    ],
+    [
+     "exam4",
+     "2027-04-02",
+     "2027-04-04",
+     "Cycle III FEAT: 2-4 Apr 2027",
+     "o"
+    ],
+    [
+     "form5",
+     "2027-03-29",
+     "2027-05-02",
+     "Cycle IV: apply by 2 May 2027",
+     "o"
+    ],
+    [
+     "exam5",
+     "2027-05-04",
+     "2027-05-07",
+     "Cycle IV FEAT: 4-7 May 2027 (same page also says 16-18 Apr; check)",
+     "o"
+    ]
+   ]
+  },
+  {
+   "id": "apunet",
+   "kw": "azim premji university net national entrance test ba bsc liberal arts bengaluru bhopal",
+   "n": "Azim Premji University UG (National Entrance Test)",
+   "c": "hum",
+   "st": "Any",
+   "by": "Azim Premji University",
+   "f": "4-year BA/BSc Honours (Economics, English, History, Media, PPE, Psychology, sciences etc.) at Bengaluru/Bhopal",
+   "el": "Class 12; NET or CUET-UG/SAT score (BSc also JEE Main/NEET etc.); then interview",
+   "d": 2,
+   "r": 4,
+   "w": "Low-cost test (Rs 500), strong need-based aid",
+   "u": "https://azimpremjiuniversity.edu.in/undergraduate/admissions-calendar",
+   "ev": [
+    [
+     "form1",
+     "",
+     "",
+     "Round 1: apply by 24 Nov 2026 (closed)",
+     "o"
+    ],
+    [
+     "exam1",
+     "2026-12-20",
+     "",
+     "Round 1 NET: 20 Dec 2026 (interviews 4-8 Jan 2027)",
+     "o"
+    ],
+    [
+     "form2",
+     "2026-11-25",
+     "2027-04-02",
+     "Round 2: apply by 2 Apr 2027",
+     "o"
+    ],
+    [
+     "exam2",
+     "2027-05-02",
+     "",
+     "Round 2 NET: 2 May 2027 (interviews 17-21 May)",
+     "o"
+    ]
+   ]
+  }
+ ],
+ "alsoFor": [
+  "cuet",
+  "clat",
+  "ailet",
+  "ipmat",
+  "jipmat",
+  "uceed",
+  "nid",
+  "nift",
+  "nchm",
+  "ncet",
+  "cafnd",
+  "nda",
+  "agclerk",
+  "aggd",
+  "chsl",
+  "steno",
+  "sscgd",
+  "sscmts",
+  "dpcons",
+  "ntpc",
+  "rrbd",
+  "capfhc",
+  "statepol",
+  "statessc",
+  "gds",
+  "agvayu",
+  "sscsel"
+ ]
+}

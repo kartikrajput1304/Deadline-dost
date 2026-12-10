@@ -1,0 +1,437 @@
+[
+ {
+  "id": "jeeadv",
+  "name": "JEE Advanced",
+  "official": "https://jeeadv.ac.in"
+ },
+ {
+  "id": "jeemain",
+  "name": "JEE Main (B.E./B.Tech)",
+  "official": "https://jeemain.nta.nic.in"
+ },
+ {
+  "id": "jeep2",
+  "name": "JEE Main Paper 2 (B.Arch/B.Plan)",
+  "official": "https://jeemain.nta.nic.in"
+ },
+ {
+  "id": "bitsat",
+  "name": "BITSAT",
+  "official": "https://admissions.bits-pilani.ac.in"
+ },
+ {
+  "id": "nata",
+  "name": "NATA",
+  "official": "https://www.nata.in"
+ },
+ {
+  "id": "mhtcet",
+  "name": "MHT CET",
+  "official": "https://cetcell.mahacet.org"
+ },
+ {
+  "id": "wbjee",
+  "name": "WBJEE",
+  "official": "https://wbjeeb.nic.in"
+ },
+ {
+  "id": "kcet",
+  "name": "KCET",
+  "official": "https://cetonline.karnataka.gov.in/kea"
+ },
+ {
+  "id": "eapcet",
+  "name": "AP EAPCET / TS EAPCET",
+  "official": "https://eapcet.tgche.ac.in"
+ },
+ {
+  "id": "statecet",
+  "name": "Other state CETs",
+  "official": ""
+ },
+ {
+  "id": "comedk",
+  "name": "COMEDK UGET",
+  "official": "https://www.comedk.org"
+ },
+ {
+  "id": "viteee",
+  "name": "VITEEE",
+  "official": "https://viteee.vit.ac.in"
+ },
+ {
+  "id": "met",
+  "name": "MET (Manipal)",
+  "official": "https://manipal.edu"
+ },
+ {
+  "id": "srmjeee",
+  "name": "SRMJEEE",
+  "official": "https://www.srmist.edu.in"
+ },
+ {
+  "id": "privengg",
+  "name": "Other private university exams",
+  "official": ""
+ },
+ {
+  "id": "imucet",
+  "name": "IMU CET",
+  "official": "https://www.imu.edu.in"
+ },
+ {
+  "id": "neet",
+  "name": "NEET-UG",
+  "official": "https://neet.nta.nic.in"
+ },
+ {
+  "id": "aiimsnur",
+  "name": "AIIMS B.Sc Nursing / Paramedical",
+  "official": "https://www.aiimsexams.ac.in"
+ },
+ {
+  "id": "statenur",
+  "name": "State nursing / paramedical tests",
+  "official": ""
+ },
+ {
+  "id": "pharm",
+  "name": "Pharmacy (via state CETs)",
+  "official": ""
+ },
+ {
+  "id": "iat",
+  "name": "IAT (IISER Aptitude Test)",
+  "official": "https://www.iiseradmission.in"
+ },
+ {
+  "id": "nest",
+  "name": "NEST",
+  "official": "https://www.nestexam.in"
+ },
+ {
+  "id": "isi",
+  "name": "ISI Admission Test",
+  "official": "https://www.isical.ac.in"
+ },
+ {
+  "id": "cmi",
+  "name": "CMI Entrance",
+  "official": "https://www.cmi.ac.in"
+ },
+ {
+  "id": "cuet",
+  "name": "CUET-UG",
+  "official": "https://cuet.nta.nic.in"
+ },
+ {
+  "id": "clat",
+  "name": "CLAT",
+  "official": "https://consortiumofnlus.ac.in"
+ },
+ {
+  "id": "ailet",
+  "name": "AILET",
+  "official": "https://nationallawuniversitydelhi.in"
+ },
+ {
+  "id": "ipmat",
+  "name": "IPMAT",
+  "official": "https://www.iimidr.ac.in"
+ },
+ {
+  "id": "jipmat",
+  "name": "JIPMAT",
+  "official": "https://exams.nta.nic.in/jipmat/"
+ },
+ {
+  "id": "uceed",
+  "name": "UCEED",
+  "official": "https://www.uceed.iitb.ac.in"
+ },
+ {
+  "id": "nid",
+  "name": "NID DAT",
+  "official": "https://admissions.nid.edu"
+ },
+ {
+  "id": "nift",
+  "name": "NIFT Entrance",
+  "official": "https://exams.nta.nic.in/niftee/"
+ },
+ {
+  "id": "nchm",
+  "name": "NCHM JEE",
+  "official": "https://exams.nta.nic.in/nchm-jee/"
+ },
+ {
+  "id": "ncet",
+  "name": "NCET (4-year ITEP)",
+  "official": "https://exams.nta.nic.in/ncet/"
+ },
+ {
+  "id": "cafnd",
+  "name": "ICAI CA Foundation",
+  "official": "https://www.icai.org"
+ },
+ {
+  "id": "igrua",
+  "name": "IGRUA / pilot training",
+  "official": "https://igrua.gov.in"
+ },
+ {
+  "id": "nda",
+  "name": "UPSC NDA & NA",
+  "official": "https://upsc.gov.in"
+ },
+ {
+  "id": "navybt",
+  "name": "Indian Navy 10+2 B.Tech Cadet Entry",
+  "official": "https://www.joinindiannavy.gov.in"
+ },
+ {
+  "id": "tes",
+  "name": "Army TES (10+2 Technical Entry)",
+  "official": "https://joinindianarmy.nic.in"
+ },
+ {
+  "id": "afmc",
+  "name": "AFMC MBBS",
+  "official": "https://afmc.nic.in"
+ },
+ {
+  "id": "mns",
+  "name": "Military Nursing Service B.Sc Nursing",
+  "official": "https://joinindianarmy.nic.in"
+ },
+ {
+  "id": "agvayu",
+  "name": "Agniveervayu (Air Force)",
+  "official": "https://iafrecruitment.edcil.co.in"
+ },
+ {
+  "id": "navyssr",
+  "name": "Navy Agniveer SSR",
+  "official": "https://www.joinindiannavy.gov.in"
+ },
+ {
+  "id": "agtech",
+  "name": "Army Agniveer (Technical)",
+  "official": "https://joinindianarmy.nic.in"
+ },
+ {
+  "id": "agclerk",
+  "name": "Army Agniveer (Clerk / Store Keeper)",
+  "official": "https://joinindianarmy.nic.in"
+ },
+ {
+  "id": "aggd",
+  "name": "Army Agniveer (General Duty)",
+  "official": "https://joinindianarmy.nic.in"
+ },
+ {
+  "id": "icgnav",
+  "name": "Coast Guard Navik (GD)",
+  "official": "https://joinindiancoastguard.cdac.in"
+ },
+ {
+  "id": "chsl",
+  "name": "SSC CHSL (10+2 level)",
+  "official": "https://ssc.gov.in"
+ },
+ {
+  "id": "steno",
+  "name": "SSC Stenographer Gr. C & D",
+  "official": "https://ssc.gov.in"
+ },
+ {
+  "id": "sscgd",
+  "name": "SSC GD Constable",
+  "official": "https://ssc.gov.in"
+ },
+ {
+  "id": "sscmts",
+  "name": "SSC MTS & Havaldar",
+  "official": "https://ssc.gov.in"
+ },
+ {
+  "id": "sscsel",
+  "name": "SSC Selection Post (12th level)",
+  "official": "https://ssc.gov.in"
+ },
+ {
+  "id": "dpcons",
+  "name": "Delhi Police Constable (Exe.)",
+  "official": "https://ssc.gov.in"
+ },
+ {
+  "id": "ntpc",
+  "name": "RRB NTPC (Undergraduate)",
+  "official": "https://www.rrbcdg.gov.in"
+ },
+ {
+  "id": "rrbd",
+  "name": "RRB Group D (Level 1)",
+  "official": "https://www.rrbcdg.gov.in"
+ },
+ {
+  "id": "rrbalp",
+  "name": "RRB ALP / Technician",
+  "official": "https://www.rrbcdg.gov.in"
+ },
+ {
+  "id": "cisffire",
+  "name": "CISF Constable / Fire",
+  "official": "https://cisfrectt.cisf.gov.in"
+ },
+ {
+  "id": "capfhc",
+  "name": "CAPF Head Constable (Ministerial)",
+  "official": ""
+ },
+ {
+  "id": "bsfro",
+  "name": "BSF / ITBP HC Radio Operator & RM",
+  "official": "https://rectt.bsf.gov.in"
+ },
+ {
+  "id": "statepol",
+  "name": "State Police Constable",
+  "official": ""
+ },
+ {
+  "id": "statessc",
+  "name": "State SSC / subordinate exams",
+  "official": ""
+ },
+ {
+  "id": "gds",
+  "name": "India Post GDS",
+  "official": "https://indiapostgdsonline.gov.in"
+ },
+ {
+  "id": "cseet",
+  "name": "ICSI CSEET (Company Secretary entry)",
+  "official": "https://www.icsi.edu"
+ },
+ {
+  "id": "cmafnd",
+  "name": "ICMAI CMA Foundation",
+  "official": "https://icmai.in"
+ },
+ {
+  "id": "acca",
+  "name": "ACCA (global accountancy)",
+  "official": "https://www.accaglobal.com/in/en/qualifications/glance/acca/minimum-entrance.html"
+ },
+ {
+  "id": "acet",
+  "name": "IAI ACET (Actuarial entrance)",
+  "official": "https://www.actuariesindia.org"
+ },
+ {
+  "id": "npat",
+  "name": "NMIMS NPAT",
+  "official": "https://npat.nmims.edu"
+ },
+ {
+  "id": "set",
+  "name": "Symbiosis SET",
+  "official": "https://www.set-test.org"
+ },
+ {
+  "id": "christ",
+  "name": "CHRIST University Entrance Test",
+  "official": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027"
+ },
+ {
+  "id": "ugat",
+  "name": "AIMA UGAT",
+  "official": "https://www.aima.in"
+ },
+ {
+  "id": "iimbdbe",
+  "name": "IIM Bangalore BBA (Digital Business & Entrepreneurship)",
+  "official": "https://dbe.iimb.ac.in"
+ },
+ {
+  "id": "iimkbms",
+  "name": "IIM Kozhikode BMS Aptitude Test",
+  "official": "https://www.iimk.ac.in/academic-programmes/BMS/bms-admission-overview"
+ },
+ {
+  "id": "ipucet",
+  "name": "GGSIPU CET (BBA / BMS / B.Com Hons / BJMC)",
+  "official": "https://ipu.ac.in"
+ },
+ {
+  "id": "mahbba",
+  "name": "MAH BBA/BMS/BBM/BCA CET",
+  "official": "https://cetcell.mahacet.org"
+ },
+ {
+  "id": "mhlaw5",
+  "name": "MH CET Law (5-yr LLB)",
+  "official": "https://cetcell.mahacet.org"
+ },
+ {
+  "id": "lawcet",
+  "name": "AP LAWCET / TS LAWCET (5-yr LLB)",
+  "official": "https://lawcet.tgche.ac.in"
+ },
+ {
+  "id": "slat",
+  "name": "SLAT (Symbiosis)",
+  "official": "https://www.slat-test.org"
+ },
+ {
+  "id": "nlat",
+  "name": "NMIMS NLAT (Law)",
+  "official": "https://law.nmims.edu"
+ },
+ {
+  "id": "klee",
+  "name": "Kerala KLEE (5-yr LLB)",
+  "official": "https://cee.kerala.gov.in"
+ },
+ {
+  "id": "jmi",
+  "name": "JMI Entrance (Jamia)",
+  "official": "https://admission.jmi.ac.in"
+ },
+ {
+  "id": "amu",
+  "name": "AMU Admission Test",
+  "official": "https://www.amucontrollerexams.com"
+ },
+ {
+  "id": "xet",
+  "name": "XET - St Xavier's Mumbai (BA MCJ / BMM)",
+  "official": "https://xaviers.edu"
+ },
+ {
+  "id": "sxcmc",
+  "name": "St Xavier's Kolkata Mass Comm Test",
+  "official": "https://admissions.sxccal.edu"
+ },
+ {
+  "id": "aaccet",
+  "name": "MAH-AAC-CET (BFA, Maharashtra)",
+  "official": "https://cetcell.mahacet.org"
+ },
+ {
+  "id": "ashoka",
+  "name": "Ashoka University UG (Ashoka Aptitude Assessment)",
+  "official": "https://www.ashoka.edu.in/undergraduate-admissions-timelines"
+ },
+ {
+  "id": "flamefeat",
+  "name": "FLAME University FEAT (UG)",
+  "official": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+ },
+ {
+  "id": "apunet",
+  "name": "Azim Premji University UG (National Entrance Test)",
+  "official": "https://azimpremjiuniversity.edu.in/undergraduate/admissions-calendar"
+ }
+]

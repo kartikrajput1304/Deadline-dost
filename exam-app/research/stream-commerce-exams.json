@@ -1,0 +1,494 @@
+{
+ "_note": "Class 12 COMMERCE additions for the 2026-27 cycle, researched 8 Dec 2026. Exam objects use the data.js format. Status: o = official page opened, r = reported by news/education site (or an official page seen only as a search snippet), e = expected from past years. d and r values are editorial. Per-date source URLs are in stream-commerce.md.",
+ "cats": {
+  "com": [
+   "Commerce, Finance & Management",
+   "admission"
+  ]
+ },
+ "exams": [
+  {
+   "id": "cseet",
+   "kw": "company secretary cs icsi commerce law compliance",
+   "n": "ICSI CSEET (Company Secretary entry)",
+   "c": "com",
+   "st": "Any",
+   "by": "ICSI",
+   "f": "Company Secretary course (CS Executive, then CS Professional)",
+   "el": "Class 12 passed or appearing; Indian nationals only; graduates exempt",
+   "d": 2,
+   "r": 3.5,
+   "w": "Corporate law & compliance career",
+   "u": "https://www.icsi.edu",
+   "ev": [
+    [
+     "form1",
+     "2026-11-16",
+     "2026-12-15",
+     "Feb 2027 session exam enrolment: 16 Nov – 15 Dec 2026 (late fee till 20 Dec); registration closed 31 Oct",
+     "r"
+    ],
+    [
+     "exam1",
+     "2027-02-01",
+     "2027-02-04",
+     "Feb 2027 session: 1–4 Feb 2027, offline, one paper a day",
+     "r"
+    ],
+    [
+     "form2",
+     "2026-11-01",
+     "2027-02-28",
+     "Jun 2027 session registration: 1 Nov 2026 – 28 Feb 2027 (then enrolment 16 Mar – 15 Apr 2027)",
+     "r"
+    ],
+    [
+     "exam2",
+     "2027-06-01",
+     "2027-06-07",
+     "Expected: Jun 2027 session, first week of June",
+     "e"
+    ],
+    [
+     "exam3",
+     "2027-10-01",
+     "2027-10-31",
+     "Expected: Oct 2027 session (dates not announced)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "cmafnd",
+   "kw": "cost accountant cma icmai accounts finance commerce",
+   "n": "ICMAI CMA Foundation",
+   "c": "com",
+   "st": "Any",
+   "by": "ICMAI (Institute of Cost Accountants of India)",
+   "f": "Cost & Management Accountancy course (Foundation, Intermediate, Final)",
+   "el": "Class 12 pass; no age limit",
+   "d": 2,
+   "r": 3.5,
+   "w": "Cost accounting & finance roles in industry and PSUs",
+   "u": "https://icmai.in",
+   "ev": [
+    [
+     "exam0",
+     "2026-12-13",
+     "2026-12-13",
+     "Dec 2026 term exam: 13 Dec 2026 (registration for this term has closed)",
+     "r"
+    ],
+    [
+     "form1",
+     "2026-08-01",
+     "2027-01-31",
+     "Jun 2027 term: register by 31 Jan 2027 (last year extended); exam form by 2nd week of Apr 2027",
+     "r"
+    ],
+    [
+     "exam1",
+     "2027-06-07",
+     "2027-06-14",
+     "Expected: Jun 2027 term exam, 2nd week of June (offline)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "acca",
+   "kw": "acca accountant global accounts finance commerce uk",
+   "n": "ACCA (global accountancy)",
+   "c": "com",
+   "st": "Any (English + Maths/Accounts)",
+   "by": "ACCA (UK)",
+   "f": "ACCA qualification: Applied Knowledge, Applied Skills, Strategic Professional",
+   "el": "12th with English and Maths or Accounts: 65% in at least 2 subjects, over 50% in others; no entrance test (otherwise via FIA, no minimum)",
+   "d": 2,
+   "r": 3,
+   "w": "Global accountancy credential; fees in GBP",
+   "u": "https://www.accaglobal.com/in/en/qualifications/glance/acca/minimum-entrance.html",
+   "ev": [
+    [
+     "form1",
+     "2026-11-10",
+     "2027-02-01",
+     "Mar 2027 session entry: 10 Nov 2026 – 1 Feb 2027 (late till 8 Feb)",
+     "o"
+    ],
+    [
+     "exam1",
+     "2027-03-01",
+     "2027-03-05",
+     "Mar 2027 session: 1–5 Mar 2027 (Applied Knowledge exams are on demand)",
+     "o"
+    ],
+    [
+     "exam2",
+     "2027-06-01",
+     "2027-06-15",
+     "Expected: Jun 2027 session (dates not yet on ACCA site)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "acet",
+   "kw": "actuary actuarial insurance maths statistics risk",
+   "n": "IAI ACET (Actuarial entrance)",
+   "c": "com",
+   "st": "Any (English needed)",
+   "by": "Institute of Actuaries of India",
+   "f": "Student membership of IAI: actuarial exams",
+   "el": "10+2 pass with English as a main subject",
+   "d": 2,
+   "r": 3.5,
+   "w": "Actuary: insurance & risk; very maths-heavy later exams",
+   "u": "https://www.actuariesindia.org",
+   "ev": [
+    [
+     "form1",
+     "2027-02-10",
+     "2027-05-14",
+     "Expected: Feb – May 2027 (2026: 10 Feb – 14 May)",
+     "e"
+    ],
+    [
+     "exam1",
+     "2027-06-12",
+     "2027-06-12",
+     "Expected: mid-Jun 2027 (2026: 13 Jun)",
+     "e"
+    ],
+    [
+     "form2",
+     "2027-07-28",
+     "2027-11-04",
+     "Expected: late Jul – early Nov 2027 (2026: 28 Jul – 4 Nov)",
+     "e"
+    ],
+    [
+     "exam2",
+     "2027-12-04",
+     "2027-12-04",
+     "Expected: early Dec 2027 (2026: 5 Dec)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "npat",
+   "kw": "nmims bba bcom management business mumbai",
+   "n": "NMIMS NPAT",
+   "c": "com",
+   "st": "Any",
+   "by": "SVKM's NMIMS",
+   "f": "BBA, B.Com (Hons), B.Sc Finance, BBA FinTech, BBA-MBA at 7 NMIMS campuses",
+   "el": "12th with 50%; Maths/Stats needed for Finance & FinTech; max age 25",
+   "ag": "up to 25",
+   "d": 2,
+   "r": 3.5,
+   "w": "Strong Mumbai brand; high fees",
+   "u": "https://npat.nmims.edu",
+   "ev": [
+    [
+     "form1",
+     "2026-11-30",
+     "2027-02-15",
+     "Phase 1 registration: 30 Nov 2026 – 15 Feb 2027",
+     "o"
+    ],
+    [
+     "exam1",
+     "2027-03-06",
+     "2027-03-26",
+     "Phase 1 tests: 6, 22, 26 Mar 2027",
+     "o"
+    ],
+    [
+     "form2",
+     "2027-02-16",
+     "2027-04-30",
+     "Phase 2 registration: 16 Feb – 30 Apr 2027",
+     "o"
+    ],
+    [
+     "exam2",
+     "2027-04-09",
+     "2027-05-17",
+     "Phase 2 tests: 9, 11, 14 Apr and 9, 15, 17 May 2027",
+     "o"
+    ]
+   ]
+  },
+  {
+   "id": "set",
+   "kw": "symbiosis bba management business pune",
+   "n": "Symbiosis SET",
+   "c": "com",
+   "st": "Any",
+   "by": "Symbiosis International University",
+   "f": "BBA and other UG programmes at Symbiosis institutes (e.g. SCMS Pune, Noida, Nagpur, Bengaluru, Hyderabad)",
+   "el": "12th with 50% (45% SC/ST)",
+   "d": 2,
+   "r": 3.5,
+   "w": "Well-known private BBA; up to two attempts",
+   "u": "https://www.set-test.org",
+   "ev": [
+    [
+     "form",
+     "2026-12-15",
+     "2027-04-15",
+     "Expected: Dec 2026 – mid-Apr 2027 (2026 closed 15 Apr)",
+     "e"
+    ],
+    [
+     "exam1",
+     "2027-05-01",
+     "2027-05-01",
+     "Expected: Test 1 early May 2027 (2026: 2 May)",
+     "e"
+    ],
+    [
+     "exam2",
+     "2027-05-09",
+     "2027-05-09",
+     "Expected: Test 2 ~a week later (2026: 10 May)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "christ",
+   "kw": "christ university bangalore bba bcom",
+   "n": "CHRIST University Entrance",
+   "c": "com",
+   "st": "Any",
+   "by": "CHRIST (Deemed to be University)",
+   "f": "BBA, B.Com variants, BBA LLB, BHM at CHRIST campuses",
+   "el": "+2 in any stream; can apply with Class 10 and 11 marks",
+   "d": 2,
+   "r": 3.5,
+   "w": "Popular Bengaluru college; test + writing + talk + interview",
+   "u": "https://christuniversity.in/admission/2027-ugpgsp",
+   "ev": [
+    [
+     "form1",
+     "2026-10-15",
+     "2026-11-25",
+     "Round 1: 15 Oct – 25 Nov 2026 (closed)",
+     "o"
+    ],
+    [
+     "exam1",
+     "2026-12-05",
+     "2026-12-05",
+     "Round 1 test: 5 Dec 2026; skill test, micro presentation & interview 11–13 Dec; list 21 Dec",
+     "o"
+    ],
+    [
+     "form2",
+     "",
+     "",
+     "Later rounds: not announced yet (last cycle had three)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "ugat",
+   "kw": "aima ugat bba bca bhm private college",
+   "n": "AIMA UGAT",
+   "c": "com",
+   "st": "Any",
+   "by": "All India Management Association",
+   "f": "BBA, BCA, BHM, B.Com, Integrated MBA at participating private colleges",
+   "el": "10+2 or appearing",
+   "d": 1,
+   "r": 2,
+   "w": "Screening test for many private colleges",
+   "u": "https://www.aima.in",
+   "ev": [
+    [
+     "form",
+     "2027-02-01",
+     "2027-06-05",
+     "Expected: Feb – early Jun 2027 (2026 closed 6 Jun)",
+     "e"
+    ],
+    [
+     "exam",
+     "2027-06-13",
+     "2027-06-13",
+     "Expected: mid-Jun 2027 (2026: 14 Jun)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "iimbdbe",
+   "kw": "iim bangalore bba online digital business entrepreneurship",
+   "n": "IIM Bangalore BBA (Digital Business & Entrepreneurship)",
+   "c": "com",
+   "st": "Any (Maths in Class 10)",
+   "by": "IIM Bangalore",
+   "f": "3-year online BBA (DBE); exams at centres; exit with certificate/diploma possible",
+   "el": "12th with 60% (55% SC/ST/PwD); Maths in Class 10; Indian nationals. Own test, or CUET General Test, or JEE Main score",
+   "d": 2,
+   "r": 3.5,
+   "w": "IIM degree, online; can be done alongside another course",
+   "u": "https://dbe.iimb.ac.in",
+   "ev": [
+    [
+     "form",
+     "2027-04-12",
+     "2027-06-30",
+     "Expected: mid-Apr – Jun 2027 (2026: 13 Apr – 30 Jun)",
+     "e"
+    ],
+    [
+     "exam",
+     "2027-07-25",
+     "2027-07-25",
+     "Expected: late Jul 2027 (2026: 26 Jul)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "iimkbms",
+   "kw": "iim kozhikode bms management business",
+   "n": "IIM Kozhikode BMS Aptitude Test",
+   "c": "com",
+   "st": "Any",
+   "by": "IIM Kozhikode",
+   "f": "Bachelor of Management Studies at IIM Kozhikode",
+   "el": "12th with 60%, any stream",
+   "d": 3,
+   "r": 4,
+   "w": "IIM undergraduate degree with its own test",
+   "u": "https://www.iimk.ac.in/academic-programmes/BMS/bms-admission-overview",
+   "ev": [
+    [
+     "form",
+     "2026-11-25",
+     "2027-02-20",
+     "Applications: 25 Nov 2026 – 20 Feb 2027",
+     "o"
+    ],
+    [
+     "exam",
+     "2027-04-11",
+     "2027-04-11",
+     "Test: 11 Apr 2027; result 25 Apr; interviews late May – early Jun",
+     "o"
+    ]
+   ]
+  },
+  {
+   "id": "ipucet",
+   "kw": "ipu ggsipu delhi bba bms bcom",
+   "n": "GGSIPU CET (BBA / BMS / B.Com Hons)",
+   "c": "com",
+   "st": "Any",
+   "by": "Guru Gobind Singh Indraprastha University",
+   "f": "BBA, BMS, B.Com (Hons), BBA-MBA at IPU and affiliated Delhi colleges (CET first, then CUET for leftover seats)",
+   "el": "12th pass (programme-wise rules in IPU brochure)",
+   "d": 2,
+   "r": 3,
+   "w": "Affordable Delhi colleges",
+   "u": "https://ipu.ac.in",
+   "ev": [
+    [
+     "form",
+     "2027-02-01",
+     "2027-04-15",
+     "Expected: Feb – mid-Apr 2027",
+     "e"
+    ],
+    [
+     "exam",
+     "2027-05-08",
+     "2027-05-09",
+     "Expected: May 2027 (2026: 9–10 May)",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "mahbba",
+   "kw": "maharashtra bba bms bbm bca cet mumbai pune",
+   "n": "MAH BBA/BMS/BBM/BCA CET",
+   "c": "com",
+   "st": "Any",
+   "by": "Maharashtra State CET Cell",
+   "f": "BBA, BMS, BBM, BCA, BHMCT at Maharashtra colleges",
+   "el": "12th pass, as per affiliating institution's rules",
+   "d": 1.5,
+   "r": 3,
+   "w": "Needed for BMS/BBA seats in Maharashtra",
+   "u": "https://cetcell.mahacet.org",
+   "ev": [
+    [
+     "form",
+     "2027-01-10",
+     "2027-03-25",
+     "Expected: Jan – Mar 2027 (2026 closed 25 Mar after extensions)",
+     "e"
+    ],
+    [
+     "exam1",
+     "2027-04-28",
+     "2027-04-30",
+     "Attempt 1: 28–30 Apr 2027 (tentative)",
+     "r"
+    ],
+    [
+     "exam2",
+     "2027-05-27",
+     "2027-05-28",
+     "Attempt 2: 27–28 May 2027 (tentative)",
+     "r"
+    ]
+   ]
+  }
+ ],
+ "alsoFor": [
+  "cuet",
+  "clat",
+  "ailet",
+  "ipmat",
+  "jipmat",
+  "uceed",
+  "nid",
+  "nift",
+  "nchm",
+  "ncet",
+  "cafnd",
+  "nda",
+  "agclerk",
+  "aggd",
+  "chsl",
+  "steno",
+  "sscgd",
+  "sscmts",
+  "sscsel",
+  "dpcons",
+  "ntpc",
+  "rrbd",
+  "capfhc",
+  "statepol",
+  "statessc",
+  "gds"
+ ],
+ "alsoForNotes": {
+  "cuet": "Commerce route: DU B.Com (Hons) takes Maths/Applied Maths OR Accountancy + language + two List B subjects; DU B.Com (programme) needs no Maths; DU BMS, BBA(FIA), BA (Hons) Business Economics need Maths/Applied Maths + General Aptitude Test. BHU B.Com (Hons) uses Accountancy, Business Studies and General Aptitude Test; age max 22. Sources: DU BOI 2026 https://www.du.ac.in/uploads/2026/06012026_BOI_UG_compressed.pdf ; BHU bulletin 2026 https://storage.bhu.ac.in/strapi-media/uploads/FINAL_DRAFT_BHU_UG_2026_Information_Bulletin_23032026_b86ed3fbb0.pdf",
+  "ipmat": "IPMAT Indore score is also used by IIM Ranchi, IIM Shillong (needs Maths/Applied Maths in 11-12), IIM Amritsar and IIM Sirmaur (BMS). IIFT Kakinada IPM reportedly too (unverified).",
+  "jipmat": "Covers IIM Bodh Gaya and IIM Jammu IPM.",
+  "cafnd": "Consider moving to the new 'com' category.",
+  "nda": "Army wing only (Navy/Air Force need PCM).",
+  "chsl": "Not the DEO posts that need Science + Maths.",
+  "nift": "B.Des only; B.FTech needs PCM.",
+  "sscsel": "Only the posts that do not require Science."
+ }
+}

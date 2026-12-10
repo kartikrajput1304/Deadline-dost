@@ -1,0 +1,811 @@
+{
+ "id": "history",
+ "name": "History",
+ "code": "027",
+ "syllabus": {
+  "label": "CBSE History syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/History_SrSec_2025-26.pdf"
+ },
+ "units": [
+  {
+   "id": "I",
+   "name": "Themes in Indian History Part I",
+   "ch": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 25.2,
+    "2024": 25,
+    "2025": 25,
+    "2026": 25
+   }
+  },
+  {
+   "id": "II",
+   "name": "Themes in Indian History Part II",
+   "ch": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 25,
+    "2024": 25,
+    "2025": 25,
+    "2026": 25
+   }
+  },
+  {
+   "id": "III",
+   "name": "Themes in Indian History Part III",
+   "ch": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "avg": {
+    "2022": 28,
+    "2023": 24.8,
+    "2024": 25,
+    "2025": 25,
+    "2026": 24.4
+   }
+  },
+  {
+   "id": "MAP",
+   "name": "Map work (map items from Parts I, II and III)",
+   "ch": [
+    13
+   ],
+   "avg": {
+    "2022": 2,
+    "2023": 5,
+    "2024": 5,
+    "2025": 5,
+    "2026": 5
+   }
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "I"
+   ],
+   "marks": 25
+  },
+  {
+   "units": [
+    "II"
+   ],
+   "marks": 25
+  },
+  {
+   "units": [
+    "III"
+   ],
+   "marks": 25
+  },
+  {
+   "units": [
+    "MAP"
+   ],
+   "marks": 5
+  }
+ ],
+ "chapters": {
+  "1": "Bricks, Beads and Bones: The Harappan Civilisation",
+  "2": "Kings, Farmers and Towns: Early States and Economies (c. 600 BCE-600 CE)",
+  "3": "Kingship, Caste and Class: Early Societies (c. 600 BCE-600 CE)",
+  "4": "Thinkers, Beliefs and Buildings: Cultural Developments (c. 600 BCE-600 CE)",
+  "5": "Through the Eyes of Travellers: Perceptions of Society (c. tenth to seventeenth centuries)",
+  "6": "Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts (c. eighth to eighteenth centuries)",
+  "7": "An Imperial Capital - Vijayanagar (c. fourteenth to sixteenth centuries)",
+  "8": "Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire (c. sixteenth-seventeenth centuries)",
+  "9": "Colonialism and the Countryside: Exploring Official Archives",
+  "10": "Rebels and the Raj: 1857 Revolt and its Representations",
+  "11": "Mahatma Gandhi and the National Movement: Civil Disobedience and Beyond",
+  "12": "Framing of the Constitution: The Beginning of a New Era",
+  "13": "Map work"
+ },
+ "chAvg": {
+  "0": {
+   "2022": 10,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0.6
+  },
+  "1": {
+   "2022": 0,
+   "2023": 6,
+   "2024": 6,
+   "2025": 6,
+   "2026": 5.6
+  },
+  "2": {
+   "2022": 0,
+   "2023": 6.2,
+   "2024": 6.8,
+   "2025": 7.2,
+   "2026": 5.8
+  },
+  "3": {
+   "2022": 0,
+   "2023": 5.8,
+   "2024": 5.8,
+   "2025": 4.8,
+   "2026": 7.4
+  },
+  "4": {
+   "2022": 0,
+   "2023": 7.2,
+   "2024": 6.4,
+   "2025": 7,
+   "2026": 6.2
+  },
+  "5": {
+   "2022": 0,
+   "2023": 4.8,
+   "2024": 6,
+   "2025": 6.2,
+   "2026": 6
+  },
+  "6": {
+   "2022": 0,
+   "2023": 8,
+   "2024": 7.8,
+   "2025": 6.8,
+   "2026": 5.2
+  },
+  "7": {
+   "2022": 0,
+   "2023": 6.8,
+   "2024": 6.2,
+   "2025": 5.8,
+   "2026": 7.4
+  },
+  "8": {
+   "2022": 0,
+   "2023": 5.4,
+   "2024": 5,
+   "2025": 6.2,
+   "2026": 6.4
+  },
+  "9": {
+   "2022": 3,
+   "2023": 6.2,
+   "2024": 5.8,
+   "2025": 5.8,
+   "2026": 5.4
+  },
+  "10": {
+   "2022": 8.6,
+   "2023": 5,
+   "2024": 5.4,
+   "2025": 5.5,
+   "2026": 5.6
+  },
+  "11": {
+   "2022": 8.6,
+   "2023": 8.2,
+   "2024": 7.8,
+   "2025": 8,
+   "2026": 8.4
+  },
+  "12": {
+   "2022": 7.8,
+   "2023": 5.4,
+   "2024": 6,
+   "2025": 5.7,
+   "2026": 5
+  },
+  "13": {
+   "2022": 2,
+   "2023": 5,
+   "2024": 5,
+   "2025": 5,
+   "2026": 5
+  }
+ },
+ "topics": [
+  {
+   "name": "Images and memory of 1857",
+   "ch": 10,
+   "years": 5,
+   "papers": 8,
+   "recent": 6,
+   "avg": 0.5
+  },
+  {
+   "name": "Non-Cooperation and Khilafat",
+   "ch": 11,
+   "years": 5,
+   "papers": 20,
+   "recent": 12,
+   "avg": 1.7
+  },
+  {
+   "name": "Salt Satyagraha and Civil Disobedience",
+   "ch": 11,
+   "years": 5,
+   "papers": 16,
+   "recent": 12,
+   "avg": 2.3
+  },
+  {
+   "name": "Rights of minorities and separate electorates",
+   "ch": 12,
+   "years": 5,
+   "papers": 8,
+   "recent": 5,
+   "avg": 0.7
+  },
+  {
+   "name": "Permanent Settlement, zamindars and jotedars",
+   "ch": 9,
+   "years": 5,
+   "papers": 20,
+   "recent": 14,
+   "avg": 1.8
+  },
+  {
+   "name": "Awadh, Subsidiary Alliance and taluqdars",
+   "ch": 10,
+   "years": 5,
+   "papers": 24,
+   "recent": 16,
+   "avg": 1.6
+  },
+  {
+   "name": "National language debate",
+   "ch": 12,
+   "years": 3,
+   "papers": 4,
+   "recent": 2,
+   "avg": 0.1
+  },
+  {
+   "name": "Centre-State powers and federalism",
+   "ch": 12,
+   "years": 5,
+   "papers": 13,
+   "recent": 9,
+   "avg": 1.7
+  },
+  {
+   "name": "Kings and Chronicles: Mughal courts (2022 only, not in 2025-26 syllabus)",
+   "ch": 0,
+   "years": 1,
+   "papers": 6,
+   "recent": 0,
+   "avg": 0
+  },
+  {
+   "name": "Gandhi as social reformer; charkha",
+   "ch": 11,
+   "years": 3,
+   "papers": 7,
+   "recent": 3,
+   "avg": 0.5
+  },
+  {
+   "name": "Map work (5 marks)",
+   "ch": 13,
+   "years": 5,
+   "papers": 31,
+   "recent": 21,
+   "avg": 5
+  },
+  {
+   "name": "Leaders and centres of 1857",
+   "ch": 10,
+   "years": 5,
+   "papers": 24,
+   "recent": 20,
+   "avg": 1.9
+  },
+  {
+   "name": "Paharias, Santhals and Buchanan",
+   "ch": 9,
+   "years": 5,
+   "papers": 13,
+   "recent": 7,
+   "avg": 1.1
+  },
+  {
+   "name": "Constituent Assembly: members, committees and working",
+   "ch": 12,
+   "years": 5,
+   "papers": 23,
+   "recent": 17,
+   "avg": 1.4
+  },
+  {
+   "name": "Gandhi's early career and nationalism before him",
+   "ch": 11,
+   "years": 5,
+   "papers": 22,
+   "recent": 16,
+   "avg": 1.4
+  },
+  {
+   "name": "Objectives Resolution and the national flag",
+   "ch": 12,
+   "years": 5,
+   "papers": 16,
+   "recent": 11,
+   "avg": 1.4
+  },
+  {
+   "name": "Causes, rumours and spread of the revolt",
+   "ch": 10,
+   "years": 5,
+   "papers": 15,
+   "recent": 10,
+   "avg": 1.2
+  },
+  {
+   "name": "Sources for Gandhi and the national movement",
+   "ch": 11,
+   "years": 5,
+   "papers": 6,
+   "recent": 3,
+   "avg": 0.8
+  },
+  {
+   "name": "Women in the Constituent Assembly",
+   "ch": 12,
+   "years": 4,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.2
+  },
+  {
+   "name": "British suppression of the revolt",
+   "ch": 10,
+   "years": 3,
+   "papers": 5,
+   "recent": 3,
+   "avg": 0.2
+  },
+  {
+   "name": "The Fifth Report (1813)",
+   "ch": 9,
+   "years": 4,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.5
+  },
+  {
+   "name": "Harappan sites and features",
+   "ch": 1,
+   "years": 3,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.4
+  },
+  {
+   "name": "Archaeologists and the discovery of Harappa",
+   "ch": 1,
+   "years": 4,
+   "papers": 16,
+   "recent": 13,
+   "avg": 1
+  },
+  {
+   "name": "Sanchi and the stupa",
+   "ch": 4,
+   "years": 4,
+   "papers": 17,
+   "recent": 15,
+   "avg": 2
+  },
+  {
+   "name": "The Mahabharata as a source",
+   "ch": 3,
+   "years": 4,
+   "papers": 22,
+   "recent": 19,
+   "avg": 3.3
+  },
+  {
+   "name": "Inscriptions and epigraphy",
+   "ch": 2,
+   "years": 4,
+   "papers": 12,
+   "recent": 11,
+   "avg": 1.8
+  },
+  {
+   "name": "Puranic Hinduism, temples and sculpture",
+   "ch": 4,
+   "years": 4,
+   "papers": 15,
+   "recent": 14,
+   "avg": 0.7
+  },
+  {
+   "name": "Ibn Battuta",
+   "ch": 5,
+   "years": 4,
+   "papers": 20,
+   "recent": 16,
+   "avg": 1.5
+  },
+  {
+   "name": "Bernier and the Mughal Empire",
+   "ch": 5,
+   "years": 4,
+   "papers": 20,
+   "recent": 16,
+   "avg": 2.2
+  },
+  {
+   "name": "Foreign travellers and their countries",
+   "ch": 5,
+   "years": 4,
+   "papers": 19,
+   "recent": 15,
+   "avg": 1.2
+  },
+  {
+   "name": "Mirabai",
+   "ch": 6,
+   "years": 3,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.2
+  },
+  {
+   "name": "Guru Nanak and the Sikh tradition",
+   "ch": 6,
+   "years": 4,
+   "papers": 12,
+   "recent": 12,
+   "avg": 2
+  },
+  {
+   "name": "Vijayanagara rulers, history and decline",
+   "ch": 7,
+   "years": 4,
+   "papers": 22,
+   "recent": 18,
+   "avg": 2.5
+  },
+  {
+   "name": "Land revenue and classification",
+   "ch": 8,
+   "years": 4,
+   "papers": 16,
+   "recent": 13,
+   "avg": 1.1
+  },
+  {
+   "name": "Harappan town planning and drainage",
+   "ch": 1,
+   "years": 4,
+   "papers": 15,
+   "recent": 12,
+   "avg": 2.4
+  },
+  {
+   "name": "Harappan seals, script, weights and religion",
+   "ch": 1,
+   "years": 4,
+   "papers": 11,
+   "recent": 10,
+   "avg": 0.8
+  },
+  {
+   "name": "Alvars, Nayanars and Chola patronage",
+   "ch": 6,
+   "years": 4,
+   "papers": 13,
+   "recent": 9,
+   "avg": 1
+  },
+  {
+   "name": "Sufi traditions and dargahs",
+   "ch": 6,
+   "years": 4,
+   "papers": 22,
+   "recent": 18,
+   "avg": 1.3
+  },
+  {
+   "name": "Al-Biruni and Kitab-ul-Hind",
+   "ch": 5,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 0.9
+  },
+  {
+   "name": "Deccan: Ryotwari, cotton boom and the 1875 riots",
+   "ch": 9,
+   "years": 4,
+   "papers": 18,
+   "recent": 15,
+   "avg": 2.2
+  },
+  {
+   "name": "Royal Centre and Mahanavami Dibba",
+   "ch": 7,
+   "years": 3,
+   "papers": 7,
+   "recent": 7,
+   "avg": 0.5
+  },
+  {
+   "name": "Quit India Movement",
+   "ch": 11,
+   "years": 3,
+   "papers": 7,
+   "recent": 6,
+   "avg": 1.2
+  },
+  {
+   "name": "Mauryan Empire and Ashoka",
+   "ch": 2,
+   "years": 4,
+   "papers": 18,
+   "recent": 16,
+   "avg": 2
+  },
+  {
+   "name": "Ain-i-Akbari as a source",
+   "ch": 8,
+   "years": 4,
+   "papers": 17,
+   "recent": 16,
+   "avg": 1.2
+  },
+  {
+   "name": "Varna, social differences and kingship",
+   "ch": 3,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1.1
+  },
+  {
+   "name": "Harappan agriculture and subsistence",
+   "ch": 1,
+   "years": 4,
+   "papers": 7,
+   "recent": 7,
+   "avg": 0.5
+  },
+  {
+   "name": "Early dynasties and chronology",
+   "ch": 2,
+   "years": 4,
+   "papers": 16,
+   "recent": 14,
+   "avg": 0.8
+  },
+  {
+   "name": "The Buddha, his teachings and the Sangha",
+   "ch": 4,
+   "years": 4,
+   "papers": 17,
+   "recent": 15,
+   "avg": 2.3
+  },
+  {
+   "name": "Fortifications, water resources and site",
+   "ch": 7,
+   "years": 4,
+   "papers": 13,
+   "recent": 11,
+   "avg": 0.9
+  },
+  {
+   "name": "Vijayanagara temples",
+   "ch": 7,
+   "years": 4,
+   "papers": 14,
+   "recent": 11,
+   "avg": 1.7
+  },
+  {
+   "name": "Mahajanapadas and the rise of Magadha",
+   "ch": 2,
+   "years": 4,
+   "papers": 9,
+   "recent": 7,
+   "avg": 0.9
+  },
+  {
+   "name": "Early states, cities and trade",
+   "ch": 2,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.4
+  },
+  {
+   "name": "Mid-first millennium BCE thinkers and traditions",
+   "ch": 4,
+   "years": 4,
+   "papers": 7,
+   "recent": 7,
+   "avg": 1.3
+  },
+  {
+   "name": "Kabir",
+   "ch": 6,
+   "years": 4,
+   "papers": 13,
+   "recent": 11,
+   "avg": 2.1
+  },
+  {
+   "name": "Harappan crafts, raw materials and trade",
+   "ch": 1,
+   "years": 3,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.8
+  },
+  {
+   "name": "Mughal agrarian society and agriculture",
+   "ch": 8,
+   "years": 4,
+   "papers": 14,
+   "recent": 11,
+   "avg": 1.3
+  },
+  {
+   "name": "Women, kinship and Satavahana/Vakataka evidence",
+   "ch": 3,
+   "years": 4,
+   "papers": 12,
+   "recent": 9,
+   "avg": 0.5
+  },
+  {
+   "name": "Bhakti traditions and regions",
+   "ch": 6,
+   "years": 3,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.2
+  },
+  {
+   "name": "Colonial land policy and chronology",
+   "ch": 9,
+   "years": 3,
+   "papers": 5,
+   "recent": 4,
+   "avg": 0.2
+  },
+  {
+   "name": "National movement chronology",
+   "ch": 11,
+   "years": 3,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.2
+  },
+  {
+   "name": "Coins as sources",
+   "ch": 2,
+   "years": 3,
+   "papers": 6,
+   "recent": 4,
+   "avg": 0.2
+  },
+  {
+   "name": "Colin Mackenzie and the rediscovery of Hampi",
+   "ch": 7,
+   "years": 4,
+   "papers": 10,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "Zamindars",
+   "ch": 8,
+   "years": 3,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.6
+  },
+  {
+   "name": "Village panchayats",
+   "ch": 8,
+   "years": 3,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.4
+  },
+  {
+   "name": "Kinship, marriage rules and patriliny",
+   "ch": 3,
+   "years": 3,
+   "papers": 8,
+   "recent": 7,
+   "avg": 1
+  },
+  {
+   "name": "Forest dwellers and tribes",
+   "ch": 8,
+   "years": 3,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.6
+  },
+  {
+   "name": "Amara-nayaka system",
+   "ch": 7,
+   "years": 3,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.1
+  },
+  {
+   "name": "Jainism",
+   "ch": 4,
+   "years": 4,
+   "papers": 9,
+   "recent": 8,
+   "avg": 0.4
+  },
+  {
+   "name": "Harappan society, burials and authority",
+   "ch": 1,
+   "years": 2,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0
+  },
+  {
+   "name": "Women in agrarian society",
+   "ch": 8,
+   "years": 3,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.6
+  },
+  {
+   "name": "Virashaiva tradition",
+   "ch": 6,
+   "years": 3,
+   "papers": 3,
+   "recent": 3,
+   "avg": 0.1
+  },
+  {
+   "name": "Decline of the Harappan civilisation",
+   "ch": 1,
+   "years": 3,
+   "papers": 4,
+   "recent": 1,
+   "avg": 0
+  },
+  {
+   "name": "Agrarian change and land grants",
+   "ch": 2,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0.4
+  },
+  {
+   "name": "Questions outside the chapter list (world history, reformers)",
+   "ch": 0,
+   "years": 1,
+   "papers": 4,
+   "recent": 3,
+   "avg": 0.1
+  }
+ ]
+}

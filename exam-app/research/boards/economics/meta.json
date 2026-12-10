@@ -1,0 +1,497 @@
+{
+ "id": "economics",
+ "name": "Economics",
+ "board": "CBSE",
+ "cls": 12,
+ "code": "030",
+ "stream": "Commerce",
+ "max": 80,
+ "checked": "8 Dec 2026",
+ "syllabus": {
+  "label": "CBSE Economics syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Economics_SrSec_2025-26.pdf"
+ },
+ "pages": {
+  "qp": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+  "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme.html"
+ },
+ "units": [
+  {
+   "id": "1",
+   "name": "National Income and Related Aggregates",
+   "ch": [
+    1
+   ]
+  },
+  {
+   "id": "2",
+   "name": "Money and Banking",
+   "ch": [
+    2
+   ]
+  },
+  {
+   "id": "3",
+   "name": "Determination of Income and Employment",
+   "ch": [
+    3
+   ]
+  },
+  {
+   "id": "4",
+   "name": "Government Budget and the Economy",
+   "ch": [
+    4
+   ]
+  },
+  {
+   "id": "5",
+   "name": "Balance of Payments",
+   "ch": [
+    5
+   ]
+  },
+  {
+   "id": "6",
+   "name": "Development Experience (1947-90) and Economic Reforms since 1991",
+   "ch": [
+    6
+   ]
+  },
+  {
+   "id": "7",
+   "name": "Current Challenges facing Indian Economy",
+   "ch": [
+    7
+   ]
+  },
+  {
+   "id": "8",
+   "name": "Development Experience of India - A Comparison with Neighbours",
+   "ch": [
+    8
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "1"
+   ],
+   "marks": 10
+  },
+  {
+   "units": [
+    "2"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "3"
+   ],
+   "marks": 12
+  },
+  {
+   "units": [
+    "4"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "5"
+   ],
+   "marks": 6
+  },
+  {
+   "units": [
+    "6"
+   ],
+   "marks": 12
+  },
+  {
+   "units": [
+    "7"
+   ],
+   "marks": 20
+  },
+  {
+   "units": [
+    "8"
+   ],
+   "marks": 8
+  }
+ ],
+ "chapters": {
+  "1": "National Income and Related Aggregates",
+  "2": "Money and Banking",
+  "3": "Determination of Income and Employment",
+  "4": "Government Budget and the Economy",
+  "5": "Balance of Payments",
+  "6": "Development Experience (1947-90) and Economic Reforms since 1991",
+  "7": "Current Challenges facing Indian Economy",
+  "8": "Development Experience of India - A Comparison with Neighbours"
+ },
+ "years": {
+  "2022": {
+   "max": 40,
+   "note": "40-mark Term II paper (reduced syllabus), 13 questions; not used for the ranking"
+  },
+  "2023": {
+   "max": 80
+  },
+  "2024": {
+   "max": 80
+  },
+  "2025": {
+   "max": 80
+  },
+  "2026": {
+   "max": 80
+  }
+ },
+ "rankFrom": 2023,
+ "files": {
+  "2022": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Economics.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Economic.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/ECONOMICS.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Economices.zip"
+  },
+  "2023": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/ECONOMICS.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Economics_English.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Chemistry.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Economics.zip"
+  },
+  "2024": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/ECONOMICS.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Economics.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Economics.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Economics.zip"
+  },
+  "2025": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/ECONOMICS.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Economics.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Economics.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/ECONOMICS.zip"
+  },
+  "2026": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Economics.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Economics.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/ECONOMICS.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/ECONOMICS.zip"
+  }
+ },
+ "families": [
+  [
+   [
+    1
+   ],
+   "stock|flow ?variable|circular|final ?good|intermediate|consumption ?vs ?capital|capital ?good|capital ?formation|depreciation",
+   "Basic concepts: stocks and flows, circular flow, final goods"
+  ],
+  [
+   [
+    1
+   ],
+   "real|nominal|deflator|welfare|externalit|price ?index",
+   "Real vs nominal GDP, GDP deflator, GDP and welfare"
+  ],
+  [
+   [
+    1
+   ],
+   "precaution|double ?counting|value ?added|income ?method|expenditure ?method|value ?of ?output|method",
+   "Methods of measuring national income and precautions"
+  ],
+  [
+   [
+    1
+   ],
+   ".",
+   "National income aggregates: calculation (GDP, NNP, NVA, NFIA)"
+  ],
+  [
+   [
+    2
+   ],
+   "credit ?creation|money ?creation|primary ?and ?secondary ?deposit|deposit ?multiplier|credit ?multiplier",
+   "Credit creation by commercial banks"
+  ],
+  [
+   [
+    2
+   ],
+   "inflation ?control|repo|bank ?rate|reserve ?ratio|crr|slr|open ?market|margin|monetary ?policy|tools|instrument|reducing ?money|deflation",
+   "Monetary policy tools (repo, CRR, OMO, bank rate)"
+  ],
+  [
+   [
+    2
+   ],
+   "central ?bank|rbi|banker|govern|supervisor|digital ?currency|lender",
+   "Functions of the central bank (RBI)"
+  ],
+  [
+   [
+    2
+   ],
+   "money ?supply|m1|demand ?deposit|legal ?tender",
+   "Money supply and its measures"
+  ],
+  [
+   [
+    2
+   ],
+   ".",
+   "Money: functions and other banking items"
+  ],
+  [
+   [
+    3
+   ],
+   "multiplier",
+   "Investment multiplier"
+  ],
+  [
+   [
+    3
+   ],
+   "inflation|deflation|remed|excess ?demand|deficient ?demand|fiscal ?measure|monetary ?measure|income ?tax ?exemption",
+   "Excess and deficient demand: inflationary and deflationary gaps"
+  ],
+  [
+   [
+    3
+   ],
+   "apc|mpc|mps|aps|propensit|consumption ?function|saving ?function|break ??even|autonomous ?consumption|induced ?consumption|consumption ?and ?saving",
+   "Consumption and saving functions (APC, MPC, break-even)"
+  ],
+  [
+   [
+    3
+   ],
+   "equilibrium|45 ?degree|ex ?ante|savings ?investment|aggregate ?demand|aggregate ?supply|effective ?demand",
+   "Equilibrium income: AD-AS and saving-investment approach"
+  ],
+  [
+   [
+    3
+   ],
+   "employment|unemployment",
+   "Full employment and voluntary/involuntary unemployment"
+  ],
+  [
+   [
+    3
+   ],
+   ".",
+   "Income determination: other items"
+  ],
+  [
+   [
+    4
+   ],
+   "deficit",
+   "Budget deficits: revenue, fiscal and primary"
+  ],
+  [
+   [
+    4
+   ],
+   "receipt|disinvest|recovery ?of ?loan|tax|gst",
+   "Revenue and capital receipts; direct and indirect taxes"
+  ],
+  [
+   [
+    4
+   ],
+   "expenditure|subsid",
+   "Revenue and capital expenditure"
+  ],
+  [
+   [
+    4
+   ],
+   "public ?good|private ?good",
+   "Public goods"
+  ],
+  [
+   [
+    4
+   ],
+   ".",
+   "Objectives of the government budget and fiscal policy"
+  ],
+  [
+   [
+    5
+   ],
+   "exchange ?rate|floating|devaluation|depreciation|appreciation|foreign ?exchange|forex|fixed|flexible",
+   "Foreign exchange rate: systems, demand and supply"
+  ],
+  [
+   [
+    5
+   ],
+   "autonomous|accommodating|deficit|surplus|always ?balanced",
+   "BoP: autonomous and accommodating transactions, deficit and surplus"
+  ],
+  [
+   [
+    5
+   ],
+   "trade|current ?account|invisible|remittance|gift",
+   "Balance of trade and current account"
+  ],
+  [
+   [
+    5
+   ],
+   ".",
+   "Balance of Payments: structure and capital account"
+  ],
+  [
+   [
+    6
+   ],
+   "colonial|british|drain|commercialisation|stagnation|1951|independence|infrastructure",
+   "Indian economy on the eve of independence (colonial era)"
+  ],
+  [
+   [
+    6
+   ],
+   "green ?revolution|land ?reform|land ?ceiling|msp|minimum ?support|farm ?subsid|agricultur",
+   "Agriculture 1947-90: land reforms, Green Revolution, subsidies"
+  ],
+  [
+   [
+    6
+   ],
+   "industrial ?policy|licen|permit|public ?sector|import ?substitution|mixed ?economy|second ?plan|industr",
+   "Industrial policy, licensing and import substitution"
+  ],
+  [
+   [
+    6
+   ],
+   "plan|niti|architect|goal",
+   "Five Year Plans: goals and planning"
+  ],
+  [
+   [
+    6
+   ],
+   "wto|outsourcing|regional|grouping|g20|multilateral",
+   "Globalisation: WTO, outsourcing, regional groupings"
+  ],
+  [
+   [
+    6
+   ],
+   "reform|1991|privatis|liberal|financial ?sector|trade ?and ?investment|demonet|gst",
+   "Economic reforms since 1991 (LPG)"
+  ],
+  [
+   [
+    6
+   ],
+   ".",
+   "Development experience: other items"
+  ],
+  [
+   [
+    7
+   ],
+   "organic|chemical ?fertili",
+   "Organic farming"
+  ],
+  [
+   [
+    7
+   ],
+   "human ?capital|education|health|on ?the ?job|training|right ?to ?education|literacy|migration",
+   "Human capital formation: education and health"
+  ],
+  [
+   [
+    7
+   ],
+   "sustainable|environment|carrying ?capacity|montreal|hydel|non ?conventional|energy|pollution|air ?quality|extraction|regeneration|global ?warming|climate",
+   "Environment and sustainable development"
+  ],
+  [
+   [
+    7
+   ],
+   "agricultural ?marketing|diversif|rural|self ?help|shg|credit|microcredit|nabard|cooperative",
+   "Rural development: credit, marketing and diversification"
+  ],
+  [
+   [
+    7
+   ],
+   "worker|workforce|employment|unemployment|jobless|formal|informal|disguised|casual|self ?employed|salaried",
+   "Employment: workforce, formal/informal, jobless growth"
+  ],
+  [
+   [
+    7
+   ],
+   "infrastructure|gati ?shakti|transport",
+   "Infrastructure"
+  ],
+  [
+   [
+    7
+   ],
+   ".",
+   "Current challenges: other items"
+  ],
+  [
+   [
+    8
+   ],
+   "comparison|india ?china|growth ?india|sectoral|gdp|five ?year",
+   "Comparative growth: India, China and Pakistan"
+  ],
+  [
+   [
+    8
+   ],
+   "great ?leap|cultural ?revolution|commune|china ?reform|open ?door|dual ?pricing|sez|one ?child|china",
+   "China: Great Leap Forward, Cultural Revolution and reforms"
+  ],
+  [
+   [
+    8
+   ],
+   "pakistan",
+   "Pakistan: strategies and performance"
+  ],
+  [
+   [
+    8
+   ],
+   "human ?development|hdi|liberty|gender|life ?expectancy|health ?comparison|indicator",
+   "Human development and liberty indicators"
+  ],
+  [
+   [
+    8
+   ],
+   "g20|group|saarc|brics|asean|regional",
+   "Regional and global economic groupings"
+  ],
+  [
+   [
+    8
+   ],
+   ".",
+   "Comparative growth: India, China and Pakistan"
+  ]
+ ]
+}

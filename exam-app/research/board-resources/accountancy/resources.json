@@ -1,0 +1,2433 @@
+{
+ "subject": "accountancy",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE Accountancy syllabus 2025-26 (Class 12)",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Accountancy_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "en",
+   "why": "Official syllabus, marks and unit weights.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class 12 Accountancy sample question paper 2026-27",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Accountancy-SQP.pdf",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "Latest official sample paper for the current exam pattern.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class 12 Accountancy marking scheme 2026-27",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Accountancy-MS.pdf",
+   "source": "CBSE",
+   "type": "marking-scheme",
+   "lang": "en",
+   "why": "Shows how marks are split step by step in answers.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class 12 Accountancy sample question paper 2025-26",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Accountancy-SQP.pdf",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "Previous-year sample paper for extra practice.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class 12 Accountancy marking scheme 2025-26",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Accountancy-MS.pdf",
+   "source": "CBSE",
+   "type": "marking-scheme",
+   "lang": "en",
+   "why": "Marking scheme for the 2025-26 sample paper.",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE sample papers page (all subjects, 2026-27)",
+   "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "en",
+   "why": "Index page to find sample papers and marking schemes.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Accountancy Part I: Partnership Accounts (book front matter)",
+   "url": "https://ncert.nic.in/textbook/pdf/leac1ps.pdf",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Part I book front matter; chapters are linked per chapter.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Accountancy Part II: Company Accounts and Analysis of Financial Statements (front matter)",
+   "url": "https://ncert.nic.in/textbook/pdf/leac2ps.pdf",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Part II book front matter; chapters are linked per chapter.",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT OFFICIAL YouTube channel",
+   "url": "https://www.youtube.com/@NCERTOfficial",
+   "source": "NCERT",
+   "type": "video",
+   "lang": "both",
+   "why": "Official channel for free NCERT lessons.",
+   "pick": "official"
+  },
+  {
+   "title": "Rajat Arora YouTube channel (Class 12 Accountancy)",
+   "url": "https://www.youtube.com/@Rajataroraofficial",
+   "source": "YouTube - Rajat Arora",
+   "type": "video",
+   "lang": "both",
+   "why": "Popular free full-chapter and revision series for Class 12 Accounts.",
+   "pick": "popular"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/leac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Fundamentals - All Basics in easiest way | Profit and loss Appropriation A/c | Capital Account",
+     "url": "https://www.youtube.com/watch?v=Ohv5RQXFqRk",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,540,611 views"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers goodwill)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers goodwill)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Goodwill - One Shot | Class 12 Accounts | CBSE Board Exam 2026-27",
+     "url": "https://www.youtube.com/watch?v=8iQyD3JyNok",
+     "source": "YouTube - Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "439,794 views"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Change in Profit Sharing Ratio | Class 12 One Shot | Accounts | Gaurav jain",
+     "url": "https://www.youtube.com/watch?v=UuPXwnLfbiE",
+     "source": "YouTube - THE GAURAV JAIN",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "402,875 views"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Admission of a Partner - Partnership | One Shot  | Class 12 | Accountancy 🔥🔥",
+     "url": "https://www.youtube.com/watch?v=-mpB0WBcxEc",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "536,999 views"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Retirement One shot | Class 12 | All basics covered",
+     "url": "https://www.youtube.com/watch?v=Sfmhla7iOF8",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,184,698 views"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 4: Dissolution of Partnership Firm",
+     "url": "https://ncert.nic.in/textbook/pdf/leac104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 4: Dissolution of Partnership Firm",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Dissolution of Partner - Complete Chapter One Shot | Class 12 Accounts | CBSE Board Exam 2026-27",
+     "url": "https://www.youtube.com/watch?v=-B_Cb-_u3UI",
+     "source": "YouTube - Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "364,603 views"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/leac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Issue of Shares | Journal Entries | Class 12 | Part 2 | Accounts",
+     "url": "https://www.youtube.com/watch?v=_FeuyzWeSTU",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "871,939 views"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/leac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Issue of Debentures | One shot | All Basics easily | Class 12 | Accounts",
+     "url": "https://www.youtube.com/watch?v=JoB3hBer4o4",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,406,400 views"
+    }
+   ]
+  },
+  "9": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 3: Financial Statements of a Company",
+     "url": "https://ncert.nic.in/textbook/pdf/leac203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 3: Financial Statements of a Company",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Financial Statements of a company | Chapter 1 | Balance sheet |  Accountancy | Class 12 | Part 2",
+     "url": "https://www.youtube.com/watch?v=yxU-z1RDpzI",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "440,252 views"
+    }
+   ]
+  },
+  "10": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 4: Analysis of Financial Statements",
+     "url": "https://ncert.nic.in/textbook/pdf/leac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "Financial Statements Analysis - One Shot | Chapter 2 | Accountancy | Class 12",
+     "url": "https://www.youtube.com/watch?v=Tzz-gbZA0t8",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "269,053 views"
+    }
+   ]
+  },
+  "11": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/leac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "GnG Day 8 | Accounting Ratios - All Formulas | Accountancy | Class 12 | Must Watch 🔥 🔥",
+     "url": "https://www.youtube.com/watch?v=iom0T9LaQfU",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "392,898 views"
+    }
+   ]
+  },
+  "12": {
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/leac206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Cash flow statement | All basics one shot | Class 12 | Accounts | Analysis of financial statements",
+     "url": "https://www.youtube.com/watch?v=CYBpBRv6v4Q",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,477,573 views"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "Not-for-profit organisations (2022 only; not in 2025-26 syllabus)",
+   "ch": 0,
+   "tip": "Only for interest: it was removed from the current syllabus, so do not spend exam time here beyond the basics of receipts and payments.",
+   "resources": [
+    {
+     "title": "CBSE Accountancy syllabus 2025-26 (shows this topic is not included)",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Accountancy_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Confirms what is in scope; this topic is outside it.",
+     "pick": "official"
+    },
+    {
+     "title": "NPO - NOT FOR PROFIT ORGANISATIONS | Basics | Part 1 | Class 12 | Accounts",
+     "url": "https://www.youtube.com/watch?v=J6D4eG3Ekgk",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,514,709 views"
+    }
+   ]
+  },
+  {
+   "name": "Dissolution: realisation account and journal entries",
+   "ch": 6,
+   "tip": "Practise full realisation account questions: transfer assets at book value, then record sale, expenses and partner-paid items without double counting.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 4: Dissolution of Partnership Firm",
+     "url": "https://ncert.nic.in/textbook/pdf/leac104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 4: Dissolution of Partnership Firm",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Dissolution of Partnership firm | Complete basics | REALISATION ACCOUNT | Class 12 | Accounts",
+     "url": "https://www.youtube.com/watch?v=gtClrMhmiZ4",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Retirement: gaining and new ratio",
+   "ch": 5,
+   "tip": "New ratio equals old share minus what is taken over; gaining ratio is new share minus old share. Check totals equal one.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Retirement of a Partner | New Ratio and Gaining Ratio | Basics | Part 1",
+     "url": "https://www.youtube.com/watch?v=QE91YaRhUDk",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "275,193 views"
+    }
+   ]
+  },
+  {
+   "name": "Death of a partner: profit share and executor's account",
+   "ch": 5,
+   "tip": "Work out profit or loss up to the date of death by time or sales basis, then settle dues through the executor's account.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Death of a partner | One shot | Accounts | Class 12",
+     "url": "https://www.youtube.com/watch?v=cjk3LpiJC2I",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,168,841 views"
+    }
+   ]
+  },
+  {
+   "name": "Debentures issued for consideration other than cash",
+   "ch": 8,
+   "tip": "Debit the asset purchased, credit the vendor, then issue debentures to the vendor; watch premium or discount on settlement.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/leac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Issue of Debentures Consideration Other than Cash. DAY 04. 3 Marks Fixed in Class 12 Accounts Boards",
+     "url": "https://www.youtube.com/watch?v=R1Uo6XpChFM",
+     "source": "YouTube - Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "56,616 views"
+    }
+   ]
+  },
+  {
+   "name": "Debentures as collateral security",
+   "ch": 8,
+   "tip": "Learn when to pass the entry and when to only show a note: collateral security needs no entry in the books at all.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/leac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Issue of DEBENTURES | Collateral security | Class 12 | Term 2 | Part 6",
+     "url": "https://www.youtube.com/watch?v=N3gHode8VzI",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "280,842 views"
+    }
+   ]
+  },
+  {
+   "name": "Admission: revaluation and reserves",
+   "ch": 4,
+   "tip": "Revaluation profit goes to old partners in old ratio; accumulated profits and reserves are shared the same way before admission.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "MOST IMPORTANT QUESTIONS FROM REVALUATION ACCOUNT | ADJUSTMENTS AENGE YE EXAM ME | CLASS 12 | TERM 1",
+     "url": "https://www.youtube.com/watch?v=lbbYm97DaEQ",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "808,873 views"
+    }
+   ]
+  },
+  {
+   "name": "Issue of debentures: journal entries",
+   "ch": 8,
+   "tip": "Separate the cash entries from the premium, discount and redemption entries; keep the loss on issue and its write-off distinct.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/leac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Issue of Debentures | One shot | All Basics easily | Class 12 | Accounts",
+     "url": "https://www.youtube.com/watch?v=JoB3hBer4o4",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,406,400 views"
+    }
+   ]
+  },
+  {
+   "name": "Classifying activities and cash flows",
+   "ch": 12,
+   "tip": "For each item ask whether it is operating, investing or financing before looking at the amount; interest and dividend rules differ.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/leac206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Cash flow statement | Accountancy | Class 12 | Part 1 | All basics",
+     "url": "https://www.youtube.com/watch?v=WgfaRZUfUkA",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,308,749 views"
+    }
+   ]
+  },
+  {
+   "name": "Comparative statements",
+   "ch": 10,
+   "tip": "Compute absolute and percentage change against the earlier year, and never divide by a zero or negative base without a note.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 4: Analysis of Financial Statements",
+     "url": "https://ncert.nic.in/textbook/pdf/leac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "Comparative Statements  | Chapter 3 |  Accountancy | Class 12",
+     "url": "https://www.youtube.com/watch?v=BvdoWX5aNeU",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "464,001 views"
+    }
+   ]
+  },
+  {
+   "name": "Cash flow from operating activities",
+   "ch": 12,
+   "tip": "Start with net profit before tax and extra items, add back non-cash and non-operating items, then adjust for working capital changes.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/leac206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Cash Flow Statement | Class 12 | Accounts | OPERATING ACTIVITY | Part 2",
+     "url": "https://www.youtube.com/watch?v=GzpvWbDvkdY",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,011,093 views"
+    }
+   ]
+  },
+  {
+   "name": "Retirement: goodwill",
+   "ch": 5,
+   "tip": "Retiring partner's goodwill share is paid by gaining partners in gaining ratio; check whether goodwill already sits in the books.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Retirement | Goodwill and Reserves | All Basics | Part 2 | Class 12",
+     "url": "https://www.youtube.com/watch?v=NEmkiItgm0Y",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "180,390 views"
+    }
+   ]
+  },
+  {
+   "name": "Types and features of debentures",
+   "ch": 8,
+   "tip": "Be ready to contrast shares and debentures, and classify types by security, redemption, convertibility and registration for short theory answers.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/leac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Issue of debentures | Most Expecetd Theory. Don't Miss this before class 12 Accounts Board exam 2023",
+     "url": "https://www.youtube.com/watch?v=zqgH5wXA_hc",
+     "source": "YouTube - Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "43,287 views"
+    }
+   ]
+  },
+  {
+   "name": "Financial analysis: tools, objectives and limitations",
+   "ch": 10,
+   "tip": "Learn the tools by name with one objective and one limitation each; theory marks are easy to secure with short lists.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 4: Analysis of Financial Statements",
+     "url": "https://ncert.nic.in/textbook/pdf/leac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "Financial Statements Analysis - One Shot | Chapter 2 | Accountancy | Class 12",
+     "url": "https://www.youtube.com/watch?v=Tzz-gbZA0t8",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "269,053 views"
+    }
+   ]
+  },
+  {
+   "name": "Common size statements",
+   "ch": 10,
+   "tip": "Take total revenue as 100 in profit and loss, and total assets or liabilities as 100 in the balance sheet.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 4: Analysis of Financial Statements",
+     "url": "https://ncert.nic.in/textbook/pdf/leac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "Common Size Statements - One Shot | Chapter 4 | Accountancy | Class 12",
+     "url": "https://www.youtube.com/watch?v=ACF3_jlpfdg",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "197,263 views"
+    }
+   ]
+  },
+  {
+   "name": "Retirement: revaluation and reserves",
+   "ch": 5,
+   "tip": "Revaluation result and reserves go to all partners in old ratio before settling the retiring partner's capital account.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Retirement One shot | Class 12 | All basics covered",
+     "url": "https://www.youtube.com/watch?v=Sfmhla7iOF8",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,184,698 views"
+    }
+   ]
+  },
+  {
+   "name": "Interest on drawings",
+   "ch": 1,
+   "tip": "Read the drawing pattern: monthly, quarterly or start, middle and end give different average periods; use the right method.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/leac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Fundamentals  - Interest on drawings | Partnership | Class 12 | Part 3",
+     "url": "https://www.youtube.com/watch?v=2xTypKI1eDg",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "817,990 views"
+    }
+   ]
+  },
+  {
+   "name": "Interest on partner's loan",
+   "ch": 1,
+   "tip": "Loan interest is a charge and goes before the appropriation account; it is paid even when the firm makes a loss.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/leac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Fundamentals : Interest on loan | partnership | Accounts | Class 12 | part - 7",
+     "url": "https://www.youtube.com/watch?v=iwvYpkgwG70",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "352,070 views"
+    }
+   ]
+  },
+  {
+   "name": "Shares for consideration other than cash; private placement",
+   "ch": 7,
+   "tip": "When shares are issued for assets, pass the purchase entry first, then issue shares to the vendor; discount or premium follows from price.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/leac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Issue of Shares for consideration other than cash | Shares | Class 12 | Accounts | Part 4",
+     "url": "https://www.youtube.com/watch?v=IZlQvoq6rFE",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "824,475 views"
+    }
+   ]
+  },
+  {
+   "name": "Loss on issue of debentures and its write-off",
+   "ch": 8,
+   "tip": "Write off the loss over the life of debentures, using securities premium or profit and loss as the question directs.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/leac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Writing off discount or loss on Issue of debentures. Class 12 CBSE Accounts Part 7 | DEBENTURES",
+     "url": "https://www.youtube.com/watch?v=HEGvDbkpkro",
+     "source": "YouTube - Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "76,035 views"
+    }
+   ]
+  },
+  {
+   "name": "Guarantee of profit to a partner",
+   "ch": 1,
+   "tip": "Find the shortfall first, then decide who bears it: the guaranteeing partner(s) in the stated ratio, or the firm.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/leac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Guarantee of Profits | Partnership | Fundamentals | Class 12",
+     "url": "https://www.youtube.com/watch?v=hBNxzPLwtts",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "460,722 views"
+    }
+   ]
+  },
+  {
+   "name": "Forfeiture and reissue of shares",
+   "ch": 7,
+   "tip": "Forfeit at the amount actually paid; on reissue, the capital reserve equals the gain on that reissued share only.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/leac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Issue of Shares | Forfeiture and Re issue | Class 12 | Accounts | Part 5",
+     "url": "https://www.youtube.com/watch?v=Cz_DWuDJ5qI",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,343,055 views"
+    }
+   ]
+  },
+  {
+   "name": "Goodwill: meaning, nature, factors and other valuation",
+   "ch": 2,
+   "tip": "Know nature (intangible, not fictitious) and the factors that raise or lower goodwill; practise one-line answers for theory.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers goodwill)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers goodwill)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Goodwill - One Shot | Class 12 Accounts | CBSE Board Exam 2026-27",
+     "url": "https://www.youtube.com/watch?v=8iQyD3JyNok",
+     "source": "YouTube - Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "439,794 views"
+    }
+   ]
+  },
+  {
+   "name": "Share capital in the balance sheet; types of capital",
+   "ch": 7,
+   "tip": "Show authorised, issued, subscribed and paid-up separately in the notes; calls in arrears are deducted, calls in advance shown apart.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/leac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Share capital | Balance sheet | Class 12 | Complete Presentation",
+     "url": "https://www.youtube.com/watch?v=ZfJdgwCh8vg",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "597,821 views"
+    }
+   ]
+  },
+  {
+   "name": "Admission: new and sacrificing ratio",
+   "ch": 4,
+   "tip": "Sacrifice equals old share minus new share; if the sacrifice is not stated, assume it is in old ratio.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Admission of a Partner | Calculation of ratios | Basics | Part 1",
+     "url": "https://www.youtube.com/watch?v=83l6B6CsMYE",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "624,085 views"
+    }
+   ]
+  },
+  {
+   "name": "Retirement: capital accounts, settlement and entries",
+   "ch": 5,
+   "tip": "Settle the retiring partner by cash or loan and, if required, adjust remaining partners' capitals to the new ratio.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 3: Reconstitution - Retirement/Death of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Retirement | Capital Adjustment Basics | Must Watch | Part 8 | Class 12",
+     "url": "https://www.youtube.com/watch?v=jNy-LM2nWY4",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "242,429 views"
+    }
+   ]
+  },
+  {
+   "name": "Change in ratio: goodwill adjustment",
+   "ch": 3,
+   "tip": "Use the sacrificing and gaining ratios to split goodwill; gainers pay, sacrificers receive, and hidden goodwill needs a quick calculation.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Change in profit sharing ratio and Goodwill  | Chapter 2 | Accountancy Class 12 | Part 1",
+     "url": "https://www.youtube.com/watch?v=ozmdvNa4XB0",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "895,680 views"
+    }
+   ]
+  },
+  {
+   "name": "Pro-rata allotment and over-subscription",
+   "ch": 7,
+   "tip": "Set up the allotment table first: shares applied, allotted, money received and excess carried to calls or refunded.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/leac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Comprehensive question from Shares | Pro rata allotment | Class 12 | Issue of shares",
+     "url": "https://www.youtube.com/watch?v=-95MT-Gkhwc",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,230,757 views"
+    }
+   ]
+  },
+  {
+   "name": "Goodwill: super profit method",
+   "ch": 2,
+   "tip": "Super profit is average profit minus normal profit; the number of years' purchase then gives goodwill. Check normal return.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers goodwill)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers goodwill)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Goodwill | Super profit Method Questions | Partnership | Chapter 2 | Class 12 | Part 5",
+     "url": "https://www.youtube.com/watch?v=QtJ7a9vxvRs",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "294,358 views"
+    }
+   ]
+  },
+  {
+   "name": "Interest on capital",
+   "ch": 1,
+   "tip": "Charge it only if the deed says so; if profit is insufficient, it is limited to profit available.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/leac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Fundamentals | Interest On Capital | Accountancy | Class 12 | Part 3",
+     "url": "https://www.youtube.com/watch?v=uRxXaXQhl8g",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "755,980 views"
+    }
+   ]
+  },
+  {
+   "name": "Ratio analysis: other items",
+   "ch": 11,
+   "tip": "Keep the formula sheet handy; read each ratio's numerator and denominator carefully, especially operating cost and operating profit.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/leac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "GnG Day 8 | Accounting Ratios - All Formulas | Accountancy | Class 12 | Must Watch 🔥 🔥",
+     "url": "https://www.youtube.com/watch?v=iom0T9LaQfU",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "392,898 views"
+    }
+   ]
+  },
+  {
+   "name": "Solvency ratios",
+   "ch": 11,
+   "tip": "Be clear on debt, capital employed and interest coverage definitions; the exam often changes what counts as long-term debt.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/leac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Solvency Ratios | Accounting Ratios | Class 12 | PART 5",
+     "url": "https://www.youtube.com/watch?v=HJVu-X-ZpnY",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "456,241 views"
+    }
+   ]
+  },
+  {
+   "name": "Cash flow from investing and financing activities",
+   "ch": 12,
+   "tip": "Investing covers fixed asset and investments buy or sell; financing covers share, debenture and loan changes plus dividend and interest paid.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/leac206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Cash FLOW Statement | Investing activity | Class 12 | Accounts | Part 3",
+     "url": "https://www.youtube.com/watch?v=Af5hdQ9NTOw",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "715,900 views"
+    }
+   ]
+  },
+  {
+   "name": "Schedule III: classification of items",
+   "ch": 9,
+   "tip": "Memorise major heads and sub-heads for common items; most marks are lost by placing an item under the wrong head.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 3: Financial Statements of a Company",
+     "url": "https://ncert.nic.in/textbook/pdf/leac203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 3: Financial Statements of a Company",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Financial Statements of a company | Chapter 1 | Balance sheet |  Accountancy | Class 12 | Part 2",
+     "url": "https://www.youtube.com/watch?v=yxU-z1RDpzI",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "440,252 views"
+    }
+   ]
+  },
+  {
+   "name": "Profitability ratios",
+   "ch": 11,
+   "tip": "Revenue means net sales; operating cost includes cost of revenue plus operating expenses. Express ratios as percentages.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/leac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Profitability Ratios | Accounting ratios | Class 12",
+     "url": "https://www.youtube.com/watch?v=49F1fUDXmpM",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "368,150 views"
+    }
+   ]
+  },
+  {
+   "name": "Liquidity ratios: current ratio",
+   "ch": 11,
+   "tip": "Current assets include inventory and prepaid items; current liabilities exclude long-term loans. Practise effect-of-transaction questions.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/leac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Accounting Ratios | Class 12 | Part 2 | Current ratio | quick ratio",
+     "url": "https://www.youtube.com/watch?v=6pBrc8X7p8A",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "768,465 views"
+    }
+   ]
+  },
+  {
+   "name": "Dissolution: modes and order of settlement",
+   "ch": 6,
+   "tip": "Learn the order of payment: outside creditors, partners' loans, partners' capital, with expenses and realisation loss in between.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 4: Dissolution of Partnership Firm",
+     "url": "https://ncert.nic.in/textbook/pdf/leac104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 4: Dissolution of Partnership Firm",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Dissolution - Quick Revision | Target 80/80 Accountancy",
+     "url": "https://www.youtube.com/watch?v=GrtfOvLcr8U",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular"
+    }
+   ]
+  },
+  {
+   "name": "Cash flow statement: meaning, objective, preparation",
+   "ch": 12,
+   "tip": "Learn the format and the indirect-method flow from profit before tax to net change in cash; check that closing balance reconciles.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/leac206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Cash flow statement | All basics one shot | Class 12 | Accounts | Analysis of financial statements",
+     "url": "https://www.youtube.com/watch?v=CYBpBRv6v4Q",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,477,573 views"
+    }
+   ]
+  },
+  {
+   "name": "Admission: capital of new partner and capital adjustment",
+   "ch": 4,
+   "tip": "Work out firm's total capital from the new partner's share, then adjust old partners' capitals to the new ratio.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Capital Adjustments | Admission of a Partner | Class 12 | Most important topic",
+     "url": "https://www.youtube.com/watch?v=ILHleZuo2JU",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "561,549 views"
+    }
+   ]
+  },
+  {
+   "name": "Change in ratio: revaluation",
+   "ch": 3,
+   "tip": "Revaluation gain or loss is shared in old ratio, and a memorandum revaluation account is used when assets keep old values.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Change in PSR  | Revaluation of Assets and Liabilities | Partnership  Chapter 2 | Class 12 | Part 10",
+     "url": "https://www.youtube.com/watch?v=nTppDWwxuhM",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "318,755 views"
+    }
+   ]
+  },
+  {
+   "name": "Partnership basics: deed, features, Act provisions",
+   "ch": 1,
+   "tip": "Remember the default rules when there is no deed: equal sharing, no salary, 6 percent loan interest, no interest on capital.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/leac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Partnership Theory | One shot Revision | Class 12",
+     "url": "https://www.youtube.com/watch?v=RzIDsCkD6Pk",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "676,351 views"
+    }
+   ]
+  },
+  {
+   "name": "Securities premium and its uses",
+   "ch": 7,
+   "tip": "Know the permitted uses under the Companies Act, such as bonus shares and writing off share issue expenses, and that it is a reserve.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/leac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Uses Of Security Premium | Uses Of Security Premium Reserve | Security Premium Reserve | Class 12",
+     "url": "https://www.youtube.com/watch?v=NwHPMFOxDWs",
+     "source": "YouTube - DR2CR ACCOUNTANCY",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "12,474 views"
+    }
+   ]
+  },
+  {
+   "name": "Profit and Loss Appropriation Account",
+   "ch": 1,
+   "tip": "Keep charges apart from appropriations; interest on capital, salary and commission go in the appropriation account in the order given.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/leac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Fundamentals - All Basics in easiest way | Profit and loss Appropriation A/c | Capital Account",
+     "url": "https://www.youtube.com/watch?v=Ohv5RQXFqRk",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "1,540,611 views"
+    }
+   ]
+  },
+  {
+   "name": "Fixed vs fluctuating capital",
+   "ch": 1,
+   "tip": "Fixed capital keeps adjustments in current accounts; fluctuating capital puts everything in the capital account.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/leac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Fundamentals - Partnership | Capital account | Current Account | Part 5 | CBSE | ISC | State boards",
+     "url": "https://www.youtube.com/watch?v=4GaOv36zaIw",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "640,550 views"
+    }
+   ]
+  },
+  {
+   "name": "Activity (turnover) ratios",
+   "ch": 11,
+   "tip": "Check whether the denominator is credit sales or net sales, and use average figures when given opening and closing.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/leac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Activity : Turnover ratios | Class 12 | Accounting ratios",
+     "url": "https://www.youtube.com/watch?v=s1jw9tDVqdo",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "325,276 views"
+    }
+   ]
+  },
+  {
+   "name": "Cash equivalents and non-cash transactions",
+   "ch": 12,
+   "tip": "Cash equivalents are short-term, highly liquid items; non-cash transactions like asset swaps for shares do not appear in the statement.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/leac206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 6: Cash Flow Statement",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Cash and Cash Equivalents || Cash Flow Statement | items included in Cash and Cash Equivalents",
+     "url": "https://www.youtube.com/watch?v=oFrNwKYZ-Zo",
+     "source": "YouTube - Commerce Classes Gourav Miglani Aol",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "20,258 views"
+    }
+   ]
+  },
+  {
+   "name": "Liquidity ratios: quick ratio",
+   "ch": 11,
+   "tip": "Quick assets are current assets less inventory and prepaid expenses; confirm quick liabilities if bank overdraft appears.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/leac205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 5: Accounting Ratios",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Accounting Ratios | Class 12 | Part 2 | Current ratio | quick ratio",
+     "url": "https://www.youtube.com/watch?v=6pBrc8X7p8A",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "768,465 views"
+    }
+   ]
+  },
+  {
+   "name": "Goodwill: capitalisation method",
+   "ch": 2,
+   "tip": "Compare capitalised value of average profit with net assets; the difference is goodwill. Net assets exclude goodwill itself.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers goodwill)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers goodwill)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Goodwill | Capitalisation Method Questions | Partnership | Chapter 2 | Class 12 | Part 6",
+     "url": "https://www.youtube.com/watch?v=qLfXNfKqmwg",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "282,353 views"
+    }
+   ]
+  },
+  {
+   "name": "Change in ratio: reserves and accumulated profits or losses",
+   "ch": 3,
+   "tip": "Distribute reserves and accumulated profits or losses to partners in old ratio through the partners' capital accounts.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Change in Profit sharing ratio | RESERVES | Class 12 | Accountancy | Chapter 2 | Part 4",
+     "url": "https://www.youtube.com/watch?v=eJretzFp1IU",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "222,829 views"
+    }
+   ]
+  },
+  {
+   "name": "Sacrificing and gaining ratio",
+   "ch": 3,
+   "tip": "Sacrificing ratio is old minus new; gaining ratio is new minus old; a positive sign tells you the partner sacrifices.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Change in Profit sharing Ratio | Part 1 | New, Sacrificing & Gaining Ratio | Class 12 Accounts 2026",
+     "url": "https://www.youtube.com/watch?v=gX2JpqDJM7s",
+     "source": "YouTube - Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "71,454 views"
+    }
+   ]
+  },
+  {
+   "name": "Interest on debentures",
+   "ch": 8,
+   "tip": "Interest is on face value; for TDS, credit TDS payable, pay the rest, and remember the due date is accrued.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/leac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 2: Issue and Redemption of Debentures",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Issue of debentures | Part 5. Interest on debentures | Term 2 Accounts | Most Important in Boards",
+     "url": "https://www.youtube.com/watch?v=tV4U9XFDxVY",
+     "source": "YouTube - Sunil Panda-The Educator",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "188,584 views"
+    }
+   ]
+  },
+  {
+   "name": "Admission: goodwill and premium",
+   "ch": 4,
+   "tip": "Identify whether goodwill is paid in cash or kept in the business, and whether it goes to old partners' capital or current account.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "ADMISSION - Accounting for Goodwill | Class 12 | Accounts | Part 3",
+     "url": "https://www.youtube.com/watch?v=c-6JDmSJ4h8",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "460,959 views"
+    }
+   ]
+  },
+  {
+   "name": "Goodwill: average profit method",
+   "ch": 2,
+   "tip": "Adjust each year's profit for abnormal items before averaging; apply the weighted average only when weights are given.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers goodwill)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers goodwill)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Goodwill | Average profit Method | Partnership | Chapter 2 | Class 12 | Part 1",
+     "url": "https://www.youtube.com/watch?v=ZTZvBSHZoMw",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "801,369 views"
+    }
+   ]
+  },
+  {
+   "name": "Admission: journal entries and other items",
+   "ch": 4,
+   "tip": "Practise a full set: goodwill, revaluation, reserves, capital brought in; then close with the new balance sheet.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Admission of Partner | | Class 12 Accounts | CBSE Board Exam 2026-27",
+     "url": "https://www.youtube.com/watch?v=5572wLuVWbw",
+     "source": "YouTube - Next Toppers - 12th Commerce",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "113,394 views"
+    }
+   ]
+  },
+  {
+   "name": "Past adjustments and rectification of omitted items",
+   "ch": 1,
+   "tip": "Use a statement of adjustment: compute what each partner should have got versus what they got, then pass one net entry.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/leac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 1: Accounting for Partnership: Basic Concepts",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Fundamentals - Partnership | Past adjustments-Chapter 1 | Accountancy Class 12 | Easiest way |Part 9",
+     "url": "https://www.youtube.com/watch?v=O0dw2doo1UI",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "598,644 views"
+    }
+   ]
+  },
+  {
+   "name": "Issue of shares: other items",
+   "ch": 7,
+   "tip": "Calls in arrears and in advance are entered at actual receipt; separate them from forfeiture or surplus application money.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/leac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part II Ch 1: Accounting for Share Capital",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Issue of Shares | Calls in arrears and advance | Class 12 | Accounts | Part 6",
+     "url": "https://www.youtube.com/watch?v=CYCWhmAFdgg",
+     "source": "YouTube - Rajat Arora",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "666,272 views"
+    }
+   ]
+  },
+  {
+   "name": "Other reconstitution items",
+   "ch": 3,
+   "tip": "Practise mixed questions in one sitting: new ratio, goodwill, revaluation and reserves together, then prepare capital accounts.",
+   "resources": [
+    {
+     "title": "NCERT Accountancy Class 12 - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The official chapter; board questions follow its examples and wording.",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT Hindi-medium chapter - Part I Ch 2: Reconstitution - Admission of a Partner (covers change in profit-sharing ratio)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhac102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter.",
+     "pick": "official"
+    },
+    {
+     "title": "Change in Profit Sharing Ratio – Super One Shot | Class 12 Accountancy | Ushank Sir",
+     "url": "https://www.youtube.com/watch?v=jz254aMHT-g",
+     "source": "YouTube - Commerce and Fun",
+     "type": "video",
+     "lang": "both",
+     "why": "Widely watched free lesson (Hindi/English mix) for this topic.",
+     "pick": "popular",
+     "popular": "337,464 views"
+    }
+   ]
+  }
+ ],
+ "notes": "Chapter mapping to NCERT: Part I has 4 chapters (our ch 1; ch 2-4 all sit in Part I Ch 2 Admission; ch 5 retirement/death; ch 6 dissolution), Part II has 6 (our ch 7-12). Hindi medium: all chapters except Analysis of Financial Statements (ch 10), where no Hindi NCERT chapter was found (the Hindi Part II has 5 chapters, lhac201-205; ratios and cash flow are lhac204 and lhac205). No NCERT Exemplar for Accountancy found. Not-for-profit organisations is not in the NCERT Class 12 book or the 2025-26 syllabus, so only a video is given. Securities premium has only a small-channel video (about 12K views); a stronger dedicated video was not found. Web explainers (BYJU'S, Toppr etc.) were not added because pages were not verified. CBSE per-topic question banks and DIKSHA/NIOS Accountancy pages were not verified. View counts were read from YouTube search results on 9 Dec 2026 and will drift. Videos are mostly Hinglish (Rajat Arora, Sunil Panda and similar channels)."
+}

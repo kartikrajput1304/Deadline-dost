@@ -1,0 +1,1433 @@
+{
+ "subject": "economics",
+ "written": "9 Dec 2026",
+ "topics": [
+  {
+   "name": "Methods of measuring national income and precautions",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Intermediate goods",
+     "meaning": "Goods a firm buys to use up or transform while making something else, such as flour bought by a baker."
+    },
+    {
+     "term": "Value added",
+     "meaning": "A firm's output value minus the value of the intermediate goods it used."
+    },
+    {
+     "term": "Factor income",
+     "meaning": "Payment to the owners of labour, land, capital and enterprise: wages, rent, interest and profit."
+    }
+   ],
+   "explain": "National income can be counted in three ways, and all three must give the same total. In the product method, add the value added of every firm. In the expenditure method, add all final spending: consumption, investment, government spending and exports, less imports. In the income method, add all factor incomes. They match because whatever firms earn from sales is paid out as wages, profit, interest and rent. The key precaution is to avoid double counting. Count either only final goods or only value added, and never add intermediate goods on top. Machines that stay with a firm are investment and are counted. Gifts and other transfer payments are not payment for any production, so they do not belong in the production totals.",
+   "remember": [
+    "Expenditure: GDP = C+I+G+(X−M). Income: GDP = W+P+In+R.",
+    "Intermediate goods are never added; investment goods are added.",
+    "Avoid double counting: add only final goods or only value added, never intermediate goods again."
+   ],
+   "example": "A farmer uses no inputs and grows wheat worth Rs 50, all sold to a baker. The baker makes bread sold for Rs 200. Farmer's value added = Rs 50. Baker's value added = 200 − 50 = Rs 150. GDP = 50 + 150 = Rs 200, the value of the final bread.",
+   "video": {
+    "title": "Measurement of National Income | Chapter 4 | National Income | Class 12 | Part 1",
+    "url": "https://www.youtube.com/watch?v=SKCqVFab_TU",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec102.pdf",
+    "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-2"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Employment: workforce, formal/informal, jobless growth",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Worker",
+     "meaning": "Anyone engaged in an economic activity, whether paid by an employer, self-employed, or helping a main worker."
+    },
+    {
+     "term": "Worker-population ratio",
+     "meaning": "The number of workers for every 100 people in the population."
+    },
+    {
+     "term": "Formal sector",
+     "meaning": "Public sector units and private firms with 10 or more hired workers; everything else is the informal sector."
+    }
+   ],
+   "explain": "A worker is anyone doing economic activity, including the self-employed and those who help them. India's workforce was about 545 million in 2022-23. Workers are of three kinds: self-employed (more than half), regular salaried employees, and casual wage labourers. Workers in formal units get laws, pensions and security. All others, including farmers, small shop owners and casual labourers, are in the informal sector, where such benefits are weak. Over decades, people have moved from self-employment and regular jobs into casual wage work. This is called casualisation, and it makes workers more vulnerable. Another worry is jobless growth. From the late 1990s, GDP grew much faster than employment. So the economy produced more goods and services without creating enough jobs.",
+   "remember": [
+    "Worker-population ratio = (workers ÷ population) × 100.",
+    "Formal sector: public sector plus private units with 10 or more hired workers.",
+    "Jobless growth means GDP rises without matching growth in jobs."
+   ],
+   "example": "",
+   "video": {
+    "title": "EMPLOYMENT in 1 Shot - Everything Covered | Class 12th Indian Economy",
+    "url": "https://www.youtube.com/watch?v=nRVTdOffvr0",
+    "source": "YouTube - Commerce Wallah by PW"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Organic farming",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Ecological balance",
+     "meaning": "A steady, healthy relationship between living things and their natural surroundings."
+    },
+    {
+     "term": "Sustainable development",
+     "meaning": "Growth that meets today's needs without harming the ability of future generations to meet theirs."
+    }
+   ],
+   "explain": "Organic farming grows crops without chemical fertilisers and pesticides. Chemical-heavy farming can enter the food, pollute water, spoil soil and harm natural systems. Organic farming instead works to restore and protect ecological balance, so it supports sustainable development. Farmers swap costly inputs like chemical fertilisers for cheaper local organic inputs, which can raise returns. It needs more labour, which suits India. Demand for organic food is rising, so it can also earn export income, and the food is pesticide-free. There are problems too. Farmers need awareness and willingness to adopt it. Infrastructure and marketing are weak. In the first years yields can be lower than modern farming, which makes it hard for small and marginal farmers.",
+   "remember": [
+    "Benefits: cheaper local inputs, more jobs, export demand, healthier food, eco-friendly.",
+    "Problems: lower early yields, weak marketing and infrastructure, need for awareness."
+   ],
+   "example": "",
+   "video": {
+    "title": "Sustainable Development & Organic Farming - Rural Development | Class 12 Economics (2025-26)",
+    "url": "https://www.youtube.com/watch?v=lht3IKRtMHc",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Full employment and voluntary/involuntary unemployment",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Factors of production",
+     "meaning": "The resources used to make goods: land, labour, capital and enterprise."
+    },
+    {
+     "term": "Going wage rate",
+     "meaning": "The wage that is currently being paid in the market for a type of work."
+    }
+   ],
+   "explain": "Full employment is the level of income and output at which all factors of production, including labour, are fully used. Equilibrium in the economy does not mean full employment. The economy can settle at a level where output is below full employment because demand is too low to use every resource. Economists then separate two kinds of unemployment. Voluntary unemployment is when a person is able to work but does not want to at the going wage rate. Involuntary unemployment is when a person is willing to work at the going wage but cannot find a job. Full employment does not mean zero unemployment of every kind. It means no involuntary unemployment, because everyone who wants a job at the going wage has one.",
+   "remember": [
+    "Full employment: all factors of production are fully used; no involuntary unemployment.",
+    "Involuntary: willing at the going wage but cannot get work. Voluntary: unwilling at that wage."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class12 Macroeconomics Chapter 4| Full Employment & Involuntary & Voluntary Unemployment 2022-23",
+    "url": "https://www.youtube.com/watch?v=Z8Q0r2zssNc",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+    "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4"
+   ],
+   "check": true,
+   "check_why": "Voluntary and involuntary unemployment and the going wage rate are not in the NCERT chapter; only the full employment part is covered."
+  },
+  {
+   "name": "Equilibrium income: AD-AS and saving-investment approach",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Ex ante",
+     "meaning": "Planned or expected, as decided before the actual spending or production takes place."
+    },
+    {
+     "term": "Aggregate demand (AD)",
+     "meaning": "The total planned spending on final goods and services in the economy."
+    },
+    {
+     "term": "Autonomous",
+     "meaning": "Not dependent on income; it stays the same whatever the level of income."
+    }
+   ],
+   "explain": "With the price level fixed, the economy is in equilibrium when planned supply equals planned demand. Supply is simply output, Y. Demand is AD = C̄ + cY + I, where C̄ is autonomous consumption, c is the marginal propensity to consume and I is autonomous investment. Setting Y = AD gives Y* = (C̄ + I) ÷ (1 − c). On a graph, equilibrium is where the AD line cuts the 45° line. If demand is above output, firms see unplanned stock fall and raise output. If demand is below output, stock piles up and they cut output. In the saving-investment approach, the same equilibrium is reached where planned saving equals planned investment (S = I).",
+   "remember": [
+    "Equilibrium: Y = AD, with Y* = (C̄ + I) ÷ (1 − c).",
+    "Draw AD against the 45° line and mark equilibrium E.",
+    "Saving-investment approach: planned S = planned I at equilibrium."
+   ],
+   "example": "If C = 40 + 0.8Y and I = 10, then Y = 50 + 0.8Y, so Y = 50 ÷ 0.2 = 250.",
+   "video": {
+    "title": "EQUILIBRIUM LEVEL OF OUTPUT | AD-AS & S-I APPROACH. AD-AS Part 3 | Class 12 Macro economics | Graphs",
+    "url": "https://www.youtube.com/watch?v=r8NIewOekuw",
+    "source": "YouTube - Sunil Panda-The Educator"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+    "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4"
+   ],
+   "check": true,
+   "check_why": "The S = I (saving-investment) approach is not worked out in the current NCERT chapter; it is the standard syllabus statement and should be confirmed against the teacher's notes."
+  },
+  {
+   "name": "Comparative growth: India, China and Pakistan",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "GVA",
+     "meaning": "Gross value added: the value of a sector's output after deducting intermediate goods; used for sector shares of GDP."
+    },
+    {
+     "term": "Workforce share",
+     "meaning": "The percentage of all working people who are employed in a given sector."
+    }
+   ],
+   "explain": "India and Pakistan became independent in 1947 and the People's Republic of China was formed in 1949. Their first plans began in 1951 (India), 1953 (China) and 1956 (Pakistan). Until the 1980s their growth rates and incomes per person were similar. Then they moved apart. In 1980-90 China grew about 10.3 per cent a year, Pakistan 6.3 and India 5.7. In 2015-17 India led at 7.3, ahead of China at 6.8 and Pakistan at 5.3. In 2024 the figures were India 6.5, China 5.0 and Pakistan 3.1. In all three, services now give the largest share of output. China moved from farming to industry and then services. India and Pakistan moved more directly to services. Farming still employs a larger share of workers in India (43 per cent) than in China (23) or Pakistan (36).",
+   "remember": [
+    "Reforms: China 1978, Pakistan 1988, India 1991.",
+    "China shifted step by step: agriculture, then industry, then services.",
+    "Learn the growth table for 1980-90, 2015-17 and 2024."
+   ],
+   "example": "",
+   "video": {
+    "title": "Comparative experience of India and Its neighbours | India China and Pakistan | Class 12 | One shot",
+    "url": "https://www.youtube.com/watch?v=Yt2CYgsW4yA",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Real vs nominal GDP, GDP deflator, GDP and welfare",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Base year",
+     "meaning": "The chosen year whose prices are used to value output when real GDP is worked out."
+    },
+    {
+     "term": "Externality",
+     "meaning": "A benefit or harm that one party causes to others without being paid or charged for it."
+    }
+   ],
+   "explain": "Nominal GDP values this year's output at this year's prices. Real GDP values the same output at base-year prices. So real GDP changes only when the quantity of output changes, while nominal GDP can also rise just because prices rose. The ratio of nominal to real GDP shows how prices have changed. This is the GDP deflator: GDP deflator = (nominal GDP ÷ real GDP) × 100. GDP is often used as a sign of welfare, but it is a poor measure for three reasons. First, the gain may go to a few people only. Second, unpaid or barter activities, like housework, are not counted. Third, externalities such as pollution are ignored, so GDP can overstate welfare.",
+   "remember": [
+    "GDP deflator = (nominal GDP ÷ real GDP) × 100.",
+    "Three limits of GDP as welfare: distribution, non-monetary exchanges, externalities.",
+    "Negative externalities make GDP overstate welfare; positive ones make it understate."
+   ],
+   "example": "Nominal GDP = Rs 600 crore, real GDP = Rs 500 crore. GDP deflator = 600 ÷ 500 × 100 = 120, so prices are 20 per cent above the base year.",
+   "video": {
+    "title": "National income | Real and Nominal GDP | Class 12 |",
+    "url": "https://www.youtube.com/watch?v=nI7q1qBdZR4",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Excess and deficient demand: inflationary and deflationary gaps",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Full employment output",
+     "meaning": "The output produced when all factors of production in the economy are fully employed."
+    },
+    {
+     "term": "Gap",
+     "meaning": "The difference between the demand actually present and the demand needed to buy full employment output."
+    }
+   ],
+   "explain": "Equilibrium output need not equal full employment output. If aggregate demand (AD) is more than full employment output, there is excess demand, and NCERT says this leads to rising prices in the long run. If AD is less than full employment output, there is deficient demand. Some workers and resources stay idle, and prices tend to fall in the long run. Exam papers often call the excess of AD over full employment output the inflationary gap, and the shortfall the deflationary gap. These two labels are not used in the NCERT chapter. To correct excess demand, the government can cut its spending or raise taxes, and the RBI can reduce money supply, for example by raising CRR or bank rate. To correct deficient demand, these tools work in the opposite direction.",
+   "remember": [
+    "Excess demand: AD above full employment output, causing inflation.",
+    "Deficient demand: AD below full employment output, causing unemployment.",
+    "Gaps are measured as the excess or shortfall of AD at full employment output."
+   ],
+   "example": "",
+   "video": {
+    "title": "Excess Demand and Deficient Demand | Chapter 9 | Class 12 | One Shot",
+    "url": "https://www.youtube.com/watch?v=b3I1FPLlWlU",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+    "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Pakistan: strategies and performance",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Import substitution",
+     "meaning": "Making goods at home so that they no longer need to be imported, usually with tariff protection."
+    },
+    {
+     "term": "Denationalisation",
+     "meaning": "Handing government-owned industries back to private owners."
+    },
+    {
+     "term": "Remittances",
+     "meaning": "Money sent home by citizens working abroad."
+    }
+   ],
+   "explain": "Pakistan, like India, chose a mixed economy where public and private sectors exist together. In the late 1950s and 1960s it used import-substitution policies: tariffs to protect consumer goods industries and direct controls on competing imports. The Green Revolution brought machines and more public investment in some areas, and foodgrain output rose. In the 1970s capital goods industries were nationalised. In the late 1970s and 1980s the policy turned to denationalisation and encouraging private firms. Western financial support and remittances from workers in the Middle East helped growth. Reforms began in 1988. Afterwards growth slowed, and scholars link this to political instability, dependence on remittances and aid, and farm output that depended on good harvests.",
+   "remember": [
+    "Pakistan's reforms started in 1988; India's in 1991; China's in 1978.",
+    "Foreign exchange came mainly from remittances and volatile farm exports.",
+    "Pakistan's HDI rank is 168, against India 130 and China 78."
+   ],
+   "example": "",
+   "video": {
+    "title": "Comparative experience of India and Its neighbours | India China and Pakistan | Class 12 | One shot",
+    "url": "https://www.youtube.com/watch?v=Yt2CYgsW4yA",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "National income aggregates: calculation (GDP, NNP, NVA, NFIA)",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Depreciation",
+     "meaning": "The loss in value of capital goods through wear and tear and ageing during a year."
+    },
+    {
+     "term": "Net factor income from abroad (NFIA)",
+     "meaning": "Factor income earned by residents abroad minus factor income earned by foreigners inside the country."
+    },
+    {
+     "term": "Net indirect taxes (NIT)",
+     "meaning": "Taxes on products and production minus subsidies; the gap between market price and factor cost."
+    }
+   ],
+   "explain": "Gross means before deducting depreciation. Net means after deducting it. Domestic means output within the country's borders. National means output by the country's own residents, wherever they are. Market price includes taxes less subsidies. Factor cost does not. The links are: NDP at market price = GDP at market price − depreciation. GNP at market price = GDP at market price + NFIA. GDP at factor cost = GDP at market price − NIT. National income (NNP at factor cost) = NDP at factor cost + NFIA. Net value added is gross value added minus depreciation. In India's accounts, GVA at market prices is taken as equal to GDP at market prices.",
+   "remember": [
+    "GNP = GDP + NFIA; NNP = GNP − depreciation.",
+    "Factor cost = market price − net indirect taxes.",
+    "National income = NNP at factor cost = NDP at factor cost + NFIA."
+   ],
+   "example": "GDP(MP) = 1000, depreciation = 100, NIT = 50, NFIA = 20. NDP(MP) = 900. NNP(MP) = 920. National income (NNP at FC) = 920 − 50 = 870.",
+   "video": {
+    "title": "National Income numericals | Complete Basics | Class 12 | Macro eco",
+    "url": "https://www.youtube.com/watch?v=7brD-45tQ2Q",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Human capital formation: education and health",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Human capital",
+     "meaning": "The skills, knowledge and health of people that raise how much they can produce."
+    },
+    {
+     "term": "Human capital formation",
+     "meaning": "Spending that builds people's skills and health, such as education, health care and training."
+    },
+    {
+     "term": "External benefit",
+     "meaning": "A benefit that reaches society in general and not only the person who paid for it."
+    }
+   ],
+   "explain": "Just as a country turns physical resources like land into factories, it can turn human resources into human capital, such as engineers and doctors, through investment. The main sources of human capital are education and health. Others are on-the-job training, migration and information about jobs and markets. An educated person earns more and helps the economy adopt new technology. A healthy person can keep working without breaks for a longer time. Human capital differs from physical capital in several ways. It cannot be touched or separated from its owner, so the owner must be present to use it. It cannot move freely between countries. Its wear with age can be reduced by further investment. It benefits society as well as its owner. India's indicators show progress: literacy rose from 16.67 per cent in 1951 to 78 per cent in 2018-22, and life expectancy has risen steadily.",
+   "remember": [
+    "Sources: education, health, on-the-job training, migration, information.",
+    "Human capital gives private and social (external) benefits; physical capital only private.",
+    "Government must step in: effects are long-lasting, buyers lack full information, and many poor cannot pay."
+   ],
+   "example": "",
+   "video": {
+    "title": "Recharge Chapter 4 | Human capital Formation | Indian Eco | Class 12 | Boards 2025",
+    "url": "https://www.youtube.com/watch?v=HiXRg-UnisY",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Basic concepts: stocks and flows, circular flow, final goods",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Stock",
+     "meaning": "A quantity measured at one point in time, such as the water in a tank or machines owned today."
+    },
+    {
+     "term": "Flow",
+     "meaning": "A quantity measured over a period of time, such as water added to the tank per hour or output per year."
+    },
+    {
+     "term": "Final goods",
+     "meaning": "Goods bought for consumption or investment and not for use as raw material in further production."
+    }
+   ],
+   "explain": "Final goods are goods that go to their end user. They are either consumption goods or capital goods. Intermediate goods are used up in making other goods. Only final goods are counted in GDP, since their price already contains the value of the inputs. A stock is measured at a point in time, like capital or inventory today. A flow is measured over a period, like output or investment in a year. Investment is a flow that adds to the capital stock. In the circular flow of income, firms pay households for factor services and households spend on the firms' goods. Income goes round and round. Hence output, income and expenditure can all measure the same GDP.",
+   "remember": [
+    "Stock is at a point in time; flow is over a period.",
+    "Intermediate goods are not counted in GDP, to avoid double counting.",
+    "Circular flow: income = output = expenditure."
+   ],
+   "example": "",
+   "video": {
+    "title": "Basic Concepts of Macroeconomics Class 12 One Shot | 12th Economics Full Chapter-2 Revision",
+    "url": "https://www.youtube.com/watch?v=ClZ1ZU9Et-k",
+    "source": "YouTube - Next Toppers - 12th Commerce"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Consumption and saving functions (APC, MPC, break-even)",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Autonomous consumption",
+     "meaning": "Spending that takes place even when income is zero, so it does not depend on income."
+    },
+    {
+     "term": "Propensity",
+     "meaning": "A tendency, here the fraction of income that people consume or save."
+    }
+   ],
+   "explain": "The consumption function links consumption to income: C = C̄ + cY. C̄ is autonomous consumption and cY is the part that rises with income. Marginal propensity to consume (MPC = ΔC ÷ ΔY = c) is the extra consumption from one extra rupee of income. It lies between 0 and 1. Saving is the part of income not consumed: S = Y − C. Marginal propensity to save is MPS = ΔS ÷ ΔY = 1 − c, so MPC + MPS = 1. The average propensity to consume is APC = C ÷ Y, and the average propensity to save is APS = S ÷ Y. At the break-even point, consumption equals income, so saving is zero. Below it, saving is negative; above it, saving is positive.",
+   "remember": [
+    "MPC + MPS = 1 and APC + APS = 1.",
+    "APC = C ÷ Y; APS = S ÷ Y.",
+    "Break-even income: C = Y and S = 0."
+   ],
+   "example": "If C = 100 + 0.8Y: at Y = 500, C = 500, so S = 0 (break-even). At Y = 600, C = 580, S = 20, APC = 580 ÷ 600.",
+   "video": {
+    "title": "Value of APC, APS, MPC, MPS & K and Their Relationship. Don't Skip this Easy and Most Important",
+    "url": "https://www.youtube.com/watch?v=d_C4sBjunyg",
+    "source": "YouTube - Sunil Panda-The Educator"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+    "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4"
+   ],
+   "check": true,
+   "check_why": "Break-even point and the formula APC + APS = 1 are standard syllabus items but not explained in the current NCERT chapter or the Vedantu page."
+  },
+  {
+   "name": "Environment and sustainable development",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Absorptive capacity",
+     "meaning": "The ability of the environment to take in waste and degradation without lasting damage."
+    },
+    {
+     "term": "Carrying capacity",
+     "meaning": "The limit within which resources are used no faster than they regenerate and waste stays within what nature can absorb."
+    },
+    {
+     "term": "Sustainable development",
+     "meaning": "Development that meets present needs without making it harder for future generations to meet theirs."
+    }
+   ],
+   "explain": "The environment does four jobs. It supplies resources, absorbs waste, sustains life through biodiversity and gives scenic and aesthetic value. It can do these without trouble while demand stays within its carrying capacity. Rising population and heavy production have pushed demand beyond this, so resources deplete and waste exceeds absorptive capacity. India's priority problems are land degradation, loss of biodiversity, air pollution (especially from vehicles in cities), fresh water management and solid waste. The Central Pollution Control Board was set up in 1974. Global concerns include global warming and ozone depletion, which led to the Kyoto agreement (1997) and the Montreal Protocol. Sustainable development means using resources in ways that leave future generations no worse off.",
+   "remember": [
+    "Four functions: supplies resources, absorbs waste, sustains life, gives aesthetic services.",
+    "Learn the definition of sustainable development with the words 'present' and 'future generations'.",
+    "Environmental crisis occurs when demand exceeds carrying capacity."
+   ],
+   "example": "",
+   "video": {
+    "title": "Environment and Sustainable Development | One Shot | Chapter 7 | Class 12",
+    "url": "https://www.youtube.com/watch?v=79B2_A4LMGk",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "China: Great Leap Forward, Cultural Revolution and reforms",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Commune",
+     "meaning": "A farming unit in which people cultivated land together instead of separately."
+    },
+    {
+     "term": "Township and village enterprises",
+     "meaning": "Businesses owned and run by local collectives rather than by the national government or private owners."
+    },
+    {
+     "term": "Special economic zone",
+     "meaning": "An area with special rules set up to attract foreign investors."
+    }
+   ],
+   "explain": "After the People's Republic was set up in 1949, China placed key sectors, firms and land under government control. In 1958 the Great Leap Forward aimed to industrialise on a massive scale, with backyard industries, and rural communes where land was farmed collectively. It ran into trouble: a severe drought killed about 30 million people, and Russia pulled out the professionals it had sent. In 1965 Mao launched the Cultural Revolution (1966-76), sending students and professionals to learn from the countryside. Reforms began in 1978 in stages. Commune land was divided into household plots, given for use and not ownership. Private firms and township and village enterprises were allowed. State firms faced competition, dual pricing was used, and special economic zones attracted foreign investors.",
+   "remember": [
+    "Great Leap Forward 1958; Cultural Revolution 1966-76; reforms 1978.",
+    "Reforms began in agriculture, foreign trade and investment, then moved to industry.",
+    "Dual pricing: some goods at government prices, the rest at market prices."
+   ],
+   "example": "",
+   "video": {
+    "title": "Comparative Development Experiences of India & Its Neighbours in One Shot | Economics Class 12th",
+    "url": "https://www.youtube.com/watch?v=FCRi2V0awTA",
+    "source": "YouTube - Commerce Wallah by PW"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Investment multiplier",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Autonomous expenditure",
+     "meaning": "Spending, such as investment, that does not depend on the level of income."
+    },
+    {
+     "term": "Multiplier",
+     "meaning": "The number of times total output rises for each unit increase in autonomous spending."
+    }
+   ],
+   "explain": "When autonomous investment rises, income rises by a bigger amount. Extra investment becomes extra income for the people who supply the goods. They spend a fraction c of it, the MPC, which becomes income for others. They spend a fraction of that, and the rounds continue with smaller and smaller amounts. The total rise in output is the sum of all rounds. The investment multiplier is k = ΔY ÷ ΔA = 1 ÷ (1 − c) = 1 ÷ MPS. A larger MPC makes the multiplier larger. The multiplier works in both directions. A fall in investment lowers income by a multiple of the fall.",
+   "remember": [
+    "k = ΔY ÷ ΔI = 1 ÷ (1 − MPC) = 1 ÷ MPS.",
+    "Higher MPC gives a larger multiplier.",
+    "Multiplier works both ways: rise and fall in investment."
+   ],
+   "example": "MPC = 0.8, so k = 1 ÷ 0.2 = 5. If investment rises by Rs 10 crore, income rises by 5 × 10 = Rs 50 crore.",
+   "video": {
+    "title": "Income Determination and Multiplier | Chapter 8 | Class 12 | One Shot",
+    "url": "https://www.youtube.com/watch?v=Fvp2QwrtDpQ",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Current challenges: other items",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Human capital",
+     "meaning": "The skills, knowledge and health of people that raise how much they can produce."
+    },
+    {
+     "term": "Informal sector",
+     "meaning": "Workers and enterprises outside the formal sector, such as farmers, small shops and casual labourers."
+    }
+   ],
+   "explain": "This is a general bucket for smaller items from the Current Challenges unit, which has four NCERT chapters. Human capital formation is about spending on education, health and training to build people's skills. Rural development covers credit, marketing, diversification into allied activities and organic farming. Employment covers workers, formal and informal work and jobless growth. Environment and sustainable development covers resource use, pollution and the need to protect the needs of future generations. Questions from this unit often ask for a definition, a list of types or sources, and the main problems. Revise each chapter's key terms and the numbers given in its tables.",
+   "remember": [
+    "Revise the key terms and tables of each of the four chapters.",
+    "Typical asks: define a term, list sources or types, state problems and measures."
+   ],
+   "example": "",
+   "video": {
+    "title": "Recharge | Indian Economic Development | Class 12 | Boards 2025",
+    "url": "https://www.youtube.com/watch?v=hZit1cjF0Fc",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec104.pdf",
+    "https://ncert.nic.in/textbook/pdf/keec105.pdf",
+    "https://ncert.nic.in/textbook/pdf/keec106.pdf",
+    "https://ncert.nic.in/textbook/pdf/keec107.pdf"
+   ],
+   "check": true,
+   "check_why": "Catch-all topic, not a single NCERT topic. I gave a general map of the unit; the editor should decide whether to keep it."
+  },
+  {
+   "name": "Income determination: other items",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Ex post",
+     "meaning": "Actual, as measured after the year is over, as in the accounts."
+    },
+    {
+     "term": "Paradox of thrift",
+     "meaning": "The idea that if everyone tries to save more, total savings in the economy do not rise and income falls."
+    }
+   ],
+   "explain": "This bucket holds extra ideas from the chapter on income determination. Ex ante values are planned, and ex post values are the actual figures in the accounts. Ex post, investment always matches saving, but plans can differ, which is what moves output. In the short run, with prices fixed, output is decided only by aggregate demand. This is the effective demand principle. An autonomous rise in spending raises output by more than itself through the multiplier. The paradox of thrift shows another point. If households save more, the MPC falls and equilibrium income falls. In NCERT's example, MPC falling from 0.8 to 0.5 cuts equilibrium income from 250 to 100, yet total savings do not change.",
+   "remember": [
+    "Effective demand principle: output is set by aggregate demand when prices are fixed.",
+    "Paradox of thrift: trying to save more lowers income; total saving stays the same or falls.",
+    "Keep ex ante (planned) and ex post (actual) separate."
+   ],
+   "example": "",
+   "video": {
+    "title": "Determination Of Income And Employment Class 12 | Class 12 Macro Economics One Shot🎯| Vishwaas Batch",
+    "url": "https://www.youtube.com/watch?v=UsvjLGaMSTQ",
+    "source": "YouTube - PW Commerce Wallah Class 12"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+    "https://www.vedantu.com/revision-notes/cbse-class-12-macro-economics-notes-chapter-4"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Human development and liberty indicators",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Liberty indicators",
+     "meaning": "Measures of freedom, such as constitutional protection of citizens' rights and an independent judiciary."
+    },
+    {
+     "term": "Maternal mortality rate",
+     "meaning": "The number of mothers who die per 1 lakh births."
+    },
+    {
+     "term": "Infant mortality rate",
+     "meaning": "The number of babies who die before age one per 1000 live births."
+    }
+   ],
+   "explain": "Human development indicators show how well people live, beyond income alone. They include life expectancy, schooling, income per person, poverty, child and maternal deaths, sanitation, drinking water and nutrition. NCERT's comparison shows China ahead of India and Pakistan on most of them. The Human Development Index (HDI) value is 0.797 for China, 0.685 for India and 0.544 for Pakistan, with ranks 78, 130 and 168. Infant mortality per 1000 live births is 4.8 in China, 25.5 in India and 51 in Pakistan. Maternal mortality per 1 lakh births is 23, 103 and 154. But the chapter adds that these indicators are not enough. We also need liberty indicators, such as constitutional protection of citizens' rights, an independent judiciary and the rule of law. Only one such measure, democratic participation, has been added, and it is given no extra weight.",
+   "remember": [
+    "Order on HDI: China first, then India, then Pakistan.",
+    "Liberty indicators matter: rights and rule of law are missing, and democratic participation gets no extra weight.",
+    "Learn two or three figures from the table for each country."
+   ],
+   "example": "",
+   "video": {
+    "title": "Comparative Development Experience of India & It's Neighbours | Economics Class12 NCERT | Animation",
+    "url": "https://www.youtube.com/watch?v=CUBPYT0lox0",
+    "source": "YouTube - SpeltOut"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Monetary policy tools (repo, CRR, OMO, bank rate)",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Reserves",
+     "meaning": "Money a bank keeps as its own cash and as deposits with RBI, set aside instead of being lent out."
+    },
+    {
+     "term": "Government bond",
+     "meaning": "A paper issued by the government to borrow money, which pays interest and can be bought and sold."
+    },
+    {
+     "term": "Liquidity",
+     "meaning": "How easily and quickly an asset can be turned into cash for use in payments."
+    }
+   ],
+   "explain": "RBI controls money supply with two groups of tools. Quantitative tools change the amount of money. Qualitative tools, such as moral suasion and margin requirements, persuade banks to lend more or less. The Cash Reserve Ratio (CRR) is the share of deposits banks must keep as cash. A higher CRR leaves less to lend, so money supply falls. Under open market operations, RBI buys government bonds to put money into the system, or sells them to take money out. In a repo, RBI buys bonds with a promise to sell them back later; the rate it charges is the repo rate. Reverse repo withdraws money, at the reverse repo rate. Bank rate is the rate at which RBI lends to banks. A higher bank rate makes loans costlier and reduces money supply.",
+   "remember": [
+    "Higher CRR, higher bank rate or selling bonds reduces money supply.",
+    "Repo injects money; reverse repo absorbs it.",
+    "Qualitative tools: moral suasion and margin requirement."
+   ],
+   "example": "",
+   "video": {
+    "title": "Banking | Chapter 6 | Class 12 | One Shot",
+    "url": "https://www.youtube.com/watch?v=HkSQf7_tKV4",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Credit creation by commercial banks",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Cash Reserve Ratio (CRR)",
+     "meaning": "The percentage of its deposits that a bank must keep as cash reserves."
+    },
+    {
+     "term": "Money multiplier",
+     "meaning": "The number of times the first deposit is expanded into total deposits; here 1 ÷ reserve ratio."
+    }
+   ],
+   "explain": "Banks accept deposits and lend out a part. When a loan is spent and deposited in a bank again, deposits rise, and money supply rises with them. This process creates credit. It is limited by the reserve ratio set by RBI, since a bank cannot lend out the amount it must hold as reserves. Take CRR of 20 per cent. A deposit of Rs 100 lets the bank keep Rs 20 and lend Rs 80. The Rs 80 is spent and comes back as a new deposit, of which 20 per cent is kept and the rest is lent. This repeats with smaller amounts each round. In the end, total deposits are Rs 500, so the money multiplier is 1 ÷ 0.20 = 5.",
+   "remember": [
+    "Money multiplier = 1 ÷ CRR (reserve ratio).",
+    "Maximum deposits = initial deposit × money multiplier.",
+    "The reserve requirement limits credit creation."
+   ],
+   "example": "CRR = 20%, first deposit Rs 100. Multiplier = 5. Total deposits = Rs 500. Of this, banks can lend up to Rs 400 in all.",
+   "video": {
+    "title": "Credit Creation by Commercial Banks - Money and Banking | Class 12 Macroeconomics 2022-23",
+    "url": "https://www.youtube.com/watch?v=Q3Dluf7oqj4",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "BoP: autonomous and accommodating transactions, deficit and surplus",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Official reserve transactions",
+     "meaning": "Buying or selling of foreign currency by the central bank to cover a gap in the balance of payments."
+    },
+    {
+     "term": "Above the line",
+     "meaning": "Autonomous items, listed above the line that separates them from the accommodating items in the balance of payments."
+    }
+   ],
+   "explain": "Autonomous transactions take place for their own reasons, such as profit, and not to fix the balance of payments gap. They are called 'above the line' items. Exports and imports of goods and foreign investment are examples. Accommodating transactions are 'below the line'. They happen because of the gap left by the autonomous ones. Official reserve transactions, where the central bank draws on or adds to its foreign exchange reserves, are the accommodating item. The balance of payments is in surplus when autonomous receipts are greater than autonomous payments, and in deficit when they are less. A deficit is met by selling reserves, and a surplus by adding to reserves. Errors and omissions are a separate item for data that could not be recorded exactly.",
+   "remember": [
+    "Autonomous items are above the line; accommodating items are below the line.",
+    "BoP surplus: autonomous receipts exceed autonomous payments. Deficit is the opposite.",
+    "Official reserve transactions are the accommodating item."
+   ],
+   "example": "",
+   "video": {
+    "title": "Balance of Payments | One Shot | Chapter 12 | Macro Economics | Class 12",
+    "url": "https://www.youtube.com/watch?v=Os1zEERvjU0",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Functions of the central bank (RBI)",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Central bank",
+     "meaning": "The main bank of a country that issues currency and controls the banking system; India's is the RBI."
+    },
+    {
+     "term": "Lender of last resort",
+     "meaning": "A central bank that is always ready to lend to commercial banks when they need funds."
+    }
+   ],
+   "explain": "The Reserve Bank of India was set up in 1935 and is India's central bank. It is the only institution that issues currency, which is why it controls the base of money creation. It controls the money supply through the bank rate, open market operations and changes in reserve ratios. It acts as banker to the government. It is also the banker to the banking system, since commercial banks keep reserves with it and borrow from it. When banks need funds, RBI lends to them at all times, so it is called the lender of last resort. It is also the custodian of the country's foreign exchange reserves. Together these are the core functions you list in an answer.",
+   "remember": [
+    "Issues currency; banker to government; banker to banks.",
+    "Controls money supply; custodian of foreign exchange reserves.",
+    "Lender of last resort: lends to banks when they need funds."
+   ],
+   "example": "",
+   "video": {
+    "title": "Banking: Commercial Banks and the Central Banks | Class 12 Economics |  CBSE Board Exam 2026-27",
+    "url": "https://www.youtube.com/watch?v=55Mz8BFPEHE",
+    "source": "YouTube - Next Toppers - 12th Commerce"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Balance of trade and current account",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Visibles",
+     "meaning": "Goods that are exported and imported; their trade makes up the balance of trade."
+    },
+    {
+     "term": "Invisibles",
+     "meaning": "Services, transfers and factor income flowing between countries."
+    },
+    {
+     "term": "Transfer payments",
+     "meaning": "Receipts for which no goods or services are given in return, such as gifts, remittances and grants."
+    }
+   ],
+   "explain": "The balance of payments records all transactions between a country and the rest of the world in a year. The current account has two parts. Balance of trade is exports of goods minus imports of goods. Exports are credits and imports are debits. If exports exceed imports there is a trade surplus; if imports exceed exports there is a trade deficit. Net invisibles are the value of exports of services, transfers and factor income minus the value of such imports. Services include shipping, banking, tourism and software. Current account balance = balance of trade + net invisibles. The current account is in surplus if receipts exceed payments, and in deficit if payments exceed receipts. A current account deficit has to be financed from the capital account.",
+   "remember": [
+    "BOT = exports of goods − imports of goods.",
+    "Current account balance = BOT + net invisibles.",
+    "Current account deficit is financed by a capital account surplus."
+   ],
+   "example": "",
+   "video": {
+    "title": "Balance of Payments | One Shot | Chapter 12 | Macro Economics | Class 12",
+    "url": "https://www.youtube.com/watch?v=Os1zEERvjU0",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Foreign exchange rate: systems, demand and supply",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Foreign exchange rate",
+     "meaning": "How many units of one country's money buy a unit of another's, such as rupees per dollar."
+    },
+    {
+     "term": "Depreciation and appreciation",
+     "meaning": "A rupee depreciates when it buys fewer dollars and appreciates when it buys more, under a flexible rate."
+    },
+    {
+     "term": "Devaluation and revaluation",
+     "meaning": "A government-made rise (devaluation) or fall (revaluation) in a fixed exchange rate."
+    }
+   ],
+   "explain": "Under a flexible rate, the rate is set where demand for foreign exchange meets supply. People need foreign exchange to buy foreign goods and services, send gifts abroad and buy foreign assets. A higher price of foreign exchange makes imports costlier in rupees, so import demand falls and the demand curve slopes down. Foreign exchange comes in when foreigners buy our exports, send gifts or buy our assets. A higher price of foreign exchange makes Indian goods cheaper for foreigners, so exports rise and the supply of foreign exchange may rise too; the supply curve is usually drawn sloping up. If more rupees are needed per dollar, the rupee has depreciated; if fewer, it has appreciated. Under a fixed rate, the government sets the rate and the central bank buys or sells foreign currency to hold it. Managed floating, also called dirty floating, lets the market move the rate, but the central bank steps in to smooth big swings.",
+   "remember": [
+    "Flexible: market sets the rate. Fixed: government sets it. Managed floating: a mixture.",
+    "Rise in rupees per dollar = depreciation of the rupee.",
+    "Devaluation and revaluation apply to fixed rates only."
+   ],
+   "example": "",
+   "video": {
+    "title": "Foreign Exchange Rate | One Shot | Easiest Explanation | Chapter 11 | Class 12 | Macro Economics",
+    "url": "https://www.youtube.com/watch?v=YbA7-dpk5jc",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Revenue and capital receipts; direct and indirect taxes",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Revenue receipts",
+     "meaning": "Government receipts that neither create a liability nor reduce the government's assets."
+    },
+    {
+     "term": "Capital receipts",
+     "meaning": "Receipts from borrowing or from selling government assets, which create liability or reduce assets."
+    },
+    {
+     "term": "Disinvestment",
+     "meaning": "Selling government shares in public sector companies."
+    }
+   ],
+   "explain": "Government receipts are of two kinds. Revenue receipts do not create a claim on the government, so they are not repayable. They are tax revenue and non-tax revenue. Non-tax revenue includes interest, dividends, profits and fees for services. Tax revenue is divided into direct taxes, which are charged on the income and profits of individuals and firms, such as income tax and corporation tax, and indirect taxes on goods and services, such as excise duty and customs duty. Since 1 July 2017, GST has applied to both goods and services. Capital receipts come from loans, which must be repaid, and from selling assets, such as sale of shares in PSUs. Borrowings are debt-creating capital receipts; recovery of loans and disinvestment are not.",
+   "remember": [
+    "Revenue receipts: no liability, not repayable. Capital receipts: create liability or reduce assets.",
+    "Direct taxes on income and profit; indirect taxes on goods and services.",
+    "GST started on 1 July 2017."
+   ],
+   "example": "",
+   "video": {
+    "title": "Government Budget & The Economy Complete Chapter One Shot | Class 12 Economics",
+    "url": "https://www.youtube.com/watch?v=DmFGE-DBQvY",
+    "source": "YouTube - Next Toppers - 12th Commerce"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Budget deficits: revenue, fiscal and primary",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Borrowing",
+     "meaning": "Money the government raises by taking loans, which must be repaid with interest."
+    },
+    {
+     "term": "Interest payments",
+     "meaning": "What the government pays each year on its past borrowings."
+    }
+   ],
+   "explain": "A deficit means spending is more than earning. Revenue deficit = revenue expenditure − revenue receipts. It shows the government is not even meeting its day-to-day spending from its regular income. Fiscal deficit is total spending minus every receipt that is not borrowing: revenue receipts plus capital receipts that create no debt, such as recovery of loans and sale proceeds of PSUs. The fiscal deficit therefore equals the government's total borrowing need. It is financed from borrowing at home, from RBI and from abroad. Primary deficit = fiscal deficit − net interest liabilities. It shows the borrowing needed for current spending, apart from interest on past loans. Revenue deficit is a part of the fiscal deficit.",
+   "remember": [
+    "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts) = borrowing.",
+    "Primary deficit = fiscal deficit − interest payments.",
+    "Revenue deficit = revenue expenditure − revenue receipts."
+   ],
+   "example": "Revenue receipts 90, non-debt capital receipts 10, total expenditure 130, interest 15. Fiscal deficit = 130 − 100 = 30. Primary deficit = 30 − 15 = 15.",
+   "video": {
+    "title": "Revenue, Fiscal & Primary deficit | Government Budget class 12 Macro economics Part 4 | Economics",
+    "url": "https://www.youtube.com/watch?v=eSMbtcJFVl4",
+    "source": "YouTube - Sunil Panda-The Educator"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Indian economy on the eve of independence (colonial era)",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Deindustrialisation",
+     "meaning": "The decline of a country's industries, here of India's handicrafts, under colonial policy."
+    },
+    {
+     "term": "Drain of wealth",
+     "meaning": "The outflow of India's surplus to Britain without a matching return flow."
+    },
+    {
+     "term": "Zamindari system",
+     "meaning": "A land system in which zamindars collected rent from cultivators and kept the profit."
+    }
+   ],
+   "explain": "Under British rule the economy was mainly farming, with about 85 per cent of people in villages. Output grew less than 2 per cent a year and per capita output about half a per cent. Farming stagnated because of land systems like the zamindari system, where profit went to zamindars, plus low technology and little irrigation. Handicrafts declined, and little modern industry took their place. The aim was to make India a supplier of raw materials and a market for British goods. Trade was controlled by Britain. India's large export surplus did not bring gold or silver in; it paid for colonial expenses in Britain, causing a drain of wealth. Social indicators were poor: literacy was below 16 per cent, infant mortality 218 per thousand and life expectancy 32 years.",
+   "remember": [
+    "Two-fold motive of deindustrialisation: raw materials supplier and market for finished goods.",
+    "First census: 1881. 1921 marks the start of the second stage of population change.",
+    "Railways were introduced in 1850."
+   ],
+   "example": "",
+   "video": {
+    "title": "INDIAN ECONOMY on the eve of INDEPENDENCE class 12 ONE SHOT | GAURAV JAIN",
+    "url": "https://www.youtube.com/watch?v=pDsa6SSmS4k",
+    "source": "YouTube - THE GAURAV JAIN"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Industrial policy, licensing and import substitution",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Licensing",
+     "meaning": "A rule that an industry needed government permission to start, expand or make new products."
+    },
+    {
+     "term": "Tariff",
+     "meaning": "A tax on imported goods that makes them costlier."
+    },
+    {
+     "term": "Quota",
+     "meaning": "A limit on the quantity of a good that can be imported."
+    }
+   ],
+   "explain": "The Industrial Policy Resolution 1956 put the state in control of the commanding heights of the economy. Industries were in three groups: those owned only by the government, those where private firms could add to public efforts, and the rest for the private sector. Even private industry needed a licence to begin, expand or diversify. Licences were easier to get in backward areas, to spread development. In 1955 the Karve Committee noted that small-scale industries could aid rural development. Trade policy was inward-looking, called import substitution: protect domestic industries from imports using tariffs and quotas. The result was a larger and more varied industry, but also the permit licence raj and low quality, since producers had a captive market.",
+   "remember": [
+    "IPR 1956: three categories of industry; private sector under licensing.",
+    "Import substitution uses tariffs and quotas.",
+    "Industry share of GDP rose from 13% (1950-51) to 24.6% (1990-91)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Indian Economy 1950-1990 | One Shot | Chapter 2 | Best Explanation | Class 12",
+    "url": "https://www.youtube.com/watch?v=ReZ6bSBOYoE",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Regional and global economic groupings",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Economic grouping",
+     "meaning": "A regional or global group that countries form as one way to strengthen their own domestic economies."
+    },
+    {
+     "term": "Globalisation",
+     "meaning": "Closer links between the economies of different countries through trade, investment and communication."
+    }
+   ],
+   "explain": "In the era of globalisation, countries try to make their own domestic economies stronger. One way is by forming regional and global economic groupings. The Class 12 book names SAARC, the European Union, ASEAN, G-8, G-20 and BRICS as examples, but it does not describe their members or work. Countries are also keen to study how their neighbours have developed, because this helps them see their own strengths and weaknesses. This matters most for developing countries, which compete with developed nations and with one another for a limited share of world markets. That is why the chapter compares India with China and Pakistan. If asked why groupings are formed, the book's answer is that nations use them to strengthen their own domestic economies in a globalised world.",
+   "remember": [
+    "Why formed: to strengthen their own domestic economies in a globalised world.",
+    "Examples named in NCERT: SAARC, EU, ASEAN, G-8, G-20, BRICS.",
+    "Studying neighbours helps a country see its own strengths and weaknesses."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12th Economics - Important International Organisations | CBSE Board Exam 2026",
+    "url": "https://www.youtube.com/watch?v=J78I9_8AuXQ",
+    "source": "YouTube - Next Toppers - 12th Commerce"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Rural development: credit, marketing and diversification",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Self-help group (SHG)",
+     "meaning": "A small group that pools members' savings and lends from it to members in need."
+    },
+    {
+     "term": "Diversification",
+     "meaning": "Moving to new crops or to other activities such as livestock, fishing and non-farm work to reduce risk."
+    },
+    {
+     "term": "Minimum support price (MSP)",
+     "meaning": "A price at which the government promises to buy certain crops from farmers."
+    }
+   ],
+   "explain": "Rural development means improving lagging areas of the village economy. Farmers need credit because income comes only after harvest. Earlier, moneylenders trapped them in debt. After 1969 India adopted social banking and began using several kinds of lenders. NABARD (National Bank for Agriculture and Rural Development) was set up in 1982 as the top body coordinating all rural lenders. Today the formal sources are commercial banks, cooperatives, regional rural banks and land development banks, while self-help groups (SHGs) fill gaps with small loans. Marketing was improved through regulated markets, better infrastructure, cooperatives, and policy tools like MSP, buffer stocks and the public distribution system (PDS). Diversification reduces dependence on farming. It includes animal husbandry, fisheries, horticulture and non-farm jobs such as food processing. Organic farming is another route to sustainable development. Milk cooperatives under Operation Flood are a success story.",
+   "remember": [
+    "NABARD set up in 1982; social banking from 1969.",
+    "Marketing measures: regulation, infrastructure, cooperatives, MSP/buffer stock/PDS.",
+    "Diversification: allied activities plus non-farm employment."
+   ],
+   "example": "",
+   "video": {
+    "title": "RURAL DEVELOPMENT in 1 Shot - Everything Covered | Class 12th Economics",
+    "url": "https://www.youtube.com/watch?v=_G98aL5F4l4",
+    "source": "YouTube - Commerce Wallah by PW"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Money: functions and other banking items",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Barter",
+     "meaning": "Exchanging goods directly for other goods without using money."
+    },
+    {
+     "term": "Double coincidence of wants",
+     "meaning": "The need for two people each to want exactly what the other has, which makes barter hard."
+    },
+    {
+     "term": "Demand deposit",
+     "meaning": "Bank deposit that can be withdrawn on demand, for example through a cheque."
+    }
+   ],
+   "explain": "Barter needs a double coincidence of wants, so searching for a partner costs a lot. Money solves this. Its main role is a medium of exchange. It is also a unit of account, since all goods can be priced in rupees. Finally it is a store of value, because wealth can be kept in money without it perishing. For this the value of money must stay fairly stable; rising prices reduce purchasing power. Notes and coins are legal tender, which no one can refuse, and are fiat money with no value of their own. Demand deposits are not legal tender, since a cheque can be refused. Demand for money rises with income, because more transactions need more money. It falls when the interest rate rises.",
+   "remember": [
+    "Money acts as a store of value, a unit of account and a medium of exchange.",
+    "Currency is legal tender; cheques and demand deposits are not.",
+    "Money demand rises with income and falls with interest rate."
+   ],
+   "example": "",
+   "video": {
+    "title": "Money | Chapter 5 | Class 12 | One Shot",
+    "url": "https://www.youtube.com/watch?v=KzQ-HYGL_YU",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Infrastructure",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Infrastructure",
+     "meaning": "Basic facilities such as roads, railways, power, water and communication that support production and daily life."
+    }
+   ],
+   "explain": "Infrastructure means the basic facilities that other economic activity depends on, such as roads, railways, ports, electricity, irrigation, communication and water supply. Good infrastructure lowers the cost of producing and moving goods and helps farmers and firms reach markets. The rural development chapter lists electricity, irrigation, credit, marketing and village roads as parts of rural infrastructure. Weak infrastructure holds back growth and rural development. Better roads, power and irrigation help farmers sell their produce and raise yields, and help small firms in villages. Check your teacher's notes for the exact points your board syllabus expects for this topic.",
+   "remember": [
+    "Examples: roads, railways, power, irrigation, communication.",
+    "Infrastructure supports growth and rural development."
+   ],
+   "example": "",
+   "video": {
+    "title": "Infrastructure | Complete chapter | Indian economic development",
+    "url": "https://www.youtube.com/watch?v=pKKTm3d6usY",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec105.pdf"
+   ],
+   "check": true,
+   "check_why": "The current NCERT book has no infrastructure chapter; it is only mentioned in passing in the Rural Development chapter."
+  },
+  {
+   "name": "Money supply and its measures",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Money supply",
+     "meaning": "The total stock of money held by the public at a point in time."
+    },
+    {
+     "term": "Currency held by public (CU)",
+     "meaning": "Notes and coins held by the public, not by banks."
+    },
+    {
+     "term": "Net demand deposits (DD)",
+     "meaning": "Deposits that can be withdrawn on demand, held by the public with commercial banks."
+    }
+   ],
+   "explain": "Money supply is a stock: the amount of money with the public at a moment. It is created by the central bank, which issues currency (high-powered money), and by commercial banks, which create deposits. RBI publishes four measures. M1 is CU plus DD. M2 is M1 plus savings deposits with post office savings banks. M3 is M1 plus net time deposits of commercial banks. M4 adds to M3 the total deposits held with post office savings organisations, except National Savings Certificates. M1 and M2 are narrow money; M3 and M4 are broad money. They are in decreasing order of liquidity, so M1 is the most liquid. M3 is the most commonly used measure.",
+   "remember": [
+    "M1 = CU + DD; M3 = M1 + net time deposits.",
+    "M1 and M2 are narrow money; M3 and M4 are broad money.",
+    "Liquidity falls from M1 to M4."
+   ],
+   "example": "",
+   "video": {
+    "title": "Money - Complete Chapter One Shot | Class 12 Economics | CBSE 2025-26",
+    "url": "https://www.youtube.com/watch?v=qTd9AfYeHUs",
+    "source": "YouTube - Next Toppers - 12th Commerce"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Balance of Payments: structure and capital account",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Balance of payments (BoP)",
+     "meaning": "A record of all economic transactions between a country and the rest of the world in a year."
+    },
+    {
+     "term": "FDI",
+     "meaning": "Foreign direct investment: a foreign firm or person buying a lasting stake in a business in another country."
+    },
+    {
+     "term": "FII",
+     "meaning": "Foreign institutional investment: investment by foreign institutions, such as mutual funds, in financial markets."
+    }
+   ],
+   "explain": "The BoP has two main accounts, the current account and the capital account, plus a small item for errors and omissions. The current account records trade in goods and services and transfer payments. The capital account records international transactions in assets such as money, shares, bonds and government debt. Buying assets abroad is a debit, since foreign exchange flows out. Selling assets to foreigners is a credit. Its items are FDI, FII, external borrowing and assistance. The capital account is in surplus when capital inflows exceed outflows. A country with a current account deficit pays for it with a capital account surplus, that is, net capital inflow. If the gap remains, official reserves are used.",
+   "remember": [
+    "BoP = current account + capital account + errors and omissions.",
+    "Capital account items: FDI, FII, external borrowing, assistance.",
+    "Purchase of an asset is a debit; sale of an asset is a credit."
+   ],
+   "example": "An Indian company buys a UK car firm: debit on the capital account. A Chinese buyer buys shares of an Indian company: credit.",
+   "video": {
+    "title": "Balance of Payments | One Shot | Easiest Explanation | Chapter 12 | Class 12 | Macro Economics",
+    "url": "https://www.youtube.com/watch?v=t9RJWF34ebw",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Objectives of the government budget and fiscal policy",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Fiscal policy",
+     "meaning": "The government's use of its taxes and spending to influence the economy."
+    },
+    {
+     "term": "Progressive tax",
+     "meaning": "A tax in which the rate rises as income rises."
+    }
+   ],
+   "explain": "The budget is the government's tool to raise welfare through three functions. The allocation function is to provide goods like defence, roads and administration, which the market cannot provide. The redistribution function is to change the distribution of income through taxes and transfers, for example by progressive income tax, so that it is fairer. The stabilisation function is to correct swings in income and employment. When demand is too low for full use of resources, the government raises demand. When demand is above output and causes inflation, it reduces demand. Some taxes and welfare transfers work as automatic stabilisers. When income falls, taxes fall automatically and welfare payments rise, which partly cushions the fall in demand.",
+   "remember": [
+    "Three functions: allocation, redistribution, stabilisation.",
+    "Progressive income tax supports the redistribution objective.",
+    "Automatic stabilisers reduce only part of the fluctuation."
+   ],
+   "example": "",
+   "video": {
+    "title": "CBSE Class 12 | Government Budget - L2 | Objectives of Government Budget | Economics | Macro| Padhle",
+    "url": "https://www.youtube.com/watch?v=Hurp-xw8w6E",
+    "source": "YouTube - Padhle Commerce"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Agriculture 1947-90: land reforms, Green Revolution, subsidies",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Land ceiling",
+     "meaning": "A legal limit on the maximum land one person or family may own."
+    },
+    {
+     "term": "HYV seeds",
+     "meaning": "High yielding variety seeds that give much more output per hectare when used with proper inputs."
+    },
+    {
+     "term": "Marketed surplus",
+     "meaning": "The part of farm output that farmers sell in the market."
+    }
+   ],
+   "explain": "At independence, intermediaries such as zamindars collected rent without improving land. Land reforms abolished intermediaries and made tillers owners, so they had an incentive to produce more. Some 200 lakh tenants were freed from zamindars and dealt with the government directly. Land ceilings aimed to cut concentration of land. Loopholes weakened them, and reforms succeeded mainly in Kerala and West Bengal. The Green Revolution began in the mid-1960s, using HYV seeds, mainly for wheat and rice, with fertiliser and water. In its first phase it reached richer states like Punjab, Andhra Pradesh and Tamil Nadu. It later spread, and India became self-sufficient in foodgrains. Subsidies on inputs helped small farmers adopt the new methods, but critics say they burden the budget and benefit richer regions. About 65 per cent still worked in agriculture in 1990.",
+   "remember": [
+    "Land reforms: abolition of intermediaries, land to the tiller, land ceiling.",
+    "Green Revolution: HYV seeds for wheat and rice; made India self-sufficient in foodgrains.",
+    "Subsidy debate: needed for small farmers vs burden on budget."
+   ],
+   "example": "",
+   "video": {
+    "title": "INDIAN ECONOMY 1950 to 1990 class 12 ONE SHOT | GAURAV JAIN",
+    "url": "https://www.youtube.com/watch?v=-dWpqlDf6RE",
+    "source": "YouTube - THE GAURAV JAIN"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Economic reforms since 1991 (LPG)",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "LPG",
+     "meaning": "Short for liberalisation, privatisation and globalisation, the three heads of the 1991 reforms."
+    },
+    {
+     "term": "Stabilisation measures",
+     "meaning": "Short-term steps to fix the balance of payments and control inflation."
+    },
+    {
+     "term": "Structural reforms",
+     "meaning": "Long-term measures to make the economy more efficient and competitive."
+    }
+   ],
+   "explain": "By 1991 India faced a crisis. The government could not repay foreign loans, prices of essentials were rising, and foreign exchange reserves would barely cover two weeks of imports. India took about $7 billion from the World Bank and IMF, who wanted the economy opened up. This led to the New Economic Policy, which had stabilisation and structural parts. Liberalisation ended most industrial licensing, reformed the financial sector, taxes and foreign exchange rules, and eased trade and investment. Privatisation means shedding government ownership of public sector firms, including partial sale called disinvestment. Globalisation links India more closely with the world economy through outsourcing and WTO rules. Since then, growth has risen and services lead, but critics point to weak farm growth and limited jobs.",
+   "remember": [
+    "Crisis of 1991: reserves low, import bill high; loan from World Bank and IMF.",
+    "LPG: liberalisation, privatisation, globalisation.",
+    "Criticism: agriculture and employment did not gain as much."
+   ],
+   "example": "",
+   "video": {
+    "title": "NEP - 1991 | LiberaliSation, privatisation and globalisation | One shot | Chapter 3",
+    "url": "https://www.youtube.com/watch?v=n3lIaQzlbWo",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Revenue and capital expenditure",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Asset",
+     "meaning": "Something of value that a government owns, such as land, buildings or machinery."
+    },
+    {
+     "term": "Grants",
+     "meaning": "Money the government gives to states or others without expecting repayment."
+    }
+   ],
+   "explain": "Revenue expenditure is spending that does not create any physical or financial asset for the government. It pays for the normal running of departments and services, interest on past borrowing, and grants to state governments and others. Grants are counted here even if the recipient uses them to build assets. Capital expenditure is spending that creates assets or reduces liabilities. It includes buying land, buildings, machinery and equipment, buying shares, and giving loans and advances to states, Union Territories and public sector undertakings. In budget documents, both kinds were also split into plan and non-plan expenditure. A simple test is to ask whether the spending adds to the government's assets or cuts its liabilities, such as repaying a loan. If it does, it is capital expenditure.",
+   "remember": [
+    "Revenue expenditure: no asset created, e.g. salaries, interest, grants.",
+    "Capital expenditure: creates assets or cuts liabilities, e.g. land, buildings, loans and advances.",
+    "Interest payments are revenue expenditure."
+   ],
+   "example": "",
+   "video": {
+    "title": "Recharge Chapter 10 | Government Budget | Class 12 | Boards 2025",
+    "url": "https://www.youtube.com/watch?v=WB1xlnhGxTw",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Five Year Plans: goals and planning",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Plan",
+     "meaning": "A document that sets goals and says how a nation's resources will be used to reach them in a fixed period."
+    },
+    {
+     "term": "Perspective plan",
+     "meaning": "A long-term plan covering twenty years; the five year plans were meant to lay the base for it."
+    }
+   ],
+   "explain": "After independence, India chose a mixed economy, with a strong public sector alongside private property and democracy. The Planning Commission was set up in 1950 with the Prime Minister as chairperson, and the era of five year plans began. The plans had four goals: growth, modernisation, self-reliance and equity. Growth means a rise in the country's capacity to produce goods and services; a steady rise in GDP is a good sign of it. Modernisation means new technology and a changed social outlook; self-reliance means avoiding imports of what can be made at home; equity means that benefits reach the poor. Each plan could stress only some goals, since resources are limited and goals can clash. The Second Plan was based on the ideas of P. C. Mahalanobis. Plans did not fix output of every good. They gave a lead in key areas such as power and irrigation and left the rest to the market.",
+   "remember": [
+    "Four goals: growth, modernisation, self-reliance, equity.",
+    "Planning Commission set up in 1950, with the Prime Minister as chairperson.",
+    "Mahalanobis, called the architect of Indian planning, shaped the Second Plan."
+   ],
+   "example": "",
+   "video": {
+    "title": "Indian Economy 1950-1990 | Economics Class12 NCERT| Animation",
+    "url": "https://www.youtube.com/watch?v=pEHTuyGxAfY",
+    "source": "YouTube - SpeltOut"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Globalisation: WTO, outsourcing, regional groupings",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Outsourcing",
+     "meaning": "Hiring regular services from outside sources, often in another country, that a company earlier did itself."
+    },
+    {
+     "term": "WTO",
+     "meaning": "World Trade Organisation, founded in 1995 to administer global trade rules."
+    },
+    {
+     "term": "BPO",
+     "meaning": "Business process outsourcing, such as call centres and record keeping done for foreign firms."
+    }
+   ],
+   "explain": "Globalisation means integrating a country's economy with the world economy. Events elsewhere then affect India, and the world becomes more interdependent. Outsourcing is one outcome. Companies in developed countries buy services such as call centres, accounting, banking, film editing and medical advice from India. Fast communication links and low wages with skilled people make India a favoured destination. The WTO was founded in 1995 as successor to GATT, which started in 1948 with 23 countries. It aims to set up rule-based trade where countries cannot put arbitrary restrictions, and to cover goods and services. India has kept its WTO commitments by removing quantitative restrictions (limits on how much can be imported) and cutting tariffs (taxes on imports). Some people argue that developing countries gain little because developed markets stay closed to them.",
+   "remember": [
+    "WTO founded 1995, successor to GATT (1948).",
+    "Outsourcing: services bought from external sources, often abroad.",
+    "Nations join regional groupings of countries, such as SAARC and the European Union, to strengthen their own economies."
+   ],
+   "example": "",
+   "video": {
+    "title": "Liberalisation, Privatisation & Globalisation | Economics Class12 NCERT | Animation",
+    "url": "https://www.youtube.com/watch?v=nnwNdm2Ig-w",
+    "source": "YouTube - SpeltOut"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Development experience: other items",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Mixed economy",
+     "meaning": "An economy in which the government and the market together decide what, how and for whom to produce."
+    },
+    {
+     "term": "Public sector undertaking (PSU)",
+     "meaning": "A firm owned and run by the government."
+    }
+   ],
+   "explain": "This bucket holds extra points from the Development Experience unit. Under planning, India followed a mixed economy where the government and the market together answer what to produce, how, and for whom. Small-scale industries were promoted because they use more labour, and some products were reserved for them. Public sector firms helped industry but were criticised for losses, monopoly and too little competition. Between 1950-51 and 1990-91 the share of industry in GDP rose from 13 to 24.6 per cent, and services became the largest sector. After 1991 reforms, GDP growth has been led by services, while farm growth slowed and job growth lagged. Revise data points, the pros and cons of each policy, and the difference between 1950-90 and post-1991.",
+   "remember": [
+    "Mixed economy: government and market together.",
+    "Pros and cons of PSUs, licensing and protection are common questions.",
+    "Compare 1950-90 policy with post-1991 reforms."
+   ],
+   "example": "",
+   "video": {
+    "title": "Recharge Chapter 2 | Indian eco | Class 12 | Boards 2025",
+    "url": "https://www.youtube.com/watch?v=z5zjbiat-lk",
+    "source": "YouTube - Rajat Arora"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+    "https://ncert.nic.in/textbook/pdf/keec103.pdf"
+   ],
+   "check": true,
+   "check_why": "Catch-all topic, so scope is uncertain. I used points from the 1950-90 and 1991 reforms chapters; editor to confirm."
+  },
+  {
+   "name": "Public goods",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Private good",
+     "meaning": "A good such as a shirt that only the buyer can use and others can be kept from using."
+    },
+    {
+     "term": "Free rider",
+     "meaning": "A person who enjoys a good without paying for it."
+    }
+   ],
+   "explain": "A public good is something like national defence, roads, government administration or a public park. It differs from a private good in two ways. First, it is non-rivalrous: one person's use does not reduce what is left for others. If you eat a chocolate, nobody else can. If you enjoy clean air, others still can. Second, it is non-excludable: it is hard or impossible to stop non-payers from using it. Such non-payers are free riders. People rarely pay willingly for something they get free, so the market does not supply these goods, and the government must step in. Public provision means the budget pays for them. Public production means the government makes them itself. They can be made by private firms too.",
+   "remember": [
+    "Two features: non-rivalrous and non-excludable.",
+    "Free-rider problem is why the market fails to provide public goods.",
+    "Public provision is not the same as public production."
+   ],
+   "example": "",
+   "video": {
+    "title": "Public Goods and Private Goods, public goods and private goods in Public Finance, economics",
+    "url": "https://www.youtube.com/watch?v=fmfDTm3tOUQ",
+    "source": "YouTube - DWIVEDI GUIDANCE"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  }
+ ]
+}

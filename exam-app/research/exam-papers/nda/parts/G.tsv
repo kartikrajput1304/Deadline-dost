@@ -1,0 +1,361 @@
+year	paper	source	q_no	subject	section	marks	neg	type	chapter	concept	gist	nature	flag
+2025	II Maths	image	1	Mathematics		2.5	0.83	MCQ1	M11-8	GP and logarithms	Powers equal; exponents in GP; decide if bases are AP or logs of bases GP	reasoning	
+2025	II Maths	image	2	Mathematics		2.5	0.83	AR	M11-1	Set difference and complements	Check two set-difference identities involving complements	reasoning	statement-type
+2025	II Maths	image	3	Mathematics		2.5	0.83	MCQ1	M11-6	Factorials	From a ratio of factorials with 2x and x, find value of (3x)!	numerical	
+2025	II Maths	image	4	Mathematics		2.5	0.83	MCQ1	X:Number Theory	Trailing zeros of factorial	Count values of n for which n! ends in exactly two zeros	numerical	
+2025	II Maths	image	5	Mathematics		2.5	0.83	AR	M11-8	AP, GM and AM with logs	Terms 10+log x,y,z in AP; check GM and AM statements	reasoning	statement-type
+2025	II Maths	image	6	Mathematics		2.5	0.83	MCQ1	M11-8	Sum of odd numbers series	Number of terms of odd-number series summing to a given large number	numerical	
+2025	II Maths	image	7	Mathematics		2.5	0.83	MCQ1	M11-8	Common terms of two APs	Count terms common to two given APs of different lengths	numerical	
+2025	II Maths	image	8	Mathematics		2.5	0.83	MCQ1	M11-4	Cube roots of unity	Evaluate difference of two high powers of expressions in omega	numerical	
+2025	II Maths	image	9	Mathematics		2.5	0.83	MCQ1	X:Number Theory	Remainders of powers	Remainder when a large power of 5 is divided by 13	numerical	
+2025	II Maths	image	10	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant of inverse matrix	Determinant of the inverse of a given 2x2 matrix	numerical	
+2025	II Maths	image	11	Mathematics		2.5	0.83	MCQ1	M11-1	Sets: word problem	Students liking cricket and football; count liking exactly one game	numerical	
+2025	II Maths	image	12	Mathematics		2.5	0.83	MCQ1	M12-4	Consistency of linear system	Nature of solution set of two linear equations in two unknowns	reasoning	
+2025	II Maths	image	13	Mathematics		2.5	0.83	MCQ1	M11-4	Powers of complex numbers	Given power-product of (1-i)/(1+i) terms equals 1, find least positive m-n	numerical	
+2025	II Maths	image	14	Mathematics		2.5	0.83	MCQ1	M12-4	Cramer's rule	Compute determinant D2 for a 3-variable system	numerical	
+2025	II Maths	image	15	Mathematics		2.5	0.83	AR	M12-3	Inverse and transpose of product	Check three product rules for inverse/transpose of non-singular matrices; count correct	conceptual	statement-type
+2025	II Maths	image	16	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant row swaps	Identify determinant equal to given one after row/column permutation	conceptual	
+2025	II Maths	image	17	Mathematics		2.5	0.83	MCQ1	M11-4	Cube roots of unity	Sum of squares of three omega-based combinations of a and b	numerical	
+2025	II Maths	image	18	Mathematics		2.5	0.83	MCQ1	M11-6	Permutations with divisibility	Count 4-digit numbers from digits 1-4, no repeats, divisible by 4	numerical	
+2025	II Maths	image	19	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant of triangle sides	Evaluate 3x3 determinant involving perimeter and sides	numerical	
+2025	II Maths	image	20	Mathematics		2.5	0.83	MCQ1	M11-7	Greatest binomial coefficient	Identify the greatest coefficient in expansion of (1+x)^100	conceptual	
+2025	II Maths	image	21	Mathematics		2.5	0.83	PARA	M11-4	Quadratic with log coefficients	Roots of quadratic with base-0.5 log coefficients; express beta	reasoning	shared stem Q21-22
+2025	II Maths	image	22	Mathematics		2.5	0.83	PARA	M11-4	Quadratic with log coefficients	Relation between roots alpha and beta of that quadratic	reasoning	shared stem Q21-22
+2025	II Maths	image	23	Mathematics		2.5	0.83	PARA	M11-8	Sums of logs of GPs	Given p+q equals a value, locate n for sums of logs of 2^j and 5^j	numerical	shared stem Q23-24
+2025	II Maths	image	24	Mathematics		2.5	0.83	PARA	M11-8	Sums of logs of GPs	Given p+q equals a value, find q-p in terms of a log	numerical	shared stem Q23-24
+2025	II Maths	image	25	Mathematics		2.5	0.83	PARA	M11-3	Sum-to-product trig identities	Ratio of sum of sines to sum of cosines in terms of half-angles	conceptual	shared stem Q25-26
+2025	II Maths	image	26	Mathematics		2.5	0.83	PARA	M11-3	Sum-to-product trig identities	Ratio of difference of squares to sum of squares of the sums as a cosine	conceptual	shared stem Q25-26
+2025	II Maths	image	27	Mathematics		2.5	0.83	PARA	M11-3	Trig values and cosec	Evaluate expression from cosec 20 and cosec 70 degrees	numerical	shared stem Q27-28
+2025	II Maths	image	28	Mathematics		2.5	0.83	PARA	M11-3	Trig values and cosec	Evaluate (p^2+q^2)/(p^2 q^2) for cosec of complementary angles	numerical	shared stem Q27-28
+2025	II Maths	image	29	Mathematics		2.5	0.83	PARA	M11-3	General cosine equations	Count possible values of x+y from two cosine equations with restricted ranges	reasoning	shared stem Q29-30
+2025	II Maths	image	30	Mathematics		2.5	0.83	PARA	M11-3	General cosine equations	Count possible values of y-x from the same two cosine equations	reasoning	shared stem Q29-30
+2025	II Maths	image	31	Mathematics		2.5	0.83	PARA	M11-4	Discriminant: equal roots	Equal roots of a cyclic-coefficient quadratic; identify condition on a,b,c	reasoning	shared stem Q31-32
+2025	II Maths	image	32	Mathematics		2.5	0.83	PARA	M11-4	Discriminant: equal roots	Equal roots; decide whether a,b,c are in AP, GP or HP	reasoning	shared stem Q31-32
+2025	II Maths	image	33	Mathematics		2.5	0.83	PARA	M11-8	AP sums equation	Equate sum of an AP with sum of odd numbers; relation between m and n	numerical	shared stem Q33-34
+2025	II Maths	image	34	Mathematics		2.5	0.83	PARA	M11-8	AP sums equation	Count admissible m values given bounds on m and n	numerical	shared stem Q33-34
+2025	II Maths	image	35	Mathematics		2.5	0.83	PARA	M11-6	Counting with collinear points	Triangles from 8 points of which 4 are collinear	numerical	shared stem Q35-36
+2025	II Maths	image	36	Mathematics		2.5	0.83	PARA	M11-6	Counting with collinear points	Quadrilaterals from the same 8 points with 4 collinear	numerical	shared stem Q35-36
+2025	II Maths	image	37	Mathematics		2.5	0.83	PARA	M11-4	Quadratic polynomial from conditions	Quadratic with equal values at 1 and 4 and a known root; find other root	numerical	shared stem Q37-38
+2025	II Maths	image	38	Mathematics		2.5	0.83	PARA	M11-4	Quadratic polynomial from conditions	Find a+b+c for the same quadratic polynomial	numerical	shared stem Q37-38
+2025	II Maths	image	39	Mathematics		2.5	0.83	PARA	M12-4	Rotation matrix determinant	Determinant of fourth power of a 2x2 trig matrix	numerical	shared stem Q39-40
+2025	II Maths	image	40	Mathematics		2.5	0.83	PARA	M12-3	Adjoint and inverse	Inverse of adjoint of the trig matrix expressed via A	conceptual	shared stem Q39-40
+2025	II Maths	image	41	Mathematics		2.5	0.83	MCQ1	X:Number Systems (Binary)	Binary addition	Add two binary numbers	numerical	
+2025	II Maths	image	42	Mathematics		2.5	0.83	MCQ1	M11-1	Cartesian product of set differences	Number of elements in (X-Y)x(Y-X) from given set sizes	numerical	
+2025	II Maths	image	43	Mathematics		2.5	0.83	MCQ1	M11-2	Relations on finite sets	Count ordered pairs in A x B satisfying abs(x) < y	numerical	
+2025	II Maths	image	44	Mathematics		2.5	0.83	AR	M12-4	Scalar multiple of determinant	Compare det(mX)=m^n det X with scaling one row; judge both statements	conceptual	statement-type
+2025	II Maths	image	45	Mathematics		2.5	0.83	AR	M12-4	Singular matrix test	Given 3x3 matrix, decide whether inverse exists and relate to non-singularity	numerical	statement-type
+2025	II Maths	image	46	Mathematics		2.5	0.83	MCQ1	M12-2	Inverse trig sums	Sum of arccot and arccosec values, simplify to a constant angle	numerical	
+2025	II Maths	image	47	Mathematics		2.5	0.83	MCQ1	M11-3	Trig equations in an interval	Count angles in (-pi,pi) meeting a cot condition and a cosec condition together	reasoning	
+2025	II Maths	image	48	Mathematics		2.5	0.83	MCQ1	M11-3	Trig identities with x+1/x	Given x+1/x=2cos(theta), find x^3+1/x^3	conceptual	
+2025	II Maths	image	49	Mathematics		2.5	0.83	MCQ1	M11-3	Trig equations in an interval	Count solutions of tan x + sec x = 2cos x in [0, pi/2]	numerical	
+2025	II Maths	image	50	Mathematics		2.5	0.83	MCQ1	M12-2	Inverse trig: half-angle	Evaluate tan of half of an arcsec value	numerical	
+2025	II Maths	image	51	Mathematics		2.5	0.83	PARA	M12-11	Line of intersection of planes	Direction ratios of the line where two given planes meet	numerical	shared stem Q51-52
+2025	II Maths	image	52	Mathematics		2.5	0.83	PARA	M12-11	Plane through intersection of planes	Equation of plane containing that line and parallel to a given direction	numerical	shared stem Q51-52
+2025	II Maths	image	53	Mathematics		2.5	0.83	PARA	X:Sphere	Smallest sphere through points	Radius of the smallest sphere through three unit-axis points	numerical	shared stem Q53-54
+2025	II Maths	image	54	Mathematics		2.5	0.83	PARA	X:Sphere	Smallest sphere through points	Pick the plane that contains the centre of that sphere	reasoning	shared stem Q53-54
+2025	II Maths	image	55	Mathematics		2.5	0.83	PARA	M12-10	Parallelogram vertices	Find fourth vertex of parallelogram from three 3D vertices	numerical	shared stem Q55-56
+2025	II Maths	image	56	Mathematics		2.5	0.83	PARA	M12-10	Angle between vectors	cos^2 of an interior angle of that parallelogram	numerical	shared stem Q55-56
+2025	II Maths	image	57	Mathematics		2.5	0.83	MCQ1	M11-9	Family of lines	Identify what family 4y = mx - m + 2 represents as m varies	reasoning	
+2025	II Maths	image	58	Mathematics		2.5	0.83	MCQ1	M11-9	Locus: perpendicular bisector	Constant term in the equidistant-locus line for two points	numerical	
+2025	II Maths	image	59	Mathematics		2.5	0.83	AR	M11-10	Parabola properties	Check opening direction, axis and latus rectum of x^2 + 3y = 0; count correct	conceptual	statement-type
+2025	II Maths	image	60	Mathematics		2.5	0.83	MCQ1	M11-9	Intercepts of a line	Sum of axis intercepts of a given intercept-form line	numerical	
+2025	II Maths	image	61	Mathematics		2.5	0.83	MCQ1	M11-9	Normal form of a line	Pick the normal (perpendicular) form of a given line	recall	
+2025	II Maths	image	62	Mathematics		2.5	0.83	MCQ1	M11-9	Square from diagonal endpoints	Area of a square given two opposite vertices	numerical	
+2025	II Maths	image	63	Mathematics		2.5	0.83	MCQ1	M11-9	Angle between two lines	Sine of acute angle between two parametric lines	numerical	
+2025	II Maths	image	64	Mathematics		2.5	0.83	MCQ1	M11-10	Circle touching axes	Length of chord joining touch points of a circle with both axes	numerical	
+2025	II Maths	image	65	Mathematics		2.5	0.83	MCQ1	M11-10	Hyperbola foci	Distance between foci of x^2 - 4y^2 = 1	numerical	
+2025	II Maths	image	66	Mathematics		2.5	0.83	MCQ1	M12-10	Cross product magnitude	Magnitude of (a-b) x (a+b) from lengths and dot product	numerical	
+2025	II Maths	image	67	Mathematics		2.5	0.83	MCQ1	M12-10	Perpendicular vectors	Count candidate vectors perpendicular to two given vectors	numerical	
+2025	II Maths	image	68	Mathematics		2.5	0.83	MCQ1	M12-10	Area of parallelogram	Area from two side vectors	numerical	
+2025	II Maths	image	69	Mathematics		2.5	0.83	MCQ1	M12-10	Angle between diagonals	Angle between diagonals of a quadrilateral from position vectors	numerical	
+2025	II Maths	image	70	Mathematics		2.5	0.83	MCQ1	M12-10	Moment of a force	Find lambda from given moment of a force about a point	numerical	
+2025	II Maths	image	71	Mathematics		2.5	0.83	PARA	M11-12	One-sided limits	Left-hand limit of piecewise function (trig ratio branch)	numerical	shared stem Q71-72
+2025	II Maths	image	72	Mathematics		2.5	0.83	PARA	M11-12	One-sided limits	Right-hand limit of the same piecewise function (radical branch)	numerical	shared stem Q71-72
+2025	II Maths	image	73	Mathematics		2.5	0.83	PARA	M11-12	Limit of x*abs(x)	Limit of x times its absolute value at a negative point	numerical	shared stem Q73-75
+2025	II Maths	image	74	Mathematics		2.5	0.83	PARA	M12-8	Area under curve	Area between x*abs(x), x-axis and two vertical lines	numerical	shared stem Q73-75
+2025	II Maths	image	75	Mathematics		2.5	0.83	PARA	M12-6	Monotonic and differentiable	Judge whether x*abs(x) is increasing everywhere and differentiable at 0	conceptual	shared stem Q73-75; statement-type
+2025	II Maths	image	76	Mathematics		2.5	0.83	PARA	M12-1	Functional equation: x/(1-x)	Ratio f(x)/f(x+1) expressed through another argument of f	reasoning	shared stem Q76-77
+2025	II Maths	image	77	Mathematics		2.5	0.83	PARA	M12-1	Functional equation: x/(1-x)	Simplify an expression combining f at sqrt(x) and sqrt(x)+1	reasoning	shared stem Q76-77
+2025	II Maths	image	78	Mathematics		2.5	0.83	PARA	M12-5	Derivative of inverse trig and log	Slope of tangent to a given curve at x = 0.5	numerical	shared stem Q78-80
+2025	II Maths	image	79	Mathematics		2.5	0.83	PARA	M12-5	Second derivative	Second derivative of the same curve at x = 0	numerical	shared stem Q78-80
+2025	II Maths	image	80	Mathematics		2.5	0.83	PARA	M12-5	Parametric/chain derivative	With x = sin(theta), find dy/dx for the same curve	numerical	shared stem Q78-80
+2025	II Maths	image	81	Mathematics		2.5	0.83	PARA	M12-1	Domain of cube-root function	Domain of 1 minus cube root of a square	recall	shared stem Q81-82
+2025	II Maths	image	82	Mathematics		2.5	0.83	PARA	M12-6	Extrema of cusp function	Whether the function has max or min at x = 1	reasoning	shared stem Q81-82
+2025	II Maths	image	83	Mathematics		2.5	0.83	PARA	M12-5	Continuity of piecewise function	Find k making a piecewise exponential/linear function continuous	numerical	shared stem Q83-84
+2025	II Maths	image	84	Mathematics		2.5	0.83	PARA	M12-5	Derivative of exponential	Derivative of the exponential branch at x = -1	numerical	shared stem Q83-84
+2025	II Maths	image	85	Mathematics		2.5	0.83	PARA	M12-7	Integrals of e^x cos and sin	Relation between u+v and derivatives of u, v	conceptual	shared stem Q85-86
+2025	II Maths	image	86	Mathematics		2.5	0.83	PARA	M12-7	Integrals of e^x cos and sin	Check du/dx = -v and dv/dx = -u	reasoning	shared stem Q85-86; statement-type
+2025	II Maths	image	87	Mathematics		2.5	0.83	PARA	M12-5	Derivative of modulus function	Derivative of abs(x-3)+abs(x-4) at 3.5	numerical	shared stem Q87-88
+2025	II Maths	image	88	Mathematics		2.5	0.83	PARA	M12-5	Differentiability at corners	Differentiability of that function at x = 3 and x = 4	conceptual	shared stem Q87-88; statement-type
+2025	II Maths	image	89	Mathematics		2.5	0.83	PARA	M12-1	Composition of functions	Four-fold composition of a hyperbolic-type function at 0	numerical	shared stem Q89-90
+2025	II Maths	image	90	Mathematics		2.5	0.83	PARA	M12-1	Inverse function	Find the inverse of the same exponential-ratio function	numerical	shared stem Q89-90
+2025	II Maths	image	91	Mathematics		2.5	0.83	MCQ1	M12-9	Degree of a differential equation	Degree of an ODE with fractional powers of derivatives	conceptual	
+2025	II Maths	image	92	Mathematics		2.5	0.83	MCQ1	M12-7	Definite integral: fractional part	Integral of x minus floor(x) over a unit interval starting at a natural number	numerical	
+2025	II Maths	image	93	Mathematics		2.5	0.83	AR	M12-9	Verifying ODE solutions	Check whether two given functions solve two given differential equations	reasoning	statement-type
+2025	II Maths	image	94	Mathematics		2.5	0.83	MCQ1	M12-9	Variable separable ODE	General solution of (x+y)^2 dy/dx = k^2 by substitution	numerical	
+2025	II Maths	image	95	Mathematics		2.5	0.83	MCQ1	M12-7	Integral of exponential ratio	Integral of 1/(10^x + 10^-x)	numerical	
+2025	II Maths	image	96	Mathematics		2.5	0.83	AR	M12-6	Maximum area of rectangle	Perimeter-fixed rectangle: largest area is square; feasibility of a given area	reasoning	statement-type
+2025	II Maths	image	97	Mathematics		2.5	0.83	MCQ1	M12-7	Definite integrals relation	Relate two definite integrals via substitution	reasoning	
+2025	II Maths	image	98	Mathematics		2.5	0.83	MCQ1	M12-8	Area of a region	Area of rectangular region given by modulus inequalities	numerical	
+2025	II Maths	image	99	Mathematics		2.5	0.83	AR	M12-6	Monotonicity of 1/(x-5)	Statements on decreasing nature and sign of derivative	reasoning	statement-type; Assertion-Reason style
+2025	II Maths	image	100	Mathematics		2.5	0.83	AR	M12-6	Minimum via sign change	Min value of (x^3+128)/x and sign change of derivative	reasoning	statement-type; Assertion-Reason style
+2025	II Maths	image	101	Mathematics		2.5	0.83	MCQ1	M11-8	Harmonic mean	HM of five binomial coefficients C(10,r)	numerical	
+2025	II Maths	image	102	Mathematics		2.5	0.83	MCQ1	M12-13	Independent events	Probability all three farmers independently in debt	numerical	
+2025	II Maths	image	103	Mathematics		2.5	0.83	MCQ1	M11-14	Addition rule	P(laptop or desktop) from marginals and joint probability	numerical	
+2025	II Maths	image	104	Mathematics		2.5	0.83	MCQ1	M11-14	Drawing without replacement	Probability two balls drawn are both red	numerical	
+2025	II Maths	image	105	Mathematics		2.5	0.83	MCQ1	M11-14	Drawing without replacement	Probability of one ball of each colour from three drawn	numerical	
+2025	II Maths	image	106	Mathematics		2.5	0.83	AR	M12-13	Binomial distribution conditions	Choose valid conditions for using binomial distribution	recall	statement-type
+2025	II Maths	image	107	Mathematics		2.5	0.83	MCQ1	M12-13	Truth-telling probability	Probability two persons contradict each other	numerical	
+2025	II Maths	image	108	Mathematics		2.5	0.83	MCQ1	M12-13	Probability of union and intersection	Find P(English) from P(Physics), P(both), P(at least one)	numerical	
+2025	II Maths	image	109	Mathematics		2.5	0.83	AR	M12-13	Independent events	Check formulas for exactly one and at least one of two independent events	conceptual	statement-type
+2025	II Maths	image	110	Mathematics		2.5	0.83	MCQ1	M12-13	Independent trials with colours	Probability of a specified colour order in three die tosses	numerical	
+2025	II Maths	image	111	Mathematics		2.5	0.83	MCQ1	M11-14	Coin tosses	Probability two heads do not occur consecutively in four tosses	numerical	
+2025	II Maths	image	112	Mathematics		2.5	0.83	MCQ1	M11-14	Dice: prime and composite	Three dice: one prime, one composite, one neither	numerical	
+2025	II Maths	image	113	Mathematics		2.5	0.83	MCQ1	M11-14	Divisibility probability	Integer from 1-50 divisible by neither 5 nor 9	numerical	
+2025	II Maths	image	114	Mathematics		2.5	0.83	MCQ1	M11-14	Parity probability	Two chosen from 50 consecutive naturals having odd sum	numerical	
+2025	II Maths	image	115	Mathematics		2.5	0.83	MCQ1	M11-13	Standard deviation under shift	New SD of 100 observations after adding a constant to each	conceptual	
+2025	II Maths	image	116	Mathematics		2.5	0.83	MCQ1	M12-13	Binomial distribution	Find p from given P(X=1) and P(X=2) for n = 5	numerical	
+2025	II Maths	image	117	Mathematics		2.5	0.83	MCQ1	M11-13	Mean of grouped data	Arithmetic mean from a class-interval frequency table	numerical	
+2025	II Maths	image	118	Mathematics		2.5	0.83	MCQ1	M12-13	Conditional probability	Find P(B given A) from P(A), P(B) and P(A given B)	numerical	
+2025	II Maths	image	119	Mathematics		2.5	0.83	MCQ1	M11-14	Probability of complement union	P(A' union B) from P(A), P(B), P(A and B)	numerical	
+2025	II Maths	image	120	Mathematics		2.5	0.83	AR	M11-13	Units of dispersion measures	Compare units of mean/variance and mean deviation/SD	conceptual	statement-type
+2026	I Maths	image	1	Mathematics		2.5	0.83	MCQ1	M11-8	AP and GP relations	Three numbers in AP with shifted differences in GP; find ratio of pair sums	numerical	
+2026	I Maths	image	2	Mathematics		2.5	0.83	MCQ1	M11-8	GP and AM	Four terms p, g1, g2, q in GP; evaluate expression in g1, g2 via AM m	numerical	
+2026	I Maths	image	3	Mathematics		2.5	0.83	AR	M11-4	Order on complex numbers	Decide which inequalities between complex numbers are valid (none are defined)	conceptual	statement-type
+2026	I Maths	image	4	Mathematics		2.5	0.83	MCQ1	M11-4	Modulus of complex ratio	Purely imaginary condition on 3Z1/4Z2; find abs(Z1+Z2)/abs(Z1-Z2)	numerical	
+2026	I Maths	image	5	Mathematics		2.5	0.83	MCQ1	M11-4	Cube roots of a number	Simplify a symmetric ratio of cube roots of -8 with parameters	reasoning	
+2026	I Maths	image	6	Mathematics		2.5	0.83	MCQ1	M11-8	AP from sum formula	Sum of n terms given; find index of a term with a given value	numerical	
+2026	I Maths	image	7	Mathematics		2.5	0.83	MCQ1	M11-1	Subsets count	Subsets of a (2n+1)-set with at most n elements equal 1024; find n	numerical	
+2026	I Maths	image	8	Mathematics		2.5	0.83	MCQ1	M11-6	Intersections of circles	Maximum intersection points of five circles	numerical	
+2026	I Maths	image	9	Mathematics		2.5	0.83	MCQ1	M11-6	Combination inequality	Greatest r satisfying a ratio inequality of consecutive binomials	numerical	
+2026	I Maths	image	10	Mathematics		2.5	0.83	MCQ1	M11-6	Combination identities	Given n = mC2, express nC2 in terms of (m+1)C4	reasoning	
+2026	I Maths	image	11	Mathematics		2.5	0.83	MCQ1	M11-4	Quadratics with squared roots	Count monic quadratics unchanged on squaring their roots	reasoning	
+2026	I Maths	image	12	Mathematics		2.5	0.83	MCQ1	M11-4	Roots and AM-GM	Roots of a new quadratic built from AM and GM of given roots	reasoning	
+2026	I Maths	image	13	Mathematics		2.5	0.83	MCQ1	X:Logarithms and Exponential Equations	Logarithmic equation	Solve log equation involving a sum of exponentials for x	numerical	
+2026	I Maths	image	14	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant with functions	Second derivative at 0 of a 3x3 determinant containing cos and sin	numerical	
+2026	I Maths	image	15	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant of differences	Find constant k relating a determinant of differences to a base determinant	reasoning	
+2026	I Maths	image	16	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant with cube roots of unity	Evaluate determinant of squares of cube roots of unity	numerical	
+2026	I Maths	image	17	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant of A times A-transpose	abs(AA^T) given abs(A) = -2	numerical	
+2026	I Maths	image	18	Mathematics		2.5	0.83	AR	M12-3	Symmetric inverse; singular adjoint	Check inverse of symmetric matrix and singular matrix's adjoint	conceptual	statement-type
+2026	I Maths	image	19	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant and adjoint	Compute abs(M) times abs(adj M) for a scalar 3x3 matrix	numerical	
+2026	I Maths	image	20	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant sum	Sum of determinants of a family of 2x2 matrices indexed by k up to 50	numerical	
+2026	I Maths	image	21	Mathematics		2.5	0.83	AR	M12-3	Symmetric and skew matrices	Check determinant statements for M + M^T when M is symmetric / antisymmetric	conceptual	statement-type
+2026	I Maths	image	22	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant from matrix identity	Possible values of abs(M) when M cubed equals M	reasoning	
+2026	I Maths	image	23	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant sign inequality	Positive 3x3 determinant gives inequality linking xyz and x+y+z	reasoning	
+2026	I Maths	image	24	Mathematics		2.5	0.83	MCQ1	M11-1	Set algebra simplification	Simplify a compound expression of intersections, differences and unions	reasoning	
+2026	I Maths	image	25	Mathematics		2.5	0.83	AR	M11-1	Set conditions with disjoint set C	Given A and B disjoint from C with equal unions, test three conclusions	reasoning	statement-type
+2026	I Maths	image	26	Mathematics		2.5	0.83	MCQ1	M11-3	Trig equation with sec, tan, cot	Find possible alpha+beta from 2sec4beta = tan2alpha + cot2alpha	reasoning	
+2026	I Maths	image	27	Mathematics		2.5	0.83	MCQ1	M11-3	Complementary angles	Given angle difference and ratio m tan beta = n tan alpha, find (m+n)/(m-n)	numerical	
+2026	I Maths	image	28	Mathematics		2.5	0.83	MCQ1	M11-3	Trig elimination	Relation between x = sec - tan and y = cosec + cot	reasoning	
+2026	I Maths	image	29	Mathematics		2.5	0.83	MCQ1	M11-3	Multiple-angle values	Product of sines of half and 3/2 angle given cos theta	numerical	
+2026	I Maths	image	30	Mathematics		2.5	0.83	MCQ1	M11-3	Maximum of a cos + b sin	Value of x at which cos x + sqrt3 sin x is maximal	numerical	
+2026	I Maths	image	31	Mathematics		2.5	0.83	MCQ1	M11-3	Double angle from cot	Fourth-quadrant angle with given cot; find sin2A + cos2A	numerical	
+2026	I Maths	image	32	Mathematics		2.5	0.83	MCQ1	M11-3	Sum of cosines and sines zero	From cos and sin sums zero, evaluate a double-angle expression	reasoning	
+2026	I Maths	image	33	Mathematics		2.5	0.83	MCQ1	X:Properties of Triangles	Triangle trig condition	From sinA = cosB + cosC, find tan(B/2) + cot(B/2)	reasoning	
+2026	I Maths	image	34	Mathematics		2.5	0.83	AR	M12-2	Inverse trig identities	Count correct identities for inverse functions at -x	recall	statement-type
+2026	I Maths	image	35	Mathematics		2.5	0.83	MCQ1	M12-2	Inverse tangent identity	Evaluate tan of 2 arctan(1/2) minus pi/4	numerical	
+2026	I Maths	image	36	Mathematics		2.5	0.83	MCQ1	X:Properties of Triangles	Sine rule	Perimeter of a triangle with angle ratio 1:1:4 and longest side given	numerical	
+2026	I Maths	image	37	Mathematics		2.5	0.83	MCQ1	X:Properties of Triangles	Sine rule identity	Express sin(A-B)/sin(A+B) in terms of sides	reasoning	
+2026	I Maths	image	38	Mathematics		2.5	0.83	MCQ1	M11-3	Log-trig equation	Smallest positive x for a sum of reciprocal-base logs of cos and sin equal to 2	reasoning	
+2026	I Maths	image	39	Mathematics		2.5	0.83	MCQ1	M11-3	Height and elevation	Height of a plane from slant distance and 67.5 degree elevation	numerical	
+2026	I Maths	image	40	Mathematics		2.5	0.83	MCQ1	M11-3	Chord of unit circle	Length of chord subtending 45 degrees at the centre	numerical	
+2026	I Maths	image	41	Mathematics		2.5	0.83	AR	M12-1	Types of relations	Check symmetry and transitivity of relation x = y^3 on naturals	reasoning	statement-type
+2026	I Maths	image	42	Mathematics		2.5	0.83	MCQ1	M11-4	Minimum of quadratic	Minimum value of x^2 + kx + k^2 for fixed k	numerical	
+2026	I Maths	image	43	Mathematics		2.5	0.83	AR	M11-4	Radical equations	Judge nature of roots of two equations involving sqrt(x)	reasoning	statement-type
+2026	I Maths	image	44	Mathematics		2.5	0.83	MCQ1	M11-6	Counting numbers from digits	Count numbers over 1000 from digits 0-3 without repetition	numerical	
+2026	I Maths	image	45	Mathematics		2.5	0.83	MCQ1	M11-8	AP term relation	Sum of p-th, (p+q)-th and (p-q)-th terms of AP given the p-th term	reasoning	
+2026	I Maths	image	46	Mathematics		2.5	0.83	PARA	M11-7	Integral and fractional parts	(sqrt2+1)^10 = u+f; check integrality of u+v+f and f+v	reasoning	shared stem Q46-50; statement-type
+2026	I Maths	image	47	Mathematics		2.5	0.83	PARA	M11-7	Conjugate binomial powers	Multiplicative inverse of (sqrt2+1)^20 in terms of v	reasoning	shared stem Q46-50
+2026	I Maths	image	48	Mathematics		2.5	0.83	PARA	M11-7	Integral and fractional parts	Find v+f for conjugate powers of sqrt2 plus or minus 1	reasoning	shared stem Q46-50
+2026	I Maths	image	49	Mathematics		2.5	0.83	PARA	M11-7	Binomial expansion	Integer part u of (sqrt2+1)^10	numerical	shared stem Q46-50
+2026	I Maths	image	50	Mathematics		2.5	0.83	PARA	M11-7	Conjugate binomial powers	Value or range of product uv	reasoning	shared stem Q46-50
+2026	I Maths	image	51	Mathematics		2.5	0.83	PARA	M11-9	Angle between lines	Angle alpha between line through origin and given line L	numerical	shared stem Q51-52
+2026	I Maths	image	52	Mathematics		2.5	0.83	PARA	M11-9	Direction angle of a line	Angle L makes with positive y-axis	numerical	shared stem Q51-52
+2026	I Maths	image	53	Mathematics		2.5	0.83	PARA	M12-11	Parallel and perpendicular lines in 3D	Check PQ parallel to RS and PR perpendicular to QS for four points	numerical	shared stem Q53-54; statement-type
+2026	I Maths	image	54	Mathematics		2.5	0.83	PARA	M11-11	Distance in 3D	Evaluate PQ^2 + 2QS^2 - 2PR^2 for four given points	numerical	shared stem Q53-54
+2026	I Maths	image	55	Mathematics		2.5	0.83	PARA	M12-11	Line perpendicular to plane	Equation of line through a point perpendicular to given plane	numerical	shared stem Q55-56
+2026	I Maths	image	56	Mathematics		2.5	0.83	PARA	M12-11	Line parallel to a plane	Direction ratios of a line parallel to the given plane	numerical	shared stem Q55-56
+2026	I Maths	image	57	Mathematics		2.5	0.83	PARA	M11-9	Collinearity of points	Points X, Y, Z with abscissas in AP and ordinates in AP; where do they lie	reasoning	shared stem Q57-58
+2026	I Maths	image	58	Mathematics		2.5	0.83	PARA	M11-9	Slope of line through points	Direction of line joining points when ordinates are not in AP but b = c	reasoning	shared stem Q57-58
+2026	I Maths	image	59	Mathematics		2.5	0.83	PARA	M11-10	Concyclic points	Possible values of k for four points lying on a circle	numerical	shared stem Q59-60
+2026	I Maths	image	60	Mathematics		2.5	0.83	PARA	M11-10	Circle through three points	Diameter of circle through three given points	numerical	shared stem Q59-60
+2026	I Maths	image	61	Mathematics		2.5	0.83	PARA	M11-10	Ellipse and hyperbola with common foci	Find p when focal points of an ellipse and a hyperbola coincide	numerical	shared stem Q61-62
+2026	I Maths	image	62	Mathematics		2.5	0.83	PARA	M11-10	Eccentricity	Difference of eccentricities of the hyperbola and ellipse	numerical	shared stem Q61-62
+2026	I Maths	image	63	Mathematics		2.5	0.83	PARA	X:Sphere	Concentric sphere through origin	Radius of sphere through the origin concentric with a given sphere	numerical	shared stem Q63-64
+2026	I Maths	image	64	Mathematics		2.5	0.83	PARA	X:Sphere	Sphere radius and constant	Find constant k from the stated radius of a sphere	numerical	shared stem Q63-64
+2026	I Maths	image	65	Mathematics		2.5	0.83	PARA	M12-10	Unit vectors and angle	Angle between a and b when a, b, c and sums are unit vectors	reasoning	shared stem Q65-66
+2026	I Maths	image	66	Mathematics		2.5	0.83	PARA	M12-10	Unit vectors and angle	Angle between a and c under the same unit-vector conditions	reasoning	shared stem Q65-66
+2026	I Maths	image	67	Mathematics		2.5	0.83	PARA	M12-10	Cross products of orthonormal triple	From a x b = c and b x c = a, check orthogonality and unit length	reasoning	shared stem Q67-68; statement-type
+2026	I Maths	image	68	Mathematics		2.5	0.83	PARA	M12-10	Scalar triple product identities	Check two triple-product identities for vectors	conceptual	shared stem Q67-68; statement-type
+2026	I Maths	image	69	Mathematics		2.5	0.83	PARA	M12-10	Resolving a vector	c = p a + q b + r(a x b) with given angles; find p+q	numerical	shared stem Q69-70
+2026	I Maths	image	70	Mathematics		2.5	0.83	PARA	M12-10	Resolving a vector	Find r^2 in the same decomposition	numerical	shared stem Q69-70
+2026	I Maths	image	71	Mathematics		2.5	0.83	AR	M12-5	Differentiability implies continuity	Check statements on continuity and limit equals value at a point of differentiability	conceptual	statement-type
+2026	I Maths	image	72	Mathematics		2.5	0.83	MCQ1	M11-12	Limit of power ratio	Limit at 1 of (x^(n^2-1) - 1)/(x^(n+1) - 1)	numerical	
+2026	I Maths	image	73	Mathematics		2.5	0.83	MCQ1	M11-12	Standard exponential limit	Limit at 0 of (10^sin x - 1)/tan x	numerical	
+2026	I Maths	image	74	Mathematics		2.5	0.83	MCQ1	M12-5	Derivative of x/abs(x)	Derivative of x/abs(x) for negative x	numerical	
+2026	I Maths	image	75	Mathematics		2.5	0.83	AR	M12-6	Extrema on open interval	Whether f(x)=x attains max and min in (-1,1)	conceptual	statement-type
+2026	I Maths	image	76	Mathematics		2.5	0.83	MCQ1	M12-5	Implicit differentiation	Given fourth root of y = x + sqrt(x^2+4); find sqrt(x^2+4) dy/dx	numerical	
+2026	I Maths	image	77	Mathematics		2.5	0.83	MCQ1	M12-6	Decreasing intervals	Length of longest interval where 2cos^2 x - 1 decreases	numerical	
+2026	I Maths	image	78	Mathematics		2.5	0.83	MCQ1	M11-3	Maximum of product of sines	Max of sinA sinB given 2A+2B = pi	numerical	
+2026	I Maths	image	79	Mathematics		2.5	0.83	MCQ1	M12-9	ODE with cos(dy/dx)	Solve ODE cos(dy/dx) = p with initial condition	numerical	
+2026	I Maths	image	80	Mathematics		2.5	0.83	MCQ1	M12-1	Functional equation	Solve for f(x) from 2f(x) + f(1-x) = x	reasoning	
+2026	I Maths	image	81	Mathematics		2.5	0.83	PARA	M12-5	Implicit differentiation	dy/dx from (e^y)^x - y = 0	numerical	shared stem Q81-82
+2026	I Maths	image	82	Mathematics		2.5	0.83	PARA	M12-5	Implicit differentiation at a point	dy/dx at x = 1 given y = y0	numerical	shared stem Q81-82
+2026	I Maths	image	83	Mathematics		2.5	0.83	PARA	M12-7	Definite integral King property	Value of integral of weighted sin/cos over (a+b)(sin+cos)	numerical	shared stem Q83-84
+2026	I Maths	image	84	Mathematics		2.5	0.83	PARA	M12-7	Definite integral King property	Related integral with a and b swapped, in terms of k	numerical	shared stem Q83-84
+2026	I Maths	image	85	Mathematics		2.5	0.83	PARA	M12-6	Increasing/decreasing intervals	Set where a cubic is increasing	numerical	shared stem Q85-86
+2026	I Maths	image	86	Mathematics		2.5	0.83	PARA	M12-6	Increasing/decreasing intervals	Set where the same cubic is decreasing	numerical	shared stem Q85-86
+2026	I Maths	image	87	Mathematics		2.5	0.83	PARA	M12-8	Area under sine	Area under sin x over [pi/4, pi/2] in terms of area k over [0, pi/4]	numerical	shared stem Q87-88
+2026	I Maths	image	88	Mathematics		2.5	0.83	PARA	M12-8	Area under cosine	Area under cos x over [pi/4, pi/2] in terms of k	numerical	shared stem Q87-88
+2026	I Maths	image	89	Mathematics		2.5	0.83	PARA	M12-8	Intersection of curves	Number of intersection points of y = x^2 and y = 2abs(x)	numerical	shared stem Q89-90
+2026	I Maths	image	90	Mathematics		2.5	0.83	PARA	M12-8	Area between curves	Area enclosed by the two curves between x = 0 and x = 1	numerical	shared stem Q89-90
+2026	I Maths	image	91	Mathematics		2.5	0.83	PARA	M12-7	Integration by partial fractions	Coefficient A in integral of sin/((2+cos)(3+4cos))	numerical	shared stem Q91-92
+2026	I Maths	image	92	Mathematics		2.5	0.83	PARA	M12-7	Integration by partial fractions	Coefficient B in the same integral	numerical	shared stem Q91-92
+2026	I Maths	image	93	Mathematics		2.5	0.83	PARA	M12-7	Definite integral symmetry	Integral of f/g over 0 to 4 with g defined through f(4-x)	numerical	shared stem Q93-94
+2026	I Maths	image	94	Mathematics		2.5	0.83	PARA	M12-7	Definite integral symmetry	Integral of f(4-x)/g(4-x) over 0 to 4	numerical	shared stem Q93-94
+2026	I Maths	image	95	Mathematics		2.5	0.83	PARA	M12-5	Continuity of piecewise function	Find p from continuity and differentiability conditions at joins	numerical	shared stem Q95-96
+2026	I Maths	image	96	Mathematics		2.5	0.83	PARA	M12-5	Continuity of piecewise function	Find q from the same conditions	numerical	shared stem Q95-96
+2026	I Maths	image	97	Mathematics		2.5	0.83	PARA	M12-9	Derivative of inverse relation	Evaluate y'' times (dx/dy)^2 for solution of e^(x+y) dy/dx = e^(x-y)	numerical	shared stem Q97-98
+2026	I Maths	image	98	Mathematics		2.5	0.83	PARA	M12-9	Variable separable ODE	Solve e^(x+y) dy/dx = e^(x-y) with y(0) = 0	numerical	shared stem Q97-98
+2026	I Maths	image	99	Mathematics		2.5	0.83	PARA	M12-5	Continuity and differentiability of product	Check p(x) = tan(x^2) * x*abs(x) at 0	conceptual	shared stem Q99-100; statement-type
+2026	I Maths	image	100	Mathematics		2.5	0.83	PARA	M12-5	Composition: continuity and differentiability	Check f o g at 0 for tan(x^2) and x*abs(x)	conceptual	shared stem Q99-100; statement-type
+2026	I Maths	image	101	Mathematics		2.5	0.83	PARA	M11-14	Probability with digit numbers	Four-digit number from digits 0-4 without repeats; chance it is even	numerical	shared stem Q101-105
+2026	I Maths	image	102	Mathematics		2.5	0.83	PARA	M11-14	Probability with digit numbers	Chance the four-digit number is divisible by 3	numerical	shared stem Q101-105
+2026	I Maths	image	103	Mathematics		2.5	0.83	PARA	M11-14	Probability with digit numbers	Chance the four-digit number is divisible by 4	numerical	shared stem Q101-105
+2026	I Maths	image	104	Mathematics		2.5	0.83	PARA	M11-14	Probability with digit numbers	Chance the four-digit number is divisible by 6	numerical	shared stem Q101-105
+2026	I Maths	image	105	Mathematics		2.5	0.83	PARA	M11-14	Probability with digit numbers	Chance the four-digit number contains no zero	numerical	shared stem Q101-105
+2026	I Maths	image	106	Mathematics		2.5	0.83	PARA	M11-14	Mutually exclusive exhaustive events	Sum P(A)+P(B)+P(C) from given proportional probabilities	numerical	shared stem Q106-108
+2026	I Maths	image	107	Mathematics		2.5	0.83	PARA	M11-14	Mutually exclusive exhaustive events	Value of a weighted ratio of event probabilities	numerical	shared stem Q106-108
+2026	I Maths	image	108	Mathematics		2.5	0.83	PARA	M11-14	Geometric mean of probabilities	Express 9G where G is the GM of four proportional probabilities	numerical	shared stem Q106-108
+2026	I Maths	image	109	Mathematics		2.5	0.83	PARA	M11-14	Dice sums	Probability four dice total exactly 6	numerical	shared stem Q109-110
+2026	I Maths	image	110	Mathematics		2.5	0.83	PARA	M11-14	Dice sums	Probability four dice total at least 23	numerical	shared stem Q109-110
+2026	I Maths	image	111	Mathematics		2.5	0.83	MCQ1	X:Correlation and Regression	Regression lines	Correlation coefficient from two given regression lines	numerical	
+2026	I Maths	image	112	Mathematics		2.5	0.83	MCQ1	M11-13	Mean of observations	Sum of a linear transform of observations given their mean	numerical	
+2026	I Maths	image	113	Mathematics		2.5	0.83	MCQ1	M12-13	Bayes' theorem	Probability the student guessed given a correct answer	numerical	
+2026	I Maths	image	114	Mathematics		2.5	0.83	AR	M11-14	Events algebra	Judge whether two compound events are impossible or possible	reasoning	statement-type
+2026	I Maths	image	115	Mathematics		2.5	0.83	MCQ1	M11-13	Standard deviation under scaling	New SD after multiplying each observation by a constant	conceptual	
+2026	I Maths	image	116	Mathematics		2.5	0.83	MCQ1	M12-13	Binomial distribution from mean and SD	Find P(X=0) given mean and SD	numerical	
+2026	I Maths	image	117	Mathematics		2.5	0.83	MCQ1	M12-13	Variance of linear transform	Variance of 2X-5 given SD of X	numerical	
+2026	I Maths	image	118	Mathematics		2.5	0.83	MCQ1	M12-13	Independent and disjoint events	Find P(C) from relations among P(A), P(B), P(C) and union	numerical	
+2026	I Maths	image	119	Mathematics		2.5	0.83	PARA	M11-13	Mean deviation	Mean deviation about the mean for grouped data with unknown frequency	numerical	shared stem Q119-120
+2026	I Maths	image	120	Mathematics		2.5	0.83	PARA	M11-13	Standard deviation	Standard deviation of the same grouped data	numerical	shared stem Q119-120
+2026	II Maths	image	1	Mathematics		2.5	0.83	PARA	X:Heights and Distances	Angles of depression	Express H^2 + D^2 for building and tower from two angles of depression	reasoning	shared stem Q1-2
+2026	II Maths	image	2	Mathematics		2.5	0.83	PARA	X:Heights and Distances	Angles of depression	Relation between H and D for specific depression angles 15 and 45 degrees	numerical	shared stem Q1-2
+2026	II Maths	image	3	Mathematics		2.5	0.83	PARA	X:Properties of Triangles	Sides from angle ratio	Ratio of longest to shortest side when angles are in ratio 1:2:7	numerical	shared stem Q3-4
+2026	II Maths	image	4	Mathematics		2.5	0.83	PARA	X:Properties of Triangles	Angles in ratio 1:2:7	Value of sinA cosB for a triangle with angles in ratio 1:2:7	numerical	shared stem Q3-4
+2026	II Maths	image	5	Mathematics		2.5	0.83	PARA	X:Properties of Triangles	Sine rule from side sums	Ratio of sines of angles given ratios of pair sums of sides	numerical	shared stem Q5-6
+2026	II Maths	image	6	Mathematics		2.5	0.83	PARA	X:Properties of Triangles	Cosine rule from side sums	Ratio of cosines of angles given ratios of pair sums of sides	numerical	shared stem Q5-6
+2026	II Maths	image	7	Mathematics		2.5	0.83	PARA	M11-3	Tangent addition formulas	Express tan A from tan((A+B)/2) = p and tan((A-B)/2) = q	numerical	shared stem Q7-8
+2026	II Maths	image	8	Mathematics		2.5	0.83	PARA	M11-3	Tangent addition formulas	Express tan B from the same two half-angle tangents	numerical	shared stem Q7-8
+2026	II Maths	image	9	Mathematics		2.5	0.83	PARA	M11-3	Complementary-type angle sums	With 4(A+B) = pi, evaluate (1+tanA)(1+tanB)	numerical	shared stem Q9-10
+2026	II Maths	image	10	Mathematics		2.5	0.83	PARA	M11-3	Complementary-type angle sums	With 4(A+B) = pi, evaluate (cotA - 1)(cotB - 1)	numerical	shared stem Q9-10
+2026	II Maths	image	11	Mathematics		2.5	0.83	MCQ1	M11-3	Triple angle identity	Evaluate 6 sin(pi/18) - 8 sin^3(pi/18)	numerical	
+2026	II Maths	image	12	Mathematics		2.5	0.83	MCQ1	M11-3	Trig equation count	Count solutions of tan^2 + cot^2 = 2 in 0 to 360 degrees	numerical	
+2026	II Maths	image	13	Mathematics		2.5	0.83	MCQ1	M12-2	Inverse tan then sin	Sine of arctan 0.75	numerical	
+2026	II Maths	image	14	Mathematics		2.5	0.83	MCQ1	M12-2	Half-angle with inverse cos	tan^2 of half of arccos(1/3)	numerical	
+2026	II Maths	image	15	Mathematics		2.5	0.83	MCQ1	M11-3	Trig values of large angles	Evaluate sum of products of tan and cot at angles beyond 360 degrees	numerical	
+2026	II Maths	image	16	Mathematics		2.5	0.83	MCQ1	M12-3	Adjoint of adjoint	adj(adj A) for a 3x3 matrix with abs(A) = 2	conceptual	
+2026	II Maths	image	17	Mathematics		2.5	0.83	MCQ1	M12-4	A times adj A	Find abs(A) from A adj A equal to a scalar matrix of order 3	numerical	
+2026	II Maths	image	18	Mathematics		2.5	0.83	MCQ1	M12-3	Matrix equation with transpose	Least theta making A + A^T equal identity for a rotation matrix	numerical	
+2026	II Maths	image	19	Mathematics		2.5	0.83	AR	M12-3	Cancellation law for matrices	AB = AC: when B must equal C depending on singularity of A	conceptual	statement-type
+2026	II Maths	image	20	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant of adjoint	abs(adj A) for a 3x3 matrix with abs(A) = 4	numerical	
+2026	II Maths	image	21	Mathematics		2.5	0.83	AR	M12-3	Symmetric matrices products	Check symmetry of AB-BA and skew-symmetry of BA-AB	conceptual	statement-type
+2026	II Maths	image	22	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant of inverse	abs(A^-1) for a given 2x2 matrix	numerical	
+2026	II Maths	image	23	Mathematics		2.5	0.83	MCQ1	M12-1	Types of relations	Reflexive/transitive check for relation abs(x) <= y on reals	reasoning	
+2026	II Maths	image	24	Mathematics		2.5	0.83	MCQ1	M11-6	Counting with repetition	4-digit numbers from digits 1-4 with at least one repeated digit	numerical	
+2026	II Maths	image	25	Mathematics		2.5	0.83	MCQ1	M11-6	Ordered factorisations	Count triples of increasing positive integers with product 210	numerical	
+2026	II Maths	image	26	Mathematics		2.5	0.83	MCQ1	M11-4	Polynomial value at complex number	Evaluate cubic at x = 4 + i	numerical	
+2026	II Maths	image	27	Mathematics		2.5	0.83	MCQ1	M11-4	Roots of quadratic: symmetric expression	Evaluate sum of two rational expressions in the roots alpha and beta	reasoning	
+2026	II Maths	image	28	Mathematics		2.5	0.83	MCQ1	M11-4	Sum of roots condition	Find r given that roots of a reciprocal-sum equation add to zero	reasoning	
+2026	II Maths	image	29	Mathematics		2.5	0.83	MCQ1	M11-4	Power sums of roots	Evaluate a p_{n+1} + b p_n + c p_{n-1} for roots of a quadratic	conceptual	
+2026	II Maths	image	30	Mathematics		2.5	0.83	MCQ1	M11-8	AP and cube identity	Evaluate p^3 + 3pr(p+r) + r^3 when p, q, r in AP	reasoning	
+2026	II Maths	image	31	Mathematics		2.5	0.83	MCQ1	M11-8	Harmonic progression test	From a reciprocal-difference relation decide whether a, b, c are AP, GP or HP	reasoning	
+2026	II Maths	image	32	Mathematics		2.5	0.83	MCQ1	M11-8	Sums of AP terms	Given Q = 3P for sums of n and 2n terms, relate R and S	numerical	
+2026	II Maths	image	33	Mathematics		2.5	0.83	MCQ1	M11-8	GP terms	Find eighth term from 3rd, 5th and 7th terms given as expressions in x	numerical	
+2026	II Maths	image	34	Mathematics		2.5	0.83	MCQ1	M11-4	Powers of complex numbers	Least n with (1+i)^n = 16	numerical	
+2026	II Maths	image	35	Mathematics		2.5	0.83	MCQ1	M11-4	Powers of i product	Product of i raised to successive squares up to 576	numerical	
+2026	II Maths	image	36	Mathematics		2.5	0.83	AR	M11-4	Locus from modulus condition	abs(z+ki)/abs(z-ki) = 1 gives line; check y=x and amplitude statements	reasoning	statement-type
+2026	II Maths	image	37	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant simplification	Evaluate determinant with reciprocal and symmetric entries	reasoning	
+2026	II Maths	image	38	Mathematics		2.5	0.83	MCQ1	M12-4	Product of determinants	Product of two 2x2 determinants from relations among entries	reasoning	
+2026	II Maths	image	39	Mathematics		2.5	0.83	MCQ1	M12-4	Linear system with Vandermonde-type coefficients	Find x+y+z from three equations with distinct a, b, c	reasoning	
+2026	II Maths	image	40	Mathematics		2.5	0.83	MCQ1	M12-4	Determinant of AB inverse	det of A times inverse of B for two tan-matrices	numerical	
+2026	II Maths	image	41	Mathematics		2.5	0.83	MCQ1	X:Number Systems (Binary)	Binary LCM	LCM of three binary numbers, expressed in binary	numerical	
+2026	II Maths	image	42	Mathematics		2.5	0.83	MCQ1	M11-7	Coefficient in product of binomials	Coefficient of x^(2n) in (1+x)^2n (1+1/x)^2n	numerical	
+2026	II Maths	image	43	Mathematics		2.5	0.83	AR	M11-7	Trinomial expansion	Number of terms and maximum coefficient of (x^2 + x^-2 + 2)^4	numerical	statement-type
+2026	II Maths	image	44	Mathematics		2.5	0.83	MCQ1	M11-2	Relations versus functions	Which listed relations from A to B are functions	conceptual	
+2026	II Maths	image	45	Mathematics		2.5	0.83	MCQ1	M11-4	Quadratic with complex roots	Modulus of root of x^2 - 2x cos(theta) + 1 = 0	reasoning	
+2026	II Maths	image	46	Mathematics		2.5	0.83	AR	M11-1	Membership versus subset	Check two statements on set membership and containment	conceptual	statement-type
+2026	II Maths	image	47	Mathematics		2.5	0.83	MCQ1	M11-1	Inclusion-exclusion	Least number who prefer both products from survey totals	numerical	
+2026	II Maths	image	48	Mathematics		2.5	0.83	AR	M11-2	Cartesian product of a set with itself	From some listed pairs in A x A, judge membership claims	reasoning	statement-type
+2026	II Maths	image	49	Mathematics		2.5	0.83	AR	M11-2	Domain, codomain and range	Check three definitional statements about a relation from A to B	recall	statement-type
+2026	II Maths	image	50	Mathematics		2.5	0.83	MCQ1	M11-5	System of linear inequalities	Quadrants containing solution region of two inequalities	reasoning	
+2026	II Maths	image	51	Mathematics		2.5	0.83	MCQ1	M11-10	Circle tangent to two lines	Possible centre of circle touching both lines at unit distance from origin	reasoning	
+2026	II Maths	image	52	Mathematics		2.5	0.83	MCQ1	M11-9	Midpoint of intercept segment	Distance from origin of midpoint of axis intercepts of a trig-coefficient line	numerical	
+2026	II Maths	image	53	Mathematics		2.5	0.83	MCQ1	M11-10	Focal distance of ellipse	Focal distance PF of a point on an ellipse in terms of x, a, c	derivation	
+2026	II Maths	image	54	Mathematics		2.5	0.83	MCQ1	M11-9	Line equidistant from two parallel lines	Equation of the mid-parallel to two given lines	numerical	
+2026	II Maths	image	55	Mathematics		2.5	0.83	MCQ1	M11-9	Reflection of a ray	Where the reflected ray meets x-axis; its distance from origin	numerical	
+2026	II Maths	image	56	Mathematics		2.5	0.83	MCQ1	M11-9	Intercept form from sum and product	Find line from sum and product of its intercepts	numerical	
+2026	II Maths	image	57	Mathematics		2.5	0.83	MCQ1	M11-9	Section formula and line	Line through axis points P, Q where N divides PQ in a ratio	numerical	
+2026	II Maths	image	58	Mathematics		2.5	0.83	MCQ1	M11-9	Square diagonals	Equation of diagonal AC from sides and diagonal BD of a square	numerical	
+2026	II Maths	image	59	Mathematics		2.5	0.83	MCQ1	M11-9	Locus of a point	Locus of C when cot A + cot B is constant for fixed base AB	reasoning	
+2026	II Maths	image	60	Mathematics		2.5	0.83	MCQ1	M11-10	Eccentricity of parabola	Eccentricity of a downward-opening parabola	recall	
+2026	II Maths	image	61	Mathematics		2.5	0.83	MCQ1	M11-11	Distance in 3D: medians	Sum of squares of medians of triangle with vertices on the axes	numerical	
+2026	II Maths	image	62	Mathematics		2.5	0.83	AR	M12-11	Direction cosines	With alpha+beta = 90 degrees, check extreme values of cosine sums	reasoning	statement-type
+2026	II Maths	image	63	Mathematics		2.5	0.83	MCQ1	M12-10	Area of triangle from 3D points	Area of triangle with three given 3D vertices via cross product	numerical	
+2026	II Maths	image	64	Mathematics		2.5	0.83	MCQ1	M12-11	Plane perpendicular to a vector	Equation of plane through P perpendicular to OP	numerical	
+2026	II Maths	image	65	Mathematics		2.5	0.83	MCQ1	M12-11	Image in a plane	Find D given image of a point in plane and A+B+C	numerical	
+2026	II Maths	image	66	Mathematics		2.5	0.83	MCQ1	M12-10	Well-defined vector products	Count which dot/cross/scalar-triple style expressions are not well-defined	conceptual	
+2026	II Maths	image	67	Mathematics		2.5	0.83	MCQ1	M12-10	Scalar projection	Find lambda from given scalar projection of one vector on another	numerical	
+2026	II Maths	image	68	Mathematics		2.5	0.83	MCQ1	M12-11	Direction angle with axis	Angle a trig-parameter vector makes with positive z-axis	numerical	
+2026	II Maths	image	69	Mathematics		2.5	0.83	MCQ1	M12-10	Area of parallelogram	Area of parallelogram on a+3b and 3a+b with unit vectors at 30 degrees	numerical	
+2026	II Maths	image	70	Mathematics		2.5	0.83	MCQ1	M12-10	Orthogonal unit vectors	Express a in terms of b x c given perpendicularity and angle between b, c	reasoning	
+2026	II Maths	image	71	Mathematics		2.5	0.83	MCQ1	M12-7	Integration by substitution	Integral of sqrt(x)/sqrt(1 - x^3)	numerical	
+2026	II Maths	image	72	Mathematics		2.5	0.83	MCQ1	M12-7	Definite integral of reciprocal square	Definite integral of reciprocal of a squared linear-type expression over [0,1]	numerical	
+2026	II Maths	image	73	Mathematics		2.5	0.83	MCQ1	M12-7	Exponential integral	Integral of e^(x ln10) e^x	numerical	
+2026	II Maths	image	74	Mathematics		2.5	0.83	MCQ1	M12-7	Integral of x^x derivative form	Definite integral of x^x (1 + ln x) from 1 to 2	numerical	
+2026	II Maths	image	75	Mathematics		2.5	0.83	MCQ1	M12-7	Additive function integral	Integral over [-1,1] of f with f(x+y)=f(x)+f(y) (odd function)	reasoning	
+2026	II Maths	image	76	Mathematics		2.5	0.83	MCQ1	M12-8	Area under e^abs(x)	Area bounded by y = e^abs(x), abs(x) = 1 and x-axis	numerical	
+2026	II Maths	image	77	Mathematics		2.5	0.83	MCQ1	M12-8	Area from slope condition	Curve with slope 2x through origin; area with x-axis and x = 1	numerical	
+2026	II Maths	image	78	Mathematics		2.5	0.83	MCQ1	M12-9	Exact differential equation	Solve y dx - x dy - y^2 cos x dx = 0	numerical	
+2026	II Maths	image	79	Mathematics		2.5	0.83	MCQ1	M12-9	Forming a differential equation	ODE for family of straight lines through the origin	conceptual	
+2026	II Maths	image	80	Mathematics		2.5	0.83	MCQ1	M12-9	Degree of formed ODE	Degree of ODE obtained from family y^2 = sqrt(c) x with parameter c	conceptual	
+2026	II Maths	image	81	Mathematics		2.5	0.83	MCQ1	M12-1	Domain of log with variable base	Domain of log base x of e	recall	
+2026	II Maths	image	82	Mathematics		2.5	0.83	MCQ1	M12-7	Limit of derivative of an integral	If f is an antiderivative of a trig ratio, find limit of f'(x) at 0	numerical	
+2026	II Maths	image	83	Mathematics		2.5	0.83	AR	M12-5	Greatest integer function	Continuity at 1/3 and differentiability at 1/4 for [3x]	conceptual	statement-type
+2026	II Maths	image	84	Mathematics		2.5	0.83	MCQ1	M11-12	Limit with modulus	Limit at 0 of sin^2 x / (x*abs(x))	numerical	
+2026	II Maths	image	85	Mathematics		2.5	0.83	MCQ1	M12-5	Differentiability of p*abs(x) + q	Find p so that derivative exists at 0	reasoning	
+2026	II Maths	image	86	Mathematics		2.5	0.83	AR	M12-5	Continuity and differentiability of x^3/abs(x)	Check continuity and differentiability everywhere for piecewise function	conceptual	statement-type
+2026	II Maths	image	87	Mathematics		2.5	0.83	MCQ1	M11-12	Limit at infinity	Limit of sqrt(x + sqrt x) minus sqrt x as x grows	numerical	
+2026	II Maths	image	88	Mathematics		2.5	0.83	MCQ1	M11-12	Exponential limit with roots	Limit of (e^{quadratic} - 1)/((x-m)(x-n)) at root m	numerical	
+2026	II Maths	image	89	Mathematics		2.5	0.83	MCQ1	M12-1	Functional condition on power function	Find f(-1) for f = x^n + k satisfying a reciprocal functional identity	reasoning	
+2026	II Maths	image	90	Mathematics		2.5	0.83	MCQ1	M12-1	Greatest integer inside cosine	Evaluate f at pi/2 for cosine of pi/3 [x] + x on (1,2)	numerical	
+2026	II Maths	image	91	Mathematics		2.5	0.83	AR	M12-5	Derivative of ln abs(x)	Check d/dx ln abs(x) for negative and positive x	recall	statement-type
+2026	II Maths	image	92	Mathematics		2.5	0.83	MCQ1	M12-5	Derivative of modulus of sine	dy/dx at x = pi/4 for abs(sin(pi/4 - x))	numerical	
+2026	II Maths	image	93	Mathematics		2.5	0.83	AR	M12-5	Additive differentiable function	Derivative of x g(x) and x^2 g(x) at 0 for additive f	reasoning	statement-type
+2026	II Maths	image	94	Mathematics		2.5	0.83	MCQ1	M12-5	Derivative of geometric polynomial	f'(2) for sum of descending powers of x	numerical	
+2026	II Maths	image	95	Mathematics		2.5	0.83	MCQ1	M12-6	Maximum area of right triangle	Max area of right triangle with hypotenuse 8	numerical	
+2026	II Maths	image	96	Mathematics		2.5	0.83	MCQ1	M12-6	Extremum of x e^(2x)	Locate whether x e^(2x) has min or max and where	numerical	
+2026	II Maths	image	97	Mathematics		2.5	0.83	MCQ1	M12-6	Decreasing interval of integral function	Where antiderivative of x e^x is decreasing	numerical	
+2026	II Maths	image	98	Mathematics		2.5	0.83	MCQ1	M12-9	Differential equation by substitution	Solve dy/dx = 1 + x cot(y - x)	numerical	
+2026	II Maths	image	99	Mathematics		2.5	0.83	AR	M12-1	Bijective Mobius-type function	Check bijectivity and self-inverse property of (3x+2)/(5x-3)	reasoning	statement-type
+2026	II Maths	image	100	Mathematics		2.5	0.83	MCQ1	M11-2	Number of mappings	Count functions from a 2-element set to a 3-element set	numerical	
+2026	II Maths	image	101	Mathematics		2.5	0.83	MCQ1	M11-13	Variance under linear change	Variance after multiplying observations by 2 and subtracting 7	numerical	
+2026	II Maths	image	102	Mathematics		2.5	0.83	MCQ1	M12-13	SD of linear function of random variable	SD of 3X+4 from SD of X	numerical	
+2026	II Maths	image	103	Mathematics		2.5	0.83	MCQ1	M12-13	Binomial from mean and SD	Find P(X=0) given mean 4 and SD sqrt3	numerical	
+2026	II Maths	image	104	Mathematics		2.5	0.83	MCQ1	X:Correlation and Regression	Regression lines at zero correlation	Form of two regression lines when correlation coefficient is zero	conceptual	
+2026	II Maths	image	105	Mathematics		2.5	0.83	MCQ1	M11-14	Sum of four dice	Probability four dice total exactly 7	numerical	
+2026	II Maths	image	106	Mathematics		2.5	0.83	MCQ1	M11-14	Probability relations	Find k from P(A and B), P(neither) and 2P(A) = P(B)	numerical	
+2026	II Maths	image	107	Mathematics		2.5	0.83	MCQ1	M12-13	Conditional probability	Probability a randomly chosen woman is among two senior women	numerical	
+2026	II Maths	image	108	Mathematics		2.5	0.83	MCQ1	X:Correlation and Regression	Regression coefficient	Regression coefficient of Y on X from SDs and correlation	numerical	
+2026	II Maths	image	109	Mathematics		2.5	0.83	MCQ1	M12-13	Conditional probability	P(Statistics given Mathematics) from marginal and joint pass probabilities	numerical	
+2026	II Maths	image	110	Mathematics		2.5	0.83	MCQ1	M11-13	Coefficient of variation	Coefficient of variation from mean and SD	numerical	
+2026	II Maths	image	111	Mathematics		2.5	0.83	MCQ1	M11-14	Two dice sums	Probability the sum of two dice is neither 5 nor 7	numerical	
+2026	II Maths	image	112	Mathematics		2.5	0.83	AR	M11-14	Probability inequalities	Check Bonferroni-type bounds on intersection and union of three events	reasoning	statement-type
+2026	II Maths	image	113	Mathematics		2.5	0.83	MCQ1	M12-13	Independent events with odds	Probability problem solved when two students try, from odds	numerical	
+2026	II Maths	image	114	Mathematics		2.5	0.83	MCQ1	M12-13	Independence and conditional probability	Find P(A union B) from independence and conditional data with a third event	numerical	
+2026	II Maths	image	115	Mathematics		2.5	0.83	PARA	M11-14	Mutually exclusive exhaustive events	Weighted ratio of event probabilities from proportional probabilities	numerical	shared stem Q115-117
+2026	II Maths	image	116	Mathematics		2.5	0.83	PARA	M11-14	Geometric mean of probabilities	GM of four proportional event probabilities	numerical	shared stem Q115-117
+2026	II Maths	image	117	Mathematics		2.5	0.83	PARA	M11-14	Harmonic mean of probabilities	HM of the four event probabilities	numerical	shared stem Q115-117
+2026	II Maths	image	118	Mathematics		2.5	0.83	PARA	M11-14	Order statistics probability	Probability smallest of five chosen numbers from 1-10 is 4	numerical	shared stem Q118-120
+2026	II Maths	image	119	Mathematics		2.5	0.83	PARA	M11-14	Order statistics probability	Probability the third smallest of five chosen numbers is 6	numerical	shared stem Q118-120
+2026	II Maths	image	120	Mathematics		2.5	0.83	PARA	M11-14	Order statistics probability	Probability the three smallest chosen numbers are 2, 3 and 8	numerical	shared stem Q118-120

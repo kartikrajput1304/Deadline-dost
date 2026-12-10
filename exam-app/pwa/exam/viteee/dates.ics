@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VITEEE dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:viteee-form-formopens-20261020@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:VITEEE: form opens (Official)
+DESCRIPTION:20 Oct 2026 – 31 Mar 2027. Official date: confirm on the off
+ icial website. https://viteee.vit.ac.in Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:viteee-form-formcloses-20270331@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:VITEEE: form closes (Official)
+DESCRIPTION:20 Oct 2026 – 31 Mar 2027. Official date: confirm on the off
+ icial website. https://viteee.vit.ac.in Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VITEEE: form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VITEEE: form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:viteee-admit-admitcard-20270425@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270501
+SUMMARY:VITEEE: admit card (Reported)
+DESCRIPTION:Admit card: 25–30 Apr 2027 (tentative on the official site).
+  Reported date: confirm on the official website. https://viteee.vit.ac.in
+  Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VITEEE: admit card (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VITEEE: admit card (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:viteee-exam-exam-20270427@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270503
+SUMMARY:VITEEE: exam (Reported)
+DESCRIPTION:27 Apr – 2 May 2027 (tentative on the official site). Report
+ ed date: confirm on the official website. https://viteee.vit.ac.in Via De
+ adline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VITEEE: exam (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VITEEE: exam (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NMIMS NLAT (Law) dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nlat-form1-formopens-20261130@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:NMIMS NLAT (Law): form opens (Official)
+DESCRIPTION:Phase 1 registration: 30 Nov 2026 – 15 Feb 2027. Official da
+ te: confirm on the official website. https://law.nmims.edu Via Deadline D
+ ost.
+END:VEVENT
+BEGIN:VEVENT
+UID:nlat-form1-formcloses-20270215@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:NMIMS NLAT (Law): form closes (Official)
+DESCRIPTION:Phase 1 registration: 30 Nov 2026 – 15 Feb 2027. Official da
+ te: confirm on the official website. https://law.nmims.edu Via Deadline D
+ ost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NMIMS NLAT (Law): form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NMIMS NLAT (Law): form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nlat-exam1-exam-20270306@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270327
+SUMMARY:NMIMS NLAT (Law): exam (Official)
+DESCRIPTION:Phase 1 tests: 6\, 22\, 26 Mar 2027. Official date: confirm on
+  the official website. https://law.nmims.edu Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NMIMS NLAT (Law): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NMIMS NLAT (Law): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nlat-form2-formopens-20270216@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:NMIMS NLAT (Law): form opens (Official)
+DESCRIPTION:Phase 2 registration: 16 Feb – 30 Apr 2027. Official date: c
+ onfirm on the official website. https://law.nmims.edu Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:nlat-form2-formcloses-20270430@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:NMIMS NLAT (Law): form closes (Official)
+DESCRIPTION:Phase 2 registration: 16 Feb – 30 Apr 2027. Official date: c
+ onfirm on the official website. https://law.nmims.edu Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NMIMS NLAT (Law): form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NMIMS NLAT (Law): form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nlat-exam2-exam-20270409@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270518
+SUMMARY:NMIMS NLAT (Law): exam (Official)
+DESCRIPTION:Phase 2 tests: 9\, 11\, 14 Apr and 9\, 15\, 17 May 2027. Offic
+ ial date: confirm on the official website. https://law.nmims.edu Via Dead
+ line Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NMIMS NLAT (Law): exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NMIMS NLAT (Law): exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,561 @@
+year	paper	source	q_no	subject	section	marks	neg	type	chapter	concept	gist	nature	flag
+2021	Jan	text	1	Mathematics	Mathematics	1	0	MCQ1	M11-8	Summation of products	Evaluate a double summation of a product over a bounded index range	numerical	
+2021	Jan	text	2	Mathematics	Mathematics	1	0	MCQ1	M12-1	Types of relations	Classify a successor-type relation on a small set as reflexive/symmetric/transitive	conceptual	
+2021	Jan	text	3	Mathematics	Mathematics	1	0	MCQ1	M12-1	Composite functions	Evaluate a composition of a greatest-integer function and a shifted modulus function	numerical	
+2021	Jan	text	4	Mathematics	Mathematics	1	0	MCQ1	M12-1	One-one and onto functions	Decide injectivity and surjectivity of a piecewise sign-based function	conceptual	
+2021	Jan	text	5	Mathematics	Mathematics	1	0	MCQ1	X:Theory of Equations	Location of roots	Find the interval containing a real root of a cubic	reasoning	
+2021	Jan	text	6	Mathematics	Mathematics	2	0	MCQ1	M11-5	Modulus inequalities	Solve a modulus inequality and state the solution set	numerical	
+2021	Jan	text	7	Mathematics	Mathematics	2	0	MCQ1	X:Numerical Methods	Interpolation (difference table)	Estimate a missing value of a tabulated function using a cubic fit	numerical	
+2021	Jan	text	8	Mathematics	Mathematics	1	0	MCQ1	X:Theory of Equations	Roots of polynomials	Use sum of squares of zeroes to find the polynomial parameter	numerical	
+2021	Jan	text	9	Mathematics	Mathematics	2	0	MCQ1	M11-7	Binomial constant term	Find the constant term in a binomial expansion	numerical	
+2021	Jan	text	10	Mathematics	Mathematics	3	0	MCQ1	M11-3	Trigonometric equations	Solve an exponential-trigonometric equation and find tan of the angle	numerical	
+2021	Jan	text	11	Mathematics	Mathematics	1	0	MCQ1	M11-12	Limits	Evaluate a limit by substitution and L'Hopital's rule	numerical	
+2021	Jan	text	12	Mathematics	Mathematics	2	0	MCQ1	M12-5	Logarithmic differentiation	Differentiate a function with variable base and exponent	numerical	
+2021	Jan	text	13	Mathematics	Mathematics	1	0	MCQ1	M12-6	Monotonic functions	Decide whether a cubic-type function is increasing or decreasing on an interval	conceptual	
+2021	Jan	text	14	Mathematics	Mathematics	2	0	MCQ1	M12-7	Integration by partial fractions	Integrate a rational function using partial fractions	numerical	
+2021	Jan	text	15	Mathematics	Mathematics	3	0	MCQ1	M12-7	Definite integrals	Evaluate a definite integral of a trig/rational expression	numerical	
+2021	Jan	text	16	Mathematics	Mathematics	1	0	MCQ1	M12-10	Dot product of vectors	Find a vector quantity from given magnitude and dot product conditions	numerical	
+2021	Jan	text	17	Mathematics	Mathematics	1	0	MCQ1	M12-10	Cross product and area	Area of a parallelogram from two given vectors	numerical	
+2021	Jan	text	18	Mathematics	Mathematics	1	0	MCQ1	M12-4	Determinant properties	Effect of scalar multiplication on the determinant of an order-n matrix	conceptual	
+2021	Jan	text	19	Mathematics	Mathematics	1	0	MCQ1	M12-3	Matrix inverse	Express the inverse of a matrix satisfying a quadratic matrix equation	reasoning	
+2021	Jan	text	20	Mathematics	Mathematics	2	0	MCQ1	M12-3	Rotation matrices	Product of two rotation-type matrices	numerical	
+2021	Jan	text	21	Statistics	Statistics	1	0	MCQ1	CA-Q15	Probability: Venn counting	Probability that a student opted for neither of two subjects	numerical	
+2021	Jan	text	22	Statistics	Statistics	1	0	MCQ1	CA-Q15	Probability: orderings	Probability of a given relative order of visits among four cities	numerical	
+2021	Jan	text	23	Statistics	Statistics	1	0	MCQ1	CA-Q15	Conditional probability	Probability of an intersection or union when inputs are insufficient	reasoning	
+2021	Jan	text	24	Statistics	Statistics	1	0	MCQ1	CA-Q15	Conditional probability	Implication of positive dependence between two events	conceptual	
+2021	Jan	text	25	Statistics	Statistics	1	0	MCQ1	CA-Q15	Independent events	Probability of union of three independent events	numerical	
+2021	Jan	text	26	Statistics	Statistics	3	0	MCQ1	CA-Q15	Bayes' theorem	Probability the die outcome is high given a truth-teller's report	numerical	
+2021	Jan	text	27	Statistics	Statistics	1	0	MCQ1	CA-Q13	Stem-and-leaf plot	Median of bulb lifetimes read from a stem-and-leaf display	numerical	
+2021	Jan	text	28	Statistics	Statistics	2	0	MCQ1	CA-Q14	Variance	Variance of a 0/1 data set in terms of count of ones	numerical	
+2021	Jan	text	29	Statistics	Statistics	1	0	MCQ1	CA-Q14	Weighted mean	Combined mean earnings across three departments	numerical	
+2021	Jan	text	30	Statistics	Statistics	2	0	MCQ1	CA-Q14	Skewness and mode	Which statement holds for a grouped weight distribution	conceptual	
+2021	Jan	text	31	Statistics	Statistics	1	0	MCQ1	CA-Q14	Range	Effect of linear transformation on the range	conceptual	
+2021	Jan	text	32	Statistics	Statistics	1	0	MCQ1	CA-Q16	Discrete uniform distribution	Conditional probability for a discrete uniform variable	numerical	
+2021	Jan	text	33	Statistics	Statistics	1	0	MCQ1	CA-Q16	Hypergeometric distribution	Lot acceptance probability when sampling items without replacement	numerical	
+2021	Jan	text	34	Statistics	Statistics	2	0	MCQ1	CA-Q16	Poisson distribution	Expected pages with at most one misprint given equal point probabilities	numerical	
+2021	Jan	text	35	Statistics	Statistics	2	0	MCQ1	CA-Q16	Continuous pdf: mean	Mean of a shifted exponential-type density	numerical	
+2021	Jan	text	36	Statistics	Statistics	2	0	MCQ1	CA-Q16	Normal distribution	Convert a standard normal percentile to given mean and variance	numerical	
+2021	Jan	text	37	Statistics	Statistics	1	0	MCQ1	CA-Q16	Skewness	Skewness of a symmetric uniform density	conceptual	
+2021	Jan	text	38	Statistics	Statistics	3	0	MCQ1	CA-Q17	Correlation	Find a joint probability giving a specified correlation from marginals	numerical	
+2021	Jan	text	39	Statistics	Statistics	1	0	MCQ1	CA-Q17	Correlation properties	Effect of linear changes of origin and scale on correlation	conceptual	
+2021	Jan	text	40	Statistics	Statistics	2	0	MCQ1	CA-Q17	Regression lines	Variance ratio from two regression line equations	numerical	
+2021	Jan	text	41	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Cumulative frequency table	Number of candidates scoring below a mark from a cumulative table	numerical	
+2021	Jan	text	42	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Cumulative frequency table	Percentage of candidates passing at a given pass mark	numerical	
+2021	Jan	text	43	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: percentage growth	Year pair with the largest percentage increase in candidates	numerical	
+2021	Jan	text	44	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: percentage share	Year in which female share exceeded a given percentage	numerical	
+2021	Jan	text	45	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Table: differences	Years where female candidates exceed male by a given margin	numerical	
+2021	Jan	text	46	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Venn diagram data	Count of students liking exactly one food type	numerical	
+2021	Jan	text	47	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Venn diagram data	Count liking two given types but not the third	numerical	
+2021	Jan	text	48	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Venn diagram data	Count liking at least one of two given types	numerical	
+2021	Jan	text	49	Data Interpretation	Data Interpretation	2	0	PARA	DI-3	Pie charts: two years	Combined export of two products over two years	numerical	
+2021	Jan	text	50	Data Interpretation	Data Interpretation	2	0	PARA	DI-3	Pie charts: change	Percentage change in combined export of two products	numerical	
+2021	Jan	text	51	Data Interpretation	Data Interpretation	1	0	MCQ1	DI-2	Line chart	Count years in which sales fell from the previous year	numerical	
+2021	Jan	text	52	English	English	1	0	MCQ1	NE-2	One-word substitution	Meaning of a term for a person unsure about God's existence	recall	
+2021	Jan	text	53	English	English	1	0	MCQ1	NE-2	One-word substitution	Meaning of the term for an excessively zealous person	recall	
+2021	Jan	text	54	English	English	1	0	MCQ1	NE-2	One-word substitution	Term for a student of voting trends	recall	
+2021	Jan	text	55	English	English	1	0	MCQ1	NE-2	One-word substitution	Term for a hidden store of items	recall	
+2021	Jan	text	56	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning keen judgement	recall	
+2021	Jan	text	57	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning an attempt	recall	
+2021	Jan	text	58	English	English	1	0	MCQ1	NE-2	Antonyms	Antonym of a word meaning dangerous or unsafe	recall	
+2021	Jan	text	59	English	English	1	0	MCQ1	NE-2	Antonyms	Antonym of a word relating to isolation for health	recall	
+2021	Jan	text	60	English	English	2	0	MCQ1	NE-1	Tenses: error spotting	Find the incorrect sentence mixing present perfect with a past time word	conceptual	
+2021	Jan	text	61	English	English	2	0	MCQ1	NE-1	Voice/imperatives: error spotting	Find the incorrectly formed imperative-passive sentence	conceptual	
+2021	Jan	text	62	English	English	3	0	PARA	NE-3	Reading comprehension	Three inference statements on coronaviruses from a passage	reasoning	
+2021	Jan	text	63	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q12	Blood relations	Relationship of woman to man from a convoluted statement	reasoning	
+2021	Jan	text	64	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q9	Substitution coding	Encode a word using a digit code deduced from two examples	reasoning	
+2021	Jan	text	65	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Syllogisms	Syllogisms	Which conclusions follow from three universal statements	reasoning	
+2021	Jan	text	66	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Logical Sequence	Meaningful order	Arrange parts of a book in a sensible order	reasoning	
+2021	Jan	text	67	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Cubes and Dice	Painted cube	Count small cubes with three painted faces in a cut cube	numerical	
+2021	Jan	text	68	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Calendar	Calendar years	Find a year sharing the same calendar as a given year	numerical	
+2021	Jan	text	69	Logical Reasoning	Logical Reasoning	2	0	MCQ1	CA-Q11	Circular seating	Who sits to the left of a person after two seat exchanges	reasoning	
+2021	Jan	text	70	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Puzzles	Truth-teller puzzle	Identify the liar among three persons from their statements	reasoning	
+2021	Mar	text	1	Mathematics	Mathematics	1	0	MCQ1	M12-1	Pre-image of a function	Find the pre-image of a value under a quadratic function	numerical	
+2021	Mar	text	2	Mathematics	Mathematics	1	0	MCQ1	M11-8	Recursive sequences	Find a term of a sequence defined by a ratio recurrence	numerical	
+2021	Mar	text	3	Mathematics	Mathematics	1	0	MCQ1	M11-3	Trigonometric values	Evaluate a combination of trig ratios at a standard angle	numerical	
+2021	Mar	text	4	Mathematics	Mathematics	2	0	MCQ1	M11-5	Quadratic inequalities	Solution set of a quadratic inequality	numerical	
+2021	Mar	text	5	Mathematics	Mathematics	1	0	MCQ1	X:Logarithms	Change of base	Express a logarithm in terms of a given log value	numerical	
+2021	Mar	text	6	Mathematics	Mathematics	1	0	MCQ1	M11-12	Limits	Evaluate a standard limit involving trig/exponential terms	numerical	
+2021	Mar	text	7	Mathematics	Mathematics	2	0	MCQ1	M11-4	Roots of quadratic equations	Form an equation whose roots are functions of the roots of a given quadratic	numerical	
+2021	Mar	text	8	Mathematics	Mathematics	3	0	MCQ1	M11-7	Binomial coefficients ratio	Find n from ratios of consecutive terms of a binomial expansion	numerical	
+2021	Mar	text	9	Mathematics	Mathematics	2	0	MCQ1	X:Numerical Methods	Divided differences	Third-order divided difference of a cubic at four points	numerical	
+2021	Mar	text	10	Mathematics	Mathematics	2	0	MCQ1	X:Numerical Methods	Simpson's rule	Approximate a definite integral by Simpson's one-third rule	numerical	
+2021	Mar	text	11	Mathematics	Mathematics	1	0	MCQ1	M11-3	Maximum of a sin x + b cos x	Maximum value of a linear combination of sine and cosine	numerical	
+2021	Mar	text	12	Mathematics	Mathematics	1	0	MCQ1	M12-6	Point of inflexion	Relation between cubic coefficients given an inflexion point	numerical	
+2021	Mar	text	13	Mathematics	Mathematics	2	0	MCQ1	M12-5	Differentiation w.r.t. a function	Derivative of one function with respect to another	numerical	
+2021	Mar	text	14	Mathematics	Mathematics	2	0	MCQ1	M12-7	Integration by parts	Integrate a logarithmic expression times a power	numerical	
+2021	Mar	text	15	Mathematics	Mathematics	1	0	MCQ1	M12-7	Definite integrals	Evaluate a definite integral involving a logarithm	numerical	
+2021	Mar	text	16	Mathematics	Mathematics	1	0	MCQ1	M12-7	Integrals of rational functions	Evaluate an integral of a rational/exponential form	numerical	
+2021	Mar	text	17	Mathematics	Mathematics	1	0	MCQ1	M12-10	Perpendicular vectors	Find a parameter making two vectors perpendicular	numerical	
+2021	Mar	text	18	Mathematics	Mathematics	3	0	MCQ1	M12-10	Coplanar vectors	Find a vector perpendicular to three coplanar vectors of a given form	reasoning	
+2021	Mar	text	19	Mathematics	Mathematics	1	0	MCQ1	M12-3	Inverse of a matrix	Inverse of a diagonal matrix	numerical	
+2021	Mar	text	20	Mathematics	Mathematics	1	0	MCQ1	M12-3	Rank of a matrix	Determine the rank of a 3x3 numeric matrix	numerical	
+2021	Mar	text	21	Statistics	Statistics	1	0	MCQ1	X:Permutations and Combinations	Counting with divisibility	Count five-digit numbers divisible by 3 from given digits without repetition	numerical	
+2021	Mar	text	22	Statistics	Statistics	1	0	MCQ1	X:Permutations and Combinations	Combinations with condition	Count ways to choose questions with a minimum from a subset	numerical	
+2021	Mar	text	23	Statistics	Statistics	1	0	MCQ1	CA-Q15	Conditional probability	Find a conditional probability from probabilities of two events and their union or intersection	numerical	
+2021	Mar	text	24	Statistics	Statistics	2	0	MCQ1	CA-Q15	Total probability	Overall success probability from training and non-training groups	numerical	
+2021	Mar	text	25	Statistics	Statistics	1	0	MCQ1	CA-Q14	Mean and variance of data	Recover two numbers from their mean and second central moment	numerical	
+2021	Mar	text	26	Statistics	Statistics	2	0	MCQ1	CA-Q14	Statements on dispersion	Pick the true statement about coefficient of variation, quartiles, variance, mean	conceptual	
+2021	Mar	text	27	Statistics	Statistics	2	0	MCQ1	CA-Q14	Mean of frequency list	Mean of values 0 to n with given frequency pattern	numerical	
+2021	Mar	text	28	Statistics	Statistics	1	0	MCQ1	CA-Q14	Mean deviation	Mean deviation about the mean for a set with two distinct values and repeats	numerical	
+2021	Mar	text	29	Statistics	Statistics	1	0	MCQ1	CA-Q16	Binomial distribution	Probability of a range of heads in three tosses of a biased coin	numerical	
+2021	Mar	text	30	Statistics	Statistics	2	0	MCQ1	CA-Q16	Discrete random variable	Variance of a three-valued variable from given probability and mean	numerical	
+2021	Mar	text	31	Statistics	Statistics	1	0	MCQ1	CA-Q16	Poisson distribution	Probability of at most two defects over a larger sheet	numerical	
+2021	Mar	text	32	Statistics	Statistics	3	0	MCQ1	CA-Q16	Properties of expectation	Pick the true statement about expectation and variance of random variables	conceptual	
+2021	Mar	text	33	Statistics	Statistics	2	0	MCQ1	CA-Q16	Mode from CDF	Find the mode given a cumulative distribution function	numerical	
+2021	Mar	text	34	Statistics	Statistics	1	0	MCQ1	CA-Q16	Normal distribution	Which statement about probability within two SDs depends on parameters	conceptual	
+2021	Mar	text	35	Statistics	Statistics	1	0	MCQ1	CA-Q16	Expected value from pdf	Expected area of a random rectangle with a density on one side	numerical	
+2021	Mar	text	36	Statistics	Statistics	1	0	MCQ1	CA-Q16	Exponential distribution	Probability from an exponential density	numerical	
+2021	Mar	text	37	Statistics	Statistics	2	0	MCQ1	CA-Q17	Correlation	Correlation of a standard normal variable with its square	conceptual	
+2021	Mar	text	38	Statistics	Statistics	1	0	MCQ1	CA-Q16	Joint probability distribution	Find the constant making a two-variable function a valid joint distribution	numerical	
+2021	Mar	text	39	Statistics	Statistics	3	0	MCQ1	CA-Q17	Correlation properties	Pick the true statement about correlation and variances	conceptual	
+2021	Mar	text	40	Statistics	Statistics	1	0	MCQ1	CA-Q17	Regression lines	Find the mean values from two regression line equations	numerical	
+2021	Mar	text	41	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Line graph	Year with the second smallest percentage of deaths from a chart	numerical	
+2021	Mar	text	42	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Line graph	Count years where the percentage was below a threshold	numerical	
+2021	Mar	text	43	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Frequency table	Percentage of intervals with more than three calls	numerical	
+2021	Mar	text	44	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Frequency table	Mode of a frequency distribution of calls	numerical	
+2021	Mar	text	45	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: percentage growth	Percentage increase in total workers over eight years	numerical	
+2021	Mar	text	46	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: percentage growth	Year of largest increase of casual workers over the previous year	numerical	
+2021	Mar	text	47	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: differences	Year with minimum gap between permanent and casual workers	numerical	
+2021	Mar	text	48	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: percentage growth	Percentage increase in casual workers over the period	numerical	
+2021	Mar	text	49	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar chart: growth	Country with lowest percentage increase in tea production	numerical	
+2021	Mar	text	50	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar chart	Country with the least production in a given year	numerical	
+2021	Mar	text	51	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar chart: totals	Range of total tea production across seven countries	numerical	
+2021	Mar	text	52	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning hostile or warlike	recall	
+2021	Mar	text	53	English	English	1	0	MCQ1	NE-2	Synonyms	Meaning of a word for a rapid discharge of firearms	recall	
+2021	Mar	text	54	English	English	1	0	MCQ1	NE-2	Antonyms	Antonym of a word meaning nervous	recall	
+2021	Mar	text	55	English	English	1	0	MCQ1	NE-2	Word choice (fill in the blank)	Choose the word meaning in proportion for a sentence about compensation	recall	
+2021	Mar	text	56	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning drowsiness	recall	
+2021	Mar	text	57	English	English	1	0	MCQ1	NE-2	Antonyms	Antonym of a word meaning unfriendly	recall	
+2021	Mar	text	58	English	English	1	0	MCQ1	NE-1	Phrasal verbs	Choose the phrasal verb for returning an unneeded extra item	conceptual	
+2021	Mar	text	59	English	English	1	0	MCQ1	NE-2	Word analogies	Find the pair with the same relationship as an adjective and its opposite-with-less form	reasoning	
+2021	Mar	text	60	English	English	2	0	MCQ1	NE-1	Error spotting	Find the incorrect sentence (wrong verb pattern)	conceptual	
+2021	Mar	text	61	English	English	2	0	MCQ1	NE-2	Word sequences	Find the incorrect ordering among word lists	reasoning	
+2021	Mar	text	62	English	English	3	0	PARA	NE-3	Reading comprehension	Three inference/title questions on India's role in international bodies	reasoning	
+2021	Mar	text	63	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Venn/Set Problems	Overlapping sets	Count people in at least one or neither of two activities	numerical	
+2021	Mar	text	64	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Logical Sequence	Logical order of words	Arrange medical-process words in a logical order	reasoning	
+2021	Mar	text	65	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Clocks	Angle between clock hands	Angle between hour and minute hands at a given time	numerical	
+2021	Mar	text	66	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Syllogisms	Syllogisms	Which of two conclusions follows from three statements	reasoning	
+2021	Mar	text	67	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q9	Odd one out	Pick the odd word among young animals and a cat	reasoning	
+2021	Mar	text	68	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Calendar	Calendar years	Find a year with the same calendar as a given leap year	numerical	
+2021	Mar	text	69	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Cubes and Dice	Painted cube	Count small cubes with exactly one painted face given the inner count	numerical	
+2021	Mar	text	70	Logical Reasoning	Logical Reasoning	2	0	MCQ1	CA-Q12	Family relations	Count female members among persons in a family description	reasoning	
+2021	Dec	text	1	Mathematics	Mathematics	1	0	MCQ1	M12-2	Inverse trig domain	Domain of an inverse sine of a function of x	conceptual	
+2021	Dec	text	2	Mathematics	Mathematics	2	0	MCQ1	X:Indices and Surds	Laws of indices	Evaluate an infinite product of fractional powers	numerical	
+2021	Dec	text	3	Mathematics	Mathematics	1	0	MCQ1	M12-4	Adjoint of a matrix	Relate adjoint of a scalar multiple of an order-4 matrix to adjoint of the matrix	conceptual	
+2021	Dec	text	4	Mathematics	Mathematics	1	0	MCQ1	M12-1	One-one and onto functions	Classify a mapping on natural numbers defined by a difference expression	conceptual	
+2021	Dec	text	5	Mathematics	Mathematics	2	0	MCQ1	M12-5	Differentiability at a point	Existence of derivative and extremum for a fractional-power function at zero	conceptual	
+2021	Dec	text	6	Mathematics	Mathematics	1	0	MCQ1	M11-3	Range of a sin x + b cos x	Values of constant for which a linear trig equation is solvable	reasoning	
+2021	Dec	text	7	Mathematics	Mathematics	2	0	MCQ1	X:Number Theory	Remainders of powers	Remainder of a large power on division by 25	numerical	
+2021	Dec	text	8	Mathematics	Mathematics	1	0	MCQ1	M12-4	Consistency of linear systems	Decide solution type of three linear equations in two unknowns	reasoning	
+2021	Dec	text	9	Mathematics	Mathematics	2	0	MCQ1	X:Logarithms	Logarithm simplification	Evaluate an expression involving logs of a polynomial and powers	numerical	
+2021	Dec	text	10	Mathematics	Mathematics	1	0	MCQ1	M12-4	Homogeneous linear systems	Find the parameter giving non-trivial solutions of a 3x3 system	numerical	
+2021	Dec	text	11	Mathematics	Mathematics	1	0	MCQ1	M11-10	Circle: parametric form	Parametric representation of a circle from centre and radius	conceptual	
+2021	Dec	text	12	Mathematics	Mathematics	1	0	MCQ1	M11-10	Parametric curves	Identify the curve given by parametric equations on an interval	reasoning	
+2021	Dec	text	13	Mathematics	Mathematics	2	0	MCQ1	M11-12	Limits	One-sided/two-sided limit of an exponential-reciprocal expression	conceptual	
+2021	Dec	text	14	Mathematics	Mathematics	1	0	MCQ1	M12-5	Continuity	Count points of discontinuity of a log-based function	conceptual	
+2021	Dec	text	15	Mathematics	Mathematics	1	0	MCQ1	M12-2	Inverse trig identity	Range of validity of an inverse cosecant identity	conceptual	
+2021	Dec	text	16	Mathematics	Mathematics	3	0	MCQ1	M11-3	Trigonometric equations	Number of real roots of a trig-exponential equation	reasoning	
+2021	Dec	text	17	Mathematics	Mathematics	1	0	MCQ1	M11-3	General solution of trig equation	General solution of sin x = -1 type equation	recall	
+2021	Dec	text	18	Mathematics	Mathematics	2	0	MCQ1	M12-7	Definite integrals with modulus	Evaluate a definite integral of a modulus function over a symmetric interval	numerical	
+2021	Dec	text	19	Mathematics	Mathematics	3	0	MCQ1	X:Numerical Methods	Interpolation	Estimate a missing value by cubic polynomial fit to tabulated data	numerical	
+2021	Dec	text	20	Mathematics	Mathematics	1	0	MCQ1	M12-10	Projection on a plane	Cosine of the angle between a vector and its projection on a plane	numerical	
+2021	Dec	text	21	Statistics	Statistics	1	0	MCQ1	CA-Q14	Arithmetic mean	Mean of eight consecutive integers from the mean of four	numerical	
+2021	Dec	text	22	Statistics	Statistics	3	0	MCQ1	CA-Q14	Median	Maximum possible average of medians of three groups of integers	reasoning	
+2021	Dec	text	23	Statistics	Statistics	2	0	MCQ1	CA-Q14	Mean, median, mode	Range of five revenues given mean, median and unique mode	reasoning	
+2021	Dec	text	24	Statistics	Statistics	1	0	MCQ1	CA-Q14	Standard deviation	SD of four numbers from their sum and sum of squares	numerical	
+2021	Dec	text	25	Statistics	Statistics	1	0	MCQ1	CA-Q16	Exponential distribution	Probability a student exceeds the exam duration given mean completion time	numerical	
+2021	Dec	text	26	Statistics	Statistics	1	0	MCQ1	CA-Q16	Poisson distribution	Probability no customers arrive in a short period given hourly rate	numerical	
+2021	Dec	text	27	Statistics	Statistics	1	0	MCQ1	CA-Q16	Poisson distribution	Coefficient of variation of total typing errors across pages	numerical	
+2021	Dec	text	28	Statistics	Statistics	1	0	MCQ1	CA-Q16	Binomial distribution	Probability at least one of several recordings is perfect	numerical	
+2021	Dec	text	29	Statistics	Statistics	1	0	MCQ1	CA-Q16	Normal percentile	Approximate score at the 87th percentile of a normal distribution	numerical	
+2021	Dec	text	30	Statistics	Statistics	2	0	MCQ1	CA-Q16	Normal distribution	Required mean so that nearly all boxes meet a minimum weight	numerical	
+2021	Dec	text	31	Statistics	Statistics	1	0	MCQ1	CA-Q17	Covariance and variance	Variance of a sum/combination using variances and covariance	numerical	
+2021	Dec	text	32	Statistics	Statistics	3	0	MCQ1	CA-Q16	Conditional/joint distribution	Covariance when X is uniform and Y exponential given X	numerical	
+2021	Dec	text	33	Statistics	Statistics	1	0	MCQ1	CA-Q17	Portfolio variance	Standard deviation of total return of two correlated stocks	numerical	
+2021	Dec	text	34	Statistics	Statistics	2	0	MCQ1	CA-Q17	Correlation from regression lines	Correlation coefficient from two regression equations	numerical	
+2021	Dec	text	35	Statistics	Statistics	2	0	MCQ1	CA-Q17	Means from regression lines	Mean values of two variables from two regression lines	numerical	
+2021	Dec	text	36	Statistics	Statistics	2	0	MCQ1	CA-Q17	Regression line	Regression line of one series on another from means, SDs and correlation	numerical	
+2021	Dec	text	37	Statistics	Statistics	1	0	MCQ1	X:Permutations and Combinations	Diagonals of a polygon	Number of sides of a polygon from its diagonal count	numerical	
+2021	Dec	text	38	Statistics	Statistics	2	0	MCQ1	X:Permutations and Combinations	Permutations with grouping	Arrangements of objects with three given items together	numerical	
+2021	Dec	text	39	Statistics	Statistics	1	0	MCQ1	X:Venn/Set Problems	Set operations	Simplify a set expression involving differences and union	conceptual	
+2021	Dec	text	40	Statistics	Statistics	1	0	MCQ1	CA-Q15	Independent events	Whether events are independent when one has zero probability	conceptual	
+2021	Dec	text	41	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: percentage contribution	Year when a unit contributed about 20 percent of production	numerical	
+2021	Dec	text	42	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Table: max and min	Units never highest or never lowest in any year	reasoning	
+2021	Dec	text	43	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: averages	Model with equal average sales in two cities	numerical	
+2021	Dec	text	44	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Table: differences	Model with largest excess sales in one city over the other	numerical	
+2021	Dec	text	45	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar graphs: cost per content	Fruit where a gram of Vitamin 1 was costliest in a year	numerical	
+2021	Dec	text	46	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar graphs: ratios	Ratio of costliest to cheapest cost of Vitamin 2 in a year	numerical	
+2021	Dec	text	47	Data Interpretation	Data Interpretation	2	0	PARA	DI-2	Bar graphs: cost	Approximate cost for a fixed quantity of Vitamin 1 from each fruit	numerical	
+2021	Dec	text	48	Data Interpretation	Data Interpretation	2	0	PARA	DI-2	Bar graphs: mixtures	Total vitamin percentage in a fruit mixture by weight ratio	numerical	
+2021	Dec	text	49	Data Interpretation	Data Interpretation	1	0	PARA	DI-3	Pie charts: growth	Company with the lowest sales growth between two years	numerical	
+2021	Dec	text	50	Data Interpretation	Data Interpretation	1	0	PARA	DI-3	Pie charts: hypothetical growth	Market size if the others category doubled its growth rate	numerical	
+2021	Dec	text	51	Data Interpretation	Data Interpretation	1	0	PARA	DI-3	Pie charts: ratio	Ratio of others' sales in two years under a changed market size	numerical	
+2021	Dec	text	52	English	English	1	0	MCQ1	NE-2	One-word substitution	Meaning of a term for a non-professional doer	recall	
+2021	Dec	text	53	English	English	1	0	MCQ1	NE-2	One-word substitution	Meaning of a term for a self-centred person	recall	
+2021	Dec	text	54	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning dull or monotonous	recall	
+2021	Dec	text	55	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word describing forward moving change	recall	
+2021	Dec	text	56	English	English	1	0	MCQ1	NE-1	Sentence correctness	Choose the correctly worded sentence about converting a room	conceptual	
+2021	Dec	text	57	English	English	1	0	MCQ1	NE-2	Phrasal verbs / idioms	Meaning of a phrasal verb about easing off	recall	
+2021	Dec	text	58	English	English	1	0	MCQ1	NE-2	Phrasal verbs / idioms	Meaning of a phrasal verb about putting up with something	recall	
+2021	Dec	text	59	English	English	1	0	MCQ1	NE-2	Phrasal verbs / idioms	Meaning of an idiom about stopping work for the day	recall	
+2021	Dec	text	60	English	English	2	0	MCQ1	NE-4	Jumbled sentence parts	Order phrases to complete a sentence about a movement	reasoning	
+2021	Dec	text	61	English	English	2	0	MCQ1	NE-4	Jumbled sentence parts	Order phrases to complete a sentence about farm laws	reasoning	
+2021	Dec	text	62	English	English	3	0	PARA	NE-3	Reading comprehension	Purpose, function of a sentence and inference on a passage about tea	reasoning	
+2021	Dec	text	63	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q12	Blood relations	Relationship of a man who is husband of mother's sister	reasoning	
+2021	Dec	text	64	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Calendar	Days of the week	Last day of a 31-day month given the second day of the previous month	numerical	
+2021	Dec	text	65	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q11	Linear arrangement	Find the building exactly in the middle from left-right clues	reasoning	
+2021	Dec	text	66	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q9	Letter coding	Encode a word by the pattern deduced from an example	reasoning	
+2021	Dec	text	67	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Syllogisms	Syllogisms	Which conclusions follow from two statements	reasoning	
+2021	Dec	text	68	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Clocks	Rotation of the hour hand	Degrees turned by the hour hand between two clock times	numerical	
+2021	Dec	text	69	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Spatial Reasoning	Shortest path on a cube	Shortest crawling path between opposite corners of a cubical box	numerical	
+2021	Dec	text	70	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Venn/Set Problems	Overlapping sets	Maximum number taking part in all three activities from pair counts	reasoning	
+2022	Jun	text	1	Mathematics	Mathematics	1	0	MCQ1	M12-1	One-one and onto functions	Classify a cubic-type real function as one-one and/or onto	conceptual	
+2022	Jun	text	2	Mathematics	Mathematics	1	0	MCQ1	M11-12	Limits	Evaluate a limit of a ratio at a point or infinity	numerical	
+2022	Jun	text	3	Mathematics	Mathematics	2	0	MCQ1	X:Theory of Equations	Zeroes of a cubic	Find the remaining zeroes of a cubic given one zero	numerical	
+2022	Jun	text	4	Mathematics	Mathematics	1	0	MCQ1	X:Logarithms	Logarithm equations	Solve an equation with logs to different bases for the unknown	numerical	
+2022	Jun	text	5	Mathematics	Mathematics	1	0	MCQ1	M11-7	Binomial terms equal	Find a parameter when two consecutive terms of an expansion are equal	numerical	
+2022	Jun	text	6	Mathematics	Mathematics	1	0	MCQ1	M11-8	Arithmetic progression	Find a later term of an AP from the sum of 15 terms and first term	numerical	
+2022	Jun	text	7	Mathematics	Mathematics	2	0	MCQ1	M11-4	Complex numbers: conjugate	Complex conjugate of a quotient of products of complex numbers	numerical	
+2022	Jun	text	8	Mathematics	Mathematics	1	0	MCQ1	M12-2	Inverse trig composite	Evaluate sine of an inverse cosine of a given value	numerical	
+2022	Jun	text	9	Mathematics	Mathematics	3	0	MCQ1	X:Numerical Methods	Finite differences	Correct a wrong tabulated value of a cubic polynomial using differences	numerical	
+2022	Jun	text	10	Mathematics	Mathematics	1	0	MCQ1	M12-10	Position vectors	Magnitude of the vector joining two points from position vectors	numerical	
+2022	Jun	text	11	Mathematics	Mathematics	1	0	MCQ1	M12-10	Perpendicular vectors	Find the parameter making two vectors perpendicular	numerical	
+2022	Jun	text	12	Mathematics	Mathematics	2	0	MCQ1	M12-5	Higher-order derivatives	Second derivative of a logarithmic trig function	numerical	
+2022	Jun	text	13	Mathematics	Mathematics	1	0	MCQ1	M12-5	Implicit/logarithmic differentiation	Derivative at a point of a power-type function	numerical	
+2022	Jun	text	14	Mathematics	Mathematics	2	0	MCQ1	M12-6	Maxima and minima	Point where a log-over-x function attains its maximum	numerical	
+2022	Jun	text	15	Mathematics	Mathematics	2	0	MCQ1	M12-7	Integration of exponentials	Integrate a ratio of hyperbolic-type exponential expressions	numerical	
+2022	Jun	text	16	Mathematics	Mathematics	2	0	MCQ1	M12-7	Definite integrals	Evaluate a definite integral of sin over sin plus cos	numerical	
+2022	Jun	text	17	Mathematics	Mathematics	1	0	MCQ1	M12-4	Evaluating determinants	Value of a 3x3 trigonometric determinant at a given angle	numerical	
+2022	Jun	text	18	Mathematics	Mathematics	1	0	MCQ1	M12-3	Matrix powers/algebra	Value of a matrix expression for a trig matrix under an angle condition	reasoning	
+2022	Jun	text	19	Mathematics	Mathematics	1	0	MCQ1	M12-3	Symmetric and skew-symmetric matrices	Nature of the commutator-type difference of two symmetric matrices	conceptual	
+2022	Jun	text	20	Mathematics	Mathematics	3	0	MCQ1	M12-3	Inverse of a matrix	Pick the correct inverse of a given numeric 3x3 matrix	numerical	
+2022	Jun	text	21	Statistics	Statistics	2	0	MCQ1	CA-Q14	Mean and median	Find two unknown observations given the mean and median of a data set	numerical	
+2022	Jun	text	22	Statistics	Statistics	1	0	MCQ1	CA-Q14	Effect of transformation	Mean and SD of observations after a linear transformation	conceptual	
+2022	Jun	text	23	Statistics	Statistics	2	0	MCQ1	CA-Q14	Trimmed data statistics	Which statement holds after discarding the highest and lowest 10 percent	reasoning	
+2022	Jun	text	24	Statistics	Statistics	1	0	MCQ1	CA-Q14	Combined mean	Average of one section from the overall mean and the other section's mean	numerical	
+2022	Jun	text	25	Statistics	Statistics	1	0	MCQ1	CA-Q14	Skewness and quartiles	Pick the true statement about IQR scaling and skewness	conceptual	
+2022	Jun	text	26	Statistics	Statistics	2	0	MCQ1	CA-Q17	Regression lines	Regression equation from correlation, means and standard deviations	numerical	
+2022	Jun	text	27	Statistics	Statistics	1	0	MCQ1	CA-Q15	Probability with replacement	Probability of one white and one black ball in two draws with replacement	numerical	
+2022	Jun	text	28	Statistics	Statistics	1	0	MCQ1	CA-Q15	Independent events	Which statement about independence and complements is not always true	conceptual	
+2022	Jun	text	29	Statistics	Statistics	2	0	MCQ1	CA-Q15	Bayes' theorem	Probability a defective bulb did not come from one machine	numerical	
+2022	Jun	text	30	Statistics	Statistics	1	0	MCQ1	CA-Q16	Expectation of a function	Expected area of an equilateral triangle with uniform side length	numerical	
+2022	Jun	text	31	Statistics	Statistics	1	0	MCQ1	CA-Q16	Binomial distribution	Probability of three heads in five coin tosses	numerical	
+2022	Jun	text	32	Statistics	Statistics	1	0	MCQ1	CA-Q16	Discrete random variable	Find a probability from the mean and probability relations	numerical	
+2022	Jun	text	33	Statistics	Statistics	1	0	MCQ1	CA-Q16	Variance of discrete variable	Pick the correct variance formula for a discrete random variable	recall	
+2022	Jun	text	34	Statistics	Statistics	2	0	MCQ1	CA-Q16	Normal percentiles	Find mean and SD from the 25th and 75th percentiles	numerical	
+2022	Jun	text	35	Statistics	Statistics	2	0	MCQ1	CA-Q16	Geometric distribution	Memoryless property of a geometric variable	conceptual	
+2022	Jun	text	36	Statistics	Statistics	2	0	MCQ1	CA-Q16	Normal distribution	Variance of a linear combination of independent normal variables	numerical	
+2022	Jun	text	37	Statistics	Statistics	1	0	MCQ1	CA-Q16	Poisson distribution	Probability of at most one arrival given a ratio of point probabilities	numerical	
+2022	Jun	text	38	Statistics	Statistics	2	0	MCQ1	CA-Q16	Shifted exponential	Mean and variance of a shifted exponential density	numerical	
+2022	Jun	text	39	Statistics	Statistics	3	0	MCQ1	CA-Q17	Correlation from joint pdf	Correlation of two variables with a triangular-support joint density	numerical	
+2022	Jun	text	40	Statistics	Statistics	1	0	MCQ1	CA-Q17	Correlation	Correlation between a variable and its square for a symmetric discrete variable	numerical	
+2022	Jun	text	41	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Cumulative frequency table	Proportion of days with high sales in one outlet	numerical	
+2022	Jun	text	42	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Cumulative frequency table	Percentage of days with sales below a threshold	numerical	
+2022	Jun	text	43	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Cumulative frequency table	Proportion of days with sales in a middle band in the second outlet	numerical	
+2022	Jun	text	44	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Cumulative frequency table	Which comparison between two outlets' sales is true	reasoning	
+2022	Jun	text	45	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Venn diagram data	Number of students preferring movie songs	numerical	
+2022	Jun	text	46	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Venn diagram data	Number of students not wanting classical songs	numerical	
+2022	Jun	text	47	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Venn diagram data	Number preferring only one type of music	numerical	
+2022	Jun	text	48	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Venn diagram data	Number who like both movie and classical songs	numerical	
+2022	Jun	text	49	Data Interpretation	Data Interpretation	2	0	PARA	DI-2	Bar chart	Month with maximum total passport applications	numerical	
+2022	Jun	text	50	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar chart	Age group with the lowest yearly total of applications	numerical	
+2022	Jun	text	51	Data Interpretation	Data Interpretation	3	0	PARA	DI-2	Bar chart	Which statement about the application totals is true	reasoning	
+2022	Jun	text	52	English	English	1	0	MCQ1	NE-2	Word choice (fill in the blank)	Choose the word meaning in proportion for a sentence about salary	recall	
+2022	Jun	text	53	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word for an impostor	recall	
+2022	Jun	text	54	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning habitually silent	recall	
+2022	Jun	text	55	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning sleepiness	recall	
+2022	Jun	text	56	English	English	1	0	MCQ1	NE-1	Usage: comprise	Find the incorrect sentence using a word meaning consist of	conceptual	
+2022	Jun	text	57	English	English	1	0	MCQ1	NE-2	Phrasal verbs	Choose the phrase for returning an unneeded sheet	conceptual	
+2022	Jun	text	58	English	English	1	0	MCQ1	NE-2	Word analogies	Find the pair related like an adjective and its negation	reasoning	
+2022	Jun	text	59	English	English	1	0	MCQ1	NE-2	Word pairs in context	Choose the pair completing a sentence about conditional approval	reasoning	
+2022	Jun	text	60	English	English	2	0	MCQ1	NE-4	Jumbled paragraph	Order four sentences on engaging men and boys in preventing violence	reasoning	
+2022	Jun	text	61	English	English	2	0	MCQ1	NE-3	Short passage inference	Infer a statement from a short passage on preparation and foresight	reasoning	
+2022	Jun	text	62	English	English	3	0	PARA	NE-3	Reading comprehension	Definition, conclusion and non-conclusion questions on vertical farming	reasoning	
+2022	Jun	text	63	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q12	Blood relations	Relationship between speaker and person introduced via brother's father	reasoning	
+2022	Jun	text	64	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Calendar	Days of the week	Count Tuesdays in a leap year given the first weekday	numerical	
+2022	Jun	text	65	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Clocks	Rotation of the hour hand	Angle rotated by hour hand between two clock readings	numerical	
+2022	Jun	text	66	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Cubes and Dice	Cube layers	Number of unit cubes left after removing one layer from a large cube	numerical	
+2022	Jun	text	67	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Logical Inference	Conditional inference	Valid inference from a conditional skipping-class rule	reasoning	
+2022	Jun	text	68	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Venn/Set Problems	Overlapping sets	Number playing both games from totals and those playing neither	numerical	
+2022	Jun	text	69	Logical Reasoning	Logical Reasoning	2	0	MCQ1	CA-Q11	Circular seating	Who wears purple in a circular arrangement with colour clues	reasoning	
+2022	Jun	text	70	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Syllogisms	Syllogisms with possibility	Which conclusions on possibility follow from four statements	reasoning	
+2022	Nov	text	1	Mathematics	Mathematics	2	0	MCQ1	M11-2	Range of a function	Find the range of a reciprocal of a trig expression	numerical	
+2022	Nov	text	2	Mathematics	Mathematics	1	0	MCQ1	M12-1	Composite functions	Identify the composition of a power function with itself	reasoning	
+2022	Nov	text	3	Mathematics	Mathematics	1	0	MCQ1	M12-2	Inverse trig principal value	Principal value of an inverse cosine at a standard value	recall	
+2022	Nov	text	4	Mathematics	Mathematics	1	0	MCQ1	X:Logarithms	Logarithmic equations	Solve a logarithmic equation with a quadratic argument	numerical	
+2022	Nov	text	5	Mathematics	Mathematics	2	0	MCQ1	M11-8	Telescoping series	Sum a series of rational terms using partial fractions	numerical	
+2022	Nov	text	6	Mathematics	Mathematics	1	0	MCQ1	M11-8	Sums of series	Sum of squares of partial-sum terms of natural numbers	numerical	
+2022	Nov	text	7	Mathematics	Mathematics	1	0	MCQ1	M11-3	Compound angle formulas	Sine of a sum of angles in different quadrants	numerical	
+2022	Nov	text	8	Mathematics	Mathematics	1	0	MCQ1	M11-4	Roots of quadratic equations	Find a constant from two quadratics with related roots	numerical	
+2022	Nov	text	9	Mathematics	Mathematics	1	0	MCQ1	M12-11	Direction cosines	Direction cosines of a given vector	numerical	
+2022	Nov	text	10	Mathematics	Mathematics	1	0	MCQ1	M12-10	Vector addition: unit vector	Unit vector along the diagonal of a parallelogram	numerical	
+2022	Nov	text	11	Mathematics	Mathematics	2	0	MCQ1	M11-12	Limits	Evaluate a trig limit using standard limits	numerical	
+2022	Nov	text	12	Mathematics	Mathematics	1	0	MCQ1	M12-5	Implicit differentiation	Derivative at a point from a log-exponential relation	numerical	
+2022	Nov	text	13	Mathematics	Mathematics	3	0	MCQ1	M12-6	Increasing functions	Interval where a product of exponential and polynomial increases	numerical	
+2022	Nov	text	14	Mathematics	Mathematics	1	0	MCQ1	M12-7	Integration of trig functions	Integrate the square of a sum of tan and cot	numerical	
+2022	Nov	text	15	Mathematics	Mathematics	2	0	MCQ1	M12-7	Definite integral with modulus	Evaluate an integral of an absolute-value function	numerical	
+2022	Nov	text	16	Mathematics	Mathematics	1	0	MCQ1	M12-4	Determinants with complex entries	Real and imaginary parts of a complex determinant	numerical	
+2022	Nov	text	17	Mathematics	Mathematics	1	0	MCQ1	M12-3	Matrix powers	Square of a rotation matrix at a specific angle	numerical	
+2022	Nov	text	18	Mathematics	Mathematics	2	0	MCQ1	M12-3	Orthogonal matrices	Determinant of a matrix whose transpose equals its inverse	reasoning	
+2022	Nov	text	19	Mathematics	Mathematics	3	0	MCQ1	X:Numerical Methods	Newton-Raphson method	Two iterations of Newton-Raphson for a root of an exponential equation	numerical	
+2022	Nov	text	20	Mathematics	Mathematics	2	0	MCQ1	X:Numerical Methods	Trapezoidal rule	Approximate a definite integral with the trapezoidal rule	numerical	
+2022	Nov	text	21	Statistics	Statistics	2	0	MCQ1	CA-Q15	Probability: arrangements	Probability no two same letters are adjacent in an arrangement of a word	numerical	
+2022	Nov	text	22	Statistics	Statistics	1	0	MCQ1	CA-Q15	Conditional probability	Find P(A) from conditional and union probabilities	numerical	
+2022	Nov	text	23	Statistics	Statistics	1	0	MCQ1	CA-Q14	Updated mean	Relation between old and new sample mean after adding an observation	conceptual	
+2022	Nov	text	24	Statistics	Statistics	2	0	MCQ1	CA-Q14	Mean, range and median	Median of four observations from mean, range and minimum	numerical	
+2022	Nov	text	25	Statistics	Statistics	1	0	MCQ1	CA-Q15	Empirical probability	Probability a randomly chosen student's age exceeds a value	numerical	
+2022	Nov	text	26	Statistics	Statistics	1	0	MCQ1	CA-Q16	Binomial distribution	Probability exactly one of three orders is late	numerical	
+2022	Nov	text	27	Statistics	Statistics	1	0	MCQ1	CA-Q14	Mean from deviations	Mean of observations from the sum of deviations about an assumed value	numerical	
+2022	Nov	text	28	Statistics	Statistics	2	0	MCQ1	CA-Q13	Stem-and-leaf plot	Which statement is true for a stem-and-leaf display of state populations	reasoning	
+2022	Nov	text	29	Statistics	Statistics	2	0	MCQ1	CA-Q15	Bayes' theorem	Probability a claim came from the high-risk class	numerical	
+2022	Nov	text	30	Statistics	Statistics	1	0	MCQ1	CA-Q16	Expected value	Expected number of red lights from a probability table	numerical	
+2022	Nov	text	31	Statistics	Statistics	1	0	MCQ1	CA-Q16	Continuous uniform distribution	Symmetric interval with given probability for a uniform variable	numerical	
+2022	Nov	text	32	Statistics	Statistics	1	0	MCQ1	CA-Q16	Conditional probability from CDF	Conditional point probability for a discrete variable given its CDF	numerical	
+2022	Nov	text	33	Statistics	Statistics	1	0	MCQ1	CA-Q16	Variance of linear function	Variance of a linear function of a normal variable	numerical	
+2022	Nov	text	34	Statistics	Statistics	3	0	MCQ1	CA-Q16	Uniform distribution percentile	Find the 90th percentile from mean and 25th percentile	numerical	
+2022	Nov	text	35	Statistics	Statistics	1	0	MCQ1	CA-Q16	Joint distribution (independent)	Probability of a joint event for independent discrete variables	numerical	
+2022	Nov	text	36	Statistics	Statistics	1	0	MCQ1	CA-Q16	Poisson distribution	Probability of no cracks over a longer stretch of road	numerical	
+2022	Nov	text	37	Statistics	Statistics	1	0	MCQ1	CA-Q16	Exponential distribution	Probability a component lasts beyond a given time	numerical	
+2022	Nov	text	38	Statistics	Statistics	2	0	MCQ1	CA-Q17	Regression lines	Means and correlation from two regression equations	numerical	
+2022	Nov	text	39	Statistics	Statistics	2	0	MCQ1	CA-Q16	Conditional distribution	Conditional probability from a joint probability table	numerical	
+2022	Nov	text	40	Statistics	Statistics	3	0	MCQ1	CA-Q17	Correlation of linear combinations	Correlation between two linear combinations of independent variables	derivation	
+2022	Nov	text	41	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Table: percentages	Percentage of drivers under 20 from an age-by-sex table	numerical	
+2022	Nov	text	42	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: sums	Male and female driver counts in an age band	numerical	
+2022	Nov	text	43	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: percentages	Percentage of drivers in a wide age band	numerical	
+2022	Nov	text	44	Data Interpretation	Data Interpretation	2	0	MCQ1	DI-1	Table: medal counts	Which statement about gold medals by country is true	reasoning	
+2022	Nov	text	45	Data Interpretation	Data Interpretation	2	0	MCQ1	DI-2	Line chart	Years with maximum and minimum fatalities from a line chart	numerical	
+2022	Nov	text	46	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Scatter plots	Match a given correlation value to a scatter plot	reasoning	
+2022	Nov	text	47	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Scatter plots	Match a negative correlation value to a scatter plot	reasoning	
+2022	Nov	text	48	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Stacked bar chart	Circles with no industrial property in the chart	numerical	
+2022	Nov	text	49	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Stacked bar chart	Circles with no vacant sites listed	numerical	
+2022	Nov	text	50	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Stacked bar chart	Circle with second highest residential share	numerical	
+2022	Nov	text	51	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Stacked bar chart	Circle with the largest share of vacant sites	numerical	
+2022	Nov	text	52	English	English	1	0	MCQ1	NE-2	Word pairs in context	Choose the pair completing a sentence with easily confused words	reasoning	
+2022	Nov	text	53	English	English	1	0	MCQ1	NE-1	Error spotting	Find the incorrect sentence (wrong verb pattern)	conceptual	
+2022	Nov	text	54	English	English	1	0	MCQ1	NE-2	Word sequences	Find the incorrect ordering among word lists	reasoning	
+2022	Nov	text	55	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning hostile	recall	
+2022	Nov	text	56	English	English	1	0	MCQ1	NE-2	Word meaning	Description fitting a word for a rapid discharge of firearms	recall	
+2022	Nov	text	57	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning untruthful	recall	
+2022	Nov	text	58	English	English	1	0	MCQ1	NE-1	Sentence correctness	Choose the grammatically correct sentence	conceptual	
+2022	Nov	text	59	English	English	1	0	MCQ1	NE-2	Word combinations	Choose a word set completing a sentence about asking for a ride	reasoning	
+2022	Nov	text	60	English	English	2	0	MCQ1	NE-4	Jumbled paragraph	Order four sentences on venture capital and customer impact	reasoning	
+2022	Nov	text	61	English	English	2	0	MCQ1	NE-3	Short passage inference	Statement that does not follow from a passage on industrial cities	reasoning	
+2022	Nov	text	62	English	English	3	0	PARA	NE-3	Reading comprehension	Cause, reason and definition questions on the 2008 financial crisis	reasoning	
+2022	Nov	text	63	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q12	Blood relations	Relationship of woman to the man's maternal grandmother	reasoning	
+2022	Nov	text	64	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Calendar	Leap years	Maximum gap between two successive leap years	recall	
+2022	Nov	text	65	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Clocks	Rotation of the hour hand	Angle turned by the hour hand between two clock times	numerical	
+2022	Nov	text	66	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Cubes and Dice	Cube layers	Number of unit cubes after adding a layer on all sides of a cube	numerical	
+2022	Nov	text	67	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Puzzles	Truth/false messages	Locate the gift among boxes given one true message	reasoning	
+2022	Nov	text	68	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Syllogisms	Syllogisms with possibility	Which conclusions follow from four statements	reasoning	
+2022	Nov	text	69	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Venn/Set Problems	Three overlapping sets	Number liking only music from partial overlaps	numerical	
+2022	Nov	text	70	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q10	Direction sense	Final direction relative to start after a walk with turns	reasoning	
+2023	Mar	text	1	Mathematics	Mathematics	1	0	MCQ1	M11-2	Range of a function	Find the range of a fractional-part type function using the greatest-integer function	numerical	
+2023	Mar	text	2	Mathematics	Mathematics	1	0	MCQ1	M12-1	Composite functions	Evaluate a composition of a linear function and a rational function at a point	numerical	
+2023	Mar	text	3	Mathematics	Mathematics	2	0	MCQ1	X:Indices and Surds	Nested radicals	Value of an infinite nested square-root expression	numerical	
+2023	Mar	text	4	Mathematics	Mathematics	1	0	MCQ1	M11-7	Binomial coefficient	Coefficient of a given power in a binomial expansion with a constant	numerical	
+2023	Mar	text	5	Mathematics	Mathematics	1	0	MCQ1	X:Logarithms	Logarithm equations	Solve for the unknown in an equation with logs of different bases	numerical	
+2023	Mar	text	6	Mathematics	Mathematics	2	0	MCQ1	M11-4	Roots and trig relation	Relation between constants when sine and cosine of an angle are roots of a quadratic	reasoning	
+2023	Mar	text	7	Mathematics	Mathematics	1	0	MCQ1	M11-8	Arithmetic progression	Sum of the first 15 terms of a linear-term sequence	numerical	
+2023	Mar	text	8	Mathematics	Mathematics	2	0	MCQ1	M11-8	Summation notation	Value of a double summation	numerical	
+2023	Mar	text	9	Mathematics	Mathematics	2	0	MCQ1	M11-4	Complex numbers	Evaluate a power of a complex quotient	numerical	
+2023	Mar	text	10	Mathematics	Mathematics	1	0	MCQ1	M12-10	Unit vectors	Magnitude of the sum of three mutually perpendicular unit vectors	numerical	
+2023	Mar	text	11	Mathematics	Mathematics	1	0	MCQ1	M12-10	Coplanar vectors	Find the parameter making three vectors coplanar	numerical	
+2023	Mar	text	12	Mathematics	Mathematics	3	0	MCQ1	X:Numerical Methods	Interpolation (difference table)	Find two missing values of a table using a second-degree polynomial fit	numerical	
+2023	Mar	text	13	Mathematics	Mathematics	1	0	MCQ1	X:Numerical Methods	Simpson's rule	Approximate a definite integral of a log function by Simpson's rule	numerical	
+2023	Mar	text	14	Mathematics	Mathematics	1	0	MCQ1	M11-12	Limits	Evaluate a limit of a ratio of exponentials	numerical	
+2023	Mar	text	15	Mathematics	Mathematics	2	0	MCQ1	M12-5	Differentiation of inverse trig	Derivative of an inverse tangent of a trig ratio	numerical	
+2023	Mar	text	16	Mathematics	Mathematics	2	0	MCQ1	M12-5	Differentiation of series	Evaluate an expression involving derivatives of the exponential series sum	reasoning	
+2023	Mar	text	17	Mathematics	Mathematics	3	0	MCQ1	M12-7	Integration by substitution	Integrate a power of a log expression divided by the variable	numerical	
+2023	Mar	text	18	Mathematics	Mathematics	1	0	MCQ1	M12-7	Integrals of odd functions	Definite integral of an odd function over a symmetric interval	reasoning	
+2023	Mar	text	19	Mathematics	Mathematics	1	0	MCQ1	X:Eigenvalues	Characteristic roots	Characteristic roots of the sum of two matrices	numerical	
+2023	Mar	text	20	Mathematics	Mathematics	1	0	MCQ1	M12-3	Inverse of a matrix	Inverse of a given 3x3 matrix	numerical	
+2023	Mar	text	21	Statistics	Statistics	1	0	MCQ1	CA-Q15	Probability: arrangements	Probability that a particular pair of books is never adjacent in a shelf	numerical	
+2023	Mar	text	22	Statistics	Statistics	1	0	MCQ1	CA-Q15	Probability: classical	Find the red-ball count from probability change after adding balls	numerical	
+2023	Mar	text	23	Statistics	Statistics	1	0	MCQ1	CA-Q15	Probability of union	Probability of A or B when three exclusive cases share a common probability	numerical	
+2023	Mar	text	24	Statistics	Statistics	2	0	MCQ1	CA-Q15	Independent events	Which statement about independent events is incorrect	conceptual	
+2023	Mar	text	25	Statistics	Statistics	1	0	MCQ1	CA-Q15	Conditional probability	Probability of a five given the sum of two dice is eight	numerical	
+2023	Mar	text	26	Statistics	Statistics	1	0	MCQ1	CA-Q14	Mean, median and mode	Mean, median and mode of an accident frequency table	numerical	
+2023	Mar	text	27	Statistics	Statistics	1	0	MCQ1	CA-Q14	Mean absolute deviation	Mean absolute deviation of a set of mostly zeros plus -1 and 1	numerical	
+2023	Mar	text	28	Statistics	Statistics	1	0	MCQ1	CA-Q14	Coefficient of variation	New CV after scaling every observation	numerical	
+2023	Mar	text	29	Statistics	Statistics	1	0	MCQ1	CA-Q16	Discrete uniform distribution	Conditional probability for a discrete uniform variable	numerical	
+2023	Mar	text	30	Statistics	Statistics	1	0	MCQ1	CA-Q16	Exponential distribution	Mean of an exponential variable given its median	numerical	
+2023	Mar	text	31	Statistics	Statistics	1	0	MCQ1	CA-Q16	Binomial distribution	Probability from a binomial with given mean and variance	numerical	
+2023	Mar	text	32	Statistics	Statistics	1	0	MCQ1	CA-Q17	Covariance identity	Express correlation using variances of sum and difference	derivation	
+2023	Mar	text	33	Statistics	Statistics	2	0	MCQ1	CA-Q16	Properties of distributions	Which statement about distribution moments or CDF is incorrect	conceptual	
+2023	Mar	text	34	Statistics	Statistics	2	0	MCQ1	CA-Q16	Normal distribution	Probability for a shifted standard normal variable	numerical	
+2023	Mar	text	35	Statistics	Statistics	1	0	MCQ1	CA-Q16	Marginal distribution	Marginal pmf from a joint pmf over positive integers	numerical	
+2023	Mar	text	36	Statistics	Statistics	2	0	MCQ1	CA-Q15	Bayes' theorem	Probability a student with an A grade had full attendance	numerical	
+2023	Mar	text	37	Statistics	Statistics	2	0	MCQ1	CA-Q17	Regression coefficients	Which statement follows from means and regression coefficients of 20 pairs	reasoning	
+2023	Mar	text	38	Statistics	Statistics	2	0	MCQ1	CA-Q16	Joint pdf: conditional probability	Conditional probability for a joint density on the unit square	numerical	
+2023	Mar	text	39	Statistics	Statistics	3	0	MCQ1	CA-Q16	Variance of a discrete variable	Variance of a variable with a factorial-type pmf	numerical	
+2023	Mar	text	40	Statistics	Statistics	3	0	MCQ1	CA-Q17	Correlation from joint table	Correlation of two variables from their joint table	numerical	
+2023	Mar	text	41	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Frequency table (two-way)	Income group with most families owning two or more vehicles	numerical	
+2023	Mar	text	42	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Frequency table (two-way)	Number of families owning at least one vehicle	numerical	
+2023	Mar	text	43	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Frequency table (two-way)	Families in a higher-income band owning exactly one vehicle	numerical	
+2023	Mar	text	44	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar diagram: change	State with maximum increase in tap-water share over three years	numerical	
+2023	Mar	text	45	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar diagram	State with full tap-water coverage in the later year	numerical	
+2023	Mar	text	46	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar diagram	States with minimum and maximum share in the earlier year	numerical	
+2023	Mar	text	47	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar diagram	Count of states above a given share in the later year	numerical	
+2023	Mar	text	48	Data Interpretation	Data Interpretation	2	0	MCQ1	DI-2	Bar diagram: trend	Which statement about yearly banking frauds is true	reasoning	
+2023	Mar	text	49	Data Interpretation	Data Interpretation	1	0	PARA	DI-3	Pie chart: budget	Total allocation for two scheme categories from a pie chart	numerical	
+2023	Mar	text	50	Data Interpretation	Data Interpretation	2	0	PARA	DI-3	Pie chart: budget	Total allocation for sectors under a share threshold	numerical	
+2023	Mar	text	51	Data Interpretation	Data Interpretation	1	0	PARA	DI-3	Pie chart: budget	Difference between maximum and minimum sector allocation	numerical	
+2023	Mar	text	52	English	English	1	0	MCQ1	NE-2	Definitions	Choose the right definition for the study of the atmosphere	recall	
+2023	Mar	text	53	English	English	1	0	MCQ1	NE-2	Definitions	Choose the right definition of a snow slide	recall	
+2023	Mar	text	54	English	English	1	0	MCQ1	NE-2	Definitions	Meaning of a word for feeling remorse	recall	
+2023	Mar	text	55	English	English	1	0	MCQ1	NE-2	Definitions	Meaning of a word for removing objectionable parts	recall	
+2023	Mar	text	56	English	English	1	0	MCQ1	NE-2	One-word substitution	Word for making certain something will happen	recall	
+2023	Mar	text	57	English	English	1	0	MCQ1	NE-2	One-word substitution	Word for being open to more than one interpretation	recall	
+2023	Mar	text	58	English	English	1	0	MCQ1	NE-2	One-word substitution	Word for becoming familiar with a person or thing	recall	
+2023	Mar	text	59	English	English	1	0	MCQ1	NE-2	One-word substitution	Word for a person without money	recall	
+2023	Mar	text	60	English	English	2	0	MCQ1	NE-1	Correct sentence	Choose the grammatically correct sentence	conceptual	
+2023	Mar	text	61	English	English	2	0	MCQ1	NE-1	Correct sentence	Choose the grammatically correct sentence	conceptual	
+2023	Mar	text	62	English	English	3	0	PARA	NE-3	Reading comprehension	Three questions on the measurement of Mount Everest	reasoning	
+2023	Mar	text	63	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Venn/Set Problems	Minimum overlap of three sets	Minimum students playing all three games when everyone plays at least one	reasoning	
+2023	Mar	text	64	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Syllogisms	Syllogisms	Which conclusions follow from three statements	reasoning	
+2023	Mar	text	65	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q10	Direction sense	Direction of walking after a path of turns back home	reasoning	
+2023	Mar	text	66	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Clocks	Rotation of the hour hand	Angle turned by the hour hand between two times	numerical	
+2023	Mar	text	67	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Calendar	Days of the week	First later year a birthday falls on a given weekday	numerical	
+2023	Mar	text	68	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Puzzles	Circular elimination	Which balloon is shot at a given turn when every alternate is shot	reasoning	
+2023	Mar	text	69	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Cubes and Dice	Painted cube	Count small cubes painted on four sides in a large painted cube	reasoning	
+2023	Mar	text	70	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q12	Blood relations	Relationship of Ankit to Nimrit from family clues	reasoning	
+2023	Jun	text	1	Mathematics	Mathematics	2	0	MCQ1	M11-5	Inequalities	Solution set of a fractional inequality in x	numerical	
+2023	Jun	text	2	Mathematics	Mathematics	1	0	MCQ1	M11-1	Sets: counting	Number of students taking both subjects from union and individual counts	numerical	
+2023	Jun	text	3	Mathematics	Mathematics	1	0	MCQ1	M11-2	Functions	Evaluate an expression involving a quadratic function	numerical	
+2023	Jun	text	4	Mathematics	Mathematics	1	0	MCQ1	M12-2	Inverse trig principal value	Principal value of an inverse cosecant	recall	
+2023	Jun	text	5	Mathematics	Mathematics	1	0	MCQ1	M11-7	Binomial coefficient	Coefficient of a power in the expansion of a binomial with a reciprocal term	numerical	
+2023	Jun	text	6	Mathematics	Mathematics	2	0	MCQ1	X:Logarithms	Logarithm sums	Find a value from a sum of logs to bases 3, 9 and 27	numerical	
+2023	Jun	text	7	Mathematics	Mathematics	3	0	MCQ1	M11-4	Complex numbers: conjugate	Find real parameters from a complex conjugate relation	numerical	
+2023	Jun	text	8	Mathematics	Mathematics	2	0	MCQ1	M11-8	Harmonic progression	Sum of reciprocals of an HP from first and third terms	numerical	
+2023	Jun	text	9	Mathematics	Mathematics	3	0	MCQ1	M11-4	Common root of quadratics	Find the common-root parameter of two quadratic equations	numerical	
+2023	Jun	text	10	Mathematics	Mathematics	1	0	MCQ1	X:Numerical Methods	Linear interpolation	Interpolate the normal table between two tabulated values	numerical	
+2023	Jun	text	11	Mathematics	Mathematics	2	0	MCQ1	X:Numerical Methods	Trapezoidal rule	Approximate a definite integral from tabulated values by the trapezoidal rule	numerical	
+2023	Jun	text	12	Mathematics	Mathematics	1	0	MCQ1	M11-12	Limits	Evaluate a limit involving exponentials or logs	numerical	
+2023	Jun	text	13	Mathematics	Mathematics	2	0	MCQ1	M12-5	Differentiation	Derivative of a quotient involving a log and a power	numerical	
+2023	Jun	text	14	Mathematics	Mathematics	1	0	MCQ1	M12-6	Increasing functions	Interval of strict increase of a cubic-type function	numerical	
+2023	Jun	text	15	Mathematics	Mathematics	2	0	MCQ1	M12-7	Integration of exponentials	Integrate a power with a base-5 exponent	numerical	
+2023	Jun	text	16	Mathematics	Mathematics	1	0	MCQ1	M12-7	Integration of trig functions	Integrate a polynomial plus a tangent term	numerical	
+2023	Jun	text	17	Mathematics	Mathematics	1	0	MCQ1	M12-3	Inverse of a matrix	Inverse of a trigonometric 2x2 matrix	numerical	
+2023	Jun	text	18	Mathematics	Mathematics	1	0	MCQ1	M12-10	Cross and dot product	Angle between vectors when two cross-product magnitudes are equal	reasoning	
+2023	Jun	text	19	Mathematics	Mathematics	1	0	MCQ1	M12-10	Vector identities	Value of a sum of cross products given magnitudes and zero vector sum	numerical	
+2023	Jun	text	20	Mathematics	Mathematics	1	0	MCQ1	M12-3	Rank of a matrix	Rank of the transpose of a given matrix	numerical	
+2023	Jun	text	21	Statistics	Statistics	1	0	MCQ1	CA-Q14	Weighted mean	Effect of changing weights proportionally on the weighted mean	conceptual	
+2023	Jun	text	22	Statistics	Statistics	1	0	MCQ1	CA-Q14	Mean and median	Find two unknowns using given mean and median relations	numerical	
+2023	Jun	text	23	Statistics	Statistics	1	0	MCQ1	CA-Q17	Correlation	Correlation coefficient of linearly related variables from a mean condition	reasoning	
+2023	Jun	text	24	Statistics	Statistics	1	0	MCQ1	CA-Q14	Median and mode	Median and mode of a frequency table of marks	numerical	
+2023	Jun	text	25	Statistics	Statistics	1	0	MCQ1	CA-Q15	Conditional probability	Product of two conditional probabilities from given probabilities	numerical	
+2023	Jun	text	26	Statistics	Statistics	1	0	MCQ1	CA-Q15	Independent events	Possible probabilities from independence and probability of exactly one event	numerical	
+2023	Jun	text	27	Statistics	Statistics	1	0	MCQ1	CA-Q16	Normal distribution	Mean, median and mode from a normal-type density	numerical	
+2023	Jun	text	28	Statistics	Statistics	1	0	MCQ1	CA-Q16	Mode of a distribution	Find the parameter when the mode of a density is given	numerical	
+2023	Jun	text	29	Statistics	Statistics	1	0	MCQ1	CA-Q16	Probability density function	Probability a chip survives past a time given a pdf	numerical	
+2023	Jun	text	30	Statistics	Statistics	1	0	MCQ1	CA-Q16	Poisson distribution	Probability exactly one chip from the zero-count probability	numerical	
+2023	Jun	text	31	Statistics	Statistics	1	0	MCQ1	CA-Q16	Discrete random variable	Find a parameter from the mean of a probability mass function	numerical	
+2023	Jun	text	32	Statistics	Statistics	1	0	MCQ1	CA-Q16	Truncated normal	Expected value of a truncated standard normal density	derivation	
+2023	Jun	text	33	Statistics	Statistics	2	0	MCQ1	CA-Q15	Probability: arrangements	Probability no two same letters are adjacent in an arrangement of a word	numerical	
+2023	Jun	text	34	Statistics	Statistics	2	0	MCQ1	CA-Q15	Independent events	Probability exactly two of three shooters hit the target	numerical	
+2023	Jun	text	35	Statistics	Statistics	2	0	MCQ1	CA-Q15	Bayes' theorem	Probability an accident involved a truck among insured vehicle types	numerical	
+2023	Jun	text	36	Statistics	Statistics	2	0	MCQ1	CA-Q16	Conditional probability (pmf)	Conditional probability for a discrete variable given a lower bound	numerical	
+2023	Jun	text	37	Statistics	Statistics	2	0	MCQ1	CA-Q16	Binomial distribution	Probability from two binomial variables given one probability	numerical	
+2023	Jun	text	38	Statistics	Statistics	2	0	MCQ1	CA-Q17	Correlation	Correlation between a symmetric-density variable and its fourth power	numerical	
+2023	Jun	text	39	Statistics	Statistics	3	0	MCQ1	CA-Q17	Regression coefficients	Regression coefficient of one variable on another through a chain of linear relations	numerical	
+2023	Jun	text	40	Statistics	Statistics	3	0	MCQ1	CA-Q16	Joint pdf: indicator variable	Expectation of an indicator defined on a joint density over the unit square	numerical	
+2023	Jun	text	41	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar and stacked chart	Count years where male percentage is below twice the female percentage	numerical	
+2023	Jun	text	42	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar and stacked chart	Year with the highest number of male admissions	numerical	
+2023	Jun	text	43	Data Interpretation	Data Interpretation	2	0	PARA	DI-2	Bar and stacked chart	Years of minimum and maximum female admissions	numerical	
+2023	Jun	text	44	Data Interpretation	Data Interpretation	2	0	PARA	DI-2	Bar and stacked chart	Years where male admissions exceed 2.5 times female	numerical	
+2023	Jun	text	45	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Stacked column chart	Smallest market share among described options	numerical	
+2023	Jun	text	46	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Stacked column chart	Which statement about brand business values across markets is correct	reasoning	
+2023	Jun	text	47	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Stacked column chart	Share of one market in the combined market	numerical	
+2023	Jun	text	48	Data Interpretation	Data Interpretation	2	0	PARA	DI-2	Stacked column chart	Brand with the largest combined value share	numerical	
+2023	Jun	text	49	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Table: comparison	Country where reading proficiency is better for boys than girls	numerical	
+2023	Jun	text	50	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Table: counts	Number of countries with reading proficiency above a threshold for both sexes	numerical	
+2023	Jun	text	51	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Table: comparison	Countries with high math proficiency where boys outperform girls	numerical	
+2023	Jun	text	52	English	English	1	0	MCQ1	NE-2	One-word substitution	Word for one who files a lawsuit	recall	
+2023	Jun	text	53	English	English	1	0	MCQ1	NE-2	One-word substitution	Word for one who abandons religious faith	recall	
+2023	Jun	text	54	English	English	1	0	MCQ1	NE-2	One-word substitution	Word for being equally skilled with both hands	recall	
+2023	Jun	text	55	English	English	1	0	MCQ1	NE-2	Phrasal verbs (fill in the blank)	Choose the verb particle for boarding a bus	recall	
+2023	Jun	text	56	English	English	1	0	MCQ1	NE-2	Word choice (fill in the blank)	Choose the correct verb for obtaining a book from a library	recall	
+2023	Jun	text	57	English	English	1	0	MCQ1	NE-1	Tense (fill in the blank)	Choose the correct verb form for a habitual event with time clause	conceptual	
+2023	Jun	text	58	English	English	1	0	MCQ1	NE-1	Adverbs (fill in the blank)	Choose the adverb of degree/time fitting a sentence about progress	conceptual	
+2023	Jun	text	59	English	English	1	0	MCQ1	NE-1	Connectives (fill in the blank)	Choose the correct concession word before a participle phrase	conceptual	
+2023	Jun	text	60	English	English	2	0	MCQ1	NE-2	Idioms	Meaning of an idiom about making a lot of money	recall	
+2023	Jun	text	61	English	English	2	0	MCQ1	NE-2	Idioms	Meaning of an idiom about going to bed	recall	
+2023	Jun	text	62	English	English	3	0	PARA	NE-3	Reading comprehension	Three questions on game theory and its example games	reasoning	
+2023	Jun	text	63	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Venn/Set Problems	Venn diagram counts	People drinking two of three juices from a diagram	numerical	
+2023	Jun	text	64	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Clocks	Angle between clock hands	Time at which hands make a given reflex angle after noon	numerical	
+2023	Jun	text	65	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Calendar	Days of the week	Day of the week fifty-two days before a given day	numerical	
+2023	Jun	text	66	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:HCF and LCM	Largest cube from a cuboid	Maximum cube side that divides a cuboid exactly	numerical	
+2023	Jun	text	67	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Logical Sequence	Odd sequence out	Pick the sequence not following the same logical order	reasoning	
+2023	Jun	text	68	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q12	Blood relations	Relation between two grandsons in a family description	reasoning	
+2023	Jun	text	69	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Syllogisms	Valid derivation	Pick the set of three statements where the last follows from the first two	reasoning	
+2023	Jun	text	70	Logical Reasoning	Logical Reasoning	2	0	MCQ1	CA-Q11	Linear arrangement	Person to the immediate left of a given person in a row	reasoning	
+2023	Dec	text	1	Mathematics	Mathematics	1	0	MCQ1	M11-5	Modulus equations	Solve an equation with absolute values on both sides	numerical	
+2023	Dec	text	2	Mathematics	Mathematics	1	0	MCQ1	M11-2	Functions: domain of ratio	Value where a ratio of two polynomial functions is undefined	numerical	
+2023	Dec	text	3	Mathematics	Mathematics	1	0	MCQ1	M11-1	Set identities	Deduce the relation between sets from an equality of set operations	reasoning	
+2023	Dec	text	4	Mathematics	Mathematics	1	0	MCQ1	M11-4	Quadratic equations	Roots of the sum of a quadratic and a linear expression	numerical	
+2023	Dec	text	5	Mathematics	Mathematics	1	0	MCQ1	X:Indices and Surds	Surds expansion	Evaluate a difference of fourth powers involving a surd	numerical	
+2023	Dec	text	6	Mathematics	Mathematics	1	0	MCQ1	M12-2	Inverse trig sum	Value of a sum of inverse cosine and inverse tangent	numerical	
+2023	Dec	text	7	Mathematics	Mathematics	2	0	MCQ1	M11-8	Summation formulas	Sum of squares of a linear expression over the first n integers	numerical	
+2023	Dec	text	8	Mathematics	Mathematics	2	0	MCQ1	M11-4	Complex numbers: conjugate	Conjugate of a quotient of complex products	numerical	
+2023	Dec	text	9	Mathematics	Mathematics	1	0	MCQ1	M12-5	Continuity of piecewise functions	Find constants making a three-piece function continuous everywhere	numerical	
+2023	Dec	text	10	Mathematics	Mathematics	2	0	MCQ1	M12-5	Implicit differentiation	Derivative from an implicit relation between cubes of x and y	numerical	
+2023	Dec	text	11	Mathematics	Mathematics	3	0	MCQ1	M12-6	Increasing functions	Interval where a cubic is increasing	numerical	
+2023	Dec	text	12	Mathematics	Mathematics	1	0	MCQ1	M12-7	Definite integrals	Evaluate a definite integral of a trig ratio over a symmetric range	numerical	
+2023	Dec	text	13	Mathematics	Mathematics	1	0	MCQ1	M12-8	Area under a curve	Area bounded by a power curve between two vertical lines	numerical	
+2023	Dec	text	14	Mathematics	Mathematics	2	0	MCQ1	M12-7	Integration by parts	Integrate a power times a logarithm	numerical	
+2023	Dec	text	15	Mathematics	Mathematics	1	0	MCQ1	M12-4	Determinants	Value of a 3x3 trig determinant	numerical	
+2023	Dec	text	16	Mathematics	Mathematics	1	0	MCQ1	M12-3	Matrix equality	Find a sum of unknowns from equality of two matrices	numerical	
+2023	Dec	text	17	Mathematics	Mathematics	2	0	MCQ1	X:Numerical Methods	Newton-Raphson method	Positive root of an equation after three Newton-Raphson iterations	numerical	
+2023	Dec	text	18	Mathematics	Mathematics	3	0	MCQ1	X:Numerical Methods	Newton forward interpolation	Interpolate a value from a four-point table	numerical	
+2023	Dec	text	19	Mathematics	Mathematics	2	0	MCQ1	M12-10	Area of a triangle	Area of a triangle from position vectors of vertices	numerical	
+2023	Dec	text	20	Mathematics	Mathematics	1	0	MCQ1	M12-10	Angle between vectors	Angle between two given vectors	numerical	
+2023	Dec	text	21	Statistics	Statistics	1	0	MCQ1	CA-Q14	Corrected mean	Correct the mean after fixing two wrongly recorded observations	numerical	
+2023	Dec	text	22	Statistics	Statistics	1	0	MCQ1	CA-Q14	Weighted mean	Effect of proportionally changing weights on the weighted mean	conceptual	
+2023	Dec	text	23	Statistics	Statistics	1	0	MCQ1	CA-Q14	Standard deviation	SD after multiplying by a negative constant and shifting	conceptual	
+2023	Dec	text	24	Statistics	Statistics	1	0	MCQ1	CA-Q14	Mode under transformation	Mode of one variable from a linear relation and the mode of the other	numerical	
+2023	Dec	text	25	Statistics	Statistics	1	0	MCQ1	CA-Q14	Quartiles of symmetric data	Third quartile from first quartile and median of a symmetric distribution	numerical	
+2023	Dec	text	26	Statistics	Statistics	2	0	MCQ1	CA-Q15	Probability: arrangements	Probability that repeated letters of a word stay together	numerical	
+2023	Dec	text	27	Statistics	Statistics	1	0	MCQ1	CA-Q15	Independent events	Probability exactly one of two students solves the problem	numerical	
+2023	Dec	text	28	Statistics	Statistics	2	0	MCQ1	CA-Q15	Probability with replacement	Probability at least one drawn ball is red	numerical	
+2023	Dec	text	29	Statistics	Statistics	2	0	MCQ1	CA-Q15	Probability without replacement	Probability all three chips drawn in succession are defective	numerical	
+2023	Dec	text	30	Statistics	Statistics	2	0	MCQ1	CA-Q15	Bayes' theorem	Probability an estimation error was made by the first engineer	numerical	
+2023	Dec	text	31	Statistics	Statistics	1	0	MCQ1	CA-Q16	Discrete uniform distribution	Expected absolute value of a symmetric discrete uniform variable	numerical	
+2023	Dec	text	32	Statistics	Statistics	1	0	MCQ1	CA-Q16	Poisson distribution	Expected yearly cost from a monthly Poisson accident count	numerical	
+2023	Dec	text	33	Statistics	Statistics	1	0	MCQ1	CA-Q16	Poisson distribution	Find the value where two adjacent Poisson probabilities are equal	numerical	
+2023	Dec	text	34	Statistics	Statistics	1	0	MCQ1	CA-Q16	Continuous uniform distribution	Probability a sheet is thinner than a threshold	numerical	
+2023	Dec	text	35	Statistics	Statistics	1	0	MCQ1	CA-Q16	Exponential distribution	Expected value of a power of an exponential variable	numerical	
+2023	Dec	text	36	Statistics	Statistics	2	0	MCQ1	CA-Q16	Normal distribution	Which statement about a normal variable and its transforms is true	conceptual	
+2023	Dec	text	37	Statistics	Statistics	1	0	MCQ1	CA-Q16	Exponential distribution	Mean of an exponential distribution from its median	numerical	
+2023	Dec	text	38	Statistics	Statistics	2	0	MCQ1	CA-Q16	Binomial: sum of variables	Probability that a sum of independent binomials equals a given value	derivation	
+2023	Dec	text	39	Statistics	Statistics	3	0	MCQ1	CA-Q17	Correlation	Correlation between a normal variable and an independent standard normal	numerical	
+2023	Dec	text	40	Statistics	Statistics	3	0	MCQ1	CA-Q17	Regression coefficients	Regression coefficient from two linear relations and a given coefficient	numerical	
+2023	Dec	text	41	Data Interpretation	Data Interpretation	2	0	PARA	DI-1	Frequency distribution: mean	Minimum possible mean of marks grouped in a frequency table	numerical	
+2023	Dec	text	42	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Frequency distribution	Percentage of students scoring within a given mark range	numerical	
+2023	Dec	text	43	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Frequency distribution	Percentage of students who failed given a pass mark	numerical	
+2023	Dec	text	44	Data Interpretation	Data Interpretation	1	0	PARA	DI-2	Bar diagram: medals	Country with the most bronze medals in a medal chart	numerical	
+2023	Dec	text	45	Data Interpretation	Data Interpretation	2	0	PARA	DI-2	Bar diagram: medals	Country with the most total medals among four countries	numerical	
+2023	Dec	text	46	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Box and whisker plot	Skewness of bulb lifetime distribution from a box plot	conceptual	
+2023	Dec	text	47	Data Interpretation	Data Interpretation	2	0	PARA	DI-4	Box and whisker plot	Which comparison of two box plots is true	reasoning	
+2023	Dec	text	48	Data Interpretation	Data Interpretation	1	0	PARA	DI-4	Scatter plots	Correlation coefficient in a scatter plot with no trend	conceptual	
+2023	Dec	text	49	Data Interpretation	Data Interpretation	2	0	PARA	DI-4	Scatter plots	Which statement about correlation in four scatter plots is true	reasoning	
+2023	Dec	text	50	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Frequency table	Percentage of intervals with at least five arriving vehicles	numerical	
+2023	Dec	text	51	Data Interpretation	Data Interpretation	1	0	PARA	DI-1	Frequency table	Median of the number of arriving vehicles	numerical	
+2023	Dec	text	52	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning kind and generous	recall	
+2023	Dec	text	53	English	English	1	0	MCQ1	NE-2	Synonyms	Synonym of a word meaning fluent and persuasive	recall	
+2023	Dec	text	54	English	English	1	0	MCQ1	NE-2	Antonyms	Antonym of a word meaning modest	recall	
+2023	Dec	text	55	English	English	1	0	MCQ1	NE-2	Antonyms	Antonym of a word meaning greedy	recall	
+2023	Dec	text	56	English	English	1	0	MCQ1	NE-2	Idioms and phrases	Phrase meaning to accept responsibility for one's actions	recall	
+2023	Dec	text	57	English	English	1	0	MCQ1	NE-2	Idioms and phrases	Phrase meaning to reveal a secret	recall	
+2023	Dec	text	58	English	English	1	0	MCQ1	NE-2	Vocabulary: terms	Term for speaking or writing in an evasive way	recall	
+2023	Dec	text	59	English	English	1	0	MCQ1	NE-2	Vocabulary: terms	Term for the quality of being easily broken	recall	
+2023	Dec	text	60	English	English	2	0	MCQ1	NE-1	Correct sentence	Choose the grammatically correct sentence	conceptual	
+2023	Dec	text	61	English	English	2	0	MCQ1	NE-1	Subject-verb agreement	Choose the correct sentence with a long subject and plural noun	conceptual	
+2023	Dec	text	62	English	English	3	0	PARA	NE-3	Reading comprehension	Three questions on a passage about a city park	reasoning	
+2023	Dec	text	63	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Calendar	Counting days	Number of days between two dates in 2024, inclusive	numerical	
+2023	Dec	text	64	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Cubes and Dice	Painted cube	Count small cubes with three painted faces after cutting a cube	numerical	
+2023	Dec	text	65	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Cause and Effect	Statements: cause and effect	Decide which statement about a bank is cause and which is effect	reasoning	
+2023	Dec	text	66	Logical Reasoning	Logical Reasoning	1	0	MCQ1	CA-Q12	Blood relations	Relationship of Axar to Hardik from a convoluted description	reasoning	
+2023	Dec	text	67	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Clocks	Faulty clock	Time shown by a watch that gains seconds over a day	numerical	
+2023	Dec	text	68	Logical Reasoning	Logical Reasoning	2	0	MCQ1	X:Syllogisms	Valid derivation	Pick the set of three statements where the third follows from the first two	reasoning	
+2023	Dec	text	69	Logical Reasoning	Logical Reasoning	2	0	MCQ1	CA-Q11	Linear arrangement	Position from the left of a person in a row of nine	reasoning	
+2023	Dec	text	70	Logical Reasoning	Logical Reasoning	1	0	MCQ1	X:Logical Inference	Series and parallel reliability	Identify the correct statement about series and parallel components	reasoning	

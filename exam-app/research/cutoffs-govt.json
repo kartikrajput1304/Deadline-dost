@@ -1,0 +1,1030 @@
+[
+  {
+    "id": "chsl",
+    "name": "SSC CHSL",
+    "published": true,
+    "kind": "tier1",
+    "what": "Tier-1 normalised marks (out of 200) needed to be called for Tier-2, for the main LDC/JSA (and Clerk-cum-Typist) list",
+    "unit": "normalised marks out of 200",
+    "years": [
+      {
+        "year": 2025,
+        "cycle": "CHSL 2025",
+        "scope": "All India, LDC/JSA/Clerk-cum-Typist (List 1)",
+        "values": {
+          "UR": "144.25858",
+          "EWS": "141.42492",
+          "OBC": "143.83055",
+          "SC": "125.40250",
+          "ST": "115.25399",
+          "ESM": "68.26439"
+        },
+        "note": "Tier-I held 12.11.2025-30.11.2025; result write-up 27.02.2026. Values read directly from the official SSC write-up PDF. PwBD: OH 112.15049, HH 75.38893, VH 82.72930, PwBD-Others 55.33338. 37,520 shortlisted on this list.",
+        "src": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_27022026.pdf",
+        "s": "o"
+      },
+      {
+        "year": 2024,
+        "cycle": "CHSL 2024",
+        "scope": "All India, LDC/JSA",
+        "values": {
+          "UR": "157.36168",
+          "EWS": "150.51731",
+          "OBC": "156.61665",
+          "SC": "139.68408",
+          "ST": "129.44568",
+          "ESM": "78.23008"
+        },
+        "note": "Tier-I held 01.07.2024-11.07.2024; result Sept 2024. Same figures appear in a copy of the SSC Tier-I write-up (F. No. HQ-C11011/1/2024-C-1) hosted at https://download.oliveboard.in/pdf/CHSLE%202024_Tier-I_Result_Write-UP.pdf, which also gives OH 124.70219, HH 81.06810, VH 123.78593, PwBD-Others 72.53530. Official ssc.gov.in link not located.",
+        "src": "https://www.adda247.com/jobs/ssc-chsl-cut-off",
+        "s": "r"
+      },
+      {
+        "year": 2023,
+        "cycle": "CHSL 2023",
+        "scope": "All India, LDC/JSA",
+        "values": {
+          "UR": "153.91142",
+          "EWS": "151.09782",
+          "OBC": "152.13383",
+          "SC": "136.41166",
+          "ST": "124.52592",
+          "ESM": "102.47651"
+        },
+        "note": "Tier-I result 27.09.2023; OBC cut-off revised from 152.26953 to 152.13383 in the additional result write-up dated 12.12.2023 (after VH score rectification); other categories unchanged. Read from copies of the SSC write-ups hosted at evidyarthi.in (original 27.09.2023: https://evidyarthi.in/b/wp-content/uploads/2024/06/CHSLE_2023_TIER_I_RESULT_WRITEUP3_27092023.pdf).",
+        "src": "https://evidyarthi.in/b/wp-content/uploads/2024/06/Write-Up_CHSL_12122023.pdf",
+        "s": "r"
+      },
+      {
+        "year": 2022,
+        "cycle": "CHSL 2022",
+        "scope": "All India, LDC/JSA",
+        "values": {
+          "UR": "157.72984",
+          "EWS": "151.02975",
+          "OBC": "153.25024",
+          "SC": "135.46972",
+          "ST": "125.79702",
+          "ESM": "97.98679"
+        },
+        "note": "Tier-I held 09.03.2023-21.03.2023; result write-up dated 19.05.2023. An SSC regional copy exists at https://www.ssckkr.kar.nic.in/CHSL22 writeup.pdf but could not be fetched (TLS certificate error), so figures are from Adda247.",
+        "src": "https://www.adda247.com/jobs/ssc-chsl-cut-off",
+        "s": "r"
+      }
+    ],
+    "notes": "SSC names cycles by notification year (CHSL 2025 = notified 2025; its Tier-I ran Nov 2025 and result came Feb 2026). Final cut-offs: the CHSL 2025 final write-up (07.10.2026, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_final_chsl_2025_07102026.pdf) and the CHSL 2023 final write-up (28.02.2024, copy at https://download.oliveboard.in/pdf/Write-Up_Final_Result_CHSLE_2023_28022024.pdf) give only post/department-wise marks of the last selected candidate (Tier-II based), not a single category cut-off, so no final entry is included. CHSL 2026 cycle: no Tier-I result seen - the Adda247 cut-off hub fetched on 2026-12-08 lists nothing newer than CHSL 2025 (web search quota ran out before a dedicated check). Separate (higher) DEO cut-offs exist and are not included.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "steno",
+    "name": "SSC Stenographer Grade C & D",
+    "published": true,
+    "kind": "cbt1",
+    "what": "Computer Based Exam normalised marks (out of 200) needed to be called for the Stenography Skill Test, separately for Grade C and Grade D",
+    "unit": "normalised marks out of 200",
+    "years": [
+      {
+        "year": 2025,
+        "cycle": "Stenographer 2025",
+        "scope": "All India, Grade C",
+        "values": {
+          "UR": "142.42577",
+          "EWS": "137.83071",
+          "OBC": "141.77465",
+          "SC": "135.44087",
+          "ST": "120.37748"
+        },
+        "note": "CBT result 28.11.2025 (8,624 qualified for Grade C skill test). No ESM figure listed for Grade C. OH 119.93641, HH 73.62062, VH 95.27935.",
+        "src": "https://news.careers360.com/ssc-stenographer-2025-result-declared-for-group-c-d-31080-qualify-skill-test-cut-offs-out-vacancies-link-debar-rejected-withheld",
+        "s": "r"
+      },
+      {
+        "year": 2025,
+        "cycle": "Stenographer 2025",
+        "scope": "All India, Grade D",
+        "values": {
+          "UR": "132.30789",
+          "EWS": "125.13310",
+          "OBC": "129.22305",
+          "SC": "117.77426",
+          "ST": "105.75225",
+          "ESM": "40.27012"
+        },
+        "note": "CBT result 28.11.2025 (22,456 qualified for Grade D skill test). OH 107.44537, HH 40.20009, VH 80.23427, Others-PwD 51.94828.",
+        "src": "https://news.careers360.com/ssc-stenographer-2025-result-declared-for-group-c-d-31080-qualify-skill-test-cut-offs-out-vacancies-link-debar-rejected-withheld",
+        "s": "r"
+      },
+      {
+        "year": 2024,
+        "cycle": "Stenographer 2024",
+        "scope": "All India, Grade C",
+        "values": {
+          "UR": "148.57526",
+          "EWS": "148.57526",
+          "OBC": "148.57526",
+          "SC": "138.16760",
+          "ST": "114.72905"
+        },
+        "note": "CBT held Dec 2024; result reported 05.03.2025 (9,345 qualified for Grade C skill test). No ESM figure listed for Grade C. OH 108.57415, HH 40.17497, VH 77.61547, Others-PwD 40.21264.",
+        "src": "https://news.careers360.com/ssc-stenographer-result-2024-out-at-sscgovin-9345-candidates-qualify-for-grade-c-skill-test",
+        "s": "r"
+      },
+      {
+        "year": 2024,
+        "cycle": "Stenographer 2024",
+        "scope": "All India, Grade D",
+        "values": {
+          "UR": "130.93746",
+          "EWS": "117.84812",
+          "OBC": "130.63115",
+          "SC": "109.72227",
+          "ST": "85.13361",
+          "ESM": "40.04063"
+        },
+        "note": "26,610 qualified for Grade D skill test. OH 86.94139, HH 40.21264, VH 62.90406, Others-PwD 40.21264.",
+        "src": "https://news.careers360.com/ssc-stenographer-result-2024-out-at-sscgovin-9345-candidates-qualify-for-grade-c-skill-test",
+        "s": "r"
+      },
+      {
+        "year": 2023,
+        "cycle": "Stenographer 2023",
+        "scope": "All India, Grade C",
+        "values": {
+          "UR": "147.45086",
+          "EWS": "147.45086",
+          "OBC": "145.03097",
+          "SC": "136.08122",
+          "ST": "128.04746"
+        },
+        "note": "CBT 12-13.10.2023; result write-up dated 24.11.2023 (File No. 11/1/2023-C-1/2), read from a copy of the SSC write-up hosted by Oliveboard (ssc.nic.in original no longer reachable). EWS candidates all qualified at UR cut-off. Careers360 printed SC as 136.068122 (typo); write-up says 136.08122. No ESM listed for Grade C.",
+        "src": "https://download.oliveboard.in/pdf/Writeup_24112023_3.pdf",
+        "s": "r"
+      },
+      {
+        "year": 2023,
+        "cycle": "Stenographer 2023",
+        "scope": "All India, Grade D",
+        "values": {
+          "UR": "131.32184",
+          "EWS": "126.29805",
+          "OBC": "125.02167",
+          "SC": "109.41004",
+          "ST": "88.71217",
+          "ESM": "40.04736"
+        },
+        "note": "Same write-up as above; matches Careers360 report.",
+        "src": "https://download.oliveboard.in/pdf/Writeup_24112023_3.pdf",
+        "s": "r"
+      }
+    ],
+    "notes": "Cycle named by notification year (Steno 2025 CBT Aug 2025, result 28.11.2025). Stenographer 2022 (CBT Nov 2022, result 09.01.2023): exact figures not found on a reputable source - lesser sites give Grade C UR 130.70370 / Grade D UR 108.60916, and Adda247 shows rounded figures (130.70 / 108.60) under an ambiguous '2022-23' label, so 2022 is left out. Note Adda247's table labelled '2022' (UR 146.79323 / 131.22759) is actually the Stenographer 2020 cycle (write-up Jan 2022). Skill test itself is qualifying (Grade C up to 5% mistakes UR / 7% reserved; Grade D 7% / 10% in 2025). Steno 2026: no CBT result seen - the Adda247 cut-off page fetched on 2026-12-08 lists nothing newer than Stenographer 2025. Testbook's cut-off page has no 2022-cycle table either.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "sscgd",
+    "name": "SSC GD Constable",
+    "published": true,
+    "kind": "tier1",
+    "what": "Normalised CBE marks needed to be shortlisted for PET/PST (and the later final selection cut-off), shown for male candidates against All-India SSF vacancies",
+    "unit": "normalised marks out of 160",
+    "years": [
+      {
+        "year": 2026,
+        "cycle": "GD 2026",
+        "scope": "All-India SSF vacancies, male",
+        "values": {
+          "UR": "146.17817",
+          "OBC": "145.55766",
+          "EWS": "144.20658",
+          "SC": "140.95414",
+          "ST": "135.03155",
+          "ESM": "100.52099"
+        },
+        "note": "CBE result for PET/PST shortlisting, reported Oct 2026. Only the SSF (All-India) male table was available; state-wise CAPF cut-offs not captured.",
+        "src": "https://news.careers360.com/ssc-gd-constable-result-2026-out-at-ssc-gov-in-cut-off-qualifying-marks-capf-ssf-rifleman-assam-rifles-sarkari-naukri-govt-jobs",
+        "s": "r",
+        "stage": "CBE, for PET/PST"
+      },
+      {
+        "year": 2025,
+        "cycle": "GD 2025",
+        "scope": "All-India SSF vacancies, male",
+        "values": {
+          "UR": "147.47214",
+          "OBC": "145.99092",
+          "EWS": "144.69906",
+          "SC": "138.82272",
+          "ST": "137.23612",
+          "ESM": "103.09718"
+        },
+        "note": "CBE result of 17 June 2025 (PET/PST shortlisting).",
+        "src": "https://news.careers360.com/ssc-gd-constable-2025-pet-pst-cut-offs-drop-across-categories-female-candidates-see-decline-of-11-marks-result-out-medical-dv",
+        "s": "r",
+        "stage": "CBE, for PET/PST"
+      },
+      {
+        "year": 2024,
+        "cycle": "GD 2024",
+        "scope": "All-India SSF vacancies, male",
+        "values": {
+          "UR": "153.56851",
+          "OBC": "152.28771",
+          "EWS": "151.15627",
+          "SC": "148.21914",
+          "ST": "143.65896",
+          "ESM": "94.65261"
+        },
+        "note": "CBE result of 10 July 2024 (PET/PST shortlisting).",
+        "src": "https://www.sscadda.com/ssc-gd-result-2024/",
+        "s": "r",
+        "stage": "CBE, for PET/PST"
+      },
+      {
+        "year": 2024,
+        "cycle": "GD 2024",
+        "scope": "All-India SSF vacancies, male",
+        "values": {
+          "UR": "159.61592",
+          "OBC": "158.68239",
+          "EWS": "158.09919",
+          "SC": "154.15339",
+          "ST": "151.88620",
+          "ESM": "124.39051"
+        },
+        "note": "Final cut-off (result Dec 2024). Careers360 prints these as the '2024' comparison figures; careerpower.in (https://www.careerpower.in/ssc-gd-cut-off.html) lists the same values, rounded, under 'SSC GD Final Cut Off 2024'.",
+        "src": "https://news.careers360.com/ssc-gd-constable-2025-pet-pst-cut-offs-drop-across-categories-female-candidates-see-decline-of-11-marks-result-out-medical-dv",
+        "s": "r",
+        "stage": "Final"
+      },
+      {
+        "year": 2023,
+        "cycle": "GD 2022",
+        "scope": "All-India SSF vacancies, male",
+        "values": {
+          "UR": "142.03008",
+          "OBC": "140.75075",
+          "EWS": "139.16023",
+          "SC": "129.75663",
+          "ST": "126.45240",
+          "ESM": "75.01297"
+        },
+        "note": "CBE result of 8 April 2023 (exam held Jan-Feb 2023). UR, OBC, ST and ESM match the excerpt of the official SSC write-up (https://ssc.nic.in/SSCFileServer/PortalManagement/UploadedFiles/Write_up_CTGD_Exam2022_pdf_file_08042023.pdf) seen in search results; EWS and SC come only from Careers360. The official PDF could not be opened (ssc.nic.in refused the connection).",
+        "src": "https://news.careers360.com/ssc-gd-constable-result-2023-declared-ssc-nic-in-direct-link-download-here",
+        "s": "r",
+        "stage": "CBE, for PET/PST"
+      },
+      {
+        "year": 2023,
+        "cycle": "GD 2022",
+        "scope": "All-India SSF vacancies, male",
+        "values": {
+          "UR": "149.55312",
+          "OBC": "148.72105",
+          "EWS": "148.31810",
+          "SC": "139.10628",
+          "ST": "134.48132",
+          "ESM": "109.15951"
+        },
+        "note": "Final cut-off (final result 2023). The source labels it 'SSC GD Constable Final Cut Off 2023'; this is the GD 2022 cycle, whose exam was held in 2023.",
+        "src": "https://www.careerpower.in/ssc-gd-cut-off.html",
+        "s": "r",
+        "stage": "Final"
+      }
+    ],
+    "notes": "Cycle naming: SSC titles GD cycles by examination year, not notification year. 'GD 2024' was notified in Nov 2023, examined Feb-Mar 2024, CBE result Jul 2024. 'GD 2025' was notified Sep 2024, examined Feb 2025, result Jun 2025. 'GD 2026' was notified late 2025, examined Apr-May 2026, result Oct 2026. The cycle before was 'GD 2022' (exam Jan-Feb 2023). No cycle was named 'GD 2023', so aggregator pages that say '2023' mean GD 2022. For CAPF posts SSC publishes cut-offs by state/UT and area (General/Border/Naxal), which differ widely, so they are not shown here. SSF and NCB vacancies have single All-India cut-offs; the SSF male table is used here because it is comparable across years. State-wise UP/Bihar/Rajasthan tables were found only on Adda247, whose year labels looked unreliable, so they were left out. The 2025 final cut-off was found only in a partial, internally inconsistent form and was left out. None of the numbers could be checked against ssc.gov.in: its PDFs are served through an API that was not accessible, and ssc.nic.in refused the connection. Minimum qualifying marks: UR 30%, OBC/EWS 25%, SC/ST/ESM 20%.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "sscmts",
+    "name": "SSC MTS & Havaldar",
+    "published": true,
+    "kind": "final",
+    "what": "Session-II normalised marks of the last selected MTS candidate in that State/UT and category (18-25 age group) - effectively the final cut-off. Cut-offs are State/UT-wise.",
+    "unit": "normalised marks (Session-II of CBE)",
+    "years": [
+      {
+        "year": 2025,
+        "cycle": "MTS 2025 (Havaldar)",
+        "stage": "Havaldar CBT shortlist for PET/PST",
+        "scope": "Delhi CCA, Havaldar-CGST",
+        "values": {
+          "UR": "142.35543",
+          "EWS": "137.71603",
+          "OBC": "138.25192",
+          "SC": "132.03692",
+          "ST": "132.15876",
+          "ESM": "82.35511"
+        },
+        "note": "Havaldar only, not MTS: Session-II marks needed to be shortlisted (1:7) for PET/PST. Write-up dated 03.08.2026 (File No. E/15/2025-C-2), Annexure-I, copy hosted by Adda247. CBE held 04.02.2026-20.02.2026. Lucknow CCA Havaldar-CGST: UR 141.03921, EWS 134.78075, OBC 138.20806, SC 134.63302, ST 127.40809, ESM 82.86880.",
+        "src": "https://www.adda247.com/jobs/wp-content/uploads/2026/08/03184412/writeup_mts_03082026.pdf",
+        "s": "r"
+      },
+      {
+        "year": 2024,
+        "cycle": "MTS 2024",
+        "scope": "Delhi, MTS 18-25 years",
+        "values": {
+          "UR": "127.88503",
+          "EWS": "123.47867",
+          "OBC": "125.49389",
+          "SC": "123.07577",
+          "ST": "114.07477",
+          "ESM": "83.98547"
+        },
+        "note": "Final result write-up dated 12.03.2025 (File No. E/20/2024-C-2), Annexure-I, read from a copy hosted by Adda247. CBE held 30.09.2024-14.11.2024.",
+        "src": "https://www.adda247.com/jobs/wp-content/uploads/2025/03/12210903/Write-up-Final-Result-MTS-2024_12325.pdf",
+        "s": "r"
+      },
+      {
+        "year": 2024,
+        "cycle": "MTS 2024",
+        "scope": "Uttar Pradesh, MTS 18-25 years",
+        "values": {
+          "UR": "131.02605",
+          "EWS": "127.09699",
+          "OBC": "128.16198",
+          "SC": "121.55684",
+          "ST": "111.93391",
+          "ESM": "92.43192"
+        },
+        "note": "Same write-up, Annexure-I.",
+        "src": "https://www.adda247.com/jobs/wp-content/uploads/2025/03/12210903/Write-up-Final-Result-MTS-2024_12325.pdf",
+        "s": "r"
+      },
+      {
+        "year": 2024,
+        "cycle": "MTS 2024",
+        "scope": "Bihar, MTS 18-25 years",
+        "values": {
+          "UR": "137.92058",
+          "EWS": "136.48654",
+          "OBC": "136.95800",
+          "SC": "130.93593",
+          "ESM": "118.93013"
+        },
+        "note": "Same write-up. No ST row listed for Bihar 18-25.",
+        "src": "https://www.adda247.com/jobs/wp-content/uploads/2025/03/12210903/Write-up-Final-Result-MTS-2024_12325.pdf",
+        "s": "r"
+      },
+      {
+        "year": 2023,
+        "cycle": "MTS 2023",
+        "scope": "Delhi, MTS 18-25 years",
+        "values": {
+          "UR": "135.74927",
+          "EWS": "132.70906",
+          "OBC": "134.21489",
+          "SC": "131.17592",
+          "ST": "127.33086",
+          "ESM": "104.42128"
+        },
+        "note": "Final result write-up dated 18.12.2023 (File No. 19/01/2023-C-1/2), copy hosted by Adda247. CBE held 01.09.2023-14.09.2023. Very few vacancies in most states this cycle (Bihar 18-25 had only an OBC row: 152.81446).",
+        "src": "https://www.adda247.com/jobs/wp-content/uploads/2023/11/18232327/ssc-mts-cut-off.pdf",
+        "s": "r"
+      },
+      {
+        "year": 2023,
+        "cycle": "MTS 2023",
+        "scope": "Uttar Pradesh, MTS 18-25 years",
+        "values": {
+          "UR": "145.78487",
+          "EWS": "144.56138",
+          "OBC": "145.17468"
+        },
+        "note": "Same write-up. Only UR, EWS, OBC (and OH) rows listed for UP 18-25 in this cycle - no SC/ST/ESM vacancies shown.",
+        "src": "https://www.adda247.com/jobs/wp-content/uploads/2023/11/18232327/ssc-mts-cut-off.pdf",
+        "s": "r"
+      }
+    ],
+    "notes": "Cycle named by notification year (MTS 2024 notified 2024, CBE Sep-Nov 2024, final result Mar 2025). MTS cut-offs are State/UT-wise and separate for the 18-25 and 18-27 age groups; the 18-25 group is shown. Values are marks of the last selected candidate from the final-result Annexure (selection is on Session-II only; Session-I is qualifying). PDF tables were parsed from text - rows verified to be one-per-line, but treat as needing a spot-check. MTS 2022 cycle: Adda247 lists state-wise figures (e.g. UP UR 133.43001) without stating age group or stage, so excluded. MTS 2025 (MTS post) final cut-offs: none seen - the 03.08.2026 write-up says the MTS and Havaldar allocation result would be declared together after PET/PST, and the Adda247 hub fetched 2026-12-08 shows nothing later. The Havaldar Delhi UR figure (142.35543) matches Adda247's page.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "sscsel",
+    "name": "SSC Selection Post (Higher Secondary / 12th level)",
+    "published": true,
+    "kind": "cbt1",
+    "what": "CBT normalised marks (out of 200) of the last candidate shortlisted for document scrutiny, for one example post code. Every post code has its own cut-off; these are examples only.",
+    "unit": "normalised marks out of 200",
+    "years": [
+      {
+        "year": 2025,
+        "cycle": "Phase XIII/2025",
+        "scope": "Post code WR14425 (Western Region) - example; post name not stated in write-up",
+        "values": {
+          "UR": "174.39837",
+          "EWS": "167.45026",
+          "OBC": "169.44550",
+          "SC": "160.51049",
+          "ST": "151.73911",
+          "ESM": "44.10112"
+        },
+        "note": "Higher Secondary CBT held 24.07.2025-02.08.2025 and 29.08.2025; result write-up dated 05.02.2026 (F. No. HQ-RHQS015/01/2025-C-4), Annexure-I, copy hosted by Adda247. This is a high-cut-off example.",
+        "src": "https://www.adda247.com/jobs/wp-content/uploads/2026/01/28150159/Writeup_HigherSecondary_05022026-1.pdf",
+        "s": "r"
+      },
+      {
+        "year": 2025,
+        "cycle": "Phase XIII/2025",
+        "scope": "Post code CR12825 (Central Region) - example, largest-volume post in this phase; post name not stated in write-up",
+        "values": {
+          "UR": "131.52069",
+          "EWS": "107.43672",
+          "OBC": "124.62022",
+          "SC": "118.61007",
+          "ST": "107.30120"
+        },
+        "note": "Same write-up as above (Annexure-I). Shortlisted: UR 1320, OBC 810, SC 480, EWS 315, ST 285.",
+        "src": "https://www.adda247.com/jobs/wp-content/uploads/2026/01/28150159/Writeup_HigherSecondary_05022026-1.pdf",
+        "s": "r"
+      },
+      {
+        "year": 2024,
+        "cycle": "Phase XII/2024",
+        "scope": "Post code NR24724 (Northern Region) - example; post name not stated in write-up",
+        "values": {
+          "UR": "147.99983",
+          "EWS": "127.25329",
+          "OBC": "132.78822",
+          "SC": "130.73174",
+          "ST": "134.23031",
+          "ESM": "40.20392"
+        },
+        "note": "Higher Secondary CBT held 20.06.2024-26.06.2024; result write-up dated 30.08.2024 (F.No. HQ-RHQS015/1/2024-RHQ), Annexure-I, copy hosted by Adda247. Other post codes range widely (e.g. WR13424 UR 75.42621).",
+        "src": "https://www.adda247.com/jobs/wp-content/uploads/2024/01/02154330/SSC-Selection-Post-Phase-12-Cut-off-Higher-Secondary.pdf",
+        "s": "r"
+      },
+      {
+        "year": 2024,
+        "cycle": "Phase XII/2024",
+        "scope": "Post code NR10124 (Northern Region) - example; post name not stated in write-up",
+        "values": {
+          "UR": "140.22932",
+          "EWS": "111.95254",
+          "OBC": "126.29368",
+          "SC": "114.23938",
+          "ST": "113.66755"
+        },
+        "note": "Same write-up as Phase XII entry above (Annexure-I).",
+        "src": "https://www.adda247.com/jobs/wp-content/uploads/2024/01/02154330/SSC-Selection-Post-Phase-12-Cut-off-Higher-Secondary.pdf",
+        "s": "r"
+      }
+    ],
+    "notes": "Selection Posts are named by phase (Phase XII = 2024, Phase XIII = 2025). Cut-offs are per post code and region, so there is no single cut-off - show as examples only. The write-ups list post codes, not post names (names are in the phase notice). ESM figures (~40-44) are just above the 20% minimum (40/200): all qualifying ESM candidates are shortlisted (para 5(c) of the write-ups), so they are a floor, not a competitive cut-off. Phase X (2022) and XI (2023): not found (Adda247 shows only one Phase X DEO Grade A figure, 174.67737, without category split). Phase XIV (2026): nothing newer than Phase XIII on the Adda247 hub fetched 2026-12-08.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "dpcons",
+    "name": "Delhi Police Constable (Executive)",
+    "published": true,
+    "kind": "tier1",
+    "what": "Normalised CBE marks needed to be called for PE&MT, male (open) candidates",
+    "unit": "normalised marks out of 100",
+    "years": [
+      {
+        "year": 2026,
+        "cycle": "DP Constable 2025 (labelled '2026' by source)",
+        "scope": "All India, male (open)",
+        "values": {
+          "UR": "70.05181",
+          "OBC": "70.05181",
+          "EWS": "68.54551",
+          "SC": "62.83696",
+          "ST": "60.08088"
+        },
+        "note": "The source labels this the '2026 cut-off' for Constable (Exe.) Male. Ex-servicemen (Others) cut-off: UR 28.79827, OBC 28.79827, EWS/SC/ST 25. Which notification cycle it belongs to is not confirmed; likely the cycle notified Sep 2025 and examined Dec 2025-Jan 2026. Not checked against an official SSC PDF.",
+        "src": "https://www.adda247.com/jobs/delhi-police-constable-cut-off/",
+        "s": "r"
+      },
+      {
+        "year": 2024,
+        "cycle": "DP Constable 2023",
+        "scope": "All India, male (open)",
+        "values": {
+          "UR": "68.04388",
+          "OBC": "67.79737",
+          "EWS": "61.65260",
+          "SC": "58.00704",
+          "ST": "58.03069"
+        },
+        "note": "The source calls this the 'Final cut-off 2023, released 24 January 2024'. Since 24 Jan 2024 matches the CBE result date, this may be the CBE (PE&MT shortlisting) cut-off rather than the final selection cut-off; unconfirmed. Ex-servicemen (Others): UR 41.90623, OBC 54.90132, EWS 25.55904, SC 25.51381, ST 29.86622.",
+        "src": "https://www.adda247.com/jobs/delhi-police-constable-cut-off/",
+        "s": "r"
+      }
+    ],
+    "notes": "Only one secondary source (Adda247) was available for both cycles, and its stage and cycle labels are ambiguous. The 2020 cycle (result 2022) is not included: the source gives only a combined, rounded 2019-2020 table. A separate final cut-off for the 2023 or 2025 cycle was not verified. Official SSC and delhipolice.gov.in PDFs could not be retrieved.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "ntpc",
+    "name": "RRB NTPC (Undergraduate)",
+    "published": true,
+    "kind": "cbt1",
+    "what": "CBT-1 normalised marks (out of 100) of the last candidate shortlisted for CBT-2, per RRB and per post category (Cat No.)",
+    "unit": "normalised marks (out of 100)",
+    "years": [
+      {
+        "year": 2026,
+        "cycle": "CEN 07/2025",
+        "scope": "RRB Mumbai, Cat No. 1 (CBT-1 to CBT-2 shortlisting)",
+        "values": {
+          "UR": "82.4018",
+          "SC": "75.87685",
+          "ST": "70.18823",
+          "OBC": "79.98559",
+          "EWS": "79.25819"
+        },
+        "note": "Read from the RRB Mumbai result PDF dated 24/Aug/2026 (table title: Cut-off Marks (out of 100 marks) of Candidates shortlisted for NTPC (Under Graduate) 2nd Stage under CEN No. 07/2025). The PDF is a third-party mirror on careerpower.in; the official rrb.indianrailways.gov.in copy could not be reached. Same PDF: Cat 2 UR 79.85148 / SC 75.08778 / ST 68.82608 / OBC 79.33333 / EWS 78.66006; Cat 3 UR 81.11387 / SC 75.85782 / ST 68.77624 / OBC 79.26822 / EWS 78.62073; Cat 4 UR 81.8846 / SC 77.04128 / ST 73.98216 / OBC 80.24746 / EWS 80.16804. CareerPower's own article table copies some of these wrongly (e.g. UR 83.40), so use the PDF values.",
+        "src": "https://www.careerpower.in/blog/wp-content/uploads/2026/08/25135416/CEN_07_2025_NTPC_UG-Mumbai.pdf",
+        "s": "r",
+        "stage": "CBT-1 to CBT-2 shortlisting"
+      },
+      {
+        "year": 2026,
+        "cycle": "CEN 07/2025",
+        "scope": "RRB Ranchi, Cat No. 1 (CBT-1 to CBT-2 shortlisting)",
+        "values": {
+          "UR": "83.10119",
+          "SC": "75.69293",
+          "ST": "72.89260",
+          "OBC": "80.10702",
+          "EWS": "78.22775"
+        },
+        "note": "From the PW (Physics Wallah) zone-wise table; the official PDF could not be reached to cross-check. Cat 3: UR 83.52696, SC 75.60628, OBC 80.40493 (ST and EWS not shown). Results released 24 Aug 2026.",
+        "src": "https://www.pw.live/railway/exams/rrb-ntpc-ug-cbt-1-cut-off-2026-out",
+        "s": "r",
+        "stage": "CBT-1 to CBT-2 shortlisting"
+      },
+      {
+        "year": 2026,
+        "cycle": "CEN 07/2025",
+        "scope": "RRB Ahmedabad, Cat No. 1 (CBT-1 to CBT-2 shortlisting)",
+        "values": {
+          "UR": "75.75113",
+          "SC": "67.66388",
+          "ST": "60.51873",
+          "OBC": "71.54532",
+          "EWS": "71.00005"
+        },
+        "note": "From the PW table; the official PDF could not be reached to cross-check. Cat 3: UR 75.27870, SC 71.01936, ST 63.13294, EWS 70.97273; Cat 4: UR 74.33275, OBC 73.26870.",
+        "src": "https://www.pw.live/railway/exams/rrb-ntpc-ug-cbt-1-cut-off-2026-out",
+        "s": "r",
+        "stage": "CBT-1 to CBT-2 shortlisting"
+      },
+      {
+        "year": 2026,
+        "cycle": "CEN 06/2024",
+        "scope": "RRB Chennai, Cat No. 1, SR - FINAL stage (CBT-2-based shortlisting for Document Verification), NOT CBT-1",
+        "values": {
+          "UR": "84.21053",
+          "SC": "81.87134",
+          "ST": "78.46608",
+          "OBC": "84.21053",
+          "EWS": "82.74853"
+        },
+        "note": "Cut-off released 26 May 2026 per PW. The linked official PDF (rrbchennai.gov.in, DV shortlist cat 1 and 4) could not be opened (TLS error).",
+        "src": "https://www.pw.live/railway/exams/rrb-ntpc-ug-final-cut-off-2026-out",
+        "s": "r",
+        "stage": "DV shortlisting (stage inferred from PW labels and official PDF filenames; PDFs not opened)"
+      },
+      {
+        "year": 2026,
+        "cycle": "CEN 06/2024",
+        "scope": "RRB Mumbai, Cat No. 1, CR - FINAL stage (CBT-2-based shortlisting for Document Verification), NOT CBT-1",
+        "values": {
+          "UR": "83.33333",
+          "SC": "79.16667",
+          "ST": "78.57143",
+          "OBC": "82.44048",
+          "EWS": "82.30088"
+        },
+        "note": "Released 26 May 2026 per PW. Mumbai also lists separate Cat 1 rows for SCR and WR. Official PDF could not be reached.",
+        "src": "https://www.pw.live/railway/exams/rrb-ntpc-ug-final-cut-off-2026-out",
+        "s": "r",
+        "stage": "DV shortlisting (stage inferred from PW labels and official PDF filenames; PDFs not opened)"
+      },
+      {
+        "year": 2026,
+        "cycle": "CEN 06/2024",
+        "scope": "RRB Ranchi, Cat No. 1, ECR - FINAL stage (CBT-2-based shortlisting for Document Verification), NOT CBT-1",
+        "values": {
+          "UR": "85.67252",
+          "SC": "79.23977",
+          "ST": "75.29762",
+          "OBC": "83.03572",
+          "EWS": "85.67252"
+        },
+        "note": "Released 26 May 2026 per PW. Official PDF could not be reached.",
+        "src": "https://www.pw.live/railway/exams/rrb-ntpc-ug-final-cut-off-2026-out",
+        "s": "r",
+        "stage": "DV shortlisting (stage inferred from PW labels and official PDF filenames; PDFs not opened)"
+      }
+    ],
+    "notes": "Cut-offs differ by RRB, by post category (Cat No. 1-4; the cut-off tables do not name the posts) and sometimes by zonal railway. CEN 06/2024 CBT-1 cut-offs (released 21 Nov 2025) exist on official RRB sites, but none could be opened from here (TLS/connection errors) and none of the news pages fetched reproduced them as text, so they are left out rather than taken from search snippets. The brief's 'CEN 07/2026 not yet out' is outdated: a newer UG cycle, CEN 07/2025, had CBT-1 in May-June 2026 with results and cut-offs on 24 Aug 2026 (confirmed in the RRB Mumbai PDF). CEN 01/2019 (combined graduate + UG, results 2022) is not covered: no verifiable source found. No UG cut-off for 2023 or 2024 was found in the pages fetched. No 'o' sources: all official RRB hosts were unreachable.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "rrbd",
+    "name": "RRB Group D (Level 1)",
+    "published": true,
+    "kind": "cbt",
+    "what": "CBT normalised marks of the last candidate shortlisted for the Physical Efficiency Test (PET), per RRB",
+    "unit": "normalised marks (out of 100)",
+    "years": [
+      {
+        "year": 2026,
+        "cycle": "CEN 09/2025",
+        "scope": "RRB Prayagraj (CBT to PET shortlisting)",
+        "values": {
+          "UR": "77.69152",
+          "SC": "73.2403",
+          "ST": "64.55705",
+          "OBC": "76.64195",
+          "EWS": "73.54783"
+        },
+        "note": "Read from the RRB Prayagraj PDF dated 12/Nov/2026 (Normalised cut off marks of candidates shortlisted for Physical Efficiency Test (PET)); third-party mirror on careerpower.in. CBT held in Aug 2026.",
+        "src": "https://www.careerpower.in/blog/wp-content/uploads/2026/11/12213539/RRB_Prayagraj_Group_D.pdf",
+        "s": "r",
+        "stage": "CBT to PET shortlisting"
+      },
+      {
+        "year": 2026,
+        "cycle": "CEN 09/2025",
+        "scope": "RRB Mumbai (CBT to PET shortlisting)",
+        "values": {
+          "UR": "77.6571",
+          "SC": "72.54864",
+          "ST": "64.6006",
+          "OBC": "77.30953",
+          "EWS": "72.44898"
+        },
+        "note": "Read from the RRB Mumbai PDF dated 12/Nov/2026; third-party mirror on careerpower.in.",
+        "src": "https://www.careerpower.in/blog/wp-content/uploads/2026/11/13160821/rrb-mumbai.pdf",
+        "s": "r",
+        "stage": "CBT to PET shortlisting"
+      },
+      {
+        "year": 2026,
+        "cycle": "CEN 09/2025",
+        "scope": "RRB Chennai (CBT to PET shortlisting)",
+        "values": {
+          "UR": "80.75601",
+          "SC": "72.17547",
+          "ST": "62.85505",
+          "OBC": "82.79168",
+          "EWS": "68.23448"
+        },
+        "note": "Read from the RRB Chennai PDF dated 13/Nov/2026; third-party mirror. OBC is higher than UR as printed.",
+        "src": "https://www.careerpower.in/blog/wp-content/uploads/2026/11/13124015/NB_PET_shortlist_with_cutoff_09-2025-1.pdf",
+        "s": "r",
+        "stage": "CBT to PET shortlisting"
+      },
+      {
+        "year": 2026,
+        "cycle": "CEN 08/2024",
+        "scope": "RRB Prayagraj (CBT to PET shortlisting)",
+        "values": {
+          "UR": "78.12573",
+          "SC": "72.40928",
+          "ST": "66.6584",
+          "OBC": "77.31772",
+          "EWS": "74.14863"
+        },
+        "note": "Aggregator table only; no PDF seen. CareerPower and Testbook (unlabelled '2024-26' table) give the same figures; Testbook prints ST as 66.65840. Exact result date not confirmed (aggregators say June-July 2026; the CBT ran 27 Nov 2025 to 10 Feb 2026). The two sites may copy the same source, so their agreement is not independent confirmation.",
+        "src": "https://www.careerpower.in/rrb-group-d-cut-off.html",
+        "s": "r",
+        "stage": "CBT to PET shortlisting"
+      },
+      {
+        "year": 2026,
+        "cycle": "CEN 08/2024",
+        "scope": "RRB Chennai (CBT to PET shortlisting)",
+        "values": {
+          "UR": "78.00694",
+          "SC": "70.63490",
+          "ST": "63.00000",
+          "OBC": "76.65663",
+          "EWS": "71.11270"
+        },
+        "note": "Aggregator table only; CareerPower and Testbook agree. Exact result date not confirmed. The two sites may copy the same source, so their agreement is not independent confirmation.",
+        "src": "https://www.careerpower.in/rrb-group-d-cut-off.html",
+        "s": "r",
+        "stage": "CBT to PET shortlisting"
+      },
+      {
+        "year": 2026,
+        "cycle": "CEN 08/2024",
+        "scope": "RRB Kolkata (CBT to PET shortlisting)",
+        "values": {
+          "UR": "80.22615",
+          "SC": "73.57685",
+          "ST": "63.27346",
+          "OBC": "76.97864",
+          "EWS": "72.02378"
+        },
+        "note": "Aggregator table only; CareerPower and Testbook agree. Mumbai is left out because the two sites disagree on its UR (73.65824 vs 77.89874). The two sites may copy the same source, so their agreement is not independent confirmation.",
+        "src": "https://www.careerpower.in/rrb-group-d-cut-off.html",
+        "s": "r",
+        "stage": "CBT to PET shortlisting"
+      }
+    ],
+    "notes": "About 3x the community-wise vacancies per RRB are shortlisted for PET. CEN 09/2025 values come from RRB PDFs (third-party mirrors), so they are the most reliable here. CEN 08/2024 values come only from aggregators: two sites agree for the zones given but disagree for Mumbai UR, Ajmer ST, Guwahati ST and Bengaluru EWS. CEN RRC 01/2019 (results 2022) is not covered: no verifiable source found. No Group D cut-off for 2023-2025 was found in the pages fetched. Official RRB hosts were unreachable, so there are no 'o' sources.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "rrbalp",
+    "name": "RRB ALP (Assistant Loco Pilot)",
+    "published": true,
+    "kind": "cbt1",
+    "what": "CBT-1 normalised marks of the last candidate shortlisted for CBT-2, per RRB ('Open' row; Ex-Servicemen have a separate row)",
+    "unit": "normalised marks (out of 100)",
+    "years": [
+      {
+        "year": 2025,
+        "cycle": "CEN 01/2024",
+        "scope": "RRB Ranchi, Open (CBT-1 to CBT-2 shortlisting)",
+        "values": {
+          "UR": "61.61490",
+          "SC": "39.67185",
+          "ST": "31.05110",
+          "OBC": "48.48820",
+          "EWS": "40.44210"
+        },
+        "note": "Read from the RRB Ranchi result PDF dated 26/02/2025 (Normalised cut off marks of candidates shortlisted for CBT-2); third-party mirror on careerpower.in. EXSM row: UR 41.03813, ST 46.23625, OBC 31.03022 (columns as printed). CBT-1 held 25-29 Nov 2024.",
+        "src": "https://www.careerpower.in/blog/wp-content/uploads/2025/02/26164430/Ranchi.pdf",
+        "s": "r",
+        "stage": "CBT-1 to CBT-2 shortlisting"
+      },
+      {
+        "year": 2025,
+        "cycle": "CEN 01/2024",
+        "scope": "RRB Bhubaneswar, Open (CBT-1 to CBT-2 shortlisting)",
+        "values": {
+          "UR": "60.98846",
+          "SC": "42.46741",
+          "ST": "44.08712",
+          "OBC": "50.83900",
+          "EWS": "40.13079"
+        },
+        "note": "Read from the RRB Bhubaneswar PDF dated 26/02/2025 (last page, extracted in table mode); third-party mirror. ST is higher than SC as printed (PW shows the same). EXSM row: UR 40.02044, SC 34.24351, OBC 31.46832.",
+        "src": "https://www.careerpower.in/blog/wp-content/uploads/2025/02/26201349/Result-and-Cut-off-CBT-I-CEN-01-2024-ALP.pdf",
+        "s": "r",
+        "stage": "CBT-1 to CBT-2 shortlisting"
+      }
+    ],
+    "notes": "CEN 01/2024 CBT-1 results and cut-offs were released 26-27 Feb 2025. Only two RRBs could be read from a PDF. The Mumbai, Prayagraj, Chennai and Kolkata result PDFs (complete files) list roll numbers only, with no cut-off table; their cut-offs were evidently issued as separate PDFs that were not found. Aggregator tables (CareerPower, PW) give 2-decimal values and have copying errors (e.g. Ranchi OBC 48.47 vs PDF 48.48820; CareerPower lists Mumbai twice, where PW gives one of those rows to Malda), so they were not used. Whether CEN 01/2025 ALP CBT-1 results are out could not be confirmed (PW cut-off page shows only the Feb 2025 release; web search limit reached). CEN 01/2018 not covered (too old). No ALP CBT-1 cut-off for 2022-2024 was found in the pages fetched. Official RRB hosts were unreachable, so there are no o sources.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "cisffire",
+    "name": "CISF Constable / Fire",
+    "published": false,
+    "kind": "cbt1",
+    "what": "Written/CBT marks needed to qualify",
+    "unit": "marks",
+    "years": [],
+    "notes": "No verifiable category-wise cut-off figures were found for CISF Constable/Fire 2024 or earlier cycles. The cisfrectt.cisf.gov.in notice board currently lists only Paramedical Staff 2026 notices. Testbook shows only rough ranges for a '2021 cycle' (e.g. General 55-60), which are not precise published figures and were not used. Not fully confirmed: the web search budget ran out before this exam could be searched in depth.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "capfhc",
+    "name": "CAPF Head Constable (Ministerial) / ASI (Steno)",
+    "published": false,
+    "kind": "cbt1",
+    "what": "CBE marks needed to qualify for the skill test / PST",
+    "unit": "marks",
+    "years": [],
+    "notes": "Not verified. The SSC-run combined exam (2022 cycle) result and cut-off PDF would have been on ssc.nic.in/ssc.gov.in, but neither could be accessed. Later force-run recruitments (BSF, CRPF etc.) were not checked. The web search budget ran out before this could be researched; treat as 'not found', not 'confirmed unpublished'.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "bsfro",
+    "name": "BSF / ITBP HC Radio Operator & Radio Mechanic",
+    "published": false,
+    "kind": "cbt1",
+    "what": "CBT marks needed to qualify",
+    "unit": "marks",
+    "years": [],
+    "notes": "Not researched: the web search budget ran out before rectt.bsf.gov.in or recruitment.itbpolice.nic.in could be checked. No cut-off figures were found. Treat as 'not found', not 'confirmed unpublished'.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "statepol",
+    "name": "State Police Constable",
+    "published": true,
+    "kind": "final",
+    "what": "Lowest score at which a candidate in each category was shortlisted or finally selected. UP Police: normalised written-exam marks (exam is out of 300). Bihar Police (CSBC): written exam only qualifies you; the final merit list is made on Physical Efficiency Test (PET) marks, so Bihar's published cut-off is in PET marks.",
+    "unit": "UP: normalised marks out of 300; Bihar: PET marks (see each note)",
+    "years": [
+      {
+        "year": 2024,
+        "cycle": "UP Police Constable 2023, 60,244 posts (written exam Aug 2024; written result 21 Nov 2024) - shortlist for DV/PST",
+        "scope": "UP Police",
+        "values": {
+          "UR": "214.2",
+          "EWS": "187.31",
+          "OBC": "198.99",
+          "SC": "178.04",
+          "ST": "146.73"
+        },
+        "note": "Normalised written-exam marks; stage = shortlist for document verification and physical standard test (about 2.5x vacancies). Women's cut-offs in same report: UR 203.90, EWS 180.23, OBC 189.39, SC 169.13, ST 136.02. Careers360 gives more decimals (UR 214.04644, EWS 187.31758, OBC 198.99599, 178.04955, 146.73835) but its SC/ST row labels are swapped and its UR differs from ETV's 214.2 - unresolved; official UPPRPB notice could not be fetched.",
+        "src": "https://etvbharat.com/en/!state/up-police-constable-exam-results-released-know-details-enn24112102992",
+        "s": "r"
+      },
+      {
+        "year": 2025,
+        "cycle": "UP Police Constable 2023, 60,244 posts - final result (13 Mar 2025)",
+        "scope": "UP Police",
+        "values": {
+          "UR": "225.75926",
+          "EWS": "209.26396",
+          "OBC": "216.58607",
+          "SC": "196.17614",
+          "ST": "170.03020"
+        },
+        "note": "Final selection cut-off, normalised marks out of 300 (column labelled 'general cut-off'). Women (horizontal reservation) column: UR 212.11992, EWS 193.20711, OBC 200.95709, SC 180.09816, ST 146.62768. Same figures reported by ETV Bharat and others; one PW page shows UR 225.75962 (likely typo). Official PDF not fetched.",
+        "src": "https://www.amarujala.com/jobs/government-jobs/up-police-constable-bharti-obc-cutoff-higher-than-ews-check-full-details-2025-03-13",
+        "s": "r"
+      },
+      {
+        "year": 2026,
+        "cycle": "UP Police Constable 2025 (Advt PRPB-B 07/2025), 32,679 posts - final result (14 Oct 2026)",
+        "scope": "UP Police",
+        "values": {
+          "UR": "266.57849",
+          "EWS": "261.59726",
+          "OBC": "263.70370",
+          "SC": "252.81045",
+          "ST": "238.28209"
+        },
+        "note": "Final vertical cut-off for Constable Civil Police (normalised marks out of 300). Other posts differ (e.g. PAC/Armed Police UR 258.58176, SC 244.74572; Women Battalion UR 256.65799). Adda247 gives OBC as 263.70371. No gender split for civil police.",
+        "src": "https://news.careers360.com/up-police-constable-result-2026-uppbpb-gov-in-final-cut-off-merit-list-out-for-32679-posts-uttar-pradesh-govt-jobs",
+        "s": "r"
+      },
+      {
+        "year": 2025,
+        "cycle": "Bihar Police Constable Advt 01/2023, 21,391 posts - final selection list (9 May 2025)",
+        "scope": "Bihar Police (CSBC)",
+        "values": {
+          "UR": "68",
+          "EWS": "58",
+          "SC": "50",
+          "ST": "54",
+          "EBC": "58",
+          "BC": "62",
+          "BCW": "58"
+        },
+        "note": "Unit: PET marks (final merit is prepared on total marks in running, high jump and shot put). Non-home-guard quota; single Male/Female column in the official table. Ties broken by date of birth (cut-off DOB e.g. UR 09-12-1997). Other columns: UR FFW 42; BC transgender 54; home-guard quota UR 42. Written exam itself only needs 30% to qualify and shortlists 5x per category; CSBC's written-result notice (14 Nov 2024) gives no written cut-off marks.",
+        "src": "https://csbc-bih.bihar.gov.in/storage/notification/document/Results-01-2023-Final-09-05-2025.pdf",
+        "s": "o"
+      },
+      {
+        "year": 2026,
+        "cycle": "Bihar Police Constable Advt 01/2025, 19,838 posts - final selection list (27 May 2026)",
+        "scope": "Bihar Police (CSBC)",
+        "values": {
+          "UR": "76",
+          "EWS": "66",
+          "SC": "66",
+          "ST": "66",
+          "EBC": "68",
+          "BC": "72"
+        },
+        "note": "Unit: PET marks; values are the Male column (non-home-guard quota). Female: UR 72, EWS 64, SC 54, ST 64, EBC 62, BC 68, BCW 64. Transgender (BC) 54. FFW: UR 54, EWS 46, SC 54, EBC 46, BC 42. Home-guard quota UR 42 (male and female). Tie-break by date of birth.",
+        "src": "https://csbc-bih.bihar.gov.in/storage/notification/document/Results-01-2025-Final-27-05-2026.pdf",
+        "s": "o"
+      }
+    ],
+    "notes": "UP and Bihar figures are NOT comparable: UP = normalised written marks out of 300; Bihar = PET marks used for final merit. UP figures are from news sites (uppbpb.gov.in notices are on a dynamic site that could not be read); Bihar figures are read directly from CSBC official final-result PDFs. Gaps: UP 2022 (no constable result that year found); Bihar Advt 01/2024 not found as a constable final result on CSBC's advertisement page; Bihar written-exam cut-off marks are not published by CSBC (coaching-site 'written cut-offs' like 72-75 are estimates and were not used). Web search budget ran out before 2022 cycles could be checked.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "statessc",
+    "name": "UPSSSC PET (State SSC example)",
+    "published": true,
+    "kind": "tier1",
+    "what": "PET has no pass mark. Each recruitment shortlists candidates for its own Mains exam by their normalised PET score; this is the lowest PET score that got a candidate shortlisted in each category.",
+    "unit": "normalised marks",
+    "years": [
+      {
+        "year": 2026,
+        "cycle": "Rajasva Lekhpal, Advt 02-Exam/2025, 7,994 posts - shortlist for Mains on PET 2025 score (3,66,712 shortlisted)",
+        "scope": "UPSSSC Lekhpal",
+        "values": {
+          "UR": "55.12",
+          "OBC": "55.12",
+          "EWS": "55.12",
+          "SC": "55.12",
+          "ST": "47.50"
+        },
+        "note": "PET 2025 normalised score. Same figures on PW (27 Feb 2026). Careers360 also lists horizontal categories, e.g. Dependents of Freedom Fighters 38.63, Divyangjan OA 52.97; women not given. Do not confuse with the later Lekhpal MAINS cut-off (UR 58.75, OBC 55.75, EWS 55.25, SC 51.25, ST 44.00; notice 11 Sep 2026). Official UPSSSC notice not fetched (site is dynamic).",
+        "src": "https://competition.careers360.com/articles/upsssc-lekhpal-cutoff-2026-released",
+        "s": "r"
+      }
+    ],
+    "notes": "Only one recruitment's PET shortlist cut-off could be sourced. Earlier Lekhpal (2022, PET 2021 based) shortlist cut-off is quoted by aggregators as UR/OBC 62.96, SC 61.8, but sources label it inconsistently and the page could not be opened, so it is left out. UPSSSC does not publish PET normalised-score bands. Figures for Junior Assistant/VDO etc. on PET 2023 found only as 'expected' ranges - not used.",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "gds",
+    "name": "India Post GDS",
+    "published": true,
+    "kind": "merit",
+    "what": "No exam. Selection is by Class 10 marks (percent). India Post publishes merit lists post-office-wise with each selected candidate's percentage; it does NOT publish a cut-off. The 'cut-off' here is what coaching/news sites report as the lowest selected percentage in a circle and category.",
+    "unit": "percent",
+    "years": [
+      {
+        "year": 2025,
+        "cycle": "GDS 2025 Schedule-I, 1st merit list",
+        "scope": "Uttar Pradesh circle",
+        "values": {
+          "UR": "97.3333",
+          "OBC": "97.8",
+          "EWS": "93.1",
+          "SC": "97.3333",
+          "ST": "97.4667"
+        },
+        "note": "Computed by coaching site, not official. Odd pattern (OBC and ST above UR) suggests these are not true circle-wide minimums; treat as indicative only. PW shows the same numbers without a year label.",
+        "src": "https://www.careerpower.in/blog/india-post-gds-cut-off",
+        "s": "r"
+      },
+      {
+        "year": 2025,
+        "cycle": "GDS 2025 Schedule-I, 1st merit list",
+        "scope": "Bihar circle",
+        "values": {
+          "UR": "97.6",
+          "OBC": "97",
+          "EWS": "95",
+          "SC": "95",
+          "ST": "95"
+        },
+        "note": "Computed by coaching site, not official.",
+        "src": "https://www.careerpower.in/blog/india-post-gds-cut-off",
+        "s": "r"
+      },
+      {
+        "year": 2025,
+        "cycle": "GDS 2025 Schedule-I, 1st merit list",
+        "scope": "Rajasthan circle",
+        "values": {
+          "UR": "95",
+          "OBC": "95",
+          "EWS": "92.5",
+          "SC": "93.6667",
+          "ST": "93.1"
+        },
+        "note": "Computed by coaching site, not official.",
+        "src": "https://www.careerpower.in/blog/india-post-gds-cut-off",
+        "s": "r"
+      },
+      {
+        "year": 2026,
+        "cycle": "GDS 2026 (table titled 'January Cycle'; same article also mentions Schedule-II July 2026 result of 12 Oct 2026 - cycle uncertain)",
+        "scope": "Uttar Pradesh circle",
+        "values": {
+          "UR": "97.60",
+          "OBC": "97.20",
+          "SC": "96.40",
+          "ST": "94.80",
+          "EWS": "96.20"
+        },
+        "note": "Coaching-site figures, cycle label inconsistent within the article. A separate news report on the Oct 2026 1st merit list says UP UR was 100% for all listed posts and SC generally 96% to 100%.",
+        "src": "https://www.careerpower.in/blog/india-post-gds-cut-off",
+        "s": "r"
+      },
+      {
+        "year": 2026,
+        "cycle": "GDS 2026 (table titled 'January Cycle' - cycle uncertain)",
+        "scope": "Bihar circle",
+        "values": {
+          "UR": "99.00",
+          "OBC": "99.42",
+          "SC": "98.71",
+          "ST": "93.41",
+          "EWS": "98.71"
+        },
+        "note": "Coaching-site figures; OBC above UR again suggests these are not strict circle-wide minimums. Oct 2026 news report: Bihar UR lowest reported 99.2308% (one post).",
+        "src": "https://www.careerpower.in/blog/india-post-gds-cut-off",
+        "s": "r"
+      },
+      {
+        "year": 2026,
+        "cycle": "GDS 2026 (table titled 'January Cycle' - cycle uncertain)",
+        "scope": "Rajasthan circle",
+        "values": {
+          "UR": "95.40",
+          "OBC": "95.00",
+          "SC": "94.60",
+          "ST": "91.20",
+          "EWS": "94.80"
+        },
+        "note": "Coaching-site figures.",
+        "src": "https://www.careerpower.in/blog/india-post-gds-cut-off",
+        "s": "r"
+      }
+    ],
+    "notes": "All GDS values are unofficial ('s':'r'): India Post publishes only merit lists, and selection is per post office, so a single circle 'cut-off' is a simplification. Sources are coaching sites (Career Power, PW) whose tables are inconsistent (reserved categories sometimes above UR, year labels unclear). 2023 (Schedule I/II) and 2024 cycles: no circle-wise figures found before the web-search budget ran out - left out.",
+    "checked": "2026-12-08"
+  }
+]

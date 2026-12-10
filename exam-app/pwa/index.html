@@ -5,7 +5,9 @@
 <script>try{var t=JSON.parse(localStorage.getItem("ea-theme"));if(t==="light"||t==="dark"||t==="doom")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="google-site-verification" content="daHq_QEoTEpPEnihrRWbUyEp29KPcSJA0JqDOyuW5JE">
-<title>Deadline Dost</title>
+<title>Deadline Dost: every exam after Class 12, its dates and alerts</title>
+<link rel="canonical" href="https://deadlinedost.netlify.app/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://deadlinedost.netlify.app/#site","url":"https://deadlinedost.netlify.app/","name":"Deadline Dost","description":"Form dates, exam dates, eligibility and deadline alerts for every exam after Class 12 in India.","inLanguage":"en-IN","publisher":{"@id":"https://deadlinedost.netlify.app/#org"}},{"@type":"Organization","@id":"https://deadlinedost.netlify.app/#org","name":"Deadline Dost","url":"https://deadlinedost.netlify.app/","logo":"https://deadlinedost.netlify.app/icons/icon-512.png","sameAs":["https://www.instagram.com/deadline__dost/"]}]}</script>
 <meta name="description" content="Dates, eligibility and deadline alerts for every exam after Class 12 (Science, Commerce, Arts) in India.">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f4ec">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#06222e">
@@ -54,6 +56,12 @@ header.top .wrap{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:
 .next3 li{display:flex;gap:10px;font-size:14px;padding:3px 0}
 .next3 .d{font-weight:700;white-space:nowrap;min-width:60px}
 .setup{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.feat{margin-top:16px;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:4px 4px 0 var(--act);max-width:60ch}
+.feat h2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;font-size:19px;line-height:1.25}
+.feat .new{font:700 11px system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;background:var(--act);color:#fff;border-radius:6px;padding:3px 7px}
+.feat p{margin:6px 0 12px;color:var(--mute);font-size:14.5px;line-height:1.45}
+.feat .fbtns{display:flex;flex-wrap:wrap;gap:10px}
+.feat [hidden]{display:none}
 .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 input,select,textarea{font:16px system-ui,sans-serif;padding:10px 12px;min-height:44px;border-radius:10px;border:1.5px solid var(--ctl);background:var(--card);color:var(--ink)}
 input[type=search]{flex:1 1 220px}
@@ -144,6 +152,14 @@ button,summary,.tab{user-select:none;-webkit-user-select:none;-webkit-touch-call
 @media (prefers-reduced-motion:reduce){.btn:active,.chip:active,.wk:active{opacity:.75}}
 .tab:active{opacity:1;background:rgba(223,241,247,.22)}
 .syl summary:active{opacity:.7}
+/* module sections (mods/*.js) */
+.dd-sec{border-top:1px solid var(--line,#8883);padding:2px 0}.dd-sec>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;min-height:44px}.dd-sec>summary::-webkit-details-marker{display:none}.dd-sec>summary::after{content:'▾';margin-left:auto;opacity:.6;transition:transform .15s}.dd-sec[open]>summary::after{transform:rotate(180deg)}.dd-sec>summary h2.sec{margin:8px 0;font-size:18px}.dd-body{padding:0 0 12px}.dd-grp{margin:18px 0 4px;font-size:14px;text-transform:uppercase;letter-spacing:.04em;opacity:.7}.dd-idx{margin:8px 0 4px}.dd-idx .chip{text-decoration:none}.dd-s summary h3{margin:0;font-size:inherit}.dd-top{margin:8px 0}
+/* module tables, button bars and the mock answer sheet (Guide and Study tabs). Wide tables scroll inside .cutw, never the page. */
+.dd-body .cutw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:8px 0}.dd-body table.cutt{width:auto;min-width:100%;font-size:13.5px}.dd-body .cutt th,.dd-body .cutt td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}.dd-body .cutt thead th{font-size:12px;font-weight:700;color:var(--mute)}.dd-body .cutt .n{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}.dd-body .cutt th,.dd-body .cutt td{overflow-wrap:normal;min-width:5em}
+.dd-body{overflow-wrap:anywhere}.dd-body select{max-width:100%}.dd-sec .dd-body .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin:12px 0}.dd-sec .dd-body .bar label{display:grid;gap:4px;font-size:14px;font-weight:600;min-width:0;max-width:100%}
+.mock-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:52px;padding:4px 0;border-bottom:1px solid var(--line)}.mock-row>b{min-width:3.2ch;font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--ink)}.mock-row .btn{min-width:44px;min-height:44px;padding:6px 12px}.mock-row .btn.on{background:var(--ink);border-color:var(--ink);color:var(--onink)}
+.mock-num{width:9em;max-width:100%;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.mock-tab{width:100%;font-size:13.5px;margin:8px 0}.mock-tab th,.mock-tab td{padding:6px 6px;border-bottom:1px solid var(--line);text-align:left}.mock-tab thead th{font-size:12px;font-weight:700;color:var(--mute)}.mock-tab td:not(:first-child){font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
 /* While exam details are open the list behind stays put. */
 body.lock{overflow:hidden}
 .overlay{overscroll-behavior:contain}
@@ -159,7 +175,7 @@ body.lock{overflow:hidden}
 :root{--z:1}
 .band,#sheet,#chat{zoom:var(--z)}
 .search{top:calc(var(--hh,56px) / var(--z))}
-.tsize{font-weight:800;letter-spacing:-.5px}
+.tsize{font-weight:800;letter-spacing:-.5px;min-width:44px}
 /* Keyboard hint only where there is a keyboard and mouse */
 .kbd-hint{display:none}
 @media (hover:hover) and (pointer:fine){.kbd-hint{display:block}}
@@ -173,14 +189,14 @@ kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);bo
 .cpath li:not(:last-child)::after{content:"";position:absolute;left:7px;top:17px;bottom:0;width:2.5px;background:var(--line)}
 .cpath li span{color:var(--r);font-weight:700;font-size:14px}
 .inst{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;display:grid;gap:4px}
-.inst .kv{font-size:14px}.inst .kv span{display:block;font-size:12px;color:var(--mute)}
+.inst .kv{font-size:14px}.inst .kv>span:first-child{display:block;font-size:12px;color:var(--mute)}
 .st.cf{color:var(--mute)}.st.cf.l{border-style:dashed}
 .bars{list-style:none;padding:0;margin:8px 0 18px;max-width:720px}
 .bars li{margin:12px 0;display:grid;gap:2px}
 .bars .bl{font-weight:600}
 .bars .bt{display:flex;align-items:center;gap:8px}
 .bars .bf{display:block;height:12px;border-radius:0 4px 4px 0;background:var(--r);min-width:4px}
-.bars .bt b{font-size:14px;white-space:nowrap}
+.bars .bt b{font-size:14px;white-space:nowrap;flex:none}
 .bars small{color:var(--mute);font-size:13px}
 .cpathcard{background:var(--card);margin-top:10px}
 .cpathcard summary>span{display:block}
@@ -198,7 +214,12 @@ kbd{font:600 12px ui-monospace,Consolas,monospace;border:1px solid var(--ctl);bo
 .cm.me{align-self:flex-end;background:var(--bg);border:1px solid var(--line);border-bottom-right-radius:4px}
 .cm.ai{align-self:flex-start;border:1px solid var(--line);border-bottom-left-radius:4px}
 .cm.sys{align-self:center;font-size:13px;color:var(--mute);text-align:center}
+/* Skip link: hidden until focused by keyboard (WCAG 2.4.1). */
+.skip{position:absolute;left:8px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:10px;font-weight:700}.skip:focus{top:8px}
+#main:focus,#chatt:focus{outline:none}
 .clink{background:none;border:0;padding:0;font:inherit;color:var(--pinkink);text-decoration:underline;cursor:pointer}
+/* Small standalone links (a site link on its own line, "Source ↗"): at least 24 px to tap (WCAG 2.2 target size). */
+#sheet dd>a,#sheet td>a,a.meta,.cutw>a,.inst .kv>a{display:inline-block;padding:3px 0;min-height:24px}
 .cform{display:flex;gap:8px}
 .cform input{flex:1;min-width:0}
 .cleft{margin:0;font-size:12px}
@@ -384,7 +405,12 @@ footer{border-top:1px solid var(--line);background:var(--paper2);color:var(--ink
 .btop{padding-left:22px;margin:8px 0 12px;max-width:760px}
 .btop li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .bn{font-size:13px;color:var(--ink2);white-space:nowrap}
-.bch summary{display:flex;justify-content:space-between;gap:10px}
+.bch summary,.pch summary{display:flex;justify-content:space-between;gap:10px}
+/* the marks label never shrinks under a long chapter name (it would spill past the screen edge); the name wraps instead */
+.bch summary>.bn,.pch summary>.bn{flex:none}
+.pap h4{margin:18px 0 4px;font-size:15px}.pap h4:first-of-type{margin-top:10px}
+.pch{border-bottom:1px solid var(--line);padding:6px 0}.pch summary{cursor:pointer}.pch summary small{color:var(--mute);font-size:12px}
+.ptypes{display:flex;flex-wrap:wrap;gap:6px 14px}.ptypes b{font-family:var(--mono)}
 .bq{list-style:none;padding:0;margin:8px 0 0}
 .bq li{display:grid;gap:2px;padding:9px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
 .bqh{font:600 12.5px var(--mono);color:var(--mute)}
@@ -394,6 +420,36 @@ footer{border-top:1px solid var(--line);background:var(--paper2);color:var(--ink
 .bfiles li b{font-family:var(--mono);min-width:48px}
 .bfiles .btn{font-size:13.5px;text-decoration:none}
 .btab td{font-family:var(--mono)}
+/* boards: topic explanations inside each chapter (data in guides/<subject>.js) */
+.gnew{margin:10px 0;font-size:14px;line-height:1.45;color:var(--ink2)}
+.btop li>span:first-child{margin-right:auto}.btop .glbtn{min-height:44px;padding:6px 12px;font-size:13px}
+.bgl h4{margin:12px 0 4px;font-size:14px;color:var(--ink)}
+.ptop{margin:14px 0 4px;font-size:15px}
+/* Links inside module sections: at least 24 px tall to tap (WCAG 2.2 target size); padding on an inline link doesn't move the text. */
+.dd-body a{padding-block:4px}
+.bgl .glh{font-size:15.5px;margin-top:12px}
+.gtop{border-top:1px solid var(--line);scroll-margin-top:calc((var(--hh,56px) + 8px) / var(--z))}
+.syl .gtop>summary{font-weight:650;padding:8px 0;align-items:center;flex-wrap:wrap;row-gap:2px}
+.gtop>summary>span{overflow-wrap:anywhere;min-width:0;flex:1 1 11em}
+.gtop>summary>small{font-size:12px;color:var(--mute)}
+.gtop>summary::-webkit-details-marker{display:none}
+.gtop>summary::after{content:'▾';margin-left:6px;opacity:.6;flex:none}.gtop[open]>summary::after{transform:rotate(180deg)}
+.gbody{padding:0 0 12px 12px;margin:0 0 6px 2px;border-left:3px solid var(--line);max-width:72ch;overflow-wrap:anywhere}
+.gbody h5{font-size:13.5px;margin:12px 0 4px}
+.gterms{margin:4px 0 8px}.gterms div{padding:3px 0}.gterms dt{font-weight:700}.gterms dd{margin:1px 0 0;color:var(--ink2);line-height:1.45}
+.syl .gexp,.syl .gexm{font-size:15px;line-height:1.55}
+.syl .gexm{background:var(--paper2);border-radius:8px;padding:8px 10px}
+.syl .gchk{font-size:13px;color:var(--ink2);border:1px dashed var(--ctl);border-radius:8px;padding:6px 10px}
+.gvid{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:12px 0}
+.gvid .btn{max-width:100%;text-align:left;overflow-wrap:anywhere;gap:8px}.gvid .btn>span{min-width:0}.gvid .btn>span:first-child{flex:none}
+.gtags{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 6px}
+.gsrc{font-size:12.5px;color:var(--mute)}
+.gtag{font:600 11.5px var(--mono);border:1px solid var(--line);border-radius:999px;padding:1px 7px;color:var(--ink2);white-space:nowrap}
+.gtag.gfav{background:var(--hl);border-color:var(--hl);color:var(--onhl)}
+.syl .glinks{list-style:none;padding:0;margin:4px 0 8px}
+.syl .glinks li{margin:0;padding:0 0 6px;border-top:1px solid var(--line)}
+.glinks a{display:block;min-height:44px;padding:10px 0 2px;box-sizing:border-box}
+@media (hover:hover) and (pointer:fine){.gtop>summary:hover{background:var(--hov)}}
 /* voice typing & read aloud */
 .cform .mic,.cform .mlang{flex:none;min-width:44px;min-height:44px;padding:0 10px;user-select:none;-webkit-user-select:none;touch-action:manipulation}
 .cform .mlang{font:700 13px var(--mono);min-width:48px}
@@ -409,6 +465,17 @@ input,select,textarea,.chip{border-color:#6b7f86;border-color:color-mix(in srgb,
 .cm .csrc a{color:inherit;text-decoration:underline}
 .cm .say{margin-top:6px;min-height:36px;padding:2px 10px;font-size:13px;touch-action:manipulation;user-select:none;-webkit-user-select:none}
 .cm .say[aria-pressed=true]{background:#ffd36e;color:#06222e}
+/* Talk to Dost extras: answer actions, tools row, tags (design/DOST-FEATURES-PLAN.md) */
+.cacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.cacts .say{margin-top:0}
+.cact{min-height:36px;padding:2px 10px;font-size:13px;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.cact[aria-pressed=true]{background:#ffd36e;color:#06222e}
+.ctools{display:flex;flex-wrap:nowrap;gap:6px;align-items:center;margin:0 0 8px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;flex-shrink:0}.ctools::-webkit-scrollbar{display:none}
+.ctools>*{flex:none;white-space:nowrap}
+.cctx{display:inline-flex;align-items:center;gap:6px;font-size:13px;min-height:36px}
+.cm .csrc .cact{margin:4px 6px 0 0;min-height:32px}
+.cm .ctag{margin:6px 0 0;font-size:12.5px;color:var(--mute)}
+.cm.care{border-color:var(--o)}.cm.guard{border-color:var(--urg);border-width:2px}
+.ccount{margin:2px 0 0;text-align:right}
 .vstat{margin:-2px 0 0}
 
 /* ================= themes: Auto (follows phone) / Light / Dark / Doomsday =================
@@ -428,6 +495,7 @@ input,select,textarea,.chip{border-color:#6b7f86;border-color:color-mix(in srgb,
 </style>
 </head>
 <body>
+<a class="skip" href="#main" id="skiplink">Skip to main content</a>
 <header class="top"><div class="wrap">
   <span class="brand"><img src="icons/icon-192.png" alt=""><span>Deadline Dost</span></span>
   <button class="tab theme" id="theme" aria-label="Theme: Auto (follows your phone). Tap to change" title="Theme">🌓</button>
@@ -437,7 +505,8 @@ input,select,textarea,.chip{border-color:#6b7f86;border-color:color-mix(in srgb,
     <button class="tab" data-v="calendar"><span class="ti" aria-hidden="true">📅</span>Calendar</button>
     <button class="tab" data-v="alerts"><span class="ti" aria-hidden="true">🔔</span>Alerts<span class="badge" id="badge" hidden></span></button>
     <button class="tab" data-v="careers"><span class="ti" aria-hidden="true">💼</span>Careers</button>
-    <button class="tab" data-v="boards"><span class="ti" aria-hidden="true">📚</span>Boards</button>
+    <button class="tab" data-v="boards"><span class="ti" aria-hidden="true">📚</span>Study</button>
+    <button class="tab" data-v="guide"><span class="ti" aria-hidden="true">🧭</span>Guide</button>
     <button class="tab" data-v="admin" id="admintab" hidden><span class="ti" aria-hidden="true">🛠️</span>Admin</button>
   </nav>
 </div></header>
@@ -446,6 +515,11 @@ input,select,textarea,.chip{border-color:#6b7f86;border-color:color-mix(in srgb,
 <section class="band"><div class="wrap hero">
   <div>
     <h1>Every exam after Class 12, and its <span class="hl">next deadline</span></h1>
+    <div class="feat" id="feat">
+      <h2>🎙 Talk to Dost <span class="new">Free · New</span></h2>
+      <p>Confused about exams, colleges or careers? Ask Dost, our AI counsellor, by voice or by typing, in English or Hindi. Dost answers using the exam data on this site.</p>
+      <div class="fbtns"><button class="btn pri" data-talk="1" id="hvoice">🎙 Talk by voice</button><button class="btn" data-chat="1">⌨️ Type a question</button></div>
+    </div>
     <p class="lede">Follow the exams you're taking. New dates and reminders show up here, and you can add every deadline to your phone's calendar so you never miss one. Covers <span id="count">88</span> college entrance and government job exams for the 2026–27 cycle.</p>
     <div class="setup">
       <button class="btn pri" id="install" hidden>Install app</button>
@@ -457,7 +531,7 @@ input,select,textarea,.chip{border-color:#6b7f86;border-color:color-mix(in srgb,
   <div class="ticket" id="ticket" aria-live="polite"></div>
 </div></section>
 
-<main class="band" style="padding-top:0"><div class="wrap" id="view"></div></main>
+<main class="band" style="padding-top:0" id="main" tabindex="-1"><div class="wrap" id="view"></div></main>
 
 <footer class="band"><div class="wrap">
   <p><b>Not an official source.</b> Dates tagged <span class="st o">✓ Official</span> come from official calendars or notices, <span class="st r">Reported</span> from education news sites, and <span class="st e">~ Expected</span> from past years' patterns. Always confirm on the exam's official website before applying. This app isn't affiliated with NTA, UPSC, SSC, RRB or any government body.</p>
@@ -478,12 +552,14 @@ input,select,textarea,.chip{border-color:#6b7f86;border-color:color-mix(in srgb,
 </dialog>
 <div class="overlay" id="ov" role="dialog" aria-modal="true" aria-labelledby="ovt"><div class="sheet" id="sheet"></div></div>
 <div class="overlay chatov" id="chatov" role="dialog" aria-modal="true" aria-labelledby="chatt"><div class="chat" id="chat">
-  <div class="chead"><b id="chatt">🤖 Ask Dost <span class="meta">· AI counsellor</span></b><button class="btn" id="chatclose">Close</button></div>
+  <div class="chead"><b id="chatt" tabindex="-1">🤖 Ask Dost <span class="meta">· AI counsellor</span></b><button class="btn" id="chatclose">Close</button></div>
   <p class="cwarn">AI helper, not a certified counsellor. Don't share your name, phone number or marks. Chats aren't saved on our server; this tab keeps your last messages until you close it.</p>
+  <div class="ctools" id="ctools"></div>
   <button class="btn vbtn" id="vopen" hidden></button>
   <div class="vbox" id="vbox" hidden aria-live="polite"></div>
   <div class="cmsgs" id="cmsgs" aria-live="polite"></div>
   <form class="cform" id="cform"><input id="cin" maxlength="500" enterkeyhint="send" autocomplete="off" placeholder="Ask about exams, colleges, careers…" aria-label="Your question"><button type="button" class="btn mic" id="cmic" hidden aria-pressed="false" aria-label="Speak your question">🎤</button><button type="button" class="btn mlang" id="clang" hidden>EN</button><button class="btn pri" id="csend">Send</button></form>
+  <p class="meta ccount" id="ccount" hidden aria-live="polite"></p>
   <p class="meta vstat" id="vstat" hidden role="status"></p>
   <p class="meta cleft" id="cleft"></p>
 </div></div>
@@ -507,7 +583,11 @@ const fmt = s => { const d = parse(s); return `${d.getDate()} ${MON[d.getMonth()
 const short = s => fmt(s).replace(/ \d{4}$/, "");
 const ST = {o:"Official", r:"Reported", e:"Expected"};
 const stTag = s => { const k = ST[s] ? s : "e"; return `<span class="st ${k}">${k === "o" ? "✓ " : k === "e" ? "~ " : ""}${ST[k]}</span>`; };
-const kindLabel = k => k.startsWith("form") ? "Form" : k.startsWith("exam") ? "Exam" : k.startsWith("admit") ? "Admit card" : k.startsWith("result") ? "Result" : "Notice";
+// Kinds: form*, exam*, admit*, result*, corr* (correction window), akey* (answer key), recheck* (re-check / re-evaluation),
+// supp* (supplementary exam), counsel* (counselling round), schol* (scholarship). New kinds must not start with "form" or "exam".
+const KINDS = [["form","Form"],["exam","Exam"],["admit","Admit card"],["result","Result"],["corr","Correction window"],["akey","Answer key"],["recheck","Re-check window"],["supp","Supplementary exam"],["counsel","Counselling round"],["schol","Scholarship"]];
+const kindLabel = k => (KINDS.find(([p]) => String(k).startsWith(p)) || [0, "Notice"])[1];
+const winLabel = k => { const l = kindLabel(k); return /window$/i.test(l) ? l : l + " window"; };
 const stars = r => "★".repeat(Math.floor(r)) + (r % 1 ? "½" : "") + "☆".repeat(5 - Math.ceil(r));
 const DIFF = {1:"Low",1.5:"Low–Moderate",2:"Moderate",3:"High",4:"Very High"};
 const byId = Object.fromEntries(E.map(x => [x.id, x]));
@@ -520,6 +600,128 @@ const IS_ADMIN = new URLSearchParams(location.search).has("admin");
 /* ---------- storage (this phone only) ---------- */
 const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
              set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+
+/* ---------- modules: one small API (self.DD) so features can live in their own files under mods/ ----------
+   Contract: design/MODULE-CONTRACT.md. A module registers sections; the app decides where and when they show.
+   "boot" modules load after the first paint (exam-sheet and Exams-tab sections); "guide" and "study" modules load
+   the first time that tab opens. Review-gated features stay hidden unless their flag is on (?flags=a,b or ea-flags). */
+const MODS = { boot: ["mods/kit.js", "mods/facts-data.js", "mods/apply.js", "mods/exam-tools.js", "mods/paths-guide.js", "mods/today.js", "mods/examday.js"],
+  guide: ["mods/eligibility.js", "mods/calm.js", "mods/docs.js", "mods/paths.js", "mods/careers-extras.js", "mods/college.js", "mods/photo.js", "mods/guide-boards.js", "mods/money.js", "mods/myforms.js", "mods/scamcheck.js", "mods/fakeuni-data.js", "mods/safety.js", "mods/wellbeing.js", "mods/rights.js", "mods/access-support.js", "mods/admission.js", "mods/score.js", "mods/parents.js", "mods/school.js"],
+  study: ["mods/planner.js", "mods/practice.js", "mods/mock.js", "mods/cards.js", "mods/predictor.js", "mods/attempts.js"] };
+const DDR = { examsTop: [], study: [], guide: [], sheet: [] }, DDON = {}, DDL = {}, DDSTR = { hi: {} };
+const DDQ = new URLSearchParams(location.search).get("flags");
+if (DDQ !== null) LS.set("ea-flags", DDQ.split(",").map(f => f.trim()).filter(f => /^[a-z0-9-]{1,30}$/.test(f)));
+const ddFlags = new Set(LS.get("ea-flags", []));
+const ddLang = () => { const l = LS.get("ea-lang", "en"); return l === "hi" ? "hi" : "en"; };
+const ddT = (key, fallback, vars) => {
+  let v = (DDSTR[ddLang()] || {})[key]; if (typeof v !== "string") v = fallback ?? key;
+  return vars ? v.replace(/\{(\w+)\}/g, (m, k) => k in vars ? String(vars[k]) : m) : v;
+};
+const ddLoad = src => DDL[src] || (DDL[src] = new Promise((ok, no) => {
+  if (!/^[a-z0-9/_.-]+\.js$/.test(src)) return no(new Error("bad module path"));
+  const sc = document.createElement("script"); sc.src = src;
+  sc.onload = () => ok(); sc.onerror = () => { DDL[src] = null; sc.remove(); no(new Error("module " + src)); };
+  document.head.appendChild(sc);
+}));
+const ddGroup = {}; // group -> "loading" | "done" | "failed"
+let ddScrolled = ""; // the #view/<section> deep link already scrolled to (so redraws don't jump)
+function ddNeed(group) {
+  if (ddGroup[group] || !MODS[group] || !MODS[group].length) return;
+  ddGroup[group] = "loading";
+  Promise.allSettled(MODS[group].map(ddLoad)).then(r => {
+    ddGroup[group] = r.some(x => x.status === "rejected") ? "failed" : "done";
+    if (group === "boot" && shownExam && $("#ov").classList.contains("show")) openExam(shownExam, true);
+    if (group === "boot" || S.view === group || (group === "study" && S.view === "boards")) ddRender();
+  });
+}
+const ddVisible = d => !d.gated || ddFlags.has(d.gated);
+const ddSafe = (fn, ...a) => { try { return fn ? fn(...a) : ""; } catch (e) { console.error("module", e); return ""; } };
+// Re-render but keep module sections that were open, and keyboard focus.
+function ddRender(focusSel) {
+  const was = [...document.querySelectorAll("#view details[data-dd-sec]")].map(d => [d.dataset.ddSec, d.open]); // open and closed: a deep-linked section closed by hand stays closed
+  const ae = document.activeElement, inView = ae && ae !== document.body && $("#view").contains(ae);
+  // Focused element without an id (e.g. a chip): find it again by its data-* attributes.
+  const dsel = el => { const at = [...el.attributes].filter(x => /^data-[a-z-]+$/.test(x.name)); return at.length ? el.tagName.toLowerCase() + at.map(x => `[${x.name}="${CSS.escape(x.value)}"]`).join("") : ""; };
+  const fsel = focusSel || (inView ? (ae.id ? "#" + CSS.escape(ae.id) : dsel(ae)) : "");
+  render();
+  was.forEach(([id, o]) => { const d = document.querySelector(`#view details[data-dd-sec="${id}"]`); if (d) d.open = o; });
+  const f = fsel && document.querySelector(fsel); if (f) f.focus({ preventScroll: true });
+}
+function ddArea(where) {
+  if (where === "study") ddNeed("study");
+  const list = DDR[where].filter(ddVisible);
+  if (!list.length) return where === "study" && ddGroup.study === "loading" ? `<p class="meta">Loading study tools…</p>` : "";
+  return `<div class="dd-area dd-${where}">${list.map(d => {
+    const body = ddSafe(d.html, { where }); if (!body) return "";
+    return where === "examsTop" ? `<div class="dd-top" data-dd-id="${esc(d.id)}">${body}</div>`
+      : `<details class="dd-sec" data-dd-sec="${esc(d.id)}"${S.sub === d.id ? " open" : ""}><summary><h2 class="sec">${esc(d.title)}</h2></summary><div class="dd-body">${body}</div></details>`;
+  }).join("")}</div>`;
+}
+function viewGuide() {
+  ddNeed("guide");
+  const list = DDR.guide.filter(ddVisible);
+  const head = `<h2 class="sec">🧭 ${esc(ddT("guide.title", "Guide"))}</h2>
+    <p class="meta">${esc(ddT("guide.intro", "Short guides for forms, documents, results, counselling and money. Every fact links to its official source; check the official notice before you act."))}</p>`;
+  if (!list.length) return head + (ddGroup.guide === "failed" ? `<div class="empty"><p>Couldn't load the guides right now. Check your internet and open this tab again.</p></div>` : `<div class="empty"><p>Loading…</p></div>`);
+  const groups = [...new Set(list.map(d => d.group || "More"))];
+  // Same order for the index chips and the sections: group by group; a section with nothing to show gets no chip.
+  const shown = groups.map(g => [g, list.filter(d => (d.group || "More") === g).map(d => [d, ddSafe(d.html, { where: "guide" })]).filter(([, b]) => b)]).filter(([, r]) => r.length);
+  const idx = `<div class="chips2 dd-idx">${shown.flatMap(([, r]) => r).map(([d]) => `<a class="chip" href="#guide/${esc(d.id)}">${esc(d.title)}</a>`).join("")}</div>`;
+  return head + idx + shown.map(([g, r]) => `<h3 class="dd-grp">${esc(g)}</h3>` + r.map(([d, body]) =>
+    `<details class="dd-sec" data-dd-sec="${esc(d.id)}" id="g-${esc(d.id)}"${S.sub === d.id ? " open" : ""}><summary><h2 class="sec">${esc(d.title)}</h2></summary><div class="dd-body">${body}</div></details>`).join("")).join("");
+}
+function ddAfterView() {
+  const where = S.view === "guide" ? "guide" : S.view === "boards" ? "study" : S.view === "exams" ? "examsTop" : "";
+  if (!where) return;
+  for (const d of DDR[where].filter(ddVisible)) {
+    const root = document.querySelector(`#view [data-dd-sec="${d.id}"] .dd-body, #view [data-dd-id="${d.id}"]`);
+    if (root && d.after) ddSafe(d.after, root, { where });
+  }
+  const want = S.sub ? S.view + "/" + S.sub : "";
+  if (want !== ddScrolled) { ddScrolled = want; const el = want && document.querySelector(`#view details[data-dd-sec="${S.sub}"]`); if (el) el.scrollIntoView({ block: "start" }); }
+}
+function ddSheet(x) {
+  return DDR.sheet.filter(ddVisible).map(d => {
+    const body = ddSafe(d.html, { x, id: x.id, where: "sheet" }); if (!body) return "";
+    return `<details class="syl dd-s" data-dd-sec="${esc(d.id)}"><summary><h3>${esc(d.title)}</h3></summary><div class="dd-body">${body}</div></details>`;
+  }).join("");
+}
+function ddAfterSheet(x) {
+  for (const d of DDR.sheet.filter(ddVisible)) {
+    const root = document.querySelector(`#sheet [data-dd-sec="${d.id}"] .dd-body`);
+    if (root && d.after) ddSafe(d.after, root, { x, id: x.id, where: "sheet" });
+  }
+}
+document.addEventListener("click", ev => {
+  const el = ev.target.closest("[data-dd]"); if (!el) return;
+  const fn = DDON[el.dataset.dd]; if (fn) ddSafe(fn, el, ev);
+});
+const ddFact = (f, show) => !f || f.v == null || f.v === "" ? `<span class="meta">${esc(ddT("fact.none", "Not on file yet. Check the official notice."))}</span>`
+  : f.st !== "o" ? `<span class="meta">${esc(ddT("fact.unchecked", "Not confirmed yet. Check the official notice."))}</span>${safeUrl(f.src) ? ` <a href="${esc(f.src)}" target="_blank" rel="noopener">${esc(ddT("fact.source", "Source"))} ↗</a>` : ""}`
+  : `${show ? show(f.v) : esc(f.v)} ${stTag("o")}${safeUrl(f.src) ? ` <a href="${esc(f.src)}" target="_blank" rel="noopener">${esc(ddT("fact.source", "Source"))} ↗</a>` : ""}${isDate(f.ck) ? ` <span class="meta">· ${esc(ddT("fact.checked", "checked"))} ${fmt(f.ck)}</span>` : ""}`;
+self.DD = Object.freeze({
+  v: 1,
+  esc, safeUrl, fmt, short, days, isDate, stTag, kindLabel, TODAY, ST: Object.freeze({...ST}),
+  exams: E, byId, cats: CATS, events, upcoming,
+  follows: () => [...S.follows],
+  isFollowed: id => S.follows.has(id),
+  get: (k, d) => /^ea-[a-z0-9-]{1,30}$/.test(k) ? LS.get(k, d) : d,
+  set: (k, v) => { if (/^ea-[a-z0-9-]{1,30}$/.test(k)) LS.set(k, v); },
+  toast, render: ddRender, go: v => go(v), openExam: id => openExam(id),
+  view: () => S.view,
+  t: ddT, lang: ddLang,
+  strings: (lang, obj) => { if (lang === "hi" && obj && typeof obj === "object") Object.assign(DDSTR.hi, obj); },
+  flag: f => ddFlags.has(f),
+  fact: ddFact,
+  load: ddLoad,
+  section: (where, d) => {
+    if (!DDR[where] || !d || !/^[a-z0-9-]{1,40}$/.test(d.id) || typeof d.html !== "function") return console.error("DD.section: bad", where, d && d.id);
+    if (DDR[where].some(o => o.id === d.id)) return;
+    DDR[where].push(d); DDR[where].sort((a, b) => (a.order || 50) - (b.order || 50));
+  },
+  on: (action, fn) => { if (/^[a-z0-9-]{1,40}$/.test(action) && typeof fn === "function" && !DDON[action]) DDON[action] = fn; },
+});
+setTimeout(() => ddNeed("boot"), 0);
 function save() {
   const st = { follows: [...S.follows], seen: [...S.seen], lastRead: S.lastRead, reminded: S.reminded, check: S.check };
   LS.set("ea-state", st);
@@ -539,6 +741,7 @@ async function loadFeed(first) {
     const j = await r.json();
     S.updates = (Array.isArray(j.updates) ? j.updates : []).map(clean).filter(u => u.id && byId[u.exam]);
     S.feedAt = isDate(j.updated) ? j.updated : ""; ADMIN.fed = true;
+    S.rumours = Array.isArray(j.rumours) ? j.rumours.slice(0, 50) : []; // kept so Admin's copy doesn't drop them (idea 136)
     LS.set("ea-feed", { updates: S.updates, updated: S.feedAt });
     $("#status").textContent = S.feedAt ? `Dates last updated ${fmt(S.feedAt)}.` : "";
   } catch {
@@ -549,12 +752,13 @@ async function loadFeed(first) {
   adminSync();
   notifyNew(first);
   if (S.view === "admin") { renderTicket(); return; } // don't wipe what is being typed in the Admin form
+  if (S.view === "boards") return bRefresh(); // keep open chapters and explanations, focus and scroll
   render();
 }
 
 /* ---------- effective dates ---------- */
 function events(x) {
-  const map = new Map(x.ev.map(e => [e[0], {k:e[0], a:e[1], b:e[2], t:e[3], s:e[4]}]));
+  const map = new Map(x.ev.map(e => [e[0], {k:e[0], a:e[1], b:e[2], t:e[3], s:e[4], src: e[5] && safeUrl(e[5]) ? e[5] : ""}]));
   for (const u of S.updates.filter(u => u.exam === x.id).sort((p,q) => p.at - q.at)) map.set(u.key, {k:u.key, a:u.a, b:u.b, t:u.text, s:u.status});
   return [...map.values()];
 }
@@ -626,12 +830,12 @@ function notifyNew(first) {
 
 /* ---------- hero ---------- */
 function renderTicket() {
-  const mine = S.follows.size ? S.follows : null, list = upcoming(mine), t = $("#ticket");
+  const mine = S.follows.size ? S.follows : null, list = upcoming(mine).filter(({e}) => e.k.startsWith("form") || e.k.startsWith("exam")), t = $("#ticket");
   if (!list.length) { const h0 = doom() ? `<div class="lbl">☢️ Doomsday clock</div><div class="what">All clear. The world survives another day.</div>` : `<div class="lbl">Next deadline</div><div class="what">Nothing upcoming</div>`; if (t._html !== h0) t.innerHTML = t._html = h0; return; }
   const {x, e} = list[0], open = e.k.startsWith("form") && e.a <= TODAY;
   const ongoing = !e.k.startsWith("form") && e.a < TODAY; // e.g. an exam window that has started: count down to its end
   const n = days(open || ongoing ? endOf(e) : e.a);
-  const what = open ? (doom() ? "form closes. No escape." : "form closes") : ongoing ? `${kindLabel(e.k).toLowerCase()} window ends` : e.k.startsWith("form") ? "form opens" : kindLabel(e.k).toLowerCase();
+  const what = open ? (doom() ? "form closes. No escape." : "form closes") : ongoing ? `${winLabel(e.k).toLowerCase()} ends` : e.k.startsWith("form") ? "form opens" : kindLabel(e.k).toLowerCase();
   const html = `<div class="lbl">${doom() ? "☢️ Doomsday clock · " : ""}${mine ? "Next deadline in your exams" : "Next deadline across all exams"} · ${stTag(e.s)}</div>
     <div class="big ${cdOf(e).cls}">${n === 0 ? (doom() ? "Doom is today" : "Today") : (e.s === "e" ? "~" : "") + n + (n === 1 ? " day" : " days") + (doom() ? " until doom" : "")}</div>
     <div class="what">${esc(x.n)}: ${what}</div><div class="meta">${esc(e.t)}</div>
@@ -646,7 +850,7 @@ function renderTicket() {
 function cdOf(e) {
   const form = e.k.startsWith("form"), open = form && e.a <= TODAY, ongoing = !form && e.a < TODAY;
   const n = days(open || ongoing ? endOf(e) : e.a), deadline = open || e.k.startsWith("exam");
-  const verb = open ? "Form closes" : form ? "Form opens" : ongoing ? `${kindLabel(e.k)} window ends` : kindLabel(e.k);
+  const verb = open ? "Form closes" : form ? "Form opens" : ongoing ? `${winLabel(e.k)} ends` : kindLabel(e.k);
   const tilde = e.s === "e" ? "~" : "";
   const when = n === 0 ? `${tilde}today` : n === 1 ? `${tilde}tomorrow` : `in ${tilde}${n} days`;
   const cls = n <= 2 && deadline ? "u" : n <= 7 ? "s" : "";
@@ -726,6 +930,9 @@ function card(x) {
 const formOpen = x => events(x).some(e => e.k.startsWith("form") && isDate(e.a) && e.a <= TODAY && isDate(e.b) && e.b >= TODAY);
 const soon = x => events(x).some(e => isDate(e.a) && endOf(e) >= TODAY && days(sortDay(e)) <= 30);
 const whenOk = x => S.when === "open" ? formOpen(x) : S.when === "soon" ? soon(x) : true;
+// Idea 140 (flag f140, needs mental-health review): words of distress typed in the search box get the same safety reply
+// as Ask Dost. It uses DISTRESS, SAFE_REPLY and chatText from the chat code below (one copy of each). Nothing is stored or sent.
+const searchHelp = text => ddFlags.has("f140") && DISTRESS.test(String(text || "")) ? `<div class="week" id="qhelp" role="status" style="display:block"><p>${chatText({ content: SAFE_REPLY, safety: true })}</p></div>` : "";
 function viewExams() {
   const q = S.q.trim().toLowerCase(), qw = q.split(/\s+/).filter(Boolean); // every word must match, in any order
   const list = E.filter(x => (S.cat === "all" || x.c === S.cat || CATS[x.c][1] === S.cat)
@@ -737,7 +944,7 @@ function viewExams() {
   const wchip = (v, l) => `<button class="chip" data-when="${v}" aria-pressed="${S.when === v}">${l}</button>`;
   return `${myExams()}${weekStrip()}<div class="filters search"><input type="search" enterkeyhint="search" autocomplete="off" id="q" placeholder="Search exams, colleges or posts" value="${esc(S.q)}" aria-label="Search exams">
     <select id="cat" aria-label="Category"><option value="all">All categories</option><option value="admission">College admission</option><option value="job">Government jobs</option>${Object.entries(CATS).map(([k, v]) => `<option value="${k}">${esc(v[0])}</option>`).join("")}</select></div>
-    <div class="filters chips">${wchip("open","🟢 Form open now")}${wchip("soon","⏳ Next 30 days")}${mineChip()}${chip("all","All streams")}${chip("PCM","PCM")}${chip("PCB","PCB")}${chip("com","Commerce")}${chip("hum","Arts")}</div>
+    ${searchHelp(S.q)}<div class="filters chips">${wchip("open","🟢 Form open now")}${wchip("soon","⏳ Next 30 days")}${mineChip()}${chip("all","All streams")}${chip("PCM","PCM")}${chip("PCB","PCB")}${chip("com","Commerce")}${chip("hum","Arts")}</div>
     ${/salary|salaries|career|package|pay\b|placement|scope|future/.test(q) ? `<div class="week"><b>💼 Looking for pay and careers?</b><button class="btn" data-v="careers">Open Careers</button></div>` : ""}
     ${groups.length ? groups.map(c => `<h2 class="sec" data-cat="${c}">${esc(CATS[c][0])}</h2><div class="grid">${list.filter(x => x.c === c).map(card).join("")}</div>`).join("")
       : `<div class="empty"><p>${S.onlyMine && !S.follows.size ? "You haven't followed any exams yet. Tap <b>☆ Follow</b> on the exams you're taking and they'll show up here." : "No exams match these filters. Try fewer filters or a shorter search."}</p><button class="btn pri" data-clear="1">Show all exams</button></div>`}`;
@@ -785,7 +992,7 @@ function viewAdmin() {
   <div class="row"><button class="btn pri" id="copy">Copy updates.json</button><button class="btn" id="undo" ${ADMIN.list.length > ADMIN.base ? "" : "disabled"}>Remove last added</button></div>`;
 }
 const ADMIN = { list: [], base: 0, started: false, fed: false }; // fed: the published feed (or its saved copy) has loaded
-const adminJson = () => JSON.stringify({ updated: TODAY, updates: ADMIN.list }, null, 2);
+const adminJson = () => JSON.stringify({ updated: TODAY, updates: ADMIN.list, ...(S.rumours && S.rumours.length ? { rumours: S.rumours } : {}) }, null, 2);
 // The list is always the published feed + what was added here, so a copy never drops published updates
 // (Admin can be opened directly, before the feed has loaded).
 function adminSync() {
@@ -804,7 +1011,8 @@ function render() {
   document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-current", t.dataset.v === S.view));
   $("#admintab").hidden = !IS_ADMIN;
   if (S.view === "admin" && !ADMIN.started) { ADMIN.list = S.updates.map(u => ({...u})); ADMIN.base = ADMIN.list.length; ADMIN.started = true; }
-  $("#view").innerHTML = (S.view === "admin" ? "" : urgentBanner()) + (S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "careers" ? viewCareers() : S.view === "boards" ? viewBoards() : S.view === "admin" && IS_ADMIN ? viewAdmin() : viewExams());
+  $("#view").innerHTML = (S.view === "admin" ? "" : urgentBanner()) + (S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "careers" ? viewCareers() : S.view === "boards" ? viewBoards() + ddArea("study") : S.view === "guide" ? viewGuide() : S.view === "admin" && IS_ADMIN ? viewAdmin() : ddArea("examsTop") + viewExams());
+  ddAfterView();
   if ($("#cat")) $("#cat").value = S.cat;
   if (S.view === "admin" && IS_ADMIN) fillKeys();
   renderTicket();
@@ -886,9 +1094,11 @@ function viewCareers() {
 
 /* ---------- Class 12 board papers (data in boards/<subject>.js, built by exam-app/tools/make_boards.mjs) ----------
    Past CBSE papers sorted by chapter. Links go to the official PDFs on cbse.gov.in; we host no papers. */
-const BOARD_SUBJECTS = [["physics", "Physics", 1], ["chemistry", "Chemistry"], ["maths", "Mathematics"], ["biology", "Biology"], ["english", "English Core"],
-  ["accountancy", "Accountancy"], ["bst", "Business Studies"], ["economics", "Economics"], ["history", "History"], ["polsci", "Political Science"], ["geography", "Geography"]];
-const BRD = { sub: "physics", year: "avg", all: false, loading: {}, failed: {} };
+const BOARD_SUBJECTS = [["physics", "Physics", 1], ["chemistry", "Chemistry", 1], ["maths", "Mathematics", 1], ["biology", "Biology", 1], ["english", "English Core", 1],
+  ["accountancy", "Accountancy", 1], ["bst", "Business Studies", 1], ["economics", "Economics", 1], ["history", "History", 1], ["polsci", "Political Science", 1], ["geography", "Geography", 1]];
+// Opens on the last subject the student picked (if it's still live), else Physics.
+const bSaved = LS.get("ea-bsub", "physics");
+const BRD = { sub: BOARD_SUBJECTS.some(([id, , r]) => r && id === bSaved) ? bSaved : "physics", year: "avg", all: false, loading: {}, failed: {} };
 function loadBoard(id) {
   if (self.BOARDS && self.BOARDS[id]) return Promise.resolve(self.BOARDS[id]);
   return BRD.loading[id] || (BRD.loading[id] = new Promise((ok, no) => {
@@ -897,6 +1107,86 @@ function loadBoard(id) {
     sc.onload = () => self.BOARDS && self.BOARDS[id] ? (BRD.failed[id] = false, ok(self.BOARDS[id])) : fail();
     sc.onerror = fail; document.head.appendChild(sc);
   }));
+}
+/* Topic explanations in simple words (data in guides/<subject>.js, built by exam-app/tools/make_guides.mjs).
+   Loaded next to the board data; a subject with no guide file (404) just shows past questions. A failed load
+   (no file, or a dropped connection: a script tag can't tell which) is tried again after a minute or when back online. */
+const GD = { loading: {}, failed: {} }, gMaps = new WeakMap(), G_RETRY = 60000;
+const gFailedNow = id => !!GD.failed[id] && Date.now() - GD.failed[id] < G_RETRY;
+function loadGuide(id) {
+  if (self.GUIDES && self.GUIDES[id]) return Promise.resolve(self.GUIDES[id]);
+  return GD.loading[id] || (GD.loading[id] = new Promise((ok, no) => {
+    const sc = document.createElement("script"); sc.src = `guides/${id}.js`;
+    const fail = () => { GD.loading[id] = null; GD.failed[id] = Date.now(); sc.remove(); no(new Error("guide")); };
+    sc.onload = () => self.GUIDES && self.GUIDES[id] ? (GD.failed[id] = false, ok(self.GUIDES[id])) : fail();
+    sc.onerror = fail; document.head.appendChild(sc);
+  }));
+}
+const gOf = id => { const G = self.GUIDES && self.GUIDES[id]; return G && Array.isArray(G.topics) ? G : null; };
+// Position of a board topic in its guide (same chapter and name), or undefined.
+const gIdx = (G, key) => { let m = gMaps.get(G); if (!m) gMaps.set(G, m = new Map(G.topics.map((t, i) => [`${t.ch}|${t.name}`, i]))); return m.get(key); };
+const bHasCh = (B, ch) => ch ? B.chapters[ch] != null : B.q.some(r => !r[7]);
+const gLearnBtn = (B, G, key, name) => { const i = G ? gIdx(G, key) : undefined, ch = i == null ? 0 : G.topics[i].ch;
+  return i == null || !bHasCh(B, ch) ? "" : `<button class="chip glbtn" data-glearn="${ch}|${i}" aria-label="Learn: ${esc(name)}">Learn →</button>`; };
+const G_TYPE = { textbook: "Book", exemplar: "Exemplar", notes: "Notes", video: "Video", interactive: "Simulation", syllabus: "Syllabus", "sample-paper": "Sample paper", "marking-scheme": "Marking scheme", "question-bank": "Question bank" };
+const G_LANG = { hi: "Hindi", both: "English + Hindi" };
+const gTags = (src, tags) => `<span class="gtags">${src ? `<span class="gsrc">${esc(src)}</span>` : ""}${tags.filter(Boolean).map(t => `<span class="gtag${t === "⭐ Student favourite" ? " gfav" : ""}">${esc(t)}</span>`).join("")}</span>`;
+// Official (NCERT, CBSE) links first, then popular ones; only https links. A PDF is linked only when it is
+// official and on an NCERT or CBSE site (e.g. the NCERT chapter), and is marked "PDF" (the build checks this too).
+const gPdf = u => /\.pdf(?:[?#]|$)/i.test(u);
+const gGov = u => { try { return /(^|\.)(ncert\.nic\.in|cbseacademic\.nic\.in|cbse\.gov\.in|cbse\.nic\.in)$/i.test(new URL(u).hostname); } catch { return false; } };
+const gOk = r => !gPdf(r.url) || (r.pick === "official" && gGov(r.url));
+function gLinks(list) {
+  const L = (Array.isArray(list) ? list : []).filter(r => r && safeUrl(r.url) && gOk(r) && r.title).sort((a, b) => (b.pick === "official") - (a.pick === "official"));
+  return L.length ? `<ul class="glinks">${L.map(r => `<li><a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(r.title)} ↗</a>${gTags(r.source,
+    [r.pick === "official" ? "Official" : r.pick === "popular" ? "Popular" : "", G_TYPE[r.type] || "", gPdf(r.url) ? "PDF" : "", G_LANG[r.lang] || "", r.popular || ""])}</li>`).join("")}</ul>` : "";
+}
+function gBody(t) {
+  const v = t.video && safeUrl(t.video.url) && !gPdf(t.video.url) && t.video.title ? t.video : null, terms = t.terms || [], rem = t.remember || [], tl = gLinks(t.links);
+  return `${t.check ? `<p class="gchk">We're double-checking this explanation; read the NCERT chapter too.</p>` : ""}
+    ${terms.length ? `<h5>New words first</h5><dl class="gterms">${terms.map(x => `<div><dt>${esc(x.term)}</dt><dd>${esc(x.meaning)}</dd></div>`).join("")}</dl>` : ""}
+    <h5>In simple words</h5><p class="gexp">${esc(t.explain)}</p>
+    ${t.example ? `<h5>Example</h5><p class="gexm">${esc(t.example)}</p>` : ""}
+    ${rem.length ? `<h5>Remember for the exam</h5><ul class="grem">${rem.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+    ${v ? `<p class="gvid"><a class="btn" href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> <span>Watch: ${esc(v.title)} ↗</span></a>${gTags(v.source, [v.pick === "popular" || v.popular ? "⭐ Student favourite" : "", v.popular || ""])}</p>` : ""}
+    ${tl ? `<h5>Read and practise</h5>${tl}` : ""}`;
+}
+// "Learn these topics" for one chapter: most-asked topics first. Empty when the guide has none for it.
+function gBlock(B, G, ch) {
+  const st = new Map(B.topics.map(t => [`${t.ch}|${t.name}`, t]));
+  const list = G.topics.map((t, i) => [t, i, st.get(`${t.ch}|${t.name}`) || {}]).filter(([t]) => t.ch === ch && t.explain)
+    .sort((a, b) => (b[2].recent || 0) - (a[2].recent || 0) || (b[2].papers || 0) - (a[2].papers || 0) || a[1] - b[1]);
+  if (!list.length) return "";
+  const cl = gLinks((G.chapters || {})[ch]);
+  return `<h4 class="glh">📖 Learn these topics</h4>
+    ${list.map(([t, i, s]) => `<details class="gtop" data-gt="${i}"><summary><span>${esc(t.name)}</span><small class="bn">${s.recent ? `${s.recent}/${B.rankPapers} papers` : s.papers ? "older papers only" : "not asked yet"}</small></summary><div class="gbody">${gBody(t)}</div></details>`).join("")}
+    ${cl ? `<h4>Whole chapter</h4>${cl}` : ""}
+    <p class="meta">Explanations are short summaries in simple words to help you start. Always read the NCERT chapter.</p>
+    <h4 class="glh">📝 Past questions</h4>`;
+}
+// Fill an open chapter: explanations (when the guide is here) and past questions. Safe to call again.
+function bFill(d) {
+  const B = self.BOARDS && self.BOARDS[BRD.sub]; if (!B || !d) return;
+  const box = d.querySelector(":scope > .bqs"), gl = d.querySelector(":scope > .bgl"), G = gOf(BRD.sub);
+  if (gl && G && !gl.childElementCount) gl.innerHTML = gBlock(B, G, +d.dataset.bch);
+  if (box && !box.childElementCount) box.innerHTML = bQs(B, +d.dataset.bch);
+}
+// The guide arrived after the subject was drawn: add it in place (no re-render, so focus and scroll stay put).
+function gArrived(id) {
+  const B = self.BOARDS && self.BOARDS[id], G = gOf(id);
+  if (S.view !== "boards" || BRD.sub !== id || !B || !G) return;
+  document.querySelectorAll("#view details.bch[open]").forEach(bFill);
+  document.querySelectorAll("#view .btop li[data-tk]").forEach(li => { if (!li.querySelector("[data-glearn]")) li.insertAdjacentHTML("beforeend", gLearnBtn(B, G, li.dataset.tk, li.dataset.tn)); });
+  const n = document.querySelector("#view .gnew"); if (n) n.hidden = false;
+}
+// "Learn →" in the top topics: open that chapter and topic, and move focus to it.
+function gOpen(v) {
+  const [ch, i] = String(v).split("|").map(Number);
+  const d = Number.isInteger(ch) && document.querySelector(`#view details.bch[data-bch="${ch}"]`); if (!d) return;
+  d.open = true; bFill(d);
+  const g = Number.isInteger(i) && d.querySelector(`details.gtop[data-gt="${i}"]`);
+  if (!g) { d.scrollIntoView({ block: "start" }); return d.querySelector("summary").focus({ preventScroll: true }); }
+  g.open = true; g.scrollIntoView({ block: "start" }); g.querySelector("summary").focus({ preventScroll: true });
 }
 const bYears = B => Object.keys(B.years).map(Number).sort();
 const bAvg = (B, obj) => { const ys = bYears(B).filter(y => y >= B.rankFrom); return Math.round(ys.reduce((s, y) => s + (obj[y] || 0), 0) / ys.length * 10) / 10; };
@@ -912,17 +1202,34 @@ function bQs(B, ch) {
 // Re-render Boards but keep open chapter lists and keyboard focus.
 function bRender(focusSel) {
   const open = [...document.querySelectorAll("details.bch[open]")].map(d => d.dataset.bch);
+  // Open topic explanations come back too, but only on the same subject (their numbers differ per subject).
+  const same = BRD.shown === BRD.sub, gopen = same ? [...document.querySelectorAll("details.bch[open] details.gtop[open]")].map(g => [g.closest("details.bch").dataset.bch, g.dataset.gt]) : [];
   render();
-  open.forEach(ch => { const d = document.querySelector(`details.bch[data-bch="${ch}"]`); if (d) d.open = true; });
+  open.forEach(ch => { const d = document.querySelector(`details.bch[data-bch="${ch}"]`); if (d) { d.open = true; bFill(d); } });
+  gopen.forEach(([ch, i]) => { const g = document.querySelector(`details.bch[data-bch="${ch}"] details.gtop[data-gt="${i}"]`); if (g) g.open = true; });
   const f = focusSel && document.querySelector(focusSel); if (f) f.focus({ preventScroll: true });
+}
+// Background re-draw (new dates checked, back from a "Watch" tab, back online): keep the reader's place.
+// Focus goes back to the topic or chapter it was in (a link inside has no stable name), or the same chip.
+function bRefresh() {
+  const y = scrollY, a = document.activeElement, at = s => a && a.closest && a.closest(s);
+  const c = at("#view details.bch"), g = c && at("details.gtop"), k = at("#view [data-bsub],#view [data-byear],#view [data-ball]");
+  const sel = g ? `details.bch[data-bch="${c.dataset.bch}"] details.gtop[data-gt="${g.dataset.gt}"] > summary`
+    : c ? `details.bch[data-bch="${c.dataset.bch}"] > summary`
+    : k ? (k.dataset.bsub ? `[data-bsub="${k.dataset.bsub}"]` : k.dataset.byear ? `[data-byear="${k.dataset.byear}"]` : "[data-ball]") : "";
+  bRender(sel);
+  scrollTo(0, y);
 }
 function viewBoards() {
   const chips = `<div class="chips2 bsubs">${BOARD_SUBJECTS.map(([id, n, ready]) => ready
       ? `<button class="chip" data-bsub="${id}" aria-pressed="${BRD.sub === id}">${esc(n)}</button>`
       : `<button class="chip" disabled aria-disabled="true" title="Coming soon">${esc(n)} <small>soon</small></button>`).join("")}</div>`;
   const head = `<h2 class="sec">📚 Class 12 board papers</h2>
-    <p class="meta">Past CBSE board papers, sorted by chapter, so you can see where the marks really come from. More subjects are on the way.</p>${chips}`;
+    <p class="meta">Past CBSE board papers, sorted by chapter, so you can see where the marks really come from.</p>${chips}`;
   const id = BRD.sub, B = self.BOARDS && self.BOARDS[id];
+  // Topic explanations load next to the board data; after a failure, asked for again only after a minute.
+  if (!gOf(id) && !gFailedNow(id) && !GD.loading[id]) loadGuide(id).then(() => gArrived(id), () => {});
+  BRD.shown = B ? id : "";
   if (!B) {
     if (!BRD.failed[id]) loadBoard(id).then(() => S.view === "boards" && render(), () => S.view === "boards" && render());
     return head + (BRD.failed[id] ? `<div class="empty"><p>Couldn't load ${esc(id)} right now. Check your internet and open this tab again.</p></div>` : `<div class="empty"><p>Loading…</p></div>`);
@@ -938,10 +1245,11 @@ function viewBoards() {
   const chs = Object.keys(B.chapters).map(Number).sort((a, b) => a - b);
   const chAvg = ch => bVal(B, B.chAvg[String(ch)] || {});
   const loose = B.q.filter(r => !r[7]).length;
-  const f = B.files;
+  const f = B.files, G = gOf(id);
   return head + `
     <div class="week bnote"><b>${esc(B.board)} Class ${B.cls} ${esc(B.name)} (${esc(B.code)}), ${ys[0]}–${last}</b>
-      <span class="meta">From ${B.totalPapers} official papers (set 1 of each series, plus compartment papers); sets 2 and 3 differ. This shows past papers only. It is not a prediction, so study the full syllabus. Checked ${esc(B.checked)}.</span></div>
+      <span class="meta">From ${B.totalPapers} official papers (set 1 of each series${B.q.some(r => r[1]) ? ", plus compartment papers" : ""}); sets 2 and 3 differ. This shows past papers only. It is not a prediction, so study the full syllabus. Checked ${esc(B.checked)}.</span></div>
+    <p class="gnew"${G ? "" : " hidden"}><b>New:</b> tap a chapter, then a topic, for an easy explanation and a video.</p>
     <h3 class="bh">Where the marks come from</h3>
     <div class="chips2">${yc("avg", `Average ${from}–${last}`)}${ys.map(y => yc(y, y)).join("")}</div>
     ${BRD.year !== "avg" && (B.years[BRD.year] || {}).note ? `<p class="meta">${esc(B.years[BRD.year].note)}</p>` : ""}
@@ -951,12 +1259,12 @@ function viewBoards() {
       <p class="meta"><a href="${esc(B.syllabus.url)}" target="_blank" rel="noopener">${esc(B.syllabus.label)} ↗</a></p></details>
     <h3 class="bh">Topics that keep coming back</h3>
     <p class="meta">How many of the ${B.rankPapers} main papers from ${from}–${last} asked each topic, and its average marks per paper.</p>
-    <ol class="btop">${shown.map(t => `<li><span><b>${esc(t.name)}</b> <small>Ch ${t.ch} · ${esc(B.chapters[t.ch] || "")}</small></span><span class="bn">${t.recent}/${B.rankPapers} papers · ~${t.avg} marks</span></li>`).join("")}</ol>
+    <ol class="btop">${shown.map(t => `<li data-tk="${esc(`${t.ch}|${t.name}`)}" data-tn="${esc(t.name)}"><span><b>${esc(t.name)}</b> <small>Ch ${t.ch} · ${esc(B.chapters[t.ch] || "")}</small></span><span class="bn">${t.recent}/${B.rankPapers} papers · ~${t.avg} marks</span>${gLearnBtn(B, G, `${t.ch}|${t.name}`, t.name)}</li>`).join("")}</ol>
     ${top.length > 15 ? `<button class="btn" data-ball="1">${BRD.all ? "Show top 15" : `Show all ${top.length} topics`}</button>` : ""}
     <h3 class="bh">Chapters and past questions</h3>
     <p class="meta">${BRD.year === "avg" ? `Average marks per paper, ${from}–${last}` : `Marks in the ${BRD.year} main paper`}. Tap a chapter to see every question we found, newest first. Each line is a short summary; the full question is in the official paper.</p>
-    ${chs.map(ch => `<details class="syl bch" data-bch="${ch}"><summary><span>Ch ${ch}. ${esc(B.chapters[ch])}</span><span class="bn">~${chAvg(ch)} marks</span></summary><div class="bqs"></div></details>`).join("")}
-    ${loose ? `<details class="syl bch" data-bch="0"><summary><span>Not in a listed chapter</span><span class="bn">${loose} question${loose === 1 ? "" : "s"}</span></summary><div class="bqs"></div></details>` : ""}
+    ${chs.map(ch => `<details class="syl bch" data-bch="${ch}"><summary><span>Ch ${ch}. ${esc(B.chapters[ch])}</span><span class="bn">~${chAvg(ch)} marks</span></summary><div class="bgl"></div><div class="bqs"></div></details>`).join("")}
+    ${loose ? `<details class="syl bch" data-bch="0"><summary><span>Not in a listed chapter</span><span class="bn">${loose} question${loose === 1 ? "" : "s"}</span></summary><div class="bgl"></div><div class="bqs"></div></details>` : ""}
     <h3 class="bh">Official papers and marking schemes</h3>
     <p class="meta">These download ZIP files straight from cbse.gov.in. Or browse <a href="${esc(B.pages.qp)}" target="_blank" rel="noopener">all question papers ↗</a> and <a href="${esc(B.pages.ms)}" target="_blank" rel="noopener">marking schemes ↗</a>.</p>
     <ul class="bfiles">${ys.slice().reverse().map(y => { const x = f[y] || {}, a = (u, l) => u ? `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${l}</a>` : "";
@@ -965,9 +1273,22 @@ function viewBoards() {
 }
 document.addEventListener("toggle", ev => {
   const d = ev.target; if (!(d instanceof HTMLElement) || !d.matches || !d.matches("details.bch") || !d.open) return;
-  const box = d.querySelector(".bqs"), B = self.BOARDS && self.BOARDS[BRD.sub];
-  if (box && B && !box.childElementCount) box.innerHTML = bQs(B, +d.dataset.bch);
+  bFill(d);
 }, true);
+
+// From an exam's Past papers: close the sheet, open the Boards tab on that subject and chapter.
+function jumpToBoard(v) {
+  const [sub, ch] = v.split(":");
+  if (!BOARD_SUBJECTS.some(([id,,r]) => r && id === sub)) return;
+  BRD.sub = sub; BRD.year = "avg"; BRD.all = false; LS.set("ea-bsub", sub);
+  closeOv(); if (backPending) viewAfterBack = "boards"; else go("boards");
+  const t0 = Date.now(), tryOpen = () => {
+    const d = S.view === "boards" && document.querySelector(`details.bch[data-bch="${+ch}"]`);
+    if (d) { d.open = true; d.scrollIntoView({ block: "start" }); d.querySelector("summary").focus({ preventScroll: true }); }
+    else if (Date.now() - t0 < 4000) setTimeout(tryOpen, 80);
+  };
+  tryOpen();
+}
 
 /* ---------- AI counsellor chat (server: netlify/functions/chat.mjs; nothing is saved on the server) ---------- */
 const CHAT = { msgs: [], exam: "", busy: false, pushed: false, opener: null, openerSel: "", fromSheet: false, refocus: false };
@@ -989,46 +1310,148 @@ const chatUse = () => { const c = LS.get("ea-chatn", {}); LS.set("ea-chatn", { d
 const saveChat = () => { try { sessionStorage.setItem("ea-chat", JSON.stringify(CHAT.msgs.slice(-20))); } catch {} };
 // AI text is shown as text: escape everything, then allow only links to our own exams, bold and bullets.
 function chatText(m) {
-  let t = esc(m.content)
+  // Idea 130 (flag f130, needs counsellor review): Manodarpan (Ministry of Education; source ncert.nic.in/manodarpan.php) under the help reply.
+  const md = m.safety && ddFlags.has("f130") ? "\n\nParents and teachers can also call Manodarpan (Ministry of Education) on 8448440632." : "";
+  let t = esc(m.content + md)
     .replace(/\[([^\]\n]{1,80})\]\(#exam\/([a-z0-9]+)\)/g, (all, name, id) => byId[id] ? `<button class="clink" data-open="${id}">${name}</button>` : name)
     .replace(/\*\*([^*\n]{1,120})\*\*/g, "<b>$1</b>")
     .replace(/^\s*[-*•]\s+/gm, "• ")
     .replace(/\n/g, "<br>");
-  if (m.safety) t = t.replace("14416", `<a href="tel:14416">14416</a>`).replace(/\b112\b/, `<a href="tel:112">112</a>`);
+  if (m.safety || m.care) t = t.replace("14416", `<a href="tel:14416">14416</a>`).replace("8448440632", `<a href="tel:8448440632">8448440632</a>`).replace(/\b112\b/, `<a href="tel:112">112</a>`);
   return t;
+}
+
+/* ---------- Talk to Dost extras D1–D20 (design/DOST-FEATURES-PLAN.md). Everything here runs on the phone. ---------- */
+const DOST = { saved: [], lang: "auto", ctx: LS.get("ea-chatctx", true) !== false, showSaved: false };
+{ const s = LS.get("ea-chatsaved", []); DOST.saved = (Array.isArray(s) ? s : []).filter(v => v && typeof v.a === "string" && typeof v.q === "string").slice(-20);
+  const l = LS.get("ea-chatlang", "auto"); DOST.lang = ["auto", "en", "hi", "hing"].includes(l) ? l : "auto"; }
+const D_LANG = { auto: "Reply: Auto", en: "Reply: English", hi: "Reply: हिंदी", hing: "Reply: Hinglish" };
+// D20: personal details never go to the AI provider.
+const PII = [[/[\w.+-]+@[\w-]+\.[a-z]{2,}/i, "an email address"], [/(?:\+?91[\s-]?)?\b[6-9]\d{9}\b/, "a phone number"], [/\b\d{4}[\s-]?\d{4}[\s-]?\d{4}\b/, "an ID number (like Aadhaar)"]];
+const piiOf = t => (PII.find(([re]) => re.test(t)) || [])[1] || "";
+// D19 (flag "scam", needs fraud review): buying "leaked" papers or paid "guaranteed" seats.
+const SCAM = /(leak|leaked|लीक)[^.?!]{0,30}(paper|question|पेपर)|(paper|पेपर)[^.?!]{0,20}(leak|लीक)|\b(buy|kharid\w*|purchase)\b[^.?!]{0,25}\b(paper|seat)|\bseat\b[^.?!]{0,30}\b(guarantee\w*|pakki|confirm\w*)\b[^.?!]{0,30}\b(pay|money|lakh|paise|rupees?|₹)|management (quota|seat)[^.?!]{0,30}\b(agent|pay|lakh|money)/i;
+const SCAM_REPLY = "⚠️ Careful: this sounds like a common scam. No one can sell a real exam paper before the exam, and seats are given only through official counselling, never by paying an agent. Don't pay money or share an OTP. Check notices only on the exam's official website.";
+// D18 (flag "calm", needs mental-health review): everyday exam stress, not crisis words (those get SAFE_REPLY).
+const STRESS = /\b(stress|stressed|tension|tense|anxious|anxiety|nervous|scared|panic\w*|pressure|overwhelm\w*|demotivat\w*|ghabra\w*|tanav)\b|dar lag|तनाव|घबराहट|डर लग/i;
+const CARE = "💚 Feeling the pressure before exams is very common. Short breaks, enough sleep and talking to someone you trust really help. If it ever feels too heavy, Tele-MANAS on 14416 is free and open 24×7.";
+// D11: instant answers from the app's own data (no AI, works offline, doesn't use a question).
+const ALIAS = (() => {
+  const norm = s => " " + String(s).toLowerCase().replace(/[^a-z0-9ऀ-ॿ]+/g, " ").trim() + " ";
+  const first = {}; for (const x of E) { const w = x.n.toLowerCase().split(/[^a-z0-9]+/)[0]; if (w) first[w] = (first[w] || 0) + 1; }
+  return E.map(x => { const n = x.n.toLowerCase(), w = n.split(/[^a-z0-9]+/)[0];
+    return { x, keys: [...new Set([x.id, n, n.split(" (")[0], first[w] === 1 && w.length >= 4 ? w : ""].filter(k => k && k.length >= 3).map(norm))] }; });
+})();
+function examsIn(text) {
+  const t = " " + String(text).toLowerCase().replace(/[^a-z0-9ऀ-ॿ]+/g, " ").trim() + " ";
+  const hits = []; for (const { x, keys } of ALIAS) { const k = keys.filter(k => t.includes(k)).sort((a, b) => b.length - a.length)[0]; if (k) hits.push([x, k.length]); }
+  // Drop matches that are part of a longer match (e.g. "jee" inside "jee main").
+  return hits.sort((a, b) => b[1] - a[1]).map(h => h[0]);
+}
+const Q_DATE = /\b(when|next|date|dates|deadline|schedule|kab|tarikh|tareekh)\b|last date|तारीख|कब/i;
+const Q_ELIG = /eligib|qualif|who can (apply|give|take|sit)|kaun de sakta|age limit|योग्यता/i;
+const Q_SITE = /\b(website|site|link|portal)\b|वेबसाइट/i;
+const ST_W = { o: "official", r: "reported", e: "expected" };
+function localAnswer(text) {
+  if (text.length > 90 || /\b(vs|versus|or|better|compare|difference)\b|या/i.test(text)) return "";
+  const xs = examsIn(text); if (xs.length !== 1) return "";
+  const x = xs[0], kinds = [Q_DATE.test(text) && "date", Q_ELIG.test(text) && "elig", Q_SITE.test(text) && "site"].filter(Boolean);
+  if (kinds.length !== 1) return "";
+  const link = `[${x.n}](#exam/${x.id})`;
+  if (kinds[0] === "date") {
+    const up = upcoming(new Set([x.id])).slice(0, 4);
+    return up.length ? `Next dates for ${link}:\n${up.map(({ e }) => `- ${kindLabel(e.k)}: ${e.t} (${ST_W[e.s] || "expected"})`).join("\n")}\nFollow it to get a reminder before each one.`
+      : `${link} has no upcoming dates on file yet. Follow it and the app will show new dates as soon as they're announced.`;
+  }
+  if (kinds[0] === "elig") return `${link} eligibility: ${x.el}${x.ag ? `\n- Age: ${x.ag} years (approx.)` : ""}\n- Stream: ${x.st}\nCheck the official notice for the full rules.`;
+  return safeUrl(x.u) ? `The official website for ${link} is under Sources below. Apply and pay only there.` : `${link} has no single official website on file: it varies by state or body.`;
+}
+function dostStarters() {
+  const ids = [CHAT.exam, ...S.follows].filter((id, i, a) => id && byId[id] && a.indexOf(id) === i).slice(0, 2);
+  return [...ids.flatMap(id => [`When is the next ${byId[id].n} date?`, `Who is eligible for ${byId[id].n}?`]), ...CHAT_CHIPS].slice(0, 6);
+}
+const plainText = s => String(s).replace(/\[([^\]\n]{1,80})\]\(#exam\/[a-z0-9]+\)/g, "$1").replace(/\*\*/g, "");
+const linkedIds = m => [...new Set([...String(m.content).matchAll(/\(#exam\/([a-z0-9]+)\)/g)].map(r => r[1]))].filter(id => byId[id]);
+const isSaved = m => DOST.saved.some(s => s.a === m.content);
+function msgHtml(m, i, last) {
+  if (m.role === "user") return `<div class="cm me">${esc(m.content).replace(/\n/g, "<br>")}</div>`;
+  const plain = !m.sys && !m.safety && !m.care && !m.guard;
+  let h = chatText(m) + (plain ? chatSrc(m) : "");
+  if (m.local) h += `<p class="ctag">📋 From the app's own data, no AI. This didn't use a question.</p>`;
+  const acts = [];
+  if (TTS && !m.sys) acts.push(`<button type="button" class="btn say" data-say="${i}" aria-pressed="${SPK.say === i}">${SPK.say === i ? "⏹ Stop" : "🔊 Read aloud"}</button>`);
+  if (plain) acts.push(`<button type="button" class="btn cact" data-cshare="${i}">↗ Share</button>`,
+    `<button type="button" class="btn cact" data-csave="${i}" aria-pressed="${isSaved(m)}">${isSaved(m) ? "📌 Saved" : "📌 Save"}</button>`,
+    `<button type="button" class="btn cact" data-cwrong="${i}">⚑ Wrong?</button>`);
+  if (m.local) acts.push(`<button type="button" class="btn cact" data-cai="${i}">🤖 Ask the AI instead</button>`);
+  if (m.guard) acts.push(`<button type="button" class="btn cact" data-cforce="${i}">Ask Dost anyway</button>`);
+  if (acts.length) h += `<div class="cacts">${acts.join("")}</div>`;
+  if (last && plain) { // D2 + D8: next questions
+    const x = byId[linkedIds(m)[0]], next = x ? [`Next dates for ${x.n}`, `Eligibility for ${x.n}`] : [];
+    if (!m.local) next.push("Explain that more simply");
+    if (next.length) h += `<div class="chips2">${next.map(c => `<button class="chip" data-ask="${esc(c)}">${esc(c)}</button>`).join("")}</div>`;
+  }
+  return `<div class="cm ${m.sys ? "sys" : m.care ? "ai care" : m.guard ? "ai guard" : "ai"}">${h}</div>`;
+}
+function drawTools() {
+  const rate = { 0.8: "Slow", 1: "Normal", 1.2: "Fast" }[SPK.rate] || "Normal";
+  $("#ctools").innerHTML = `<button type="button" class="btn cact" id="clangr">${D_LANG[DOST.lang]}</button>
+    <label class="cctx"><input type="checkbox" id="cctx"${DOST.ctx ? " checked" : ""}> Use my followed exams</label>
+    <button type="button" class="btn cact" id="csaved" aria-pressed="${DOST.showSaved}">📌 Saved (${DOST.saved.length})</button>
+    <button type="button" class="btn cact" id="cnew">New chat</button>
+    ${TTS ? `<button type="button" class="btn cact" id="crate">Voice speed: ${rate}</button>` : ""}`;
+}
+function savedHtml() {
+  return `<p class="meta">Answers you saved stay on this phone only (up to 20).</p>` + (DOST.saved.length ? DOST.saved.map((s, k) =>
+    `<div class="cm ai"><p class="ctag">You asked: ${esc(s.q)}${isDate(s.at) ? ` · saved ${esc(fmt(s.at))}` : ""}</p>${chatText({ content: s.a })}<div class="cacts"><button type="button" class="btn cact" data-cunsave="${k}">Remove</button></div></div>`).reverse().join("")
+    : `<p class="meta">Nothing saved yet. Tap 📌 Save under an answer.</p>`) + `<div class="cacts"><button type="button" class="btn cact" id="cback">Back to chat</button></div>`;
 }
 // Under each answer: the official site and next-date status of the exams it linked (from our data, never from the AI).
 function chatSrc(m) {
   const ids = [...new Set([...String(m.content).matchAll(/\(#exam\/([a-z0-9]+)\)/g)].map(r => r[1]))].filter(id => byId[id]).slice(0, 3);
   if (!ids.length) return "";
   return `<div class="csrc"><b>Sources</b>${ids.map(id => { const x = byId[id], u = safeUrl(x.u), nx = nextOf(x);
-    return `<span>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.n)}: official site ↗</a>` : esc(x.n)}${nx ? ` · next ${esc(kindLabel(nx.e.k).toLowerCase())}: ${esc(nx.e.t)} ${stTag(nx.e.s)}` : ""}</span>`; }).join("")}</div>`;
+    const f = S.follows.has(id), ck = isDate(x.ck) ? ` · dates checked ${esc(fmt(x.ck))}` : "";
+    return `<span>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.n)}: official site ↗</a>` : esc(x.n)}${nx ? ` · next ${esc(kindLabel(nx.e.k).toLowerCase())}: ${esc(nx.e.t)} ${stTag(nx.e.s)}` : ""}${ck}<br><button type="button" class="btn cact" data-cfollow="${id}" aria-pressed="${f}">${f ? "★ Following" : "☆ Follow"}</button>${icsEvents(x).length ? `<button type="button" class="btn cact" data-ics="${id}">📅 Add to calendar</button>` : ""}</span>`; }).join("")}</div>`;
 }
-function drawChat() {
-  const box = $("#cmsgs");
-  box.innerHTML = (CHAT.msgs.length ? "" : `<p class="meta">Hi! I'm Dost 👋 Ask me about any exam on this site: dates, eligibility, colleges, fees, or the jobs and pay it can lead to.</p>
-      <div class="chips2">${CHAT_CHIPS.map(c => `<button class="chip" data-ask="${esc(c)}">${esc(c)}</button>`).join("")}</div>`)
-    + CHAT.msgs.map((m, i) => `<div class="cm ${m.role === "user" ? "me" : m.sys ? "sys" : "ai"}">${m.role === "user" ? esc(m.content).replace(/\n/g, "<br>") : chatText(m) + (m.sys || m.safety ? "" : chatSrc(m))}${TTS && m.role !== "user" && !m.sys ? `<br><button type="button" class="btn say" data-say="${i}" aria-pressed="${SPK.say === i}">${SPK.say === i ? "⏹ Stop" : "🔊 Read aloud"}</button>` : ""}</div>`).join("")
+function drawChat(keep) {
+  const box = $("#cmsgs"), top = box.scrollTop;
+  drawTools();
+  const lastAi = CHAT.msgs.map(m => m.role !== "user" && !m.sys).lastIndexOf(true);
+  const comp = [...S.follows].filter(id => byId[id]).slice(0, 2);
+  box.innerHTML = DOST.showSaved ? savedHtml() : (CHAT.msgs.length ? "" : `<p class="meta">Hi! I'm Dost 👋 Ask me about any exam on this site: dates, eligibility, colleges, fees, or the jobs and pay it can lead to.</p>
+      <div class="chips2">${dostStarters().map(c => `<button class="chip" data-ask="${esc(c)}">${esc(c)}</button>`).join("")}${comp.length === 2 ? `<button class="chip" data-cfill="Compare ${esc(byId[comp[0]].n)} and ${esc(byId[comp[1]].n)}: eligibility, dates and careers">⚖️ Compare my two exams</button>` : `<button class="chip" data-cfill="Compare ">⚖️ Compare two exams</button>`}</div>`)
+    + CHAT.msgs.map((m, i) => msgHtml(m, i, i === lastAi && i === CHAT.msgs.length - 1)).join("")
     + (CHAT.busy ? `<div class="cm ai typing" aria-label="Dost is typing">…</div>` : "");
-  box.scrollTop = box.scrollHeight;
+  box.scrollTop = keep ? top : DOST.showSaved ? 0 : box.scrollHeight;
   $("#cleft").textContent = `${Math.max(0, chatLeft())} of ${CHAT_LIMIT} questions left today on this phone. AI answers can be wrong: check the official site before deciding.`;
   $("#csend").disabled = CHAT.busy; // stays on offline, so sending explains that the counsellor needs internet
 }
 function chatSys(text, restore) { CHAT.msgs.push({ role: "assistant", content: text, sys: true }); if (restore) $("#cin").value = restore; }
-async function sendChat(text) {
+async function sendChat(text, opt = {}) {
   text = String(text || "").trim().slice(0, 500);
   if (!text || CHAT.busy) return;
-  $("#cin").value = "";
+  $("#cin").value = ""; countInput(); DOST.showSaved = false;
   // Distress first, so help numbers show even offline, after the daily limit or with the chat switched off. Not counted.
   if (DISTRESS.test(text)) { CHAT.msgs.push({ role: "user", content: text }, { role: "assistant", content: SAFE_REPLY, safety: true }); saveChat(); return drawChat(); }
+  const pii = piiOf(text); // D20: not sent; the text goes back in the box to edit
+  if (pii) { chatSys(`That looks like ${pii}. Dost doesn't need personal details: please remove it, then send again.`, text); return drawChat(); }
+  if (!opt.force && ddFlags.has("scam") && SCAM.test(text)) { CHAT.msgs.push({ role: "user", content: text }, { role: "assistant", content: SCAM_REPLY, guard: true, q: text }); saveChat(); return drawChat(); }
+  const local = opt.ai ? "" : localAnswer(text); // D11
+  if (local) { CHAT.msgs.push({ role: "user", content: text }, { role: "assistant", content: local, local: true, q: text }); saveChat(); return drawChat(); }
   if (!navigator.onLine) { chatSys("You're offline. The counsellor needs internet. Exam dates and careers info still work.", text); return drawChat(); }
   if (chatLeft() <= 0) { chatSys("You've used today's questions on this phone. Come back tomorrow, or browse the Careers tab.", text); return drawChat(); }
   CHAT.msgs.push({ role: "user", content: text }); CHAT.busy = true; drawChat();
   try {
-    const history = CHAT.msgs.filter(m => !m.sys).slice(-6).map(({ role, content }) => ({ role, content }));
-    const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: history, exam: CHAT.exam }) });
+    // Only real conversation goes to the AI: not system notes, guard or care cards. Local answers go as context.
+    const history = CHAT.msgs.filter(m => !m.sys && !m.guard && !m.care).slice(-6).map(({ role, content }) => ({ role, content }));
+    const extra = {}; // D7 reply language; D12 ids of followed exams only (no personal data)
+    if (DOST.lang !== "auto") extra.lang = DOST.lang;
+    if (DOST.ctx && S.follows.size) extra.mine = [...S.follows].filter(id => byId[id]).slice(0, 5);
+    const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: history, exam: CHAT.exam, ...extra }) });
     const j = await r.json().catch(() => ({}));
-    if (j.reply) { if (!j.safety) chatUse(); CHAT.msgs.push({ role: "assistant", content: String(j.reply), safety: !!j.safety }); }
+    if (j.reply) { if (!j.safety) chatUse(); CHAT.msgs.push({ role: "assistant", content: String(j.reply), safety: !!j.safety });
+      if (!j.safety && ddFlags.has("calm") && STRESS.test(text)) CHAT.msgs.push({ role: "assistant", content: CARE, care: true }); } // D18
     else { CHAT.msgs.pop(); chatSys(CHAT_ERR[j.error] || CHAT_ERR.busy, text); }
   } catch { CHAT.msgs.pop(); chatSys("Couldn't reach the counsellor. Check your internet and try again.", text); }
   CHAT.busy = false; saveChat(); drawChat();
@@ -1044,11 +1467,12 @@ function openChat(exam, fromRoute, fromSheet) {
   if (CHAT.exam && !$("#cin").value) $("#cin").value = `About ${byId[CHAT.exam].n}: `;
   drawChat(); voiceButton(); micSetup();
   if (matchMedia("(pointer:fine)").matches || CHAT.exam) $("#cin").focus({ preventScroll: true });
+  else $("#chatt").focus({ preventScroll: true }); // touch: move focus into the chat (screen readers follow) without popping up the keyboard
 }
 function closeChat(fromRoute) {
   if (!$("#chatov").classList.contains("show")) return;
   $("#chatov").classList.remove("show"); document.body.classList.remove("lock");
-  stopSay(); micStop(); vStat("");
+  talkStop(); stopSay(); micStop(); vStat("");
   CHAT.refocus = true; // done after the route settles (going back redraws the list): see the hashchange listener
   if (fromRoute) { CHAT.pushed = false; return; }
   if (location.hash === "#chat") {
@@ -1067,13 +1491,58 @@ function chatRefocus() {
 }
 addEventListener("online", () => $("#chatov").classList.contains("show") && drawChat());
 addEventListener("offline", () => $("#chatov").classList.contains("show") && drawChat());
-document.addEventListener("submit", ev => { if (ev.target.id === "cform") { ev.preventDefault(); micStop(); vStat(""); sendChat($("#cin").value); } });
+// D15: length counter near the 500-character limit.
+function countInput() { const n = $("#cin").value.length, c = $("#ccount"); c.hidden = n < 400; c.textContent = n >= 400 ? `${n} / 500 characters` : ""; }
+$("#cin").addEventListener("input", countInput);
+$("#chatov").addEventListener("change", ev => { if (ev.target.id === "cctx") { DOST.ctx = ev.target.checked; LS.set("ea-chatctx", DOST.ctx); } }); // D12
+// Chat extras: answer actions and the tools row. Focus goes back to the same control after a redraw.
+document.addEventListener("click", async ev => {
+  const b = ev.target.closest && ev.target.closest("#chatov button");
+  if (!b || CHAT.busy) return;
+  const d = b.dataset, again = sel => { const el = sel && document.querySelector(sel); if (el) el.focus({ preventScroll: true }); };
+  const m = (k => CHAT.msgs[+k])(d.cshare ?? d.csave ?? d.cwrong ?? d.cai ?? d.cforce);
+  if (b.id === "clangr") { const o = ["auto", "en", "hi", "hing"]; DOST.lang = o[(o.indexOf(DOST.lang) + 1) % o.length]; LS.set("ea-chatlang", DOST.lang); drawTools(); again("#clangr"); return toast(`Dost will reply in: ${D_LANG[DOST.lang].slice(7)}`); }
+  if (b.id === "crate") { const o = [0.8, 1, 1.2]; SPK.rate = o[(o.indexOf(SPK.rate) + 1) % o.length]; LS.set("ea-vrate", SPK.rate); drawTools(); return again("#crate"); }
+  if (b.id === "csaved" || b.id === "cback") { DOST.showSaved = b.id === "csaved" && !DOST.showSaved; stopSay(); drawChat(); return again(DOST.showSaved ? "#cback" : "#csaved"); }
+  if (b.id === "cnew") { talkStop(); stopSay(); CHAT.msgs = []; DOST.showSaved = false; saveChat(); drawChat(); $("#cin").focus({ preventScroll: true }); return toast("Started a new chat."); }
+  if (d.cfill) { DOST.showSaved = false; drawChat(); const i = $("#cin"); i.value = d.cfill; countInput(); i.focus(); i.setSelectionRange(i.value.length, i.value.length); return; }
+  if (d.cfollow) {
+    const id = d.cfollow, on = !S.follows.has(id); if (!byId[id]) return;
+    on ? S.follows.add(id) : S.follows.delete(id); save(); render(); drawChat(true); again(`#cmsgs [data-cfollow="${CSS.escape(id)}"]`);
+    return toast(on ? `Following ${byId[id].n} ⭐ Reminders show up before every deadline.` : `Stopped following ${byId[id].n}.`);
+  }
+  if (d.cunsave) { DOST.saved.splice(+d.cunsave, 1); LS.set("ea-chatsaved", DOST.saved); drawChat(true); return again("#csaved"); }
+  if (!m) return;
+  const i = CHAT.msgs.indexOf(m);
+  if (d.cshare !== undefined) { // D5
+    const text = `${plainText(m.content)}\n\n(AI answer from Deadline Dost: check the official website before deciding.) https://deadlinedost.netlify.app/`;
+    try { if (navigator.share) return await navigator.share({ text }); await navigator.clipboard.writeText(text); toast("Answer copied. Paste it anywhere."); }
+    catch (e) { if (e && e.name !== "AbortError") toast("Couldn't share. Long-press the answer to copy it."); }
+    return;
+  }
+  if (d.csave !== undefined) { // D13
+    const k = DOST.saved.findIndex(s => s.a === m.content);
+    if (k >= 0) DOST.saved.splice(k, 1);
+    else { const q = [...CHAT.msgs.slice(0, i)].reverse().find(x => x.role === "user"); DOST.saved.push({ q: q ? q.content.slice(0, 200) : "", a: m.content.slice(0, 3000), at: TODAY }); if (DOST.saved.length > 20) DOST.saved.shift(); }
+    LS.set("ea-chatsaved", DOST.saved); drawChat(true); again(`#cmsgs [data-csave="${i}"]`);
+    return toast(k >= 0 ? "Removed from saved answers." : "Saved on this phone. Find it under 📌 Saved.");
+  }
+  if (d.cwrong !== undefined) { // D6
+    chatSys("Thanks for checking. AI answers can be wrong: confirm on the official website under Sources. If a date in the app itself is wrong, message us on Instagram @deadline__dost with a link to the notice.");
+    saveChat(); return drawChat();
+  }
+  if (d.cai !== undefined || d.cforce !== undefined) { // D11 "Ask the AI instead", D19 "Ask Dost anyway"
+    const q = m.q || ""; CHAT.msgs.splice(i - 1, 2); saveChat();
+    return sendChat(q, d.cai !== undefined ? { ai: true } : { force: true, ai: true });
+  }
+});
+document.addEventListener("submit", ev => { if (ev.target.id === "cform") { ev.preventDefault(); if (TALK.on) talkStop(); micStop(); vStat(""); sendChat($("#cin").value); } });
 
 /* ---------- voice typing & read aloud (the browser's own speech features; nothing goes to our server) ----------
    Voice typing only fills the box: the student checks the text and taps Send. Hidden where the browser lacks it. */
 const SR = self.SpeechRecognition || self.webkitSpeechRecognition;
 const TTS = "speechSynthesis" in self && typeof self.SpeechSynthesisUtterance === "function";
-const SPK = { rec: null, on: false, lang: LS.get("ea-vlang", "en-IN") === "hi-IN" ? "hi-IN" : "en-IN", base: "", say: -1, tok: 0 };
+const SPK = { rec: null, on: false, lang: LS.get("ea-vlang", "en-IN") === "hi-IN" ? "hi-IN" : "en-IN", base: "", say: -1, tok: 0, rate: [0.8, 1, 1.2].includes(LS.get("ea-vrate", 1)) ? LS.get("ea-vrate", 1) : 1 }; // D9 rate
 const V_LISTEN = "Listening… speak now. Check the text, then tap Send.";
 function vStat(t) { const p = $("#vstat"); if (!p) return; p.textContent = t || ""; p.hidden = !t; }
 function micSetup() {
@@ -1124,119 +1593,112 @@ function sayBtns() {
   document.querySelectorAll("#cmsgs [data-say]").forEach(b => { const on = +b.dataset.say === SPK.say; b.setAttribute("aria-pressed", String(on)); b.textContent = on ? "⏹ Stop" : "🔊 Read aloud"; });
 }
 function stopSay() { if (!TTS) return; SPK.tok++; SPK.say = -1; try { speechSynthesis.cancel(); } catch {} sayBtns(); }
-function say(i) {
+function say(i, done) {
   const m = CHAT.msgs[i];
   if (!TTS || !m) return;
-  if (SPK.say === i) return stopSay();
+  if (SPK.say === i && !done) return stopSay();
   stopSay(); micStop();
   const text = sayText(m.content), lang = /[ऀ-ॿ]/.test(text) ? "hi-IN" : "en-IN", v = pickVoice(lang), tok = SPK.tok;
   // Short pieces: some browsers cut off a long single utterance.
   const parts = text.split(/(?<=[.!?।])\s+/).flatMap(p => p.length > 220 ? p.match(/.{1,220}(\s|$)/g) : [p]).map(p => p.trim()).filter(Boolean);
-  if (!parts.length) return;
+  if (!parts.length) { if (done) done(); return; }
   let left = parts.length;
   SPK.say = i; sayBtns();
   for (const p of parts) {
-    const u = new SpeechSynthesisUtterance(p); u.lang = lang; if (v) u.voice = v;
-    u.onend = u.onerror = () => { if (--left <= 0 && SPK.tok === tok) { SPK.say = -1; sayBtns(); } };
+    const u = new SpeechSynthesisUtterance(p); u.lang = lang; u.rate = SPK.rate; if (v) u.voice = v;
+    u.onend = u.onerror = () => { if (--left <= 0 && SPK.tok === tok) { SPK.say = -1; sayBtns(); if (done) done(); } };
     speechSynthesis.speak(u);
   }
 }
 document.addEventListener("click", ev => {
   const b = ev.target.closest && ev.target.closest("#cmic,#clang,[data-say]");
   if (!b) return;
+  if (TALK.on) talkStop();
   if (b.id === "cmic") return SPK.on ? micStop() : micStart();
   if (b.id === "clang") { micStop(); SPK.lang = SPK.lang === "hi-IN" ? "en-IN" : "hi-IN"; LS.set("ea-vlang", SPK.lang); micSetup(); return vStat(SPK.lang === "hi-IN" ? "Voice typing: Hindi" : "Voice typing: English"); }
   say(+b.dataset.say);
 });
-document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") { stopSay(); micStop(); } });
-addEventListener("pagehide", () => { stopSay(); micStop(); });
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") { talkStop(); stopSay(); micStop(); } });
+addEventListener("pagehide", () => { talkStop(); stopSay(); micStop(); });
 
-/* ---------- paid voice counsellor (server: netlify/functions/voice.mjs; payment on Razorpay's own page) ----------
-   !! Consent wording below is a placeholder: it needs the lawyer's review before VOICE_ENABLED is turned on. */
-const VOICE = { info: null, loading: null, polling: false }; // info: null = not asked yet, false = off (asked once per page load)
-const voiceSaved = () => { const v = LS.get("ea-voice", null); return v && /^plink_[A-Za-z0-9]{6,40}$/.test(v.link || "") && Date.now() - (v.at || 0) < 3 * 864e5 ? v : null; };
-async function voiceInfo() {
-  if (VOICE.info !== null) return VOICE.info;
-  VOICE.loading = VOICE.loading || fetch("/api/voice/info", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
-  const j = await VOICE.loading; VOICE.loading = null;
-  // free: null = the voice agent can't be reached (offline), 0 = someone is on a call
-  if (j) VOICE.info = j.enabled ? { price: Math.round(+j.price) || 0, minutes: Math.round(+j.minutes) || 0, free: j.free === null ? null : +j.free || 0 } : false;
-  return VOICE.info || null;
+/* ---------- free voice chat with Dost (the browser's own speech features + the same free AI as the typed chat: /api/chat) ----------
+   Hands-free: listen → send → read the answer aloud → listen again, until Stop. Each spoken question counts toward the
+   daily limit like a typed one. Nothing is recorded on our server; in Chrome, Google turns speech into text. */
+const TALK = { on: false, rec: null, tok: 0 };
+function voiceButton() {
+  const btn = $("#vopen");
+  btn.hidden = !(SR && TTS);
+  btn.textContent = TALK.on ? "⏹ Stop voice chat" : "🎙 Talk to Dost by voice · free";
+  btn.setAttribute("aria-pressed", String(TALK.on));
 }
-async function voiceButton() {
-  const i = await voiceInfo(), btn = $("#vopen");
-  if (VOICE.info) VOICE.info = null; // ask again next time: free slots change
-  btn.hidden = !(i && i.price > 0) && !voiceSaved();
-  btn.textContent = voiceSaved() ? "🎙 Your paid voice call" : i ? `🎙 Talk to a counsellor by voice · ₹${i.price} · ${i.minutes} min` : "";
-}
+{ const h = $("#hvoice"); if (h) h.hidden = !(SR && TTS); }
 function voiceShow(html) { const v = $("#vbox"); v.innerHTML = html; v.hidden = !html; }
+const talkStat = (t, live) => voiceShow(`<p>${t}</p>${live ? `<p class="meta">${esc(live)}</p>` : ""}<div class="vrow"><button class="btn" data-vstop="1">Stop</button></div>`);
 function voiceOffer() {
-  const i = VOICE.info; if (!i) return;
-  if (i.free === null) return voiceShow(`<p>The voice counsellor is offline right now. Please try again later.</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`);
-  if (!i.free) return voiceShow(`<p>Someone is talking to the voice counsellor right now. Please try again in a few minutes.</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`);
-  voiceShow(`<p><b>🎙 Voice counsellor: ₹${i.price} for ${i.minutes} minutes</b></p>
-    <p class="meta">You talk to an AI voice in your browser, not a human. Payment is on Razorpay's secure page. We don't keep a recording or transcript of the call. If the call fails in the first 2 minutes because of a problem on our side, you can ask for a refund.</p>
-    <label><input type="checkbox" id="vc1"> <span>I understand this is an AI voice, not a certified counsellor, and I won't share my name, phone number or marks.</span></label>
-    <label><input type="checkbox" id="vc2"> <span>I am 18 or older, or my parent or guardian has agreed to this payment and call.</span></label>
-    <div class="vrow"><button class="btn pri" id="vpay" disabled>Pay ₹${i.price}</button><button class="btn" data-vclose="1">Cancel</button></div>`);
+  voiceShow(`<p><b>🎙 Talk to Dost by voice: free</b></p>
+    <p class="meta">You talk to an AI in your browser, not a human counsellor. Ask a question, Dost answers out loud, then listens for your next one. Your browser turns your voice into text (in Chrome, Google does this); Deadline Dost doesn't record it. Please don't say your name, phone number or marks. AI answers can be wrong: check the official site before deciding.</p>
+    <div class="vrow"><button class="btn pri" data-vstart="1">Start talking</button><button class="btn" data-vclose="1">Cancel</button></div>`);
 }
-async function voicePay() {
-  if (!$("#vc1")?.checked || !$("#vc2")?.checked) return;
-  $("#vpay").disabled = true; $("#vpay").textContent = "Opening Razorpay…";
-  try {
-    const r = await fetch("/api/voice/order", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ consent: true, guardian: true }) });
-    const j = await r.json().catch(() => ({}));
-    if (j.pay && /^https:\/\/(rzp\.io|([a-z0-9-]+\.)*razorpay\.com)\//.test(j.pay)) {
-      // Saved before leaving, so a closed tab can still find the call: the 🎙 button then confirms this payment.
-      if (/^plink_[A-Za-z0-9]{6,40}$/.test(j.link || "")) LS.set("ea-voice", { link: j.link, at: Date.now() });
-      return location.assign(j.pay);
-    }
-    voiceShow(`<p>${j.error === "busy" ? "The voice counsellor is busy right now. Please try again in a few minutes." : j.error === "limit" || j.error === "resting" ? "Voice calls are full for today. Please try again tomorrow." : "Couldn't start the payment. Please try again."}</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`);
-  } catch { voiceShow(`<p>Couldn't reach the server. Check your internet and try again.</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`); }
-}
-const VOICE_ERR = {
-  used: "This payment's call has already been used. If it ended early because of a problem, message us on Instagram (@deadline__dost) with the time of the call.",
-  expired: "This payment link expired before payment finished. No money was taken for it.",
-  bad: "We couldn't match this payment. If money was taken, message us on Instagram (@deadline__dost) with the time of payment.",
-  old: "This payment is more than 3 days old. If you didn't get your call, message us on Instagram (@deadline__dost) with the time of payment.",
-};
-async function voiceConfirm() {
-  const v = voiceSaved(); if (!v || VOICE.polling) return;
-  VOICE.polling = true; voiceShow(`<p>Confirming your payment with Razorpay…</p>`);
-  let msg = "", pending = false; // pending: the last answer was "not paid yet"
-  for (let n = 0; n < 12; n++) {
-    try {
-      const r = await fetch("/api/voice/session", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ link: v.link }) });
-      const j = await r.json().catch(() => ({}));
-      if (j.url && /^https:\/\//.test(j.url)) {
-        VOICE.polling = false;
-        return voiceShow(`<p><b>Payment received ✓</b> Your ${Math.round(+j.minutes) || ""} minute call is ready. It opens on a new page and asks for your microphone. If the line is busy, wait a minute and tap the button again.</p>
-          <div class="vrow"><a class="btn pri" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Start your call</a><button class="btn" data-vclose="1">Close</button></div>`);
-      }
-      if (VOICE_ERR[j.error]) { if (j.error !== "bad") LS.set("ea-voice", null); msg = VOICE_ERR[j.error]; pending = false; break; }
-      pending = j.error === "pending";
-      // Payment Links expire after 20 minutes: still unpaid 25 minutes after it was made, it was never paid. Forget it.
-      if (pending && Date.now() - (v.at || 0) > 25 * 60e3) { LS.set("ea-voice", null); msg = "This payment link has expired without a confirmed payment. If money was taken from your account, message us on Instagram (@deadline__dost) with the time of payment."; break; }
-      msg = pending ? "" : "The voice counsellor can't be reached right now. Your payment is safe: tap Try again in a minute.";
-      if (!pending && n >= 2) break;
-    } catch { pending = false; msg = "Couldn't reach the server. Check your internet, then tap Try again."; }
-    await new Promise(ok => setTimeout(ok, 3000));
-  }
-  VOICE.polling = false;
-  voiceShow(`<p>${msg || "Razorpay hasn't confirmed the payment yet. If you paid, tap Try again in a minute. If you didn't finish paying, tap Pay again."}</p>
-    <div class="vrow">${voiceSaved() ? `<button class="btn pri" data-vretry="1">Try again</button>` : ""}${pending ? `<button class="btn" data-vnew="1">Pay again</button>` : ""}<button class="btn" data-vclose="1">Close</button></div>`);
+function talkStop(msg) {
+  const was = TALK.on;
+  TALK.on = false; TALK.tok++;
+  if (TALK.rec) { try { TALK.rec.abort(); } catch {} TALK.rec = null; }
+  if (was) stopSay();
   voiceButton();
+  if (was || msg) voiceShow(msg ? `<p>${msg}</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>` : "");
 }
-document.addEventListener("change", ev => { if (ev.target.id === "vc1" || ev.target.id === "vc2") $("#vpay").disabled = !($("#vc1").checked && $("#vc2").checked); });
-// Back from Razorpay: ?voice=back&razorpay_payment_link_id=plink_... (this may open in a new tab; we only trust the server's check)
-{
-  const q = new URLSearchParams(location.search), link = q.get("razorpay_payment_link_id") || "";
-  if (q.get("voice") === "back") {
-    const old = voiceSaved(); // keep when the link was made: it expires 20 minutes after that, not after this return
-    if (/^plink_[A-Za-z0-9]{6,40}$/.test(link)) LS.set("ea-voice", { link, at: old && old.link === link ? old.at : Date.now() });
-    history.replaceState(null, "", location.pathname + "#chat");
-    if (voiceSaved()) setTimeout(() => voiceConfirm(), 0);
-  }
+function talkStart() {
+  if (!SR || !TTS) return;
+  if (!navigator.onLine) return talkStop("Voice chat needs internet. You can type instead.");
+  if (chatLeft() <= 0) return talkStop("You've used today's questions on this phone. Come back tomorrow, or browse the Careers tab.");
+  micStop(); stopSay(); vStat("");
+  // Some phones only allow speech after a tap: a silent line now, while we still have the tap.
+  try { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; speechSynthesis.speak(u); } catch {}
+  TALK.on = true; voiceButton(); talkListen();
+}
+function talkListen() {
+  if (!TALK.on) return;
+  const tok = TALK.tok;
+  let r, heard = "";
+  try { r = new SR(); } catch { return talkStop("Voice chat isn't available in this browser. You can type instead."); }
+  r.lang = SPK.lang; r.interimResults = true; r.continuous = false; r.maxAlternatives = 1;
+  r.onresult = e => { heard = ""; for (let i = 0; i < e.results.length; i++) heard += e.results[i][0].transcript; if (TALK.tok === tok) talkStat("🎙 Listening…", heard); };
+  r.onerror = e => {
+    if (TALK.tok !== tok) return;
+    const m = {
+      "not-allowed": "Microphone is blocked. Allow it in your browser settings, or type instead.",
+      "service-not-allowed": "Voice is turned off in this browser. You can type instead.",
+      "audio-capture": "No microphone found. You can type instead.",
+      network: "Voice chat needs internet. You can type instead.",
+      "no-speech": "Didn't hear anything, so voice chat stopped. Tap 🎙 to talk again.",
+      aborted: ""
+    }[e.error];
+    talkStop(m ?? "Voice chat stopped. Tap 🎙 to talk again.");
+  };
+  r.onend = async () => {
+    if (TALK.tok !== tok || !TALK.on) return;
+    TALK.rec = null;
+    const text = heard.trim().slice(0, 500);
+    if (/^(stop|stop it|bas|bas karo|ruko|band karo|बस|रुको|बंद करो)[\s.!।]*$/i.test(text)) return talkStop("Voice chat stopped."); // D10: no question used
+    if (!text) return talkStop("Didn't hear anything, so voice chat stopped. Tap 🎙 to talk again.");
+    talkStat("💭 Dost is thinking…", text);
+    const n = CHAT.msgs.length;
+    await sendChat(text);
+    if (TALK.tok !== tok || !TALK.on) return;
+    let i = CHAT.msgs.length - 1; if (CHAT.msgs[i]?.care && i > n) i--; // read the answer, not the care card after it
+    const m = CHAT.msgs[i];
+    if (CHAT.msgs.length <= n || !m || m.role === "user") return talkStop("Voice chat stopped. Tap 🎙 to talk again.");
+    if (m.sys) { $("#cin").value = ""; return talkStop(esc(m.content)); } // offline, daily limit, server busy: say why and stop
+    talkStat("🔊 Dost is answering… tap Stop to interrupt.");
+    say(i, () => {
+      if (TALK.tok !== tok || !TALK.on) return;
+      if (m.safety) return talkStop("Please call one of the numbers in the chat. You are not alone.");
+      if (chatLeft() <= 0) return talkStop("You've used today's questions on this phone. Come back tomorrow.");
+      talkListen();
+    });
+  };
+  try { r.start(); } catch { return talkStop("Couldn't start the microphone. You can type instead."); }
+  TALK.rec = r; talkStat("🎙 Listening… ask your question.");
 }
 
 /* ---------- syllabus & exam pattern (data in syllabus.js) ---------- */
@@ -1256,7 +1718,7 @@ function sylHtml(x) {
       ${url ? `<p><a href="${esc(url)}" target="_blank" rel="noopener">${s.doc ? "Official syllabus / bulletin ↗" : "Official website ↗"}</a></p>` : ""}
       <p class="meta">Summary from the ${esc(s.year || "latest")} cycle ${stTag(s.status)}. Always check the latest official bulletin.</p>`;
   }
-  return `<details class="syl"><summary>📚 Syllabus &amp; exam pattern</summary>${body}</details>`;
+  return `<details class="syl sy"><summary>📚 Syllabus &amp; exam pattern</summary>${body}</details>`;
 }
 
 /* ---------- previous cut-offs (data in cutoffs.js, loaded when an exam is first opened) ---------- */
@@ -1298,6 +1760,73 @@ function fillCut(id) { // cutoffs.js arrived after the sheet was drawn
   const s = $("#sheet .cutslot");
   if (s && shownExam === id && byId[id] && !s.firstElementChild) s.innerHTML = cutBody(byId[id]);
 }
+
+/* ---------- past entrance-exam papers (data in papers/<id>.js, built by exam-app/tools/make_papers.mjs) ----------
+   Only exams listed here get the section; its file loads when the section is first opened. We host no papers. */
+const PAPER_EXAMS = { jeeadv: "2021–2026", jeemain: "2025–2026", wbjee: "2022–2026", nest: "2021–2026", nda: "2025–2026", cmi: "2021–2025", acet: "2021–2026", cafnd: "2024–2026", uceed: "2021–2026", jeep2: "2025" };
+const PAP = { id: "", year: "avg", all: false, loading: {} };
+function loadPapers(id) {
+  if (self.PAPERS && self.PAPERS[id]) return Promise.resolve(self.PAPERS[id]);
+  return PAP.loading[id] || (PAP.loading[id] = new Promise((ok, no) => {
+    const sc = document.createElement("script"); sc.src = `papers/${id}.js`;
+    const fail = () => { PAP.loading[id] = null; sc.remove(); no(new Error("papers")); };
+    sc.onload = () => self.PAPERS && self.PAPERS[id] ? ok(self.PAPERS[id]) : fail();
+    sc.onerror = fail; document.head.appendChild(sc);
+  }));
+}
+const papHtml = x => PAPER_EXAMS[x.id] ? `<details class="syl pap" data-pap="${x.id}"><summary>📝 Past papers <small>${PAPER_EXAMS[x.id]}</small></summary><div class="papb"><p class="meta">Loading…</p></div></details>` : "";
+// Average per paper: each year's per-paper average, then the mean of those years.
+// Years in which a subject was set (CA Foundation Papers 3-4 are not in every sitting we have).
+const pYrs = (P, sub) => { const s = P.subjects.find(x => x.name === sub); const ys = s && s.of ? P.years.filter(y => s.of[y] > 0) : P.years; return ys.length ? ys : P.years; };
+const pVal = (P, obj, sub) => { obj = obj || {}; if (PAP.year !== "avg") return obj[PAP.year] || 0; const ys = pYrs(P, sub); return Math.round(ys.reduce((s, y) => s + (obj[y] || 0), 0) / ys.length * 10) / 10; };
+function papBody(P) {
+  const yc = (v, l) => `<button class="chip" data-pyear="${v}" aria-pressed="${String(PAP.year) === String(v)}">${l}</button>`;
+  const subs = P.subjects.map(s => ({ ...s, v: pVal(P, s.avg, s.name), m: Math.round(pVal(P, s.of, s.name)) })), mx = Math.max(...subs.map(s => s.v), 1);
+  const top = P.topics.filter(t => t.papers > 1).sort((a, b) => b.papers - a.papers || b.avg - a.avg), shown = PAP.all ? top : top.slice(0, 12);
+  const tN = Object.values(P.typeN).reduce((a, b) => a + b, 0);
+  const chs = Object.keys(P.chapters);
+  const first = P.years[0], last = P.years[P.years.length - 1];
+  const bySub = P.subjects.map(s => { const list = chs.filter(k => P.chSub[k] === s.name).map(k => [k, pVal(P, P.chAvg[k], s.name)]).sort((a, b) => b[1] - a[1]);
+    return `<h4>${esc(s.name)}</h4>${list.map(([k, v]) => `<details class="pch" data-pch="${esc(k)}"><summary><span>${esc(P.chapters[k])}${P.boards[k] ? ` <small>Class 12</small>` : ""}</span><span class="bn">~${v} marks</span></summary><div class="pqs"></div></details>`).join("")}`; }).join("");
+  return `<p class="meta">From ${P.papers.length} official paper${P.papers.length === 1 ? "" : "s"}, ${first === last ? first : `${first}–${last}`}. This shows past papers only. It is not a prediction, so study the full syllabus.${P.note ? " " + esc(P.note) : ""} Checked ${esc(P.checked)}.</p>
+    <h4>Where the marks come from</h4>
+    <div class="chips2">${yc("avg", P.years.length > 1 ? `Average ${first}–${last}` : "Average")}${P.years.length > 1 ? P.years.map(y => yc(y, y)).join("") : ""}</div>
+    <ul class="bars bunits">${subs.map(s => `<li><span class="bl">${esc(s.name)}</span><span class="bt"><span class="bf" style="width:${(s.v / mx * 100).toFixed(1)}%" aria-hidden="true"></span><b>${s.v}</b><small>of ${s.m}</small></span></li>`).join("")}</ul>
+    <p class="meta">Average marks per paper${P.split ? " that has the subject" : ""}${P.offer ? " (marks on offer, as some papers let you choose questions)" : ""}${P.neg ? (P.negSome ? ". Wrong answers lose marks on some papers" : ". Wrong answers lose marks in this exam") : ""}.</p>
+    <h4>Topics that keep coming back</h4>
+    ${top.length ? `<p class="meta">How many papers asked each topic, out of the papers that have its subject.</p><ol class="btop">${shown.map(t => `<li><span><b>${esc(t.name)}</b> <small>${esc(P.chapters[t.ch] || "")}</small></span><span class="bn">${t.papers}/${t.of} papers</span></li>`).join("")}</ol>` : `<p class="meta">No topic came up in more than one paper we checked.</p>`}
+    ${top.length > 12 ? `<button class="btn" data-pall="1">${PAP.all ? "Show top 12" : `Show all ${top.length} topics`}</button>` : ""}
+    <h4>Question types</h4>
+    <p class="ptypes">${Object.entries(P.typeN).sort((a, b) => b[1] - a[1]).map(([t, n]) => `<span>${esc(P.types[t] || t)} <b>${Math.round(n / tN * 100)}%</b></span>`).join("")}</p>
+    <h4>Chapters and past questions</h4>
+    <p class="meta">${PAP.year === "avg" ? "Average marks per paper" : `Average marks per ${PAP.year} paper`}, highest first. Tap a chapter for a one-line summary of every question we found; the full questions are in the official papers.</p>
+    ${bySub}
+    <h4>Official papers</h4>
+    <ul class="bfiles">${P.years.slice().reverse().map(y => `<li><b>${y}</b>${P.papers.filter(p => p.y === y).map(p => { const u = safeUrl(p.url); return u ? `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">📄 ${esc(p.p)}</a>` : ""; }).join("")}</li>`).join("")}</ul>
+    <p class="meta">Links open the PDFs on the official site. <a href="${esc(safeUrl(P.page) || "")}" target="_blank" rel="noopener">All official papers ↗</a></p>`;
+}
+function papQs(P, k) {
+  const rows = P.q.filter(r => r[6] === k).sort((a, b) => b[0] - a[0] || a[1] - b[1] || (parseFloat(a[2]) || 0) - (parseFloat(b[2]) || 0));
+  const bj = P.boards[k];
+  return `<ul class="bq">${rows.map(r => `<li><span class="bqh"><b>${r[0]}</b> · ${esc(P.papers[r[1]].p)} · Q${esc(r[2])} · ${esc(P.types[r[5]] || r[5])} · ${r[4]} mark${r[4] === 1 ? "" : "s"}</span><span>${esc(r[8])}</span></li>`).join("")}</ul>
+    ${bj ? `<button class="clink" data-bjump="${bj[0]}:${bj[1]}">Same chapter in CBSE board papers →</button>` : ""}`;
+}
+function fillPap(d, focusSel) { // draw (or redraw) one exam's Past papers section
+  const id = d.dataset.pap, box = d.querySelector(".papb");
+  if (PAP.id !== id) { PAP.id = id; PAP.year = "avg"; PAP.all = false; }
+  loadPapers(id).then(P => {
+    if (!d.isConnected) return;
+    const open = [...d.querySelectorAll("details.pch[open]")].map(x => x.dataset.pch);
+    box.innerHTML = papBody(P);
+    open.forEach(k => { const x = d.querySelector(`details.pch[data-pch="${CSS.escape(k)}"]`); if (x) x.open = true; });
+    const f = focusSel && d.querySelector(focusSel); if (f) f.focus({ preventScroll: true });
+  }, () => { if (d.isConnected) box.innerHTML = `<p class="meta">Couldn't load past papers right now. Check your internet and try again.</p>`; });
+}
+document.addEventListener("toggle", ev => {
+  const d = ev.target; if (!(d instanceof HTMLElement) || !d.open) return;
+  if (d.matches("details.pap") && !d.querySelector(".papb > :not(p.meta:only-child)")) fillPap(d);
+  if (d.matches("details.pch")) { const box = d.querySelector(".pqs"), P = self.PAPERS && self.PAPERS[PAP.id]; if (box && P && !box.childElementCount) box.innerHTML = papQs(P, d.dataset.pch); }
+}, true);
 
 /* ---------- forms opening or closing in the next 7 days ---------- */
 function thisWeek() {
@@ -1377,7 +1906,7 @@ async function shareExam(id) {
 }
 
 /* ---------- exam details (each exam has its own link: #exam/<id>) ---------- */
-let pushedExam = false, backPending = false, openAfterBack = null;
+let pushedExam = false, backPending = false, openAfterBack = null, viewAfterBack = "";
 function openExam(id, fromRoute, car) {
   const x = byId[id]; if (!x) return;
   // Closing just went "back" in history and the browser hasn't finished: open this once it has.
@@ -1389,7 +1918,7 @@ function openExam(id, fromRoute, car) {
   const f = S.follows.has(id), url = safeUrl(x.u), sh0 = $("#sheet");
   const same = shownExam === id && $("#ov").classList.contains("show") && !hideT;
   const ae = document.activeElement;
-  const keep = same && { syl: !!sh0.querySelector(".syl:not(.car):not(.cut)")?.open, car: !!sh0.querySelector(".car")?.open, cut: !!sh0.querySelector(".cut")?.open, top: sh0.scrollTop, otop: $("#ov").scrollTop,
+  const keep = same && { syl: !!sh0.querySelector(".sy")?.open, dds: [...sh0.querySelectorAll("details.dd-s[open]")].map(d => d.dataset.ddSec), car: !!sh0.querySelector(".car")?.open, cut: !!sh0.querySelector(".cut")?.open, pap: !!sh0.querySelector(".pap")?.open, top: sh0.scrollTop, otop: $("#ov").scrollTop,
     focus: ae && sh0.contains(ae) ? (ae.id ? "#" + ae.id : ["follow", "share", "ics", "open"].map(k => ae.dataset[k] !== undefined ? `[data-${k}]` : "").find(Boolean)) : "" };
   shownExam = id;
   $("#sheet").innerHTML = `<div class="grab" aria-hidden="true"></div><h2 id="ovt" style="font-size:26px">${esc(x.n)}</h2>
@@ -1397,14 +1926,18 @@ function openExam(id, fromRoute, car) {
     <dl><dt>Conducted by</dt><dd>${esc(x.by)}</dd><dt>${CATS[x.c][1] === "job" ? "Posts / outcome" : x.c === "brd" ? "What it gives you" : "Admission to"}</dt><dd>${esc(x.f)}</dd>
     <dt>Eligibility</dt><dd>${esc(x.el)}</dd>${x.ag ? `<dt>Age</dt><dd>${esc(x.ag)} years (approx.)</dd>` : ""}<dt>Stream</dt><dd>${esc(x.st)}</dd>
     <dt>Official website</dt><dd>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url.replace("https://", ""))}</a>` : "Varies by state / body"}</dd></dl>
-    <h3>Dates</h3><table><tbody>${events(x).map(e => `<tr><td>${kindLabel(e.k)}</td><td>${esc(e.t)} ${updBadge(x, e.k)}</td><td>${stTag(e.s)}</td></tr>`).join("")}</tbody></table>
+    <h3>Dates</h3><table><tbody>${events(x).map(e => `<tr><td>${kindLabel(e.k)}</td><td>${esc(e.t)} ${updBadge(x, e.k)}${e.src ? ` <a class="meta" href="${esc(e.src)}" target="_blank" rel="noopener noreferrer">source ↗</a>` : ""}</td><td>${stTag(e.s)}</td></tr>`).join("")}</tbody></table>
     <p class="meta">${isDate(x.ck) ? `Dates checked on ${fmt(x.ck)}. ` : S.feedAt ? `Dates last updated ${fmt(S.feedAt)}. ` : ""}Wrong date? <a href="https://www.instagram.com/deadline__dost/" target="_blank" rel="noopener">Message us on Instagram</a> with a link to the notice.</p>
     ${calNudge(x)}
     ${checklistHtml(x)}
+    ${ddSheet(x)}
     ${sylHtml(x)}
+    ${papHtml(x)}
     ${cutHtml(x)}
     ${careersHtml(x)}
     <div class="bar"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" data-share="${x.id}">Share</button><button class="btn" data-ics="${x.id}">📅 Add to calendar</button><button class="btn" id="close">Close</button></div>`;
+  if (keep && keep.dds) keep.dds.forEach(id => { const d = $("#sheet").querySelector(`details.dd-s[data-dd-sec="${id}"]`); if (d) d.open = true; });
+  ddAfterSheet(x);
   if (!self.CUTOFFS) loadCutoffs().then(() => fillCut(id)).catch(() => {}); // no cut-offs offline: the section just stays hidden
   // A close animation may still be running: cancel it so the sheet stays open.
   if (hideT) { clearTimeout(hideT); hideT = 0; const ov = $("#ov"), sh = $("#sheet"); ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }
@@ -1412,7 +1945,8 @@ function openExam(id, fromRoute, car) {
   $("#ov").classList.add("show"); document.body.classList.add("lock");
   if (!wasOpen) { opener = document.activeElement; openerKey = opener?.dataset?.open || ""; $("#close").focus({ preventScroll: true }); }
   if (keep) { // e.g. Follow tapped inside the sheet: the same exam is redrawn
-    const sy = $("#ov .syl:not(.car):not(.cut)"); if (sy && keep.syl) sy.open = true;
+    const sy = $("#ov .sy"); if (sy && keep.syl) sy.open = true;
+    const pa = $("#ov .pap"); if (pa && keep.pap) pa.open = true;
     const cr = $("#ov .car"); if (cr && keep.car) cr.open = true;
     const cu = $("#ov .cut"); if (cu && keep.cut) cu.open = true;
     $("#sheet").scrollTop = keep.top; $("#ov").scrollTop = keep.otop;
@@ -1450,7 +1984,8 @@ function route() {
   try { h = decodeURIComponent(h); } catch {} // a broken link like #% must not stop the app
   if (backPending) {
     backPending = false; const next = openAfterBack; openAfterBack = null;
-    if (!h.startsWith("exam/")) { go(h); if (next) openExam(next); else refocus(); return; }
+    const v = viewAfterBack; viewAfterBack = "";
+    if (!h.startsWith("exam/")) { go(v || h); if (next) openExam(next); else if (!v) refocus(); return; }
   }
   if (h === "chat") { if (!$("#view").innerHTML) render(); if ($("#ov").classList.contains("show")) closeOv(true); return openChat("", true); }
   if ($("#chatov").classList.contains("show")) closeChat(true);
@@ -1489,13 +2024,14 @@ function supSetup() {
   document.querySelectorAll(".supamt").forEach(e => e.textContent = amt);
   $("#supbtn").textContent = `☕ Support with ₹${amt}`;
   if (supVPA()) { $("#supupi").href = supLink(); $("#supupi").textContent = `Pay ₹${amt} with a UPI app`; }
-  const qr = $("#supqr"); if (supQR()) { qr.src = SUP.qr; qr.hidden = false; } else qr.hidden = true;
+  $("#supqr").hidden = !supQR(); // the image itself (67 KB) loads only when the dialog opens: see supOpen
 }
 function supOpen() {
   const d = $("#supdlg"); if (!supOK()) return;
   // UPI app links only work on phones; on a computer show the QR. The UPI ID itself is never shown as text.
   $(".suppay").hidden = !(supVPA() && matchMedia("(pointer:coarse)").matches);
   $("#supphone").hidden = !(supQR() && !supVPA() && matchMedia("(pointer:coarse)").matches);
+  const qr = $("#supqr"); if (supQR() && !qr.getAttribute("src")) qr.src = SUP.qr;
   if (d.showModal) d.showModal(); else d.setAttribute("open", "");
 }
 document.addEventListener("click", ev => {
@@ -1527,7 +2063,7 @@ function applySize(i, announce) {
   const [l, z] = SIZES[i] || SIZES[0]; document.documentElement.style.setProperty("--z", z);
   $("#tsize").setAttribute("aria-label", `Text size: ${l}`); if (announce) toast(`Text size: ${l}`);
 }
-function go(v) { S.view = ["exams","calendar","alerts","careers","boards"].includes(v) || (v === "admin" && IS_ADMIN) ? v : "exams"; if (location.hash.slice(1) !== S.view) history.replaceState(null, "", location.pathname + location.search + "#" + S.view); render(); }
+function go(v) { const [v0, sub = ""] = String(v || "").split("/"); S.view = ["exams","calendar","alerts","careers","boards","guide"].includes(v0) || (v0 === "admin" && IS_ADMIN) ? v0 : "exams"; S.sub = S.view === v0 && /^[a-z0-9-]{1,40}$/.test(sub) ? sub : ""; const h = S.view + (S.sub ? "/" + S.sub : ""); if (location.hash.slice(1) !== h) history.replaceState(null, "", location.pathname + location.search + "#" + h); render(); }
 
 /* ---------- install & notification buttons ---------- */
 let installEvt = null;
@@ -1545,11 +2081,12 @@ addEventListener("appinstalled", () => { installEvt = null; toast("Installed. Op
 document.addEventListener("click", async ev => {
   const b = ev.target.closest("button"); if (!b) { if (ev.target.id === "ov") closeOv(); if (ev.target.id === "chatov") closeChat(); return; }
   if (b.classList.contains("clink") && b.dataset.open) { closeChat(); return setTimeout(() => openExam(b.dataset.open), 60); }
-  if (b.dataset.v) {
+  if (b.dataset.v && !b.dataset.dd) { // module buttons (data-dd) may carry their own data-v value; they are not tab switches
     if ($("#ov").classList.contains("show")) { closeOv(true); history.replaceState(null, "", location.pathname + location.search + "#" + b.dataset.v); }
     scrollTo(0, 0); return go(b.dataset.v);
   }
   if (b.dataset.opencar) return openExam(b.dataset.opencar, false, true);
+  if (b.dataset.talk) { openChat(""); return voiceOffer(); }
   if (b.dataset.chat) {
     if ($("#ov").classList.contains("show")) {
       // The chat takes the sheet's place in history (one Back returns to the list) and keeps focus (the phone keyboard stays up).
@@ -1561,17 +2098,10 @@ document.addEventListener("click", async ev => {
   }
   if (b.dataset.ask) return sendChat(b.dataset.ask);
   if (b.id === "chatclose") return closeChat();
-  if (b.id === "vopen") { const i = await voiceInfo(); return voiceSaved() ? voiceConfirm() : i && voiceOffer(); }
-  if (b.id === "vpay") return voicePay();
+  if (b.id === "vopen") return TALK.on ? talkStop() : voiceOffer();
+  if (b.dataset.vstart) return talkStart();
+  if (b.dataset.vstop) return talkStop();
   if (b.dataset.vclose) return voiceShow("");
-  if (b.dataset.vretry) return voiceConfirm();
-  if (b.dataset.vnew) { // the saved link was never paid: forget it and show the offer again
-    if (VOICE.polling) return;
-    LS.set("ea-voice", null);
-    const i = await voiceInfo();
-    if (i) voiceOffer(); else voiceShow(`<p>Voice calls aren't available right now. Please try again later.</p><div class="vrow"><button class="btn" data-vclose="1">Close</button></div>`);
-    return voiceButton();
-  }
   if (b.dataset.carretry) {
     careersFailed = false;
     if (b.closest(".car")) return fillCareers(b.closest(".car"));
@@ -1596,9 +2126,13 @@ document.addEventListener("click", async ev => {
   if (b.dataset.when) { S.when = S.when === b.dataset.when ? "all" : b.dataset.when; S.fade = true; return render(); }
   if (b.id === "mine") { S.onlyMine = !S.onlyMine; S.fade = true; return render(); }
   if (b.id === "close") return closeOv();
-  if (b.dataset.bsub) { BRD.sub = b.dataset.bsub; BRD.year = "avg"; BRD.all = false; return render(); }
+  if (b.dataset.bsub) { BRD.sub = b.dataset.bsub; BRD.year = "avg"; BRD.all = false; LS.set("ea-bsub", BRD.sub); return bRender(`[data-bsub="${BRD.sub}"]`); }
   if (b.dataset.byear) { BRD.year = b.dataset.byear === "avg" ? "avg" : +b.dataset.byear; return bRender(`[data-byear="${BRD.year}"]`); }
   if (b.dataset.ball) { BRD.all = !BRD.all; return bRender("[data-ball]"); }
+  if (b.dataset.pyear) { PAP.year = b.dataset.pyear === "avg" ? "avg" : +b.dataset.pyear; const d = b.closest("details.pap"); return d && fillPap(d, `[data-pyear="${PAP.year}"]`); }
+  if (b.dataset.pall) { PAP.all = !PAP.all; const d = b.closest("details.pap"); return d && fillPap(d, "[data-pall]"); }
+  if (b.dataset.bjump) return jumpToBoard(b.dataset.bjump);
+  if (b.dataset.glearn) return gOpen(b.dataset.glearn);
   if (b.id === "theme") { const cur = LS.get("ea-theme", "auto"), i = THEMES.findIndex(x => x[0] === cur), nx = THEMES[(i + 1) % THEMES.length][0]; LS.set("ea-theme", nx); applyTheme(nx, true); return render(); }
   if (b.id === "tsize") { const i = ((LS.get("ea-size", 0) || 0) + 1) % SIZES.length; LS.set("ea-size", i); return applySize(i, true); }
   if (b.id === "markread") { S.lastRead = Date.now(); save(); return render(); }
@@ -1637,6 +2171,8 @@ function trapTab(ev, box) {
   if (ev.shiftKey && (document.activeElement === first || !inside)) { ev.preventDefault(); last.focus(); }
   else if (!ev.shiftKey && (document.activeElement === last || !inside)) { ev.preventDefault(); first.focus(); }
 }
+// Skip link: move focus to the main content without changing the URL (the hash is the app's route).
+$("#skiplink").addEventListener("click", ev => { ev.preventDefault(); $("#main").focus(); });
 document.addEventListener("keydown", ev => {
   if ($("#chatov").classList.contains("show")) { if (ev.key === "Escape") closeChat(); else if (ev.key === "Tab") trapTab(ev, $("#chat")); return; }
   if (!$("#ov").classList.contains("show")) return;
@@ -1700,7 +2236,7 @@ document.addEventListener("keydown", ev => {
   const h = $("header.top"), set = () => document.documentElement.style.setProperty("--hh", h.offsetHeight + "px");
   set(); if ("ResizeObserver" in self) new ResizeObserver(set).observe(h); else addEventListener("resize", set);
 }
-addEventListener("online", () => { $("#offline").hidden = true; loadFeed(false); });
+addEventListener("online", () => { $("#offline").hidden = true; GD.failed = {}; loadFeed(false); }); // topic explanations that failed offline are asked for again
 addEventListener("offline", () => { $("#offline").hidden = false; });
 const newDay = () => localDate(new Date()) !== TODAY; // countdowns are worked out for one day: reload after midnight
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") newDay() ? location.reload() : loadFeed(false); });
@@ -1744,6 +2280,7 @@ if ("serviceWorker" in navigator) {
     } catch {}
   }).catch(() => {});
 }
+
 }
 </script>
 </body>

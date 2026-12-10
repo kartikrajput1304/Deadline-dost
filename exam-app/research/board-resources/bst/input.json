@@ -1,0 +1,807 @@
+{
+ "id": "bst",
+ "name": "Business Studies",
+ "code": "054",
+ "syllabus": {
+  "label": "CBSE Business Studies syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/BusinessStudies_SrSec_2025-26.pdf"
+ },
+ "units": [
+  {
+   "id": "1",
+   "name": "Nature and Significance of Management",
+   "ch": [
+    1
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 7.2,
+    "2024": 6,
+    "2025": 6.5,
+    "2026": 6.6
+   }
+  },
+  {
+   "id": "2",
+   "name": "Principles of Management",
+   "ch": [
+    2
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 6.2,
+    "2024": 6.2,
+    "2025": 6.5,
+    "2026": 6
+   }
+  },
+  {
+   "id": "3",
+   "name": "Business Environment",
+   "ch": [
+    3
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 2.6,
+    "2024": 3.8,
+    "2025": 3,
+    "2026": 3.4
+   }
+  },
+  {
+   "id": "4",
+   "name": "Planning",
+   "ch": [
+    4
+   ],
+   "avg": {
+    "2022": 0.4,
+    "2023": 7.6,
+    "2024": 6.2,
+    "2025": 6.5,
+    "2026": 6.4
+   }
+  },
+  {
+   "id": "5",
+   "name": "Organising",
+   "ch": [
+    5
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 6.4,
+    "2024": 7.8,
+    "2025": 7.5,
+    "2026": 7.6
+   }
+  },
+  {
+   "id": "6",
+   "name": "Staffing",
+   "ch": [
+    6
+   ],
+   "avg": {
+    "2022": 10.6,
+    "2023": 7.2,
+    "2024": 8.4,
+    "2025": 6.3,
+    "2026": 8.4
+   }
+  },
+  {
+   "id": "7",
+   "name": "Directing",
+   "ch": [
+    7
+   ],
+   "avg": {
+    "2022": 5,
+    "2023": 8.8,
+    "2024": 6.2,
+    "2025": 10.3,
+    "2026": 7.8
+   }
+  },
+  {
+   "id": "8",
+   "name": "Controlling",
+   "ch": [
+    8
+   ],
+   "avg": {
+    "2022": 4,
+    "2023": 4,
+    "2024": 5.4,
+    "2025": 3.3,
+    "2026": 3.8
+   }
+  },
+  {
+   "id": "9",
+   "name": "Financial Management",
+   "ch": [
+    9
+   ],
+   "avg": {
+    "2022": 6.8,
+    "2023": 8.4,
+    "2024": 9,
+    "2025": 10.2,
+    "2026": 8.6
+   }
+  },
+  {
+   "id": "10",
+   "name": "Financial Markets",
+   "ch": [
+    10
+   ],
+   "avg": {
+    "2022": 8.2,
+    "2023": 6.6,
+    "2024": 6,
+    "2025": 4.8,
+    "2026": 6.4
+   }
+  },
+  {
+   "id": "11",
+   "name": "Marketing Management",
+   "ch": [
+    11
+   ],
+   "avg": {
+    "2022": 0,
+    "2023": 10,
+    "2024": 9.4,
+    "2025": 10.7,
+    "2026": 9.8
+   }
+  },
+  {
+   "id": "12",
+   "name": "Consumer Protection",
+   "ch": [
+    12
+   ],
+   "avg": {
+    "2022": 5,
+    "2023": 5,
+    "2024": 5.6,
+    "2025": 4.3,
+    "2026": 5.2
+   }
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "1",
+    "2",
+    "3"
+   ],
+   "marks": 16
+  },
+  {
+   "units": [
+    "4",
+    "5"
+   ],
+   "marks": 14
+  },
+  {
+   "units": [
+    "6",
+    "7",
+    "8"
+   ],
+   "marks": 20
+  },
+  {
+   "units": [
+    "9",
+    "10"
+   ],
+   "marks": 15
+  },
+  {
+   "units": [
+    "11",
+    "12"
+   ],
+   "marks": 15
+  }
+ ],
+ "chapters": {
+  "1": "Nature and Significance of Management",
+  "2": "Principles of Management",
+  "3": "Business Environment",
+  "4": "Planning",
+  "5": "Organising",
+  "6": "Staffing",
+  "7": "Directing",
+  "8": "Controlling",
+  "9": "Financial Management",
+  "10": "Financial Markets",
+  "11": "Marketing Management",
+  "12": "Consumer Protection"
+ },
+ "chAvg": {
+  "0": {
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  },
+  "1": {
+   "2022": 0,
+   "2023": 7.2,
+   "2024": 6,
+   "2025": 6.5,
+   "2026": 6.6
+  },
+  "2": {
+   "2022": 0,
+   "2023": 6.2,
+   "2024": 6.2,
+   "2025": 6.5,
+   "2026": 6
+  },
+  "3": {
+   "2022": 0,
+   "2023": 2.6,
+   "2024": 3.8,
+   "2025": 3,
+   "2026": 3.4
+  },
+  "4": {
+   "2022": 0.4,
+   "2023": 7.6,
+   "2024": 6.2,
+   "2025": 6.5,
+   "2026": 6.4
+  },
+  "5": {
+   "2022": 0,
+   "2023": 6.4,
+   "2024": 7.8,
+   "2025": 7.5,
+   "2026": 7.6
+  },
+  "6": {
+   "2022": 10.6,
+   "2023": 7.2,
+   "2024": 8.4,
+   "2025": 6.3,
+   "2026": 8.4
+  },
+  "7": {
+   "2022": 5,
+   "2023": 8.8,
+   "2024": 6.2,
+   "2025": 10.3,
+   "2026": 7.8
+  },
+  "8": {
+   "2022": 4,
+   "2023": 4,
+   "2024": 5.4,
+   "2025": 3.3,
+   "2026": 3.8
+  },
+  "9": {
+   "2022": 6.8,
+   "2023": 8.4,
+   "2024": 9,
+   "2025": 10.2,
+   "2026": 8.6
+  },
+  "10": {
+   "2022": 8.2,
+   "2023": 6.6,
+   "2024": 6,
+   "2025": 4.8,
+   "2026": 6.4
+  },
+  "11": {
+   "2022": 0,
+   "2023": 10,
+   "2024": 9.4,
+   "2025": 10.7,
+   "2026": 9.8
+  },
+  "12": {
+   "2022": 5,
+   "2023": 5,
+   "2024": 5.6,
+   "2025": 4.3,
+   "2026": 5.2
+  }
+ },
+ "topics": [
+  {
+   "name": "Staffing: meaning and importance",
+   "ch": 6,
+   "years": 5,
+   "papers": 18,
+   "recent": 12,
+   "avg": 0.8
+  },
+  {
+   "name": "SEBI: objectives and functions",
+   "ch": 10,
+   "years": 5,
+   "papers": 23,
+   "recent": 17,
+   "avg": 1.2
+  },
+  {
+   "name": "Sources of recruitment",
+   "ch": 6,
+   "years": 5,
+   "papers": 24,
+   "recent": 17,
+   "avg": 2
+  },
+  {
+   "name": "Controlling: meaning and importance",
+   "ch": 8,
+   "years": 5,
+   "papers": 25,
+   "recent": 16,
+   "avg": 2.6
+  },
+  {
+   "name": "Financial and non-financial incentives",
+   "ch": 7,
+   "years": 5,
+   "papers": 26,
+   "recent": 18,
+   "avg": 2
+  },
+  {
+   "name": "Leadership: features and styles",
+   "ch": 7,
+   "years": 5,
+   "papers": 17,
+   "recent": 11,
+   "avg": 1
+  },
+  {
+   "name": "Controlling process",
+   "ch": 8,
+   "years": 5,
+   "papers": 21,
+   "recent": 14,
+   "avg": 1.3
+  },
+  {
+   "name": "Primary and secondary markets; methods of floatation",
+   "ch": 10,
+   "years": 5,
+   "papers": 19,
+   "recent": 14,
+   "avg": 1.2
+  },
+  {
+   "name": "Training and development methods",
+   "ch": 6,
+   "years": 5,
+   "papers": 23,
+   "recent": 16,
+   "avg": 2
+  },
+  {
+   "name": "Consumer redressal agencies and reliefs (CPA 2019)",
+   "ch": 12,
+   "years": 5,
+   "papers": 19,
+   "recent": 13,
+   "avg": 1.4
+  },
+  {
+   "name": "Consumer rights",
+   "ch": 12,
+   "years": 5,
+   "papers": 21,
+   "recent": 13,
+   "avg": 1.6
+  },
+  {
+   "name": "Stock exchange: functions, trading and dematerialisation",
+   "ch": 10,
+   "years": 5,
+   "papers": 23,
+   "recent": 17,
+   "avg": 1.8
+  },
+  {
+   "name": "Factors affecting working capital",
+   "ch": 9,
+   "years": 5,
+   "papers": 17,
+   "recent": 13,
+   "avg": 1.7
+  },
+  {
+   "name": "Financial planning",
+   "ch": 9,
+   "years": 5,
+   "papers": 16,
+   "recent": 13,
+   "avg": 1.3
+  },
+  {
+   "name": "Selection process and tests",
+   "ch": 6,
+   "years": 5,
+   "papers": 15,
+   "recent": 10,
+   "avg": 1.6
+  },
+  {
+   "name": "Planning process",
+   "ch": 4,
+   "years": 4,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.9
+  },
+  {
+   "name": "Investment (capital budgeting) decision",
+   "ch": 9,
+   "years": 5,
+   "papers": 12,
+   "recent": 4,
+   "avg": 0.6
+  },
+  {
+   "name": "Motivation and Maslow's need hierarchy",
+   "ch": 7,
+   "years": 5,
+   "papers": 13,
+   "recent": 10,
+   "avg": 0.9
+  },
+  {
+   "name": "Directing: features and importance",
+   "ch": 7,
+   "years": 5,
+   "papers": 19,
+   "recent": 13,
+   "avg": 1.3
+  },
+  {
+   "name": "Factors affecting fixed capital",
+   "ch": 9,
+   "years": 5,
+   "papers": 19,
+   "recent": 16,
+   "avg": 1.9
+  },
+  {
+   "name": "Financing decision, capital structure and trading on equity",
+   "ch": 9,
+   "years": 5,
+   "papers": 28,
+   "recent": 20,
+   "avg": 2.2
+  },
+  {
+   "name": "Communication: process, formal and informal",
+   "ch": 7,
+   "years": 5,
+   "papers": 13,
+   "recent": 8,
+   "avg": 1
+  },
+  {
+   "name": "Consumer responsibilities",
+   "ch": 12,
+   "years": 5,
+   "papers": 16,
+   "recent": 11,
+   "avg": 1.1
+  },
+  {
+   "name": "Money market vs capital market",
+   "ch": 10,
+   "years": 5,
+   "papers": 20,
+   "recent": 16,
+   "avg": 1.5
+  },
+  {
+   "name": "Coordination: nature and importance",
+   "ch": 1,
+   "years": 4,
+   "papers": 17,
+   "recent": 15,
+   "avg": 1.8
+  },
+  {
+   "name": "Dimensions of business environment",
+   "ch": 3,
+   "years": 4,
+   "papers": 23,
+   "recent": 19,
+   "avg": 1.5
+  },
+  {
+   "name": "Decentralisation",
+   "ch": 5,
+   "years": 4,
+   "papers": 7,
+   "recent": 6,
+   "avg": 0.2
+  },
+  {
+   "name": "Management as art, science and profession",
+   "ch": 1,
+   "years": 4,
+   "papers": 8,
+   "recent": 8,
+   "avg": 0.7
+  },
+  {
+   "name": "Marketing mix and product",
+   "ch": 11,
+   "years": 4,
+   "papers": 12,
+   "recent": 11,
+   "avg": 1.9
+  },
+  {
+   "name": "Organising: process and importance",
+   "ch": 5,
+   "years": 4,
+   "papers": 18,
+   "recent": 14,
+   "avg": 1.3
+  },
+  {
+   "name": "Fayol's principles of management",
+   "ch": 2,
+   "years": 4,
+   "papers": 19,
+   "recent": 16,
+   "avg": 2.3
+  },
+  {
+   "name": "Business environment: features and importance",
+   "ch": 3,
+   "years": 4,
+   "papers": 21,
+   "recent": 17,
+   "avg": 1.5
+  },
+  {
+   "name": "Objectives of management",
+   "ch": 1,
+   "years": 3,
+   "papers": 6,
+   "recent": 5,
+   "avg": 0.5
+  },
+  {
+   "name": "Functions of marketing",
+   "ch": 11,
+   "years": 4,
+   "papers": 19,
+   "recent": 15,
+   "avg": 2.6
+  },
+  {
+   "name": "Branding, packaging and labelling",
+   "ch": 11,
+   "years": 4,
+   "papers": 17,
+   "recent": 13,
+   "avg": 0.7
+  },
+  {
+   "name": "Physical distribution and channels",
+   "ch": 11,
+   "years": 4,
+   "papers": 10,
+   "recent": 8,
+   "avg": 1.3
+  },
+  {
+   "name": "Promotion mix: advertising, personal selling, sales promotion, PR",
+   "ch": 11,
+   "years": 4,
+   "papers": 17,
+   "recent": 14,
+   "avg": 0.9
+  },
+  {
+   "name": "Efficiency vs effectiveness",
+   "ch": 1,
+   "years": 4,
+   "papers": 8,
+   "recent": 6,
+   "avg": 0.5
+  },
+  {
+   "name": "Dividend decision",
+   "ch": 9,
+   "years": 5,
+   "papers": 21,
+   "recent": 17,
+   "avg": 1.4
+  },
+  {
+   "name": "Relationship between planning and controlling",
+   "ch": 8,
+   "years": 4,
+   "papers": 8,
+   "recent": 7,
+   "avg": 0.2
+  },
+  {
+   "name": "Barriers to communication and how to improve it",
+   "ch": 7,
+   "years": 4,
+   "papers": 19,
+   "recent": 17,
+   "avg": 2.1
+  },
+  {
+   "name": "Consumer protection: importance and other items",
+   "ch": 12,
+   "years": 4,
+   "papers": 9,
+   "recent": 8,
+   "avg": 0.9
+  },
+  {
+   "name": "Principles of management: nature and significance",
+   "ch": 2,
+   "years": 4,
+   "papers": 19,
+   "recent": 19,
+   "avg": 1.2
+  },
+  {
+   "name": "Techniques of scientific management",
+   "ch": 2,
+   "years": 4,
+   "papers": 13,
+   "recent": 11,
+   "avg": 1.1
+  },
+  {
+   "name": "Functional and divisional structures",
+   "ch": 5,
+   "years": 4,
+   "papers": 19,
+   "recent": 16,
+   "avg": 2.2
+  },
+  {
+   "name": "Marketing philosophies",
+   "ch": 11,
+   "years": 4,
+   "papers": 14,
+   "recent": 12,
+   "avg": 1.5
+  },
+  {
+   "name": "Financial markets: meaning and functions",
+   "ch": 10,
+   "years": 3,
+   "papers": 7,
+   "recent": 4,
+   "avg": 0.2
+  },
+  {
+   "name": "Staffing process",
+   "ch": 6,
+   "years": 5,
+   "papers": 12,
+   "recent": 8,
+   "avg": 1.1
+  },
+  {
+   "name": "Management: meaning, features and importance",
+   "ch": 1,
+   "years": 4,
+   "papers": 17,
+   "recent": 13,
+   "avg": 2
+  },
+  {
+   "name": "Formal and informal organisation",
+   "ch": 5,
+   "years": 4,
+   "papers": 14,
+   "recent": 11,
+   "avg": 2.2
+  },
+  {
+   "name": "Factors affecting price determination",
+   "ch": 11,
+   "years": 4,
+   "papers": 10,
+   "recent": 7,
+   "avg": 0.8
+  },
+  {
+   "name": "Planning: features and importance",
+   "ch": 4,
+   "years": 4,
+   "papers": 18,
+   "recent": 14,
+   "avg": 2.1
+  },
+  {
+   "name": "Delegation of authority",
+   "ch": 5,
+   "years": 4,
+   "papers": 15,
+   "recent": 12,
+   "avg": 1.5
+  },
+  {
+   "name": "Levels of management",
+   "ch": 1,
+   "years": 4,
+   "papers": 14,
+   "recent": 11,
+   "avg": 1
+  },
+  {
+   "name": "Demonetisation",
+   "ch": 3,
+   "years": 4,
+   "papers": 6,
+   "recent": 6,
+   "avg": 0.1
+  },
+  {
+   "name": "Principles of scientific management (Taylor)",
+   "ch": 2,
+   "years": 4,
+   "papers": 11,
+   "recent": 9,
+   "avg": 1.7
+  },
+  {
+   "name": "Types of plans",
+   "ch": 4,
+   "years": 4,
+   "papers": 22,
+   "recent": 18,
+   "avg": 2.1
+  },
+  {
+   "name": "Limitations of planning",
+   "ch": 4,
+   "years": 4,
+   "papers": 11,
+   "recent": 11,
+   "avg": 1.6
+  },
+  {
+   "name": "Marketing: meaning, features and other items",
+   "ch": 11,
+   "years": 4,
+   "papers": 7,
+   "recent": 5,
+   "avg": 0.3
+  },
+  {
+   "name": "Financial management: other items",
+   "ch": 9,
+   "years": 1,
+   "papers": 1,
+   "recent": 1,
+   "avg": 0
+  }
+ ]
+}

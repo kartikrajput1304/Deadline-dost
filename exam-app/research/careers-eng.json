@@ -1,0 +1,1179 @@
+[
+ {
+  "id": "jeeadv",
+  "type": "college",
+  "name": "JEE Advanced (IITs, IISc BS)",
+  "institutes": [
+   {
+    "name": "IIT Bombay",
+    "feeTotal": "Tuition ₹1 lakh/semester for general category (₹8 lakh over 8 semesters) + roughly ₹8,000/semester other fees and ~₹15,500 one-time (2025-26); SC/ST/PwD tuition-exempt; hostel extra",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹19.61 LPA (NIRF 2025, UG 4-yr; median)",
+    "avgPackage": "₹26.45 LPA (institute report 2024-25, all programmes; CTC)",
+    "highestPackage": "₹1.68 Cr domestic / ₹3.67 Cr intl (secondary; other sources say ₹2.2 Cr)",
+    "placementRate": "~73.8% (731 of 990 UG 4-yr graduating, NIRF 2025, 2023-24 batch; calculated from NIRF data)",
+    "higherStudies": "259 of 990 UG 4-yr graduating (~26.2%) (NIRF 2025, 2023-24 batch)",
+    "source": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0306.pdf"
+   },
+   {
+    "name": "IIT Delhi",
+    "feeTotal": "Tuition ~₹8 lakh (4 yr) general; see IIT Delhi 2025-26 fee PDF",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹20 LPA (NIRF, UG 4-yr, 2024-25 batch; median)",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "~83.0% (818 of 986 UG 4-yr graduating, NIRF 2026, 2024-25 batch; calculated from NIRF data)",
+    "higherStudies": "73 of 986 UG 4-yr graduating (~7.4%) (NIRF 2026, 2024-25 batch)",
+    "source": "https://www.vedantu.com/jee-advanced/iit-delhi-highest-package-and-placement"
+   },
+   {
+    "name": "IIT Madras",
+    "feeTotal": "Tuition ₹1 lakh/semester general (₹8 lakh over 8 semesters); total semester fees ~₹1.15 lakh incl. enrolment, medical etc. (2025-26); hostel extra; SC/ST/PwD tuition-exempt",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹17.78 LPA (NIRF, UG 4-yr, 2024-25; median)",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "~81% (631 placed of 781 graduating; my calculation)",
+    "higherStudies": "~19% (147 of 781)",
+    "source": "https://cracku.in/iit-madras-average-package-2026"
+   },
+   {
+    "name": "IIT Palakkad (newer IIT)",
+    "feeTotal": "Same national IIT tuition slab (~₹8 lakh/4 yr); subsidy scheme PDF exists",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹12 LPA (NIRF 2025, UG; median)",
+    "avgPackage": "₹13.98 LPA (secondary, 2024-25 CTC)",
+    "highestPackage": "₹52 LPA (secondary)",
+    "placementRate": "~73.2% (104 of 142 UG 4-yr graduating, NIRF 2026, 2024-25 batch; calculated from NIRF data)",
+    "higherStudies": "15 of 142 UG 4-yr graduating (~10.6%) (NIRF 2026, 2024-25 batch)",
+    "source": "https://cdc.iitpkd.ac.in/sites/default/files/Placement%20report%202024-25.pdf"
+   },
+   {
+    "name": "IIT Jammu (newer IIT)",
+    "feeTotal": "Same national IIT slab (~₹8 lakh/4 yr)",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹11.7 LPA (NIRF 2025; median)",
+    "avgPackage": "₹15.5 LPA (secondary)",
+    "highestPackage": "₹53 LPA (2024, secondary)",
+    "placementRate": "85-90% (2023-24, secondary)",
+    "higherStudies": "not found",
+    "source": "https://www.careers360.com/university/indian-institute-of-technology-jammu/placement"
+   },
+   {
+    "name": "IISc Bangalore BS (Research)",
+    "feeTotal": "not found (aggregators range ₹0.6–3.6 lakh total; unreliable)",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found (research degree; most go to PhD/MS)",
+    "higherStudies": "not found",
+    "source": "https://bs-ug.iisc.ac.in/admissions/faq"
+   }
+  ],
+  "successRate": "JEE Adv 2025: 54,378 qualified of 1.80 lakh appeared (~30%); 18,188 seats allotted vs 18,160 IIT intake, so ~10% of appearing candidates got an IIT seat.",
+  "after": "Software/data/quant roles, core engineering, consulting; many go for MS/PhD abroad, M.Tech/MBA (IIMs), GATE/PSU, UPSC, startups.",
+  "bestPaths": "CSE/EE at old IITs give top packages; newer IITs median ~₹10-12 LPA vs ₹17-20 LPA at old IITs. MS abroad and product/quant firms push earnings highest.",
+  "flow": [
+   {
+    "stage": "B.Tech at IIT",
+    "salary": "Fee waiver if family income <₹1 lakh (full tuition), partial 1-5 lakh"
+   },
+   {
+    "stage": "SDE/Analyst/Core engineer (0-2 yrs)",
+    "salary": "~₹12-25 LPA median; CSE at top IITs much higher"
+   },
+   {
+    "stage": "Senior engineer / MS-MBA (3-5 yrs)",
+    "salary": "~₹25-50 LPA (approx.)"
+   },
+   {
+    "stage": "Lead / Manager (8-10 yrs)",
+    "salary": "~₹50 LPA-1 Cr+ (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "JEE Advanced 2025 results (IIT Kanpur)",
+    "url": "https://iitk.ac.in/jee-advanced-2025-results",
+    "official": true
+   },
+   {
+    "title": "IIT admissions vs intake (Careers360)",
+    "url": "https://news.careers360.com/jee-advanced-2025-only-33-qualifiers-secure-iit-seats-kanpur-delhi-bombay-madras-allotment-exceed-intake-btech-toppers-marks",
+    "official": false
+   },
+   {
+    "title": "NIRF 2025 IIT Bombay (PDF, 403 on fetch)",
+    "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0306.pdf",
+    "official": true
+   },
+   {
+    "title": "IIT Bombay placement 2024-25 (Free Press Journal)",
+    "url": "https://www.freepressjournal.in/education/iit-bombay-average-salary-hits-rs-2645-lakh-1422-students-placed",
+    "official": false
+   },
+   {
+    "title": "IIT Delhi fee structure 2025-26",
+    "url": "https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf",
+    "official": true
+   },
+   {
+    "title": "IIT Bombay UG fee circular (acad.iitb.ac.in)",
+    "url": "https://acad.iitb.ac.in/sites/default/files/Fee%20Circular%20UG.pdf",
+    "official": true
+   },
+   {
+    "title": "IIT Bombay NIRF 2025 Engineering data (iitb.ac.in copy of IR-E-U-0306)",
+    "url": "https://iitb.ac.in/sites/default/files/2025-02/NIRF_IITBombay_2025_Engineering_Category.pdf",
+    "official": true
+   },
+   {
+    "title": "IIT Delhi NIRF 2026 Engineering data (home.iitd.ac.in copy of IR-E-U-0100)",
+    "url": "https://home.iitd.ac.in/uploads/nirf/2026/NIRF_2026_Engineering_Indian%20Institute%20of%20Technology%20Delhi20260402.pdf",
+    "official": true
+   },
+   {
+    "title": "IIT Madras institute fee circular Jul-Nov 2025 (fees.iitm.ac.in)",
+    "url": "https://fees.iitm.ac.in/assets/circular/institute_fee_circular_jul_nov_2025.pdf",
+    "official": true
+   },
+   {
+    "title": "IIT Madras NIRF 2026 Engineering data (iitm.ac.in)",
+    "url": "https://www.iitm.ac.in/sites/default/files/NIRF/NIRF_Engineering_2026.pdf",
+    "official": true
+   },
+   {
+    "title": "IIT Palakkad NIRF 2026 Engineering data (iitpkd.ac.in, IR-E-U-0878)",
+    "url": "https://iitpkd.ac.in/sites/default/files/2026-03/4bc0d928-8fa0-42e6-8140-a54bf872535f.pdf",
+    "official": true
+   },
+   {
+    "title": "JEE (Advanced) 2025 JIC Report (jeeadv.ac.in)",
+    "url": "https://jeeadv.ac.in/reports/2025.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "NIRF PDFs returned HTTP 403; figures are secondary quotes of NIRF. Placement counts/years vary by source. IIT fees not read from the official PDFs. IISc BS outcomes not found."
+ },
+ {
+  "id": "jeemain",
+  "type": "college",
+  "name": "JEE Main (NITs, IIITs, GFTIs)",
+  "institutes": [
+   {
+    "name": "NIT Trichy",
+    "feeTotal": "~₹6.52 lakh total institute fees for 4 yr (Open/EWS/OBC-NCL, 2025 batch: tuition ₹62,500/sem = ₹5 lakh, annual fees ~₹1.17 lakh, one-time ₹35,300 incl. refundable deposits); hostel/mess extra; tuition waiver if family income < ₹5 lakh",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹14.01 LPA (NIRF, 2024-25; 738 of 981 placed; median)",
+    "avgPackage": "not found",
+    "highestPackage": "₹64 LPA (secondary, unverified)",
+    "placementRate": "~75% (738/981; my calculation)",
+    "higherStudies": "159 of 981 UG 4-yr graduating (~16.2%) (NIRF 2026, 2024-25 batch)",
+    "source": "https://msmunify.com/in/college/nit-trichy/placements"
+   },
+   {
+    "name": "NIT Warangal",
+    "feeTotal": "~₹5-5.45 lakh total (secondary; tuition+misc), hostel extra",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹14.6 LPA (NIRF 2026, UG 4-yr, 2024-25 batch; median)",
+    "avgPackage": "~₹14.2 LPA overall (secondary); CSE ₹22.6 LPA",
+    "highestPackage": "₹64.3 LPA (2024-25)",
+    "placementRate": "~80.5% (771 of 958 UG 4-yr graduating, NIRF 2026, 2024-25 batch; calculated from NIRF data)",
+    "higherStudies": "124 of 958 UG 4-yr graduating (~12.9%) (NIRF 2026, 2024-25 batch)",
+    "source": "https://nitw.ac.in/api/static/files/plamenets2024-2025_2025-7-24-15-44-52.pdf"
+   },
+   {
+    "name": "NIT Patna (lower-ranked NIT)",
+    "feeTotal": "similar NIT slab (~₹5-7 lakh)",
+    "year": "2024-25",
+    "minPackage": "not found",
+    "medianPackage": "₹7 LPA (2024, secondary)",
+    "avgPackage": "₹9.9 LPA UG (institute page)",
+    "highestPackage": "₹41.37 LPA UG",
+    "placementRate": "505 UG offers in 2024-25 (591 offers in 2023-24); students placed and rate not published",
+    "higherStudies": "not found",
+    "source": "https://tnp.nitp.ac.in/statistics"
+   },
+   {
+    "name": "IIIT Allahabad",
+    "feeTotal": "~₹6.5-11 lakh (sources vary widely)",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "~₹18.5 LPA (NIRF 2025 per secondary)",
+    "avgPackage": "~₹33 LPA (secondary)",
+    "highestPackage": "~₹1.2 Cr (secondary)",
+    "placementRate": "~92.1% (433 of 470 registered UG, 2026 batch)",
+    "higherStudies": "not found",
+    "source": "https://www.careers360.com/university/indian-institute-of-information-technology-allahabad"
+   }
+  ],
+  "successRate": "JEE Main 2025: 14.75 lakh unique candidates appeared; JoSAA 2025 had 62,853 seats (NIT 24,525, IIT 18,160, GFTI 10,228, IIIT 9,940), so ~1 in 24 gets a JoSAA seat, ~1 in 10 for NIT/IIIT/GFTI.",
+  "after": "Software/IT services and product firms, core jobs; higher studies via GATE/M.Tech, MS abroad, MBA; some UPSC/PSU.",
+  "bestPaths": "CSE/ECE at top NITs and IIIT-A reach ₹18-25 LPA; core branches and lower NITs have medians ~₹7-10 LPA. Branch matters more than college tier beyond top 10.",
+  "flow": [
+   {
+    "stage": "B.Tech CSE at NIT/IIIT",
+    "salary": "—"
+   },
+   {
+    "stage": "SDE-1 (0-2 yrs)",
+    "salary": "₹12-20 LPA (approx.)"
+   },
+   {
+    "stage": "Senior SDE (3-5 yrs)",
+    "salary": "₹25-40 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹45-80 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "JEE Main 2025 candidate counts (Vedantu/NTA data)",
+    "url": "https://www.vedantu.com/jee-main/how-many-students-appeared-for-jee-mains-2025",
+    "official": false
+   },
+   {
+    "title": "JoSAA 2025 seats (Careers360)",
+    "url": "https://news.careers360.com/josaa-counselling-2025-begins-for-62853-engineering-seats-in-india-iit-nit-iiit-gftis-colleges-list-jeeadv-opening-closing-rank",
+    "official": false
+   },
+   {
+    "title": "NIT Trichy fee structure 2025",
+    "url": "https://www.nitt.edu/home/admissions/btech/B.Tech._Fee%20Structure_2025.pdf",
+    "official": true
+   },
+   {
+    "title": "NIT Warangal placements 2024-25",
+    "url": "https://nitw.ac.in/api/static/files/plamenets2024-2025_2025-7-24-15-44-52.pdf",
+    "official": true
+   },
+   {
+    "title": "NIT Patna statistics",
+    "url": "https://tnp.nitp.ac.in/statistics",
+    "official": true
+   },
+   {
+    "title": "NIT Trichy NIRF 2026 Engineering data (nitt.edu, IR-E-U-0467)",
+    "url": "https://www.nitt.edu/home/academics/nirf/2.%20NIRF%202026%20IR-E-U-0467_Engineering.pdf",
+    "official": true
+   },
+   {
+    "title": "NIT Warangal NIRF 2026 Engineering data (nitw.ac.in, IR-E-U-0025)",
+    "url": "https://nitw.ac.in/api/static/files/Engineering_2026-4-2-15-50-15.pdf",
+    "official": true
+   },
+   {
+    "title": "IIIT Allahabad placement statistics (iiita.ac.in)",
+    "url": "https://www.iiita.ac.in/placement-statistics",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Official PDFs not read; fees and medians via aggregators and conflict. IIIT-A numbers are weak. Fee waivers: tuition waiver for family income <₹1 lakh at NITs not verified here. Min package not found."
+ },
+ {
+  "id": "jeep2",
+  "type": "college",
+  "name": "JEE Main Paper 2 (B.Arch/B.Plan: NITs, SPA)",
+  "institutes": [
+   {
+    "name": "SPA Delhi B.Arch",
+    "feeTotal": "~₹2.7-4.9 lakh for 5 yr (sources conflict); check SPA fee notice",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹7.5 LPA (NIRF, 2024 B.Arch; median)",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "~51% (47 of 92 placed, 2024)",
+    "higherStudies": "not found",
+    "source": "https://spa.ac.in/sites/default/files/2025-08/FEE_NOTICE_0.pdf"
+   },
+   {
+    "name": "NIT B.Arch (e.g. VNIT Nagpur)",
+    "feeTotal": "NIT slab ~₹6-9 lakh for 5 yr (approx., not verified)",
+    "year": "2024",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "VNIT B.Arch: 10 of 62 placed (2024, one secondary page)",
+    "higherStudies": "not found",
+    "source": "https://engineering.careers360.com/articles/nata-counselling/amp"
+   }
+  ],
+  "successRate": "Session 1 2025: 44,144 appeared B.Arch (Paper 2A) and 18,596 B.Plan; ~1 lakh registered across sessions. Seats in NIT/SPA/GFTI architecture are only a few thousand, so highly selective.",
+  "after": "Architecture firms, urban design/planning, government (CPWD, town planning); M.Arch/M.Plan, GATE-Arch, some UPSC, design/interiors.",
+  "bestPaths": "SPA/NIT tag helps with top firms and M.Arch; best pay comes from big firms/abroad masters or own practice after 8-10 yrs.",
+  "flow": [
+   {
+    "stage": "B.Arch at SPA/NIT (5 yr)",
+    "salary": "—"
+   },
+   {
+    "stage": "Junior architect (0-2 yrs)",
+    "salary": "~₹4-8 LPA (SPA median ₹7.5 LPA)"
+   },
+   {
+    "stage": "Associate architect (3-6 yrs)",
+    "salary": "~₹8-15 LPA (approx.)"
+   },
+   {
+    "stage": "Principal/own practice (10+ yrs)",
+    "salary": "₹20 LPA+ variable (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "JEE Main 2025 Paper 2 stats (Careers360)",
+    "url": "https://news.careers360.com/jee-main-2025-session-2-paper-2-barch-bplanning-result-declared-on-jeemain-nta-nic-in-3-male-1-female-score-100-percentile/amp",
+    "official": false
+   },
+   {
+    "title": "SPA Delhi fee notice",
+    "url": "https://spa.ac.in/sites/default/files/2025-08/FEE_NOTICE_0.pdf",
+    "official": true
+   },
+   {
+    "title": "SPA Delhi placement (Collegedunia)",
+    "url": "https://s4.collegedunia.com/university/25469-school-of-planning-and-architecture-spa-new-delhi/placement",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "SPA fee PDF not read; totals conflict. NIT B.Arch fees/placement and B.Plan data not found. Seat count for B.Arch not found."
+ },
+ {
+  "id": "bitsat",
+  "type": "college",
+  "name": "BITSAT (BITS Pilani, Goa, Hyderabad)",
+  "institutes": [
+   {
+    "name": "BITS Pilani/Goa/Hyderabad (university-wide)",
+    "feeTotal": "~₹22-25 lakh tuition for 4 yr (₹2.75 lakh/sem, +5%/yr, ₹60,500 admission) + hostel ~₹23-33k/sem; sources vary",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹19.05 LPA (university stats 2024-25; median)",
+    "avgPackage": "₹22.28 LPA (2024-25)",
+    "highestPackage": "₹2.9 Cr (secondary, 2024-25)",
+    "placementRate": "2,490+ students placed (AY 2024-25, university-wide); placement % not published in the official statistics sheet",
+    "higherStudies": "not found",
+    "source": "https://www.bits-pilani.ac.in/wp-content/uploads/University_Statistics_for_2024-25.pdf"
+   }
+  ],
+  "successRate": "About 2,000-3,200 BE seats across 3 campuses (estimates 850-1,080 per campus); total BITSAT registrations not found.",
+  "after": "Software/product and consulting jobs, core and analytics; MS abroad, MBA; BITS runs PS internships and startups ecosystem.",
+  "bestPaths": "CSE and ECE at Pilani/Hyderabad lead; dual degrees help. High fee needs ROI check: median ~₹19 LPA vs ₹22+ lakh fee.",
+  "flow": [
+   {
+    "stage": "B.E. CSE at BITS",
+    "salary": "—"
+   },
+   {
+    "stage": "SDE/Analyst (0-2 yrs)",
+    "salary": "~₹15-25 LPA (median ₹19 LPA)"
+   },
+   {
+    "stage": "Senior engineer (3-5 yrs)",
+    "salary": "~₹30-50 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "~₹55-100 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "BITS university statistics 2024-25",
+    "url": "https://www.bits-pilani.ac.in/wp-content/uploads/University_Statistics_for_2024-25.pdf",
+    "official": true
+   },
+   {
+    "title": "BITS fees 2025 (Careers360)",
+    "url": "https://news.careers360.com/bits-pilani-fees-2025-for-4-year-btech-engineering-goa-hyderabad-cse-semester-wise-tuition-hostel-charges-explained",
+    "official": false
+   },
+   {
+    "title": "BITSAT seat estimates (iQuanta)",
+    "url": "https://www.iquanta.in/blog/?p=42359",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "PDF not opened; stats via search summary. Fee total not officially summed. Registration count and exact seats not found. Min package not found."
+ },
+ {
+  "id": "nata",
+  "type": "college",
+  "name": "NATA (B.Arch at architecture colleges)",
+  "institutes": [
+   {
+    "name": "Typical private/state B.Arch (e.g. Chandigarh University 5-yr)",
+    "feeTotal": "varies widely; not found as typical figure",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "₹3.6-4 LPA (one private college page; not representative)",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://engineering.careers360.com/articles/nata-counselling/amp"
+   }
+  ],
+  "successRate": "NATA 2025: 55,000+ appeared (secondary); qualifying cut 70/200; ~365 colleges with ~19,788 seats (secondary), so qualifiers mostly find a seat.",
+  "after": "Junior architect in firms, interior/urban design, govt jobs (CPWD, PWD), M.Arch/M.Plan, GATE, own practice.",
+  "bestPaths": "College brand, portfolio and internships decide pay; top firms and masters abroad give best outcomes. Starting pay is low (~₹3-8 LPA) in most colleges.",
+  "flow": [
+   {
+    "stage": "B.Arch (5 yr)",
+    "salary": "—"
+   },
+   {
+    "stage": "Junior architect (0-2 yrs)",
+    "salary": "~₹3-6 LPA (approx.)"
+   },
+   {
+    "stage": "Architect (3-6 yrs)",
+    "salary": "~₹6-12 LPA (approx.)"
+   },
+   {
+    "stage": "Senior/Principal or own firm (10+ yrs)",
+    "salary": "₹15-40 LPA variable (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "NATA brochure 2026",
+    "url": "https://nata.in/assets/pdf/NATA%20BROCHURE%202026%20Final-V1.0%20(1).pdf",
+    "official": true
+   },
+   {
+    "title": "NATA overview (Careers360)",
+    "url": "https://engineering.careers360.com/articles/nata-2025",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No college-typical fee, placement or official NATA statistics found; flow salaries are estimates not backed by a cited source."
+ },
+ {
+  "id": "mhtcet",
+  "type": "college",
+  "name": "MHT CET (COEP, VJTI, Maharashtra colleges)",
+  "institutes": [
+   {
+    "name": "COEP Tech Pune",
+    "feeTotal": "~₹8.4 lakh total 4 yr (one source; unverified)",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "~₹10.5-10.78 LPA (2024-25; median)",
+    "avgPackage": "₹11.62 LPA (official report 2024-25)",
+    "highestPackage": "₹52.57 LPA",
+    "placementRate": "528 placed of 630 (~84%, official PDF)",
+    "higherStudies": "not found",
+    "source": "https://www.coeptech.ac.in/wp-content/uploads/2025/08/Placement-Statistics-2024-25.pdf"
+   },
+   {
+    "name": "VJTI Mumbai",
+    "feeTotal": "not found",
+    "year": "2024-25",
+    "minPackage": "not found",
+    "medianPackage": "₹11.2 LPA (NIRF 2026 via Careers360; another source says ₹7.54 LPA)",
+    "avgPackage": "not found",
+    "highestPackage": "₹54 LPA",
+    "placementRate": "552 placed (VJTI PDF)",
+    "higherStudies": "not found",
+    "source": "https://www.careers360.com/colleges/veermata-jijabai-technological-institute-mumbai/placement"
+   }
+  ],
+  "successRate": "MHT CET 2025 PCM: 4.64 lakh registered, 4.23 lakh appeared; seats via CAP not found (many private seats stay empty).",
+  "after": "IT services and product firms (Pune/Mumbai), core industry; MS abroad, M.Tech via GATE, MBA, PSU.",
+  "bestPaths": "COEP/VJTI CSE-IT give best pay; tier-3 private colleges often have medians ~₹3-5 LPA. Branch and placement-cell quality matter.",
+  "flow": [
+   {
+    "stage": "B.Tech CSE at COEP/VJTI",
+    "salary": "—"
+   },
+   {
+    "stage": "SDE/Analyst (0-2 yrs)",
+    "salary": "₹8-15 LPA (approx.)"
+   },
+   {
+    "stage": "Senior engineer (3-5 yrs)",
+    "salary": "₹18-35 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹35-70 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "COEP placement statistics 2024-25",
+    "url": "https://www.coeptech.ac.in/wp-content/uploads/2025/08/Placement-Statistics-2024-25.pdf",
+    "official": true
+   },
+   {
+    "title": "MHT CET 2025 appeared (Careers360)",
+    "url": "https://engineering.careers360.com/articles/how-many-students-appeared-for-mht-cet-2025",
+    "official": false
+   },
+   {
+    "title": "VJTI placement (Careers360)",
+    "url": "https://www.careers360.com/colleges/veermata-jijabai-technological-institute-mumbai/placement",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "COEP figures from official PDF via search summary; VJTI median conflicts; typical private college data and VJTI fee not found; CAP seat count not found."
+ },
+ {
+  "id": "wbjee",
+  "type": "college",
+  "name": "WBJEE (Jadavpur University)",
+  "institutes": [
+   {
+    "name": "Jadavpur University (Engineering)",
+    "feeTotal": "very low govt fee (₹15,600–2.4 lakh range quoted; unverified)",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹10 LPA (NIRF 2025, UG 4-yr; median); ₹10.5 LPA 2023-24",
+    "avgPackage": "not found",
+    "highestPackage": "₹1.4 Cr (Collegedunia, BE/B.Tech)",
+    "placementRate": "~91% placed (790 of 868, 2023-24; claims of 99.6% conflict)",
+    "higherStudies": "~9% (75 of 868, 2023-24)",
+    "source": "https://collegedunia.com/university/26008-jadavpur-university-ju-kolkata/placement"
+   }
+  ],
+  "successRate": "WBJEE 2025: ~1.02 lakh wrote the test (77,793 from WB); JU admits a few hundred engineering students, so ranks under ~1,500 needed for top branches.",
+  "after": "IT/software, core, PSU; many pursue M.Tech/GATE, MS abroad, MBA.",
+  "bestPaths": "CSE/IT at JU (median ₹13.65 LPA in IT 2024) far above core branches (~₹9 LPA); low fee gives excellent ROI.",
+  "flow": [
+   {
+    "stage": "B.E. CSE/IT at JU",
+    "salary": "—"
+   },
+   {
+    "stage": "SDE/Analyst (0-2 yrs)",
+    "salary": "₹10-18 LPA (JU IT median ₹13.65 LPA 2024)"
+   },
+   {
+    "stage": "Senior engineer (3-5 yrs)",
+    "salary": "₹20-40 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹40-70 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "JU placement (Collegedunia)",
+    "url": "https://collegedunia.com/university/26008-jadavpur-university-ju-kolkata/placement",
+    "official": false
+   },
+   {
+    "title": "JU engineering (Careers360)",
+    "url": "https://engineering.careers360.com/articles/jadavpur-university-kolkata-2026-admission-rankings-fees-placement",
+    "official": false
+   },
+   {
+    "title": "WBJEE 2025 result (India TV)",
+    "url": "https://www.indiatvnews.com/education/exam-results/wbjee-result-2025-declared-on-wbjeeb-nic-in-aniruddha-from-don-bosco-school-tops-check-full-list-2025-08-22-1004673",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Official JU fee and NIRF PDF not read; fee unverified; JU seat count not found."
+ },
+ {
+  "id": "kcet",
+  "type": "college",
+  "name": "KCET (RVCE, Karnataka colleges)",
+  "institutes": [
+   {
+    "name": "RVCE Bengaluru",
+    "feeTotal": "KCET govt quota ~₹5.1-10 lakh/4 yr (sources conflict); COMEDK/management much higher",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹10.5 LPA (NIRF, 2024-25; 905 UG placed; median)",
+    "avgPackage": "₹15.25 LPA (BE 2024-25, secondary)",
+    "highestPackage": "₹67 LPA (2024-25, secondary)",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.shiksha.com/college/r-v-college-of-engineering-bangalore-487/placement"
+   }
+  ],
+  "successRate": "KCET 2025: 3.12 lakh appeared, 2.76 lakh qualified; ~1.32 lakh engineering seats in the matrix.",
+  "after": "Bengaluru IT/product firms, startups; M.Tech/MS abroad, MBA; GATE/PSU.",
+  "bestPaths": "CSE/ISE at RVCE-type colleges at govt-quota fee are the best ROI; typical private colleges have medians far lower (not found).",
+  "flow": [
+   {
+    "stage": "B.E. CSE at RVCE",
+    "salary": "—"
+   },
+   {
+    "stage": "SDE (0-2 yrs)",
+    "salary": "₹8-18 LPA (approx.)"
+   },
+   {
+    "stage": "Senior SDE (3-5 yrs)",
+    "salary": "₹20-40 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹40-75 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "RVCE placement (Shiksha, NIRF table)",
+    "url": "https://www.shiksha.com/college/r-v-college-of-engineering-bangalore-487/placement",
+    "official": false
+   },
+   {
+    "title": "KCET 2025 numbers (Careers360)",
+    "url": "https://news.careers360.com/kcet-2025-results-live-kea-ugcet-scorecard-out-download-link-cetonline-karnataka-gov-in-cutoff-rank-card-toppers-updates",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "All secondary; fee conflicts; typical Karnataka college data not found; placement rate not found."
+ },
+ {
+  "id": "eapcet",
+  "type": "college",
+  "name": "AP/TS EAPCET (JNTUH, Osmania, private)",
+  "institutes": [
+   {
+    "name": "JNTUH College of Engineering Hyderabad",
+    "feeTotal": "govt college; low tuition (not found)",
+    "year": "2024-25",
+    "minPackage": "not found",
+    "medianPackage": "₹9.43 LPA UG (NIRF 2025; median; earlier NIRF 2024 ₹6.25 LPA)",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "60% (college sheet 2024-25); 867 UG placed (NIRF 2025)",
+    "higherStudies": "not found",
+    "source": "https://jntuhceh.ac.in/uploads/placements/PLACEMENT_DATA_FOR_2024-2025.pdf"
+   },
+   {
+    "name": "Osmania University College of Engineering",
+    "feeTotal": "not found",
+    "year": "2025",
+    "minPackage": "₹3 LPA (secondary)",
+    "medianPackage": "₹8 LPA (NIRF 2025; median)",
+    "avgPackage": "not found",
+    "highestPackage": "₹10 LPA (secondary, unclear)",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.careers360.com/colleges/university-college-of-engineering-osmania-university-hyderabad/placement"
+   }
+  ],
+  "successRate": "TS EAPCET 2025 (engineering): ~2.07 lakh appeared in total; qualified count conflicts (reported ~1.5 lakh); typical private colleges have many vacant seats.",
+  "after": "IT services and product firms in Hyderabad, Amazon/Microsoft campuses; GATE M.Tech, MS abroad, MBA.",
+  "bestPaths": "CSE/AI branches in top govt colleges and top private (CBIT, VNR, IIIT-H) give best pay; tail private colleges give ₹3-4 LPA.",
+  "flow": [
+   {
+    "stage": "B.Tech CSE at JNTUH/OU",
+    "salary": "—"
+   },
+   {
+    "stage": "SDE/Analyst (0-2 yrs)",
+    "salary": "₹6-12 LPA (approx.)"
+   },
+   {
+    "stage": "Senior engineer (3-5 yrs)",
+    "salary": "₹15-30 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹30-60 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "JNTUH CEH placement data 2024-25",
+    "url": "https://jntuhceh.ac.in/uploads/placements/PLACEMENT_DATA_FOR_2024-2025.pdf",
+    "official": true
+   },
+   {
+    "title": "JNTUH placement (Careers360)",
+    "url": "https://www.careers360.com/colleges/jntuh-college-of-engineering-hyderabad/placement",
+    "official": false
+   },
+   {
+    "title": "TS EAMCET 2025 results (Careers360)",
+    "url": "https://news.careers360.com/ts-eamcet-2025-results-live-tg-eapcet-scorecard-released-download-link-tgche-ac-in-marks-vs-rank-cutoff-counselling-news-updates/amp",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Fees not found; typical private college data not found; qualified count conflicts; AP EAPCET not covered; OU unit ambiguity."
+ },
+ {
+  "id": "statecet",
+  "type": "college",
+  "name": "Other state CETs (CET Kerala, TNEA/Anna Univ, state govt colleges)",
+  "institutes": [
+   {
+    "name": "College of Engineering Trivandrum (CET)",
+    "feeTotal": "very low govt fee (~₹1.1-1.4 lakh total per sources; unverified)",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "₹6.95 LPA (NIRF 2025, UG 4-yr, 2023-24 batch; median)",
+    "avgPackage": "₹6.95 LPA B.Tech (2025, secondary)",
+    "highestPackage": "not found",
+    "placementRate": "~88.8% (553 of 623 UG 4-yr graduating, NIRF 2025, 2023-24 batch; calculated from NIRF data)",
+    "higherStudies": "57 of 623 UG 4-yr graduating (~9.1%) (NIRF 2025, 2023-24 batch)",
+    "source": "https://careers360.com/colleges/college-of-engineering-trivandrum/placement"
+   },
+   {
+    "name": "Anna University (CEG Guindy and sister colleges)",
+    "feeTotal": "~₹1.4 lakh total (regular, one source) – unverified",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "₹7.5 LPA (NIRF 2025/2026, UG 4-yr; across 4 constituent colleges)",
+    "avgPackage": "not found",
+    "highestPackage": "₹36 LPA (CEG IT, 2025, secondary)",
+    "placementRate": "~64% (1,289 of 2,000, NIRF; my calculation)",
+    "higherStudies": "116 of 2,000 UG 4-yr graduating (~5.8%) (NIRF 2026, 2024-25 batch)",
+    "source": "https://www.shiksha.com/college/college-of-engineering-anna-university-ceg-guindy-guindy-chennai-51546"
+   }
+  ],
+  "successRate": "TNEA 2025: ~3.02 lakh applied, 1.45 lakh seats filled, 45,000+ seats vacant. Kerala/other CET numbers not found.",
+  "after": "IT services and core jobs, PSU/GATE, Gulf jobs (Kerala), MS abroad; UPSC/state PSC common.",
+  "bestPaths": "Top govt colleges with CSE/ECE give ₹7-15 LPA; average state colleges lower. Fees are very low so ROI is high.",
+  "flow": [
+   {
+    "stage": "B.E./B.Tech at govt college",
+    "salary": "—"
+   },
+   {
+    "stage": "Engineer/SDE (0-2 yrs)",
+    "salary": "₹4-9 LPA (approx.)"
+   },
+   {
+    "stage": "Senior engineer (3-5 yrs)",
+    "salary": "₹10-20 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹20-40 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "CEG Guindy (Shiksha)",
+    "url": "https://www.shiksha.com/college/college-of-engineering-anna-university-ceg-guindy-guindy-chennai-51546",
+    "official": false
+   },
+   {
+    "title": "TNEA 2025 vacant seats (Free Press Journal)",
+    "url": "https://www.freepressjournal.in/education/tnea-2025-over-45000-engineering-seats-likely-to-remain-vacant-despite-record-breaking-enrolment",
+    "official": false
+   },
+   {
+    "title": "CET Trivandrum placement (Careers360)",
+    "url": "https://careers360.com/colleges/college-of-engineering-trivandrum/placement",
+    "official": false
+   },
+   {
+    "title": "CET Trivandrum NIRF 2025 data (cet.ac.in, UG 4-yr table)",
+    "url": "https://www.cet.ac.in/wp-content/uploads/2025/02/NIRF_2025_-Overall.pdf",
+    "official": true
+   },
+   {
+    "title": "Anna University NIRF 2026 Engineering data (annauniv.edu, IR-E-U-0439)",
+    "url": "https://www.annauniv.edu/NIRF/Engineering_Anna%20University_09.03.2026.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "CET fees/medians conflict; Anna University median is university-wide, not CEG-only; CET Kerala exam stats not found; flow salaries are estimates."
+ },
+ {
+  "id": "comedk",
+  "type": "college",
+  "name": "COMEDK (RVCE/BMSCE/MSRIT, management quota)",
+  "institutes": [
+   {
+    "name": "RVCE (COMEDK quota)",
+    "feeTotal": "COMEDK/management quota total much higher than KCET (e.g. ~₹10 lakh to ₹75 lakh listed for CSE management; sources conflict)",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹10.5 LPA (NIRF 2024-25; same for all quotas)",
+    "avgPackage": "₹15.25 LPA (secondary)",
+    "highestPackage": "₹67 LPA (secondary)",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.shiksha.com/college/r-v-college-of-engineering-bangalore-487/placement"
+   }
+  ],
+  "successRate": "COMEDK 2025: engineering programmes offer around 20,000 seats (official COMEDK page); registered/appeared counts (reported ~1.32 lakh / ~1.13 lakh) are not verified from an official source",
+  "after": "Same as KCET route: Bengaluru IT/product jobs, MS abroad, MBA, GATE.",
+  "bestPaths": "Same college outcomes but higher fee: ROI best for CSE/ISE/AI in top colleges; weigh fee against median ~₹10 LPA.",
+  "flow": [
+   {
+    "stage": "B.E. CSE under COMEDK quota",
+    "salary": "—"
+   },
+   {
+    "stage": "SDE (0-2 yrs)",
+    "salary": "₹8-18 LPA (approx.)"
+   },
+   {
+    "stage": "Senior SDE (3-5 yrs)",
+    "salary": "₹20-40 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹40-75 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "COMEDK UGET 2025 notification",
+    "url": "https://www.comedk.org/about-uget-and-notification-2025",
+    "official": true
+   },
+   {
+    "title": "COMEDK 2025 results (Careers360)",
+    "url": "https://news.careers360.com/comedk-results-2025-declared-for-1-13-lakh-shishir-h-shetty-toppers-list-karnataka-uget-result-link-rank-scorecard/amp",
+    "official": false
+   },
+   {
+    "title": "RVCE placement",
+    "url": "https://www.shiksha.com/college/r-v-college-of-engineering-bangalore-487/placement",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "BMSCE/MSRIT data not searched; COMEDK-specific fee not verified; placement rate not found."
+ },
+ {
+  "id": "viteee",
+  "type": "college",
+  "name": "VITEEE (VIT Vellore)",
+  "institutes": [
+   {
+    "name": "VIT Vellore",
+    "feeTotal": "Tuition (CSE, Group B, 2026-27 table): ₹1.95 lakh/yr in Category 1 (~₹7.8 lakh over 4 yr) up to ₹4.9 lakh/yr (~₹19.6 lakh) in Category 5 / no scholarship; excludes hostel/mess and caution deposit",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "₹6 LPA (NIRF 2026 data, 2024-25; median)",
+    "avgPackage": "not found",
+    "highestPackage": "~₹1 Cr (2025, secondary)",
+    "placementRate": "~59.0% (7,023 of 11,913 UG 4-yr graduating, NIRF 2026, 2024-25 batch; calculated from NIRF data)",
+    "higherStudies": "1,660 of 11,913 UG 4-yr graduating (~13.9%) (NIRF 2026, 2024-25 batch)",
+    "source": "https://vit.ac.in/admission/ug/fee-structure"
+   }
+  ],
+  "successRate": "VITEEE 2025 registrations and seats not found.",
+  "after": "IT services and mass-recruiter roles, some product firms; MS abroad, MBA, GATE.",
+  "bestPaths": "Median ~₹6 LPA vs high fee; CSE and top 10-15% of students get ₹15 LPA+ or offers up to ~₹1 Cr. Branch and CGPA/skills dominate.",
+  "flow": [
+   {
+    "stage": "B.Tech CSE at VIT",
+    "salary": "—"
+   },
+   {
+    "stage": "Software engineer (0-2 yrs)",
+    "salary": "₹4-10 LPA (median ₹6 LPA)"
+   },
+   {
+    "stage": "Senior engineer (3-5 yrs)",
+    "salary": "₹10-25 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹25-55 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "VIT fee structure",
+    "url": "https://vit.ac.in/admission/ug/fee-structure",
+    "official": true
+   },
+   {
+    "title": "VIT vs SRM vs Manipal placements (Careers360)",
+    "url": "https://engineering.careers360.com/articles/vit-vs-srm-vs-manipal-2026-placement-and-packages-comparison",
+    "official": false
+   },
+   {
+    "title": "VIT fee guide (CollegeDekho)",
+    "url": "https://www.collegedekho.com/news/vit-vellore-fee-structure-2025-course-wise-65289",
+    "official": false
+   },
+   {
+    "title": "VIT NIRF 2026 Engineering data (vit.ac.in, IR-E-U-0490)",
+    "url": "https://vit.ac.in/files/nirf/Engineering-NIRF-2026.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Fee page text not read directly; 4-yr sum is from a secondary guide; placement rate conflicts; VITEEE candidate numbers not found."
+ },
+ {
+  "id": "met",
+  "type": "college",
+  "name": "MET (MIT Manipal)",
+  "institutes": [
+   {
+    "name": "MIT Manipal",
+    "feeTotal": "~₹6-24 lakh total tuition range by branch (Shiksha; CSE at top end)",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "₹8.5 LPA (NIRF 2025, 2023-24 batch; median); 2024-25 not confirmed",
+    "avgPackage": "~₹11.7 LPA (Manipal-wide 2024-25, not MIT-only)",
+    "highestPackage": "not found",
+    "placementRate": "~86% (Shiksha 2025; unclear scope)",
+    "higherStudies": "not found",
+    "source": "https://www.shiksha.com/college/manipal-institute-of-technology-mahe-3225/placement"
+   }
+  ],
+  "successRate": "MET 2025 candidates/seats not found.",
+  "after": "IT services/product jobs, core; MS abroad (strong trend), MBA, GATE.",
+  "bestPaths": "CSE/IT and top CGPA; MS abroad is a common route; median ~₹8-10 LPA against high fees.",
+  "flow": [
+   {
+    "stage": "B.Tech CSE at MIT Manipal",
+    "salary": "—"
+   },
+   {
+    "stage": "SDE/Analyst (0-2 yrs)",
+    "salary": "₹6-14 LPA (approx.)"
+   },
+   {
+    "stage": "Senior engineer (3-5 yrs)",
+    "salary": "₹15-30 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹30-60 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "MIT Manipal placement (Shiksha)",
+    "url": "https://www.shiksha.com/college/manipal-institute-of-technology-mahe-3225/placement",
+    "official": false
+   },
+   {
+    "title": "MIT Manipal placement (Careers360)",
+    "url": "https://www.careers360.com/colleges/manipal-institute-of-technology-manipal/placement",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No official MIT-specific 2024-25 figures; fee total unverified; exam stats not found."
+ },
+ {
+  "id": "srmjeee",
+  "type": "college",
+  "name": "SRMJEEE (SRM Kattankulathur)",
+  "institutes": [
+   {
+    "name": "SRM IST Kattankulathur",
+    "feeTotal": "not found",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "₹6.32 LPA (NIRF 2026, 2024-25 engineering; median)",
+    "avgPackage": "~₹6.5-7.1 LPA (secondary)",
+    "highestPackage": "₹61 LPA (2025, secondary)",
+    "placementRate": "94% (4,144 of 4,408; msmunify citing NIRF 2026)",
+    "higherStudies": "not found",
+    "source": "https://msmunify.com/in/college/srmist-chennai/placements"
+   }
+  ],
+  "successRate": "SRMJEEE applicant/seat numbers not found.",
+  "after": "IT services and mass recruiters, some product firms; MS abroad, MBA, GATE.",
+  "bestPaths": "Median ~₹6 LPA; CSE and top performers reach ₹12 LPA+ with a few top offers (₹60 LPA).",
+  "flow": [
+   {
+    "stage": "B.Tech CSE at SRM",
+    "salary": "—"
+   },
+   {
+    "stage": "Software engineer (0-2 yrs)",
+    "salary": "₹4-9 LPA (approx.)"
+   },
+   {
+    "stage": "Senior engineer (3-5 yrs)",
+    "salary": "₹10-22 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹22-50 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SRMIST placements (msmunify, NIRF 2026)",
+    "url": "https://msmunify.com/in/college/srmist-chennai/placements",
+    "official": false
+   },
+   {
+    "title": "SRMIST placement (Shiksha)",
+    "url": "https://www.shiksha.com/university/srm-institute-of-science-and-technology-kattankulathur-chennai-24749/placement",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Fees and exam statistics not found; single secondary source for NIRF median."
+ },
+ {
+  "id": "privengg",
+  "type": "college",
+  "name": "Other private (KIIT, Amrita, LPU)",
+  "institutes": [
+   {
+    "name": "KIIT Bhubaneswar",
+    "feeTotal": "not found",
+    "year": "2024",
+    "minPackage": "not found",
+    "medianPackage": "₹7.5 LPA (2024, secondary) / ₹9.7 LPA (NIRF 2023-24 per Shiksha)",
+    "avgPackage": "₹8.5 LPA (2024, secondary)",
+    "highestPackage": "₹53 LPA (2024, secondary)",
+    "placementRate": "83% (2024, Shiksha)",
+    "higherStudies": "not found",
+    "source": "https://www.shiksha.com/university/kiit-kalinga-institute-of-industrial-technology-bhubaneswar-37926/placement"
+   },
+   {
+    "name": "Amrita Vishwa Vidyapeetham",
+    "feeTotal": "not found",
+    "year": "2023-24",
+    "minPackage": "not found",
+    "medianPackage": "₹7.75 LPA (NIRF, 2023-24; median)",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "~61.5% (1,619 of 2,634 UG 4-yr graduating, NIRF 2025, 2023-24 batch; calculated from NIRF data)",
+    "higherStudies": "311 of 2,634 UG 4-yr graduating (~11.8%) (NIRF 2025, 2023-24 batch)",
+    "source": "https://msmunify.com/in/college/amrita-vishwa-vidyapeetham/placements"
+   },
+   {
+    "name": "LPU Jalandhar",
+    "feeTotal": "not found",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "₹1.02 Cr (single record offer, 2025)",
+    "placementRate": "~1,700 job offers reported",
+    "higherStudies": "not found",
+    "source": "https://news.careers360.com/lpu-placements-2025-btech-ece-student-grabs-rs-1-02-crore-package-1700-get-job-offers"
+   }
+  ],
+  "successRate": "No common exam; admissions via own entrance/JEE Main with mostly open seats.",
+  "after": "IT services, some product jobs; MS abroad, MBA, GATE.",
+  "bestPaths": "Median packages are modest; headline crores are rare outliers. Choose branch and skills; compare fee against median.",
+  "flow": [
+   {
+    "stage": "B.Tech CSE at private university",
+    "salary": "—"
+   },
+   {
+    "stage": "Software engineer (0-2 yrs)",
+    "salary": "₹4-9 LPA (approx.)"
+   },
+   {
+    "stage": "Senior engineer (3-5 yrs)",
+    "salary": "₹10-22 LPA (approx.)"
+   },
+   {
+    "stage": "Lead/Manager (8-10 yrs)",
+    "salary": "₹22-50 LPA (approx.)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "KIIT placement 2025 highlights",
+    "url": "https://kiit.ac.in/placement/campus-placement-2025-graduating-batch/",
+    "official": true
+   },
+   {
+    "title": "KIIT placement (Shiksha)",
+    "url": "https://www.shiksha.com/university/kiit-kalinga-institute-of-industrial-technology-bhubaneswar-37926/placement",
+    "official": false
+   },
+   {
+    "title": "LPU 2025 placements (Careers360)",
+    "url": "https://news.careers360.com/lpu-placements-2025-btech-ece-student-grabs-rs-1-02-crore-package-1700-get-job-offers",
+    "official": false
+   },
+   {
+    "title": "Amrita NIRF 2025 Engineering data (webfiles.amrita.edu, IR-E-U-0436)",
+    "url": "https://webfiles.amrita.edu/2025/02/avvp-2025-engineering.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "Fees not found for any; LPU median not found; KIIT median conflicts; KIIT official page not opened."
+ },
+ {
+  "id": "imucet",
+  "type": "college",
+  "name": "IMU CET (Indian Maritime University: B.Tech Marine, B.Sc Nautical)",
+  "institutes": [
+   {
+    "name": "IMU (Kolkata/Chennai campuses) B.Tech Marine Engg",
+    "feeTotal": "~₹11.4 lakh (IMU Chennai) / ~₹2.25 lakh per year (IMU Kolkata) per Collegedunia; private affiliated ~₹13 lakh",
+    "year": "2025",
+    "minPackage": "not found",
+    "medianPackage": "not found (shore job ₹6 LPA at one private marine college only)",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "~70% (IMU Kolkata) to 90% (B.Tech Marine 2025 branch data), secondary",
+    "higherStudies": "not found",
+    "source": "https://s4.collegedunia.com/university/56944-indian-maritime-university-imu-kolkata"
+   }
+  ],
+  "successRate": "IMU CET 2025 held 8 June; candidate numbers and seats not found.",
+  "after": "Sea career: trainee/junior engineer then officer on ships; shore jobs (shipyards, ports, shipping companies); MBA, Merchant Navy ranks.",
+  "bestPaths": "Sea jobs are tax-friendly, but need medical fitness and long periods away; promotion to Chief Engineer/Master takes ~10-15 yrs.",
+  "flow": [
+   {
+    "stage": "B.Tech Marine Engg (4 yr, incl. sea training)",
+    "salary": "—"
+   },
+   {
+    "stage": "Trainee/4th Engineer or Jr Officer (0-2 yrs)",
+    "salary": "not found; commonly quoted ₹5-10 LPA (unverified)"
+   },
+   {
+    "stage": "2nd/3rd Engineer or Officer (3-6 yrs)",
+    "salary": "~₹15-30 LPA (unverified)"
+   },
+   {
+    "stage": "Chief Engineer/Captain (10-15 yrs)",
+    "salary": "~₹40 LPA-1 Cr+ (unverified)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "IMU Kolkata fees (Collegedunia)",
+    "url": "https://s4.collegedunia.com/university/56944-indian-maritime-university-imu-kolkata",
+    "official": false
+   },
+   {
+    "title": "IMU placement (CollegeDekho)",
+    "url": "https://www.collegedekho.com/colleges/indian-maritime-university-placement",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No official fee, salary, or exam statistics found; sea-pay figures are unverified estimates with no cited source; B.Sc Nautical not covered."
+ }
+]

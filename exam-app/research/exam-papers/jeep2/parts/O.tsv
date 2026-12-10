@@ -1,0 +1,255 @@
+year	paper	source	q_no	subject	section	marks	neg	type	chapter	concept	gist	nature	flag
+2025	30 Jan B.Arch	image	1	Mathematics	Mathematics Section A	4	1	MCQ1	M11-2	Relations: reflexive/symmetric closure	Count extra pairs needed to make a relation on a small set reflexive and symmetric, then add	numerical	
+2025	30 Jan B.Arch	image	2	Mathematics	Mathematics Section A	4	1	MCQ1	M11-2	Domain of a function	Find domain of a log-plus-root function, then evaluate a combination of the interval ends	numerical	
+2025	30 Jan B.Arch	image	3	Mathematics	Mathematics Section A	4	1	MCQ1	M11-4	Square root of complex number	Given a complex square root form, find sum of squares of its real and imaginary parts	numerical	
+2025	30 Jan B.Arch	image	4	Mathematics	Mathematics Section A	4	1	MCQ1	M11-4	Exponential equation roots	Product of real roots of an equation with conjugate surd bases raised to a power	numerical	
+2025	30 Jan B.Arch	image	5	Mathematics	Mathematics Section A	4	1	MCQ1	M12-4	Linear system consistency	Parameter combination for which a 3-equation linear system has infinitely many solutions	numerical	
+2025	30 Jan B.Arch	image	6	Mathematics	Mathematics Section A	4	1	MCQ1	M11-8	Arithmetic progression condition	Four numbers in AP with a product-sum constraint; find the largest value of one	numerical	
+2025	30 Jan B.Arch	image	7	Mathematics	Mathematics Section A	4	1	MCQ1	M11-6	Counting triangles from points	Triangles formed by points chosen on two parallel lines	numerical	
+2025	30 Jan B.Arch	image	8	Mathematics	Mathematics Section A	4	1	MCQ1	M11-13	Mean and variance	Given mean of a frequency table with unknown frequencies, find variance	numerical	
+2025	30 Jan B.Arch	image	9	Mathematics	Mathematics Section A	4	1	MCQ1	M11-14	Probability of independent events	Probability a random question is solved by neither of two people with given solve rates	numerical	
+2025	30 Jan B.Arch	image	10	Mathematics	Mathematics Section A	4	1	MCQ1	M11-10	Parabola: chord and focus triangle	Area of triangle formed by focus and intersection of a line with a parabola	numerical	
+2025	30 Jan B.Arch	image	11	Mathematics	Mathematics Section A	4	1	MCQ1	M11-9	Equilateral triangle geometry	Area of quadrilateral from incentre and perpendicular feet in an equilateral triangle with given vertices	numerical	
+2025	30 Jan B.Arch	image	12	Mathematics	Mathematics Section A	4	1	MCQ1	M11-10	Ellipse: latus rectum	Length of latus rectum given eccentricity and focal distance	numerical	
+2025	30 Jan B.Arch	image	13	Mathematics	Mathematics Section A	4	1	MCQ1	M11-10	Circle: locus of centroid	Locus of centroid of triangle formed by origin and axis intercepts of a circle through origin	reasoning	
+2025	30 Jan B.Arch	image	14	Mathematics	Mathematics Section A	4	1	MCQ1	M12-11	3D: distance point to line	Perpendicular length from a point to a line given in symmetric form	numerical	
+2025	30 Jan B.Arch	image	15	Mathematics	Mathematics Section A	4	1	MCQ1	M12-11	3D: angle between lines	Line perpendicular to two given lines through a point; find angle with another line	numerical	
+2025	30 Jan B.Arch	image	16	Mathematics	Mathematics Section A	4	1	MCQ1	M12-7	Definite integral via functional equation	Evaluate an integral where f satisfies an integral relation	numerical	
+2025	30 Jan B.Arch	image	17	Mathematics	Mathematics Section A	4	1	MCQ1	M12-2	Inverse trig: limit of cot-inverse sum	Limit of trig expression of a sum of inverse cotangent terms	numerical	
+2025	30 Jan B.Arch	image	18	Mathematics	Mathematics Section A	4	1	MCQ1	M12-8	Area between curves	Area enclosed between cos x and its modulus over a given interval	numerical	
+2025	30 Jan B.Arch	image	19	Mathematics	Mathematics Section A	4	1	MCQ1	M12-7	Definite integral of surd rational	Evaluate definite integral with square-root rational integrand and exponentiate	numerical	
+2025	30 Jan B.Arch	image	20	Mathematics	Mathematics Section A	4	1	MCQ1	M12-5	Continuity of piecewise log function	Find value making a log-quotient piecewise function continuous at zero	numerical	
+2025	30 Jan B.Arch	image	21	Mathematics	Mathematics Section B	4	1	NUM	M12-3	Matrix equation	Given AP=B and a row-matrix product, find the scalar value of resulting 1x1 matrix	numerical	
+2025	30 Jan B.Arch	image	22	Mathematics	Mathematics Section B	4	1	NUM	M11-7	Sum of squared binomial coefficients	Weighted sum of squares of binomial coefficients expressed as m times nCm; find m+n	numerical	
+2025	30 Jan B.Arch	image	23	Mathematics	Mathematics Section B	4	1	NUM	M12-2	Inverse trig sum	Sum of a trig-inverse expression up to n squared equals polynomial; find combination of coefficients	numerical	
+2025	30 Jan B.Arch	image	24	Mathematics	Mathematics Section B	4	1	NUM	M12-10	Vectors: decomposition	Vector in span of two vectors satisfying dot and cross product conditions; find its squared magnitude	numerical	
+2025	30 Jan B.Arch	image	25	Mathematics	Mathematics Section B	4	1	NUM	M12-9	Differential equation of circle family	Form DE of circles through two symmetric points and sum the coefficients	numerical	
+2025	30 Jan B.Arch	image	26	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-4	Scale in architecture	Name the scale category of a structure meant to impress from far away	recall	
+2025	30 Jan B.Arch	image	27	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-2	Visible surfaces of 3D object	Count visible surfaces of an isometric solid with cut-outs	diagram/graph	
+2025	30 Jan B.Arch	image	28	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Pick the correct view of an isometric object seen along an arrow	diagram/graph	
+2025	30 Jan B.Arch	image	29	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Choose the correct view of an object seen along an arrow	diagram/graph	
+2025	30 Jan B.Arch	image	30	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-2	Visible surfaces of 3D object	Count visible surfaces of a 3D solid with a notch	diagram/graph	
+2025	30 Jan B.Arch	image	31	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-2	Visible surfaces of 3D object	Count visible surfaces of a compound solid drawing	diagram/graph	
+2025	30 Jan B.Arch	image	32	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Select the correct view in an arrow direction for a roofed block with circle	diagram/graph	
+2025	30 Jan B.Arch	image	33	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Top view from 3D view	Identify the correct top view of a cylindrical-protrusion solid	diagram/graph	
+2025	30 Jan B.Arch	image	34	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Choose the correct side view along an arrow for the same kind of solid	diagram/graph	
+2025	30 Jan B.Arch	image	35	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Select correct view along arrow of a stepped object	diagram/graph	
+2025	30 Jan B.Arch	image	36	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Top view from 3D view	Identify correct top view of a given 3D object	diagram/graph	
+2025	30 Jan B.Arch	image	37	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-2	Edges of a cube	Count edges of a cube	recall	
+2025	30 Jan B.Arch	image	38	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Counting figures: squares	Count the squares in a cross-shaped pattern	reasoning	
+2025	30 Jan B.Arch	image	39	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Figure series completion	Pick the shape that completes a rotating-symbol sequence	reasoning	
+2025	30 Jan B.Arch	image	40	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Odd one out (figures)	Identify the figure that differs from the other three	reasoning	
+2025	30 Jan B.Arch	image	41	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of word	Pick mirror image of a word about a given axis	diagram/graph	
+2025	30 Jan B.Arch	image	42	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Counting figures: triangles	Count triangles in a subdivided triangular diagram	reasoning	
+2025	30 Jan B.Arch	image	43	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Water image of word	Choose the water image of a given word	diagram/graph	
+2025	30 Jan B.Arch	image	44	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of word	Pick mirror image of a longer word about an axis	diagram/graph	
+2025	30 Jan B.Arch	image	45	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of figure	Choose correct mirror image of a composite line figure	diagram/graph	
+2025	30 Jan B.Arch	image	46	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Timber for furniture	Which listed wood is an excellent hardwood for furniture	recall	
+2025	30 Jan B.Arch	image	47	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-4	Colour schemes	Which colour scheme is calming for bedrooms and bathrooms	recall	
+2025	30 Jan B.Arch	image	48	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings and architects	Name the firm that designed Bharat Mandapam	recall	
+2025	30 Jan B.Arch	image	49	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Analogy: roof and pier	Complete the analogy gable:roof :: pier:?	reasoning	
+2025	30 Jan B.Arch	image	50	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Architectural styles: chhatri	Style in which chhatris are common decorative elements	recall	
+2025	30 Jan B.Arch	image	51	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-4	Proportion: golden ratio	Identify the aesthetically pleasing proportion used in architecture	recall	
+2025	30 Jan B.Arch	image	52	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Roof truss function	Primary function of a roof truss	recall	
+2025	30 Jan B.Arch	image	53	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings and architects	Who built Hawa Mahal at Jaipur	recall	
+2025	30 Jan B.Arch	image	54	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Exposed aggregate concrete	How the textured appearance of exposed aggregate concrete is created	recall	
+2025	30 Jan B.Arch	image	55	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	International style	What the term International style describes	recall	
+2025	30 Jan B.Arch	image	56	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Textured finishing materials	Material known for textured surface used on facades	recall	
+2025	30 Jan B.Arch	image	57	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings and architects	Architect of Central Vista Redevelopment Project	recall	
+2025	30 Jan B.Arch	image	58	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings and architects	Architect of Guggenheim Museum in Manhattan	recall	
+2025	30 Jan B.Arch	image	59	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Architecture bodies in India	Organisation maintaining the register of architects in India	recall	
+2025	30 Jan B.Arch	image	60	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Fenestration	Meaning of fenestration in architecture	recall	
+2025	30 Jan B.Arch	image	61	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings and architects	Architect of National Gallery of Art	recall	
+2025	30 Jan B.Arch	image	62	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Standards bodies	Expand the abbreviation ISI	recall	
+2025	30 Jan B.Arch	image	63	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings: Parthenon	City where the Parthenon stands	recall	
+2025	30 Jan B.Arch	image	64	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Government schemes: PRASAD	Full form of the PRASAD scheme	recall	
+2025	30 Jan B.Arch	image	65	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-1	Pritzker laureates and years	Match architects to the year of their Pritzker Prize	recall	
+2025	30 Jan B.Arch	image	66	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-1	Famous buildings and descriptions	Match landmark buildings to what they are	recall	
+2025	30 Jan B.Arch	image	67	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-1	Architectural elements terms	Match architectural terms (abacus, baluster etc.) to their meanings	recall	
+2025	30 Jan B.Arch	image	68	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-1	Paint finishes and gloss	Match paint finish types to gloss level	recall	
+2025	30 Jan B.Arch	image	69	Architecture Aptitude	Aptitude Test	4	1	AR	AA-4	Human and monumental scale	Judge two statements about human scale and monumental scale	conceptual	
+2025	30 Jan B.Arch	image	70	Architecture Aptitude	Aptitude Test	4	1	AR	AA-4	Colour triangle	Judge two statements about primary and secondary colours in a colour triangle	conceptual	
+2025	30 Jan B.Arch	image	71	Architecture Aptitude	Aptitude Test	4	1	AR	AA-1	Climate and latitude	Judge two statements about sun effects and latitude of a place	conceptual	
+2025	30 Jan B.Arch	image	72	Architecture Aptitude	Aptitude Test	4	1	AR	AA-1	Rainfall and humidity	Judge two statements about rain as a humidity indicator and its measurement unit	conceptual	
+2025	30 Jan B.Arch	image	73	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Indian temple styles	Identify the temple style shown in a photograph	recall	
+2025	30 Jan B.Arch	image	74	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings: identification	Identify the famous mosque building in a photograph	recall	
+2025	30 Jan B.Arch	image	75	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of figure	Pick correct mirror image of a grid figure with shapes	diagram/graph	
+2025	30 Jan B.Arch	image	76	Drawing Test	Drawing	50	0	DRAW	0	Monochrome rendering sketch	Reproduce a given decorative face-and-headgear picture as a monochrome tonal sketch showing depth	diagram/graph	chapter unsure: not clearly urbanscape/landscape/rural; printed 50 marks; drawing not in PDF as answer sheet
+2025	30 Jan B.Arch	image	77	Drawing Test	Drawing	50	0	DRAW	DT-1	Sports court sketch (or Diwali sculpture)	Either make a coloured 3D sculpture of five cracker types for a festival fair, or sketch a basketball court match with spectators	diagram/graph	printed as EITHER/OR (OR); chapter unsure (OR option sculpture)
+2025	9 Apr B.Arch	image	1	Mathematics	Mathematics Section A	4	1	MCQ1	M11-2	Relations: symmetric closure	Relation 'x divides y' on a small set; add counts for making it symmetric and combine	numerical	
+2025	9 Apr B.Arch	image	2	Mathematics	Mathematics Section A	4	1	MCQ1	M11-2	Range of function	Range of a sum of two square-root expressions; find sum of squares of end points	numerical	
+2025	9 Apr B.Arch	image	3	Mathematics	Mathematics Section A	4	1	MCQ1	M11-4	Complex locus: ray and circle	Length of chord cut on a circle in complex plane by a ray with fixed argument	numerical	
+2025	9 Apr B.Arch	image	4	Mathematics	Mathematics Section A	4	1	MCQ1	M12-4	Linear system with many solutions	Parameter sum for which a 3-equation system has more than one solution	numerical	
+2025	9 Apr B.Arch	image	5	Mathematics	Mathematics Section A	4	1	MCQ1	M11-8	Geometric progression sum	G.P. with given first term and a sum relation among terms; find sum of first ten terms	numerical	
+2025	9 Apr B.Arch	image	6	Mathematics	Mathematics Section A	4	1	MCQ1	M11-6	Dictionary rank of word	Find the word at a given position when letters of a word are arranged alphabetically	numerical	
+2025	9 Apr B.Arch	image	7	Mathematics	Mathematics Section A	4	1	MCQ1	M11-7	Binomial: integral terms	Count integral terms in expansion with fractional-power surds and large exponent	numerical	
+2025	9 Apr B.Arch	image	8	Mathematics	Mathematics Section A	4	1	MCQ1	M11-14	Probability: alternating dice game	Probability that first player wins a throw-sum race with two target sums	numerical	
+2025	9 Apr B.Arch	image	9	Mathematics	Mathematics Section A	4	1	MCQ1	M11-13	Mean and standard deviation	Given mean and SD of four numbers, find the variance after a fifth value is added	numerical	
+2025	9 Apr B.Arch	image	10	Mathematics	Mathematics Section A	4	1	MCQ1	M11-10	Ellipse: latus rectum	Length of latus rectum given distances between foci and between directrices	numerical	
+2025	9 Apr B.Arch	image	11	Mathematics	Mathematics Section A	4	1	MCQ1	M11-10	Ellipse and hyperbola eccentricities	Distance between intersection point of two lines and a point built from squared eccentricities	numerical	
+2025	9 Apr B.Arch	image	12	Mathematics	Mathematics Section A	4	1	MCQ1	M11-9	Equidistant point and triangle area	Point equidistant from two given points with given triangle area; distance of another point from a line	numerical	
+2025	9 Apr B.Arch	image	13	Mathematics	Mathematics Section A	4	1	MCQ1	M11-3	Trig equation solvability	Count integer n for which a cos plus sin equation has a solution	numerical	
+2025	9 Apr B.Arch	image	14	Mathematics	Mathematics Section A	4	1	MCQ1	M12-10	Parallelogram area from vertices	Area of parallelogram given vertices with unknown coordinates	numerical	
+2025	9 Apr B.Arch	image	15	Mathematics	Mathematics Section A	4	1	MCQ1	M12-11	3D: foot of perpendicular	Foot of perpendicular from a point to a line; sum of its coordinates	numerical	
+2025	9 Apr B.Arch	image	16	Mathematics	Mathematics Section A	4	1	MCQ1	M12-6	Max volume cone in sphere	Height of cone of maximum volume inscribed in a sphere of given volume	numerical	stem garbled in 9 Apr combined file; read clean copy in B.Planning file
+2025	9 Apr B.Arch	image	17	Mathematics	Mathematics Section A	4	1	MCQ1	M12-4	Determinant function and limit	Limit of a quotient involving a function defined as a 3x3 determinant	numerical	English stem garbled in combined file; read clean copy in B.Planning file
+2025	9 Apr B.Arch	image	18	Mathematics	Mathematics Section A	4	1	MCQ1	M12-8	Area between sine curve and circle	Area of region between sin x and a semicircle-type curve	numerical	
+2025	9 Apr B.Arch	image	19	Mathematics	Mathematics Section A	4	1	MCQ1	M12-5	Continuity and differentiability points	Count points where a piecewise greatest-integer function fails continuity and differentiability	reasoning	
+2025	9 Apr B.Arch	image	20	Mathematics	Mathematics Section A	4	1	MCQ1	M12-7	Indefinite integral with log terms	Given an integral of log expression and a value, find function at a new point	numerical	
+2025	9 Apr B.Arch	image	21	Mathematics	Mathematics Section B	4	1	NUM	M11-4	Quadratic: sum of cubes of roots	Choose parameter minimizing sum of squares of roots; then compute sum of cubes of roots	numerical	
+2025	9 Apr B.Arch	image	22	Mathematics	Mathematics Section B	4	1	NUM	M11-8	AP with exponential terms	Three exponential-form terms in AP; minimum parameter then sum of first ten terms	numerical	
+2025	9 Apr B.Arch	image	23	Mathematics	Mathematics Section B	4	1	NUM	M11-10	Circles touching externally/internally	Sum of all radius-parameter values for which two given circles meet at exactly one point	numerical	
+2025	9 Apr B.Arch	image	24	Mathematics	Mathematics Section B	4	1	NUM	M12-10	Vectors: dot and cross conditions	Find dot product of two vectors using a given dot and cross product relation	numerical	
+2025	9 Apr B.Arch	image	25	Mathematics	Mathematics Section B	4	1	NUM	M12-9	Linear differential equation IVP	Solve first-order DE with cot term and initial value, evaluate at another point	numerical	
+2025	9 Apr B.Arch	image	26	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-4	Concept of scale	What the architectural concept of scale is associated with (relative size vs human dimensions)	recall	stem garbled in combined file; read clean copy in B.Planning file
+2025	9 Apr B.Arch	image	27	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Analogy: material and element	Complete analogy brick:masonry :: tiles:?	reasoning	
+2025	9 Apr B.Arch	image	28	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of figure	Pick correct mirror image of a square pattern with triangles about an axis	diagram/graph	
+2025	9 Apr B.Arch	image	29	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Forming a square from pieces	Choose three of five polygons that assemble into a square	diagram/graph	
+2025	9 Apr B.Arch	image	30	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Blood-relation puzzle	Identify relation of a woman in a photograph to the speaker from a family riddle	reasoning	
+2025	9 Apr B.Arch	image	31	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Choose correct view of a stepped block seen along an arrow	diagram/graph	
+2025	9 Apr B.Arch	image	32	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Choose correct view of a 3D object along an arrow	diagram/graph	stem partly garbled in PDF
+2025	9 Apr B.Arch	image	33	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Choose correct view along arrow for a notched block	diagram/graph	
+2025	9 Apr B.Arch	image	34	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Top view from 3D view	Identify correct top view of an L-shaped solid	diagram/graph	
+2025	9 Apr B.Arch	image	35	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Top view from 3D view	Identify correct top view of a block with arch cut-out	diagram/graph	
+2025	9 Apr B.Arch	image	36	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Choose correct view along arrow for a block with arch cut-out	diagram/graph	
+2025	9 Apr B.Arch	image	37	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Select the correct front view along arrow for the same style of solid	diagram/graph	
+2025	9 Apr B.Arch	image	38	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Direction and distance	Final distance from start after walking north, then two left turns with given lengths	numerical	stem garbled in combined file; read clean copy in B.Planning file
+2025	9 Apr B.Arch	image	39	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Odd one out (figures)	Identify the odd figure among four with shapes and dots	reasoning	
+2025	9 Apr B.Arch	image	40	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Counting figures: squares	Count all squares in a rectangular grid	reasoning	
+2025	9 Apr B.Arch	image	41	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Figure series completion	Pick the figure replacing the question mark in a cross-with-symbols sequence	reasoning	
+2025	9 Apr B.Arch	image	42	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Odd one out when divided	Find odd figure when objects are divided vertically through centre	reasoning	
+2025	9 Apr B.Arch	image	43	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Direction sense	Final facing direction after a series of turns starting east	reasoning	
+2025	9 Apr B.Arch	image	44	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of word	Mirror image of a word about the X-X' axis	diagram/graph	
+2025	9 Apr B.Arch	image	45	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of word	Mirror image of a word about the Y-Y axis	diagram/graph	
+2025	9 Apr B.Arch	image	46	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of figure	Pick correct mirror image of a nested-shapes figure	diagram/graph	
+2025	9 Apr B.Arch	image	47	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Building materials in facades	Identify the most used building material in a photographed facade	recall	
+2025	9 Apr B.Arch	image	48	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings: identification	Name the monument shown in a photograph (Parthenon)	recall	
+2025	9 Apr B.Arch	image	49	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Architecture books	Which Venturi book is pivotal to post-modern architecture	recall	
+2025	9 Apr B.Arch	image	50	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Building materials: sandpaper	Material traditionally used to make sandpaper	recall	
+2025	9 Apr B.Arch	image	51	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings and architects	Designer of the Sagrada Familia in Barcelona	recall	
+2025	9 Apr B.Arch	image	52	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Architectural styles: Gothic	Style where pointed arches and flying buttresses were prominent	recall	
+2025	9 Apr B.Arch	image	53	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Acoustical design	What acoustical design deals with in a building	recall	
+2025	9 Apr B.Arch	image	54	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Window mullion function	Primary purpose of a mullion in window design	recall	
+2025	9 Apr B.Arch	image	55	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Area terminology	Name for the usable floor area of a building	recall	
+2025	9 Apr B.Arch	image	56	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings: Statue of Unity	Location of the Statue of Unity	recall	
+2025	9 Apr B.Arch	image	57	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-4	Proportion: golden ratio	Name of the classical proportion represented by 1.628	recall	
+2025	9 Apr B.Arch	image	58	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Timber: growth rings	What rings of a wooden log represent	recall	
+2025	9 Apr B.Arch	image	59	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	History of arch	Which ancient civilization is credited with inventing the arch	recall	
+2025	9 Apr B.Arch	image	60	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings: Paris iron structure	Paris structure known for wrought iron lattice completed 1889	recall	
+2025	9 Apr B.Arch	image	61	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Garden styles	Which garden style emphasises a four-part layout	recall	stem partly garbled in PDF; read from Hindi
+2025	9 Apr B.Arch	image	62	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-4	Colour effect on room size	Appearance of a room painted in a dark colour	conceptual	
+2025	9 Apr B.Arch	image	63	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Counting paths (permutation)	Number of ways to enter a building with several entrances connected by stairs or elevators	numerical	
+2025	9 Apr B.Arch	image	64	Architecture Aptitude	Aptitude Test	4	1	AR	AA-1	Form follows function	Judge two statements about the principle form follows function	conceptual	
+2025	9 Apr B.Arch	image	65	Architecture Aptitude	Aptitude Test	4	1	AR	AA-1	Sun altitude at Tropic of Capricorn	Judge two statements about sun altitude at the Tropic of Capricorn and axial tilt	conceptual	
+2025	9 Apr B.Arch	image	66	Architecture Aptitude	Aptitude Test	4	1	AR	AA-1	Stone hardness	Judge statements that granite is hardest stone and marble is soft	conceptual	
+2025	9 Apr B.Arch	image	67	Architecture Aptitude	Aptitude Test	4	1	AR	AA-1	Wind and seismic design	Judge two statements about wind speed in tall buildings and rigidity in earthquake zones	conceptual	
+2025	9 Apr B.Arch	image	68	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-2	Building and shape matching	Match buildings (stupa, column, pyramid, palace) to geometric shapes	recall	
+2025	9 Apr B.Arch	image	69	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-1	Landscape/site elements and functions	Match design elements (columns, trees, building form, water supply) with their aesthetic or functional roles	recall	English stem garbled in PDF; read from Hindi
+2025	9 Apr B.Arch	image	70	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-1	Temples and locations	Match temples (Sun, Shiva, Balaji, Brahma) to places	recall	
+2025	9 Apr B.Arch	image	71	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-1	Construction equipment and functions	Match construction machines (bulldozer, crane etc.) to uses	recall	
+2025	9 Apr B.Arch	image	72	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Sustainable Development Goals	Expand abbreviation SDG	recall	
+2025	9 Apr B.Arch	image	73	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Green building rating: GRIHA	Expand abbreviation GRIHA	recall	
+2025	9 Apr B.Arch	image	74	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Energy codes: ECBC	Expand abbreviation ECBC	recall	
+2025	9 Apr B.Arch	image	75	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Urban schemes: HRIDAY	Expand abbreviation HRIDAY	recall	
+2025	9 Apr B.Arch	image	101	Drawing Test	Drawing	50	0	DRAW	DT-1	Black-and-white proportional sketch	Make a proportional black-and-white sketch of a given monumental gateway picture with proper light and shade	diagram/graph	
+2025	9 Apr B.Arch	image	102	Drawing Test	Drawing	50	0	DRAW	DT-1	Treehouse or street-food festival sketch	Either sketch a nature-integrated treehouse with wooden materials, or depict an urban street-food festival scene, in colour	diagram/graph	printed as EITHER/OR; treehouse option would be landscape (DT-2)
+2025	9 Apr B.Plan	image	1	Mathematics	Mathematics Section A	4	1	MCQ1	M11-2	Relations: symmetric closure	Relation 'x divides y' on a small set; add counts for making it symmetric and combine	numerical	
+2025	9 Apr B.Plan	image	2	Mathematics	Mathematics Section A	4	1	MCQ1	M11-2	Range of function	Range of a sum of two square-root expressions; find sum of squares of end points	numerical	
+2025	9 Apr B.Plan	image	3	Mathematics	Mathematics Section A	4	1	MCQ1	M11-4	Complex locus: ray and circle	Length of chord cut on a circle in complex plane by a ray with fixed argument	numerical	
+2025	9 Apr B.Plan	image	4	Mathematics	Mathematics Section A	4	1	MCQ1	M12-4	Linear system with many solutions	Parameter sum for which a 3-equation system has more than one solution	numerical	
+2025	9 Apr B.Plan	image	5	Mathematics	Mathematics Section A	4	1	MCQ1	M11-8	Geometric progression sum	G.P. with given first term and a sum relation among terms; find sum of first ten terms	numerical	
+2025	9 Apr B.Plan	image	6	Mathematics	Mathematics Section A	4	1	MCQ1	M11-6	Dictionary rank of word	Find the word at a given position when letters of a word are arranged alphabetically	numerical	
+2025	9 Apr B.Plan	image	7	Mathematics	Mathematics Section A	4	1	MCQ1	M11-7	Binomial: integral terms	Count integral terms in expansion with fractional-power surds and large exponent	numerical	
+2025	9 Apr B.Plan	image	8	Mathematics	Mathematics Section A	4	1	MCQ1	M11-14	Probability: alternating dice game	Probability that first player wins a throw-sum race with two target sums	numerical	
+2025	9 Apr B.Plan	image	9	Mathematics	Mathematics Section A	4	1	MCQ1	M11-13	Mean and standard deviation	Given mean and SD of four numbers, find the variance after a fifth value is added	numerical	
+2025	9 Apr B.Plan	image	10	Mathematics	Mathematics Section A	4	1	MCQ1	M11-10	Ellipse: latus rectum	Length of latus rectum given distances between foci and between directrices	numerical	
+2025	9 Apr B.Plan	image	11	Mathematics	Mathematics Section A	4	1	MCQ1	M11-10	Ellipse and hyperbola eccentricities	Distance between intersection point of two lines and a point built from squared eccentricities	numerical	
+2025	9 Apr B.Plan	image	12	Mathematics	Mathematics Section A	4	1	MCQ1	M11-9	Equidistant point and triangle area	Point equidistant from two given points with given triangle area; distance of another point from a line	numerical	
+2025	9 Apr B.Plan	image	13	Mathematics	Mathematics Section A	4	1	MCQ1	M11-3	Trig equation solvability	Count integer n for which a cos plus sin equation has a solution	numerical	
+2025	9 Apr B.Plan	image	14	Mathematics	Mathematics Section A	4	1	MCQ1	M12-10	Parallelogram area from vertices	Area of parallelogram given vertices with unknown coordinates	numerical	
+2025	9 Apr B.Plan	image	15	Mathematics	Mathematics Section A	4	1	MCQ1	M12-11	3D: foot of perpendicular	Foot of perpendicular from a point to a line; sum of its coordinates	numerical	
+2025	9 Apr B.Plan	image	16	Mathematics	Mathematics Section A	4	1	MCQ1	M12-6	Max volume cone in sphere	Height of cone of maximum volume inscribed in a sphere of given volume	numerical	stem garbled in 9 Apr combined file; read clean copy in B.Planning file
+2025	9 Apr B.Plan	image	17	Mathematics	Mathematics Section A	4	1	MCQ1	M12-4	Determinant function and limit	Limit of a quotient involving a function defined as a 3x3 determinant	numerical	English stem garbled in combined file; read clean copy in B.Planning file
+2025	9 Apr B.Plan	image	18	Mathematics	Mathematics Section A	4	1	MCQ1	M12-8	Area between sine curve and circle	Area of region between sin x and a semicircle-type curve	numerical	
+2025	9 Apr B.Plan	image	19	Mathematics	Mathematics Section A	4	1	MCQ1	M12-5	Continuity and differentiability points	Count points where a piecewise greatest-integer function fails continuity and differentiability	reasoning	
+2025	9 Apr B.Plan	image	20	Mathematics	Mathematics Section A	4	1	MCQ1	M12-7	Indefinite integral with log terms	Given an integral of log expression and a value, find function at a new point	numerical	
+2025	9 Apr B.Plan	image	21	Mathematics	Mathematics Section B	4	1	NUM	M11-4	Quadratic: sum of cubes of roots	Choose parameter minimizing sum of squares of roots; then compute sum of cubes of roots	numerical	
+2025	9 Apr B.Plan	image	22	Mathematics	Mathematics Section B	4	1	NUM	M11-8	AP with exponential terms	Three exponential-form terms in AP; minimum parameter then sum of first ten terms	numerical	
+2025	9 Apr B.Plan	image	23	Mathematics	Mathematics Section B	4	1	NUM	M11-10	Circles touching externally/internally	Sum of all radius-parameter values for which two given circles meet at exactly one point	numerical	
+2025	9 Apr B.Plan	image	24	Mathematics	Mathematics Section B	4	1	NUM	M12-10	Vectors: dot and cross conditions	Find dot product of two vectors using a given dot and cross product relation	numerical	
+2025	9 Apr B.Plan	image	25	Mathematics	Mathematics Section B	4	1	NUM	M12-9	Linear differential equation IVP	Solve first-order DE with cot term and initial value, evaluate at another point	numerical	
+2025	9 Apr B.Plan	image	26	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-4	Concept of scale	What the architectural concept of scale is associated with (relative size vs human dimensions)	recall	stem garbled in combined file; read clean copy in B.Planning file
+2025	9 Apr B.Plan	image	27	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Analogy: material and element	Complete analogy brick:masonry :: tiles:?	reasoning	
+2025	9 Apr B.Plan	image	28	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of figure	Pick correct mirror image of a square pattern with triangles about an axis	diagram/graph	
+2025	9 Apr B.Plan	image	29	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Forming a square from pieces	Choose three of five polygons that assemble into a square	diagram/graph	
+2025	9 Apr B.Plan	image	30	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Blood-relation puzzle	Identify relation of a woman in a photograph to the speaker from a family riddle	reasoning	
+2025	9 Apr B.Plan	image	31	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Choose correct view of a stepped block seen along an arrow	diagram/graph	
+2025	9 Apr B.Plan	image	32	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Choose correct view of a 3D object along an arrow	diagram/graph	stem partly garbled in PDF
+2025	9 Apr B.Plan	image	33	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Choose correct view along arrow for a notched block	diagram/graph	
+2025	9 Apr B.Plan	image	34	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Top view from 3D view	Identify correct top view of an L-shaped solid	diagram/graph	
+2025	9 Apr B.Plan	image	35	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Top view from 3D view	Identify correct top view of a block with arch cut-out	diagram/graph	
+2025	9 Apr B.Plan	image	36	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Choose correct view along arrow for a block with arch cut-out	diagram/graph	
+2025	9 Apr B.Plan	image	37	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-6	Elevation from 3D view	Select the correct front view along arrow for the same style of solid	diagram/graph	
+2025	9 Apr B.Plan	image	38	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Direction and distance	Final distance from start after walking north, then two left turns with given lengths	numerical	stem garbled in combined file; read clean copy in B.Planning file
+2025	9 Apr B.Plan	image	39	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Odd one out (figures)	Identify the odd figure among four with shapes and dots	reasoning	
+2025	9 Apr B.Plan	image	40	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Counting figures: squares	Count all squares in a rectangular grid	reasoning	
+2025	9 Apr B.Plan	image	41	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Figure series completion	Pick the figure replacing the question mark in a cross-with-symbols sequence	reasoning	
+2025	9 Apr B.Plan	image	42	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Odd one out when divided	Find odd figure when objects are divided vertically through centre	reasoning	
+2025	9 Apr B.Plan	image	43	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Direction sense	Final facing direction after a series of turns starting east	reasoning	
+2025	9 Apr B.Plan	image	44	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of word	Mirror image of a word about the X-X' axis	diagram/graph	
+2025	9 Apr B.Plan	image	45	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of word	Mirror image of a word about the Y-Y axis	diagram/graph	
+2025	9 Apr B.Plan	image	46	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-5	Mirror image of figure	Pick correct mirror image of a nested-shapes figure	diagram/graph	
+2025	9 Apr B.Plan	image	47	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Building materials in facades	Identify the most used building material in a photographed facade	recall	
+2025	9 Apr B.Plan	image	48	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings: identification	Name the monument shown in a photograph (Parthenon)	recall	
+2025	9 Apr B.Plan	image	49	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Architecture books	Which Venturi book is pivotal to post-modern architecture	recall	
+2025	9 Apr B.Plan	image	50	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Building materials: sandpaper	Material traditionally used to make sandpaper	recall	
+2025	9 Apr B.Plan	image	51	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings and architects	Designer of the Sagrada Familia in Barcelona	recall	
+2025	9 Apr B.Plan	image	52	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Architectural styles: Gothic	Style where pointed arches and flying buttresses were prominent	recall	
+2025	9 Apr B.Plan	image	53	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Acoustical design	What acoustical design deals with in a building	recall	
+2025	9 Apr B.Plan	image	54	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Window mullion function	Primary purpose of a mullion in window design	recall	
+2025	9 Apr B.Plan	image	55	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Area terminology	Name for the usable floor area of a building	recall	
+2025	9 Apr B.Plan	image	56	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings: Statue of Unity	Location of the Statue of Unity	recall	
+2025	9 Apr B.Plan	image	57	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-4	Proportion: golden ratio	Name of the classical proportion represented by 1.628	recall	
+2025	9 Apr B.Plan	image	58	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Timber: growth rings	What rings of a wooden log represent	recall	
+2025	9 Apr B.Plan	image	59	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	History of arch	Which ancient civilization is credited with inventing the arch	recall	
+2025	9 Apr B.Plan	image	60	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Famous buildings: Paris iron structure	Paris structure known for wrought iron lattice completed 1889	recall	
+2025	9 Apr B.Plan	image	61	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Garden styles	Which garden style emphasises a four-part layout	recall	stem partly garbled in PDF; read from Hindi
+2025	9 Apr B.Plan	image	62	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-4	Colour effect on room size	Appearance of a room painted in a dark colour	conceptual	
+2025	9 Apr B.Plan	image	63	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-3	Counting paths (permutation)	Number of ways to enter a building with several entrances connected by stairs or elevators	numerical	
+2025	9 Apr B.Plan	image	64	Architecture Aptitude	Aptitude Test	4	1	AR	AA-1	Form follows function	Judge two statements about the principle form follows function	conceptual	
+2025	9 Apr B.Plan	image	65	Architecture Aptitude	Aptitude Test	4	1	AR	AA-1	Sun altitude at Tropic of Capricorn	Judge two statements about sun altitude at the Tropic of Capricorn and axial tilt	conceptual	
+2025	9 Apr B.Plan	image	66	Architecture Aptitude	Aptitude Test	4	1	AR	AA-1	Stone hardness	Judge statements that granite is hardest stone and marble is soft	conceptual	
+2025	9 Apr B.Plan	image	67	Architecture Aptitude	Aptitude Test	4	1	AR	AA-1	Wind and seismic design	Judge two statements about wind speed in tall buildings and rigidity in earthquake zones	conceptual	
+2025	9 Apr B.Plan	image	68	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-2	Building and shape matching	Match buildings (stupa, column, pyramid, palace) to geometric shapes	recall	
+2025	9 Apr B.Plan	image	69	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-1	Landscape/site elements and functions	Match design elements (columns, trees, building form, water supply) with their aesthetic or functional roles	recall	English stem garbled in PDF; read from Hindi
+2025	9 Apr B.Plan	image	70	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-1	Temples and locations	Match temples (Sun, Shiva, Balaji, Brahma) to places	recall	
+2025	9 Apr B.Plan	image	71	Architecture Aptitude	Aptitude Test	4	1	MATCH	AA-1	Construction equipment and functions	Match construction machines (bulldozer, crane etc.) to uses	recall	
+2025	9 Apr B.Plan	image	72	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Sustainable Development Goals	Expand abbreviation SDG	recall	
+2025	9 Apr B.Plan	image	73	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Green building rating: GRIHA	Expand abbreviation GRIHA	recall	
+2025	9 Apr B.Plan	image	74	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Energy codes: ECBC	Expand abbreviation ECBC	recall	
+2025	9 Apr B.Plan	image	75	Architecture Aptitude	Aptitude Test	4	1	MCQ1	AA-1	Urban schemes: HRIDAY	Expand abbreviation HRIDAY	recall	
+2025	9 Apr B.Plan	image	76	Planning	Planning	4	1	MCQ1	PL-1	Architectural terms: apse	Term for a semicircular or polygonal recess at the end of a church nave	recall	
+2025	9 Apr B.Plan	image	77	Planning	Planning	4	1	MCQ1	PL-1	Cities and water crisis	Which listed city is approaching a 'Zero Day' water crisis	recall	
+2025	9 Apr B.Plan	image	78	Planning	Planning	4	1	MCQ1	PL-2	Demography	Identify the aspect of a town related to demography (sex ratio etc.)	recall	
+2025	9 Apr B.Plan	image	79	Planning	Planning	4	1	MCQ1	PL-1	Law: Bharatiya Sakshya Adhiniyam	Which older Act the Bharatiya Sakshya Adhiniyam 2023 replaced	recall	
+2025	9 Apr B.Plan	image	80	Planning	Planning	4	1	MCQ1	PL-2	Physical geography: ranges on west coast	Mountain range running along coastline of Arabian Sea	recall	
+2025	9 Apr B.Plan	image	81	Planning	Planning	4	1	AR	PL-2	Urban green spaces	Judge two statements on benefits of urban green spaces	conceptual	
+2025	9 Apr B.Plan	image	82	Planning	Planning	4	1	AR	PL-1	City planning layouts	Judge statements: Delhi radial concentric plan, Mumbai linear plan	conceptual	
+2025	9 Apr B.Plan	image	83	Planning	Planning	4	1	AR	PL-2	Panchayati Raj amendment	Judge statements on constitutional amendment and 73rd Amendment panchayats	conceptual	
+2025	9 Apr B.Plan	image	84	Planning	Planning	4	1	MCQ1	PL-2	History: ancient name of Sri Lanka	Ancient name of Sri Lanka	recall	
+2025	9 Apr B.Plan	image	85	Planning	Planning	4	1	MCQ1	PL-1	Land use in master plan	Which listed land use is not a master-plan land use category	recall	English stem garbled in PDF; read from Hindi
+2025	9 Apr B.Plan	image	86	Planning	Planning	4	1	MCQ1	PL-2	White Revolution	Person responsible for the White Revolution in India	recall	
+2025	9 Apr B.Plan	image	87	Planning	Planning	4	1	MCQ1	PL-1	HUDCO full form	Expand abbreviation HUDCO	recall	
+2025	9 Apr B.Plan	image	88	Planning	Planning	4	1	MCQ1	PL-1	Vedic town planning	Which listed type does not represent a Vedic town plan	recall	
+2025	9 Apr B.Plan	image	89	Planning	Planning	4	1	MCQ1	PL-3	Direction sense: path geometry	After walking a distance south and turning back 180 degrees, what primary design element results	reasoning	
+2025	9 Apr B.Plan	image	90	Planning	Planning	4	1	MCQ1	PL-1	Planning Commission	Year the Planning Commission of India was launched	recall	
+2025	9 Apr B.Plan	image	91	Planning	Planning	4	1	MATCH	PL-2	Geographic features and places	Match features (mangrove, backwaters, desert, salt desert) with locations	recall	
+2025	9 Apr B.Plan	image	92	Planning	Planning	4	1	MATCH	PL-2	Population/demand concepts	Match population-related terms (population, communication, agriculture, residential) with concepts	recall	English stem garbled in PDF; read from Hindi
+2025	9 Apr B.Plan	image	93	Planning	Planning	4	1	MATCH	PL-2	Places and descriptions	Match places (Mawlynnong, Visakhapatnam, Ladakh, Jamshedpur) with descriptors	recall	
+2025	9 Apr B.Plan	image	94	Planning	Planning	4	1	MATCH	PL-1	Government schemes and objectives	Match schemes (Smart City, PM Jan Dhan etc.) with objectives	recall	
+2025	9 Apr B.Plan	image	95	Planning	Planning	4	1	MCQ1	PL-3	Contour map reading	From a contour diagram, identify the point at the highest level	diagram/graph	
+2025	9 Apr B.Plan	image	96	Planning	Planning	4	1	MCQ1	PL-3	Land use chart reading	From a grid diagram of land uses in a 10x10 km area, find which use covers the second largest area	diagram/graph	
+2025	9 Apr B.Plan	image	97	Planning	Planning	4	1	MCQ1	PL-1	UNICEF full form	Expand abbreviation UNICEF	recall	
+2025	9 Apr B.Plan	image	98	Planning	Planning	4	1	MCQ1	PL-2	History: Begums of Bhopal	City ruled by the 'Begums, the Queens'	recall	
+2025	9 Apr B.Plan	image	99	Planning	Planning	4	1	MCQ1	PL-3	Bar chart: percentage	From a bar chart of students' game preferences (total 50), find percentage preferring cricket	numerical	
+2025	9 Apr B.Plan	image	100	Planning	Planning	4	1	MCQ1	PL-3	Pie chart: percentage	Percentage from a three-equal-sector pie chart after transferring shares between sectors	numerical	English and Hindi stems differ in the PDFs (shaded-portion vs transfer-of-percentage versions); read both; ragi/wheat version used

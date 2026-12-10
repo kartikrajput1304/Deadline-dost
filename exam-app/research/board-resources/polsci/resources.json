@@ -1,0 +1,2940 @@
+{
+ "subject": "polsci",
+ "checked": "9 Dec 2026",
+ "general": [
+  {
+   "title": "CBSE Political Science syllabus 2025-26",
+   "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/PoliticalScience_SrSec_2025-26.pdf",
+   "source": "CBSE",
+   "type": "syllabus",
+   "lang": "en",
+   "why": "Official list of chapters, marks and map work",
+   "pick": "official"
+  },
+  {
+   "title": "CBSE Class 12 sample papers and marking schemes",
+   "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html",
+   "source": "CBSE",
+   "type": "sample-paper",
+   "lang": "both",
+   "why": "Practice papers with marking schemes for all subjects",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Contemporary World Politics (Part I, English)",
+   "url": "https://ncert.nic.in/textbook.php?leps1=0-7",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Book page for all Part A chapters",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Politics in India since Independence (Part II, English)",
+   "url": "https://ncert.nic.in/textbook.php?leps2=0-8",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "en",
+   "why": "Book page for all Part B chapters",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Hindi-medium Part I (Contemporary World Politics)",
+   "url": "https://ncert.nic.in/textbook.php?lhps1=0-7",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi-medium book page for Part A",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Hindi-medium Part II (Politics in India since Independence)",
+   "url": "https://ncert.nic.in/textbook.php?lhps2=0-8",
+   "source": "NCERT",
+   "type": "textbook",
+   "lang": "hi",
+   "why": "Hindi-medium book page for Part B",
+   "pick": "official"
+  },
+  {
+   "title": "NIOS Political Science (317) study material",
+   "url": "https://nios.ac.in/online-course-material/sr-secondary-courses/political-science-(317).aspx",
+   "source": "NIOS",
+   "type": "notes",
+   "lang": "both",
+   "why": "Free lesson notes from a second source",
+   "pick": "official"
+  },
+  {
+   "title": "NCERT Official YouTube channel",
+   "url": "https://www.youtube.com/@ncertofficial",
+   "source": "NCERT Official",
+   "type": "video",
+   "lang": "both",
+   "why": "Official free lessons from NCERT",
+   "pick": "official"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "resources": [
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "2025-26 End of Bipolarity Class 12 Chapter 1 Full Chapter Summary (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=hNsHJnS6aSY",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full-chapter English walkthrough we found",
+     "pick": "popular",
+     "popular": "177,552 views"
+    },
+    {
+     "title": "The end of bipolarity class 12 (Simran Sahni)",
+     "url": "https://www.youtube.com/watch?v=zAaYUvAWM68",
+     "source": "YouTube - Simran Sahni",
+     "type": "video",
+     "lang": "en",
+     "why": "Second popular full explanation",
+     "pick": "popular",
+     "popular": "140,259 views"
+    }
+   ]
+  },
+  "2": {
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Contemporary Centres of Power (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 2: Contemporary Centres of Power (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Political Science Notes Chapter - Contemporary Centres of Power (NCERTPoint)",
+     "url": "https://www.youtube.com/watch?v=YxvFIM6n4TI",
+     "source": "YouTube - NCERTPoint MOHITTANEJA",
+     "type": "video",
+     "lang": "en",
+     "why": "Covers EU, ASEAN, China and other powers in one video",
+     "pick": "popular",
+     "popular": "25,437 views"
+    }
+   ]
+  },
+  "3": {
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "contemporary south asia, class 12 political science, full chapter (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=CvjmO0orvio",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular English full chapter",
+     "pick": "popular",
+     "popular": "116,291 views"
+    },
+    {
+     "title": "Contemporary South Asia full chapter, Hindi (OnlyIAS Hindi)",
+     "url": "https://www.youtube.com/watch?v=I8nDHyJLSSI",
+     "source": "YouTube - OnlyIAS हिंदी माध्यम",
+     "type": "video",
+     "lang": "hi",
+     "why": "Popular Hindi-medium full chapter",
+     "pick": "popular",
+     "popular": "126,660 views"
+    }
+   ]
+  },
+  "4": {
+   "resources": [
+    {
+     "title": "NCERT chapter 4: International Organizations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 4: International Organizations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "International Organisations One Shot, Class 12 Political Science (Social School by Unacademy)",
+     "url": "https://www.youtube.com/watch?v=MlFdcOTtstU",
+     "source": "YouTube - Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found for this chapter",
+     "pick": "popular",
+     "popular": "100,873 views"
+    },
+    {
+     "title": "International Organizations One Shot with MCQs (Adda247 Humanities)",
+     "url": "https://www.youtube.com/watch?v=B9LrYk9VvQI",
+     "source": "YouTube - Adda247 Humanities Class 12",
+     "type": "video",
+     "lang": "en",
+     "why": "Good for MCQ practice after the lesson",
+     "pick": "popular",
+     "popular": "90,627 views"
+    }
+   ]
+  },
+  "5": {
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Security in the Contemporary World (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 5: Security in the Contemporary World (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "Security in the Contemporary World One Shot (Next Toppers 12th Humanities)",
+     "url": "https://www.youtube.com/watch?v=WbCVvswLItM",
+     "source": "YouTube - Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter revision",
+     "pick": "popular",
+     "popular": "85,658 views"
+    }
+   ]
+  },
+  "6": {
+   "resources": [
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "Environment and Natural Resources, Full Chapter in 30 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=Q3Cvr-amFHM",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Quick mind-map style revision",
+     "pick": "popular",
+     "popular": "26,333 views"
+    }
+   ]
+  },
+  "7": {
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Globalisation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 7: Globalisation (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "वैश्वीकरण (Globalisation) Class 12 Revision (PW Arts Hindi Medium)",
+     "url": "https://www.youtube.com/watch?v=52B7bVa7694",
+     "source": "YouTube - PW Arts Hindi Medium Class 11 & 12",
+     "type": "video",
+     "lang": "hi",
+     "why": "Popular Hindi-medium revision",
+     "pick": "popular",
+     "popular": "99,889 views"
+    },
+    {
+     "title": "Globalisation Chapter 7, English Medium, Full chapter (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=3TxB8kVhURA",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular English full chapter",
+     "pick": "popular",
+     "popular": "71,761 views"
+    }
+   ]
+  },
+  "8": {
+   "resources": [
+    {
+     "title": "NCERT chapter 1: Challenges of Nation-Building (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 1: Challenges of Nation-Building (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "Challenges of Nation Building, Full Chapter in 60 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=EtQFNHKn4No",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full chapter we found",
+     "pick": "popular",
+     "popular": "86,753 views"
+    }
+   ]
+  },
+  "9": {
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Era of One-Party Dominance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 2: Era of One-Party Dominance (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "Era of One Party Dominance, Full Chapter in 45 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=HGpm5kNGT6M",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter revision",
+     "pick": "popular",
+     "popular": "65,211 views"
+    }
+   ]
+  },
+  "10": {
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Politics of Planned Development (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 3: Politics of Planned Development (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "Politics of planned development chapter 3 easy summary 2025-26 (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=FZid8wKztsE",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular summary of the chapter",
+     "pick": "popular",
+     "popular": "51,589 views"
+    }
+   ]
+  },
+  "11": {
+   "resources": [
+    {
+     "title": "NCERT chapter 4: India's External Relations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 4: India's External Relations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "India's External Relations Class 12 One Shot (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=jxgfinx8o6A",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found",
+     "pick": "popular",
+     "popular": "66,922 views"
+    }
+   ]
+  },
+  "12": {
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Challenges to and Restoration of the Congress System (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 5: Challenges to and Restoration of the Congress System (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "Challenges to and Restoration of the Congress system, One Shot (Next Toppers)",
+     "url": "https://www.youtube.com/watch?v=gLhQY_hmVlU",
+     "source": "YouTube - Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular one-shot",
+     "pick": "popular",
+     "popular": "40,285 views"
+    }
+   ]
+  },
+  "13": {
+   "resources": [
+    {
+     "title": "NCERT chapter 6: The Crisis of Democratic Order (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 6: The Crisis of Democratic Order (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "Crisis of democratic order class 12 one shot (Rahul Dwivedi)",
+     "url": "https://www.youtube.com/watch?v=oClLQ_xvbAM",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "hi",
+     "why": "Very popular Hinglish/Hindi one-shot",
+     "pick": "popular",
+     "popular": "342,074 views"
+    }
+   ]
+  },
+  "14": {
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Regional Aspirations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 7: Regional Aspirations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "Regional Aspirations class 12 one shot (Rahul Dwivedi)",
+     "url": "https://www.youtube.com/watch?v=RfOGurdzF8U",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "hi",
+     "why": "Very popular Hinglish/Hindi one-shot",
+     "pick": "popular",
+     "popular": "292,318 views"
+    },
+    {
+     "title": "Regional Aspirations Complete Chapter In One Shot (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=Ota-AiQJ4n4",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "English option",
+     "pick": "popular",
+     "popular": "35,513 views"
+    }
+   ]
+  },
+  "15": {
+   "resources": [
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    },
+    {
+     "title": "Recent Developments in Indian Politics Class 12 (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=h9SFpS8FDN4",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson",
+     "pick": "popular",
+     "popular": "42,529 views"
+    }
+   ]
+  }
+ },
+ "topics": [
+  {
+   "name": "ASEAN",
+   "ch": 2,
+   "tip": "Know founding year, members, the ASEAN Way and its three pillars; link it to India's Look/Act East policy.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Contemporary Centres of Power (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "ASEAN, new centers of power, ASEAN way, class 12th political science (Utkarsh Classroom)",
+     "url": "https://www.youtube.com/watch?v=-qpPOTf9cFI",
+     "source": "YouTube - Utkarsh Classroom",
+     "type": "video",
+     "lang": "en",
+     "why": "Short ASEAN-specific lesson",
+     "pick": "popular",
+     "popular": "12,197 views"
+    },
+    {
+     "title": "Class 12 Political Science Notes Chapter - Contemporary Centres of Power (NCERTPoint)",
+     "url": "https://www.youtube.com/watch?v=YxvFIM6n4TI",
+     "source": "YouTube - NCERTPoint MOHITTANEJA",
+     "type": "video",
+     "lang": "en",
+     "why": "Covers EU, ASEAN, China and other powers in one video",
+     "pick": "popular",
+     "popular": "25,437 views"
+    }
+   ]
+  },
+  {
+   "name": "European Union",
+   "ch": 2,
+   "tip": "Learn how it grew from the 1951 coal and steel community, its single currency, and limits such as Brexit.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Contemporary Centres of Power (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Political Science Notes Chapter - Contemporary Centres of Power (NCERTPoint)",
+     "url": "https://www.youtube.com/watch?v=YxvFIM6n4TI",
+     "source": "YouTube - NCERTPoint MOHITTANEJA",
+     "type": "video",
+     "lang": "en",
+     "why": "Covers EU, ASEAN, China and other powers in one video",
+     "pick": "popular",
+     "popular": "25,437 views"
+    },
+    {
+     "title": "NCERT chapter 2: Contemporary Centres of Power (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Political consequences: globalisation and the state",
+   "ch": 7,
+   "tip": "Argue both sides: state power weakened versus state capacity stronger; use welfare state and MNC examples.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Globalisation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "वैश्वीकरण (Globalisation) Class 12 Revision (PW Arts Hindi Medium)",
+     "url": "https://www.youtube.com/watch?v=52B7bVa7694",
+     "source": "YouTube - PW Arts Hindi Medium Class 11 & 12",
+     "type": "video",
+     "lang": "hi",
+     "why": "Popular Hindi-medium revision",
+     "pick": "popular",
+     "popular": "99,889 views"
+    },
+    {
+     "title": "NCERT chapter 7: Globalisation (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Resistance to globalisation",
+   "ch": 7,
+   "tip": "Remember left, right and social-movement critiques separately; World Social Forum and anti-WTO protests make good examples.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Globalisation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "वैश्वीकरण (Globalisation) Class 12 Revision (PW Arts Hindi Medium)",
+     "url": "https://www.youtube.com/watch?v=52B7bVa7694",
+     "source": "YouTube - PW Arts Hindi Medium Class 11 & 12",
+     "type": "video",
+     "lang": "hi",
+     "why": "Popular Hindi-medium revision",
+     "pick": "popular",
+     "popular": "99,889 views"
+    },
+    {
+     "title": "NCERT chapter 7: Globalisation (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Economic consequences of globalisation and India",
+   "ch": 7,
+   "tip": "Cover winners, losers, and India's 1991 reforms with IT and services examples; avoid one-sided answers.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Globalisation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "वैश्वीकरण (Globalisation) Class 12 Revision (PW Arts Hindi Medium)",
+     "url": "https://www.youtube.com/watch?v=52B7bVa7694",
+     "source": "YouTube - PW Arts Hindi Medium Class 11 & 12",
+     "type": "video",
+     "lang": "hi",
+     "why": "Popular Hindi-medium revision",
+     "pick": "popular",
+     "popular": "99,889 views"
+    },
+    {
+     "title": "NCERT chapter 7: Globalisation (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Rise of the BJP and communalism",
+   "ch": 15,
+   "tip": "Trace Jana Sangh to BJP, Ayodhya, 1992 and Gujarat 2002; keep wording neutral and fact-based.",
+   "resources": [
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Recent Developments in Indian Politics Class 12 (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=h9SFpS8FDN4",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson",
+     "pick": "popular",
+     "popular": "42,529 views"
+    },
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Emergency of 1975: causes, excesses and lessons",
+   "ch": 13,
+   "tip": "Memorise causes, Article 352, press censorship, the 42nd Amendment and Shah Commission; end with lessons.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: The Crisis of Democratic Order (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Crisis of democratic order class 12 one shot (Rahul Dwivedi)",
+     "url": "https://www.youtube.com/watch?v=oClLQ_xvbAM",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "hi",
+     "why": "Very popular Hinglish/Hindi one-shot",
+     "pick": "popular",
+     "popular": "342,074 views"
+    },
+    {
+     "title": "NCERT chapter 6: The Crisis of Democratic Order (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Coalition governments since 1989 and NDA/UPA governments",
+   "ch": 15,
+   "tip": "Make a timeline of governments from 1989 and name the leading parties; explain why coalitions became normal.",
+   "resources": [
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Recent Developments in Indian Politics Class 12 (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=h9SFpS8FDN4",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson",
+     "pick": "popular",
+     "popular": "42,529 views"
+    },
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Map question: Indian states and events (several chapters)",
+   "ch": 15,
+   "tip": "Practise outlines marking states linked to events: Kashmir, Punjab, Nagaland, Mizoram, Goa, Sikkim, Hyderabad.",
+   "resources": [
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Recent Developments in Indian Politics Class 12 (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=h9SFpS8FDN4",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson",
+     "pick": "popular",
+     "popular": "42,529 views"
+    },
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Pakistan and Bangladesh: democracy and military rule",
+   "ch": 3,
+   "tip": "Contrast why military rule recurred in Pakistan, and how Bangladesh broke away in 1971 then moved to democracy.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "contemporary south asia, class 12 political science, full chapter (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=CvjmO0orvio",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular English full chapter",
+     "pick": "popular",
+     "popular": "116,291 views"
+    },
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "South Asia: democracy and conflicts",
+   "ch": 3,
+   "tip": "Compare each country's democracy record; learn the common causes of conflict such as borders, water and ethnicity.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "contemporary south asia, class 12 political science, full chapter (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=CvjmO0orvio",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular English full chapter",
+     "pick": "popular",
+     "popular": "116,291 views"
+    },
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Indira Gandhi and the 1971 restoration",
+   "ch": 12,
+   "tip": "Know 'Garibi Hatao', the Grand Alliance and the 1971 and 1972 results; link to the Bangladesh war.",
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Challenges to and Restoration of the Congress System (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Challenges to and Restoration of the Congress system, One Shot (Next Toppers)",
+     "url": "https://www.youtube.com/watch?v=gLhQY_hmVlU",
+     "source": "YouTube - Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular one-shot",
+     "pick": "popular",
+     "popular": "40,285 views"
+    },
+    {
+     "title": "NCERT chapter 5: Challenges to and Restoration of the Congress System (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Congress split of 1969 and the Syndicate",
+   "ch": 12,
+   "tip": "Explain Syndicate versus Indira, the 1969 presidential election and bank nationalisation as causes of the split.",
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Challenges to and Restoration of the Congress System (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Challenges to and Restoration of the Congress system, One Shot (Next Toppers)",
+     "url": "https://www.youtube.com/watch?v=gLhQY_hmVlU",
+     "source": "YouTube - Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular one-shot",
+     "pick": "popular",
+     "popular": "40,285 views"
+    },
+    {
+     "title": "NCERT chapter 5: Challenges to and Restoration of the Congress System (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Cultural consequences of globalisation",
+   "ch": 7,
+   "tip": "Give balanced examples: cultural homogenisation (McDonaldisation) and cultural hybridisation; do not claim only harm.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Globalisation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "वैश्वीकरण (Globalisation) Class 12 Revision (PW Arts Hindi Medium)",
+     "url": "https://www.youtube.com/watch?v=52B7bVa7694",
+     "source": "YouTube - PW Arts Hindi Medium Class 11 & 12",
+     "type": "video",
+     "lang": "hi",
+     "why": "Popular Hindi-medium revision",
+     "pick": "popular",
+     "popular": "99,889 views"
+    },
+    {
+     "title": "NCERT chapter 7: Globalisation (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "1967 elections, non-Congressism and defections",
+   "ch": 12,
+   "tip": "Note Congress losses in many states, Lohia's non-Congressism, coalition SVD governments and the 'Aya Ram Gaya Ram' defections.",
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Challenges to and Restoration of the Congress System (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Challenges to and Restoration of the Congress system, One Shot (Next Toppers)",
+     "url": "https://www.youtube.com/watch?v=gLhQY_hmVlU",
+     "source": "YouTube - Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular one-shot",
+     "pick": "popular",
+     "popular": "40,285 views"
+    },
+    {
+     "title": "NCERT chapter 5: Challenges to and Restoration of the Congress System (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Mandal Commission and the rise of OBCs",
+   "ch": 15,
+   "tip": "Remember the 1990 reservation announcement, the Indira Sawhney case, the 27% quota and its effect on party politics.",
+   "resources": [
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Recent Developments in Indian Politics Class 12 (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=h9SFpS8FDN4",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson",
+     "pick": "popular",
+     "popular": "42,529 views"
+    },
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "India-Pakistan wars and relations",
+   "ch": 11,
+   "tip": "Make a table of 1947, 1965, 1971 and 1999 with cause and result; add Indus Waters and Tashkent/Shimla links.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: India's External Relations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "India's External Relations Class 12 One Shot (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=jxgfinx8o6A",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found",
+     "pick": "popular",
+     "popular": "66,922 views"
+    },
+    {
+     "title": "NCERT chapter 4: India's External Relations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Meaning and causes of globalisation",
+   "ch": 7,
+   "tip": "Define it as flows of ideas, capital, goods and people; list technology as a key cause plus other causes.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Globalisation (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "वैश्वीकरण (Globalisation) Class 12 Revision (PW Arts Hindi Medium)",
+     "url": "https://www.youtube.com/watch?v=52B7bVa7694",
+     "source": "YouTube - PW Arts Hindi Medium Class 11 & 12",
+     "type": "video",
+     "lang": "hi",
+     "why": "Popular Hindi-medium revision",
+     "pick": "popular",
+     "popular": "99,889 views"
+    },
+    {
+     "title": "NCERT chapter 7: Globalisation (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps107.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Rise of the Chinese economy",
+   "ch": 2,
+   "tip": "Link 1978 reforms, Special Economic Zones and 2001 WTO entry to growth; note concerns such as inequality.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Contemporary Centres of Power (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Political Science Notes Chapter - Contemporary Centres of Power (NCERTPoint)",
+     "url": "https://www.youtube.com/watch?v=YxvFIM6n4TI",
+     "source": "YouTube - NCERTPoint MOHITTANEJA",
+     "type": "video",
+     "lang": "en",
+     "why": "Covers EU, ASEAN, China and other powers in one video",
+     "pick": "popular",
+     "popular": "25,437 views"
+    },
+    {
+     "title": "NCERT chapter 2: Contemporary Centres of Power (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Janata government and the 1977 elections",
+   "ch": 13,
+   "tip": "Know the 1977 result in the North, formation of the Janata Party, why it collapsed and the 1980 return of Congress.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: The Crisis of Democratic Order (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Crisis of democratic order class 12 one shot (Rahul Dwivedi)",
+     "url": "https://www.youtube.com/watch?v=oClLQ_xvbAM",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "hi",
+     "why": "Very popular Hinglish/Hindi one-shot",
+     "pick": "popular",
+     "popular": "342,074 views"
+    },
+    {
+     "title": "NCERT chapter 6: The Crisis of Democratic Order (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Congress dominance and its nature",
+   "ch": 9,
+   "tip": "Explain how Congress was a social and ideological coalition; contrast with one-party dominance in other countries.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Era of One-Party Dominance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Era of One Party Dominance, Full Chapter in 45 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=HGpm5kNGT6M",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter revision",
+     "pick": "popular",
+     "popular": "65,211 views"
+    },
+    {
+     "title": "NCERT chapter 2: Era of One-Party Dominance (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Other centres of power (Japan, South Korea, Israel and others)",
+   "ch": 2,
+   "tip": "Keep short fact notes per country: economy strengths, security ties, and why each is called an emerging centre.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Contemporary Centres of Power (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Class 12 Political Science Notes Chapter - Contemporary Centres of Power (NCERTPoint)",
+     "url": "https://www.youtube.com/watch?v=YxvFIM6n4TI",
+     "source": "YouTube - NCERTPoint MOHITTANEJA",
+     "type": "video",
+     "lang": "en",
+     "why": "Covers EU, ASEAN, China and other powers in one video",
+     "pick": "popular",
+     "popular": "25,437 views"
+    },
+    {
+     "title": "NCERT chapter 2: Contemporary Centres of Power (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps102.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Nepal, Bhutan and Maldives",
+   "ch": 3,
+   "tip": "Study Nepal's monarchy to republic shift, Bhutan's constitutional monarchy and Maldives' multi-party change; link to India relations.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "contemporary south asia, class 12 political science, full chapter (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=CvjmO0orvio",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular English full chapter",
+     "pick": "popular",
+     "popular": "116,291 views"
+    },
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Sri Lanka: ethnic conflict and democracy",
+   "ch": 3,
+   "tip": "Remember Sinhala-Tamil conflict origins, the LTTE, India's 1987 role and the end of the war in 2009.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "contemporary south asia, class 12 political science, full chapter (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=CvjmO0orvio",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular English full chapter",
+     "pick": "popular",
+     "popular": "116,291 views"
+    },
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Soviet system and the disintegration of the USSR",
+   "ch": 1,
+   "tip": "List features of the Soviet system, Gorbachev's reforms, 1991 events and causes of collapse in a clear order.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "2025-26 End of Bipolarity Class 12 Chapter 1 Full Chapter Summary (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=hNsHJnS6aSY",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full-chapter English walkthrough we found",
+     "pick": "popular",
+     "popular": "177,552 views"
+    },
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Arab Spring and US-led wars in West Asia",
+   "ch": 1,
+   "tip": "Contrast the Gulf War 1991, 9/11, Afghanistan and Iraq 2003 wars; know the unipolar US dominance link.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "2025-26 End of Bipolarity Class 12 Chapter 1 Full Chapter Summary (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=hNsHJnS6aSY",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full-chapter English walkthrough we found",
+     "pick": "popular",
+     "popular": "177,552 views"
+    },
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "UN Security Council and the veto",
+   "ch": 4,
+   "tip": "Know 5 permanent and 10 non-permanent members, how veto works and the main criticisms of it.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: International Organizations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "International Organisations One Shot, Class 12 Political Science (Social School by Unacademy)",
+     "url": "https://www.youtube.com/watch?v=MlFdcOTtstU",
+     "source": "YouTube - Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found for this chapter",
+     "pick": "popular",
+     "popular": "100,873 views"
+    },
+    {
+     "title": "NCERT chapter 4: International Organizations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Traditional security: balance of power, alliances, deterrence",
+   "ch": 5,
+   "tip": "Define each concept with an example; separate military threats from non-traditional ones in answers.",
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Security in the Contemporary World (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Security in the Contemporary World One Shot (Next Toppers 12th Humanities)",
+     "url": "https://www.youtube.com/watch?v=WbCVvswLItM",
+     "source": "YouTube - Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter revision",
+     "pick": "popular",
+     "popular": "85,658 views"
+    },
+    {
+     "title": "NCERT chapter 5: Security in the Contemporary World (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Earth Summit, sustainable development and climate",
+   "ch": 6,
+   "tip": "Remember 1992 Rio, Agenda 21, UNFCCC and the sustainable development definition; link to the Paris Agreement.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Environment and Natural Resources, Full Chapter in 30 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=Q3Cvr-amFHM",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Quick mind-map style revision",
+     "pick": "popular",
+     "popular": "26,333 views"
+    },
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "The North-East: autonomy, secession and outsiders",
+   "ch": 14,
+   "tip": "Group issues as autonomy, secession and anti-outsider movements; give Nagaland, Mizoram and Assam examples with accords.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Regional Aspirations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Regional Aspirations class 12 one shot (Rahul Dwivedi)",
+     "url": "https://www.youtube.com/watch?v=RfOGurdzF8U",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "hi",
+     "why": "Very popular Hinglish/Hindi one-shot",
+     "pick": "popular",
+     "popular": "292,318 views"
+    },
+    {
+     "title": "NCERT chapter 7: Regional Aspirations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "First and Second Five Year Plans",
+   "ch": 10,
+   "tip": "Contrast the Harrod-Domar agriculture focus of the first plan with Mahalanobis heavy industry focus in the second.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Politics of Planned Development (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Politics of planned development chapter 3 easy summary 2025-26 (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=FZid8wKztsE",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular summary of the chapter",
+     "pick": "popular",
+     "popular": "51,589 views"
+    },
+    {
+     "title": "NCERT chapter 3: Politics of Planned Development (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Background: JP movement, railway strike and agitations",
+   "ch": 13,
+   "tip": "Cover Gujarat and Bihar movements, JP's 'total revolution', the 1974 railway strike and the Allahabad High Court verdict.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: The Crisis of Democratic Order (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Crisis of democratic order class 12 one shot (Rahul Dwivedi)",
+     "url": "https://www.youtube.com/watch?v=oClLQ_xvbAM",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "hi",
+     "why": "Very popular Hinglish/Hindi one-shot",
+     "pick": "popular",
+     "popular": "342,074 views"
+    },
+    {
+     "title": "NCERT chapter 6: The Crisis of Democratic Order (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps206.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Jammu and Kashmir",
+   "ch": 14,
+   "tip": "Learn accession in 1947, Article 370, the 2019 changes and the main phases of unrest and politics, factually.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Regional Aspirations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Regional Aspirations class 12 one shot (Rahul Dwivedi)",
+     "url": "https://www.youtube.com/watch?v=RfOGurdzF8U",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "hi",
+     "why": "Very popular Hinglish/Hindi one-shot",
+     "pick": "popular",
+     "popular": "292,318 views"
+    },
+    {
+     "title": "NCERT chapter 7: Regional Aspirations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Indian politics after 1990 and after 2014",
+   "ch": 15,
+   "tip": "Link 1990s Mandal-Mandir-Market changes with later one-party-majority trends; keep points chronological.",
+   "resources": [
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Recent Developments in Indian Politics Class 12 (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=h9SFpS8FDN4",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson",
+     "pick": "popular",
+     "popular": "42,529 views"
+    },
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "UN: organs, objectives and relevance",
+   "ch": 4,
+   "tip": "Name the six organs and their roles; prepare a short answer on whether the UN is still relevant.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: International Organizations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "International Organisations One Shot, Class 12 Political Science (Social School by Unacademy)",
+     "url": "https://www.youtube.com/watch?v=MlFdcOTtstU",
+     "source": "YouTube - Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found for this chapter",
+     "pick": "popular",
+     "popular": "100,873 views"
+    },
+    {
+     "title": "NCERT chapter 4: International Organizations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "UN agencies and other international organisations",
+   "ch": 4,
+   "tip": "List key agencies such as WHO, UNESCO, IMF, World Bank, WTO with one function each.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: International Organizations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "International Organisations One Shot, Class 12 Political Science (Social School by Unacademy)",
+     "url": "https://www.youtube.com/watch?v=MlFdcOTtstU",
+     "source": "YouTube - Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found for this chapter",
+     "pick": "popular",
+     "popular": "100,873 views"
+    },
+    {
+     "title": "NCERT chapter 4: International Organizations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Resource geopolitics and indigenous peoples",
+   "ch": 6,
+   "tip": "Explain oil, water and other resources as conflict sources and why indigenous peoples' rights matter.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Environment and Natural Resources, Full Chapter in 30 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=Q3Cvr-amFHM",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Quick mind-map style revision",
+     "pick": "popular",
+     "popular": "26,333 views"
+    },
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "India's relations with other countries",
+   "ch": 11,
+   "tip": "Prepare short notes on India's ties with the US, Russia, China, neighbours and the shift from non-alignment.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: India's External Relations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "India's External Relations Class 12 One Shot (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=jxgfinx8o6A",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found",
+     "pick": "popular",
+     "popular": "66,922 views"
+    },
+    {
+     "title": "NCERT chapter 4: India's External Relations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Challenges of nation-building after independence",
+   "ch": 8,
+   "tip": "State the three challenges: national unity, democracy and development; give one example for each.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: Challenges of Nation-Building (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Challenges of Nation Building, Full Chapter in 60 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=EtQFNHKn4No",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full chapter we found",
+     "pick": "popular",
+     "popular": "86,753 views"
+    },
+    {
+     "title": "NCERT chapter 1: Challenges of Nation-Building (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Integration of princely states",
+   "ch": 8,
+   "tip": "Know Sardar Patel's role, the Instrument of Accession, and special cases: Junagadh, Hyderabad and Manipur.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: Challenges of Nation-Building (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Challenges of Nation Building, Full Chapter in 60 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=EtQFNHKn4No",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full chapter we found",
+     "pick": "popular",
+     "popular": "86,753 views"
+    },
+    {
+     "title": "NCERT chapter 1: Challenges of Nation-Building (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "First general elections",
+   "ch": 9,
+   "tip": "Remember 1951-52 numbers, the Election Commission, Sukumar Sen and Congress's win; explain why it was a big test.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Era of One-Party Dominance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Era of One Party Dominance, Full Chapter in 45 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=HGpm5kNGT6M",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter revision",
+     "pick": "popular",
+     "popular": "65,211 views"
+    },
+    {
+     "title": "NCERT chapter 2: Era of One-Party Dominance (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Challenges of the 1960s: succession and crises",
+   "ch": 12,
+   "tip": "Link Nehru's death, Shastri's term, wars, food crisis and the 1966 rupee devaluation in a chain.",
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Challenges to and Restoration of the Congress System (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Challenges to and Restoration of the Congress system, One Shot (Next Toppers)",
+     "url": "https://www.youtube.com/watch?v=gLhQY_hmVlU",
+     "source": "YouTube - Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular one-shot",
+     "pick": "popular",
+     "popular": "40,285 views"
+    },
+    {
+     "title": "NCERT chapter 5: Challenges to and Restoration of the Congress System (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps205.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "BRICS and other groupings",
+   "ch": 4,
+   "tip": "Know BRICS members, aims and expansion; add SCO and G20 with one distinguishing fact each.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: International Organizations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "International Organisations One Shot, Class 12 Political Science (Social School by Unacademy)",
+     "url": "https://www.youtube.com/watch?v=MlFdcOTtstU",
+     "source": "YouTube - Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found for this chapter",
+     "pick": "popular",
+     "popular": "100,873 views"
+    },
+    {
+     "title": "NCERT chapter 4: International Organizations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "India's nuclear policy",
+   "ch": 11,
+   "tip": "Cover the 1974 and 1998 tests, 'no first use', the NPT and CTBT refusal and the civil nuclear deal.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: India's External Relations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "India's External Relations Class 12 One Shot (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=jxgfinx8o6A",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found",
+     "pick": "popular",
+     "popular": "66,922 views"
+    },
+    {
+     "title": "NCERT chapter 4: India's External Relations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Punjab crisis and the Punjab Accord",
+   "ch": 14,
+   "tip": "Memorise the Anandpur Sahib resolution, Operation Blue Star, 1984, the Rajiv-Longowal Accord and the return of peace.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Regional Aspirations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Regional Aspirations class 12 one shot (Rahul Dwivedi)",
+     "url": "https://www.youtube.com/watch?v=RfOGurdzF8U",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "hi",
+     "why": "Very popular Hinglish/Hindi one-shot",
+     "pick": "popular",
+     "popular": "292,318 views"
+    },
+    {
+     "title": "NCERT chapter 7: Regional Aspirations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "India-China relations and the 1962 war",
+   "ch": 11,
+   "tip": "Know Panchsheel, Tibet, border dispute causes, the 1962 war result and the later thaw and border talks.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: India's External Relations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "India's External Relations Class 12 One Shot (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=jxgfinx8o6A",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found",
+     "pick": "popular",
+     "popular": "66,922 views"
+    },
+    {
+     "title": "NCERT chapter 4: India's External Relations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Planning Commission and NITI Aayog",
+   "ch": 10,
+   "tip": "Explain how NITI Aayog replaced the Planning Commission in 2015 and what changed in role and structure.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Politics of Planned Development (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Politics of planned development chapter 3 easy summary 2025-26 (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=FZid8wKztsE",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular summary of the chapter",
+     "pick": "popular",
+     "popular": "51,589 views"
+    },
+    {
+     "title": "NCERT chapter 3: Politics of Planned Development (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Non-traditional security and human security",
+   "ch": 5,
+   "tip": "List threats like terrorism, health, poverty and migration; define human security and why it is wider.",
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Security in the Contemporary World (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Security in the Contemporary World One Shot (Next Toppers 12th Humanities)",
+     "url": "https://www.youtube.com/watch?v=WbCVvswLItM",
+     "source": "YouTube - Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter revision",
+     "pick": "popular",
+     "popular": "85,658 views"
+    },
+    {
+     "title": "NCERT chapter 5: Security in the Contemporary World (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "India and its South Asian neighbours",
+   "ch": 3,
+   "tip": "Give one cooperation and one dispute for each neighbour and mention the Gujral and Neighbourhood First ideas.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "contemporary south asia, class 12 political science, full chapter (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=CvjmO0orvio",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular English full chapter",
+     "pick": "popular",
+     "popular": "116,291 views"
+    },
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Non-alignment and Nehru's foreign policy",
+   "ch": 11,
+   "tip": "Cover NAM's origin, Panchsheel, Nehru's goals and the criticism that it was idealistic.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: India's External Relations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "India's External Relations Class 12 One Shot (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=jxgfinx8o6A",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found",
+     "pick": "popular",
+     "popular": "66,922 views"
+    },
+    {
+     "title": "NCERT chapter 4: India's External Relations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps204.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Environmental concerns in world politics",
+   "ch": 6,
+   "tip": "Know global commons, the Antarctic treaty and the Montreal Protocol; use examples of problems that cross borders.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Environment and Natural Resources, Full Chapter in 30 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=Q3Cvr-amFHM",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Quick mind-map style revision",
+     "pick": "popular",
+     "popular": "26,333 views"
+    },
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Opposition parties in the era of one-party dominance",
+   "ch": 9,
+   "tip": "List parties on the left, right and centre with ideas, e.g. CPI, Socialist, Jana Sangh, Swatantra.",
+   "resources": [
+    {
+     "title": "NCERT chapter 2: Era of One-Party Dominance (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Era of One Party Dominance, Full Chapter in 45 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=HGpm5kNGT6M",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter revision",
+     "pick": "popular",
+     "popular": "65,211 views"
+    },
+    {
+     "title": "NCERT chapter 2: Era of One-Party Dominance (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps202.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "UN reform and India's claim to a permanent UNSC seat",
+   "ch": 4,
+   "tip": "Give India's arguments (size, economy, peacekeeping) and obstacles (veto, rival claims); mention the 2005 reform ideas.",
+   "resources": [
+    {
+     "title": "NCERT chapter 4: International Organizations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "International Organisations One Shot, Class 12 Political Science (Social School by Unacademy)",
+     "url": "https://www.youtube.com/watch?v=MlFdcOTtstU",
+     "source": "YouTube - Social School by Unacademy",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched one-shot we found for this chapter",
+     "pick": "popular",
+     "popular": "100,873 views"
+    },
+    {
+     "title": "NCERT chapter 4: International Organizations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps104.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Development models and planned development debates",
+   "ch": 10,
+   "tip": "Contrast the Bombay Plan, Soviet-style planning and the mixed economy; know the criticisms of each.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Politics of Planned Development (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Politics of planned development chapter 3 easy summary 2025-26 (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=FZid8wKztsE",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular summary of the chapter",
+     "pick": "popular",
+     "popular": "51,589 views"
+    },
+    {
+     "title": "NCERT chapter 3: Politics of Planned Development (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps203.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Arms control, disarmament and confidence building",
+   "ch": 5,
+   "tip": "Know NPT, CTBT, START and SALT treaties in short; separate arms control from disarmament.",
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Security in the Contemporary World (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Security in the Contemporary World One Shot (Next Toppers 12th Humanities)",
+     "url": "https://www.youtube.com/watch?v=WbCVvswLItM",
+     "source": "YouTube - Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter revision",
+     "pick": "popular",
+     "popular": "85,658 views"
+    },
+    {
+     "title": "NCERT chapter 5: Security in the Contemporary World (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Regional aspirations and Indian democracy",
+   "ch": 14,
+   "tip": "Use the 'accommodation' idea: how India handled regional demands through accords, new states and federal sharing.",
+   "resources": [
+    {
+     "title": "NCERT chapter 7: Regional Aspirations (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Regional Aspirations class 12 one shot (Rahul Dwivedi)",
+     "url": "https://www.youtube.com/watch?v=RfOGurdzF8U",
+     "source": "YouTube - Rahul Dwivedi",
+     "type": "video",
+     "lang": "hi",
+     "why": "Very popular Hinglish/Hindi one-shot",
+     "pick": "popular",
+     "popular": "292,318 views"
+    },
+    {
+     "title": "NCERT chapter 7: Regional Aspirations (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps207.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Partition: two-nation theory and its consequences",
+   "ch": 8,
+   "tip": "Explain the Muslim League's demand, 1947 migration and violence; keep answers sensitive and factual.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: Challenges of Nation-Building (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Challenges of Nation Building, Full Chapter in 60 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=EtQFNHKn4No",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full chapter we found",
+     "pick": "popular",
+     "popular": "86,753 views"
+    },
+    {
+     "title": "NCERT chapter 1: Challenges of Nation-Building (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Growing consensus among parties",
+   "ch": 15,
+   "tip": "List the main points of consensus (welfare, caste, new economic policy, coalitions) and why they matter.",
+   "resources": [
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Recent Developments in Indian Politics Class 12 (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=h9SFpS8FDN4",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter lesson",
+     "pick": "popular",
+     "popular": "42,529 views"
+    },
+    {
+     "title": "NCERT chapter 8: Recent Developments in Indian Politics (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps208.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Shock therapy and its consequences",
+   "ch": 1,
+   "tip": "Define shock therapy, give effects in Russia and Eastern Europe, and weigh benefits against hardship.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "2025-26 End of Bipolarity Class 12 Chapter 1 Full Chapter Summary (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=hNsHJnS6aSY",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full-chapter English walkthrough we found",
+     "pick": "popular",
+     "popular": "177,552 views"
+    },
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Reorganisation of states on linguistic lines",
+   "ch": 8,
+   "tip": "Remember Potti Sriramulu, the 1953 SRC, the 1956 act and later states like Maharashtra and Gujarat.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: Challenges of Nation-Building (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Challenges of Nation Building, Full Chapter in 60 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=EtQFNHKn4No",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full chapter we found",
+     "pick": "popular",
+     "popular": "86,753 views"
+    },
+    {
+     "title": "NCERT chapter 1: Challenges of Nation-Building (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps201.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "SAARC and regional cooperation",
+   "ch": 3,
+   "tip": "Know the 1985 founding, members, SAFTA aims and why India-Pakistan tensions slow progress.",
+   "resources": [
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "contemporary south asia, class 12 political science, full chapter (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=CvjmO0orvio",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular English full chapter",
+     "pick": "popular",
+     "popular": "116,291 views"
+    },
+    {
+     "title": "NCERT chapter 3: Contemporary South Asia (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps103.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "India's relations with Russia",
+   "ch": 1,
+   "tip": "Link Cold War-era friendship to modern defence and trade ties; know the post-1991 continuity.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "2025-26 End of Bipolarity Class 12 Chapter 1 Full Chapter Summary (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=hNsHJnS6aSY",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full-chapter English walkthrough we found",
+     "pick": "popular",
+     "popular": "177,552 views"
+    },
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Common but differentiated responsibilities, Kyoto and India's stand",
+   "ch": 6,
+   "tip": "Explain CBDR in one line, Kyoto targets for developed countries, and India's stand on equity and development.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Environment and Natural Resources, Full Chapter in 30 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=Q3Cvr-amFHM",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Quick mind-map style revision",
+     "pick": "popular",
+     "popular": "26,333 views"
+    },
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "End of bipolarity: chronology and consequences",
+   "ch": 1,
+   "tip": "Build a timeline from the Berlin Wall to the 1991 USSR end; list consequences like the unipolar world and new states.",
+   "resources": [
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "2025-26 End of Bipolarity Class 12 Chapter 1 Full Chapter Summary (Eklavya Study Point)",
+     "url": "https://www.youtube.com/watch?v=hNsHJnS6aSY",
+     "source": "YouTube - Eklavya Study Point",
+     "type": "video",
+     "lang": "en",
+     "why": "Most-watched full-chapter English walkthrough we found",
+     "pick": "popular",
+     "popular": "177,552 views"
+    },
+    {
+     "title": "NCERT chapter 1: The End of Bipolarity (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps101.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "India's security strategy",
+   "ch": 5,
+   "tip": "Remember the four parts: military strength, international norms, internal security and economy-linked strategy.",
+   "resources": [
+    {
+     "title": "NCERT chapter 5: Security in the Contemporary World (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Security in the Contemporary World One Shot (Next Toppers 12th Humanities)",
+     "url": "https://www.youtube.com/watch?v=WbCVvswLItM",
+     "source": "YouTube - Next Toppers - 12th Humanities",
+     "type": "video",
+     "lang": "en",
+     "why": "Popular full-chapter revision",
+     "pick": "popular",
+     "popular": "85,658 views"
+    },
+    {
+     "title": "NCERT chapter 5: Security in the Contemporary World (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps105.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Global commons and common property resources",
+   "ch": 6,
+   "tip": "Distinguish global commons (Antarctica, atmosphere, outer space) from common property resources; give examples of each.",
+   "resources": [
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (English PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/leps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "en",
+     "why": "The textbook chapter board questions are based on",
+     "pick": "official"
+    },
+    {
+     "title": "Environment and Natural Resources, Full Chapter in 30 Min (Humanities Wallah)",
+     "url": "https://www.youtube.com/watch?v=Q3Cvr-amFHM",
+     "source": "YouTube - Humanities Wallah - Class 12th",
+     "type": "video",
+     "lang": "en",
+     "why": "Quick mind-map style revision",
+     "pick": "popular",
+     "popular": "26,333 views"
+    },
+    {
+     "title": "NCERT chapter 6: Environment and Natural Resources (Hindi PDF)",
+     "url": "https://ncert.nic.in/textbook/pdf/lhps106.pdf",
+     "source": "NCERT",
+     "type": "textbook",
+     "lang": "hi",
+     "why": "Hindi-medium version of the same chapter",
+     "pick": "official"
+    }
+   ]
+  },
+  {
+   "name": "Outside the 2025-26 chapter list",
+   "ch": 0,
+   "tip": "Check the current CBSE syllabus before studying this; skip it if it is not listed for your year.",
+   "resources": [
+    {
+     "title": "CBSE Political Science syllabus 2025-26",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/PoliticalScience_SrSec_2025-26.pdf",
+     "source": "CBSE",
+     "type": "syllabus",
+     "lang": "en",
+     "why": "Check whether this topic is in your year syllabus",
+     "pick": "official"
+    }
+   ]
+  }
+ ],
+ "notes": "NCERT has no Exemplar or lab manual for Political Science. NCERT PDFs: Part A chapters 1-7 = leps101-107 (our chapters 1-7); Part B chapters 1-8 = leps201-208 (our chapters 8-15); Hindi equivalents lhps101-107 and lhps201-208 (Hindi PDFs use legacy fonts; HTTP status checked, only two titles spot-read). Student-favourite videos were chosen per chapter by the highest view count seen on the watch page (counts as of 9 Dec 2026, copied as seen); topic rows reuse the chapter video except ASEAN, as no verified topic-specific video had comparable views. No web explainer pages were added because none could be verified as free and ad-light in this run. The 'Outside the 2025-26 chapter list' topic has only the syllabus link and no video. Some videos pre-date recent syllabus changes. ncert, cbseacademic, nios and diksha were not blocked."
+}

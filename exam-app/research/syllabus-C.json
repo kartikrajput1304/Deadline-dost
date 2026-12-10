@@ -1,0 +1,350 @@
+[
+ {
+  "id": "clat",
+  "year": "2027",
+  "url": "https://consortiumofnlus.ac.in/clat-2027/ug-syllabus.html",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "2 h · 120 MCQs × 1 mark · −0.25 per wrong answer · 5 passage-based sections (mode and per-section split not stated on syllabus page)",
+  "basis": "Aptitude & reasoning; passages ~450 words at Class 12 reading level; Quant at Class 10 maths level",
+  "subjects": [
+   {
+    "n": "English Language",
+    "t": "~450-word fiction/non-fiction passages: main point and arguments, inferences and conclusions, summarising, comparing viewpoints, meaning of words/phrases in context"
+   },
+   {
+    "n": "Current Affairs incl. General Knowledge",
+    "t": "Passages up to 450 words from news/non-fiction: significant Indian and world events, arts and culture, international affairs, historical events of continuing significance; legal info only from passage"
+   },
+   {
+    "n": "Legal Reasoning",
+    "t": "~450-word passages on legal/public-policy/moral scenarios: identify rules and principles, apply them to facts, see how changes in rules alter outcomes; no prior legal knowledge needed"
+   },
+   {
+    "n": "Logical Reasoning",
+    "t": "Short ~450-word passages: identify arguments, premises and conclusions; analyse reasoning; strengthen/weaken arguments; inferences, analogies, contradictions"
+   },
+   {
+    "n": "Quantitative Techniques",
+    "t": "Short sets of facts, propositions or other textual numerical information: derive and manipulate information using Class 10 maths - ratios and proportions, basic algebra, mensuration, statistical estimation"
+   }
+  ],
+  "note": "Official Consortium of NLUs UG syllabus page for CLAT 2027 (exam Dec 2026). Consortium kept syllabus/pattern unchanged for 2027 (reported by Careers360); changes may come for CLAT 2028. Approx. section weightage not on this page."
+ },
+ {
+  "id": "ailet",
+  "year": "2027",
+  "url": "https://nationallawuniversitydelhi.in/ballb/exam-details.html",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "120 min · 150 MCQs · 150 marks (English 50, Current Affairs & GK 30, Logical Reasoning 70) · −0.25 per wrong answer (mode not stated on page)",
+  "basis": "Aptitude test for BA LLB (Hons.); no legal knowledge required",
+  "subjects": [
+   {
+    "n": "English Language",
+    "t": "Section A: 50 questions, 50 marks (page gives no further topic list)"
+   },
+   {
+    "n": "Current Affairs & General Knowledge",
+    "t": "Section B: 30 questions, 30 marks (page gives no further topic list)"
+   },
+   {
+    "n": "Logical Reasoning",
+    "t": "Section C: 70 questions, 70 marks; legal principles may be used to test logical aptitude but no legal knowledge or technical understanding is required"
+   }
+  ],
+  "note": "NLU Delhi AILET 2027 BA LLB exam-details page. Exam 13 Dec 2026, 2-4 PM (AILET_2027.pdf notification). Ties broken by Logical Reasoning marks, then age, then draw of lots."
+ },
+ {
+  "id": "ipmat",
+  "year": "2026",
+  "url": "https://iimidr.ac.in/wp-content/uploads/2026/01/AdmissionProcedure_IPM-2026-31_-Domestic-Applicants.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "Indore IPM AT: 3 sections × 40 min (QA-MCQ, QA-Short Answer, Verbal Ability-MCQ), 120 min total · +4 each · −1 per wrong (no negative in QA-SA) · fixed section order",
+  "basis": "Aptitude, logical reasoning and proficiency in English and Mathematics (per IIM Indore IPM page)",
+  "subjects": [
+   {
+    "n": "Quantitative Ability (MCQ)",
+    "t": "40-minute section, MCQ, −1 for wrong answers; official document gives no topic list (reported as school-level maths)"
+   },
+   {
+    "n": "Quantitative Ability (Short Answer)",
+    "t": "40-minute section, short-answer questions, no negative marking; official document gives no topic list"
+   },
+   {
+    "n": "Verbal Ability (MCQ)",
+    "t": "40-minute section, MCQ, −1 for wrong answers; official document gives no topic list (reported: reading comprehension, grammar, vocabulary)"
+   }
+  ],
+  "note": "Pattern from official IPM 2026-31 admission procedure (exam 4 May 2026). IIM Indore announced IPM AT 2027 on Sat 24 Apr 2027 (afternoon); 2027 procedure not yet out. ATS weights QA-MCQ 25, QA-SA 25, VA 50; final CS = ATS 65 + PI 35. Question counts (30/15/45, 360 marks) and CBT mode only reported by coaching sites. IIM Rohtak IPMAT is separate (reported: 120 Q, 120 min, QA/LR/VA, +4/−1; not verified on iimrohtak.ac.in)."
+ },
+ {
+  "id": "cafnd",
+  "year": "2026",
+  "url": "https://resource.cdn.icai.org/74845bos60515-foundation.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "4 papers × 100 marks · Papers 1-2 subjective, Papers 3-4 objective with −0.25 per wrong answer · pass 40% each paper + 50% aggregate in one sitting · held Jan/May/Sep",
+  "basis": "ICAI New Scheme of Education and Training (Foundation level; after Class 12)",
+  "subjects": [
+   {
+    "n": "Paper 1: Accounting",
+    "t": "Theoretical framework, accounting process, BRS, inventories, depreciation, bills of exchange, final accounts of sole proprietors, NPO accounts, incomplete records, partnership & LLP, company accounts"
+   },
+   {
+    "n": "Paper 2: Business Laws",
+    "t": "Indian regulatory framework, Indian Contract Act 1872, Sale of Goods Act 1930, Indian Partnership Act 1932, LLP Act 2008, Companies Act 2013, Negotiable Instruments Act 1881"
+   },
+   {
+    "n": "Paper 3: Quantitative Aptitude",
+    "t": "Business Maths 40 (ratio, indices, logs, equations, inequalities, maths of finance, P&C, sequences, sets/functions, basic calculus); Logical Reasoning 20; Statistics 40"
+   },
+   {
+    "n": "Paper 3 detail: Reasoning & Statistics",
+    "t": "Reasoning: number series, coding-decoding, odd man out, directions, seating, blood relations. Stats: data representation, central tendency, dispersion, probability, distributions, correlation, regression, index nos."
+   },
+   {
+    "n": "Paper 4: Business Economics",
+    "t": "Intro to business economics, demand and supply, production and cost, price determination in markets, national income, business cycles, public finance, money market, international trade, Indian economy"
+   }
+  ],
+  "note": "Syllabus PDF linked from ICAI New Scheme page; pattern facts from ICAI New Scheme FAQs and prospectus (Feb 2026, reprint Jun 2026). Paper durations not found in the documents read."
+ },
+ {
+  "id": "igrua",
+  "year": "2026",
+  "url": "https://igrua.gov.in/selection-procedure",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "Online test (conducted via TCS) · one paper of 2 h · 10+2 standard · question count and marking not stated on page",
+  "basis": "10+2 with Maths, Physics, English (min 50% each; 45% SC/ST/OBC/EWS)",
+  "subjects": [
+   {
+    "n": "General English",
+    "t": "10+2 standard"
+   },
+   {
+    "n": "Mathematics",
+    "t": "10+2 standard"
+   },
+   {
+    "n": "Physics",
+    "t": "10+2 standard"
+   },
+   {
+    "n": "Reasoning",
+    "t": "10+2 standard"
+   }
+  ],
+  "note": "Selection: online test, then Pilot Aptitude Test and interview; merit from all three. Class 2 medical before joining (Class 1 needed for CPL); min height 5 ft 2 in. 2026 written test held 3 May 2026; 2027 advertisement not yet seen. Course cost ~Rs 55 lakh per IGRUA page."
+ },
+ {
+  "id": "nda",
+  "year": "2027",
+  "url": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "Offline objective (OMR) · Maths 2.5 h 300 marks + GAT 2.5 h 600 marks · −1/3 of question's marks per wrong answer · no calculators",
+  "basis": "Class 11-12 Mathematics + General Ability (English, Physics, Chemistry, General Science, History, Geography, Current Events)",
+  "subjects": [
+   {
+    "n": "Mathematics (300)",
+    "t": "Algebra (sets, complex numbers, progressions, quadratics, P&C, binomial, logs), matrices & determinants, trigonometry, 2D/3D analytical geometry"
+   },
+   {
+    "n": "Mathematics (contd.)",
+    "t": "Differential calculus, integral calculus and differential equations, vector algebra, statistics and probability (incl. correlation, regression, Bayes, binomial distribution)"
+   },
+   {
+    "n": "GAT Part A: English (200)",
+    "t": "Grammar and usage, vocabulary, comprehension and cohesion in extended text"
+   },
+   {
+    "n": "GAT Part B: General Knowledge (400)",
+    "t": "Physics ~25%, Chemistry ~15%, General Science ~10%, History & Freedom Movement ~20%, Geography ~20%, Current Events ~10%"
+   },
+   {
+    "n": "GK detail",
+    "t": "Physics: matter, motion, heat, sound, light, magnetism, electricity; Chemistry: changes, elements, acids/bases, atoms; Science: cells, human body, diet; Indian polity, world history, physical & Indian geography"
+   }
+  ],
+  "note": "NDA & NA (I) 2027, Notice 03/2027: notified 02.12.2026, apply by 22.12.2026, exam 11.04.2027; 394 vacancies. SSB Intelligence & Personality Test 900 marks (Stage I OIR + PP&DT, Stage II interview, GTO, psychology, conference), then medical. Question counts (commonly 120/150) are not stated in the notification."
+ },
+ {
+  "id": "agvayu",
+  "year": "2027",
+  "url": "https://iafrecruitment.edcil.co.in/agniveervayu/pdffiles/Advt%20Agniveervayu%2002%20of%2027.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "Online objective test, bilingual (except English) · Science 60 min; Other than Science 45 min; both 85 min · +1 correct, 0 unattempted, −0.25 wrong · marks normalised · must pass each paper",
+  "basis": "10+2 CBSE syllabus (Physics, Maths, English) + Reasoning & General Awareness",
+  "subjects": [
+   {
+    "n": "Physics",
+    "t": "As per 10+2 CBSE syllabus (Science subjects test)"
+   },
+   {
+    "n": "Mathematics",
+    "t": "As per 10+2 CBSE syllabus (Science subjects test)"
+   },
+   {
+    "n": "English",
+    "t": "As per 10+2 CBSE syllabus (in all test options)"
+   },
+   {
+    "n": "Reasoning & General Awareness (RAGA)",
+    "t": "Other than Science test; detailed topic list not given in the advertisement"
+   }
+  ],
+  "note": "Intake 02/2027: registration 6-26 Jul 2026, online test 22-23 Sep 2026. Portal is now iafrecruitment.edcil.co.in (agnipathvayu.cdac.in did not resolve). Phase II: PFT (1.6 km in 7 min male / 8 min female; push-ups, sit-ups, squats), Adaptability Tests I & II, then medical. Question counts not stated."
+ },
+ {
+  "id": "navyssr",
+  "year": "2027",
+  "url": "https://www.joinindiannavy.gov.in/files/agniveers/SYLLABUS_AGNIVEERS_SSR.pdf",
+  "urlVerified": true,
+  "status": "o",
+  "pattern": "Stage I INET: computer-based, 100 MCQs × 1 mark, 1 h, bilingual, 10+2 standard (English, Science, Maths, GA) · −0.25 per wrong · pass each section + aggregate",
+  "basis": "10+2 with Maths & Physics (50% aggregate)",
+  "subjects": [
+   {
+    "n": "Science",
+    "t": "Physics (measurement, kinematics, laws of motion, work-energy, gravitation, thermo, waves, electricity, magnetism, optics, semiconductors); metals, organic chemistry, nutrition, physiology, computer science"
+   },
+   {
+    "n": "Mathematics",
+    "t": "Relations & functions, logarithms, complex numbers, quadratics, sequences/series, trigonometry, coordinate geometry, conics, P&C, vectors, 3D, probability, limits, derivatives, integrals, matrices, determinants"
+   },
+   {
+    "n": "English",
+    "t": "Passage, prepositions, sentence correction, active/passive and direct/indirect speech, verbs/tense, punctuation, phrasal verbs, synonyms/antonyms, adjectives, determiners, pronouns"
+   },
+   {
+    "n": "General Awareness",
+    "t": "Culture and religion, geography, freedom movement, sports, defence, national facts and heritage, capitals and currencies, abbreviations, discoveries, awards and authors, reasoning (spatial, numerical, coding-decoding)"
+   }
+  ],
+  "note": "Advt Agniveer SSR 01/27 & 02/27 (INET May 2026; Stage II Oct 2026 / Mar 2027). Stage II: PFT (1.6 km 6:30 male / 8 min female; squats 20/15, push-ups 15/10, sit-ups 15/10), written exam (100 Q, 1 h, same 4 sections), medical. Agniveer MR (Class 10 entry): 50 Q, 30 min, Science & Maths + GA, −0.25."
+ },
+ {
+  "id": "agtech",
+  "year": "2027",
+  "url": "https://joinindianarmy.nic.in",
+  "urlVerified": false,
+  "status": "r",
+  "pattern": "Online CEE (CBT, objective MCQ, 13 languages) · 50 Q in 1 h or 100 Q in 2 h depending on category · full marks correct, nil unattempted · normalised (officially stated)",
+  "basis": "10+2 Science with Physics, Maths & English, 50% aggregate (or permitted ITI/diploma/vocational routes); age 17.5-22",
+  "subjects": [
+   {
+    "n": "General Knowledge",
+    "t": "Reported (PW): 10 Q / 40 marks; current affairs, awards, constitution, history, geography, sports, capitals and currencies"
+   },
+   {
+    "n": "Mathematics",
+    "t": "Reported (PW): 15 Q / 60 marks; arithmetic, algebra, mensuration, trigonometry, geometry, probability, DI, number series"
+   },
+   {
+    "n": "Physics",
+    "t": "Reported (PW): 15 Q / 60 marks; no topic list given by source"
+   },
+   {
+    "n": "Chemistry",
+    "t": "Reported (PW): 10 Q / 40 marks; no topic list given by source"
+   }
+  ],
+  "note": "joinindianarmy.nic.in is CAPTCHA-gated. Pattern from ARO Silchar RY2027 notice (Agnipath; reg 13 Feb-1 Apr 2026) via tripura.gov.in/sites/default/files/Recruitment_4.pdf; the notice does not mention negative marking. PW reports +4/−1, pass 80. Phase II: rally PFT (1.6 km, pull-ups, ditch, zig-zag), medical."
+ },
+ {
+  "id": "agclerk",
+  "year": "2027",
+  "url": "https://joinindianarmy.nic.in",
+  "urlVerified": false,
+  "status": "r",
+  "pattern": "Online CEE (CBT, objective MCQ, 13 languages) · 50 Q in 1 h or 100 Q in 2 h depending on category · full marks correct, nil unattempted · typing test 30 wpm English during CEE (officially stated)",
+  "basis": "10+2 any stream, 60% aggregate and 50% each subject; English and Maths/Accounts/Book-keeping 50%",
+  "subjects": [
+   {
+    "n": "Part I: General Knowledge",
+    "t": "Reported (PW): 5 Q / 20 marks; no Clerk-specific topic list given by source"
+   },
+   {
+    "n": "Part I: General Science",
+    "t": "Reported (PW): 5 Q / 20 marks; no Clerk-specific topic list given by source"
+   },
+   {
+    "n": "Part I: Mathematics",
+    "t": "Reported (PW): 10 Q / 40 marks; no Clerk-specific topic list given by source"
+   },
+   {
+    "n": "Part I: Computer Science",
+    "t": "Reported (PW): 5 Q / 20 marks; no topic list given by source"
+   },
+   {
+    "n": "Part II: General English",
+    "t": "Reported (PW): 25 Q / 100 marks; no topic list given by source; reported pass 32 per part and 80 aggregate"
+   }
+  ],
+  "note": "Same RY2027 ARO notice (tripura.gov.in mirror); JIA site CAPTCHA-gated. Typing test must be qualified for Phase II. Duration for this category reported variously (60/90 min); negative marking reported −1 but not in official notice. Phase II: rally PFT, medical."
+ },
+ {
+  "id": "aggd",
+  "year": "2027",
+  "url": "https://joinindianarmy.nic.in",
+  "urlVerified": false,
+  "status": "r",
+  "pattern": "Online CEE (CBT, objective MCQ, 13 languages) · 50 Q in 1 h or 100 Q in 2 h depending on category · full marks correct, nil unattempted · normalised (officially stated)",
+  "basis": "Class 10 pass (45% aggregate, 33% each subject)",
+  "subjects": [
+   {
+    "n": "General Knowledge",
+    "t": "Reported (PW): 15 Q / 30 marks; current affairs, awards, constitution, history, geography, sports, states and capitals"
+   },
+   {
+    "n": "General Science",
+    "t": "Reported (PW): 15 Q / 30 marks; physics, chemistry, biology at 10th/12th level"
+   },
+   {
+    "n": "Mathematics",
+    "t": "Reported (PW): 15 Q / 30 marks; percentages, ratio, profit/loss, interest, time-work, speed-distance, mensuration, algebra, geometry"
+   },
+   {
+    "n": "Logical Reasoning",
+    "t": "Reported (PW): 5 Q / 10 marks; coding-decoding, directions, analogies, series, Venn diagrams, puzzles"
+   }
+  ],
+  "note": "RY2027 ARO notice via tripura.gov.in mirror; JIA site CAPTCHA-gated. PW reports 50 Q/100 marks, +2/−0.5, pass 35 (negative marking not in official notice). Phase II rally: 1.6 km run, pull-ups, 9 ft ditch, zig-zag balance; then medical. GD eligibility is Class 10, not 12."
+ },
+ {
+  "id": "icgnav",
+  "year": "2027",
+  "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/advertisement_06102026.pdf",
+  "urlVerified": true,
+  "status": "r",
+  "pattern": "Stage I CBE: 100 MCQs × 1 mark · 1 h · bilingual · no negative marking · pass 40 (UR/EWS/OBC), 35 (SC/ST) · normalised (officially stated)",
+  "basis": "Class 12 with Maths and Physics (COBSE-recognised board)",
+  "subjects": [
+   {
+    "n": "Mathematics",
+    "t": "Earlier cycle (PW): simplification, ratio, identities, equations, trigonometry, mensuration, geometry, percentage, time-speed-distance; Sec II: algebra, calculus, coordinate geometry, probability"
+   },
+   {
+    "n": "Science / Physics",
+    "t": "Earlier cycle (PW): matter, universe, electricity, force, laws of motion, work-energy, heat, sound, metals; Sec II physics: mechanics, thermodynamics, electricity, magnetism, optics, modern physics"
+   },
+   {
+    "n": "English",
+    "t": "Reported from earlier cycle (PW): passage, prepositions, sentence correction, voice, narration, tense, punctuation, phrasal verbs, synonyms/antonyms"
+   },
+   {
+    "n": "Reasoning",
+    "t": "Reported from earlier cycle (PW): spatial, numerical, associative ability, sequences, spelling unscrambling, coding-decoding"
+   },
+   {
+    "n": "General Awareness",
+    "t": "Reported from earlier cycle (PW): geography, culture, freedom movement, history, defence, awards, current affairs, capitals and currencies, sports"
+   }
+  ],
+  "note": "Official ICG CGEPT 01/2027 & 02/2027 advert via SSC (apply 6-21 Oct 2026). New single 100-Q paper; syllabus 'on portal' (cgept.parikshasaarthi.in unreachable). Topics from 2025 two-section format (60+50 Q) via PW. Stage II: PFT, assessment test, medical; Stage III at INS Chilka."
+ }
+]

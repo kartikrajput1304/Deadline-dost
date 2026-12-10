@@ -1,0 +1,3203 @@
+{
+ "subject": "biology",
+ "written": "9 Dec 2026",
+ "topics": [
+  {
+   "name": "Common human diseases and pathogens",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Pathogen",
+     "meaning": "An organism that causes disease."
+    },
+    {
+     "term": "Vector",
+     "meaning": "An animal that carries a pathogen from one host to another."
+    },
+    {
+     "term": "Helminth",
+     "meaning": "A parasitic worm, such as Ascaris."
+    }
+   ],
+   "explain": "Pathogens include bacteria, viruses, fungi, protozoans and worms. Salmonella typhi causes typhoid. It spreads through contaminated food and water, and the Widal test confirms it. Streptococcus pneumoniae and Haemophilus influenzae cause pneumonia by infecting the alveoli of the lungs, which fill with fluid. Rhinoviruses cause the common cold, which infects the nose and airways but not the lungs. Plasmodium causes malaria. Entamoeba histolytica, a protozoan in the large intestine, causes amoebiasis, and houseflies carry it. Ascaris, a roundworm, causes ascariasis. Wuchereria, spread by female mosquitoes, causes filariasis. Fungi such as Microsporum, Trichophyton and Epidermophyton cause ringworm. Prevention depends on clean food and water, waste disposal and vector control, for example avoiding stagnant water for mosquito breeding.",
+   "remember": [
+    "Typhoid: Salmonella typhi, Widal test. Pneumonia: Streptococcus pneumoniae, Haemophilus influenzae.",
+    "Amoebiasis: Entamoeba; ascariasis: Ascaris; filariasis: Wuchereria; ringworm: fungi.",
+    "Make a table of disease, pathogen, mode of spread and symptoms."
+   ],
+   "example": "",
+   "video": {
+    "title": "🧬 Human Health & Diseases One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=idwKgk_-gBM",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Microbes in household and industrial products",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Fermentation",
+     "meaning": "Breakdown of sugars by microbes without oxygen, making products like acids, alcohol or gas."
+    },
+    {
+     "term": "Starter",
+     "meaning": "A small amount of curd or other culture used to begin a new batch."
+    },
+    {
+     "term": "LAB",
+     "meaning": "Lactic acid bacteria, such as Lactobacillus."
+    }
+   ],
+   "explain": "Microbes make many everyday foods. Lactic acid bacteria (LAB) turn milk into curd. They make acid that sets the milk. A spoon of curd works as a starter. LAB also add vitamin B12. Dough for idli, dosa and bread rises because microbes make CO₂. Bread uses baker's yeast, Saccharomyces cerevisiae. Swiss cheese gets its holes from CO₂ made by Propionibacterium sharmanii, and Roquefort is ripened by a fungus. In industry, large fermentors are used. Yeast makes beverages such as wine and beer by fermenting fruit juice or malted cereals. Penicillin, the first antibiotic, came from the mould Penicillium notatum, found by Fleming, with Chain and Florey later showing its use. Industrial acids: Aspergillus niger gives citric acid, Acetobacter aceti acetic acid, Clostridium butylicum butyric acid, and Lactobacillus lactic acid.",
+   "remember": [
+    "Curd: Lactobacillus. Bread: Saccharomyces cerevisiae. Swiss cheese holes: Propionibacterium.",
+    "Citric acid: Aspergillus niger. Acetic acid: Acetobacter aceti. Butyric acid: Clostridium butylicum.",
+    "Penicillin: Penicillium notatum (Fleming, Chain, Florey)."
+   ],
+   "example": "",
+   "video": {
+    "title": "MICROBES IN HUMAN WELFARE in 37 Minutes | Full Chapter Revision | Class 12th NEET",
+    "url": "https://www.youtube.com/watch?v=8FhTO63szck",
+    "source": "YouTube - Competition Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "HIV and AIDS",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Retrovirus",
+     "meaning": "A virus with an RNA genome that makes DNA from it using reverse transcriptase."
+    },
+    {
+     "term": "Reverse transcriptase",
+     "meaning": "An enzyme that makes DNA from an RNA template."
+    },
+    {
+     "term": "Helper T cell",
+     "meaning": "A T cell that helps B cells make antibodies."
+    }
+   ],
+   "explain": "AIDS stands for Acquired Immuno Deficiency Syndrome. It is caused by the Human Immunodeficiency Virus (HIV), a retrovirus with an RNA genome inside an envelope. HIV spreads by sexual contact, contaminated blood and blood products, shared needles, and from an infected mother to her child through the placenta. It does not spread by touch. Inside the body, the virus enters macrophages. There reverse transcriptase makes viral DNA from the RNA, and this DNA joins the host DNA. The cell then makes new viruses. HIV also enters helper T cells and kills them. As their number falls, the patient loses defence against infections such as those from Mycobacterium and Toxoplasma. Symptoms often appear 5 to 10 years later. ELISA is the usual test. Anti-retroviral drugs only prolong life.",
+   "remember": [
+    "HIV: retrovirus, RNA genome, reverse transcriptase. It destroys helper T cells.",
+    "Test: ELISA. Organisation in India: NACO.",
+    "Not spread by touch; spread by body fluids, blood, shared needles, mother to child."
+   ],
+   "example": "",
+   "video": {
+    "title": "HIV and AIDS Explained in a Simple Way in Hindi | HIV Mechanism of Action |  Mini Jankaari Series",
+    "url": "https://www.youtube.com/watch?v=y2zrgfS_fps",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Drug and alcohol abuse",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Addiction",
+     "meaning": "A psychological attachment to the effects of a drug or alcohol."
+    },
+    {
+     "term": "Dependence",
+     "meaning": "A state where the body needs the drug and shows withdrawal symptoms without it."
+    },
+    {
+     "term": "Withdrawal",
+     "meaning": "The unpleasant symptoms when a regularly used drug is suddenly stopped."
+    }
+   ],
+   "explain": "Commonly abused drugs are opioids, cannabinoids and coca alkaloids. Heroin (smack) is diacetylmorphine, made from morphine, which comes from the poppy Papaver somniferum. It is a depressant that slows body functions. Cannabinoids come from Cannabis sativa and affect the cardiovascular system. Cocaine comes from Erythroxylum coca. It interferes with the transport of the neurotransmitter dopamine and causes excitement. Atropa belladonna and Datura give hallucinogens. Nicotine in tobacco stimulates the adrenal gland. Adolescents may try drugs out of curiosity, stress or peer pressure. Repeated use raises tolerance and leads to addiction and dependence. Effects include reckless behaviour, and alcohol damages the nervous system and liver (cirrhosis). Sharing needles spreads AIDS and hepatitis B. Prevention uses counselling, avoiding peer pressure and professional help.",
+   "remember": [
+    "Heroin: Papaver somniferum. Cocaine: Erythroxylum coca. Cannabinoids: Cannabis sativa.",
+    "Addiction is psychological; dependence shows as withdrawal syndrome.",
+    "Alcohol damages the nervous system and liver; shared needles spread HIV and hepatitis B."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Biology Chapter 8 | Adolescence and Drug & Alcohol Abuse - Human Health and Disease 2022-23",
+    "url": "https://www.youtube.com/watch?v=B-sCzrrSpmk",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Biogas",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Methanogen",
+     "meaning": "A bacterium that makes methane gas."
+    },
+    {
+     "term": "Slurry",
+     "meaning": "A watery mix, here of cattle dung."
+    },
+    {
+     "term": "Cellulose",
+     "meaning": "The tough plant material that cattle gut microbes break down."
+    }
+   ],
+   "explain": "Biogas is a mixture of gases, mainly methane, produced by microbes from waste. Methanogens, such as Methanobacterium, grow without oxygen. They break down cellulose-rich material and make methane along with CO₂ and H₂. They live in the sludge of sewage plants and in the rumen of cattle, where they help digest cellulose. So cattle dung (gobar) is rich in them and is used for gobar gas. A biogas plant is a concrete tank 10 to 15 feet deep. Waste and a dung slurry go in, and a floating lid on top rises as gas collects. The gas leaves through an outlet pipe to houses. The spent slurry leaves through another outlet and is used as fertiliser. Biogas technology in India was developed by IARI and KVIC.",
+   "remember": [
+    "Methanogens such as Methanobacterium make methane; they live in cattle rumen.",
+    "Spent slurry is used as manure. India's technology: IARI and KVIC.",
+    "Biogas is mainly methane, so it is inflammable and used as fuel."
+   ],
+   "example": "",
+   "video": {
+    "title": "Biogas (Gobar Gas) - Microbes in Human Welfare | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=GQNs3ukUmmM",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Organisms and their environment",
+   "ch": 11,
+   "terms": [
+    {
+     "term": "Ecology",
+     "meaning": "The study of how organisms interact with each other and with their physical surroundings."
+    },
+    {
+     "term": "Abiotic",
+     "meaning": "Non-living, such as temperature, water and light."
+    },
+    {
+     "term": "Population",
+     "meaning": "A group of individuals of one species living in one area and able to breed with each other."
+    }
+   ],
+   "explain": "Ecology studies the interactions between organisms and between organisms and their abiotic (non-living) environment. It works at four levels of biological organisation: the organism, the population, the community and the biome. In the current NCERT chapter, the sections on the organism and its abiotic surroundings (such as temperature, water, light and soil, and how organisms adapt to them) are not given in detail. The chapter starts with the idea that each organism has to cope with its environment, and that the changes it makes to survive, an individual cannot pass on in one lifetime. But at the population level, natural selection operates and favours the traits that suit the habitat. This is why population ecology links ecology to genetics and evolution. The chapter then moves straight to populations.",
+   "remember": [
+    "Four levels of organisation: organism, population, community, biome.",
+    "Natural selection operates at the population level.",
+    "Check the syllabus and your teacher for the older topics on abiotic factors and adaptations."
+   ],
+   "example": "",
+   "video": {
+    "title": "ORGANISMS AND POPULATION in 58 Minutes | Full Chapter Revision | Class 12th NEET",
+    "url": "https://www.youtube.com/watch?v=7qF6ezrNz1c",
+    "source": "YouTube - Competition Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo111.pdf"
+   ],
+   "check": true,
+   "check_why": "Current NCERT Chapter 11 has no section on abiotic factors or adaptations; it starts at Populations. Some claims here are also unsupported."
+  },
+  {
+   "name": "Latitudinal gradient and patterns of diversity",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "Latitude",
+     "meaning": "Distance north or south of the equator, in degrees."
+    },
+    {
+     "term": "Tropics",
+     "meaning": "The region between 23.5° N and 23.5° S."
+    },
+    {
+     "term": "Niche",
+     "meaning": "The role and place of a species in its habitat."
+    }
+   ],
+   "explain": "Species diversity is not spread evenly across the world. In general, it falls as you go from the equator towards the poles. This is the latitudinal gradient. The tropics, from 23.5° N to 23.5° S, hold more species than temperate or polar regions. Colombia, near the equator, has nearly 1,400 bird species, New York at 41° N has 105, and Greenland at 71° N has only 56. The Amazon rain forest is the richest on Earth. Three ideas explain why. One, tropical regions had a long, undisturbed evolutionary time, while temperate regions had glaciations. Two, tropical climates are less seasonal and more constant, which supports niche specialisation. Three, the tropics get more solar energy, which raises productivity and indirectly adds to diversity.",
+   "remember": [
+    "Diversity falls from equator to poles. Colombia about 1,400 bird species; New York 105; Greenland 56.",
+    "Three explanations: more evolutionary time, constant climate, more solar energy.",
+    "Amazon rain forest has the greatest biodiversity on Earth."
+   ],
+   "example": "",
+   "video": {
+    "title": "Patterns of Biodiversity - Biodiversity and Conservation | Class 12 Biology NCERT/NEET (2022-23)",
+    "url": "https://www.youtube.com/watch?v=sm1br_WBbRc",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo113.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Species interactions",
+   "ch": 11,
+   "terms": [
+    {
+     "term": "Interspecific",
+     "meaning": "Between two different species."
+    },
+    {
+     "term": "Host",
+     "meaning": "The organism a parasite lives on or in."
+    },
+    {
+     "term": "Predator",
+     "meaning": "An organism that feeds on another, its prey. NCERT also counts herbivores eating plants, even a sparrow eating seeds, as predators."
+    }
+   ],
+   "explain": "Species interact in six ways. Mutualism (+ +) benefits both: lichens, mycorrhiza, and fig trees with wasps. Competition (− −) harms both. In predation (+ −), the predator gains and the prey loses. Parasitism (+ −) benefits the parasite and harms the host. Ectoparasites live outside, as lice do. Endoparasites live inside, as liver flukes do. Brood parasitism is when a cuckoo lays eggs in a crow's nest. Commensalism (+ 0) benefits one and does not affect the other, as an orchid on a mango tree or cattle egrets with cattle. Amensalism (− 0) harms one and leaves the other unaffected. Gause's competitive exclusion principle says two closely related species competing for the same limited resource cannot live together forever. Resource partitioning lets them coexist, as with MacArthur's warblers.",
+   "remember": [
+    "Signs: mutualism + +, competition − −, predation + −, parasitism + −, commensalism + 0, amensalism − 0.",
+    "Gause: competitive exclusion; MacArthur's warblers show resource partitioning.",
+    "Commensalism examples: orchid on mango, cattle egret with grazing cattle, clown fish with sea anemone."
+   ],
+   "example": "",
+   "video": {
+    "title": "Organism and Population - Population Interaction | 4 Marks in 10 Mins | NEET 2023 | Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=snmvvpbjO4k",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo111.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Malaria and Plasmodium",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Sporozoite",
+     "meaning": "The infective stage of Plasmodium that enters the human body."
+    },
+    {
+     "term": "Haemozoin",
+     "meaning": "A toxic substance released when red blood cells burst in malaria."
+    },
+    {
+     "term": "Anopheles",
+     "meaning": "The genus of mosquito that carries malaria."
+    }
+   ],
+   "explain": "Malaria is caused by Plasmodium, a protozoan. P. vivax, P. malariae and P. falciparum cause different types. The one caused by P. falciparum is the most serious and can be fatal. The parasite needs two hosts: humans and the female Anopheles mosquito, which is also the vector. An infected mosquito bites a person and injects sporozoites. These multiply first in liver cells. Then they attack red blood cells, which burst. The bursting releases haemozoin, a toxin that causes the chill and high fever that return every three to four days. When another mosquito bites the infected person, parasites enter it and develop further. They multiply and the new sporozoites collect in its salivary glands, ready to infect the next person. Control means removing mosquitoes and their breeding places.",
+   "remember": [
+    "Infective stage: sporozoite. Vector: female Anopheles. Toxin: haemozoin.",
+    "Parasite multiplies in liver cells, then red blood cells; fever recurs every 3 to 4 days.",
+    "Draw the life cycle with human and mosquito stages."
+   ],
+   "example": "",
+   "video": {
+    "title": "Life Cycle of Plasmodium | Malaria Parasite | CLASS XII | NEET",
+    "url": "https://www.youtube.com/watch?v=BEA_exDwvXg",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Vaccination and types of immunity",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Immunity",
+     "meaning": "The body's ability to fight disease-causing organisms."
+    },
+    {
+     "term": "Antigen",
+     "meaning": "A substance that the immune system recognises as foreign."
+    },
+    {
+     "term": "Antibody",
+     "meaning": "A protein made by B cells that binds to an antigen."
+    }
+   ],
+   "explain": "Immunity is innate or acquired. Innate immunity is present from birth and works against all pathogens. It has four kinds of barriers: physical (skin, mucus), physiological (stomach acid, saliva, tears), cellular (neutrophils, monocytes, natural killer cells, macrophages) and cytokine (interferons from virus-infected cells). Acquired immunity is specific and has memory. The first meeting with a pathogen gives a weak primary response. A later meeting gives a stronger secondary response. Active immunity means your own body makes antibodies after infection or vaccination. It is slow. Passive immunity means ready-made antibodies are given, as in colostrum, from the mother across the placenta, or by an anti-tetanus or anti-venom injection. Vaccines contain weakened or dead pathogens, or their antigens. They create memory cells. Hepatitis B vaccine is made from yeast by recombinant DNA.",
+   "remember": [
+    "Active immunity: own antibodies, slow. Passive immunity: ready-made antibodies, immediate.",
+    "Vaccination works because of immunological memory (B and T memory cells).",
+    "Four innate barriers: physical, physiological, cellular, cytokine."
+   ],
+   "example": "",
+   "video": {
+    "title": "Innate Immunity and Acquired immunity | Adaptive Immunity | Immune System | Don't Memorise",
+    "url": "https://www.youtube.com/watch?v=xRmwUjW7Nwo",
+    "source": "YouTube - Sri Chaitanya Academy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Gel electrophoresis",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Electrophoresis",
+     "meaning": "Moving charged molecules through a gel using an electric field."
+    },
+    {
+     "term": "Agarose",
+     "meaning": "A jelly-like material from seaweed, used to make the gel."
+    },
+    {
+     "term": "Elution",
+     "meaning": "Taking a DNA band out of the gel."
+    }
+   ],
+   "explain": "Gel electrophoresis separates DNA fragments by size. DNA is negatively charged, so in an electric field it moves towards the positive electrode, the anode. The fragments are loaded into wells of an agarose gel. The gel acts like a sieve. Small fragments move farther and large ones stay nearer the wells. So the fragments are sorted by size. The DNA is stained with ethidium bromide and seen as orange bands under UV light. A band can be cut out of the gel and the DNA recovered, called elution. This purified DNA is then used for ligation with the vector. The technique is also used to check how far a restriction digestion has progressed.",
+   "remember": [
+    "DNA is negatively charged, so it runs to the anode (+).",
+    "Smaller fragments run farther; stain is ethidium bromide, seen under UV as orange bands.",
+    "Cutting a band out of the gel is elution."
+   ],
+   "example": "",
+   "video": {
+    "title": "What is Gel Electrophoresis | Don't Memorise",
+    "url": "https://www.youtube.com/watch?v=4OJAzQsZnbo",
+    "source": "YouTube - Sri Chaitanya Academy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo109.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Species richness and ecosystem stability",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "Stability",
+     "meaning": "Staying steady over time, even after disturbance."
+    },
+    {
+     "term": "Resilience",
+     "meaning": "Ability to recover after a disturbance."
+    },
+    {
+     "term": "Productivity",
+     "meaning": "The rate at which biomass is made."
+    }
+   ],
+   "explain": "For many years ecologists believed that communities with more species are more stable. A stable community does not vary much in productivity from year to year. It resists or recovers from disturbances, whether natural or caused by people, and it resists invasion by alien species. Nobody knows exactly how these features link to species richness. David Tilman's long-term outdoor plot experiments gave tentative answers. In plots with more species, total biomass varied less from one year to the next. More diversity also gave higher productivity. We do not fully understand how species richness helps an ecosystem, but we know enough to see that rich biodiversity is vital for ecosystem health. Paul Ehrlich's rivet popper idea compares species to the rivets of an aeroplane: losing a few may be harmless, but more will cause a crash.",
+   "remember": [
+    "Tilman: more species means less year-to-year variation in biomass and higher productivity.",
+    "Stable community: resists or recovers from disturbance, and resists alien invasion.",
+    "Rivet popper hypothesis: loss of species gradually weakens the ecosystem."
+   ],
+   "example": "",
+   "video": {
+    "title": "Biodiversity and Conservation Class 12 Biology | NCERT Chapter 13 | Session 2026-27 CBSE NEET",
+    "url": "https://www.youtube.com/watch?v=HICoS7grDyg",
+    "source": "YouTube - LearnoHub - Class 11, 12"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo113.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Causes of biodiversity loss",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "Extinction",
+     "meaning": "The complete disappearance of a species."
+    },
+    {
+     "term": "Invasive species",
+     "meaning": "An alien species that spreads fast and harms native ones."
+    },
+    {
+     "term": "Habitat fragmentation",
+     "meaning": "Breaking a large habitat into small, separated pieces."
+    }
+   ],
+   "explain": "Species now die out 100 to 1,000 times faster than they did before humans appeared. This Sixth Extinction is largely due to human activity. Its four main causes are called the Evil Quartet. Habitat loss and fragmentation is the most important. Tropical rain forests once covered over 14 per cent of all land on Earth; today they cover at most 6 per cent. Over-exploitation means taking more from nature than can be replaced; when need turns to greed, species such as Steller's sea cow and the passenger pigeon were wiped out. Alien species invasions: introduced species can turn invasive and harm natives; the Nile perch in Lake Victoria led to the extinction of more than 200 cichlid fish species. Co-extinctions: when a species dies out, species tied to it also go, such as a host fish's unique parasites. Some groups, like amphibians, seem more vulnerable to extinction.",
+   "remember": [
+    "Evil Quartet: habitat loss, over-exploitation, alien species invasions, co-extinctions.",
+    "Tropical rain forests: from over 14 per cent of land to no more than 6 per cent.",
+    "Today's extinction rate is 100 to 1,000 times the pre-human rate."
+   ],
+   "example": "",
+   "video": {
+    "title": "Causes of Biodiversity Losses - Biodiversity and Conservation | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=BmOJAVHxOYQ",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo113.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Bt crops and Bt toxin",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Bt",
+     "meaning": "Bacillus thuringiensis, a soil bacterium that makes an insect-killing protein."
+    },
+    {
+     "term": "Cry protein",
+     "meaning": "The toxic protein made by Bt, coded by cry genes."
+    },
+    {
+     "term": "Larva",
+     "meaning": "The young feeding stage of an insect."
+    }
+   ],
+   "explain": "Bacillus thuringiensis forms protein crystals during growth. These contain an insecticidal protein, the Bt toxin. It does not kill the bacterium, because it is in an inactive form. When an insect larva eats it, the alkaline pH of the insect gut dissolves the crystals. The toxin becomes active, binds to gut cells and makes pores in them, so the cells swell and burst, and the larva dies. The genes for the toxin are called cry genes. cryIAc and cryIIAb control cotton bollworms, and cryIAb controls corn borer. These genes were cloned from the bacterium and put into crop plants such as cotton. The plant then makes the toxin in its own cells and resists the pest without spraying. Bt cotton is the best-known example.",
+   "remember": [
+    "Bt toxin is inactive in the bacterium; the insect's alkaline gut activates it.",
+    "cryIAc and cryIIAb: cotton bollworm. cryIAb: corn borer.",
+    "Benefit: less insecticide spraying."
+   ],
+   "example": "",
+   "video": {
+    "title": "Biotechnology in Agriculture | Bt Crops, GM Plants, RNAi | Class 12  NEET | Neela Bakore Tutorials",
+    "url": "https://www.youtube.com/watch?v=VsYax7b09GU",
+    "source": "YouTube - Neela Bakore Tutorials"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Steps of recombinant DNA technology",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Recombinant DNA",
+     "meaning": "DNA made by joining pieces from different sources."
+    },
+    {
+     "term": "Gene of interest",
+     "meaning": "The gene we want to copy or express."
+    },
+    {
+     "term": "Downstream processing",
+     "meaning": "Separating and purifying a product after it is made."
+    }
+   ],
+   "explain": "Recombinant DNA technology follows a fixed order. First, isolate pure DNA. Second, cut the DNA with restriction enzymes, both the source DNA and the vector. Third, separate and isolate the cut fragments, and amplify the gene of interest by PCR if needed. Fourth, ligate the gene into the vector with DNA ligase to make recombinant DNA. Fifth, insert it into a host, such as E. coli, made competent. Selectable markers pick out the transformed cells. Sixth, culture the host cells on a large scale in a bioreactor so that the foreign gene is expressed and the protein is made. Last comes downstream processing: separation and purification, adding preservatives, clinical trials and quality control, before the product is sold.",
+   "remember": [
+    "Order: isolate DNA, cut, amplify (PCR), ligate to vector, transfer to host, culture, downstream processing.",
+    "Selectable marker identifies transformed cells.",
+    "Be ready to draw a flow chart of the steps."
+   ],
+   "example": "",
+   "video": {
+    "title": "Processes of Recombinant DNA Technology - Biotechnology Principles and Processes | Class 12 Biology",
+    "url": "https://www.youtube.com/watch?v=bpx3WqWL0lo",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo109.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "RNA interference",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "dsRNA",
+     "meaning": "RNA made of two complementary strands."
+    },
+    {
+     "term": "mRNA",
+     "meaning": "Messenger RNA, which carries the instructions for making a protein."
+    },
+    {
+     "term": "Silencing",
+     "meaning": "Stopping a gene from making its protein."
+    }
+   ],
+   "explain": "RNA interference (RNAi) is a defence process in all eukaryotes. A double-stranded RNA that is complementary to a particular mRNA binds to it and stops it being translated. So the gene is silenced. The dsRNA can come from RNA viruses or from mobile genetic elements. Scientists used RNAi to protect tobacco plants against a nematode, Meloidogyne incognita, which infects roots and cuts the yield. Using an Agrobacterium vector, they put nematode-specific genes into the tobacco. The genes were set so that both sense and antisense RNA were made in the host cells. The two strands paired to form dsRNA, which silenced the nematode's own mRNA. The parasite could not survive on the transgenic plant.",
+   "remember": [
+    "RNAi: dsRNA binds complementary mRNA and blocks translation.",
+    "Example: tobacco protected from Meloidogyne incognita using sense and antisense RNA.",
+    "Vector used: Agrobacterium."
+   ],
+   "example": "",
+   "video": {
+    "title": "Super 10 | RNA Interference (RNAi) | Applications of Biotechnology | NEET 2026 | Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=DIhXBN_31v4",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Biocontrol agents",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Pest",
+     "meaning": "An organism that harms crops or people."
+    },
+    {
+     "term": "Biological control",
+     "meaning": "Using living organisms to control pests."
+    },
+    {
+     "term": "IPM",
+     "meaning": "Integrated pest management, which combines several safe methods."
+    }
+   ],
+   "explain": "Biocontrol means using natural enemies to control pests, in place of chemicals that pollute and harm other organisms. Ladybird beetles feed on aphids, and dragonflies feed on mosquitoes. The bacterium Bacillus thuringiensis (Bt) is sold as dried spores. When caterpillars eat them, the toxin kills the larvae. Bt toxin genes have also been put into crop plants. The fungus Trichoderma is free-living and controls several plant diseases. Baculoviruses attack insects and other arthropods. The genus Nucleopolyhedrovirus is used as a biocontrol agent, being species-specific and having no harmful effect on plants, mammals, birds or other insects. This is useful in integrated pest management programmes, and in ecologically sensitive areas.",
+   "remember": [
+    "Ladybird: aphids. Dragonfly: mosquitoes. Bt: caterpillars. Trichoderma: several plant pathogens.",
+    "Nucleopolyhedrovirus (a baculovirus) is species-specific and safe for other organisms.",
+    "Biocontrol suits organic farming and integrated pest management."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Biology 10 | Biocontrol Agents - Microbes in Human Welfare (2022-23)",
+    "url": "https://www.youtube.com/watch?v=wAzlgmXIeRc",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Biofertilisers",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Biofertiliser",
+     "meaning": "A microbe added to soil to improve the supply of nutrients to plants."
+    },
+    {
+     "term": "Nitrogen fixation",
+     "meaning": "Changing nitrogen gas from the air into forms plants can use."
+    },
+    {
+     "term": "Mycorrhiza",
+     "meaning": "A partnership between a fungus and the roots of a plant."
+    }
+   ],
+   "explain": "Biofertilisers are living organisms that raise the soil's nutrient content. They reduce the need for chemical fertilisers, which harm the environment. The main ones are bacteria, fungi and cyanobacteria. Rhizobium lives in root nodules of legumes in a symbiotic association and fixes atmospheric nitrogen. Free-living bacteria, such as Azospirillum and Azotobacter, also fix nitrogen in soil. Many fungi form mycorrhiza with plant roots. Glomus is a common genus. The fungus takes up phosphorus from the soil and passes it to the plant. It also helps the plant resist root pathogens and drought. Cyanobacteria, such as Anabaena, Nostoc and Oscillatoria, fix nitrogen. In paddy fields they are important. Blue-green algae add organic matter and improve soil fertility.",
+   "remember": [
+    "Rhizobium: legume root nodules. Azospirillum, Azotobacter: free-living nitrogen fixers.",
+    "Glomus: mycorrhiza helps phosphorus uptake. Cyanobacteria (Anabaena, Nostoc) for paddy fields.",
+    "Biofertilisers reduce chemical fertiliser use."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Biology Chapter 10 | Microbes as Biofertilizer - Microbes in Human Welfare (2022-23)",
+    "url": "https://www.youtube.com/watch?v=lFEVpk9Tw_Q",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Population attributes and growth",
+   "ch": 11,
+   "terms": [
+    {
+     "term": "Natality",
+     "meaning": "Number of births in a population during a given time."
+    },
+    {
+     "term": "Mortality",
+     "meaning": "Number of deaths in a population during a given time."
+    },
+    {
+     "term": "Carrying capacity",
+     "meaning": "The largest population size that the habitat can support, shown as K."
+    }
+   ],
+   "explain": "A population has features that single organisms lack: birth rate, death rate, sex ratio and age distribution. An age pyramid shows the proportion of each age group and tells whether a population is growing, stable or declining. Population density (N) changes by four processes: natality and immigration increase it, and mortality and emigration decrease it. So Nt+1 = Nt + [(B + I) − (D + E)]. When resources are unlimited, growth is exponential: dN/dt = rN, where r is the intrinsic rate of natural increase, with r = b − d. This gives a J-shaped curve, and Nt = N₀e^rt. Real resources are limited, so growth is logistic, an S-shaped curve: dN/dt = rN[(K − N)/K]. It levels off at the carrying capacity K. Life history traits, such as breeding once or many times, or having many small or few large offspring, evolve to suit each habitat.",
+   "remember": [
+    "Exponential: dN/dt = rN, J-shaped. Logistic: dN/dt = rN(K − N)/K, S-shaped.",
+    "Four processes: natality, mortality, immigration, emigration; Nt+1 = Nt + [(B + I) − (D + E)].",
+    "Practise drawing the two growth curves and an age pyramid (growing, stable, declining)."
+   ],
+   "example": "Worked: 20 lotus plants add 8 new plants. Birth rate = 8/20 = 0.4 per plant per year.",
+   "video": {
+    "title": "🌿 Organism & Population One Shot in 20 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=i9jZp40Fr74",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo111.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Species-area relationship",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "Species richness",
+     "meaning": "The number of species in an area."
+    },
+    {
+     "term": "Regression coefficient",
+     "meaning": "The slope of a fitted line, here shown as Z."
+    },
+    {
+     "term": "Logarithmic scale",
+     "meaning": "A scale where equal steps stand for multiplying by a fixed amount."
+    }
+   ],
+   "explain": "Alexander von Humboldt noticed that species richness rises as the area explored grows, but only up to a limit. For many groups, such as plants, birds, bats and freshwater fishes, the curve of species richness against area is a rectangular hyperbola. On a logarithmic scale it becomes a straight line: log S = log C + Z log A. Here S is species richness, A is area, Z is the slope (regression coefficient) and C is the Y-intercept. For small and medium areas, Z has about the same value, between 0.1 and 0.2, whatever the group or region. Across entire continents, the line is steeper, with Z between 0.6 and 1.2. For fruit-eating birds and mammals in tropical forests of different continents, Z is about 1.15.",
+   "remember": [
+    "log S = log C + Z log A. Z: 0.1-0.2 for regions, 0.6-1.2 for continents.",
+    "Plot of S against A is a rectangular hyperbola; log-log plot is a straight line.",
+    "Practise drawing both graphs and labelling S, A, Z and C."
+   ],
+   "example": "",
+   "video": {
+    "title": "Biodiversity And Conservation Class 12 One Shot 🔥 | NCERT + PYQs | Biology Chapter 13",
+    "url": "https://www.youtube.com/watch?v=XLRxoLcyhuw",
+    "source": "YouTube - NCERT Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo113.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Recombinant insulin",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Insulin",
+     "meaning": "A hormone from the pancreas that lowers blood sugar."
+    },
+    {
+     "term": "Pro-hormone",
+     "meaning": "An inactive first form of a hormone that is trimmed to the active form."
+    },
+    {
+     "term": "C peptide",
+     "meaning": "The middle part of pro-insulin that is cut out when insulin matures."
+    }
+   ],
+   "explain": "Diabetes patients need insulin. Earlier it was taken from the pancreas of cattle and pigs. That could cause allergic reactions. Insulin has two short chains, A and B, linked by disulphide bonds. In humans, it is first made as pro-insulin, with the C peptide joining the chains. The C peptide is removed during maturation. Making mature insulin by rDNA was hard, because the chains must be assembled. In 1983 Eli Lilly prepared two DNA sequences for chain A and chain B and put them into E. coli plasmids. The chains made were extracted separately and joined by disulphide bonds, giving human insulin.  It does not cause an immune response.",
+   "remember": [
+    "Insulin: chains A and B joined by disulphide bonds; the C peptide is absent in mature insulin.",
+    "1983: Eli Lilly made chains A and B separately in E. coli.",
+    "Recombinant insulin avoids allergic reactions seen with animal insulin."
+   ],
+   "example": "",
+   "video": {
+    "title": "Genetically Engineered Insulin | Humulin | rDNA Technology in Medicine |  12th & NEET | Neela Bakore",
+    "url": "https://www.youtube.com/watch?v=X_sWBKqH1J4",
+    "source": "YouTube - Neela Bakore Tutorials"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Lymphoid organs",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Lymphocyte",
+     "meaning": "A white blood cell, either a B cell or a T cell, that carries out specific immunity."
+    },
+    {
+     "term": "Lymphoid organ",
+     "meaning": "An organ where lymphocytes form, mature or are activated."
+    },
+    {
+     "term": "Thymus",
+     "meaning": "A lobed organ near the heart, under the breastbone, where T cells mature; large at birth, very small by puberty."
+    },
+    {
+     "term": "MALT",
+     "meaning": "Mucosa-associated lymphoid tissue: lymphoid tissue inside the mucosa, or inner lining, of the breathing, digestive and urogenital tracts."
+    }
+   ],
+   "explain": "Lymphoid organs are where lymphocytes are made, mature, and multiply. Primary lymphoid organs are the bone marrow and thymus. Here immature lymphocytes become antigen-sensitive. The bone marrow makes all blood cells, including lymphocytes. The thymus lies near the heart, beneath the breastbone. It is large at birth but keeps shrinking with age and is very small by puberty. Both provide the place where T cells develop. After maturing, lymphocytes move to the secondary lymphoid organs. These are the spleen, lymph nodes, tonsils, the appendix and Peyer's patches in the small intestine. Here lymphocytes meet antigens and multiply into effector cells. The spleen filters blood and stores red blood cells. Lymph nodes trap microbes from lymph. Lymphoid tissue found within the lining of the breathing, digestive and urogenital tracts is called mucosa-associated lymphoid tissue (MALT).",
+   "remember": [
+    "Primary: bone marrow and thymus. Secondary: spleen, lymph nodes, tonsils, Peyer's patches, appendix.",
+    "MALT forms roughly half of all the lymphoid tissue in the human body.",
+    "Thymus shrinks with age; lymphocytes mature in primary organs."
+   ],
+   "example": "",
+   "video": {
+    "title": "Lymphoid Organ - Human Health and Disease | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=7nWU51QMdG0",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "PCR",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Primer",
+     "meaning": "A short piece of DNA that marks the place where copying begins."
+    },
+    {
+     "term": "Denaturation",
+     "meaning": "Separating the two strands of DNA by heating."
+    },
+    {
+     "term": "Thermostable",
+     "meaning": "Staying active at high temperature."
+    }
+   ],
+   "explain": "PCR, the polymerase chain reaction, makes many copies of a DNA segment in a test tube. It needs the template DNA, two sets of primers, nucleotides and a DNA polymerase. Each cycle has three steps. First, denaturation: heat separates the two strands. Second, annealing: primers pair with the matching ends of the target. Third, extension: DNA polymerase adds nucleotides to the primers and builds new strands. Repeating the cycle many times gives about a billion copies. The polymerase must survive the heat of denaturation, so a thermostable one is used. It is Taq polymerase, from the bacterium Thermus aquaticus. The amplified fragment can then be ligated into a vector for cloning. PCR is also used in the detection of pathogens and genetic mutations.",
+   "remember": [
+    "Three steps: denaturation, annealing of primers, extension.",
+    "Enzyme: Taq polymerase from Thermus aquaticus (thermostable).",
+    "About 1 billion copies after repeated cycles."
+   ],
+   "example": "",
+   "video": {
+    "title": "Polymerase Chain Reaction - Biotechnology Principles and Processes | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=nmm0RsOnafo",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo109.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Cloning vectors and selectable markers",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Vector",
+     "meaning": "A DNA molecule, such as a plasmid, used to carry foreign DNA into a host cell."
+    },
+    {
+     "term": "Ori",
+     "meaning": "Origin of replication, the sequence from which copying of the DNA begins."
+    },
+    {
+     "term": "Recombinant",
+     "meaning": "Carrying DNA from more than one source."
+    }
+   ],
+   "explain": "A cloning vector carries a foreign gene into a host and lets it copy itself. A good vector needs an origin of replication (ori), which sets how many copies are made. It needs a selectable marker, which helps find host cells that took up the vector. Antibiotic-resistance genes, such as ampicillin and tetracycline resistance, are common markers. It also needs cloning sites, single recognition sites for restriction enzymes where the foreign DNA goes. pBR322 is an E. coli vector with ori, ampR, tetR and rop. If foreign DNA is inserted into tetR, the gene stops working, which is called insertional inactivation. Cells with the recombinant plasmid grow on ampicillin but not on tetracycline. A newer method uses the gene for beta-galactosidase and a colour test: white colonies have the insert and blue ones do not.",
+   "remember": [
+    "Vector needs ori, selectable marker and cloning sites.",
+    "pBR322: ori, ampR, tetR, rop. Insertional inactivation identifies recombinants.",
+    "Blue-white screening: insert disrupts beta-galactosidase, so colonies stay white."
+   ],
+   "example": "",
+   "video": {
+    "title": "Cloning Vectors - Biotechnology Principles and Processes | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=2tibTiBstG4",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo109.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Sewage treatment",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Sewage",
+     "meaning": "Waste water from homes and industries, with human waste."
+    },
+    {
+     "term": "BOD",
+     "meaning": "Biochemical oxygen demand: the oxygen microbes need to break down the organic matter in a water sample."
+    },
+    {
+     "term": "Flocs",
+     "meaning": "Masses of bacteria and fungal threads that form in aeration tanks."
+    }
+   ],
+   "explain": "Sewage is treated in sewage treatment plants before it reaches rivers. The work is done by microbes already present in it. Primary treatment is physical. Floating debris is filtered out, grit settles, and the solids that settle form primary sludge. The liquid left is the effluent. Secondary or biological treatment follows. The effluent goes into aeration tanks, where it is stirred and air is pumped in. Aerobic microbes grow into flocs and consume the organic matter. This lowers the BOD. A high BOD means more pollution. The effluent then goes to a settling tank, and the sediment is called activated sludge. A small part is pumped back as inoculum. The rest goes to anaerobic sludge digesters, where bacteria produce biogas: methane, hydrogen sulphide and CO₂.",
+   "remember": [
+    "Primary = physical (filtration, sedimentation). Secondary = biological (aeration, flocs).",
+    "Higher BOD means more organic matter and higher pollution potential.",
+    "Activated sludge: part goes back as inoculum, the rest to digesters that give biogas."
+   ],
+   "example": "",
+   "video": {
+    "title": "Sewage Treatment - Microbes in Human Welfare | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=6TPZr24lvw4",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Immune system, antibodies and lymphocytes",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "B cell",
+     "meaning": "A lymphocyte that makes antibodies."
+    },
+    {
+     "term": "T cell",
+     "meaning": "A lymphocyte that helps B cells and carries out cell-mediated immunity."
+    },
+    {
+     "term": "Humoral",
+     "meaning": "Carried out by antibodies in body fluids such as blood."
+    }
+   ],
+   "explain": "Acquired immunity uses two kinds of lymphocytes. B cells make antibodies, proteins that go into the blood. This is the humoral or antibody-mediated response. T cells do not make antibodies. They help B cells make them, and they carry out the cell-mediated response (CMI). The CMI is what rejects a transplanted graft, because the body tells self from non-self. So doctors match tissues and blood groups and give immunosuppressants. An antibody has four chains: two light and two heavy, written H₂L₂. The kinds include IgA, IgM, IgE and IgG. The first meeting with a pathogen causes a small primary response. Later exposure causes a larger secondary (anamnestic) response, because memory cells remember it. The immune system includes lymphoid organs, tissues, cells and soluble molecules such as antibodies.",
+   "remember": [
+    "Antibody = H₂L₂ (2 heavy + 2 light chains); types IgA, IgM, IgE, IgG.",
+    "B cells: antibody-mediated (humoral). T cells: cell-mediated; reject grafts.",
+    "Secondary response is faster and stronger because of memory."
+   ],
+   "example": "Board style: \"Draw a labelled diagram of an antibody molecule.\"",
+   "video": {
+    "title": "Immunity - Human Health and Disease | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=wvPf5JgsOCQ",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Value and levels of biodiversity",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "Biodiversity",
+     "meaning": "The variety of life at all levels, from genes to ecosystems."
+    },
+    {
+     "term": "Endemic",
+     "meaning": "Found only in one region and nowhere else."
+    },
+    {
+     "term": "Species",
+     "meaning": "A group of organisms that can breed together and produce fertile offspring."
+    }
+   ],
+   "explain": "Biodiversity means the sum of diversity at every level of biological organisation. Three levels matter. Genetic diversity: a species can vary genetically over its range, as the medicinal plant Rauwolfia vomitoria differs in the concentration of its active chemical reserpine across Himalayan ranges. Species diversity: the variety of species in a region, as with the greater amphibian diversity of the Western Ghats than the Eastern Ghats. Ecological diversity: the variety of ecosystems, which in India, with deserts, rain forests, mangroves, coral reefs and wetlands, is greater than in Norway. We conserve biodiversity for three reasons. Narrowly utilitarian: food, firewood, fibre and medicines. Broadly utilitarian: oxygen from forests, pollination and aesthetic pleasure. Ethical: every species has a right to exist, and we must pass on our biological wealth.",
+   "remember": [
+    "Three levels: genetic, species, ecological diversity.",
+    "Reasons to conserve: narrowly utilitarian, broadly utilitarian, ethical.",
+    "India has about 8.1 per cent of global species diversity on 2.4 per cent of land area."
+   ],
+   "example": "",
+   "video": {
+    "title": "biodiversity, it's types, alpha, beta, gamma diversity, importance & loss of biodiversity",
+    "url": "https://www.youtube.com/watch?v=ewJlmPSV_XE",
+    "source": "YouTube - INFO ADDA"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo113.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Gene therapy and ADA deficiency",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Gene therapy",
+     "meaning": "Treating an inherited disease by putting a working gene into the patient's cells."
+    },
+    {
+     "term": "ADA",
+     "meaning": "Adenosine deaminase, an enzyme the immune system needs."
+    },
+    {
+     "term": "Retroviral vector",
+     "meaning": "A modified virus used to carry a gene into cells."
+    },
+    {
+     "term": "cDNA",
+     "meaning": "Complementary DNA: DNA copied from a messenger RNA molecule."
+    }
+   ],
+   "explain": "Gene therapy tries to correct a gene defect by delivering a normal gene that takes over the job of the faulty one. The first clinical gene therapy took place in 1990, for a four-year-old girl with ADA deficiency. In this disorder the gene for adenosine deaminase is deleted, and this enzyme is vital for the immune system. Bone marrow transplant or enzyme injections can help, but neither fully cures it. In the therapy, lymphocytes (a type of white blood cell) were taken from the patient's blood and grown outside the body. A working ADA cDNA was put into them using a retroviral vector, and the cells were returned to the patient. These cells do not live forever, so repeated infusions are needed. A permanent cure may be possible if the ADA gene, isolated from marrow cells that make ADA, is put into cells at an early embryonic stage.",
+   "remember": [
+    "First gene therapy: 1990, ADA deficiency, 4-year-old girl.",
+    "Lymphocytes were corrected outside the body and returned; effect is temporary.",
+    "Permanent cure possible if the gene goes into early embryonic cells."
+   ],
+   "example": "",
+   "video": {
+    "title": "Gene Therapy - Biotechnology and Its Applications | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=pGulJErppHY",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Competent cells and gene transfer",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Transformation",
+     "meaning": "Uptake of foreign DNA by a cell."
+    },
+    {
+     "term": "Competent",
+     "meaning": "Able to take up DNA from the surroundings."
+    },
+    {
+     "term": "Heat shock",
+     "meaning": "A brief jump in temperature used to push DNA into bacteria."
+    }
+   ],
+   "explain": "DNA is hydrophilic, so it cannot pass easily through a cell membrane. Bacterial cells must first be made competent. They are treated with a divalent cation, such as calcium, which makes it easier for DNA to enter through pores in the cell wall. The cells are then incubated with recombinant DNA on ice, given a brief heat shock at 42°C, and put back on ice. This makes the bacteria take up the recombinant DNA. Other ways exist. In micro-injection, DNA is injected straight into the nucleus of an animal cell. In biolistics (the gene gun), plant cells are shot with gold or tungsten microparticles coated with DNA. A third method uses disarmed pathogens as vectors, which carry the DNA into the host cell when they infect it. For plants, Agrobacterium tumefaciens with its Ti plasmid is one such vector.",
+   "remember": [
+    "Competent cells: treat with CaCl₂, then heat shock at 42°C.",
+    "Micro-injection (animal cells); gene gun or biolistics (plant cells); disarmed pathogen vectors.",
+    "Agrobacterium tumefaciens (Ti plasmid) is used for dicot plants."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Biology Chapter 11 | Competent Host - Biotechnology Principles and Processes (2022-23)",
+    "url": "https://www.youtube.com/watch?v=taH7d5Mv6Jk",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo109.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Biodiversity hotspots",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "Endemism",
+     "meaning": "Having species that are found nowhere else."
+    },
+    {
+     "term": "Hotspot",
+     "meaning": "A region with very high species richness, many endemic species and fast habitat loss."
+    },
+    {
+     "term": "Habitat loss",
+     "meaning": "Destruction of the places where species live."
+    }
+   ],
+   "explain": "We cannot save every species, because the number needing help is far greater than the resources available. So conservationists chose to give maximum protection to biodiversity hotspots. These are regions with very high species richness and a high degree of endemism. First 25 hotspots were identified. Nine more were added later, bringing the world total to 34. They are also regions of fast habitat loss. Taken together they take up 2 per cent or less of the planet's land, yet they hold a very large number of species. Protecting hotspots strictly could reduce today's mass extinctions by about 30 per cent. Three hotspots cover India's regions of very high biodiversity: the Western Ghats and Sri Lanka, Indo-Burma, and the Himalaya.",
+   "remember": [
+    "34 hotspots worldwide; under 2 per cent of land area.",
+    "India's hotspots: Western Ghats and Sri Lanka, Indo-Burma, Himalaya.",
+    "Criteria: high species richness, high endemism, high habitat loss."
+   ],
+   "example": "",
+   "video": {
+    "title": "🌱 Biodiversity & Conservation One Shot in 10 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=LfTBFa82G-E",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo113.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Cancer",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Tumour",
+     "meaning": "A mass of cells formed by uncontrolled division."
+    },
+    {
+     "term": "Metastasis",
+     "meaning": "Spread of cancer cells to other parts of the body."
+    },
+    {
+     "term": "Carcinogen",
+     "meaning": "An agent that can turn a normal cell into a cancer cell."
+    }
+   ],
+   "explain": "Normal cells grow in a controlled way. They show contact inhibition: touching other cells stops their growth. Cancer cells lose this and keep dividing, forming a tumour. A benign tumour stays in one place and does little harm. A malignant tumour grows fast, invades nearby tissue and robs normal cells of nutrients. Cells that break off travel in blood and start new tumours elsewhere. This is metastasis. Carcinogens may be physical (X-rays, gamma rays, UV), chemical (tobacco smoke) or biological (oncogenic viruses). Proto-oncogenes in normal cells, when activated, can lead to cancer. Detection uses biopsy and tissue study, radiography, CT scan and MRI. Treatment combines surgery, radiotherapy and chemotherapy. Immunotherapy uses biological response modifiers such as alpha-interferon.",
+   "remember": [
+    "Cancer cells lose contact inhibition. Metastasis is the spread of malignant cells.",
+    "Carcinogens: physical, chemical, biological. Proto-oncogenes can turn into oncogenes.",
+    "Detection: biopsy, CT, MRI. Treatment: surgery, radiotherapy, chemotherapy, immunotherapy."
+   ],
+   "example": "",
+   "video": {
+    "title": "What is Cancer - Human Health and Disease | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=MT-heNCs3Rg",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Bioreactors",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Bioreactor",
+     "meaning": "A large vessel in which cells make a product under controlled conditions."
+    },
+    {
+     "term": "Sparging",
+     "meaning": "Bubbling sterile air through a liquid."
+    },
+    {
+     "term": "Continuous culture",
+     "meaning": "Adding fresh medium and removing used medium so cells keep growing."
+    }
+   ],
+   "explain": "Small cultures give very little product. For large amounts, bioreactors are used. They are vessels in which raw materials are turned into products by microbial, plant, animal or human cells, in volumes of 100 to 1000 litres. A bioreactor gives the best conditions: temperature, pH, substrate, salts, vitamins and oxygen. The commonly used type is the stirred-tank reactor. It is usually cylindrical or has a curved base, so that mixing is better. A stirrer mixes the contents and spreads oxygen evenly. In the sparged type, sterile air bubbles are bubbled in. It also has foam control, temperature control, pH control and sampling ports for withdrawing small samples. Continuous culture removes used medium and adds fresh medium, which keeps the cells in the active growth phase.",
+   "remember": [
+    "Volume 100-1000 litres; stirred-tank and sparged stirred-tank types.",
+    "Parts: stirrer (agitator), oxygen delivery, foam, temperature and pH control, sampling port.",
+    "Continuous culture gives more biomass and a higher yield."
+   ],
+   "example": "",
+   "video": {
+    "title": "🧪 Biotechnology Principles and Processes One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=k2kUPCPWGD0",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo109.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Restriction enzymes and DNA ligase",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Palindrome",
+     "meaning": "A sequence that reads the same forward on one strand and backward on the other, for example GAATTC."
+    },
+    {
+     "term": "Sticky ends",
+     "meaning": "Short single-stranded overhangs left by a cut, which can pair with matching ends."
+    },
+    {
+     "term": "Plasmid",
+     "meaning": "A small circular DNA that copies itself separately from the main chromosome in bacteria."
+    }
+   ],
+   "explain": "Restriction enzymes are called molecular scissors. They are restriction endonucleases, which cut DNA inside the strand, unlike exonucleases, which remove nucleotides from the ends. Each enzyme checks DNA and cuts at a specific recognition sequence, which is palindromic. The first one found was Hind II. Names follow a pattern. In EcoRI, E is the genus Escherichia, co is the species coli, R is the strain RY13 and I is the order of discovery. EcoRI cuts the two strands at slightly different places in the palindrome, which leaves overhangs called sticky ends. Sticky ends of two different DNAs that were cut with the same enzyme can pair. DNA ligase then seals the joins. This gives recombinant DNA. Cohen and Boyer in 1972 first made such a molecule by joining an antibiotic-resistance gene into a plasmid.",
+   "remember": [
+    "Endonucleases cut inside; exonucleases remove ends. EcoRI recognises GAATTC (palindrome).",
+    "Same enzyme gives matching sticky ends; ligase joins them.",
+    "EcoRI: E = Escherichia, co = coli, R = strain RY13, I = first isolated from that strain."
+   ],
+   "example": "",
+   "video": {
+    "title": "Tools of Recombinant DNA Technology- Biotechnology Principles & Processes | Class 12 Biology 2022-23",
+    "url": "https://www.youtube.com/watch?v=hV6CNMjdbSc",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo109.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Linkage and recombination",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Linkage",
+     "meaning": "Genes lying close together on the same chromosome and tending to be inherited together."
+    },
+    {
+     "term": "Recombinant",
+     "meaning": "An offspring with a new mix of parental traits."
+    },
+    {
+     "term": "Chromosome",
+     "meaning": "A thread-like structure in the nucleus that carries many genes."
+    }
+   ],
+   "explain": "After Mendel's work, Sutton and Boveri suggested that chromosomes carry the genes. Thomas Morgan then worked on fruit flies (Drosophila). He crossed flies and found that some genes did not assort independently. Genes on the same chromosome tend to stay together, which is linkage. The closer two genes are, the tighter the linkage and the fewer the recombinants. Recombination, the making of new gene combinations, happens when parts of chromosomes are exchanged during meiosis. Genes far apart on the chromosome recombine more often. Alfred Sturtevant took how often two genes recombine as a measure of how far apart they lie, and used this to map gene positions on a chromosome. This is how genetic maps were first built.",
+   "remember": [
+    "Tight linkage means low recombination; genes far apart show more recombination.",
+    "Morgan worked on Drosophila; Sturtevant made the first gene maps.",
+    "Linked genes break the 9:3:3:1 ratio of independent assortment."
+   ],
+   "example": "",
+   "video": {
+    "title": "Linkage and recombination simplified",
+    "url": "https://www.youtube.com/watch?v=tGSNMD6kpzM",
+    "source": "YouTube - Let's Crack NEET UG"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Transcription and RNA processing",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Transcription",
+     "meaning": "Copying one strand of DNA into RNA."
+    },
+    {
+     "term": "Template strand",
+     "meaning": "The DNA strand that is read to make RNA."
+    },
+    {
+     "term": "Intron and exon",
+     "meaning": "Intron: a non-coding stretch that is cut out. Exon: a coding stretch that stays."
+    }
+   ],
+   "explain": "Transcription copies a gene into RNA. A transcription unit has a promoter, the structural gene and a terminator. RNA polymerase attaches at the promoter and reads the template strand, which runs 3' to 5'. It makes RNA in the 5' to 3' direction. The RNA matches the other strand, the coding strand, except that U replaces T. Bacteria use a single RNA polymerase for all their RNAs. The eukaryotic nucleus has at least three. Polymerase I makes the 28S, 18S and 5.8S rRNAs. Polymerase II makes the first form of mRNA, called hnRNA. Polymerase III makes tRNA, 5S rRNA and snRNAs. hnRNA is processed. Introns are removed and exons are joined, called splicing. A cap of methyl guanosine triphosphate is added at the 5' end, and a tail of 200 to 300 adenylates at the 3' end.",
+   "remember": [
+    "Template strand is 3' to 5'; RNA grows 5' to 3'. U replaces T in RNA.",
+    "Pol I: 28S, 18S, 5.8S rRNA; Pol II: hnRNA (mRNA); Pol III: tRNA, 5S rRNA, snRNA.",
+    "Processing = splicing + capping (5') + tailing (3', 200-300 A)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Transcription- Molecular Basis of Inheritance | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=SV4PPHNup8M",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "DNA fingerprinting and Human Genome Project",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "VNTR",
+     "meaning": "Variable number tandem repeat, a short DNA stretch repeated a different number of times in each person."
+    },
+    {
+     "term": "Polymorphism",
+     "meaning": "Differences in DNA sequence between individuals."
+    },
+    {
+     "term": "Genome",
+     "meaning": "The complete set of DNA of an organism."
+    }
+   ],
+   "explain": "DNA fingerprinting identifies a person by differences in repetitive DNA, such as VNTRs. These sequences do not code for protein and differ between people, but they are the same in all tissues of one person. Steps: isolate DNA, cut it with restriction enzymes, separate the fragments by gel electrophoresis, transfer them to a membrane (blotting), hybridise with a labelled probe, and detect by autoradiography. Alec Jeffreys developed it. It is used in forensics and paternity tests. The Human Genome Project, launched in 1990 and completed in 2003, sequenced the roughly 3 billion base pairs of human DNA. Two methods were used: Expressed Sequence Tags and sequence annotation. Findings include about 30,000 genes, 99.9 per cent identical bases between people, and less than 2 per cent coding DNA.",
+   "remember": [
+    "HGP: 1990 to 2003; about 3 × 10⁹ bp; 99.9 per cent same; under 2 per cent codes for protein.",
+    "Chromosome 1 has the most genes (2968); the Y has the fewest (231).",
+    "BAC and YAC were the vectors; Sanger's method was used for sequencing."
+   ],
+   "example": "",
+   "video": {
+    "title": "DNA Fingerprinting | Class 12 | Molecular Basis of Inheritance",
+    "url": "https://www.youtube.com/watch?v=hiJ5HUfXy4o",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Natural selection and industrial melanism",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Melanised",
+     "meaning": "Darker because of extra pigment (melanin)."
+    },
+    {
+     "term": "Lichen",
+     "meaning": "A pale growth that covers tree bark in clean air."
+    },
+    {
+     "term": "Camouflage",
+     "meaning": "Colour or pattern that helps an animal blend into its background."
+    }
+   ],
+   "explain": "Natural selection shows up well in the peppered moth story from England. Moth collections from the 1850s, before industrialisation, held mostly white-winged moths from trees, with fewer dark-winged (melanised) ones. Tree trunks had pale lichen on them, so white moths were hidden from birds. After industrialisation, by 1920, dark moths were more common. Smoke and soot darkened the tree trunks, so now white moths were easy for birds to spot and dark moths survived. The change in the population came from predators picking off the moths that stood out, not from the moths changing colour. The example shows that the environment selects, and that when conditions change, a different form becomes fitter. Antibiotic resistance in bacteria is another example.",
+   "remember": [
+    "Before industrialisation: white moths hidden on lichen-covered bark. After: dark moths survived.",
+    "Selection acts on existing variation; individuals do not change colour on purpose.",
+    "Industrial melanism is evidence for natural selection."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Biology Chapter 7 | Types of Natural Selection - Evolution (2022-23)",
+    "url": "https://www.youtube.com/watch?v=2HgzPySfdxg",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo106.pdf"
+   ],
+   "check": true,
+   "check_why": "The chapter text I read describes the moth story but does not use the term 'industrial melanism' or the name peppered moth; wording follows the textbook description."
+  },
+  {
+   "name": "Anther, microsporogenesis and pollen grain",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Anther",
+     "meaning": "The top part of a stamen, which makes and holds pollen."
+    },
+    {
+     "term": "Meiosis",
+     "meaning": "A cell division that halves the chromosome number, giving haploid cells."
+    },
+    {
+     "term": "Tapetum",
+     "meaning": "The innermost wall layer of a pollen sac, which feeds the growing pollen."
+    }
+   ],
+   "explain": "A stamen has a stalk (filament) and an anther. The anther is bilobed, with four pollen sacs, called microsporangia, one at each corner. Each sac has four wall layers: epidermis, endothecium, middle layers and tapetum. The outer three protect and help the anther split open. The tapetum nourishes the developing pollen. Inside the sac, a mass of cells called sporogenous tissue becomes pollen mother cells. Each mother cell divides by meiosis to give four haploid microspores in a tetrad. This making of microspores is called microsporogenesis. The microspores then separate and mature into pollen grains, which are the male gametophytes. A mature grain has a tough outer exine of sporopollenin with germ pores, and a thin inner intine. It holds a large vegetative cell and a small generative cell.",
+   "remember": [
+    "Exine is made of sporopollenin; intine is cellulose and pectin.",
+    "Tapetum nourishes pollen; the other three layers protect and help dehiscence.",
+    "Pollen is shed 2-celled in most angiosperms; the generative cell later divides into two male gametes."
+   ],
+   "example": "Board style: \"Draw and label a T.S. of a mature anther\" or \"Name the wall layers of a microsporangium from outside to inside.\"",
+   "video": {
+    "title": "Structure of Anther - Sexual Reproduction in Flowering Plants | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=PBwurbfNZLM",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Contraceptive methods",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "Contraceptive",
+     "meaning": "A method or device used to prevent pregnancy."
+    },
+    {
+     "term": "Ovulation",
+     "meaning": "Release of the ovum from the ovary."
+    },
+    {
+     "term": "IUD",
+     "meaning": "Intra-uterine device, a small object placed in the uterus to prevent pregnancy."
+    }
+   ],
+   "explain": "Contraceptives are grouped as natural, barrier, IUDs, pills, injectables and implants, and surgical. Natural methods avoid sperm meeting the ovum. These include periodic abstinence on days 10 to 17 of the cycle, withdrawal, and lactational amenorrhea, which works only up to about six months after birth. Barriers include condoms, diaphragms, cervical caps and vaults. Condoms also protect against STIs. IUDs are non-medicated (Lippes loop), copper-releasing (CuT) or hormone-releasing (LNG-20). Copper ions slow sperm. Pills use progestogens or progestogen-oestrogen, taken for 21 days with a 7-day gap. Saheli is a weekly non-steroidal pill. Sterilisation is vasectomy in males and tubectomy in females. Emergency contraceptives work within 72 hours.",
+   "remember": [
+    "Periodic abstinence: days 10 to 17. Pills: 21 days then a 7-day gap.",
+    "Vasectomy removes or ties a small part of the vas deferens; tubectomy does this to the fallopian tube.",
+    "Condoms also protect against STIs and AIDS. Saheli was developed at CDRI, Lucknow."
+   ],
+   "example": "",
+   "video": {
+    "title": "Reproductive Health Class 12 Biology Full Chapter 3 | Class 12 Biology New NCERT 2026-27 CBSE NEET",
+    "url": "https://www.youtube.com/watch?v=CEsHQExeEQo",
+    "source": "YouTube - LearnoHub - Class 11, 12"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Reproductive hormones",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Gonadotropins",
+     "meaning": "Pituitary hormones, LH and FSH, that act on the gonads."
+    },
+    {
+     "term": "Gonad",
+     "meaning": "An organ that makes gametes and sex hormones: testis or ovary."
+    },
+    {
+     "term": "GnRH",
+     "meaning": "A hypothalamus hormone that makes the pituitary release LH and FSH."
+    }
+   ],
+   "explain": "Reproduction is steered by hormones. At puberty the hypothalamus raises GnRH. This acts on the anterior pituitary to release LH and FSH. In males, LH acts on Leydig cells to make androgens, and androgens support sperm formation. FSH acts on Sertoli cells, which help sperm mature. In females, LH and FSH grow the follicles, and the follicles make oestrogen. A mid-cycle LH surge triggers ovulation. The leftover follicle becomes the corpus luteum, which makes progesterone to maintain the uterine lining. In pregnancy the placenta adds hCG, hPL, oestrogens and progestogens, and the ovary adds relaxin. Oxytocin from the pituitary strengthens uterine contractions during birth.",
+   "remember": [
+    "LH acts on Leydig cells (androgens); FSH acts on Sertoli cells.",
+    "hCG, hPL and relaxin are made only during pregnancy.",
+    "LH surge causes ovulation; progesterone keeps the endometrium ready."
+   ],
+   "example": "",
+   "video": {
+    "title": "Menstrual Cycle | Human Reproduction | Class 12 | NEET BIOLOGY",
+    "url": "https://www.youtube.com/watch?v=rMyA8oPvWr8",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "GEAC, biopiracy and patents",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Patent",
+     "meaning": "A legal right to stop others from making or selling an invention."
+    },
+    {
+     "term": "Biopiracy",
+     "meaning": "Using the biological resources or knowledge of a country or community without permission or payment."
+    },
+    {
+     "term": "GEAC",
+     "meaning": "Genetic Engineering Approval Committee, the Indian body that approves GM research and use."
+    }
+   ],
+   "explain": "Biotechnology raises ethical and legal issues. The Genetic Engineering Approval Committee (GEAC) in India decides whether GM organisms are safe for the public and whether they can be put to use. Genetic changes can have unpredictable results if organisms are released into the ecosystem. Biopiracy is when companies use bioresources of other nations without permission. Patents give rights over inventions. A US company was granted patent rights over a Basmati rice variety, though the variety had really been derived from Indian farmers' varieties. This could stop others from selling Basmati. Patents were also sought on processes based on traditional Indian herbal medicines such as turmeric and neem. India has about 27 documented varieties of Basmati. Such cases show why we must stay alert.",
+   "remember": [
+    "GEAC approves GM organisms for public use in India.",
+    "Biopiracy example: patent on Basmati rice by a US company; also turmeric and neem.",
+    "Ethical issues cover safety, ecosystem effects and ownership of biological material."
+   ],
+   "example": "",
+   "video": {
+    "title": "Biotechnology And Its Applications in 45 Minutes | Class 12th Zoology | Mind Map Series",
+    "url": "https://www.youtube.com/watch?v=l5i-F7Usr50",
+    "source": "YouTube - NCERT Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Seed and fruit structure",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Seed",
+     "meaning": "A fertilised ovule, which holds the embryo and stored food."
+    },
+    {
+     "term": "Pericarp",
+     "meaning": "The wall of a fruit, formed from the wall of the ovary."
+    },
+    {
+     "term": "Dormancy",
+     "meaning": "A resting state in which a mature seed stays inactive until conditions suit germination."
+    }
+   ],
+   "explain": "After fertilisation, the ovule turns into a seed and the ovary turns into a fruit. The two changes happen together. The hard coat of the seed forms from the integuments, and the micropyle stays as a small pore that lets in water and oxygen. A seed has a seed coat, one or two cotyledons and an embryo axis. In non-albuminous seeds, such as pea and groundnut, the endosperm is used up. In albuminous seeds, such as wheat, maize and castor, some endosperm remains. Left-over nucellus in a seed is called perisperm, as in black pepper. The fruit wall is the pericarp. When the thalamus also forms part of the fruit, as in apple and strawberry, it is a false fruit. Seeds dry out and can stay dormant.",
+   "remember": [
+    "Non-albuminous seeds: pea, groundnut. Albuminous: wheat, maize, castor.",
+    "False fruit: apple, strawberry, cashew. Perisperm is left-over nucellus.",
+    "Seed coat comes from integuments; pericarp comes from the ovary wall."
+   ],
+   "example": "",
+   "video": {
+    "title": "SEXUAL REPRODUCTION IN FLOWERING PLANTS in 50 Minutes | Full Chapter Revision | Class 12th NEET",
+    "url": "https://www.youtube.com/watch?v=KC6-_8jajc4",
+    "source": "YouTube - Competition Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Sex determination",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Sex chromosomes",
+     "meaning": "The chromosomes that decide whether an individual is male or female."
+    },
+    {
+     "term": "Autosomes",
+     "meaning": "All chromosomes other than the sex chromosomes."
+    },
+    {
+     "term": "Heterogametic",
+     "meaning": "Making two kinds of gametes with respect to the sex chromosome."
+    }
+   ],
+   "explain": "Sex is set by chromosomes. In humans and fruit flies, females have XX and males have XY. Females make only X eggs. Males make two kinds of sperm, half with X and half with Y, so the father decides the sex of the child. In grasshoppers, males have only one X (XO) and females have XX. In birds, the pattern is reversed: females are ZW and males are ZZ. In honey bees, sex depends on chromosome number. Queens and workers are diploid and develop from fertilised eggs, whereas drones are haploid and develop from unfertilised eggs by parthenogenesis. Humans have 22 pairs of autosomes and one pair of sex chromosomes. A child's sex is fixed at fertilisation, by whether an X-bearing or a Y-bearing sperm fuses with the egg.",
+   "remember": [
+    "Humans: XX female, XY male. Birds: ZW female, ZZ male. Grasshopper: XO male.",
+    "Honey bee: drones haploid (from unfertilised eggs), queen and workers diploid.",
+    "The sperm, not the egg, decides a human baby's sex."
+   ],
+   "example": "",
+   "video": {
+    "title": "Sex Determination - Principles of Inheritance and Variation | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=-cpGmgWjvkQ",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Fertilisation, implantation and early embryo",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Zygote",
+     "meaning": "The single diploid cell formed when a sperm fuses with an ovum."
+    },
+    {
+     "term": "Cleavage",
+     "meaning": "The mitotic divisions of the zygote as it moves along the oviduct towards the uterus, giving cells called blastomeres."
+    },
+    {
+     "term": "Blastocyst",
+     "meaning": "A hollow ball of cells with an outer trophoblast and an inner cell mass."
+    }
+   ],
+   "explain": "Fertilisation happens in the ampulla of the fallopian tube, and only if sperm and ovum arrive together. A sperm touches the zona pellucida around the ovum. Acrosome enzymes help it through, and the ovum's membrane changes so no other sperm gets in. This makes the secondary oocyte finish meiosis II, giving a polar body and a haploid ovum. The two haploid nuclei fuse into a diploid zygote. The sex is set now: an X sperm gives a girl and a Y sperm gives a boy. The zygote then divides by cleavage while moving to the uterus. At 8 to 16 cells it is a morula. It becomes a blastocyst. The trophoblast attaches to the endometrium and the blastocyst sinks in. This is implantation.",
+   "remember": [
+    "Fertilisation occurs in the ampulla; implantation in the endometrium.",
+    "Order: zygote, cleavage, morula (8-16 cells), blastocyst, implantation.",
+    "Sex is decided by the sperm: X gives female, Y gives male."
+   ],
+   "example": "",
+   "video": {
+    "title": "L10: Fertilization and Implantation | Complete NCERT Review for Boards | Pre-medical - NEET/AIIMS",
+    "url": "https://www.youtube.com/watch?v=OEAMKUHvLiE",
+    "source": "YouTube - Let's Crack NEET UG"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Pollen-pistil interaction and double fertilisation",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Pollen tube",
+     "meaning": "A tube that grows from a pollen grain through the style to carry the male gametes to the ovule."
+    },
+    {
+     "term": "Synergid",
+     "meaning": "One of two helper cells beside the egg in the embryo sac."
+    },
+    {
+     "term": "Triple fusion",
+     "meaning": "Fusion of a male gamete with the two polar nuclei, giving a triploid nucleus."
+    }
+   ],
+   "explain": "Pollination only places pollen on the stigma. The pistil can tell whether the pollen is the right kind (compatible) or the wrong kind. Right pollen is accepted and helped along; wrong pollen is stopped from germinating on the stigma or growing a tube in the style. Chemicals in pollen and pistil drive this check. A compatible grain sends out a pollen tube through a germ pore. The tube grows through the stigma and style to the ovary. It enters the ovule via the micropyle, and then enters a synergid through the filiform apparatus. All these events, from pollen landing on the stigma to the tube entering the ovule, together make up pollen-pistil interaction. In the synergid the tube releases two male gametes. One fuses with the egg: syngamy, giving a diploid zygote. The other fuses with the two polar nuclei: triple fusion, giving the triploid primary endosperm nucleus. Both events together are double fertilisation, found only in flowering plants.",
+   "remember": [
+    "Double fertilisation = syngamy + triple fusion. Zygote is 2n; PEN is 3n.",
+    "Filiform apparatus guides the pollen tube into the synergid.",
+    "Emasculation removes anthers from a bud; bagging covers the flower to stop foreign pollen."
+   ],
+   "example": "",
+   "video": {
+    "title": "Double Fertilisation | Sexual Reproduction in Plants | Class 12 | NEET Biology",
+    "url": "https://www.youtube.com/watch?v=1sN3fYi42EA",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Ecological pyramids",
+   "ch": 12,
+   "terms": [
+    {
+     "term": "Pyramid",
+     "meaning": "A diagram with the producers at the base and later trophic levels stacked above."
+    },
+    {
+     "term": "Biomass",
+     "meaning": "The mass of living material, measured as fresh or dry weight; dry weight is more accurate."
+    },
+    {
+     "term": "Phytoplankton",
+     "meaning": "Tiny floating plants and algae in water."
+    }
+   ],
+   "explain": "An ecological pyramid shows the trophic levels as bars, with producers at the base and top carnivores at the apex. There are three types. A pyramid of numbers counts individuals at each level. A pyramid of biomass shows the mass of living matter. A pyramid of energy shows energy flow at each level. In most ecosystems, the pyramids of numbers and biomass are upright, because producers outnumber herbivores and herbivores outnumber carnivores. The pyramid of biomass in the sea is generally inverted, because the small standing crop of phytoplankton supports a larger standing crop of zooplankton. The pyramid of energy is always upright, never inverted, because energy is lost at each step to respiration and as heat. Only a small part passes to the next level.",
+   "remember": [
+    "Energy pyramid is always upright. Biomass pyramid in the sea is inverted.",
+    "Numbers and biomass pyramids are usually upright on land.",
+    "Limitation: pyramids ignore food webs and organisms at several trophic levels."
+   ],
+   "example": "",
+   "video": {
+    "title": "Ecological pyramids: pyramid of energy, biomass and number explained.",
+    "url": "https://www.youtube.com/watch?v=LzKUH3v6STA",
+    "source": "YouTube - Let's Crack NEET UG"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo112.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Pedigree analysis",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Pedigree",
+     "meaning": "A family tree chart that follows a trait through several generations."
+    },
+    {
+     "term": "Carrier",
+     "meaning": "A person who has one copy of a recessive allele but does not show the trait."
+    }
+   ],
+   "explain": "A pedigree is a family tree used to study how a trait or disorder passes down. A square stands for a male and a circle for a female. Shaded symbols show affected persons. A horizontal line joins a couple, and a vertical line leads to their children. Reading a pedigree, you look at who is affected and whether the trait skips generations. If affected children are born to unaffected parents, the trait is likely recessive. If every affected child has an affected parent, it is likely dominant. If it appears mainly in males and is passed through unaffected mothers, it is likely X-linked recessive. Doctors use pedigrees to predict risks for disorders such as haemophilia and sickle-cell anaemia.",
+   "remember": [
+    "Square is male, circle is female; shaded means affected.",
+    "Affected child from unaffected parents points to a recessive trait.",
+    "Practise reading one dominant, one recessive and one X-linked pedigree."
+   ],
+   "example": "",
+   "video": {
+    "title": "Tricks to Solve Pedigree Analysis | NEET 2025 | Seep Pahuja | Unacademy NEET",
+    "url": "https://www.youtube.com/watch?v=pMTNA6rwOsI",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
+   ],
+   "check": true,
+   "check_why": "The symbol key is in a figure I could not read as text, so the symbols and reading rules are from general knowledge; confirm the symbol key against the textbook figure."
+  },
+  {
+   "name": "Human evolution",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Hominid",
+     "meaning": "A member of the human family, human-like and walking upright."
+    },
+    {
+     "term": "Primate",
+     "meaning": "A member of the group that includes monkeys, apes and humans."
+    },
+    {
+     "term": "Cranial capacity",
+     "meaning": "The volume of the brain case of a skull, in cubic centimetres (cc)."
+    }
+   ],
+   "explain": "About 15 million years ago, primates like Dryopithecus and Ramapithecus lived. Dryopithecus was more ape-like and Ramapithecus more man-like. About 3 to 4 million years ago, man-like primates walked upright in eastern Africa. Around 2 million years ago, Australopithecines lived in East African grasslands. Next came Homo habilis, the first human-like being, with a brain of 650 to 800 cc. About 1.5 million years ago came Homo erectus, found first in Java, with a brain of about 900 cc. Neanderthal man had a brain of about 1400 cc and lived between about 1,00,000 and 40,000 years ago in the Near East and Central Asia. Modern Homo sapiens arose in Africa. Agriculture began about 10,000 years ago.",
+   "remember": [
+    "Brain size: Homo habilis 650-800 cc; Homo erectus about 900 cc; Neanderthal 1400 cc.",
+    "Order: Dryopithecus/Ramapithecus, Australopithecus, H. habilis, H. erectus, Neanderthal, H. sapiens.",
+    "Homo habilis was the first human-like being (hominid)."
+   ],
+   "example": "",
+   "video": {
+    "title": "Evolution of MAN | Short tricks | CLASS 12 | NEET BIOLOGY",
+    "url": "https://www.youtube.com/watch?v=X5SOuiuoL6o",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Assisted reproductive technologies",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "ART",
+     "meaning": "Assisted reproductive technologies, methods that help couples who cannot conceive naturally."
+    },
+    {
+     "term": "In vitro",
+     "meaning": "Done in a laboratory, outside the body."
+    },
+    {
+     "term": "Embryo transfer",
+     "meaning": "Placing an embryo into the female reproductive tract."
+    }
+   ],
+   "explain": "Infertility means a couple cannot have a child despite two years of unprotected living together. ART helps. In vitro fertilisation (IVF) mixes ova and sperm in the lab to form zygotes, popularly the test-tube baby method. A zygote or an early embryo of up to 8 blastomeres goes into the fallopian tube: ZIFT. An embryo with more than 8 blastomeres goes into the uterus: IUT. In GIFT, an ovum from a donor is placed in the fallopian tube of a woman who cannot make one. In ICSI, a single sperm is injected into an ovum. In artificial insemination, semen is placed in the vagina, or in the uterus (IUI). Adoption is a legal option.",
+   "remember": [
+    "ZIFT: zygote or up to 8 blastomeres into the fallopian tube; IUT: more than 8 into the uterus.",
+    "GIFT transfers the ovum; ICSI injects a sperm into the ovum.",
+    "IUI is artificial insemination into the uterus."
+   ],
+   "example": "",
+   "video": {
+    "title": "Reproductive Health in 44 Minutes | Class 12th Zoology | Mind Map Series",
+    "url": "https://www.youtube.com/watch?v=xORnM38PNUc",
+    "source": "YouTube - NCERT Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Lac operon",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Operon",
+     "meaning": "A group of genes switched on and off together, with their control region."
+    },
+    {
+     "term": "Repressor",
+     "meaning": "A protein that blocks a gene from being switched on."
+    },
+    {
+     "term": "Inducer",
+     "meaning": "A molecule that switches an operon on by inactivating the repressor."
+    }
+   ],
+   "explain": "The lac operon of E. coli controls the use of lactose. It has a promoter, an operator and three structural genes. lacZ codes for beta-galactosidase, which splits lactose. lacY codes for permease, which brings lactose into the cell. lacA codes for transacetylase. A separate regulatory gene, i, makes a repressor. Without lactose, the repressor sits on the operator and blocks RNA polymerase, so the genes stay off. When lactose is present, it acts as the inducer and binds the repressor. The repressor can no longer bind the operator. RNA polymerase can now transcribe the genes, and the enzymes are made. When lactose is used up, the repressor binds again. This is negative regulation. Jacob and Monod proposed this model.",
+   "remember": [
+    "Genes in order: lacZ (beta-galactosidase), lacY (permease), lacA (transacetylase).",
+    "Repressor made by the i gene; lactose (inducer) inactivates it.",
+    "Glucose and galactose cannot act as inducers."
+   ],
+   "example": "Board style: \"Explain the lac operon with a labelled diagram, showing the operon switched off and on.\"",
+   "video": {
+    "title": "The Lac Operon | Class 12 Genetics | Molecular Basis of Inheritance",
+    "url": "https://www.youtube.com/watch?v=QvjBmTpcL14",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "DNA replication",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Replication",
+     "meaning": "Making an exact copy of a DNA molecule."
+    },
+    {
+     "term": "Semi-conservative",
+     "meaning": "Each new DNA double helix keeps one old strand and one new strand."
+    },
+    {
+     "term": "DNA polymerase",
+     "meaning": "The enzyme that builds a new DNA strand."
+    }
+   ],
+   "explain": "Before a cell divides, its DNA is copied. Watson and Crick suggested the semi-conservative way. The strands separate at a point called the replication fork, and each old strand acts as a template for a new one. So each daughter helix has one old and one new strand. Meselson and Stahl proved this in 1958. They grew E. coli in heavy nitrogen (15N), moved it to ordinary nitrogen (14N), and separated DNA by density in caesium chloride. After one generation all DNA was of medium density, and after two, half was medium and half light. DNA polymerase adds nucleotides only in the 5' to 3' direction. So one strand (leading) is made continuously. The other (lagging) is made in short pieces, joined by DNA ligase.",
+   "remember": [
+    "Semi-conservative replication was proved by Meselson and Stahl using 15N and 14N.",
+    "DNA polymerase works only 5' to 3'; the lagging strand is made in fragments joined by ligase.",
+    "Replication starts at a specific site called the origin of replication."
+   ],
+   "example": "",
+   "video": {
+    "title": "DNA Replication | Molecular Basis of Inheritance | Class 12 Genetics",
+    "url": "https://www.youtube.com/watch?v=ttJV8nKPayg",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Dihybrid cross and independent assortment",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Dihybrid cross",
+     "meaning": "A cross between parents that differ in two traits."
+    },
+    {
+     "term": "Gamete",
+     "meaning": "A sex cell (sperm or egg) that carries one allele of each gene."
+    },
+    {
+     "term": "Phenotype",
+     "meaning": "The visible character of an organism, such as seed colour."
+    }
+   ],
+   "explain": "A dihybrid cross follows two traits at once. Mendel crossed pea plants with round yellow seeds (RRYY) and wrinkled green seeds (rryy). All F1 plants were round yellow (RrYy). When F1 were selfed, F2 showed four phenotypes in the ratio 9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green. This ratio equals two 3:1 ratios multiplied. It shows that the two traits are inherited separately. This is the law of independent assortment: in a hybrid, each pair of alleles separates on its own, without depending on the other pair, when gametes form. Each F1 plant makes four types of gametes (RY, Ry, rY, ry) in equal numbers, and a 4 by 4 Punnett square gives the 16 combinations.",
+   "remember": [
+    "Dihybrid F2 phenotype ratio: 9:3:3:1. F1 genotype RrYy makes four gamete types.",
+    "Genes close together on one chromosome stay together; genes far apart can still assort independently.",
+    "Practise drawing the 4 by 4 Punnett square."
+   ],
+   "example": "",
+   "video": {
+    "title": "Law of Independent Assortment - Principles of Inheritance and Variation | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=kjTxUMU0QfY",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Pollination and outbreeding devices",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Pollination",
+     "meaning": "Transfer of pollen from an anther to a stigma."
+    },
+    {
+     "term": "Autogamy",
+     "meaning": "Pollination within the same flower."
+    },
+    {
+     "term": "Inbreeding depression",
+     "meaning": "Poorer health and vigour in offspring caused by repeated self-pollination."
+    }
+   ],
+   "explain": "Pollination is the move of pollen from anther to stigma. Autogamy happens within one flower. Geitonogamy moves pollen to another flower of the same plant, which is genetically like self-pollination. Xenogamy moves pollen to a different plant, and only this brings in new genes. Some plants, such as Viola, also bear closed cleistogamous flowers that always self-pollinate. Agents can be wind, water or animals, and bees are the main animal agent. Because repeated self-pollination causes inbreeding depression, plants use outbreeding devices. Pollen and stigma may ripen at different times. Anther and stigma may sit at different heights. Self-incompatibility blocks self-pollen. Unisexual flowers help too: monoecious plants like castor stop autogamy, and dioecious plants like papaya stop geitonogamy as well.",
+   "remember": [
+    "Geitonogamy is ecologically cross-pollination but genetically self-pollination.",
+    "Wind-pollinated flowers: light pollen, feathery stigma. Water pollination: Vallisneria, Hydrilla.",
+    "Dioecious (papaya) prevents both autogamy and geitonogamy."
+   ],
+   "example": "",
+   "video": {
+    "title": "Pollination - Sexual Reproduction in Flowering Plants | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=JKr0F47fZXM",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Menstrual cycle and hormones",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Menstruation",
+     "meaning": "Monthly bleeding when the uterine lining breaks down and leaves through the vagina."
+    },
+    {
+     "term": "Endometrium",
+     "meaning": "The inner lining of the uterus."
+    },
+    {
+     "term": "Corpus luteum",
+     "meaning": "The yellow gland formed from the follicle after ovulation, which makes progesterone."
+    }
+   ],
+   "explain": "The cycle averages 28 or 29 days. It starts with the menstrual phase, 3 to 5 days, when the endometrium breaks down and bleeds because no pregnancy occurred. In the follicular phase, follicles grow into a Graafian follicle and the endometrium rebuilds. FSH and LH rise slowly and the follicles release oestrogen. Both hormones peak around day 14, and the LH surge makes the follicle burst and release the ovum: ovulation. In the luteal phase the remains of the follicle form the corpus luteum, which secretes progesterone to keep the endometrium ready. If there is no fertilisation, the corpus luteum degenerates, the lining breaks down, and a new cycle begins. The first menstruation is menarche and the last is menopause, near 50 years.",
+   "remember": [
+    "Phases: menstrual, follicular, ovulatory (day 14), luteal.",
+    "LH surge triggers ovulation; progesterone from the corpus luteum maintains the endometrium.",
+    "Practise the graph of hormone levels against days of the cycle."
+   ],
+   "example": "",
+   "video": {
+    "title": "Menstrual Cycle | Human Reproduction | Class 12 | NEET BIOLOGY",
+    "url": "https://www.youtube.com/watch?v=rMyA8oPvWr8",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "GM plants and vectors",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "GMO",
+     "meaning": "A genetically modified organism, whose genes have been changed by technology."
+    },
+    {
+     "term": "Transgene",
+     "meaning": "A gene moved from one organism into another."
+    },
+    {
+     "term": "Golden rice",
+     "meaning": "Rice engineered to make vitamin A."
+    }
+   ],
+   "explain": "A genetically modified (GM) plant has had its genes changed using biotechnology. GM has made crops more tolerant of cold, drought, salt and heat. It has reduced the use of chemical pesticides through pest-resistant crops. It has reduced losses after harvest and raised how well plants use minerals. It has also improved food quality, as in golden rice, which is rich in vitamin A. GM plants can also be made to give starch, fuels and drugs for industry. To put genes into plants, the Ti plasmid of Agrobacterium tumefaciens, made harmless, is used as a vector. Another way is the gene gun (biolistics), which fires tiny gold or tungsten particles coated with DNA into plant cells; this does not need a vector. Bt cotton is an example of a GM crop. Any organism whose genes have been changed this way, whether plant, bacterium, fungus or animal, is called a GMO.",
+   "remember": [
+    "GM benefits: stress tolerance, less pesticide, less post-harvest loss, better minerals use, higher nutrition.",
+    "Gene transfer: disarmed Ti plasmid of Agrobacterium (a vector) or gene gun (no vector needed).",
+    "Golden rice is vitamin A enriched."
+   ],
+   "example": "",
+   "video": {
+    "title": "Biotechnology in Agriculture | Bt Crops, GM Plants, RNAi | Class 12  NEET | Neela Bakore Tutorials",
+    "url": "https://www.youtube.com/watch?v=VsYax7b09GU",
+    "source": "YouTube - Neela Bakore Tutorials"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Isolation of DNA",
+   "ch": 9,
+   "terms": [
+    {
+     "term": "Lysis",
+     "meaning": "Breaking open cells to release their contents."
+    },
+    {
+     "term": "Lysozyme",
+     "meaning": "An enzyme that breaks down bacterial cell walls."
+    },
+    {
+     "term": "Ribonuclease",
+     "meaning": "An enzyme that breaks down RNA."
+    }
+   ],
+   "explain": "The first step of recombinant DNA technology is to get pure DNA. DNA is inside cell membranes along with RNA, proteins, polysaccharides and lipids. So the cells are broken open. Enzymes do this: lysozyme for bacteria, cellulase for plant cells and chitinase for fungi. The DNA is wound around histone proteins, and RNA and proteins must be removed. RNA is removed with ribonuclease. Proteins are removed with protease. Other molecules are removed with suitable treatments. Finally, chilled ethanol is added. Pure DNA is insoluble in it and precipitates out as fine threads, which can be spooled out. This pure DNA can then be cut by restriction enzymes. Impure DNA would not be cut properly.",
+   "remember": [
+    "Cell wall enzymes: lysozyme (bacteria), cellulase (plants), chitinase (fungi).",
+    "Ribonuclease removes RNA; protease removes proteins.",
+    "Chilled ethanol precipitates DNA as fine threads."
+   ],
+   "example": "",
+   "video": {
+    "title": "DNA Isolation Practical Class 12",
+    "url": "https://www.youtube.com/watch?v=n6tBFjJTTlA",
+    "source": "YouTube - Manocha Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo109.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Allergy and autoimmunity",
+   "ch": 7,
+   "terms": [
+    {
+     "term": "Allergen",
+     "meaning": "A harmless substance, such as pollen or dust-mite matter, that triggers an allergy."
+    },
+    {
+     "term": "Mast cell",
+     "meaning": "A cell that releases histamine and serotonin in allergic reactions."
+    },
+    {
+     "term": "Self cell",
+     "meaning": "A cell of one's own body."
+    }
+   ],
+   "explain": "Allergy is an exaggerated immune response to a harmless substance in the environment, called an allergen. Examples are pollen, dust mites and animal dander. The antibodies made are of the IgE type. They cause mast cells to release histamine and serotonin. This gives sneezing, watery eyes, a running nose and difficulty in breathing. To find the cause, a doctor gives very small doses of possible allergens and watches the reaction. Anti-histamines, adrenalin and steroids reduce the symptoms quickly. Autoimmunity is different. The immune system learns to tell self from foreign, but sometimes, for genetic and other unknown reasons, it attacks the body's own cells. This damages the body. Rheumatoid arthritis is an autoimmune disease.",
+   "remember": [
+    "Allergy: IgE antibodies; histamine and serotonin from mast cells.",
+    "Treatment: anti-histamine, adrenalin, steroids.",
+    "Autoimmune disease example: rheumatoid arthritis."
+   ],
+   "example": "",
+   "video": {
+    "title": "Allergy - Human Health and Disease | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=wxFh9pSq7Zs",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo107.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Adaptive radiation, homology and convergent evolution",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Adaptation",
+     "meaning": "A trait that helps an organism survive and reproduce in its environment."
+    },
+    {
+     "term": "Divergent evolution",
+     "meaning": "Related groups becoming different from a common ancestor."
+    },
+    {
+     "term": "Convergent evolution",
+     "meaning": "Unrelated groups becoming similar because they face similar conditions."
+    }
+   ],
+   "explain": "Adaptive radiation is when one ancestor spreads into different habitats and gives rise to many forms. Darwin's finches on the Galapagos Islands are the classic case. From one seed-eating ancestor came finches with different beaks, such as insect-eating and vegetarian types. Australian marsupials also show it: many different pouched mammals arose from one ancestor. Homologous organs, like the forelimbs of a whale, bat and human, show divergent evolution and common ancestry. Analogous organs have the same function but different structure and origin, such as the wings of a butterfly and a bird, or the flippers of penguins and dolphins. They are the result of convergent evolution. In Australia, marsupials like the Tasmanian wolf resemble placental mammals like the wolf, another case of convergence.",
+   "remember": [
+    "Homologous = same origin, different function (divergent). Analogous = different origin, same function (convergent).",
+    "Adaptive radiation examples: Darwin's finches, Australian marsupials.",
+    "Tasmanian wolf and placental wolf show convergent evolution."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Biology Chapter 7 | Homologous and Analogous Organs - Evolution (2022-23)",
+    "url": "https://www.youtube.com/watch?v=nN4aqsIi3uY",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Male reproductive system and spermatogenesis",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Seminiferous tubule",
+     "meaning": "A coiled tube in the testis where sperm are made."
+    },
+    {
+     "term": "Spermatogenesis",
+     "meaning": "The making of sperm from germ cells."
+    },
+    {
+     "term": "Semen",
+     "meaning": "Sperm plus the fluid from the accessory glands."
+    }
+   ],
+   "explain": "The testes sit in the scrotum and hold about 250 lobules. Each lobule contains one to three coiled seminiferous tubules lined by spermatogonia and Sertoli cells. Leydig cells between the tubules make androgens. Sperm pass through the rete testis, vasa efferentia, epididymis and vas deferens, then the urethra. The seminal vesicles, prostate and bulbourethral glands add fluid. In spermatogenesis, a diploid spermatogonium (46 chromosomes) divides by mitosis. A primary spermatocyte does meiosis I to give two secondary spermatocytes, each with 23 chromosomes. Meiosis II gives four haploid spermatids, which change into sperm by spermiogenesis. A sperm has a head with an acrosome, a neck, a mitochondria-rich middle piece and a tail.",
+   "remember": [
+    "One primary spermatocyte gives four sperm; one primary oocyte gives one ovum.",
+    "Sertoli cells feed germ cells; Leydig cells make androgens.",
+    "Acrosome holds enzymes; the middle piece holds mitochondria for energy."
+   ],
+   "example": "Board style: \"Draw a labelled diagram of a human sperm\" or \"Draw a T.S. of a seminiferous tubule.\"",
+   "video": {
+    "title": "Super 10 Series | Spermatogenesis & Hormonal Control | Human Reproduction | Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=0U1zgW-qrXI",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Incomplete dominance, codominance, pleiotropy and polygenic inheritance",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Dominant allele",
+     "meaning": "An allele that shows its effect even when paired with a different allele."
+    },
+    {
+     "term": "Allele",
+     "meaning": "One of the different forms of a gene."
+    },
+    {
+     "term": "Trait",
+     "meaning": "A visible or measurable feature, such as flower colour or height."
+    }
+   ],
+   "explain": "Not every trait follows Mendel's simple pattern. In incomplete dominance, the hybrid looks in between the parents. In snapdragon, red crossed with white gives pink F1, and F2 shows 1 red : 2 pink : 1 white. The genotype and phenotype ratios are both 1:2:1. In codominance, both alleles show fully in the hybrid. Human ABO blood groups are an example: IA and IB both act together in AB blood. Pleiotropy means one gene affects several traits. The phenylketonuria gene causes mental retardation and also reduced hair and skin pigment. Polygenic inheritance means a trait is controlled by many genes, whose effects add up, as in human height and skin colour. Such traits show a bell-shaped range of types instead of two classes.",
+   "remember": [
+    "Incomplete dominance: intermediate hybrid, F2 1:2:1. Codominance: both alleles expressed (AB).",
+    "Pleiotropy: one gene, many effects. Polygenic: many genes, one trait.",
+    "Skin colour is the standard polygenic example; PKU the standard pleiotropy example."
+   ],
+   "example": "",
+   "video": {
+    "title": "Incomplete Dominance - Principles of Inheritance and Variation | Class 12 (2022-23)",
+    "url": "https://www.youtube.com/watch?v=BAodvx5wOfU",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Molecular diagnosis",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Pathogen",
+     "meaning": "An organism that causes disease."
+    },
+    {
+     "term": "Probe",
+     "meaning": "A labelled single-stranded DNA or RNA piece that finds its matching sequence."
+    },
+    {
+     "term": "ELISA",
+     "meaning": "A test that detects antigens or antibodies using an enzyme-linked reaction."
+    }
+   ],
+   "explain": "Standard tests, such as blood and urine analysis, cannot pick up a disease early; a pathogen is usually suspected only after symptoms appear. Molecular methods find a pathogen or a gene defect much earlier. PCR copies the nucleic acid (DNA or RNA) of a pathogen many times, so even a very small amount can be detected. Doctors routinely use it to find HIV in people suspected of having AIDS, and to find gene mutations in suspected cancer patients. A radioactively labelled single-stranded DNA or RNA probe is allowed to hybridise (pair) with its matching DNA in a clone of cells. The pairing is then seen by autoradiography on photographic film. A clone with a mutated gene will not show up, since the probe is not complementary to it. ELISA is based on antigen-antibody reaction. It detects the pathogen's antigens, such as its proteins, or the antibodies made against it.",
+   "remember": [
+    "Early detection: PCR, probes (autoradiography) and ELISA.",
+    "PCR amplifies tiny amounts of pathogen nucleic acid; used to detect HIV and gene mutations.",
+    "ELISA works on antigen-antibody interaction."
+   ],
+   "example": "",
+   "video": {
+    "title": "ELISA Test Class 12 | Molecular Diagnosis | Antigen Antibody Reaction | NEET & Board | Neela Bakore",
+    "url": "https://www.youtube.com/watch?v=dxZQQKeP5Y4",
+    "source": "YouTube - Neela Bakore Tutorials"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "DNA and RNA structure and packaging",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Nucleotide",
+     "meaning": "The building block of DNA and RNA: a base, a sugar and a phosphate."
+    },
+    {
+     "term": "Base pair",
+     "meaning": "Two bases linked by hydrogen bonds across the two DNA strands."
+    },
+    {
+     "term": "Histone",
+     "meaning": "A positively charged protein around which eukaryotic DNA is wound."
+    }
+   ],
+   "explain": "DNA is a polymer of nucleotides. Each has a sugar (deoxyribose), a phosphate and a base: A, G, C or T. Nucleotides join by phosphodiester bonds into a chain with 5' to 3' direction. Watson and Crick, in 1953, proposed two chains winding in a double helix running in opposite directions. A pairs with T by two hydrogen bonds. G pairs with C by three. The helix turns once every 3.4 nm, with about 10 base pairs per turn. RNA has ribose and uracil in place of deoxyribose and thymine. DNA is very long, so it must be packed. In eukaryotes, it wraps around a histone octamer to form a nucleosome, which holds about 200 base pairs. Nucleosomes form chromatin, which coils further. Euchromatin is loose and active, heterochromatin is dense and inactive.",
+   "remember": [
+    "A=T (2 H-bonds), G≡C (3 H-bonds); 3.4 nm pitch, 10 bp per turn, 0.34 nm per bp.",
+    "Nucleosome: histone octamer plus about 200 bp of DNA.",
+    "Euchromatin is active and light-stained; heterochromatin is inactive and dark-stained."
+   ],
+   "example": "",
+   "video": {
+    "title": "Structure of DNA - Molecular Basis of Inheritance | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=OkbfqTfcvm8",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Theories of evolution",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Natural selection",
+     "meaning": "The survival and reproduction of those best fitted to their environment."
+    },
+    {
+     "term": "Fitness",
+     "meaning": "How well an individual survives and reproduces, in Darwin's sense reproductive fitness."
+    },
+    {
+     "term": "Mutation",
+     "meaning": "A sudden, heritable change in DNA."
+    }
+   ],
+   "explain": "Lamarck said organs used often grow stronger and the changes are passed on, while unused ones weaken. His idea of use and disuse is not supported. Darwin proposed natural selection. Populations vary, and many of the variations are heritable. Resources are limited, so there is a struggle for existence. Individuals with variations that suit the environment leave more offspring. Over generations such forms spread, and a new species may arise. Alfred Wallace worked out similar ideas. Darwin saw evolution as gradual and based on small variations. Hugo de Vries, working on evening primrose, proposed mutation as the cause of evolution. Mutations are large, random and sudden, and he thought they gave rise to new species in one step. This idea is called saltation.",
+   "remember": [
+    "Darwin: small heritable variation, gradual change, natural selection. De Vries: large mutation, saltation.",
+    "Fitness means reproductive fitness, not strength.",
+    "Branching descent and natural selection are the key concepts in Darwin's theory."
+   ],
+   "example": "",
+   "video": {
+    "title": "🧬 Evolution One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=oaasBpYZsSk",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Translation and tRNA",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Translation",
+     "meaning": "Building a protein from the information in mRNA."
+    },
+    {
+     "term": "tRNA",
+     "meaning": "Transfer RNA, which carries an amino acid and reads a codon with its anticodon."
+    },
+    {
+     "term": "Ribosome",
+     "meaning": "The cell machine that joins amino acids into a protein."
+    }
+   ],
+   "explain": "Translation makes a polypeptide using the order of codons in mRNA. First, each amino acid is attached to its own tRNA, called charging. A tRNA has an anticodon loop, which pairs with the codon, and an amino acid site at its 3' end. Drawn flat it looks like a clover leaf, but in 3D it is L-shaped. When the small ribosomal subunit meets an mRNA, translation can begin. The ribosome binds at the start codon AUG, which only a special initiator tRNA recognises. Charged tRNAs then enter one by one. The ribosome moves along the mRNA, and each new amino acid is joined to the chain by a peptide bond. When a stop codon reaches the ribosome, a release factor ends the process. The finished chain is released. The mRNA also has untranslated regions (UTRs) at both ends.",
+   "remember": [
+    "tRNA: anticodon pairs with the codon; amino acid binds at the 3' end; clover-leaf in 2D, L-shaped in 3D.",
+    "Start at AUG; stop at UAA, UAG or UGA; a release factor ends translation.",
+    "UTRs are present on mRNA but are not translated."
+   ],
+   "example": "",
+   "video": {
+    "title": "Translation | Class 12 | Molecular Basis of Inheritance",
+    "url": "https://www.youtube.com/watch?v=0NQMc_XP4ck",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Ovary, oogenesis and ovum",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Oogenesis",
+     "meaning": "The making of the ovum from germ cells in the ovary."
+    },
+    {
+     "term": "Follicle",
+     "meaning": "An egg cell together with the layers of cells around it."
+    },
+    {
+     "term": "Polar body",
+     "meaning": "A tiny cell that carries away extra chromosomes during unequal division of an oocyte."
+    }
+   ],
+   "explain": "Oogenesis starts before birth. In each foetal ovary, a couple of million oogonia (gamete mother cells) form, and no new ones are added after birth. They enter meiosis I but pause in prophase I. They are now primary oocytes, each wrapped in granulosa cells as a primary follicle. Many follicles die before puberty, leaving 60,000 to 80,000 per ovary. Follicles grow into secondary and then tertiary follicles; a tertiary follicle has a fluid-filled antrum. In the tertiary follicle, the primary oocyte grows and finishes meiosis I unequally. The result is a big haploid secondary oocyte plus a very small first polar body. The tertiary follicle then becomes the mature Graafian follicle, and the secondary oocyte gets a membrane, the zona pellucida. The Graafian follicle bursts and releases it at ovulation. Meiosis II finishes only if a sperm enters.",
+   "remember": [
+    "Primary oocytes are stuck in prophase I from before birth until puberty.",
+    "Ovulated cell is a secondary oocyte, stopped in meiosis II.",
+    "Unequal division keeps the food-rich cytoplasm in one cell."
+   ],
+   "example": "",
+   "video": {
+    "title": "Super 10 | Oogenesis | Human Reproduction | NEET 2026 | Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=bq12A3DZUgQ",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Genetic code and mutation",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Codon",
+     "meaning": "A group of three bases in mRNA that codes for one amino acid."
+    },
+    {
+     "term": "Amino acid",
+     "meaning": "The unit that proteins are built from."
+    },
+    {
+     "term": "Point mutation",
+     "meaning": "A change in a single base pair of DNA."
+    }
+   ],
+   "explain": "The genetic code tells how bases in mRNA are read to build protein. It is a triplet code: three bases make a codon. Four bases in groups of three give 64 codons. Of these, 61 code for amino acids and 3 (UAA, UAG, UGA) are stop codons. AUG codes for methionine and is also the start codon. The code is degenerate, since many amino acids have more than one codon. It is read without punctuation, one codon after another. It is nearly universal, with a few exceptions in mitochondria and some protozoans. Khorana's chemical method made RNA with chosen bases, Nirenberg's cell-free system helped decode the codons, and Ochoa's enzyme also helped make RNA. A point mutation changes one base, as in sickle-cell anaemia. Inserting or deleting a base shifts the reading frame, called a frameshift mutation.",
+   "remember": [
+    "64 codons: 61 for amino acids, 3 stop (UAA, UAG, UGA). AUG is the start codon (methionine).",
+    "Code is triplet, degenerate, nearly universal and has no punctuation (no commas between codons).",
+    "Frameshift: adding or losing one or two bases alters every codon that follows."
+   ],
+   "example": "",
+   "video": {
+    "title": "Genetic Code - Molecular Basis of Inheritance | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=7yydhu-qjtY",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Productivity and standing crop",
+   "ch": 12,
+   "terms": [
+    {
+     "term": "Biomass",
+     "meaning": "The mass of living material, measured as fresh or dry weight; dry weight is more accurate."
+    },
+    {
+     "term": "Productivity",
+     "meaning": "The rate at which biomass is produced."
+    },
+    {
+     "term": "Respiration",
+     "meaning": "The process in which cells use food to release energy, losing some organic matter."
+    }
+   ],
+   "explain": "Primary production is the amount of biomass (organic matter) made by plants per unit area over a period of time, in photosynthesis. The rate of making it is primary productivity, given in g per m² per year or kcal per m² per year. Gross primary productivity (GPP) is the total rate of making organic matter. Part of it is used by the plants in respiration. Net primary productivity (NPP) is GPP minus respiration losses (R), so NPP = GPP − R. NPP is the biomass available to consumers. Secondary productivity is the rate at which consumers form new organic matter. The annual NPP of the whole biosphere is about 170 billion tons (dry weight). Oceans give only 55 billion tons, although they cover about 70 per cent of the surface. The standing crop is the mass of living material at a trophic level at one time.",
+   "remember": [
+    "NPP = GPP − R. NPP is food available for consumers.",
+    "Biosphere NPP about 170 billion tons dry weight; oceans 55 billion tons.",
+    "Standing crop = mass of living organisms at a trophic level at a given time."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Biology Chapter 14  | Productivity - Ecosystem (2022-23)",
+    "url": "https://www.youtube.com/watch?v=aAdz8M62J_8",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo112.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Microbial bioactive molecules",
+   "ch": 8,
+   "terms": [
+    {
+     "term": "Bioactive molecule",
+     "meaning": "A substance made by an organism that has an effect on living things."
+    },
+    {
+     "term": "Enzyme",
+     "meaning": "A protein that speeds up a chemical reaction."
+    },
+    {
+     "term": "Immunosuppressant",
+     "meaning": "A drug that lowers the activity of the immune system."
+    }
+   ],
+   "explain": "Microbes make useful chemicals besides foods. Lipases are used in detergent formulations to remove oil stains from laundry. Pectinases and proteases are used to clear bottled fruit juices. Streptokinase, from the bacterium Streptococcus, acts as a clot buster. It is used to remove clots from the blood vessels of patients with heart attack. Cyclosporin A is produced by the fungus Trichoderma polysporum. Doctors use it to suppress the immune system of organ transplant patients, so that the body does not reject the new organ. Statins come from the yeast Monascus purpureus. They lower blood cholesterol by blocking the enzyme that makes it. Yeast is also used to make ethanol on a commercial scale.",
+   "remember": [
+    "Streptokinase: Streptococcus, clot buster. Cyclosporin A: Trichoderma polysporum, immunosuppressant.",
+    "Statins: Monascus purpureus, lower cholesterol. Lipase: detergents. Pectinase and protease: juice clarification.",
+    "Learn each product with its microbe; boards ask matching."
+   ],
+   "example": "",
+   "video": {
+    "title": "Microbes in Human Welfare Class 12 One Shot 🔥 | NCERT + PYQs | Biology Chapter 10 by Aarushi Ma'am",
+    "url": "https://www.youtube.com/watch?v=ka_rvqVnlNo",
+    "source": "YouTube - NCERT Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo108.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Embryo development and structure",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Endosperm",
+     "meaning": "Nutritive tissue formed after double fertilisation, which feeds the embryo."
+    },
+    {
+     "term": "Cotyledon",
+     "meaning": "A seed leaf of the embryo, often thick with stored food."
+    },
+    {
+     "term": "Plumule and radicle",
+     "meaning": "The embryo's shoot tip and root tip."
+    }
+   ],
+   "explain": "After double fertilisation, the primary endosperm cell divides again and again to form triploid endosperm. In the common type, free nuclei form first and then cell walls appear. Tender coconut water is free-nuclear endosperm and the white kernel is cellular endosperm. Endosperm develops before the embryo, so food is ready. The zygote then forms a proembryo, then globular, heart-shaped and mature stages. A dicot embryo has an embryonal axis and two cotyledons. The part above the cotyledons is the epicotyl, ending in the plumule. The part below is the hypocotyl, ending in the radicle covered by a root cap. A monocot embryo has one cotyledon. In grasses it is the scutellum, with coleoptile covering the shoot and coleorhiza covering the root.",
+   "remember": [
+    "Dicot embryo: epicotyl, plumule, hypocotyl, radicle, two cotyledons. Monocot (grass): scutellum.",
+    "Coleoptile covers the plumule; coleorhiza covers the radicle.",
+    "Endosperm is triploid and forms before the embryo."
+   ],
+   "example": "Board style: \"Draw and label a dicot embryo\" or \"Why does endosperm develop before the embryo?\"",
+   "video": {
+    "title": "Development of Embryo in Dicot - Sexual Reproduction in Flowering Plants | Class 12 Biology 2022-23",
+    "url": "https://www.youtube.com/watch?v=PPbe355HdPE",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "MTP and amniocentesis",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "MTP",
+     "meaning": "Medical termination of pregnancy, deliberate ending of a pregnancy before full term."
+    },
+    {
+     "term": "Amniotic fluid",
+     "meaning": "The fluid around a foetus, which holds some foetal cells."
+    },
+    {
+     "term": "Trimester",
+     "meaning": "One of three three-month periods of pregnancy."
+    }
+   ],
+   "explain": "MTP, or induced abortion, is legal in India since 1971, with conditions to prevent misuse. It is safest in the first trimester, up to 12 weeks. Up to 12 weeks one registered doctor's opinion is needed. From 12 to 24 weeks, two doctors must agree that grounds exist, such as risk to the mother's life or health, or a serious abnormality in the child. MTP is also used after rape or contraceptive failure. Second-trimester abortions are riskier. Amniocentesis takes a sample of amniotic fluid to test foetal cells for genetic disorders such as Down syndrome, haemophilia and sickle-cell anaemia. Using it to find the sex of the foetus is banned by law, to stop female foeticide.",
+   "remember": [
+    "MTP: up to 12 weeks, one doctor; 12 to 24 weeks, two doctors.",
+    "Amniocentesis checks genetic disorders; sex determination by it is banned.",
+    "MTP was legalised in India in 1971."
+   ],
+   "example": "",
+   "video": {
+    "title": "Medical Termination of Pregnancy - Reproductive Health | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=6Kd-6bYZOlk",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Decomposition",
+   "ch": 12,
+   "terms": [
+    {
+     "term": "Detritus",
+     "meaning": "Dead plant and animal remains, including faeces."
+    },
+    {
+     "term": "Humus",
+     "meaning": "A dark, slowly decaying material in soil that stores nutrients."
+    },
+    {
+     "term": "Detritivore",
+     "meaning": "An animal, such as an earthworm, that breaks detritus into small pieces."
+    }
+   ],
+   "explain": "Decomposers break complex dead matter into carbon dioxide, water and inorganic nutrients. The raw material is detritus: leaves, bark, flowers and dead animals, including faeces. Decomposition has five steps. Fragmentation: detritivores, such as earthworms, break detritus into smaller pieces. Leaching: water-soluble nutrients move down into the soil and may become unavailable salts. Catabolism: bacterial and fungal enzymes break detritus into simpler substances. Humification: a dark substance called humus accumulates. It resists microbes, decays very slowly, and acts as a nutrient store. Mineralisation: microbes slowly break humus down and release inorganic nutrients. The first three happen at the same time. The process needs oxygen. It is slower when detritus is rich in lignin and chitin, and faster when rich in nitrogen and sugars. Warm, moist conditions favour it.",
+   "remember": [
+    "Steps: fragmentation, leaching, catabolism, humification, mineralisation.",
+    "Slow: lignin, chitin, low temperature. Fast: nitrogen and sugar-rich detritus, warm and moist.",
+    "Humus is colloidal and a reservoir of nutrients."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Biology Chapter 14 | Decomposition - Ecosystem (2022-23)",
+    "url": "https://www.youtube.com/watch?v=OWh0xdhnBlQ",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo112.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Mendelian and sex-linked disorders",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Mutation",
+     "meaning": "A change in the DNA sequence of a gene."
+    },
+    {
+     "term": "X-linked",
+     "meaning": "Carried on the X chromosome."
+    },
+    {
+     "term": "Recessive",
+     "meaning": "Showing its effect only when no dominant allele is present: two copies, or one copy on a male's single X."
+    }
+   ],
+   "explain": "Mendelian disorders are caused by a change in a single gene and follow Mendel's rules. They can be dominant or recessive, and autosomal or sex-linked. Haemophilia is X-linked recessive: blood does not clot normally. A heterozygous mother is a carrier, and she can pass it to her sons. A daughter shows it only if both her X chromosomes carry it. Colour blindness is also X-linked recessive. Sickle-cell anaemia is autosomal recessive. A single base change in the beta globin gene puts valine in place of glutamic acid, so red cells turn sickle-shaped. Thalassaemia is autosomal recessive too, with too little globin made. Phenylketonuria is autosomal recessive: the body lacks the enzyme that handles the amino acid phenylalanine.",
+   "remember": [
+    "Haemophilia and colour blindness: X-linked recessive. Sickle-cell, thalassaemia, PKU: autosomal recessive.",
+    "Sickle-cell: valine replaces glutamic acid, a point mutation in the beta globin gene.",
+    "Thalassaemia is a problem of too little globin; sickle-cell is a changed globin."
+   ],
+   "example": "",
+   "video": {
+    "title": "Genetic Disorders पूरी Life में नहीं भूलेगा🔥 | Easiest Tricks | Neet 2022",
+    "url": "https://www.youtube.com/watch?v=3Oxor010CYc",
+    "source": "YouTube - KV eDUCATION"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Monohybrid cross, test cross and Mendel's laws",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Allele",
+     "meaning": "One of the different forms of a gene, such as T for tall and t for dwarf."
+    },
+    {
+     "term": "Homozygous",
+     "meaning": "Having two identical alleles of a gene, such as TT or tt."
+    },
+    {
+     "term": "Heterozygous",
+     "meaning": "Having two different alleles of a gene, such as Tt."
+    }
+   ],
+   "explain": "Mendel crossed pea plants that differed in one trait, a monohybrid cross. Crossing pure tall (TT) with pure dwarf (tt) gave all tall plants in F1, all Tt. Selfing F1 gave tall and dwarf in F2 in a 3:1 phenotypic ratio, and 1:2:1 genotypic ratio (TT : Tt : tt). From this he drew two laws. The law of dominance says that when two different alleles meet, one (dominant) hides the other (recessive). The law of segregation says the two alleles of a pair separate during gamete formation, so each gamete carries only one. A Punnett square shows these crosses. A test cross checks an unknown tall plant by crossing it with a dwarf (tt). All tall offspring mean TT. A 1:1 ratio means Tt.",
+   "remember": [
+    "Monohybrid F2: phenotype 3:1, genotype 1:2:1. Test cross: with the homozygous recessive parent.",
+    "Test cross ratio 1:1 shows the unknown parent is heterozygous.",
+    "Segregation is also called the law of purity of gametes."
+   ],
+   "example": "Board style: \"A tall plant is crossed with a dwarf. Half the progeny are dwarf. What is the genotype of the tall parent?\" Answer: Tt.",
+   "video": {
+    "title": "Mendel's Law of Inheritance | 3 Mendelian Law of Inheritance | ABT Gurukul",
+    "url": "https://www.youtube.com/watch?v=z481uPMkfZI",
+    "source": "YouTube - ABT Gurukul"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Chromosomal disorders",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Aneuploidy",
+     "meaning": "Gain or loss of one or a few chromosomes."
+    },
+    {
+     "term": "Non-disjunction",
+     "meaning": "Failure of chromosomes to separate properly during cell division."
+    },
+    {
+     "term": "Trisomy",
+     "meaning": "Having three copies of one chromosome instead of two."
+    }
+   ],
+   "explain": "Chromosomal disorders come from missing, extra or rearranged chromosomes, not from a single gene. They often arise from non-disjunction, when chromosomes fail to separate in meiosis, so a gamete has one extra or one missing. If such a gamete is fertilised, the zygote has an abnormal chromosome number. Down syndrome is trisomy of chromosome 21, giving 47 chromosomes, with short height, a small round head and mental retardation. Klinefelter syndrome is XXY, giving 47 chromosomes, a male with some female features and sterility. Turner syndrome is XO, giving 45 chromosomes, a sterile female with poorly developed ovaries. Polyploidy means whole extra sets of chromosomes, which is common in plants but uncommon in humans.",
+   "remember": [
+    "Down: 21 trisomy, 47. Klinefelter: XXY, 47. Turner: XO, 45.",
+    "Non-disjunction causes aneuploidy; Down and Klinefelter have 47, Turner 45.",
+    "Mendelian disorders involve genes; chromosomal disorders involve whole chromosomes."
+   ],
+   "example": "",
+   "video": {
+    "title": "Down Syndrome Klinefelter Syndrome Turner Syndrome & Holandric Genes | NEET Class 12 | Neela Bakore",
+    "url": "https://www.youtube.com/watch?v=tnqO-mqfg8w",
+    "source": "YouTube - Neela Bakore Tutorials"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Ovule, megasporogenesis and embryo sac",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Ovule",
+     "meaning": "The part of the ovary that becomes a seed; it is the megasporangium."
+    },
+    {
+     "term": "Nucellus",
+     "meaning": "The food-rich tissue inside an ovule that surrounds the embryo sac."
+    },
+    {
+     "term": "Polar nuclei",
+     "meaning": "The two nuclei in the large central cell of the embryo sac."
+    }
+   ],
+   "explain": "An ovule hangs from the placenta by a stalk, the funicle, joined at the hilum. One or two integuments surround the nucellus, leaving a small opening, the micropyle. The end opposite the micropyle is the chalaza. In the nucellus, one megaspore mother cell divides by meiosis into four megaspores. Usually only one survives, and this is called monosporic development. Its nucleus divides three times by mitosis, with no walls at first, giving eight nuclei. Walls then form. The result is a mature embryo sac, which is the female gametophyte. At the micropylar end sit the egg apparatus, made of one egg and two synergids. At the chalazal end are three antipodals. The large central cell has two polar nuclei. So the sac has eight nuclei but only seven cells.",
+   "remember": [
+    "Embryo sac: 8 nuclei, 7 cells. Egg apparatus = egg + 2 synergids.",
+    "Megaspore mother cell and nucellus are 2n; the functional megaspore and embryo sac are n.",
+    "Filiform apparatus on the synergids guides the pollen tube."
+   ],
+   "example": "Board style: \"Draw and label a mature embryo sac.\"",
+   "video": {
+    "title": "Megasporogenesis - Sexual Reproduction in Flowering Plants | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=9Yb4iXDXR6M",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Placenta, pregnancy and parturition",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Placenta",
+     "meaning": "A structure joining embryo and mother, formed from chorionic villi and uterine tissue."
+    },
+    {
+     "term": "Gestation",
+     "meaning": "The time an embryo or foetus develops in the uterus, about 9 months in humans."
+    },
+    {
+     "term": "Parturition",
+     "meaning": "The birth of the baby."
+    }
+   ],
+   "explain": "After implantation, finger-like chorionic villi grow from the trophoblast and mesh with the uterine tissue. Together they form the placenta. It supplies oxygen and nutrients and removes carbon dioxide and wastes through the umbilical cord. It also acts as an endocrine organ, making hCG, hPL, oestrogens and progestogens. The ovary adds relaxin late in pregnancy. The inner cell mass becomes ectoderm, endoderm and a mesoderm between them. At one month the heart forms, by the end of the second month limbs and digits appear, and by 12 weeks most organs are formed. Near term, signals from the foetus and placenta cause mild contractions, the foetal ejection reflex. This raises oxytocin, which strengthens contractions until birth. Milk made first is colostrum, rich in antibodies.",
+   "remember": [
+    "Placenta hormones: hCG, hPL, oestrogens, progestogens; relaxin comes from the ovary.",
+    "Oxytocin and uterine contractions form a positive feedback loop at birth.",
+    "Colostrum contains antibodies that protect the newborn."
+   ],
+   "example": "",
+   "video": {
+    "title": "Development Of Placenta",
+    "url": "https://www.youtube.com/watch?v=X7AEtPT1kU0",
+    "source": "YouTube - PoWer Of KnOwledge Academy"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Outside Class 12 chapter list",
+   "ch": 0,
+   "terms": [],
+   "explain": "This topic is not in the current chapter list, so there is no explanation here. Check the CBSE syllabus linked below to see what is covered.",
+   "remember": [],
+   "example": "",
+   "video": null,
+   "based_on": [],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Evidences and trees of evolution",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Fossil",
+     "meaning": "The remains or imprint of an ancient organism preserved in rock."
+    },
+    {
+     "term": "Homologous organs",
+     "meaning": "Organs with the same basic structure but different functions."
+    },
+    {
+     "term": "Vestigial organ",
+     "meaning": "A reduced organ that no longer has its original use."
+    }
+   ],
+   "explain": "Evidence for evolution comes from several fields. Fossils in rock layers show that different life forms lived in different periods, so new forms arose over time. This is palaeontological evidence. Comparative anatomy compares body parts. The forelimbs of whales, bats, cheetahs and humans have the same bones: humerus, radius, ulna, carpals, metacarpals and phalanges. They look different because they adapted to different uses. These are homologous structures, and they point to a common ancestor. Similar proteins and genes in different organisms also point to shared ancestry. Embryology: Haeckel noted that vertebrate embryos share features, such as gill slits, that most adults lack, but von Baer showed that embryos never go through the adult forms of other animals. Branching descent from common ancestors explains why living things are related, and it can be drawn as a tree. Human breeding of new dog breeds and crops also suggests nature could make new forms over millions of years.",
+   "remember": [
+    "Fossils: palaeontological evidence. Homology: common ancestry. Analogy: similar function, different origin.",
+    "Haeckel's embryo idea was rejected by von Baer: embryos never pass through other animals' adult stages.",
+    "Homologous organs come from divergent evolution: one structure adapting to different needs."
+   ],
+   "example": "",
+   "video": {
+    "title": "Class 12 Evolution detailed ONESHOT 🔥",
+    "url": "https://www.youtube.com/watch?v=vkr2YJkki7Q",
+    "source": "YouTube - Avi Didi"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Apomixis, polyembryony and parthenocarpy",
+   "ch": 1,
+   "terms": [
+    {
+     "term": "Apomixis",
+     "meaning": "Making seeds without fertilisation, a kind of asexual reproduction."
+    },
+    {
+     "term": "Polyembryony",
+     "meaning": "Having more than one embryo in a seed."
+    },
+    {
+     "term": "Parthenocarpy",
+     "meaning": "Fruit formation without fertilisation, giving seedless fruit."
+    }
+   ],
+   "explain": "Normally seeds come from fertilisation. In apomixis, some plants make seeds without it, so the seed is a clone of the parent. Some species form a diploid egg cell without meiosis, which grows into an embryo. In citrus and mango varieties, nucellar cells around the embryo sac divide and push into it, growing into extra embryos. A seed with more than one embryo shows polyembryony. Parthenocarpy is different: the fruit forms without fertilisation, so it has no seeds. Banana is an example, and growth hormones can also induce it. Apomixis matters to the hybrid seed industry. Hybrid seeds must be bought every year because their offspring segregate. If a hybrid were apomictic, farmers could reuse its seeds.",
+   "remember": [
+    "Apomixis: seed without fertilisation. Parthenocarpy: fruit without fertilisation.",
+    "Polyembryony in citrus and mango comes from nucellar cells.",
+    "Apomixis could let farmers reuse hybrid seed because there is no segregation."
+   ],
+   "example": "",
+   "video": {
+    "title": "Polyembryony - Sexual Reproduction in Flowering | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=DC28Dg570ic",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo101.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Genetic material experiments",
+   "ch": 5,
+   "terms": [
+    {
+     "term": "Genetic material",
+     "meaning": "The molecule that carries hereditary information from parents to offspring."
+    },
+    {
+     "term": "Bacteriophage",
+     "meaning": "A virus that infects bacteria."
+    },
+    {
+     "term": "Transformation",
+     "meaning": "A change in a bacterium caused by taking up DNA from outside."
+    }
+   ],
+   "explain": "In 1928 Frederick Griffith injected mice with Streptococcus pneumoniae. Live smooth (S) bacteria killed the mice, rough (R) ones did not, and heat-killed S did not. But heat-killed S mixed with live R killed the mice. Something from dead S had transformed the R bacteria. Later, Avery, MacLeod and McCarty showed this transforming principle was DNA, because enzymes that break down DNA stopped the change. Hershey and Chase (1952) grew bacteriophages in either radioactive sulphur (35S) or radioactive phosphorus (32P). Protein contains sulphur and DNA contains phosphorus. After infection, only 32P entered the bacteria. So DNA, not protein, is the genetic material. DNA is also more stable than RNA, which is why it is preferred as genetic material.",
+   "remember": [
+    "Griffith 1928: transformation. Avery, MacLeod, McCarty: transforming principle is DNA.",
+    "Hershey-Chase 1952: 35S labels protein, 32P labels DNA; only 32P entered the cell.",
+    "RNA world: RNA was likely the first genetic material and catalyst."
+   ],
+   "example": "",
+   "video": {
+    "title": "Hershey and Chase Experiment | Class 12 | NEET Biology",
+    "url": "https://www.youtube.com/watch?v=-ppDRRjYKeA",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo105.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Transgenic animals",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Transgenic animal",
+     "meaning": "An animal that carries and expresses a gene from another species."
+    },
+    {
+     "term": "Foreign gene",
+     "meaning": "A gene that comes from a different species."
+    }
+   ],
+   "explain": "Transgenic animals have had foreign DNA put into their genome. Over 95 per cent are mice, but rats, rabbits, pigs, sheep, cows and fish have also been made. They are used in many ways. First, normal physiology and development: to study how genes are controlled and affect body functions, such as growth factors. Second, study of disease: models exist for cancer, cystic fibrosis, rheumatoid arthritis and Alzheimer's. Third, biological products: for example, human alpha-1-antitrypsin to treat emphysema. In 1997 Rosie, the first transgenic cow, made milk with human alpha-lactalbumin, more balanced for babies. Fourth, vaccine safety: transgenic mice test the polio vaccine, which may replace monkeys. Fifth, chemical safety testing: animals made extra sensitive to toxic substances give faster results.",
+   "remember": [
+    "Five uses: physiology, disease models, biological products, vaccine safety, chemical safety.",
+    "Rosie (1997): first transgenic cow, human alpha-lactalbumin in milk.",
+    "Alpha-1-antitrypsin treats emphysema."
+   ],
+   "example": "",
+   "video": {
+    "title": "Transgenic Animals Class 12 | GMO Animals, Cyclosporin A, Alpha-1 Antitrypsin | NEET | Neela Bakore",
+    "url": "https://www.youtube.com/watch?v=Fu9tX0RzCN4",
+    "source": "YouTube - Neela Bakore Tutorials"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Ecosystem structure and pond ecosystem",
+   "ch": 12,
+   "terms": [
+    {
+     "term": "Ecosystem",
+     "meaning": "A community of living things together with its non-living surroundings, working as one unit."
+    },
+    {
+     "term": "Producer",
+     "meaning": "An organism that makes its own food, such as a plant or alga."
+    },
+    {
+     "term": "Stratification",
+     "meaning": "Layering of species at different heights, as in a forest."
+    }
+   ],
+   "explain": "An ecosystem is a functional unit where living and non-living parts interact. The kinds of species present give its species composition. Stratification is the vertical layering: trees at the top, shrubs next, and herbs and grasses at the bottom. Four things show the parts working together: productivity, decomposition, energy flow and nutrient cycling. A pond is a simple, self-sustaining example. Its abiotic part is water with dissolved substances and the soil at the bottom. Sunlight, temperature and day length set the rate of work. Producers are phytoplankton, algae and the floating, submerged and marginal plants. Consumers are zooplankton and free-swimming and bottom-dwelling animals. Decomposers are fungi, bacteria and flagellates, mostly at the bottom. Energy flows one way, from producers to higher levels, and some is lost as heat.",
+   "remember": [
+    "Pond: producers (phytoplankton), consumers (zooplankton, fish), decomposers (bacteria, fungi).",
+    "Four functions: productivity, decomposition, energy flow, nutrient cycling.",
+    "Energy flow is unidirectional."
+   ],
+   "example": "",
+   "video": {
+    "title": "Ecosystem in 38 Minutes | Full Chapter Revision | Class 12th NEET",
+    "url": "https://www.youtube.com/watch?v=Ze4HTUo_wSs",
+    "source": "YouTube - Competition Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo112.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Origin of life and Miller experiment",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Abiogenesis",
+     "meaning": "The idea that life arose from non-living matter."
+    },
+    {
+     "term": "Primitive atmosphere",
+     "meaning": "The air of early Earth, thought to lack free oxygen."
+    },
+    {
+     "term": "Amino acid",
+     "meaning": "The unit that proteins are built from."
+    }
+   ],
+   "explain": "The universe is about 13.8 billion years old and Earth about 4.5 billion. At first Earth had no atmosphere. Gases such as water vapour, methane, carbon dioxide and ammonia came out of the hot molten rock and covered the surface. Two scientists, Oparin of Russia and Haldane of England, suggested that the first life came from non-living organic molecules, such as RNA and proteins. These formed from simple inorganic substances in a reducing atmosphere, meaning one rich in methane and ammonia but lacking free oxygen, under high temperature and volcanic storms. In 1953, S. L. Miller set up a closed flask at 800°C holding methane (CH₄), hydrogen (H₂), ammonia (NH₃) and water vapour, and passed an electric discharge through it. Amino acids formed. Similar experiments by others gave sugars, nitrogen bases, pigments and fats. This supported chemical evolution, in which simple molecules slowly became complex ones, until the first cells formed.",
+   "remember": [
+    "Oparin and Haldane: life began from organic molecules in a reducing atmosphere.",
+    "Miller 1953: CH₄, H₂, NH₃ and water vapour with electric discharge gave amino acids.",
+    "Practise drawing the Miller apparatus."
+   ],
+   "example": "",
+   "video": {
+    "title": "Miller's Experiment | Class 12 | Evolution",
+    "url": "https://www.youtube.com/watch?v=HqFYg2QHEVY",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Hardy-Weinberg principle",
+   "ch": 6,
+   "terms": [
+    {
+     "term": "Allele frequency",
+     "meaning": "How common an allele is in a population, as a fraction."
+    },
+    {
+     "term": "Gene pool",
+     "meaning": "All the alleles in a breeding population."
+    },
+    {
+     "term": "Genetic drift",
+     "meaning": "A chance change in allele frequency, especially in small populations."
+    }
+   ],
+   "explain": "The Hardy-Weinberg principle says allele frequencies in a population stay constant from generation to generation, if nothing disturbs them. If p is the frequency of allele A and q is the frequency of allele a, then p + q = 1. The genotype frequencies follow p² + 2pq + q² = 1. Here p² is AA, 2pq is Aa and q² is aa. The population is then in genetic equilibrium. A change in allele frequency means evolution is occurring. Five factors can disturb the equilibrium: migration (gene flow), drift, mutation, recombination and natural selection. When a few individuals start a new population, the founder effect may follow. Natural selection can be stabilising, directional or disruptive.",
+   "remember": [
+    "p + q = 1 and p² + 2pq + q² = 1.",
+    "Disturbing factors: gene flow, drift, mutation, recombination, selection.",
+    "Stabilising selection favours the average; directional shifts it; disruptive favours both extremes."
+   ],
+   "example": "Worked: if q² = 0.04 (aa), then q = 0.2, p = 0.8, and heterozygotes 2pq = 2 × 0.8 × 0.2 = 0.32.",
+   "video": {
+    "title": "Hardy-Weinberg Principle | Class XII Evolution #neet #biology #study",
+    "url": "https://www.youtube.com/watch?v=VNuthqvuGWY",
+    "source": "YouTube - Biology at Ease"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo106.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "ABO blood groups and multiple alleles",
+   "ch": 4,
+   "terms": [
+    {
+     "term": "Multiple alleles",
+     "meaning": "More than two allele forms of a gene in a population, though one person carries only two."
+    },
+    {
+     "term": "Codominance",
+     "meaning": "Both alleles of a pair show their effect in the hybrid."
+    },
+    {
+     "term": "Antigen",
+     "meaning": "A substance on a cell that the immune system can recognise."
+    }
+   ],
+   "explain": "ABO blood type is controlled by one gene, I, with three alleles: IA, IB and i. IA makes one type of sugar on the surface of red blood cells, IB makes a slightly different sugar, and i makes none. IA and IB are both dominant over i. When IA and IB occur together, both sugars are made, so they are codominant. Since each person has only two alleles, six genotypes are possible: IAIA and IAi give group A, IBIB and IBi give group B, IAIB gives group AB, and ii gives group O. So there are six genotypes but four phenotypes. Because a gene has more than two alleles in the population, ABO is a standard example of multiple alleles.",
+   "remember": [
+    "Six genotypes, four phenotypes: A, B, AB, O.",
+    "IA and IB are codominant; both are dominant over i.",
+    "Group O is ii; group AB is IAIB."
+   ],
+   "example": "Board style: \"A man of blood group A and a woman of group B have a child with group O. Give the genotypes of the parents.\" Answer: IAi and IBi.",
+   "video": {
+    "title": "Multiple Alleles - Principles of Inheritance and Variation | Class 12 (2022-23)",
+    "url": "https://www.youtube.com/watch?v=mjAeM_6E6d4",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Food chains and energy flow",
+   "ch": 12,
+   "terms": [
+    {
+     "term": "Trophic level",
+     "meaning": "A feeding level in a food chain, such as producer or herbivore."
+    },
+    {
+     "term": "PAR",
+     "meaning": "Photosynthetically active radiation, the part of sunlight plants can use."
+    },
+    {
+     "term": "Detritus food chain",
+     "meaning": "A chain that starts with dead organic matter and passes through decomposers."
+    }
+   ],
+   "explain": "Sun is the main source of energy for ecosystems. Less than 50 per cent of incoming solar radiation is PAR, and plants capture only 2 to 10 per cent of that. Energy flows one way, from the sun to producers and on to consumers. In the grazing food chain (GFC), producers are eaten by herbivores (primary consumers), then by carnivores (secondary and tertiary consumers). The detritus food chain (DFC) starts with dead matter and decomposers. In aquatic ecosystems, GFC carries most of the energy, while on land more energy passes through the DFC. Each feeding level is a trophic level. Only about 10 per cent of the energy passes to the next level, the 10 per cent law. So the grazing food chain has only a few levels: producer, herbivore, primary carnivore (a secondary consumer) and secondary carnivore (a tertiary consumer). An organism can occupy more than one level, like a sparrow.",
+   "remember": [
+    "10 per cent law: about 10 per cent of energy passes to the next trophic level.",
+    "Plants capture 2-10 per cent of PAR; PAR is under 50 per cent of sunlight.",
+    "Aquatic: GFC is the major route. Land: more energy flows via the detritus food chain."
+   ],
+   "example": "",
+   "video": {
+    "title": "🌿 Ecosystem One Shot in 15 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=N9KJNAcP4n8",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo112.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Female reproductive system",
+   "ch": 2,
+   "terms": [
+    {
+     "term": "Oviduct",
+     "meaning": "The tube that carries the ovum from the ovary to the uterus; also called the fallopian tube."
+    },
+    {
+     "term": "Cervix",
+     "meaning": "The narrow neck of the uterus that opens into the vagina."
+    },
+    {
+     "term": "Mammary gland",
+     "meaning": "The milk-making gland in the breast."
+    }
+   ],
+   "explain": "The female system has a pair of ovaries, oviducts, a uterus, cervix, vagina and external genitalia, plus the mammary glands. Ovaries make ova and steroid hormones. Each oviduct is about 10 to 12 cm long. Its funnel-shaped infundibulum has finger-like fimbriae that collect the ovum. Next comes the wider ampulla and then the narrow isthmus, which joins the uterus. The uterus is shaped like an inverted pear. Its wall has three layers: perimetrium outside, muscular myometrium in the middle, and glandular endometrium inside. The endometrium changes during the menstrual cycle, and the myometrium contracts in labour. The cervical canal and vagina together form the birth canal. Each breast has 15 to 20 lobes with alveoli that make milk.",
+   "remember": [
+    "Oviduct parts in order: infundibulum, ampulla, isthmus.",
+    "Uterine layers from outside: perimetrium, myometrium, endometrium.",
+    "Practise a labelled diagram of the female reproductive system."
+   ],
+   "example": "",
+   "video": {
+    "title": "Female Reproductive System | Infinity Learn NEET",
+    "url": "https://www.youtube.com/watch?v=-5SOvWaW_OY",
+    "source": "YouTube - Sri Chaitanya Academy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo102.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Plant tissue culture and somatic hybridisation",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Explant",
+     "meaning": "A piece of plant taken out and grown in a sterile medium."
+    },
+    {
+     "term": "Totipotency",
+     "meaning": "The ability of a single cell to grow into a whole plant."
+    },
+    {
+     "term": "Protoplast",
+     "meaning": "A plant cell with its cell wall removed."
+    }
+   ],
+   "explain": "Plant tissue culture grows whole plants from small plant parts under sterile conditions. A piece of plant, the explant, is placed on a special nutrient medium. The medium has sucrose as the carbon source, inorganic salts, vitamins, amino acids and growth regulators such as auxins and cytokinins. The ability to form a whole plant from any cell is totipotency. Making thousands of identical plants this way is micropropagation. The plants are clones, called somaclones. Tomato, banana and apple are produced like this. Virus-free plants can be grown from meristem tips, since the meristem is free of virus. In somatic hybridisation, protoplasts from two varieties are fused and grown into a hybrid. The tomato and potato hybrid, pomato, did not have all the desired traits.",
+   "remember": [
+    "Totipotency: a single cell can form a whole plant. Micropropagation gives somaclones.",
+    "Media: sucrose, salts, vitamins, amino acids, auxins and cytokinins.",
+    "Meristem culture gives virus-free plants; pomato = tomato + potato protoplast fusion."
+   ],
+   "example": "",
+   "video": {
+    "title": "Plant Tissue Culture - Strategies for Enhancement in Food Production | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=bC0a1IfNM6c",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Sexually transmitted infections",
+   "ch": 3,
+   "terms": [
+    {
+     "term": "STI",
+     "meaning": "An infection passed on through sexual contact."
+    },
+    {
+     "term": "Carrier",
+     "meaning": "A person who has a pathogen and can pass it on."
+    },
+    {
+     "term": "PID",
+     "meaning": "Pelvic inflammatory disease, a complication of untreated STIs."
+    }
+   ],
+   "explain": "Sexually transmitted infections, also called venereal diseases or reproductive tract infections, spread through sexual intercourse. Examples are syphilis, gonorrhoea, chlamydiasis, genital herpes, trichomoniasis, genital warts, hepatitis-B and HIV, the most dangerous. Hepatitis-B and HIV can also spread through shared needles, blood transfusion and from mother to foetus. Except hepatitis-B, genital herpes and HIV, the others are curable if found early. Early signs are mild: itching, discharge, slight pain or swelling. Women may show no symptoms. Delay can cause PID, abortions, stillbirths, ectopic pregnancy, infertility or cancer of the reproductive tract. Prevention: avoid sex with unknown or multiple partners, use condoms, and see a doctor early. Reported rates of infection are very high among people aged 15 to 24.",
+   "remember": [
+    "Curable if early: all except hepatitis-B, genital herpes and HIV.",
+    "Prevention: condoms and avoiding multiple partners.",
+    "Complications: PID, ectopic pregnancy, infertility."
+   ],
+   "example": "",
+   "video": {
+    "title": "Sexually Transmitted Diseases (STDs) - Reproductive Health | Class 12 Biology (2022-23)",
+    "url": "https://www.youtube.com/watch?v=pPhueo1BTew",
+    "source": "YouTube - Magnet Brains"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo103.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Other biotechnology applications items",
+   "ch": 10,
+   "terms": [
+    {
+     "term": "Biotechnology",
+     "meaning": "Using living organisms or their parts to make useful products."
+    },
+    {
+     "term": "Ethical issue",
+     "meaning": "A question of right and wrong raised by a new technology."
+    },
+    {
+     "term": "Application",
+     "meaning": "A practical use."
+    }
+   ],
+   "explain": "This is a mixed group of leftover questions on Chapter 10. Biotechnology has uses in agriculture, medicine and industry. In agriculture, it helps make crops with better yield, resistance and nutrition. Methods include tissue culture, GM crops with Bt genes, and RNAi. In medicine, it gives recombinant therapeutics such as insulin, gene therapy, molecular diagnosis and transgenic animals as models. The chapter also discusses ethics. Rules are needed so that the manipulation of living organisms does not harm people or the environment. Check the topics listed separately in this book for the details, and read the chapter summary and exercise questions in NCERT.",
+   "remember": [
+    "Chapter sections: agriculture, medicine, transgenic animals and ethical issues.",
+    "Study the separate topics for Bt, RNAi, insulin, gene therapy and transgenic animals.",
+    "Read the NCERT exercise questions for this chapter."
+   ],
+   "example": "",
+   "video": {
+    "title": "🧬 Biotechnology & Its Applications One Shot in 10 Minutes ⚡ | NEET 2026 🔥 Seep Pahuja",
+    "url": "https://www.youtube.com/watch?v=05PqRq3Y2Qw",
+    "source": "YouTube - Unacademy NEET"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+   ],
+   "check": false,
+   "check_why": ""
+  },
+  {
+   "name": "Conservation of biodiversity",
+   "ch": 13,
+   "terms": [
+    {
+     "term": "In situ",
+     "meaning": "On site, in the species' own habitat."
+    },
+    {
+     "term": "Ex situ",
+     "meaning": "Off site, outside the species' natural habitat."
+    },
+    {
+     "term": "Sacred grove",
+     "meaning": "A patch of forest protected by tradition and religious belief."
+    }
+   ],
+   "explain": "Biodiversity can be conserved in two ways. In situ conservation protects the whole ecosystem, so all its biodiversity is saved. India has legally protected biosphere reserves, national parks and sanctuaries. In the book's figures, India had 14 biosphere reserves, along with 90 national parks and 448 sanctuaries for wildlife. Sacred groves are patches of forest protected by cultural tradition, as in Meghalaya, the Aravalli Hills and the Western Ghats. Ex situ conservation takes threatened plants and animals out of their habitat and cares for them elsewhere. Zoological parks, botanical gardens and wildlife safari parks do this. Gametes can be stored by cryopreservation, eggs fertilised in vitro, plants grown by tissue culture, and seeds kept in seed banks. The 1992 Earth Summit in Rio de Janeiro urged all nations to conserve biodiversity.",
+   "remember": [
+    "In situ: national parks, sanctuaries, biosphere reserves, sacred groves. Ex situ: zoos, botanical gardens, seed banks, cryopreservation.",
+    "Ex situ is chosen for endangered species needing urgent help.",
+    "Earth Summit, Rio de Janeiro, 1992: Convention on Biological Diversity."
+   ],
+   "example": "",
+   "video": {
+    "title": "BIODIVERSITY AND CONSERVATION in 48 Minutes | Full Chapter Revision | Class 12th NEET",
+    "url": "https://www.youtube.com/watch?v=d46krlK-pdU",
+    "source": "YouTube - Competition Wallah"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo113.pdf"
+   ],
+   "check": true,
+   "check_why": "The counts of 14 biosphere reserves, 90 national parks and 448 sanctuaries come from this NCERT edition and may be out of date; verify the latest figures."
+  },
+  {
+   "name": "Other biodiversity items",
+   "ch": 12,
+   "terms": [
+    {
+     "term": "Ecosystem",
+     "meaning": "A community of living things with its non-living surroundings."
+    },
+    {
+     "term": "Nutrient cycling",
+     "meaning": "The movement of nutrients like carbon and phosphorus between living things and the environment."
+    },
+    {
+     "term": "Biodiversity",
+     "meaning": "The variety of life at all levels, from genes to ecosystems."
+    }
+   ],
+   "explain": "This is a mixed group of leftover questions that are not tied to one named topic. It sits under Chapter 12, Ecosystem, although its title mentions biodiversity. Chapter 12 explains how an ecosystem works as a unit: through productivity, decomposition, energy flow and nutrient cycling. Biodiversity itself is covered in Chapter 13, including levels of diversity, patterns, loss and conservation. If a question mixes both ideas, the usual link is this: ecosystems with many species tend to be more stable and more productive. Read the separate topics in this book, and then the chapter summaries and exercises in NCERT.",
+   "remember": [
+    "Chapter 12 is about how ecosystems function; Chapter 13 is about biodiversity.",
+    "Study each separate topic listed for these chapters.",
+    "Read the NCERT summary and exercises."
+   ],
+   "example": "",
+   "video": {
+    "title": "Biodiversity and Conservation Class 12 Biology | NCERT Chapter 13 | Session 2026-27 CBSE NEET",
+    "url": "https://www.youtube.com/watch?v=HICoS7grDyg",
+    "source": "YouTube - LearnoHub - Class 11, 12"
+   },
+   "based_on": [
+    "https://ncert.nic.in/textbook/pdf/lebo112.pdf"
+   ],
+   "check": true,
+   "check_why": "This is a catch-all bucket with no single textbook section; the explanation is only a short orientation and the title mentions biodiversity while the chapter number is 12."
+  }
+ ]
+}

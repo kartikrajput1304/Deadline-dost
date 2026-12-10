@@ -1,0 +1,884 @@
+{
+ "id": "biology",
+ "name": "Biology",
+ "board": "CBSE",
+ "cls": 12,
+ "code": "044",
+ "stream": "Science",
+ "max": 70,
+ "checked": "8 Dec 2026",
+ "syllabus": {
+  "label": "CBSE Biology syllabus 2025-26 (cbseacademic.nic.in)",
+  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Biology_SrSec_2025-26.pdf"
+ },
+ "pages": {
+  "qp": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+  "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme.html"
+ },
+ "units": [
+  {
+   "id": "VI",
+   "name": "Reproduction",
+   "ch": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "VII",
+   "name": "Genetics and Evolution",
+   "ch": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "VIII",
+   "name": "Biology and Human Welfare",
+   "ch": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "IX",
+   "name": "Biotechnology and its Applications",
+   "ch": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "X",
+   "name": "Ecology and Environment",
+   "ch": [
+    11,
+    12,
+    13
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "units": [
+    "VI"
+   ],
+   "marks": 16
+  },
+  {
+   "units": [
+    "VII"
+   ],
+   "marks": 20
+  },
+  {
+   "units": [
+    "VIII"
+   ],
+   "marks": 12
+  },
+  {
+   "units": [
+    "IX"
+   ],
+   "marks": 12
+  },
+  {
+   "units": [
+    "X"
+   ],
+   "marks": 10
+  }
+ ],
+ "chapters": {
+  "1": "Sexual Reproduction in Flowering Plants",
+  "2": "Human Reproduction",
+  "3": "Reproductive Health",
+  "4": "Principles of Inheritance and Variation",
+  "5": "Molecular Basis of Inheritance",
+  "6": "Evolution",
+  "7": "Human Health and Diseases",
+  "8": "Microbes in Human Welfare",
+  "9": "Biotechnology - Principles and Processes",
+  "10": "Biotechnology and its Applications",
+  "11": "Organisms and Populations",
+  "12": "Ecosystem",
+  "13": "Biodiversity and its Conservation"
+ },
+ "years": {
+  "2022": {
+   "max": 35,
+   "note": "35-mark Term II paper (reduced syllabus), 13 questions; not used for the ranking"
+  },
+  "2023": {
+   "max": 70
+  },
+  "2024": {
+   "max": 70
+  },
+  "2025": {
+   "max": 70
+  },
+  "2026": {
+   "max": 70
+  }
+ },
+ "rankFrom": 2023,
+ "files": {
+  "2022": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Biology.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Biology.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/BIOLOGY.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Biology.zip"
+  },
+  "2023": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/BIOLOGY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Biology.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Economics.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Biology.zip"
+  },
+  "2024": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/BIOLOGY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/BIOLOGY.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Biology.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Biology.zip"
+  },
+  "2025": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/BIOLOGY.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Biology.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Biology.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/BIOLOGY.zip"
+  },
+  "2026": {
+   "qp": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Biology.zip",
+   "ms": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Biology.zip",
+   "qpC": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/BIOLOGY.zip",
+   "msC": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/BIOLOGY.zip"
+  }
+ },
+ "families": [
+  [
+   [
+    0
+   ],
+   ".",
+   "Outside Class 12 chapter list"
+  ],
+  [
+   [
+    1
+   ],
+   "double ?fert|triple ?fusion|pollen ?tube|pollenpistil|pollen ?and ?ovule|fertilised|ploidy|incompatib",
+   "Pollen-pistil interaction and double fertilisation"
+  ],
+  [
+   [
+    1
+   ],
+   "apomix|polyembryony|parthenocarp|autogamy",
+   "Apomixis, polyembryony and parthenocarpy"
+  ],
+  [
+   [
+    1
+   ],
+   "embryo ?sac|megaspor|megasporangium|ovule|gynoecium|anatropous|gametogenesis",
+   "Ovule, megasporogenesis and embryo sac"
+  ],
+  [
+   [
+    1
+   ],
+   "microspor|pollen ?grain|male ?gametophyte|anther|pollen ?viab|pollen ?bank",
+   "Anther, microsporogenesis and pollen grain"
+  ],
+  [
+   [
+    1
+   ],
+   "pollinat|outbreed|chasmogam|cleistogam|dioecy|artificial ?hybrid|emasculat|pseudocop|wind|water",
+   "Pollination and outbreeding devices"
+  ],
+  [
+   [
+    1
+   ],
+   "embryo|monocot|dicot|coleorrhiza|scutellum",
+   "Embryo development and structure"
+  ],
+  [
+   [
+    1
+   ],
+   "seed|fruit|maize|corn|apple|dormancy|longevity",
+   "Seed and fruit structure"
+  ],
+  [
+   [
+    1
+   ],
+   ".",
+   "Other sexual reproduction in plants items"
+  ],
+  [
+   [
+    2
+   ],
+   "menstru|menopause",
+   "Menstrual cycle and hormones"
+  ],
+  [
+   [
+    2
+   ],
+   "spermatogen|seminiferous|sperm|testic|\\bmale|vasectomy|vas\\b",
+   "Male reproductive system and spermatogenesis"
+  ],
+  [
+   [
+    2
+   ],
+   "oogenesis|ovum|ovary|follicle|corpus ?luteum|ovulation|polar ?bod",
+   "Ovary, oogenesis and ovum"
+  ],
+  [
+   [
+    2
+   ],
+   "placenta|chorionic|parturition|pregnan|colostrum|lactation",
+   "Placenta, pregnancy and parturition"
+  ],
+  [
+   [
+    2
+   ],
+   "fertilisation|implantation|blastocyst|morula|embryo|stem ?cell",
+   "Fertilisation, implantation and early embryo"
+  ],
+  [
+   [
+    2
+   ],
+   "uter|female|fimbria|female ?reproductive",
+   "Female reproductive system"
+  ],
+  [
+   [
+    2
+   ],
+   "hormon|endocrine",
+   "Reproductive hormones"
+  ],
+  [
+   [
+    2
+   ],
+   ".",
+   "Other human reproduction items"
+  ],
+  [
+   [
+    3
+   ],
+   "\\bart\\b|gift|zift|icsi|ivf|assisted|infertil",
+   "Assisted reproductive technologies"
+  ],
+  [
+   [
+    3
+   ],
+   "mtp|amniocentesis|prenatal|sex ?determination|abortion",
+   "MTP and amniocentesis"
+  ],
+  [
+   [
+    3
+   ],
+   "\\bsti|std|venereal|sexually ?transmitted|\\bpid\\b",
+   "Sexually transmitted infections"
+  ],
+  [
+   [
+    3
+   ],
+   "contracepti|pill|saheli|iud|condom|nirodh|implant|barrier|abstinence|sterilis|vasectomy|lactational|intrauterine",
+   "Contraceptive methods"
+  ],
+  [
+   [
+    3
+   ],
+   ".",
+   "Other reproductive health items"
+  ],
+  [
+   [
+    4
+   ],
+   "abo|blood ?group|multiple ?allel",
+   "ABO blood groups and multiple alleles"
+  ],
+  [
+   [
+    4
+   ],
+   "pedigree",
+   "Pedigree analysis"
+  ],
+  [
+   [
+    4
+   ],
+   "sickle|thalass|haemophilia|colour ?blind|mendelian ?disorder|xlinked|sexlinked",
+   "Mendelian and sex-linked disorders"
+  ],
+  [
+   [
+    4
+   ],
+   "down|turner|klinefelter|aneuploidy|chromosomal|karyotype|nondisjunction",
+   "Chromosomal disorders"
+  ],
+  [
+   [
+    4
+   ],
+   "linkage|recombination|morgan",
+   "Linkage and recombination"
+  ],
+  [
+   [
+    4
+   ],
+   "sex ?determination|heterogamety|henking|honey ?bee|zw",
+   "Sex determination"
+  ],
+  [
+   [
+    4
+   ],
+   "dihybrid|independent ?assortment",
+   "Dihybrid cross and independent assortment"
+  ],
+  [
+   [
+    4
+   ],
+   "incomplete ?dominance|codominance|pleiotropy|polygenic",
+   "Incomplete dominance, codominance, pleiotropy and polygenic inheritance"
+  ],
+  [
+   [
+    4
+   ],
+   "monohybrid|test ?cross|mendel",
+   "Monohybrid cross, test cross and Mendel's laws"
+  ],
+  [
+   [
+    4
+   ],
+   ".",
+   "Other inheritance items"
+  ],
+  [
+   [
+    5
+   ],
+   "\\blac\\b",
+   "Lac operon"
+  ],
+  [
+   [
+    5
+   ],
+   "fingerprint|minisatellite|vntr|repetitive|snp|genome|sequencing",
+   "DNA fingerprinting and Human Genome Project"
+  ],
+  [
+   [
+    5
+   ],
+   "meselson|semiconservative|replication",
+   "DNA replication"
+  ],
+  [
+   [
+    5
+   ],
+   "griffith|hershey|avery|genetic ?material",
+   "Genetic material experiments"
+  ],
+  [
+   [
+    5
+   ],
+   "genetic ?code|codon|reading ?frame|mutation|nonsense",
+   "Genetic code and mutation"
+  ],
+  [
+   [
+    5
+   ],
+   "hnrna|splicing|transcription|rna ?polymerase|promoter|central ?dogma|rna ?world",
+   "Transcription and RNA processing"
+  ],
+  [
+   [
+    5
+   ],
+   "translation|trna|protein ?synthesis|initiator",
+   "Translation and tRNA"
+  ],
+  [
+   [
+    5
+   ],
+   "structure|chargaff|nucleosome|chromatin|histone|packaging|phosphoester|polynucleotide|dna ?vs ?rna|nucleotide|base ?pairing",
+   "DNA and RNA structure and packaging"
+  ],
+  [
+   [
+    5
+   ],
+   ".",
+   "Other molecular inheritance items"
+  ],
+  [
+   [
+    6
+   ],
+   "human|hominid|chimpanzee|ancestor|skull",
+   "Human evolution"
+  ],
+  [
+   [
+    6
+   ],
+   "hardy",
+   "Hardy-Weinberg principle"
+  ],
+  [
+   [
+    6
+   ],
+   "melanism|natural ?selection|disruptive|antibiotic ?resistance",
+   "Natural selection and industrial melanism"
+  ],
+  [
+   [
+    6
+   ],
+   "miller|origin ?of ?life",
+   "Origin of life and Miller experiment"
+  ],
+  [
+   [
+    6
+   ],
+   "convergent|divergent|adaptive ?radiation|homolog|analog",
+   "Adaptive radiation, homology and convergent evolution"
+  ],
+  [
+   [
+    6
+   ],
+   "darwin|lamarck|mutation ?theory|use ?and ?disuse|finch",
+   "Theories of evolution"
+  ],
+  [
+   [
+    6
+   ],
+   "molecular|cytochrome|dna ?similarity|evolutionary ?tree|plant ?evolution|evolution ?sequence",
+   "Evidences and trees of evolution"
+  ],
+  [
+   [
+    6
+   ],
+   ".",
+   "Other evolution items"
+  ],
+  [
+   [
+    7
+   ],
+   "plasmodium|malaria",
+   "Malaria and Plasmodium"
+  ],
+  [
+   [
+    7
+   ],
+   "hiv|aids|elisa",
+   "HIV and AIDS"
+  ],
+  [
+   [
+    7
+   ],
+   "cancer|tumour|oncogen",
+   "Cancer"
+  ],
+  [
+   [
+    7
+   ],
+   "allerg|histamine|mast|autoimmune",
+   "Allergy and autoimmunity"
+  ],
+  [
+   [
+    7
+   ],
+   "lymphoid|malt|thymus|spleen|tonsil",
+   "Lymphoid organs"
+  ],
+  [
+   [
+    7
+   ],
+   "antibod|interferon|lymphocyte|humoral|cellmediated|immune ?response|graft|transplant|immune ?system|innate",
+   "Immune system, antibodies and lymphocytes"
+  ],
+  [
+   [
+    7
+   ],
+   "vaccin|passive|active|immunity|antitoxin|antivenom|colostrum",
+   "Vaccination and types of immunity"
+  ],
+  [
+   [
+    7
+   ],
+   "drug|alcohol|tobacco|nicotine|smok|cannab|cocaine|opioid|morphine|heroin|withdrawal|sports",
+   "Drug and alcohol abuse"
+  ],
+  [
+   [
+    7
+   ],
+   "filaria|ascari|amoeb|ringworm|pneumonia|typhoid|common|pathogen|bacterial|fungi|disease|incubation|good ?health",
+   "Common human diseases and pathogens"
+  ],
+  [
+   [
+    7
+   ],
+   ".",
+   "Other human health items"
+  ],
+  [
+   [
+    8
+   ],
+   "sewage|sludge|bod|flocs|aeration",
+   "Sewage treatment"
+  ],
+  [
+   [
+    8
+   ],
+   "biogas|methanobacterium",
+   "Biogas"
+  ],
+  [
+   [
+    8
+   ],
+   "biocontrol|baculovirus|trichoderma|organic ?farming",
+   "Biocontrol agents"
+  ],
+  [
+   [
+    8
+   ],
+   "biofertili|mycorrhiza|rhizobium|cyanobacteria|glomus",
+   "Biofertilisers"
+  ],
+  [
+   [
+    8
+   ],
+   "bioactive|penicillin|cyclosporin|monascus|statin",
+   "Microbial bioactive molecules"
+  ],
+  [
+   [
+    8
+   ],
+   "curd|lactic|cheese|alcohol|butyric|citric|enzyme|household|industrial|microbial ?products|drinks",
+   "Microbes in household and industrial products"
+  ],
+  [
+   [
+    8
+   ],
+   ".",
+   "Other microbes in human welfare items"
+  ],
+  [
+   [
+    9
+   ],
+   "pcr|taq",
+   "PCR"
+  ],
+  [
+   [
+    9
+   ],
+   "electrophoresis|elution|visualis|etbr",
+   "Gel electrophoresis"
+  ],
+  [
+   [
+    9
+   ],
+   "restriction|ecori|pst|bamhi|exonuclease|endonuclease|palindrome|ligase|sticky",
+   "Restriction enzymes and DNA ligase"
+  ],
+  [
+   [
+    9
+   ],
+   "bioreactor|stirredtank",
+   "Bioreactors"
+  ],
+  [
+   [
+    9
+   ],
+   "vector|plasmid|pbr322|selectable|insertional|origin ?of ?replication|\\bori\\b|marker",
+   "Cloning vectors and selectable markers"
+  ],
+  [
+   [
+    9
+   ],
+   "competent|microinjection|gene ?gun|direct ?gene|entry ?into",
+   "Competent cells and gene transfer"
+  ],
+  [
+   [
+    9
+   ],
+   "isolation|chitinase",
+   "Isolation of DNA"
+  ],
+  [
+   [
+    9
+   ],
+   "rdna|recombinant|biotech|tools|gene ?isolation|enzymes ?in",
+   "Steps of recombinant DNA technology"
+  ],
+  [
+   [
+    9
+   ],
+   ".",
+   "Other biotechnology principles items"
+  ],
+  [
+   [
+    10
+   ],
+   "micropropagation|meristem|protoplast|somatic ?hybrid|totipoten|tissue ?culture|pomato",
+   "Plant tissue culture and somatic hybridisation"
+  ],
+  [
+   [
+    10
+   ],
+   "\\bbt\\b|cry|corn ?borer|pest",
+   "Bt crops and Bt toxin"
+  ],
+  [
+   [
+    10
+   ],
+   "rna ?interference|rnai|nematode",
+   "RNA interference"
+  ],
+  [
+   [
+    10
+   ],
+   "transgenic|rosie",
+   "Transgenic animals"
+  ],
+  [
+   [
+    10
+   ],
+   "insulin",
+   "Recombinant insulin"
+  ],
+  [
+   [
+    10
+   ],
+   "gene ?therapy|\\bada\\b",
+   "Gene therapy and ADA deficiency"
+  ],
+  [
+   [
+    10
+   ],
+   "geac|biopiracy|patent|biosafety",
+   "GEAC, biopiracy and patents"
+  ],
+  [
+   [
+    10
+   ],
+   "golden ?rice|gm ?plant|agrobacterium|ti ?plasmid|green ?revolution|retrovirus",
+   "GM plants and vectors"
+  ],
+  [
+   [
+    10
+   ],
+   "diagnos|elisa|early ?disease",
+   "Molecular diagnosis"
+  ],
+  [
+   [
+    10
+   ],
+   ".",
+   "Other biotechnology applications items"
+  ],
+  [
+   [
+    11
+   ],
+   "growth|age ?pyramid|natality|mortality|density|attributes|asymptote|carrying|exponential|logistic",
+   "Population attributes and growth"
+  ],
+  [
+   [
+    11
+   ],
+   "mutualism|commensal|parasit|predat|competit|gause|connell|interaction|herbivor|ophrys|sexual ?deceit|coevolution|prickly ?pear",
+   "Species interactions"
+  ],
+  [
+   [
+    11
+   ],
+   "regulator|conformer|thermoreg|kangaroo|adaptation|tortoise",
+   "Organisms and their environment"
+  ],
+  [
+   [
+    11
+   ],
+   ".",
+   "Other organisms and populations items"
+  ],
+  [
+   [
+    12
+   ],
+   "pyramid",
+   "Ecological pyramids"
+  ],
+  [
+   [
+    12
+   ],
+   "productiv|standing ?crop|npp|gpp",
+   "Productivity and standing crop"
+  ],
+  [
+   [
+    12
+   ],
+   "decompos|humus|mineralis",
+   "Decomposition"
+  ],
+  [
+   [
+    12
+   ],
+   "food ?chain|food ?web|energy|grazing|detritus",
+   "Food chains and energy flow"
+  ],
+  [
+   [
+    12
+   ],
+   "pond|stratification|functional",
+   "Ecosystem structure and pond ecosystem"
+  ],
+  [
+   [
+    12
+   ],
+   ".",
+   "Other ecosystem items"
+  ],
+  [
+   [
+    13
+   ],
+   "latitud|tropics|amazon|megadiv|species ?diversity|diversity ?patterns|vertebrate",
+   "Latitudinal gradient and patterns of diversity"
+  ],
+  [
+   [
+    13
+   ],
+   "species ?area|speciesarea",
+   "Species-area relationship"
+  ],
+  [
+   [
+    13
+   ],
+   "tilman|stability|rivet|richness",
+   "Species richness and ecosystem stability"
+  ],
+  [
+   [
+    13
+   ],
+   "hotspot",
+   "Biodiversity hotspots"
+  ],
+  [
+   [
+    13
+   ],
+   "sacred|ex ?situ|conservation|iucn|red ?list",
+   "Conservation of biodiversity"
+  ],
+  [
+   [
+    13
+   ],
+   "loss|extinct|fragment|invasive|alien|exploitation|nile ?perch|coextinction",
+   "Causes of biodiversity loss"
+  ],
+  [
+   [
+    13
+   ],
+   "service|value|benefit|levels|pie ?chart|facts",
+   "Value and levels of biodiversity"
+  ],
+  [
+   [
+    13
+   ],
+   ".",
+   "Other biodiversity items"
+  ]
+ ]
+}

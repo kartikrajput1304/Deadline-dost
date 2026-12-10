@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICSI CSEET (Company Secretary entry) dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cseet-form1-formopens-20261116@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:ICSI CSEET (Company Secretary entry): form opens (Reported)
+DESCRIPTION:Feb 2027 session exam enrolment: 16 Nov – 15 Dec 2026 (late 
+ fee till 20 Dec)\; registration closed 31 Oct. Reported date: confirm on 
+ the official website. https://www.icsi.edu Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:cseet-form1-formcloses-20261215@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:ICSI CSEET (Company Secretary entry): form closes (Reported)
+DESCRIPTION:Feb 2027 session exam enrolment: 16 Nov – 15 Dec 2026 (late 
+ fee till 20 Dec)\; registration closed 31 Oct. Reported date: confirm on 
+ the official website. https://www.icsi.edu Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSI CSEET (Company Secretary entry): form closes (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSI CSEET (Company Secretary entry): form closes (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cseet-exam1-exam-20270201@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:ICSI CSEET (Company Secretary entry): exam (Reported)
+DESCRIPTION:Feb 2027 session: 1–4 Feb 2027\, offline\, one paper a day. 
+ Reported date: confirm on the official website. https://www.icsi.edu Via 
+ Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSI CSEET (Company Secretary entry): exam (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSI CSEET (Company Secretary entry): exam (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cseet-form2-formopens-20261101@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:ICSI CSEET (Company Secretary entry): form opens (Reported)
+DESCRIPTION:Jun 2027 session registration: 1 Nov 2026 – 28 Feb 2027 (the
+ n enrolment 16 Mar – 15 Apr 2027). Reported date: confirm on the offici
+ al website. https://www.icsi.edu Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:cseet-form2-formcloses-20270228@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:ICSI CSEET (Company Secretary entry): form closes (Reported)
+DESCRIPTION:Jun 2027 session registration: 1 Nov 2026 – 28 Feb 2027 (the
+ n enrolment 16 Mar – 15 Apr 2027). Reported date: confirm on the offici
+ al website. https://www.icsi.edu Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSI CSEET (Company Secretary entry): form closes (Reported)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSI CSEET (Company Secretary entry): form closes (Reported)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

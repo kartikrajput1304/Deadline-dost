@@ -1,0 +1,14 @@
+{
+ "id": "nest",
+ "name": "NEST",
+ "checked": "8 Dec 2026",
+ "domains": [
+  "nestexam.in"
+ ],
+ "page": "https://www.nestexam.in/",
+ "note": "Session 1 papers for 2021–2023, and the 2026 paper. 2024 and 2025 are left out until their marking scheme is confirmed. The 2026 paper has 240 marks (20 questions, +3/−1, per subject); earlier papers had 200. NEST counts your best 3 of the 4 sections.",
+ "skipYears": [
+  2024,
+  2025
+ ]
+}

@@ -1,0 +1,445 @@
+year	paper	source	q_no	subject	section	marks	neg	type	chapter	concept	gist	nature	flag
+2021	S1	image	1	Biology	Biology	2.5	1	MCQ1	B12-6	Homology vs analogy	Decide which claim about similarity in exons, introns and proteins of two species indicates divergent or convergent evolution	reasoning	
+2021	S1	image	2	Biology	Biology	2.5	1	MCQ1	B12-3	Mitochondrial inheritance	Male infertility from a sperm mitochondrial DNA deletion; choose the valid statement on assisted reproduction and inheritance	reasoning	
+2021	S1	image	3	Biology	Biology	2.5	1	MCQ1	B12-4	Gene interaction (epistasis)	Phenotype ratio in offspring of a dihybrid dog cross where one gene controls pigment type and another its deposition	numerical	
+2021	S1	image	4	Biology	Biology	2.5	1	MCQ1	X:Transport in Plants	Stomatal movement	Which ion or water movement by guard cells would keep stomata open for a fungal pathogen	conceptual	
+2021	S1	image	5	Biology	Biology	2.5	1	MCQ1	B11-8	Protein targeting to organelles	Count membranes crossed by proteins reaching mitochondrial matrix, ER lumen and nucleoplasm	reasoning	
+2021	S1	image	6	Biology	Biology	2.5	1	AR	B11-11	C3 vs C4 photosynthesis	Evaluate statements on how CO2, temperature and light affect photosynthesis rate in C3 and C4 plants	reasoning	
+2021	S1	image	7	Biology	Biology	2.5	1	MCQ1	B12-9	Restriction digestion mapping	Number of fragments when a linear DNA with given sequence is cut by one or two restriction enzymes	numerical	
+2021	S1	image	8	Biology	Biology	2.5	1	MATCH	B11-2	Bacterial temperature groups	Match bacterial growth-temperature classes with their characteristic features	recall	
+2021	S1	image	9	Biology	Biology	2.5	1	MCQ1	X:Bacterial Growth	Bacterial growth curve	Why optical density stays constant in death phase while viable colony counts fall	reasoning	
+2021	S1	image	10	Biology	Biology	2.5	1	MCQ1	B12-7	Tetanus immunisation	Choose the injection that gives immediate protection once tetanus symptoms appear	recall	
+2021	S1	image	11	Biology	Biology	2.5	1	MCQ1	B11-9	Enzyme kinetics Km and Vmax	Choose the best enzyme at a fixed substrate level from a table of Km and Vmax values	numerical	
+2021	S1	image	12	Biology	Biology	2.5	1	MATCH	B11-14	Gas exchange in breath holding	Match graph lines of blood gas partial pressures with hyperventilated and normal states	diagram/graph	
+2021	S1	image	13	Biology	Biology	4	0	MCQM	B12-4	Pedigree analysis	Decide inheritance mode and genotypes of members from a given pedigree	reasoning	
+2021	S1	image	14	Biology	Biology	4	0	MCQM	B11-10	DNA damage in cell types	Interpret damage-marker foci in stem, normal and cancer cell nuclei	reasoning	
+2021	S1	image	15	Biology	Biology	4	0	MCQM	B12-5	Lac operon	Interpret mRNA and enzyme profiles of lac operon mutant strains after inducer addition	diagram/graph	
+2021	S1	image	16	Biology	Biology	4	0	MCQM	B12-11	Species interactions	Infer direct and indirect effects among ants, scale insects, a fungal parasite and coffee rust	reasoning	
+2021	S1	image	17	Biology	Biology	4	0	MCQM	B12-10	Southern blotting diagnosis	Read a Southern blot to find who carries a repeat-contraction dominant disease allele	diagram/graph	
+2021	S1	image	1	Chemistry	Chemistry	2.5	1	MCQ1	X:p-Block Elements	Oxoacids of sulphur	Pick the correct statement about structure, basicity and preparation of peroxodisulphuric acid	recall	
+2021	S1	image	2	Chemistry	Chemistry	2.5	1	MCQ1	C11-4	VSEPR shapes	Shapes around Xe and Sb in the adduct formed between XeF4 and SbF5	conceptual	
+2021	S1	image	3	Chemistry	Chemistry	2.5	1	MCQ1	C12-1	Colligative properties of associating solute	Expression for association number from boiling elevation and freezing depression with partial dissociation	numerical	
+2021	S1	image	4	Chemistry	Chemistry	2.5	1	MCQ1	C12-5	Hybridisation in complexes	Hybridisation of aluminium in its hexa-aqua ion	conceptual	
+2021	S1	image	5	Chemistry	Chemistry	2.5	1	MCQ1	X:States of Matter	van der Waals constants	Statements on fullerene size and volume deduced from its van der Waals constant b	numerical	
+2021	S1	image	6	Chemistry	Chemistry	2.5	1	MCQ1	C12-8	Reduction and Cannizzaro-type reactions	Reagent that converts an aromatic dialdehyde into a hydroxymethyl benzoate salt	recall	
+2021	S1	image	7	Chemistry	Chemistry	2.5	1	MCQ1	C12-10	Carbohydrate drug naming	Correct name of the deoxy-sugar used as an antiviral drug	recall	
+2021	S1	image	8	Chemistry	Chemistry	2.5	1	MCQ1	X:Surface Chemistry	Soap in solution	Orientation of soap anions at the surface of a dilute aqueous soap solution	conceptual	
+2021	S1	image	9	Chemistry	Chemistry	2.5	1	MCQ1	C11-2	Bohr model	First excited state energy of deuterium relative to hydrogen ground state energy	conceptual	
+2021	S1	image	10	Chemistry	Chemistry	2.5	1	MCQ1	C12-4	Spin-only magnetic moment	Order first-row transition metal ions by spin-only magnetic moment	numerical	
+2021	S1	image	11	Chemistry	Chemistry	2.5	1	MCQ1	C11-9	Friedel-Crafts alkylation	Main product when a mixture of xylenes is methylated with AlCl3	reasoning	
+2021	S1	image	12	Chemistry	Chemistry	2.5	1	MCQ1	C12-6	SN1 and SN2 stereochemistry	Net specific rotation after hydrolysis giving enantiomers at unequal rates	numerical	
+2021	S1	image	13	Chemistry	Chemistry	4	0	MCQM	C11-4	Molecular orbital theory	Statements on molecular orbitals formed from 2s and 2p atomic orbitals	conceptual	
+2021	S1	image	14	Chemistry	Chemistry	4	0	MCQM	X:States of Matter	Vapour pressure of water	Compare water vapour pressure and total pressure with and without air in a closed vessel	reasoning	
+2021	S1	image	15	Chemistry	Chemistry	4	0	MCQM	C12-7	Chromic acid oxidation mechanism	Oxidation states and roles of species in oxidation of isopropanol by Cr(VI)	reasoning	
+2021	S1	image	16	Chemistry	Chemistry	4	0	MCQM	C11-9	Electrophilic addition of bromine water	Intermediate, major product and isomer count in bromine-water addition to propene	conceptual	
+2021	S1	image	17	Chemistry	Chemistry	4	0	MCQM	C12-3	First order kinetics from graphs	Statements from rate vs time and ln rate plots including fraction left and initial concentration	numerical	
+2021	S1	image	1	Mathematics	Mathematics	2.5	1	MCQ1	M12-7	Limit of a sum	Limit of an averaged sum of f and its derivative evaluated from endpoint values	numerical	
+2021	S1	image	2	Mathematics	Mathematics	2.5	1	MCQ1	X:Number Theory	Prime factor chains	Longest row of numbered cards where neighbours share a prime factor	reasoning	
+2021	S1	image	3	Mathematics	Mathematics	2.5	1	MCQ1	M11-4	Cube roots of unity	Evaluate a power expression involving a high power of the cube root of unity	numerical	
+2021	S1	image	4	Mathematics	Mathematics	2.5	1	MCQ1	M11-1	Set reasoning	Find the two least popular hobbies from stated preferences of five friends	reasoning	
+2021	S1	image	5	Mathematics	Mathematics	2.5	1	MCQ1	X:Number Theory	GCD as perfect square	Count values of k up to a bound for which a gcd is a perfect square	numerical	
+2021	S1	image	6	Mathematics	Mathematics	2.5	1	MCQ1	M11-8	Summation by parts	Rewrite a sum of products of two sequences using partial sums	reasoning	
+2021	S1	image	7	Mathematics	Mathematics	2.5	1	MCQ1	M11-3	Trigonometric equation roots	Number of roots of an equation mixing x and cos x in an interval	reasoning	
+2021	S1	image	8	Mathematics	Mathematics	2.5	1	MCQ1	X:Inequalities	Logarithm relation	Find a given b = 9 from a weighted sum of logarithms equal to a constant	numerical	
+2021	S1	image	9	Mathematics	Mathematics	2.5	1	MCQ1	M11-3	Trigonometric equation roots	Value of a sine expression from two roots of a cos and sin linear combination	numerical	question ignored for all candidates per paper (discrepancy)
+2021	S1	image	10	Mathematics	Mathematics	2.5	1	MCQ1	M11-10	Parabola and orthocentre	Least distance from origin to the orthocentre of a triangle formed by a moving parabola point	numerical	
+2021	S1	image	11	Mathematics	Mathematics	2.5	1	MCQ1	M11-6	Counting numbers with repeat condition	Count 6-digit numbers over five digits where every used digit appears at least twice	numerical	
+2021	S1	image	12	Mathematics	Mathematics	2.5	1	MCQ1	M11-14	Probability of progression	Chance that three numbers chosen from 1 to 5 in order form an arithmetic progression	numerical	
+2021	S1	image	13	Mathematics	Mathematics	4	0	MCQM	X:Functions and Convexity	Convex-type functions	Which combinations of two chord-above-graph functions keep the property	reasoning	
+2021	S1	image	14	Mathematics	Mathematics	4	0	MCQM	M11-4	Complex number sets	Properties of solutions of an equation involving z squared and modulus	reasoning	
+2021	S1	image	15	Mathematics	Mathematics	4	0	MCQM	X:Number Theory	Mobius function	Properties of the Mobius function for products of coprime and non-coprime integers	reasoning	
+2021	S1	image	16	Mathematics	Mathematics	4	0	MCQM	M11-3	Domain and range of trig ratio	Domain, sign and bounds of a function built from sine and cosine	reasoning	
+2021	S1	image	17	Mathematics	Mathematics	4	0	MCQM	M12-9	Differential equation solutions	Statements on solutions of a first-order ODE with initial conditions	reasoning	
+2021	S1	image	1	Physics	Physics	2.5	1	MCQ1	P11-10	Newton cooling and radiation	Time to cool from T0 to T0/3 given time to reach T0/2 in vacuum	numerical	
+2021	S1	image	2	Physics	Physics	2.5	1	MCQ1	P11-10	Calorimetry	Equilibrium temperature of water and ice of equal masses	numerical	
+2021	S1	image	3	Physics	Physics	2.5	1	MCQ1	P11-6	Rolling motion	Order solid and hollow bodies by time to reach the bottom of an incline	conceptual	
+2021	S1	image	4	Physics	Physics	2.5	1	MCQ1	P12-3	Resistance of drawn wire	Change in resistance and current when a wire is drawn to double length	numerical	
+2021	S1	image	5	Physics	Physics	2.5	1	MCQ1	P11-5	Elastic collisions of stacked balls	Rebound height factors for balls dropped one atop another	numerical	
+2021	S1	image	6	Physics	Physics	2.5	1	MCQ1	P12-11	Photoelectric effect	Planck constant from stopping energies at two wavelengths	numerical	
+2021	S1	image	7	Physics	Physics	2.5	1	MCQ1	P12-9	Magnifying glass	Focal length of a loupe from angular magnification and near point	numerical	
+2021	S1	image	8	Physics	Physics	2.5	1	MCQ1	X:Mathematical Modelling	Epidemic growth curve	Pick the sketch matching a logistic-type growth formula	diagram/graph	
+2021	S1	image	9	Physics	Physics	2.5	1	MCQ1	P12-2	Coaxial cylinders	Potential between two cylindrical shells around a charged line	numerical	
+2021	S1	image	10	Physics	Physics	2.5	1	MCQ1	P12-10	Polarisation of light	Polarisation direction after a lens and mirror combination	reasoning	
+2021	S1	image	11	Physics	Physics	2.5	1	MCQ1	P12-12	Bohr model	Ground state radius of an atom with three electrons on one orbit	numerical	
+2021	S1	image	12	Physics	Physics	2.5	1	MCQ1	P11-9	Atmospheric pressure variation	Percentage drop of oxygen at 1 km height using isothermal atmosphere	numerical	
+2021	S1	image	13	Physics	Physics	4	0	MCQM	P11-11	Thermodynamics of lungs	Work and heat in breathing modelled by a pressure-volume relation	numerical	
+2021	S1	image	14	Physics	Physics	4	0	MCQM	P12-6	Mutual inductance	Statements on mutual inductance of a coil near a long straight wire	numerical	
+2021	S1	image	15	Physics	Physics	4	0	MCQM	P11-5	Potential energy and motion	Which potentials let a particle reach given positions or slow down	reasoning	
+2021	S1	image	16	Physics	Physics	4	0	MCQM	P12-13	Gamma ray attenuation	Statements on flux, intensity and attenuation of gamma rays in tissue	numerical	
+2021	S1	image	17	Physics	Physics	4	0	MCQM	P12-11	Electron double slit	Statements on de Broglie wavelength and fringe width for 150 eV electrons	numerical	
+2022	S1	image	1	Biology	Biology	2.5	1	MCQ1	B11-15	Circulatory systems	Identify the organism from a schematic of its circulation	recall	
+2022	S1	image	2	Biology	Biology	2.5	1	MCQ1	B11-9	Spectrophotometry of biomolecules	Match absorption maxima to nucleic acid, chlorophyll and anthocyanin samples	reasoning	
+2022	S1	image	3	Biology	Biology	2.5	1	MCQ1	B11-10	Cell cycle and ploidy	Cell-cycle stage a drug inducing polyploidy should target	conceptual	
+2022	S1	image	4	Biology	Biology	2.5	1	MCQ1	B11-2	Photosynthetic bacteria	Identify organism from sulphur-based anoxygenic photosynthesis features	recall	
+2022	S1	image	5	Biology	Biology	2.5	1	MCQ1	B12-5	Transcription	Derive mRNA sequence from a gene with promoter and terminator orientation	reasoning	
+2022	S1	image	6	Biology	Biology	2.5	1	MCQ1	B12-12	Net primary productivity	Match productivity histogram bars to ecosystem types	diagram/graph	
+2022	S1	image	7	Biology	Biology	2.5	1	MCQ1	B12-6	Cladogram interpretation	Identify the valid character assignment on a chordate cladogram	reasoning	
+2022	S1	image	8	Biology	Biology	2.5	1	MCQ1	B11-9	Enzyme catalysis and equilibrium	Product amount at equilibrium in an enzyme-catalysed reaction	numerical	
+2022	S1	image	9	Biology	Biology	2.5	1	MCQ1	X:Animal Behaviour	Sexual selection experiment	Interpret mating times of birds with manipulated tail length	diagram/graph	
+2022	S1	image	10	Biology	Biology	2.5	1	MATCH	B11-13	Plant hormones	Match plant hormones to their physiological responses	recall	
+2022	S1	image	11	Biology	Biology	2.5	1	AR	B11-11	Light reactions of photosynthesis	Choose the correct combination of statements on thylakoid membranes	conceptual	
+2022	S1	image	12	Biology	Biology	2.5	1	MCQ1	B12-6	Hardy-Weinberg equilibrium	Heterozygote and allele frequencies from recessive phenotype frequency	numerical	
+2022	S1	image	13	Biology	Biology	4	0	MCQM	B12-6	Adaptive radiation and selection	Interpret a frog evolution scenario for radiation, convergence and selection modes	reasoning	
+2022	S1	image	14	Biology	Biology	4	0	MCQM	B12-4	Gene interaction (epistasis)	Expected colour ratios for crosses involving a two-gene complementary system	numerical	
+2022	S1	image	15	Biology	Biology	4	0	MCQM	B11-14	Mechanics of breathing	Which events occur during inhalation	recall	
+2022	S1	image	16	Biology	Biology	4	0	MCQM	B12-9	Cloning vector selection	Antibiotic order to select bacteria carrying the inserted gene	reasoning	
+2022	S1	image	17	Biology	Biology	4	0	MCQM	B12-4	Pedigree analysis	Pick the pedigree consistent with X-linked dominant inheritance	diagram/graph	
+2022	S1	image	18	Chemistry	Chemistry	2.5	1	MCQ1	C11-6	pH of mixtures	pH after mixing acid and base solutions of given volumes	numerical	
+2022	S1	image	19	Chemistry	Chemistry	2.5	1	MCQ1	C12-10	Polysaccharides	Polysaccharide used for energy storage in animals	recall	
+2022	S1	image	20	Chemistry	Chemistry	2.5	1	MCQ1	X:Solid State	Point defects	Correct statement about Frenkel defect	recall	
+2022	S1	image	21	Chemistry	Chemistry	2.5	1	MCQ1	C11-2	Orbital angular momentum	Compare orbital angular momentum of outermost electron in lithium and boron	conceptual	
+2022	S1	image	22	Chemistry	Chemistry	2.5	1	MCQ1	C12-5	Spin-only magnetic moment	Magnetic moment of an iron(III) chloro complex	numerical	
+2022	S1	image	23	Chemistry	Chemistry	2.5	1	MCQ1	C12-9	Hinsberg test	Identify the amine reacting with benzenesulphonyl chloride in a 1:1 ratio	reasoning	
+2022	S1	image	24	Chemistry	Chemistry	2.5	1	MCQ1	C12-6	Reactivity of alkyl halides	Why a cyclic tertiary halide does not hydrolyse with aqueous alkali	conceptual	
+2022	S1	image	25	Chemistry	Chemistry	2.5	1	MCQ1	C11-8	Kjeldahl method	Ammonia liberated from a given mass of an organic compound	numerical	
+2022	S1	image	26	Chemistry	Chemistry	2.5	1	MCQ1	C11-5	Free energy and spontaneity	Statements on delta G and standard delta G for melting and a reaction	conceptual	
+2022	S1	image	27	Chemistry	Chemistry	2.5	1	MCQ1	C11-6	Le Chatelier principle	Effect of dilution, temperature and added reactant on equilibrium quantities	conceptual	
+2022	S1	image	28	Chemistry	Chemistry	2.5	1	MCQ1	C11-5	Ideal gas thermodynamics	Statements on entropy for reversible, adiabatic and isothermal expansion	conceptual	
+2022	S1	image	29	Chemistry	Chemistry	2.5	1	MCQ1	C12-3	Kinetics from rate fall time	Deduce order, half-life and units from time for rate to fall to 90 percent	reasoning	
+2022	S1	image	30	Chemistry	Chemistry	4	0	MCQM	C12-5	Manganese chloro complexes	Statements on symmetry, hybridisation, d-d transitions and magnetism of two Mn complexes	conceptual	
+2022	S1	image	31	Chemistry	Chemistry	4	0	MCQM	C12-7	Alcohol reaction sequence	Statements on products of Grignard addition, Lucas test, dehydration and hydrogenation	reasoning	
+2022	S1	image	32	Chemistry	Chemistry	4	0	MCQM	C12-9	Basicity of amines	Statements on aqueous basicity of methyl and ethyl amines compared with aniline	conceptual	
+2022	S1	image	33	Chemistry	Chemistry	4	0	MCQM	C11-4	Atomic and molecular orbitals	Statements on LCAO, hybridisation and pi bond formation	conceptual	
+2022	S1	image	34	Chemistry	Chemistry	4	0	MCQM	C11-5	Thermodynamic cyclic process plots	Which temperature-volume style plots match a given pressure-density cycle	diagram/graph	
+2022	S1	image	35	Mathematics	Mathematics	2.5	1	MCQ1	X:Real Numbers	Perimeter to diameter ratio	Nature of the ratio of circumference to diameter of a circle	conceptual	
+2022	S1	image	36	Mathematics	Mathematics	2.5	1	MCQ1	M11-4	Roots of quadratic	Sum of reciprocals of roots of a given quadratic	numerical	
+2022	S1	image	37	Mathematics	Mathematics	2.5	1	MCQ1	M12-13	Bayes theorem	Probability that a randomly chosen girl came from class XI	numerical	
+2022	S1	image	38	Mathematics	Mathematics	2.5	1	MCQ1	M11-3	Sum of cosines	Evaluate a sum of cosines of equally spaced multiples of an angle	numerical	
+2022	S1	image	39	Mathematics	Mathematics	2.5	1	MCQ1	M11-3	Trigonometric equation roots	Number of solutions of an equation involving x and sine of x	reasoning	
+2022	S1	image	40	Mathematics	Mathematics	2.5	1	MCQ1	M12-5	Functional relation and continuity	Value of a continuous function at 0 from a given relation	numerical	
+2022	S1	image	41	Mathematics	Mathematics	2.5	1	MCQ1	X:Number Theory	Integer solutions	Count natural number pairs satisfying a difference of squares equal to 2022	numerical	
+2022	S1	image	42	Mathematics	Mathematics	2.5	1	MCQ1	X:Inequalities	Minimum of linear expression	Minimum of a linear combination of nonnegative numbers under a quadratic constraint	numerical	
+2022	S1	image	43	Mathematics	Mathematics	2.5	1	MCQ1	M11-4	Intersection of root sets	Number of common complex roots of two polynomial equations	numerical	
+2022	S1	image	44	Mathematics	Mathematics	2.5	1	MCQ1	X:Mensuration	Cone and liquid height	Liquid height when a half-filled conical bottle is inverted	numerical	
+2022	S1	image	45	Mathematics	Mathematics	2.5	1	MCQ1	M11-1	Set identities	Which set identity holds for given distinct sets	reasoning	
+2022	S1	image	46	Mathematics	Mathematics	2.5	1	MCQ1	M11-6	Arrangements of letters	Arrangements of a word with repeated letters where two given letters stay together	numerical	
+2022	S1	image	47	Mathematics	Mathematics	4	0	MCQM	M12-5	Function with inequality condition	Statements on boundedness and differentiability of a function satisfying an inequality	reasoning	
+2022	S1	image	48	Mathematics	Mathematics	4	0	MCQM	M12-3	Matrix powers	Consequences for a 3x3 matrix when two different powers are equal	reasoning	
+2022	S1	image	49	Mathematics	Mathematics	4	0	MCQM	X:Number Theory	Prime valuation function	Properties of a function built from the p-adic valuation	reasoning	
+2022	S1	image	50	Mathematics	Mathematics	4	0	MCQM	M12-10	Vector triple product	Statements about the set of vectors from a triple product with fixed vectors	reasoning	
+2022	S1	image	51	Mathematics	Mathematics	4	0	MCQM	M11-4	Complex numbers and triangles	Conclusions from a relation among three distinct complex numbers	reasoning	
+2022	S1	image	52	Physics	Physics	2.5	1	MCQ1	P12-1	Charge and mass	Which property is shared by electric charge and mass	conceptual	
+2022	S1	image	53	Physics	Physics	2.5	1	MCQ1	P11-1	Dimensional analysis	Pick the wrong dimension of a physical quantity	recall	
+2022	S1	image	54	Physics	Physics	2.5	1	MCQ1	P11-9	Sinking cylinder	Speed of a dense cylinder released in water at a given moment	numerical	
+2022	S1	image	55	Physics	Physics	2.5	1	MCQ1	P11-12	Vacuum pumping	Time to pump a vessel to lower pressure at fixed pumping speed	numerical	
+2022	S1	image	56	Physics	Physics	2.5	1	MCQ1	P11-10	Heat radiation balance	Dependence of planet temperature on star and orbit parameters	reasoning	
+2022	S1	image	57	Physics	Physics	2.5	1	MCQ1	P11-4	Motion with drag	Time to reach half terminal speed under constant force and linear drag	numerical	
+2022	S1	image	58	Physics	Physics	2.5	1	MCQ1	P11-1	Measurement uncertainty	Standard deviation of uniformly distributed length measurements	numerical	
+2022	S1	image	59	Physics	Physics	2.5	1	MCQ1	P12-8	Electromagnetic wave polarisation	Find a component so polarisation is perpendicular to propagation	numerical	
+2022	S1	image	60	Physics	Physics	2.5	1	MCQ1	P12-2	Potential of point charges	Potential at a point from three point charges in a plane	numerical	
+2022	S1	image	61	Physics	Physics	2.5	1	MCQ1	P12-12	Bohr model	Scaling of angular momentum if energy is proportional to n	reasoning	
+2022	S1	image	62	Physics	Physics	2.5	1	MCQ1	P12-13	Radioactive decay	Half-life from detector counts in successive intervals	numerical	
+2022	S1	image	63	Physics	Physics	2.5	1	MCQ1	P11-14	Doppler effect with echoes	Which frequency is not detected from echoes off two walls	numerical	
+2022	S1	image	64	Physics	Physics	4	0	MCQM	P11-6	Rolling motion	Radius and velocities of rim points of a rolling wheel	numerical	
+2022	S1	image	65	Physics	Physics	4	0	MCQM	P12-14	p-n junction field	Electric field and its profile in an unbiased silicon junction	numerical	
+2022	S1	image	66	Physics	Physics	4	0	MCQM	P11-12	Adiabatic processes of gas	Changes in temperature, sound speed, collision frequency and mean free path	numerical	
+2022	S1	image	67	Physics	Physics	4	0	MCQM	P12-1	Oscillating charge cloud	Frequency and force for a displaced uniform electron cloud around a nucleus	reasoning	
+2022	S1	image	68	Physics	Physics	4	0	MCQM	P11-9	Rotating liquid mirror	Focal length and curvature of the surface of a rotating liquid	numerical	
+2023	S1	image	1	Biology	Biology	2.5	1	MCQ1	B12-6	Cladogram interpretation	Pick the consistent statement mapping features onto a vertebrate cladogram	reasoning	
+2023	S1	image	2	Biology	Biology	2.5	1	MCQ1	B12-5	Nucleic acid duplex stability	Melting temperature of an RNA duplex compared with the same DNA duplex	conceptual	
+2023	S1	image	3	Biology	Biology	2.5	1	MCQ1	B11-9	Ion-exchange chromatography	Choose resin and pH so only one of two proteins stays bound	reasoning	
+2023	S1	image	4	Biology	Biology	2.5	1	MCQ1	B11-2	Bacterial endospores	Why dormant endospores avoid accumulating mutations	conceptual	
+2023	S1	image	5	Biology	Biology	2.5	1	MCQ1	B11-12	Cyanide and membrane potential	Interpret membrane potential graph of epicotyl treated with cyanide	diagram/graph	
+2023	S1	image	6	Biology	Biology	2.5	1	MCQ1	B12-4	Pedigree analysis	Decide the inheritance pattern from a pedigree	diagram/graph	
+2023	S1	image	7	Biology	Biology	2.5	1	MCQ1	B12-6	Hardy-Weinberg equilibrium	Whether a three-allele locus population is in equilibrium	conceptual	
+2023	S1	image	8	Biology	Biology	2.5	1	MCQ1	B12-6	Mendel laws	Why Mendelian inheritance was needed for the theory of natural selection	conceptual	
+2023	S1	image	9	Biology	Biology	2.5	1	MCQ1	B12-11	Species interactions	Interpret removal experiment among crabs, green algae and red algae	diagram/graph	
+2023	S1	image	10	Biology	Biology	2.5	1	MCQ1	B11-12	ATP synthase calculation	Minimum number of ATP synthase molecules needed for one cell division	numerical	
+2023	S1	image	11	Biology	Biology	2.5	1	MCQ1	B11-8	Membrane permeability	Rank solutes by diffusion across a plain lipid bilayer	recall	
+2023	S1	image	12	Biology	Biology	2.5	1	MCQ1	B12-7	Monoclonal antibody cross-reactivity	Infer epitope conservation from neutralisation of several viruses	reasoning	
+2023	S1	image	13	Biology	Biology	4	0	MCQM	B11-15	Haemoglobin oxygen curve	Interpret oxygen binding of a dimeric haemoglobin variant	diagram/graph	
+2023	S1	image	14	Biology	Biology	4	0	MCQM	B12-7	Antibiotic resistance	Possible causes of resistance in a hospital-acquired bacterium	conceptual	
+2023	S1	image	15	Biology	Biology	4	0	MCQM	X:Flower Development	ABC model of flower	Match floral mutants lacking A, B or C genes to resulting whorl patterns	reasoning	
+2023	S1	image	16	Biology	Biology	4	0	MCQM	B12-5	Auxotrophs by replica plating	Identify prototrophic and auxotrophic strains from growth on supplemented plates	reasoning	
+2023	S1	image	17	Biology	Biology	4	0	MCQM	B12-12	Energy and biomass pyramids	Choose valid statements on pyramids for different ecosystems	diagram/graph	
+2023	S1	image	18	Chemistry	Chemistry	2.5	1	MCQ1	X:p-Block Elements	Oxoacids of phosphorus	Number of P-OH groups in pyrophosphoric and pyrophosphorous acids	recall	
+2023	S1	image	19	Chemistry	Chemistry	2.5	1	MCQ1	C11-4	VSEPR shapes	Pair of species having the same molecular shape	recall	
+2023	S1	image	20	Chemistry	Chemistry	2.5	1	MCQ1	X:p-Block Elements	Boron compounds	Statement about products from boron fluoride, hydride and ammonia reactions	reasoning	
+2023	S1	image	21	Chemistry	Chemistry	2.5	1	MCQ1	C11-3	Ionisation energy trend	Pick the graph of third ionisation energy across lanthanoids	diagram/graph	
+2023	S1	image	22	Chemistry	Chemistry	2.5	1	MCQ1	C11-2	Helium atom energy	Ground state energy of helium using hydrogen energy and electron repulsion term	numerical	
+2023	S1	image	23	Chemistry	Chemistry	2.5	1	MCQ1	X:Solid State	Cubic crystal structures	Void space and atoms per cell for simple cubic, bcc and fcc	numerical	
+2023	S1	image	24	Chemistry	Chemistry	2.5	1	MCQ1	C11-5	Ideal gas thermodynamics	Expressions for energy, enthalpy and entropy change of an ideal gas	numerical	
+2023	S1	image	25	Chemistry	Chemistry	2.5	1	MCQ1	C12-1	Boiling point elevation	Elevation for a mixture of two partially ionised weak acids	numerical	
+2023	S1	image	26	Chemistry	Chemistry	2.5	1	MCQ1	C12-7	Alcohol to alkyl chloride	Stereochemistry and mechanism when a chiral alcohol reacts with HCl	reasoning	
+2023	S1	image	27	Chemistry	Chemistry	2.5	1	MCQ1	C12-6	Grignard reactions	Hydrocarbon product from a Grignard reagent reacting with a compound with N-H	reasoning	
+2023	S1	image	28	Chemistry	Chemistry	2.5	1	MCQ1	C11-8	Resonance structures	Which drawn pairs are resonance structures	conceptual	
+2023	S1	image	29	Chemistry	Chemistry	2.5	1	MCQ1	C11-9	Friedel-Crafts alkylation	Major product of an AlCl3 mediated alkylation or acylation	reasoning	
+2023	S1	image	30	Chemistry	Chemistry	4	0	MCQM	X:s-Block Elements	Alkali metal oxides	Statements on stability, superoxide formation and use of potassium superoxide	conceptual	
+2023	S1	image	31	Chemistry	Chemistry	4	0	MCQM	C12-5	Crystal field theory	Statements on pairing energy and stability of Mn complexes with strong and weak ligands	conceptual	
+2023	S1	image	32	Chemistry	Chemistry	4	0	MCQM	C11-4	Bonding in HeH species	Statements on stability, bond length and dipole of HeH ions	conceptual	
+2023	S1	image	33	Chemistry	Chemistry	4	0	MCQM	C12-3	Sucrose inversion kinetics	Half-life, rate constant and mass hydrolysed from polarimeter rotations	numerical	
+2023	S1	image	34	Chemistry	Chemistry	4	0	MCQM	C12-8	Hydride transfer mechanism	Statements on a reaction mechanism with concentrated base and hydride transfer	reasoning	
+2023	S1	image	35	Mathematics	Mathematics	2.5	1	MCQ1	M12-6	Monotonicity from derivative	Whether a function or its modulus increases given a derivative condition	reasoning	
+2023	S1	image	36	Mathematics	Mathematics	2.5	1	MCQ1	M12-6	Number of real roots	Count real roots of a given function	reasoning	
+2023	S1	image	37	Mathematics	Mathematics	2.5	1	MCQ1	M11-14	Probability with biased die	Probability that the sum of two throws of a biased die is even	numerical	
+2023	S1	image	38	Mathematics	Mathematics	2.5	1	MCQ1	M12-5	Discontinuities of sign function	Count discontinuities of a function involving the sign function	numerical	
+2023	S1	image	39	Mathematics	Mathematics	2.5	1	MCQ1	M11-6	Counting digit sums	Count three-digit numbers containing zero with digit sum 10	numerical	
+2023	S1	image	40	Mathematics	Mathematics	2.5	1	MCQ1	M11-10	Parabola chord	Height of a horizontal line cutting a chord of length 8 on a parabola	numerical	
+2023	S1	image	41	Mathematics	Mathematics	2.5	1	MCQ1	M12-7	Limit of a sum	Limit of a series expressed as a Riemann sum	numerical	
+2023	S1	image	42	Mathematics	Mathematics	2.5	1	MCQ1	M12-3	Matrix powers	Sum of identity and powers of a 3x3 matrix built from a complex root of unity	numerical	
+2023	S1	image	43	Mathematics	Mathematics	2.5	1	MCQ1	M11-10	Intersecting parabolas	Slope of line through intersection points of two parabolas	numerical	
+2023	S1	image	44	Mathematics	Mathematics	2.5	1	MCQ1	X:Plane Geometry	Triangle lengths	Length of a segment from points on sides and a midpoint in a triangle	numerical	
+2023	S1	image	45	Mathematics	Mathematics	2.5	1	MCQ1	M12-7	Functional equation and integral	Derivative at a point of an integral function defined by a functional relation	numerical	
+2023	S1	image	46	Mathematics	Mathematics	2.5	1	MCQ1	M11-6	Triangles in a regular polygon	Count obtuse-angled triangles from vertices of a regular polygon	numerical	
+2023	S1	image	47	Mathematics	Mathematics	4	0	MCQM	M12-3	Matrix products	Consequences of AB equal to AC for 3x3 matrices	reasoning	
+2023	S1	image	48	Mathematics	Mathematics	4	0	MCQM	M12-1	Injective and surjective maps	Statements on composition of functions being injective or surjective	reasoning	
+2023	S1	image	49	Mathematics	Mathematics	4	0	MCQM	M12-6	Mean value theorem	Statements on a function with a given derivative on a disconnected domain	reasoning	
+2023	S1	image	50	Mathematics	Mathematics	4	0	MCQM	M11-10	Triangle on a parabola	Statements on isosceles and equilateral triangles with vertex at origin on a parabola	numerical	
+2023	S1	image	51	Mathematics	Mathematics	4	0	MCQM	M12-5	Polynomial of a continuous function	Statements on a continuous function satisfying a degree four polynomial identity	reasoning	
+2023	S1	image	52	Physics	Physics	2.5	1	MCQ1	P11-6	Angular momentum conservation	How angular speed changes when a rotating shell empties by dripping	reasoning	
+2023	S1	image	53	Physics	Physics	2.5	1	MCQ1	P11-7	Gravity and orbits	Scaling of separation at which gravitational forces on test masses are equal	reasoning	
+2023	S1	image	54	Physics	Physics	2.5	1	MCQ1	P11-10	Wien law and Joule heating	Exponent from dominant wavelength of a current-heated rod	numerical	
+2023	S1	image	55	Physics	Physics	2.5	1	MCQ1	P11-11	P-V-T processes of ideal gas	Identify which gas processes match a given one on the diagrams	diagram/graph	
+2023	S1	image	56	Physics	Physics	2.5	1	MCQ1	P12-11	de Broglie wavelength	Wavelength of a helium ion accelerated through a different potential	numerical	
+2023	S1	image	57	Physics	Physics	2.5	1	MCQ1	P12-12	Bohr model	New Bohr radius when electron and proton masses double	conceptual	
+2023	S1	image	58	Physics	Physics	2.5	1	MCQ1	P12-13	Radioactive decay	Time when two samples with different half-lives differ by a given ratio	numerical	
+2023	S1	image	59	Physics	Physics	2.5	1	MCQ1	P12-6	Expanding ring in magnetic field	Exponent in magnetic moment of a conducting ring expanding in a field	numerical	
+2023	S1	image	60	Physics	Physics	2.5	1	MCQ1	P12-4	Force from straight current	Force on a horizontal wire from a long vertical current-carrying wire	numerical	
+2023	S1	image	61	Physics	Physics	2.5	1	MCQ1	P12-9	Lens and numerical aperture	Statements on numerical aperture and critical angle of plastic lenses	numerical	
+2023	S1	image	62	Physics	Physics	2.5	1	MCQ1	P11-14	Elastic wave dispersion	Linear density of a wire from its frequency-wavevector relation	numerical	
+2023	S1	image	63	Physics	Physics	2.5	1	MCQ1	P11-14	Resonance of water filling bucket	Pick the graph of dominant sound frequency against time	diagram/graph	
+2023	S1	image	64	Physics	Physics	4	0	MCQM	P11-8	Strain in train couplings	Strain, stress differences and block limit in an accelerating train	numerical	
+2023	S1	image	65	Physics	Physics	4	0	MCQM	P11-7	Gravity and orbits	Dependence of fall time on masses and constants for the two forces	reasoning	
+2023	S1	image	66	Physics	Physics	4	0	MCQM	P11-11	Ideal gas thermodynamics	Statements on adiabatic work, isobaric enthalpy, potential energy and isothermal entropy	conceptual	
+2023	S1	image	67	Physics	Physics	4	0	MCQM	P12-2	Coaxial cylinders	Charge, capacitance and field from a logarithmic potential between cylinders	numerical	
+2023	S1	image	68	Physics	Physics	4	0	MCQM	P12-10	Interference of plane waves	Fringe period, amplitude and polarisation of two crossing plane waves	numerical	
+2024	S1	text	1	Biology	Biology			MCQ1	B11-9	Levels of biomolecule structure	Choose the right structural level label for DNA, a protein and an antibody shown in images	diagram/graph	marks not printed in PDF
+2024	S1	text	2	Biology	Biology			MCQ1	B12-12	CO2, legume and phosphate effects	Pick the valid conclusion from a graph of grassland biomass under elevated CO2, legumes and phosphate	diagram/graph	marks not printed in PDF
+2024	S1	text	3	Biology	Biology			MCQ1	B12-4	Multiple alleles	Deduce number of alleles and dominance order from a table of crosses on flower colour	reasoning	marks not printed in PDF
+2024	S1	text	4	Biology	Biology			AR	B12-4	Pedigree analysis	Judge statements about carriers under autosomal or X-linked recessive inheritance	reasoning	marks not printed in PDF
+2024	S1	text	5	Biology	Biology			MCQ1	B12-5	Modified mRNA vaccines	Why pseudouridine-containing mRNA works better as a vaccine	conceptual	marks not printed in PDF
+2024	S1	text	6	Biology	Biology			MCQ1	B12-5	Meselson-Stahl experiment	Predict density gradient bands if replication were dispersive	diagram/graph	marks not printed in PDF
+2024	S1	text	7	Biology	Biology			AR	B11-11	Photorespiration	Choose the correct combination of statements on photorespiration	conceptual	marks not printed in PDF
+2024	S1	text	8	Biology	Biology			MCQ1	B11-11	C4 pathway engineering	Why PEPcase expressed in a C3 plant fails to give C4 efficiency	reasoning	marks not printed in PDF
+2024	S1	text	9	Biology	Biology			MCQ1	B11-8	rRNA gel electrophoresis	Assign rRNA bands in a mixed lysate to plant or bacterial ribosomes	diagram/graph	marks not printed in PDF
+2024	S1	text	10	Biology	Biology			MCQ1	B11-8	Organellar nucleic acids	Which organelles incorporate a labelled cytidine analogue into nucleic acids	reasoning	marks not printed in PDF
+2024	S1	text	11	Biology	Biology			MCQ1	B12-9	Cloning vector selection	Which transformants carrying a Sal I insert grow on which antibiotic and fluoresce	reasoning	marks not printed in PDF
+2024	S1	text	12	Biology	Biology			MCQ1	B12-11	Species interactions	Valid statement about plants, pests and beneficial insects in a crop ecosystem	reasoning	marks not printed in PDF
+2024	S1	text	13	Biology	Biology			MCQ1	B12-6	Homology vs analogy	Classify forelimb similarity as divergent or convergent and orthologous or paralogous	conceptual	marks not printed in PDF
+2024	S1	text	14	Biology	Biology			MCQ1	B11-2	Viruses and the tree of life	Why viruses are left out of the tree of life	conceptual	marks not printed in PDF
+2024	S1	text	15	Biology	Biology			MCQ1	B12-6	Secondary endosymbiosis	Most likely origin scenario for chloroplasts in different algal groups	reasoning	marks not printed in PDF
+2024	S1	text	16	Biology	Biology			MCQ1	B12-7	Dengue and platelets	Rationale for platelet transfusion in dengue	conceptual	marks not printed in PDF
+2024	S1	text	17	Biology	Biology			MCQ1	B12-11	Species interactions	Classify two interactions in a syntrophic co-culture as mutualism, commensalism etc	reasoning	marks not printed in PDF
+2024	S1	text	18	Biology	Biology			MCQ1	B11-9	Disaccharides	Identify the non-reducing disaccharide from drawn structures	recall	marks not printed in PDF
+2024	S1	text	19	Biology	Biology			MCQ1	B11-2	Fungal identification	Classify an organism from hyphae, cell wall and spore description	recall	marks not printed in PDF
+2024	S1	text	20	Biology	Biology			AR	B11-9	Enzyme energy profile	Choose the correct combination of statements on enzyme catalysis from an energy diagram	conceptual	marks not printed in PDF
+2024	S1	text	1	Chemistry	Chemistry			MCQ1	C12-8	Carbonyl derivatives	Classify products in a reaction scheme as ketone, acid, ketal or ether	reasoning	marks not printed in PDF
+2024	S1	text	2	Chemistry	Chemistry			MCQ1	C12-8	Kolbe electrolysis	Coupling product from electrolysis of a branched carboxylate salt	reasoning	marks not printed in PDF
+2024	S1	text	3	Chemistry	Chemistry			MCQ1	C12-7	Phenol and ether reactions	Identify products R and S in a reaction scheme	reasoning	marks not printed in PDF
+2024	S1	text	4	Chemistry	Chemistry			MCQ1	C12-10	Glucose oxidation and acetylation	Structure formed by bromine water oxidation then excess acetic anhydride	reasoning	marks not printed in PDF
+2024	S1	text	5	Chemistry	Chemistry			MCQ1	C12-8	Intramolecular aldol	Possible aldol product from a dicarbonyl compound with dilute alkali	reasoning	marks not printed in PDF
+2024	S1	text	6	Chemistry	Chemistry			MCQ1	C11-8	Aromaticity	Which of the drawn compounds are aromatic	conceptual	marks not printed in PDF
+2024	S1	text	7	Chemistry	Chemistry			MCQ1	C12-7	Williamson ether synthesis	Which ethers can be made under mild Williamson conditions	reasoning	marks not printed in PDF
+2024	S1	text	8	Chemistry	Chemistry			MCQ1	C11-7	Balancing redox reaction	Ratio of permanganate to iodide in a balanced equation	numerical	marks not printed in PDF
+2024	S1	text	9	Chemistry	Chemistry			MCQ1	C12-5	Spin-only magnetic moment	Oxidation state of Mn from a given spin-only moment	numerical	marks not printed in PDF
+2024	S1	text	10	Chemistry	Chemistry			MCQ1	C12-3	Radioactive decay	Time for decay ratio to change given a ratio at an earlier time	numerical	marks not printed in PDF
+2024	S1	text	11	Chemistry	Chemistry			MCQ1	C12-4	Chromate and dichromate	Correct statement on oxidation states, structure and reduction of chromate species	conceptual	marks not printed in PDF
+2024	S1	text	12	Chemistry	Chemistry			MCQ1	C11-3	Ionisation energy trend	Element with highest second ionisation energy among Cr, Mn, Cu, Zn	conceptual	marks not printed in PDF
+2024	S1	text	13	Chemistry	Chemistry			MCQ1	C11-4	Covalent character	Chloride with highest covalent character in the metal-chlorine bond	conceptual	marks not printed in PDF
+2024	S1	text	14	Chemistry	Chemistry			MCQ1	C12-4	Basicity of hydroxides	Order of basicity of hydroxides including lanthanide hydroxides	conceptual	marks not printed in PDF
+2024	S1	text	15	Chemistry	Chemistry			MCQ1	C11-5	Ideal gas thermodynamics	Statements on work and entropy for adiabatic and isothermal expansion against constant pressure	conceptual	marks not printed in PDF
+2024	S1	text	16	Chemistry	Chemistry			MCQ1	C11-6	Gas equilibrium and pressure	Pick the plot of volume against pressure for a dissociation equilibrium	diagram/graph	marks not printed in PDF
+2024	S1	text	17	Chemistry	Chemistry			MCQ1	C11-6	Solubility product and temperature	Ratio of solubility products of two salts at different temperatures	numerical	marks not printed in PDF
+2024	S1	text	18	Chemistry	Chemistry			MCQ1	C11-4	Pi molecular orbitals	Order energies of pi molecular orbitals in a conjugated chain	conceptual	marks not printed in PDF
+2024	S1	text	19	Chemistry	Chemistry			MCQ1	C11-2	Bohr model	Sum of lowest frequencies over all spectral series in terms of ground state energy	numerical	marks not printed in PDF
+2024	S1	text	20	Chemistry	Chemistry			MCQ1	C12-3	First order gas reaction	Fraction of reactant left from total pressure rise in a gaseous reaction	numerical	marks not printed in PDF
+2024	S1	text	1	Mathematics	Mathematics			MCQ1	X:Polynomial Equations	Real roots of a power equation	Number of real solutions of a high-degree binomial equation	reasoning	marks not printed in PDF
+2024	S1	text	2	Mathematics	Mathematics			MCQ1	X:Number Theory	Rational solutions	Number of rational pairs satisfying x plus y equals xy	numerical	marks not printed in PDF
+2024	S1	text	3	Mathematics	Mathematics			MCQ1	M11-4	Quadratic with real root	Count positive integers for which a given quadratic has a real solution	numerical	marks not printed in PDF
+2024	S1	text	4	Mathematics	Mathematics			MCQ1	M11-8	Cantor set construction	Total length of remaining intervals after four steps	numerical	marks not printed in PDF
+2024	S1	text	5	Mathematics	Mathematics			MCQ1	M12-1	Exponential functional equation	Which functions on integers satisfy a multiplicative law	reasoning	marks not printed in PDF
+2024	S1	text	6	Mathematics	Mathematics			MCQ1	M11-3	Extremum of cosine sum	Number of points where a sum of cosines attains its maximum	reasoning	marks not printed in PDF
+2024	S1	text	7	Mathematics	Mathematics			MCQ1	M11-10	Radical axis of circles	Distance from a point to the line through intersection points of two circles	numerical	marks not printed in PDF
+2024	S1	text	8	Mathematics	Mathematics			MCQ1	M11-7	Binomial derivative sum	Evaluate a sum of derivatives over factorials at 1 for a power function	numerical	marks not printed in PDF
+2024	S1	text	9	Mathematics	Mathematics			MCQ1	X:Plane Geometry	Overlapping triangles in square	Area common to two equilateral triangles drawn inside a unit square	numerical	marks not printed in PDF
+2024	S1	text	10	Mathematics	Mathematics			MCQ1	X:Plane Geometry	Circle in a sector	Radius of a circle tangent to a segment and arc in a circle figure	numerical	marks not printed in PDF
+2024	S1	text	11	Mathematics	Mathematics			MCQ1	M12-7	Bounds on an integral	Locate the value of an integral by estimation	numerical	marks not printed in PDF
+2024	S1	text	12	Mathematics	Mathematics			MCQ1	M12-3	Commuting matrices	Consequences of a quadratic relation between two commuting 3x3 matrices	reasoning	marks not printed in PDF
+2024	S1	text	13	Mathematics	Mathematics			MCQ1	M12-9	Uniqueness of ODE solution	Nature of solutions of a differential equation with non-Lipschitz right side	reasoning	marks not printed in PDF
+2024	S1	text	14	Mathematics	Mathematics			MCQ1	M12-6	Integral of increasing function	Behaviour of the integral function of a strictly increasing function	reasoning	marks not printed in PDF
+2024	S1	text	15	Mathematics	Mathematics			MCQ1	M12-7	Definite integrals	Evaluate an integral using symmetry of one function and complement property of another	numerical	marks not printed in PDF
+2024	S1	text	16	Mathematics	Mathematics			MCQ1	X:Plane Geometry	Triangle lengths	Altitude from a vertex given a parallel segment and side lengths	numerical	marks not printed in PDF
+2024	S1	text	17	Mathematics	Mathematics			MCQ1	M11-6	Integer solutions	Count solutions of a sum equation with parts not divisible by 3	numerical	marks not printed in PDF
+2024	S1	text	18	Mathematics	Mathematics			MCQ1	M11-2	Equivalence relations	Sizes of classes under an equivalence relation on integer pairs	reasoning	marks not printed in PDF
+2024	S1	text	19	Mathematics	Mathematics			MCQ1	M12-7	Integral from differential relation	Integral of a product of two functions defined by an ODE and algebraic relation	numerical	marks not printed in PDF
+2024	S1	text	20	Mathematics	Mathematics			MCQ1	M11-14	Two-city travel probability	Probability of being in a given city after several days with daily flight probabilities	numerical	marks not printed in PDF
+2024	S1	text	1	Physics	Physics			MCQ1	P11-5	Potential well escape	Minimum launch speed for a particle to cross a given potential well	numerical	marks not printed in PDF
+2024	S1	text	2	Physics	Physics			MCQ1	P11-13	Anharmonic oscillation	Condition under which a cubic restoring term can be ignored	reasoning	marks not printed in PDF
+2024	S1	text	3	Physics	Physics			MCQ1	P11-6	Rigid body rotation	Speed of a body point rotating about an axis through two given points	numerical	marks not printed in PDF
+2024	S1	text	4	Physics	Physics			MCQ1	P11-7	Orbital vector quantities	Properties of the cross product of velocity and angular momentum in a circular orbit	conceptual	marks not printed in PDF
+2024	S1	text	5	Physics	Physics			MCQ1	P11-13	Oscillation in modulus potential	Time period in a linear absolute-value potential well	numerical	marks not printed in PDF
+2024	S1	text	6	Physics	Physics			MCQ1	P11-5	Drag heating	How temperature rise of a falling object scales with drop height	reasoning	marks not printed in PDF
+2024	S1	text	7	Physics	Physics			MCQ1	P12-3	Joule heating of wire	Scaling of temperature rise rate with wire radius	reasoning	marks not printed in PDF
+2024	S1	text	8	Physics	Physics			MCQ1	P11-12	Leaking heated gas	How pressure changes when heating and leakage both occur	reasoning	marks not printed in PDF
+2024	S1	text	9	Physics	Physics			MCQ1	P11-12	Adiabatic processes of gas	Exponent relating inter-particle distance ratio to pressure ratio	numerical	marks not printed in PDF
+2024	S1	text	10	Physics	Physics			MCQ1	P11-10	Newton cooling and radiation	Dependence of time constant on sphere radius	reasoning	marks not printed in PDF
+2024	S1	text	11	Physics	Physics			MCQ1	P12-2	Conducting slab in capacitor	Induced surface charge on a slab placed between capacitor plates	numerical	marks not printed in PDF
+2024	S1	text	12	Physics	Physics			MCQ1	P12-4	Magnetic field of current loop arc	Component of field from a quarter circular current loop	numerical	marks not printed in PDF
+2024	S1	text	13	Physics	Physics			MCQ1	P12-12	Bohr model	Energy difference between transitions in ions of neighbouring atomic number	numerical	marks not printed in PDF
+2024	S1	text	14	Physics	Physics			MCQ1	P12-12	Muonic atom	Number of revolutions of a muon in the innermost orbit before decay	numerical	marks not printed in PDF
+2024	S1	text	15	Physics	Physics			MCQ1	P12-12	Atomic models	Correct statement comparing Thomson and Rutherford atom models	conceptual	marks not printed in PDF
+2024	S1	text	16	Physics	Physics			MCQ1	P12-9	Lens imaging by shifting	Ratio of object height to focal length from two image sizes	numerical	marks not printed in PDF
+2024	S1	text	17	Physics	Physics			MCQ1	P12-9	Light from underwater source	Area of surface illuminated for a source at pool bottom	numerical	marks not printed in PDF
+2024	S1	text	18	Physics	Physics			MCQ1	P12-9	Real image distance	Minimum separation between object and real image for a convex lens	numerical	marks not printed in PDF
+2024	S1	text	19	Physics	Physics			MCQ1	P11-12	Quantum regime of gas	Condition for ignoring wave nature of atoms in an ideal gas	reasoning	marks not printed in PDF
+2024	S1	text	20	Physics	Physics			MCQ1	P12-6	Induced emf in loop	Emf in a square loop from changing currents in two semi-infinite wires	numerical	marks not printed in PDF
+2025	Paper	text	1	Biology	Biology			MCQ1	B11-9	Protein stability	Effect on stability and enthalpy of a new salt bridge in a protein	conceptual	marks not printed in PDF
+2025	Paper	text	2	Biology	Biology			AR	B11-11	Light reactions of photosynthesis	Choose correct combination of statements on steps of the light reaction	conceptual	marks not printed in PDF
+2025	Paper	text	3	Biology	Biology			MCQ1	B12-7	Malaria life cycle	Infective stage and toxin responsible for malaria fever	recall	marks not printed in PDF
+2025	Paper	text	4	Biology	Biology			MCQ1	B11-14	Oxygen dissociation curve	Identify oxygen partial pressures at labelled points of a haemoglobin curve	diagram/graph	marks not printed in PDF
+2025	Paper	text	5	Biology	Biology			MCQ1	B11-10	Ploidy during mitosis	Ploidy of a human cell at metaphase and telophase	recall	marks not printed in PDF
+2025	Paper	text	6	Biology	Biology			MCQ1	B11-9	Enzyme kinetics Km and Vmax	Maximum velocity from one rate measurement and Km	numerical	marks not printed in PDF
+2025	Paper	text	7	Biology	Biology			MCQ1	X:Bacterial Growth	Doubling time from plate counts	Doubling time from diluted plate counts after inoculation	numerical	marks not printed in PDF
+2025	Paper	text	8	Biology	Biology			MCQ1	B11-10	Cell cycle checkpoints	Factors influencing the three checkpoints of the cell cycle	conceptual	marks not printed in PDF
+2025	Paper	text	9	Biology	Biology			MCQ1	B12-5	Shotgun sequencing	Assemble overlapping DNA fragments into the correct sequence	reasoning	marks not printed in PDF
+2025	Paper	text	10	Biology	Biology			MCQ1	B12-5	Lac operon	Which colonies turn blue in a lac and T7 polymerase system with an inhibitor	reasoning	marks not printed in PDF
+2025	Paper	text	11	Biology	Biology			MCQ1	X:Transport in Plants	Water and solute potential	Pressure, solute and water potential of wilted vs turgid plants	conceptual	marks not printed in PDF
+2025	Paper	text	12	Biology	Biology			MCQ1	B11-6	Secondary growth	Which tissues in a thickening stem stain with phloroglucinol	reasoning	marks not printed in PDF
+2025	Paper	text	13	Biology	Biology			MCQ1	B12-4	Pedigree analysis	Choose pedigrees showing autosomal recessive and X-linked recessive traits	diagram/graph	marks not printed in PDF
+2025	Paper	text	14	Biology	Biology			MCQ1	B12-4	Incomplete dominance	Expected F2 phenotype ratio from a cross giving intermediate F1	numerical	marks not printed in PDF
+2025	Paper	text	15	Biology	Biology			MCQ1	X:Animal Behaviour	Wasp learning of nest location	Expected behaviour of wasp after landmark cones are moved	conceptual	marks not printed in PDF
+2025	Paper	text	16	Biology	Biology			MCQ1	B12-6	Cladogram interpretation	Choose the tree matching a presence-absence table of characters	reasoning	marks not printed in PDF
+2025	Paper	text	17	Biology	Biology			MCQ1	B12-6	Stabilizing selection	Which plot of bristle number indicates stabilizing selection	diagram/graph	marks not printed in PDF
+2025	Paper	text	18	Biology	Biology			MCQ1	X:Transport in Plants	Stomatal movement	Correct order of events in guard cells during darkness	recall	marks not printed in PDF
+2025	Paper	text	19	Biology	Biology			MCQ1	B12-13	Habitat fragmentation study	Best study design to assess fragmentation effect on bird richness	reasoning	marks not printed in PDF
+2025	Paper	text	20	Biology	Biology			MCQ1	B12-6	Founder effect	Statement most likely true when colour change on an island is due to founder effect	reasoning	marks not printed in PDF
+2025	Paper	text	1	Chemistry	Chemistry			MCQ1	C12-10	Disaccharide linkage	Glycosidic linkage present in maltose	recall	marks not printed in PDF
+2025	Paper	text	2	Chemistry	Chemistry			MCQ1	C11-8	IUPAC naming	Name of a given organic compound	recall	marks not printed in PDF
+2025	Paper	text	3	Chemistry	Chemistry			MCQ1	C11-4	VSEPR shapes	Shapes of three phosphorus chloro species	recall	marks not printed in PDF
+2025	Paper	text	4	Chemistry	Chemistry			MCQ1	C11-1	Significant figures	Mass of a liquid from density and volume reported with correct significant figures	numerical	marks not printed in PDF
+2025	Paper	text	5	Chemistry	Chemistry			MCQ1	C11-7	Oxidation state vs valence	Oxidation number and valence of Ga in a compound with metal-metal bond	conceptual	marks not printed in PDF
+2025	Paper	text	6	Chemistry	Chemistry			MCQ1	C11-9	Alkene functionalisation	Reagent sequence to convert cyclopentene to a tribromide	reasoning	marks not printed in PDF
+2025	Paper	text	7	Chemistry	Chemistry			MCQ1	C12-9	Isocyanide route	Identify starting alkyl halide from a nitrile, reduction and carbylamine sequence	reasoning	marks not printed in PDF
+2025	Paper	text	8	Chemistry	Chemistry			MCQ1	C11-9	Electrophilic aromatic substitution	Major product position for substitution on a substituted benzene	reasoning	marks not printed in PDF
+2025	Paper	text	9	Chemistry	Chemistry			MCQ1	C12-8	Grignard reactions	Product of excess methylmagnesium bromide with a compound bearing ketone and nitrile	reasoning	marks not printed in PDF
+2025	Paper	text	10	Chemistry	Chemistry			MCQ1	C12-7	Cumene oxidation	Structure of product after oxidising a phenol-derived compound with chromic acid	reasoning	marks not printed in PDF
+2025	Paper	text	11	Chemistry	Chemistry			MCQ1	C12-5	Aqua and ammine complexes	Identify paramagnetic and diamagnetic octahedral complexes of a dipositive ion	reasoning	marks not printed in PDF
+2025	Paper	text	12	Chemistry	Chemistry			MCQ1	C12-4	Manganese oxides	Order manganese oxides by melting point	recall	marks not printed in PDF
+2025	Paper	text	13	Chemistry	Chemistry			MCQ1	C12-5	Metal carbonyls	Which metal ion does not form a stable carbonyl	recall	marks not printed in PDF
+2025	Paper	text	14	Chemistry	Chemistry			MCQ1	C12-3	Radioactive decay	Time at which two decaying quantities become equal	numerical	marks not printed in PDF
+2025	Paper	text	15	Chemistry	Chemistry			MCQ1	C11-6	Equilibrium composition	Initial moles of product from equilibrium constant and final amount	numerical	marks not printed in PDF
+2025	Paper	text	16	Chemistry	Chemistry			MCQ1	C11-2	Photoelectric effect	Pick graph of maximum photoelectron speed against frequency	diagram/graph	marks not printed in PDF
+2025	Paper	text	17	Chemistry	Chemistry			MCQ1	C11-4	MO theory paramagnetism	Which diatomic molecule is paramagnetic for a given orbital ordering	conceptual	marks not printed in PDF
+2025	Paper	text	18	Chemistry	Chemistry			MCQ1	C11-5	Clausius-Clapeyron	Vapour pressure of water at a temperature from heat of vaporisation	numerical	marks not printed in PDF
+2025	Paper	text	19	Chemistry	Chemistry			MCQ1	C11-5	Free energy and spontaneity	Pick graphs of Gibbs energy against temperature and pressure for a liquid	diagram/graph	marks not printed in PDF
+2025	Paper	text	20	Chemistry	Chemistry			MCQ1	C12-2	Nernst equation	Relation involving equilibrium constant from the EMF vs ln ratio plot	numerical	marks not printed in PDF
+2025	Paper	text	1	Mathematics	Mathematics			MCQ1	M12-4	Linear system without unique solution	Set of angles for which a trig-coefficient two-variable system lacks a unique solution	reasoning	marks not printed in PDF
+2025	Paper	text	2	Mathematics	Mathematics			MCQ1	M11-4	Quadratic with equal roots	Count rationals making roots of a quadratic equal	numerical	marks not printed in PDF
+2025	Paper	text	3	Mathematics	Mathematics			MCQ1	M12-7	Definite integrals	Evaluate a symmetric definite integral involving sine of a square	numerical	marks not printed in PDF
+2025	Paper	text	4	Mathematics	Mathematics			MCQ1	M11-2	Fractional part function	Inequality property of fractional parts of two positive reals	reasoning	marks not printed in PDF
+2025	Paper	text	5	Mathematics	Mathematics			MCQ1	M12-11	Perpendicular lines in space	Parameter making two given lines perpendicular	numerical	marks not printed in PDF
+2025	Paper	text	6	Mathematics	Mathematics			MCQ1	X:Plane Geometry	Internally tangent circles	Length of segment from centre to tangency point of diameter	numerical	marks not printed in PDF
+2025	Paper	text	7	Mathematics	Mathematics			MCQ1	M12-5	Differentiability of minimum function	Points of non-differentiability of min of modulus and square	reasoning	marks not printed in PDF
+2025	Paper	text	8	Mathematics	Mathematics			MCQ1	M11-4	Fifth roots of unity	Value of an expression involving a nonreal fifth root of unity	numerical	marks not printed in PDF
+2025	Paper	text	9	Mathematics	Mathematics			MCQ1	M11-14	Probability sum divisible by 3	Probability that sum of three random three-digit numbers is divisible by 3	numerical	marks not printed in PDF
+2025	Paper	text	10	Mathematics	Mathematics			MCQ1	M11-4	Cubic with integer coefficients	Condition for all roots of a cubic to be integers	reasoning	marks not printed in PDF
+2025	Paper	text	11	Mathematics	Mathematics			MCQ1	M11-12	Limit existence	Constants making a limit with cosines exist	numerical	marks not printed in PDF
+2025	Paper	text	12	Mathematics	Mathematics			MCQ1	M12-7	Integral equation	Value of a function defined by an integral equation at a point	numerical	marks not printed in PDF
+2025	Paper	text	13	Mathematics	Mathematics			MCQ1	M12-7	Sum of integrals	Evaluate a sum of ratio integrals over many terms	numerical	marks not printed in PDF
+2025	Paper	text	14	Mathematics	Mathematics			MCQ1	M11-10	Ellipse eccentricity	Eccentricity of an ellipse with given foci touching the x-axis	numerical	marks not printed in PDF
+2025	Paper	text	15	Mathematics	Mathematics			MCQ1	M12-13	Conditional probability	Probability one student fails given another fails from conditional data	numerical	marks not printed in PDF
+2025	Paper	text	16	Mathematics	Mathematics			MCQ1	M12-1	Restrictions of a function	Statements on functions built from restrictions to subsets of a domain	reasoning	marks not printed in PDF
+2025	Paper	text	17	Mathematics	Mathematics			MCQ1	M11-2	Equivalence relations	Statements on a relation defined by rational ratio of logarithms	reasoning	marks not printed in PDF
+2025	Paper	text	18	Mathematics	Mathematics			MCQ1	X:Number Theory	Numbers as 3x plus 5y	Count integers up to 1000 expressible as nonnegative combinations of 3 and 5	numerical	marks not printed in PDF
+2025	Paper	text	19	Mathematics	Mathematics			MCQ1	M12-7	Limit of an integral	Limit of an average of an integral as a parameter tends to 0	numerical	marks not printed in PDF
+2025	Paper	text	20	Mathematics	Mathematics			MCQ1	M12-11	Distance between skew lines	Distance between two lines through given points in space	numerical	marks not printed in PDF
+2025	Paper	text	1	Physics	Physics			MCQ1	P11-2	Kinematics of a race	Gap between runners from finishing time difference at constant speed	numerical	marks not printed in PDF
+2025	Paper	text	2	Physics	Physics			MCQ1	P12-2	Charges on hexagon	Work to bring a charge to the centre of a hexagon with missing vertex	numerical	marks not printed in PDF
+2025	Paper	text	3	Physics	Physics			MCQ1	P11-1	Dimensional analysis	Combination of thermal quantities having dimension of time	reasoning	marks not printed in PDF
+2025	Paper	text	4	Physics	Physics			MCQ1	P12-13	Nuclear fusion energy	Energy released per carbon nucleus from helium nuclei	numerical	marks not printed in PDF
+2025	Paper	text	5	Physics	Physics			MCQ1	P12-9	Refraction at interface	Select correct option from a ray diagram at two media	reasoning	marks not printed in PDF
+2025	Paper	text	6	Physics	Physics			MCQ1	P11-13	Pendulum in accelerating lift	Change in period of a pendulum in a downward accelerating lift	numerical	marks not printed in PDF
+2025	Paper	text	7	Physics	Physics			MCQ1	P11-7	Gravity and orbits	Orbital distance in AU from eclipse period and stellar mass	numerical	marks not printed in PDF
+2025	Paper	text	8	Physics	Physics			MCQ1	P11-13	Bead on a curved wire	Condition on exponent for oscillation of a bead on a power-law wire	reasoning	marks not printed in PDF
+2025	Paper	text	9	Physics	Physics			MCQ1	P11-5	Constant power acceleration	Time to reach a higher speed at constant engine power	numerical	marks not printed in PDF
+2025	Paper	text	10	Physics	Physics			MCQ1	P12-2	Capacitor circuit	Final charges on two capacitors after switches close	numerical	marks not printed in PDF
+2025	Paper	text	11	Physics	Physics			MCQ1	P12-8	Electromagnetic wave amplitude	Magnetic field amplitude from electric field vector and propagation vector	numerical	marks not printed in PDF
+2025	Paper	text	12	Physics	Physics			MCQ1	P12-4	Force on a loop	Net force on a current loop in a field increasing linearly with height	numerical	marks not printed in PDF
+2025	Paper	text	13	Physics	Physics			MCQ1	P11-11	Phase diagram	Choose correct statement from a qualitative phase diagram	diagram/graph	marks not printed in PDF
+2025	Paper	text	14	Physics	Physics			MCQ1	P11-11	Adiabatic processes of gas	Work factor when a spherical container is compressed adiabatically to half radius	numerical	marks not printed in PDF
+2025	Paper	text	15	Physics	Physics			MCQ1	P11-10	Heat radiation balance	Cooling power needed for a heat shield facing solar flux	numerical	marks not printed in PDF
+2025	Paper	text	16	Physics	Physics			MCQ1	P12-14	Reverse-biased diode	Compare reverse-biased diode with forward-biased case	conceptual	marks not printed in PDF
+2025	Paper	text	17	Physics	Physics			MCQ1	P12-11	Photoelectric effect	Identify hydrogen transition from fastest photoelectron energy	numerical	marks not printed in PDF
+2025	Paper	text	18	Physics	Physics			MCQ1	P11-14	Open pipe harmonics	First three harmonics of a tube with a hole in the middle	numerical	marks not printed in PDF
+2025	Paper	text	19	Physics	Physics			MCQ1	P12-9	Total internal reflection in layers	Minimum angle so a ray passes through some plates and not the last	numerical	marks not printed in PDF
+2025	Paper	text	20	Physics	Physics			MCQ1	X:Logarithmic Scales	Earthquake magnitude	Energy ratio between magnitudes from a logarithmic scale	numerical	marks not printed in PDF
+2026	Paper	text	1	Biology	Biology	3	1	MCQ1	B12-4	Mendel laws	Meaning of the law of independent assortment	conceptual	marks from NEST 2026 brochure
+2026	Paper	text	2	Biology	Biology	3	1	MCQ1	B11-2	Lysozyme and Gram staining	Effect of lysozyme then hypotonic medium on Gram-positive and Gram-negative bacteria	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	3	Biology	Biology	3	1	MCQ1	B11-12	Pyruvate dehydrogenase inhibition	Fate of a cell with fully inhibited pyruvate dehydrogenase	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	4	Biology	Biology	3	1	MCQ1	B11-8	Surface area to volume	Ratio of oxygen consumption of two cells with different diameters	numerical	marks from NEST 2026 brochure
+2026	Paper	text	5	Biology	Biology	3	1	MCQ1	B12-5	Meselson-Stahl experiment	Ratio of hybrid to light DNA after generations in labelled medium	numerical	marks from NEST 2026 brochure
+2026	Paper	text	6	Biology	Biology	3	1	MCQ1	X:Transport in Plants	Casparian strip	Effect of a defective endodermal Casparian strip	conceptual	marks from NEST 2026 brochure
+2026	Paper	text	7	Biology	Biology	3	1	AR	X:Transport in Plants	Phloem loading	Evaluate statements on reduced companion cell plasmodesmata	conceptual	marks from NEST 2026 brochure
+2026	Paper	text	8	Biology	Biology	3	1	MCQ1	B11-14	Carbonic anhydrase	Consequence of failure of the reverse reaction in red blood cells	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	9	Biology	Biology	3	1	MCQ1	B11-18	Synaptic transmission	Correct order of events at a chemical synapse	recall	marks from NEST 2026 brochure
+2026	Paper	text	10	Biology	Biology	3	1	MCQ1	B12-6	Hardy-Weinberg equilibrium	Frequency of heterozygotes in the next generation of a moth population	numerical	marks from NEST 2026 brochure
+2026	Paper	text	11	Biology	Biology	3	1	MCQ1	B12-6	Haplodiploid relatedness	Average relatedness of daughters of a multiply mated queen	numerical	marks from NEST 2026 brochure
+2026	Paper	text	12	Biology	Biology	3	1	MCQ1	B11-18	Action potential ionic current	Net sodium current and direction at the peak of an action potential	numerical	marks from NEST 2026 brochure
+2026	Paper	text	13	Biology	Biology	3	1	MCQ1	B11-12	Uncoupled ATP synthase	Outcome in mitochondria with uncoupled F0 and F1 under chemiosmotic theory	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	14	Biology	Biology	3	1	MCQ1	B12-6	Antibiotic resistance	Explain growth trend of mixed bacterial strains, one gaining resistance	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	15	Biology	Biology	3	1	MCQ1	B12-12	Global carbon budget	Possible reason for gap between predicted and observed carbon budget	conceptual	marks from NEST 2026 brochure
+2026	Paper	text	16	Biology	Biology	3	1	AR	B12-11	Fundamental and realized niche	Evaluate statements about competition from niche distribution of two species	diagram/graph	marks from NEST 2026 brochure
+2026	Paper	text	17	Biology	Biology	3	1	MCQ1	X:Animal Behaviour	Desert ant navigation	Distance where a manipulated ant searches for its nest	numerical	marks from NEST 2026 brochure
+2026	Paper	text	18	Biology	Biology	3	1	MCQ1	B12-6	Cladogram interpretation	Correct statement on feature order from a presence-absence table of animals	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	19	Biology	Biology	3	1	MCQ1	B12-12	Food web matrix	Statement based on a predator-prey matrix of five species	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	20	Biology	Biology	3	1	MCQ1	B12-9	Restriction enzyme compatible ends	Fragments generated by EcoRI and MfeI digestion with compatible sticky ends	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	1	Chemistry	Chemistry	3	1	MCQ1	C12-8	Carboxylic acid synthesis	Reaction that yields butanoic acid	recall	marks from NEST 2026 brochure
+2026	Paper	text	2	Chemistry	Chemistry	3	1	MCQ1	C11-8	Aromaticity	Compound giving an aromatic species on deprotonation	conceptual	marks from NEST 2026 brochure
+2026	Paper	text	3	Chemistry	Chemistry	3	1	MCQ1	C11-1	Accuracy and precision	Statement about two sets of measurements with same average	conceptual	marks from NEST 2026 brochure
+2026	Paper	text	4	Chemistry	Chemistry	3	1	MCQ1	C11-4	Isoelectronic and isostructural species	Pairs that are both isoelectronic and isostructural	recall	marks from NEST 2026 brochure
+2026	Paper	text	5	Chemistry	Chemistry	3	1	MCQ1	C12-2	Cell EMF and free energy ratios	Pair of galvanic cells meeting given ratios of EMF and delta G	numerical	question dropped per key; marks from NEST 2026 brochure
+2026	Paper	text	6	Chemistry	Chemistry	3	1	MCQ1	C12-8	DIBAL-H reduction	Product after two equivalents of DIBAL-H and hydrolysis	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	7	Chemistry	Chemistry	3	1	MCQ1	C11-9	Friedel-Crafts alkylation	Major product from alkylation with a branched chloride showing rearrangement	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	8	Chemistry	Chemistry	3	1	MCQ1	C12-8	Acid chloride and organometallic sequence	Structure of tertiary alcohol formed via acid chloride, cadmium and Grignard steps	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	9	Chemistry	Chemistry	3	1	MCQ1	C11-9	Aromatic synthesis from acetylene	Structure formed by trimerisation, chlorination and Wurtz-Fittig coupling	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	10	Chemistry	Chemistry	3	1	MCQ1	C12-8	Oxidation of xylene	Functional groups after Etard-type oxidation and alkali treatment of dimethylbenzene	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	11	Chemistry	Chemistry	3	1	MCQ1	C12-5	Acidity of aqua complexes	Order aqua complexes by acidic strength	conceptual	marks from NEST 2026 brochure
+2026	Paper	text	12	Chemistry	Chemistry	3	1	MCQ1	C12-4	Lanthanoid ions	Assign diamagnetic, reducing and f-empty lanthanoid ions	conceptual	marks from NEST 2026 brochure
+2026	Paper	text	13	Chemistry	Chemistry	3	1	MCQ1	C12-5	Spin-only magnetic moment	Which complex ions are diamagnetic at room temperature	conceptual	marks from NEST 2026 brochure
+2026	Paper	text	14	Chemistry	Chemistry	3	1	MCQ1	X:p-Block Elements	Chlorine oxoanions	Which chlorine oxo species disproportionate	conceptual	marks from NEST 2026 brochure
+2026	Paper	text	15	Chemistry	Chemistry	3	1	MCQ1	C12-1	Ideal solution Raoult's law	Partial pressure of a component of a ternary ideal solution at boiling	numerical	marks from NEST 2026 brochure
+2026	Paper	text	16	Chemistry	Chemistry	3	1	MCQ1	C11-5	Reversible process on P-V line	Pick plot of temperature against volume for a straight-line P-V process	diagram/graph	marks from NEST 2026 brochure
+2026	Paper	text	17	Chemistry	Chemistry	3	1	MCQ1	C11-6	Common ion effect	Concentration of added salt that reduces solubility by a given factor	numerical	marks from NEST 2026 brochure
+2026	Paper	text	18	Chemistry	Chemistry	3	1	MCQ1	C12-3	Pressure plots for reactions	Pick partial pressure plots for two reactions of different stoichiometry	diagram/graph	marks from NEST 2026 brochure
+2026	Paper	text	19	Chemistry	Chemistry	3	1	MCQ1	C11-2	Bohr model	Velocity of electron in higher Bohr orbits relative to first	recall	marks from NEST 2026 brochure
+2026	Paper	text	20	Chemistry	Chemistry	3	1	MCQ1	C12-3	Zero and first order kinetics	Ratio of rate constants for equal time to fall to one third	numerical	marks from NEST 2026 brochure
+2026	Paper	text	1	Mathematics	Mathematics	3	1	MCQ1	X:Logarithms	Log and quadratic system	Pick a solution of a system with a perfect square and logarithm squares	numerical	marks from NEST 2026 brochure
+2026	Paper	text	2	Mathematics	Mathematics	3	1	MCQ1	M11-10	Parabola quadrilateral	Area of quadrilateral formed by parabola intercepts and a horizontal line	numerical	marks from NEST 2026 brochure
+2026	Paper	text	3	Mathematics	Mathematics	3	1	MCQ1	M12-2	Inverse sine domain	Domain of inverse sine of a log expression	numerical	marks from NEST 2026 brochure
+2026	Paper	text	4	Mathematics	Mathematics	3	1	MCQ1	M12-5	Second derivative relation	Value of a function defined by derivative of squares at far point	numerical	marks from NEST 2026 brochure
+2026	Paper	text	5	Mathematics	Mathematics	3	1	MCQ1	M11-12	Limit with parameters	Constant parameter and limit from a rational expression limit	numerical	marks from NEST 2026 brochure
+2026	Paper	text	6	Mathematics	Mathematics	3	1	MCQ1	M12-2	Inverse trigonometric equation	Solve for x in an equation with inverse sine terms	numerical	marks from NEST 2026 brochure
+2026	Paper	text	7	Mathematics	Mathematics	3	1	MCQ1	M11-2	Equivalence relations	Number of classes under equal-sum relation on a finite grid	numerical	marks from NEST 2026 brochure
+2026	Paper	text	8	Mathematics	Mathematics	3	1	MCQ1	M11-4	Locus of complex number	Locus satisfying a modulus condition with swapped real and imaginary parts	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	9	Mathematics	Mathematics	3	1	MCQ1	M11-4	Rational roots	Nature of roots of a derived quadratic from one with negative rational roots	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	10	Mathematics	Mathematics	3	1	MCQ1	M11-14	Independent events	Probability that at least one of three people fails from given joint probabilities	numerical	marks from NEST 2026 brochure
+2026	Paper	text	11	Mathematics	Mathematics	3	1	MCQ1	M11-14	Probability sum divisible by 3	Probability that a sum of two chosen integers is divisible by 3	numerical	marks from NEST 2026 brochure
+2026	Paper	text	12	Mathematics	Mathematics	3	1	MCQ1	M11-9	Locus of dividing point	Equation of locus of a point dividing an intercept segment in given ratio	numerical	answer key corrected to option B per paper; marks from NEST 2026 brochure
+2026	Paper	text	13	Mathematics	Mathematics	3	1	MCQ1	M11-6	Passengers leaving an elevator	Probability that at most one passenger leaves at each floor	numerical	marks from NEST 2026 brochure
+2026	Paper	text	14	Mathematics	Mathematics	3	1	MCQ1	M12-4	System with no solution	Count values of a parameter for which a symmetric linear system has no solution	numerical	marks from NEST 2026 brochure
+2026	Paper	text	15	Mathematics	Mathematics	3	1	MCQ1	M12-7	Indefinite integral	Evaluate an integral of a trigonometric rational expression	numerical	marks from NEST 2026 brochure
+2026	Paper	text	16	Mathematics	Mathematics	3	1	MCQ1	M11-3	Graphical roots count	Number of real solutions of an equation of modulus sine equal to a quadratic	numerical	marks from NEST 2026 brochure
+2026	Paper	text	17	Mathematics	Mathematics	3	1	MCQ1	M12-6	Inverse function derivative	Second derivative of an inverse function at a point	numerical	marks from NEST 2026 brochure
+2026	Paper	text	18	Mathematics	Mathematics	3	1	MCQ1	X:Plane Geometry	Circles in a unit square	Radius of one of two externally tangent circles in corners of a unit square	numerical	marks from NEST 2026 brochure
+2026	Paper	text	19	Mathematics	Mathematics	3	1	MCQ1	M12-5	Differentiability at a point	Statements about a function with exponential terms at zero	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	20	Mathematics	Mathematics	3	1	MCQ1	M12-7	Limit of a sum	Limit of a scaled sum of reciprocal square roots as integral	numerical	marks from NEST 2026 brochure
+2026	Paper	text	1	Physics	Physics	3	1	MCQ1	P11-3	Centripetal acceleration of Earth	Order of ratio of equatorial centripetal acceleration to g	numerical	marks from NEST 2026 brochure
+2026	Paper	text	2	Physics	Physics	3	1	MCQ1	P12-8	Wave in a dielectric	Ratio of electric to magnetic amplitude after entering a dielectric	numerical	marks from NEST 2026 brochure
+2026	Paper	text	3	Physics	Physics	3	1	MCQ1	P12-8	Electromagnetic waves	Which waves carry energy through vacuum	recall	marks from NEST 2026 brochure
+2026	Paper	text	4	Physics	Physics	3	1	MCQ1	P12-13	Nuclear numbers	Statement always true among mass number, atomic number and neutron number	recall	marks from NEST 2026 brochure
+2026	Paper	text	5	Physics	Physics	3	1	MCQ1	P11-14	Superposition of wave pulses	Appearance of two overlapping pulses at a later time	diagram/graph	question dropped per key; marks from NEST 2026 brochure
+2026	Paper	text	6	Physics	Physics	3	1	MCQ1	X:Estimation	Sea level rise from ice melt	Average sea level rise over decades from a constant melting rate	numerical	marks from NEST 2026 brochure
+2026	Paper	text	7	Physics	Physics	3	1	MCQ1	P12-9	Water-filled glass sphere	How focal length changes when water is replaced by higher index liquid	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	8	Physics	Physics	3	1	MCQ1	P11-7	Gravity and orbits	Order of gravitational acceleration of Earth due to asteroid before impact	numerical	marks from NEST 2026 brochure
+2026	Paper	text	9	Physics	Physics	3	1	MCQ1	P12-1	Gauss law flux	Flux through a sphere from an infinite line charge at an offset	numerical	marks from NEST 2026 brochure
+2026	Paper	text	10	Physics	Physics	3	1	MCQ1	P11-9	Buoyancy in a gas	Density of gas from apparent weight of a sphere	numerical	marks from NEST 2026 brochure
+2026	Paper	text	11	Physics	Physics	3	1	MCQ1	P11-11	Work along a straight P-V path	Work done by one mole of monatomic gas between two states	numerical	marks from NEST 2026 brochure
+2026	Paper	text	12	Physics	Physics	3	1	MCQ1	P12-12	Bohr model	Potential energy of electron in third excited state	numerical	marks from NEST 2026 brochure
+2026	Paper	text	13	Physics	Physics	3	1	MCQ1	P11-6	Rolling motion	Statements about friction and energy while a sphere rolls up a slope	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	14	Physics	Physics	3	1	MCQ1	P12-3	Capacitor circuit	Initial current in a circuit of charged capacitors when switches close	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	15	Physics	Physics	3	1	MCQ1	P11-12	Collision frequency	Exponent relating atomic collision frequency to lamp power	reasoning	marks from NEST 2026 brochure
+2026	Paper	text	16	Physics	Physics	3	1	MCQ1	P11-7	Fundamental forces	Compare gravitational, electromagnetic and strong force between protons	numerical	marks from NEST 2026 brochure
+2026	Paper	text	17	Physics	Physics	3	1	MCQ1	P12-10	Laser interferometry	Minimum cavity length for detecting a tiny relative length change	numerical	marks from NEST 2026 brochure
+2026	Paper	text	18	Physics	Physics	3	1	MCQ1	P11-1	Dimensional analysis	Order of critical electric field for pair production from fundamental constants	numerical	marks from NEST 2026 brochure
+2026	Paper	text	19	Physics	Physics	3	1	MCQ1	P12-8	Displacement current	Ratio of induced magnetic field at two radii in a charging capacitor	numerical	marks from NEST 2026 brochure
+2026	Paper	text	20	Physics	Physics	3	1	MCQ1	P11-13	Two-mass spring oscillation	Maximum speed of the lighter mass in a spring-coupled pair	numerical	marks from NEST 2026 brochure

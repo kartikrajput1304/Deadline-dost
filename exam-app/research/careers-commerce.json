@@ -1,0 +1,622 @@
+[
+ {
+  "id": "cseet",
+  "type": "college",
+  "name": "ICSI CSEET - Company Secretary",
+  "institutes": [
+   {
+    "name": "ICSI (CS course)",
+    "feeTotal": "CSEET registration Rs 7,500 + exam fee Rs 1,500 per session (reported; 50% concession SC/ST/PH); full CS course cost not found",
+    "year": "2026-27",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not applicable",
+    "source": "https://news.careers360.com/icsi-cseet-2026-revamps-exam-pattern-revised-new-syllabus-schedule-out-icsi-edu-3-sessions-a-year-offline-mode-foundation-final"
+   }
+  ],
+  "successRate": "Restructured CSEET (offline, 4 papers from June 2026) pass rule: 40% in each paper and 50% aggregate in one sitting. Pass rate for the new format not found.",
+  "after": "Company secretary in listed and large companies (mandatory role under company law), compliance and legal teams, own practice as Practising CS.",
+  "bestPaths": "Not verified with current official data. ICSI runs Mega Placement Drives for newly admitted members but publishes no package figures that we could open.",
+  "flow": [
+   {
+    "stage": "CSEET (after 12th)",
+    "salary": "fees Rs 7,500 registration + Rs 1,500 exam (reported)"
+   },
+   {
+    "stage": "CS Executive + Professional + practical training",
+    "salary": "not found"
+   },
+   {
+    "stage": "Newly qualified CS (ICSI placement drive)",
+    "salary": "not found (no official ICSI package data)"
+   },
+   {
+    "stage": "Experienced CS / compliance head",
+    "salary": "not found (no verified source)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360: CSEET 2026 revamp, 3 sessions, offline, fees",
+    "url": "https://news.careers360.com/icsi-cseet-2026-revamps-exam-pattern-revised-new-syllabus-schedule-out-icsi-edu-3-sessions-a-year-offline-mode-foundation-final",
+    "official": false
+   },
+   {
+    "title": "PW: Restructured CSEET FAQs",
+    "url": "https://www.pw.live/cs/exams/restructured-cseet-faqs",
+    "official": false
+   },
+   {
+    "title": "ICSI Mega Placement Drive I 2025 (seen as search snippet only)",
+    "url": "https://icsi.edu/placement/megaplacementdrivei2025/",
+    "official": true
+   },
+   {
+    "title": "Careers360 Q&A on ICSI placements 2020 (weak)",
+    "url": "https://careers360.com/question-what-is-the-highest-salary-offered-to-a-fresher-company-secretary-through-icsi-placements-in-2019/2020",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "icsi.edu pages could not be opened by the fetcher; all facts from news/education sites. No official CS salary data found. Do not show 2020 Q&A figures as official. Unofficial Careers360 Q&A (2020 batch): 120 of 178 placed, highest Rs 7 lakh, median Rs 3.5 lakh - weak, not shown in display fields."
+ },
+ {
+  "id": "cmafnd",
+  "type": "college",
+  "name": "ICMAI CMA Foundation - Cost & Management Accountancy",
+  "institutes": [
+   {
+    "name": "ICMAI campus placement (Mumbai, Nov 2022 flyer)",
+    "feeTotal": "Foundation registration Rs 6,000 (reported); exam fee not verified; full course cost not found",
+    "year": "2022",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "Rs 11 lakh (official flyer seen only as search snippet)",
+    "highestPackage": "Rs 18 lakh (GAIL) (same flyer, search snippet)",
+    "placementRate": "not found",
+    "higherStudies": "not applicable",
+    "source": "https://www.icmai.in/upload/placement/Oct_Nov_22/Flyer_Campus_Placement_Record_Mumbai.pdf"
+   }
+  ],
+  "successRate": "Pass rate not found. Foundation: 4 MCQ papers, 100 marks each, offline, no negative marking.",
+  "after": "Cost accountant / management accountant in manufacturing, PSUs, banks and finance teams; cost audit practice.",
+  "bestPaths": "Campus placement after CMA Final into PSUs and large companies. An ICMAI-hosted press item (TOI, Apr 2025) mentions a highest CTC of Rs 36 lakh (cycle not stated; seen as search snippet).",
+  "flow": [
+   {
+    "stage": "CMA Foundation (after 12th)",
+    "salary": "registration Rs 6,000 (reported)"
+   },
+   {
+    "stage": "CMA Intermediate + Final + practical training",
+    "salary": "not found"
+   },
+   {
+    "stage": "Newly qualified CMA (campus)",
+    "salary": "avg Rs 11 lakh/yr, highest Rs 18 lakh (Mumbai campus, 2022, ICMAI flyer snippet)"
+   },
+   {
+    "stage": "Experienced CMA",
+    "salary": "not found (no verified source)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360: CMA Foundation registration",
+    "url": "https://www.careers360.com/commerce/articles/cma-foundation-registration",
+    "official": false
+   },
+   {
+    "title": "Careers360: CMA Dec 2026 exam date",
+    "url": "https://www.careers360.com/commerce/articles/cma-dec-2026-exam-date-out-icmai-cma-foundation-inter-and-final",
+    "official": false
+   },
+   {
+    "title": "ICMAI Mumbai campus placement flyer 2022 (search snippet)",
+    "url": "https://www.icmai.in/upload/placement/Oct_Nov_22/Flyer_Campus_Placement_Record_Mumbai.pdf",
+    "official": true
+   },
+   {
+    "title": "ICMAI-hosted TOI item, Apr 2025 (search snippet)",
+    "url": "https://icmai.in/upload/Institute/Updates/TOI_2804_2025.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "icmai.in pages returned 404 to the fetcher; official figures seen only as search-result snippets. Do not mix with ICAI (CA) placement figures."
+ },
+ {
+  "id": "acca",
+  "type": "college",
+  "name": "ACCA - global accountancy qualification",
+  "institutes": [
+   {
+    "name": "ACCA (fees in GBP)",
+    "feeTotal": "Initial registration GBP 89; annual subscription 2027 GBP 146; Applied Skills exam Mar 2027 GBP 160 (late GBP 409); exemption fees GBP 86-114 per paper. Full INR course cost not found.",
+    "year": "2027",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not applicable (no campus)",
+    "higherStudies": "not applicable",
+    "source": "https://www.accaglobal.com/in/en/qualifications/accountancy-career/fees/fees-charges.html"
+   }
+  ],
+  "successRate": "Pass rates not researched. No entrance test: entry by 12th marks (65% in two subjects, over 50% in others, incl. English and Maths/Accounts).",
+  "after": "Audit, accounting and finance roles in Big 4 / multinational shared-service centres in India and abroad.",
+  "bestPaths": "No verified India salary data found this session.",
+  "flow": [
+   {
+    "stage": "Register after 12th",
+    "salary": "GBP 89 registration + GBP 146/yr subscription"
+   },
+   {
+    "stage": "Applied Knowledge, Applied Skills, Strategic Professional exams",
+    "salary": "per-exam fees in GBP (see ACCA fees page)"
+   },
+   {
+    "stage": "ACCA member",
+    "salary": "not found (no verified source)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ACCA minimum entrance requirements (India)",
+    "url": "https://www.accaglobal.com/in/en/qualifications/glance/acca/minimum-entrance.html",
+    "official": true
+   },
+   {
+    "title": "ACCA fees and charges",
+    "url": "https://www.accaglobal.com/in/en/qualifications/accountancy-career/fees/fees-charges.html",
+    "official": true
+   },
+   {
+    "title": "ACCA important dates",
+    "url": "https://www.accaglobal.com/in/en/student/getting-started/important-dates.html",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Entry rules, dates and GBP fees from official ACCA pages. No salary data verified."
+ },
+ {
+  "id": "acet",
+  "type": "college",
+  "name": "IAI ACET - Actuarial Science",
+  "institutes": [
+   {
+    "name": "Institute of Actuaries of India",
+    "feeTotal": "ACET fee not verified (sources conflict: Rs 500 vs Rs 3,000); full course cost not found",
+    "year": "2026",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not applicable (no campus)",
+    "higherStudies": "not applicable",
+    "source": "https://www.careers360.com/commerce/exams/acet"
+   }
+  ],
+  "successRate": "ACET pass rates (secondary): Jan 2026 87.81% (965 of 1,099); Mar 2025 64.55% (570 of 883); Dec 2024 43.71%; Dec 2021 36.81%. Pass = 50/100.",
+  "after": "Actuarial analyst in life/general insurance, consulting, pensions and risk teams; qualifying as Fellow takes many years of papers.",
+  "bestPaths": "No verified salary data found this session.",
+  "flow": [
+   {
+    "stage": "ACET (after 12th)",
+    "salary": "fee not verified"
+   },
+   {
+    "stage": "IAI core papers while studying/working",
+    "salary": "not found"
+   },
+   {
+    "stage": "Associate / Fellow actuary",
+    "salary": "not found (no verified source)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360: ACET exam",
+    "url": "https://www.careers360.com/commerce/exams/acet",
+    "official": false
+   },
+   {
+    "title": "CollegeDekho: ACET Jan 2026 result",
+    "url": "https://www.collegedekho.com/articles/acet-january-2026-result-download-link-release-date-validity-pass-percentage/",
+    "official": false
+   },
+   {
+    "title": "Careers360: ACET result",
+    "url": "https://finance.careers360.com/articles/acet-result",
+    "official": false
+   },
+   {
+    "title": "IAI Registration Announcement ACET Dec 2026 (search snippet)",
+    "url": "https://actuariesindia.org/sites/default/files/2026-07/Registration%20Announcement_ACET%20December%202026.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "actuariesindia.org could not be opened (certificate error). Fee unresolved; salaries not found."
+ },
+ {
+  "id": "npat",
+  "type": "college",
+  "name": "NMIMS NPAT - BBA / B.Com at NMIMS",
+  "institutes": [
+   {
+    "name": "NMIMS Anil Surendra Modi School of Commerce, Mumbai - BBA",
+    "feeTotal": "Rs 4.75 lakh per year (2026-27 fee; 2027 batch fee set at admission)",
+    "year": "2024-25 placements",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "Rs 6.66 lakh",
+    "highestPackage": "Rs 24.30 lakh",
+    "placementRate": "not found (91 companies on campus)",
+    "higherStudies": "not found",
+    "source": "https://commerce.nmims.edu/wp-content/uploads/2026/07/ASMSOC-Placement-Report-2025.pdf"
+   },
+   {
+    "name": "NMIMS ASMSOC Mumbai - B.Com (Hons)",
+    "feeTotal": "Rs 3.25 lakh per year (2026-27 fee)",
+    "year": "2024-25 placements",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "Rs 7.31 lakh",
+    "highestPackage": "Rs 22.55 lakh",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://commerce.nmims.edu/wp-content/uploads/2026/07/ASMSOC-Placement-Report-2025.pdf"
+   }
+  ],
+  "successRate": "Not found. Merit list by best of up to 3 NPAT attempts, then counselling.",
+  "after": "Corporate roles in banking, consulting, marketing and analytics; MBA or CA/CFA later.",
+  "bestPaths": "Mumbai B.Sc Finance had the highest average (Rs 8.76 lakh) in the 2024-25 ASMSOC report; other campuses charge lower fees but their placements were not checked.",
+  "flow": [
+   {
+    "stage": "BBA / B.Com at NMIMS (3-4 years)",
+    "salary": "Mumbai: BBA Rs 4.75 lakh/yr, B.Com Rs 3.25 lakh/yr (2026-27); other campuses lower (unverified columns)"
+   },
+   {
+    "stage": "Campus placement (Mumbai)",
+    "salary": "avg Rs 6.66 lakh (BBA), Rs 7.31 lakh (B.Com Hons), 2024-25"
+   },
+   {
+    "stage": "Later career / MBA",
+    "salary": "not found (no verified source)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "NMIMS UG entrance handout 2027-28",
+    "url": "https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf",
+    "official": true
+   },
+   {
+    "title": "ASMSOC Placement Report 2025",
+    "url": "https://commerce.nmims.edu/wp-content/uploads/2026/07/ASMSOC-Placement-Report-2025.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Fee table in the handout PDF had misaligned columns; Mumbai figures are certain, other campuses need spot-check. Medians not published."
+ },
+ {
+  "id": "set",
+  "type": "college",
+  "name": "Symbiosis SET - BBA at Symbiosis",
+  "institutes": [
+   {
+    "name": "SCMS Pune - BBA (Hons)",
+    "feeTotal": "Rs 4.10 lakh/yr academic fee + Rs 20,000 deposit (2026-27, first year; may rise up to 12%)",
+    "year": "2025-26",
+    "minPackage": "not found",
+    "medianPackage": "Rs 6.89 lakh (Shiksha, 2025; mixes Noida and Pune data, unverified)",
+    "avgPackage": "Rs 6.9 lakh (Shiksha, 2025; unverified)",
+    "highestPackage": "Rs 12 lakh domestic, Rs 17.25 lakh international (official homepage)",
+    "placementRate": "96.05% (2025-26, official homepage)",
+    "higherStudies": "not found",
+    "source": "https://www.scmspune.ac.in/"
+   }
+  ],
+  "successRate": "Not found. SET score, then institute rounds (SCMS Pune: online interview).",
+  "after": "Sales, marketing, finance and analyst roles; MBA later.",
+  "bestPaths": "Not verified beyond SCMS Pune homepage figures.",
+  "flow": [
+   {
+    "stage": "BBA at SCMS Pune (3-4 years)",
+    "salary": "fees about Rs 4.1 lakh/yr (2026-27)"
+   },
+   {
+    "stage": "Campus placement",
+    "salary": "highest Rs 12 lakh domestic (2025-26, official); average not official"
+   },
+   {
+    "stage": "Later career / MBA",
+    "salary": "not found (no verified source)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SET official site",
+    "url": "https://www.set-test.org/",
+    "official": true
+   },
+   {
+    "title": "SCMS Pune fee structure",
+    "url": "https://scmspune.ac.in/fees-structure",
+    "official": true
+   },
+   {
+    "title": "SCMS Pune homepage (placement highlights)",
+    "url": "https://www.scmspune.ac.in/",
+    "official": true
+   },
+   {
+    "title": "Shiksha SCMS Pune placement",
+    "url": "https://www.shiksha.com/college/symbiosis-centre-for-management-studies-symbiosis-international-pune-viman-nagar-46960/placement",
+    "official": false
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Only SCMS Pune checked. SET 2027 not yet announced."
+ },
+ {
+  "id": "christ",
+  "type": "college",
+  "name": "CHRIST University - BBA / B.Com",
+  "institutes": [
+   {
+    "name": "CHRIST Bangalore Central Campus - BBA (Hons)",
+    "feeTotal": "Rs 2.66 lakh/yr (Karnataka), Rs 2.86 lakh/yr (other states) indicative; registration Rs 8,000",
+    "year": "2027 admission",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://bkc.christuniversity.in//courses/NTYz"
+   }
+  ],
+  "successRate": "Not found.",
+  "after": "Corporate, banking and finance roles; MBA, CA or CFA later.",
+  "bestPaths": "Placement data not found.",
+  "flow": [
+   {
+    "stage": "BBA / B.Com at CHRIST",
+    "salary": "fees about Rs 2.7-2.9 lakh/yr (indicative)"
+   },
+   {
+    "stage": "Campus placement",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "CHRIST BBA (Hons) course page",
+    "url": "https://bkc.christuniversity.in//courses/NTYz",
+    "official": true
+   },
+   {
+    "title": "CHRIST UG/PG selection process dates 2027",
+    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "No placement report or NIRF data checked."
+ },
+ {
+  "id": "ugat",
+  "type": "college",
+  "name": "AIMA UGAT - private BBA/BCA/BHM colleges",
+  "institutes": [],
+  "successRate": "Not applicable: screening test; each participating college sets its own cut-off.",
+  "after": "Depends on the college joined.",
+  "bestPaths": "Check the participating college's own placement record.",
+  "flow": [
+   {
+    "stage": "UGAT application",
+    "salary": "fee not verified (Rs 850 official page garbled vs Rs 750 Careers360)"
+   },
+   {
+    "stage": "BBA/BCA/BHM at a participating college",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "AIMA UGAT information to candidates",
+    "url": "https://www.aima.in/content/testing-and-assessment/ugat/information-to-candidates-for-ugat",
+    "official": true
+   },
+   {
+    "title": "Careers360 AIMA UGAT",
+    "url": "https://www.careers360.com/hospitality/articles/aima-ugat",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "No institute data; participating college list not obtained."
+ },
+ {
+  "id": "iimbdbe",
+  "type": "college",
+  "name": "IIM Bangalore BBA (Digital Business & Entrepreneurship) - online",
+  "institutes": [
+   {
+    "name": "IIM Bangalore (online BBA DBE)",
+    "feeTotal": "Rs 4.5 lakh total for 2026 batch (Rs 1.25L + 1.5L + 1.75L); 50% waiver SC/ST/PwD; application Rs 3,000 (Rs 1,500 SC/ST/PwD)",
+    "year": "2026 batch",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found (new programme)",
+    "higherStudies": "not found",
+    "source": "https://dbe.iimb.ac.in/admission-process-document-2026-29/"
+   }
+  ],
+  "successRate": "Intake not found. 2026 general-category cut-offs: 50% in IIMB test, 70th percentile CUET General Test, or 50th percentile JEE Main.",
+  "after": "Entrepreneurship, digital business roles; can be paired with another degree.",
+  "bestPaths": "New online programme; no placement record yet.",
+  "flow": [
+   {
+    "stage": "3-year online BBA",
+    "salary": "fees Rs 4.5 lakh total (2026 batch)"
+   },
+   {
+    "stage": "After graduation",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "IIMB DBE admission process document 2026-29",
+    "url": "https://dbe.iimb.ac.in/admission-process-document-2026-29/",
+    "official": true
+   },
+   {
+    "title": "IIMB DBE admissions page",
+    "url": "https://dbe.iimb.ac.in/admissions/",
+    "official": true
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Online degree; exams at centres. 2027 cycle not yet announced."
+ },
+ {
+  "id": "iimkbms",
+  "type": "college",
+  "name": "IIM Kozhikode BMS",
+  "institutes": [
+   {
+    "name": "IIM Kozhikode",
+    "feeTotal": "not found; application fee Rs 4,250 (Rs 2,125 SC/ST/PwD) per Cracku, not official",
+    "year": "2027 admission",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://www.iimk.ac.in/academic-programmes/BMS/bms-admission-overview"
+   }
+  ],
+  "successRate": "Seats not found (sources conflict: 120 vs 525).",
+  "after": "Management roles; MBA.",
+  "bestPaths": "Not found.",
+  "flow": [
+   {
+    "stage": "BMS at IIM Kozhikode",
+    "salary": "fees not found"
+   },
+   {
+    "stage": "After graduation",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "IIMK BMS admission overview",
+    "url": "https://www.iimk.ac.in/academic-programmes/BMS/bms-admission-overview",
+    "official": true
+   },
+   {
+    "title": "IIMK BMS key dates",
+    "url": "https://iimk.ac.in/academic-programmes/BMS/bms-key-dates",
+    "official": true
+   },
+   {
+    "title": "Cracku IIM Kozhikode BMS 2027",
+    "url": "https://cracku.in/iim-kozhikode-bms-notification-2027/",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Fees, seats and placements not found."
+ },
+ {
+  "id": "ipucet",
+  "type": "college",
+  "name": "GGSIPU CET - BBA / BMS / B.Com (Hons)",
+  "institutes": [
+   {
+    "name": "GGSIPU and affiliated colleges",
+    "feeTotal": "not found",
+    "year": "2026-27",
+    "minPackage": "not found",
+    "medianPackage": "not found",
+    "avgPackage": "not found",
+    "highestPackage": "not found",
+    "placementRate": "not found",
+    "higherStudies": "not found",
+    "source": "https://ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+   }
+  ],
+  "successRate": "Not found. Seat counts not found (numbers 125/142/146 next to BBA/BMS/B.Com (Hons) in the brochure table are likely programme codes, not seats).",
+  "after": "Corporate and finance roles; MBA, CA or govt exams.",
+  "bestPaths": "Not found.",
+  "flow": [
+   {
+    "stage": "BBA / BMS / B.Com (Hons) at IPU colleges",
+    "salary": "fees not found"
+   },
+   {
+    "stage": "After graduation",
+    "salary": "not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "GGSIPU admission brochure 2026-27, ch. 1",
+    "url": "https://ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf",
+    "official": true
+   },
+   {
+    "title": "Careers360 GGSIPU CET BBA",
+    "url": "https://www.careers360.com/mba/articles/ggsipu-cet-bba",
+    "official": false
+   }
+  ],
+  "confidence": "low",
+  "notes": "Admission order per brochure: IPU CET first, then CUET for remaining seats. Fees and placements not found."
+ },
+ {
+  "id": "mahbba",
+  "type": "college",
+  "name": "MAH BBA/BMS/BBM/BCA CET - Maharashtra colleges",
+  "institutes": [],
+  "successRate": "Not found. CET started in 2026.",
+  "after": "BMS/BBA graduates go to corporate roles, MBA (MAH MBA CET, CAT) or CA.",
+  "bestPaths": "Not found.",
+  "flow": [
+   {
+    "stage": "CET application",
+    "salary": "Rs 1,300 (open/outside state), Rs 1,000 (Maharashtra reserved & PwD), 2026, reported"
+   },
+   {
+    "stage": "BMS / BBA in Maharashtra",
+    "salary": "fees vary by college; not found"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Careers360: MAH BBA/BCA CET 2026 registration extended",
+    "url": "https://news.careers360.com/mah-cet-2026-registration-last-date-extended-to-march-25-bba-bca-bhmct-bbm-bms-cbt-exam-april-28-to-30-cetcell-mahacet-org-fees",
+    "official": false
+   },
+   {
+    "title": "CET Cell syllabus/pattern 2027",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
+    "official": true
+   }
+  ],
+  "confidence": "low",
+  "notes": "No placement data; college fees vary widely."
+ }
+]

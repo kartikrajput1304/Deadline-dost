@@ -1,0 +1,776 @@
+year	paper	source	q_no	subject	section	marks	neg	type	chapter	concept	gist	nature	flag
+2022	Maths	image	1	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Linear system unique solution	Values of the parameter for which a 3x3 linear system has a unique solution	numerical	
+2022	Maths	image	2	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Determinant expansion coefficient	Coefficient of a given power in a polynomial determinant	numerical	
+2022	Maths	image	3	Mathematics	Category-1	1	0.25	MCQ1	M12-3	Matrix power pattern	Sum of entries of a high power of a 2x2 matrix from a repeating pattern	numerical	
+2022	Maths	image	4	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Injectivity of composition	Which function must be injective if the composition is injective	conceptual	
+2022	Maths	image	5	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Adjoint and determinant	Find a matrix entry given its adjoint and determinant	numerical	
+2022	Maths	image	6	Mathematics	Category-1	1	0.25	MCQ1	M11-14	Mutually exclusive events	Range of x for which three exclusive-event probabilities are valid	numerical	
+2022	Maths	image	7	Mathematics	Category-1	1	0.25	MCQ1	M11-14	Random determinant probability	Probability that a random 2x2 determinant with 0/1 entries is non-zero	numerical	
+2022	Maths	image	8	Mathematics	Category-1	1	0.25	MCQ1	M12-1	One-one and onto check	Whether a rational function mapping between punctured reals is injective or surjective	conceptual	
+2022	Maths	image	9	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Lines with zero signed distance sum	Fixed point through which lines pass when signed distances from three points sum to zero	numerical	
+2022	Maths	image	10	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Locus of triangle vertex	Locus of apex when base is fixed and vertical angle is constant	derivation	
+2022	Maths	image	11	Mathematics	Category-1	1	0.25	MCQ1	M11-3	Product of cot and cos	Maximum of product of cosines given product of cotangents equals one	reasoning	text partly unreadable
+2022	Maths	image	12	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Chord length of line and parabola	Length of intercept of a slanted line on a parabola	numerical	
+2022	Maths	image	13	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Common chord of two circles	Equation of the common chord of two circles	recall	
+2022	Maths	image	14	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Locus with sum of distances	Locus of a point whose summed distances from two perpendicular lines is fixed	conceptual	
+2022	Maths	image	15	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Midpoint locus with a parabola	Locus of midpoint of a segment joining fixed point to a point on a parabola	numerical	
+2022	Maths	image	16	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Parabola chord projection	Projection on axis of perpendicular from chord end to the axis of a parabola	numerical	
+2022	Maths	image	17	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Hyperbola normals ordinate	Ordinate of intersection of normals at two points of a hyperbola	numerical	
+2022	Maths	image	18	Mathematics	Category-1	1	0.25	MCQ1	M12-11	Plane through intersection of planes	Plane through intersection of two planes parallel to the x-axis	numerical	
+2022	Maths	image	19	Mathematics	Category-1	1	0.25	MCQ1	M12-11	Line meets plane	Intersection point of a line given as two planes with another plane	numerical	
+2022	Maths	image	20	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Chord of ellipse subtending right angle	Sum of reciprocals of squared distances for ellipse chord subtending a right angle at centre	derivation	
+2022	Maths	image	21	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Continuity parameter values	Values of constants making a piecewise function continuous at zero	numerical	
+2022	Maths	image	22	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Differentiability with modulus powers	Condition on coefficients for differentiability of a polynomial in modulus of x at zero		conceptual
+2022	Maths	image	23	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Derivative relation for exponential of arctan	Second-order differential relation satisfied by e to the arctangent	derivation	
+2022	Maths	image	24	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Domain of log function	Domain of a logarithmic function with quadratic expression	numerical	
+2022	Maths	image	25	Mathematics	Category-1	1	0.25	MCQ1	M11-12	Limit with logarithm	Evaluate a limit involving the log of a square-root ratio	numerical	
+2022	Maths	image	26	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Rolle theorem consequence	Conclusion for a function vanishing at both ends of interval	conceptual	
+2022	Maths	image	27	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral of cosine of log	Evaluate the integral of cosine of natural log of x	numerical	
+2022	Maths	image	28	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Mean value for integrals	Statement about existence of point relating integral to function value	conceptual	
+2022	Maths	image	29	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Symmetric trigonometric integral	Value of definite integral using the property of sum over reflected limits	numerical	
+2022	Maths	image	30	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Limit of an integral	Determine constants from limit of an integral expression divided by a power	numerical	
+2022	Maths	image	31	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral identification	Identify functions in closed form of a given indefinite integral	derivation	
+2022	Maths	image	32	Mathematics	Category-1	1	0.25	MCQ1	M12-9	ODE with function of xy	Solve first-order ODE where the right side depends on xy	derivation	
+2022	Maths	image	33	Mathematics	Category-1	1	0.25	MCQ1	M12-9	Curve with bisected tangent	Equation of curve where the tangent segment between axes is bisected at contact	derivation	
+2022	Maths	image	34	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Derivative of an integral function	Derivative of a function defined by an integral with trig limits	numerical	
+2022	Maths	image	35	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Tangent to a parabola from a point	Point of contact of a parabola tangent through a given point with given angle	numerical	
+2022	Maths	image	36	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Critical point of a product of powers	Nature of critical point at a root of high odd-power factor	conceptual	
+2022	Maths	image	37	Mathematics	Category-1	1	0.25	MCQ1	M12-9	Solution of first-order ODE	Identify function in implicit solution of a ODE with exponential of sine	derivation	
+2022	Maths	image	38	Mathematics	Category-1	1	0.25	MCQ1	M12-8	Area between two parabolas	Area bounded by two given parabolas	numerical	
+2022	Maths	image	39	Mathematics	Category-1	1	0.25	MCQ1	X:Applied Kinematics	Maximum velocity from acceleration	Maximum speed of particle whose acceleration decreases with time squared	numerical	
+2022	Maths	image	40	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Unit vector perpendicular to vectors	Find unit vector perpendicular to given vector and coplanar conditions	numerical	
+2022	Maths	image	41	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Second tangent from origin to circle	Equation of the other tangent from origin to a circle given one tangent	numerical	
+2022	Maths	image	42	Mathematics	Category-1	1	0.25	MCQ1	M11-8	G.P. and logs in A.P.	Type of triangle with sides in G.P. and log differences in A.P.	reasoning	
+2022	Maths	image	43	Mathematics	Category-1	1	0.25	MCQ1	M11-8	Compare sum of squares power and factorial	Order relation between two sequences involving sum of squares and factorial	reasoning	
+2022	Maths	image	44	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Complex number cube relation	Relation among real and imaginary parts from cube of conjugate-type complex number	numerical	
+2022	Maths	image	45	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Nature of roots of quadratic	Whether roots are rational when coefficients are odd integers	reasoning	
+2022	Maths	image	46	Mathematics	Category-1	1	0.25	MCQ1	X:Number Theory	Trailing zeros of factorial	Count of zeros at the end of a factorial expression	numerical	
+2022	Maths	image	47	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Argument range in complex disc	Difference between max and min principal argument for points in a disc	numerical	
+2022	Maths	image	48	Mathematics	Category-1	1	0.25	MCQ1	X:Mathematical Induction	Inequality of exponential and polynomial	Compare two expressions in n for all natural numbers	reasoning	
+2022	Maths	image	49	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Counting disjoint subset pairs	Count pairs of subsets with empty intersection	numerical	
+2022	Maths	image	50	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Arrangement with alternating colours	Count arrangements of numbered black and white balls alternating colours	numerical	
+2022	Maths	image	51	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Focal chords of a parabola	Locus where cross chords of two focal chords meet	conceptual	
+2022	Maths	image	52	Mathematics	Category-2	2	0.5	MCQ1	M12-1	Injective or surjective mapping	Nature of a function defined with absolute value on an interval	conceptual	
+2022	Maths	image	53	Mathematics	Category-2	2	0.5	MCQ1	M12-7	Integral inequality function	Bounds for a function satisfying an integral inequality	reasoning	
+2022	Maths	image	54	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Hyperbola and equilateral triangle	Range of eccentricity when a double ordinate and centre form an equilateral triangle	numerical	
+2022	Maths	image	55	Mathematics	Category-2	2	0.5	MCQ1	M11-12	Limit giving constants	Find constants for which limit of rational minus linear is zero	numerical	
+2022	Maths	image	56	Mathematics	Category-2	2	0.5	MCQ1	M12-9	Change of variable in ODE	Constant after transforming a second-order ODE with trig-log substitution	derivation	
+2022	Maths	image	57	Mathematics	Category-2	2	0.5	MCQ1	M12-7	Compare integrals	Which of several definite integrals is the greatest	reasoning	
+2022	Maths	image	58	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Circle about right triangle at origin	Diameter of circumcircle given distances to tangent at origin	numerical	
+2022	Maths	image	59	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Circle through tangent and normal feet	Radius of circle through point and feet of tangent and normal on a parabola	numerical	
+2022	Maths	image	60	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Angle between tangents	Angle between tangents drawn from an external point to a parabola	numerical	
+2022	Maths	image	61	Mathematics	Category-2	2	0.5	MCQ1	M12-10	Maximum modulus of vector	Maximum value of a vector magnitude from conditions on unit vectors	numerical	
+2022	Maths	image	62	Mathematics	Category-2	2	0.5	MCQ1	M12-6	Maximum of exponential trig function	Maximum of e to a sine plus cosine expression	numerical	
+2022	Maths	image	63	Mathematics	Category-2	2	0.5	MCQ1	X:Logarithmic Inequalities	Logarithmic inequality	Range of x satisfying a logarithmic inequality with base 25	numerical	
+2022	Maths	image	64	Mathematics	Category-2	2	0.5	MCQ1	M12-4	Eigenvalue determinant	Find matrix entries given roots of the characteristic equation	numerical	
+2022	Maths	image	65	Mathematics	Category-2	2	0.5	MCQ1	M11-4	Minimum sum of squares of roots	Parameter value minimizing sum of squares of roots of a quadratic	numerical	
+2022	Maths	image	66	Mathematics	Category-3	2	0	MCQM	M11-10	Midpoints of ellipse chords	Locus of midpoints of chords from end of minor axis	reasoning	
+2022	Maths	image	67	Mathematics	Category-3	2	0	MCQM	M11-9	Family of lines with fixed slope	Nature of lines with fixed slope and fixed x-coordinate varying y-coordinate	conceptual	
+2022	Maths	image	68	Mathematics	Category-3	2	0	MCQM	M12-1	Union and intersection of equivalence relations	Which combinations of two equivalence relations stay equivalence relations	conceptual	
+2022	Maths	image	69	Mathematics	Category-3	2	0	MCQM	M12-6	Maximum area of sector	Radius maximizing flower bed sector area for fixed fence length	numerical	
+2022	Maths	image	70	Mathematics	Category-3	2	0	MCQM	M11-10	Line tangent to conics	Which conics the given line touches	numerical	
+2022	Maths	image	71	Mathematics	Category-3	2	0	MCQM	M12-6	Polynomial with positive derivative	Consequences on roots of a strictly increasing polynomial	reasoning	
+2022	Maths	image	72	Mathematics	Category-3	2	0	MCQM	X:Applied Kinematics	Stone dropped from rising balloon	Height of balloon when a dropped stone reaches the ground	numerical	
+2022	Maths	image	73	Mathematics	Category-3	2	0	MCQM	M12-5	Roots of function with sine and cosine	Existence and sign of roots of a mixed polynomial-trig function	reasoning	
+2022	Maths	image	74	Mathematics	Category-3	2	0	MCQM	M11-4	Argument of product and quotient	Which statements on principal argument of product and quotient hold	conceptual	
+2022	Maths	image	75	Mathematics	Category-3	2	0	MCQM	M12-4	Matrix with trig entries	Which quantities the determinant of a trig-entry matrix is independent of	reasoning	
+2022	Phy-Chem	image	1	Physics	Category-1	1	0.25	MCQ1	P11-6	Moment of inertia of three particles	Moment of inertia of three equal masses at triangle corners about a line through one vertex	numerical	
+2022	Phy-Chem	image	2	Physics	Category-1	1	0.25	MCQ1	P11-7	Final speed after launch at root three times escape speed	Speed far from earth when a body is thrown up faster than escape speed	numerical	
+2022	Phy-Chem	image	3	Physics	Category-1	1	0.25	MCQ1	P11-13	Superposition of two equal SHMs	Phase difference when resultant amplitude equals each component amplitude	numerical	
+2022	Phy-Chem	image	4	Physics	Category-1	1	0.25	MCQ1	P11-6	Angular momentum of projectile at top	Dependence on launch speed of angular momentum about origin at maximum height	reasoning	
+2022	Phy-Chem	image	5	Physics	Category-1	1	0.25	MCQ1	P11-9	Coalescing mercury drops	Relative change in surface energy when 27 drops merge into one	numerical	
+2022	Phy-Chem	image	6	Physics	Category-1	1	0.25	MCQ1	P11-12	Most probable speed along gas path	Rank most probable molecular speeds at states along isotherms and a path	reasoning	
+2022	Phy-Chem	image	7	Physics	Category-1	1	0.25	MCQ1	P11-8	Actual length of stretched string	Natural length of a hanging string from two lengths under two loads	numerical	
+2022	Phy-Chem	image	8	Physics	Category-1	1	0.25	MCQ1	P11-11	Heat given to diatomic gas	Total heat for a constant volume rise followed by isothermal expansion	numerical	
+2022	Phy-Chem	image	9	Physics	Category-1	1	0.25	MCQ1	P12-2	Charge on axis between two equal charges	Restoring force on a small perpendicular displacement of a central charge	reasoning	
+2022	Phy-Chem	image	10	Physics	Category-1	1	0.25	MCQ1	P11-11	Adiabatic relation for given internal energy	Invariant combination for adiabatic process when energy depends on P squared and V	derivation	
+2022	Phy-Chem	image	11	Physics	Category-1	1	0.25	MCQ1	P12-2	Charges in cavities of a conductor	Force between two charges placed in separate cavities of a neutral conductor	conceptual	
+2022	Phy-Chem	image	12	Physics	Category-1	1	0.25	MCQ1	P12-2	Potential between concentric spheres	Potential at a mid radius with outer shell grounded and inner shell charged	numerical	
+2022	Phy-Chem	image	13	Physics	Category-1	1	0.25	MCQ1	P12-4	Moving line charges balance	Speed at which magnetic attraction cancels electric repulsion between moving line charges	derivation	
+2022	Phy-Chem	image	14	Physics	Category-1	1	0.25	MCQ1	P12-2	Field plot from potential graph	Choose electric field graph matching a piecewise linear potential graph	diagram/graph	
+2022	Phy-Chem	image	15	Physics	Category-1	1	0.25	MCQ1	P12-4	Force on wire in varying field	Value of constant in force on a wire carrying current in a field varying with position	numerical	
+2022	Phy-Chem	image	16	Physics	Category-1	1	0.25	MCQ1	P12-6	Charge from flux change	Charge flowing in a coil when flux changes by a given amount	numerical	
+2022	Phy-Chem	image	17	Physics	Category-1	1	0.25	MCQ1	P12-4	Torque on orbiting electron in field	Relation between torque and angular momentum for orbiting electron in perpendicular field	conceptual	
+2022	Phy-Chem	image	18	Physics	Category-1	1	0.25	MCQ1	P12-7	RC or RL for given phase lag	Choose component values giving a quarter-pi phase difference at given frequency	numerical	
+2022	Phy-Chem	image	19	Physics	Category-1	1	0.25	MCQ1	P12-3	Battery as constant voltage source	Condition on internal resistance for steady terminal voltage	conceptual	
+2022	Phy-Chem	image	20	Physics	Category-1	1	0.25	MCQ1	P12-10	Intensity ratio from fringe contrast	Ratio of intensities of two interfering waves from max to min intensity ratio	numerical	
+2022	Phy-Chem	image	21	Physics	Category-1	1	0.25	MCQ1	P12-10	Resolution of eye and printer dots	Minimum viewing distance so printed dots are not resolved	numerical	
+2022	Phy-Chem	image	22	Physics	Category-1	1	0.25	MCQ1	P12-11	Kinetic energies at equal de Broglie wavelength	Order of kinetic energies of electron, alpha and proton with same wavelength	reasoning	
+2022	Phy-Chem	image	23	Physics	Category-1	1	0.25	MCQ1	P12-10	Intensity at quarter wavelength path difference	Intensity at a point given intensity at one wavelength path difference	numerical	
+2022	Phy-Chem	image	24	Physics	Category-1	1	0.25	MCQ1	P12-14	Zener regulator series resistance	Maximum series resistor so the Zener regulates within current limits	numerical	
+2022	Phy-Chem	image	25	Physics	Category-1	1	0.25	MCQ1	P12-14	Simplify Boolean expression	Reduce a given logic expression	reasoning	
+2022	Phy-Chem	image	26	Physics	Category-1	1	0.25	MCQ1	P12-12	Bohr model with doubled angular momentum steps	Longest visible wavelength when angular momentum is quantised in even multiples	numerical	
+2022	Phy-Chem	image	27	Physics	Category-1	1	0.25	MCQ1	P11-1	Relative error of a quotient	Combined percentage error in a quantity built from powers of four measured quantities	numerical	
+2022	Phy-Chem	image	28	Physics	Category-1	1	0.25	MCQ1	P11-1	Dimension of black hole entropy constant	Dimension of the factor linking entropy, Boltzmann constant and area	numerical	
+2022	Phy-Chem	image	29	Physics	Category-1	1	0.25	MCQ1	P11-5	Force from kinetic energy graph	Force at a position from slope of kinetic energy against position	numerical	
+2022	Phy-Chem	image	30	Physics	Category-1	1	0.25	MCQ1	P11-6	Direction of cross product in orbit	Direction of momentum cross angular momentum at an orbit point	reasoning	
+2022	Phy-Chem	image	31	Physics	Category-2	2	0.5	MCQ1	P11-11	Heat along a polytropic path	Total heat absorbed by a monatomic gas along a given polytrope at set specific heat	derivation	
+2022	Phy-Chem	image	32	Physics	Category-2	2	0.5	MCQ1	P12-2	Potential of middle concentric shell	Potential of the middle of three charged shells with given surface densities	numerical	
+2022	Phy-Chem	image	33	Physics	Category-2	2	0.5	MCQ1	P12-4	Force on springs from semicircular wire	Force on each spring supporting a current-carrying semicircular wire in a field	numerical	
+2022	Phy-Chem	image	34	Physics	Category-2	2	0.5	MCQ1	P12-2	Equivalent capacitance of network	Equivalent capacitance of three equal capacitors with shorting wires	numerical	
+2022	Phy-Chem	image	35	Physics	Category-2	2	0.5	MCQ1	P11-5	Initial force on golf ball	Peak force at start of contact when force falls linearly to zero	numerical	
+2022	Phy-Chem	image	36	Physics	Category-3	2	0	MCQM	P11-8	Load versus elongation of two wires	Compare cross section and Young modulus from load-extension graphs	reasoning	
+2022	Phy-Chem	image	37	Physics	Category-3	2	0	MCQM	P12-1	Flux through hemisphere	Which statements about flux through curved and flat faces of a hemisphere in a uniform field hold	conceptual	
+2022	Phy-Chem	image	38	Physics	Category-3	2	0	MCQM	P12-6	Loop pulled out of magnetic field	Which statements about current, direction and induced emf in a moving rectangular loop hold	reasoning	
+2022	Phy-Chem	image	39	Physics	Category-3	2	0	MCQM	P12-12	Hydrogen photons absorbed by helium ion	Which statements about helium ion transitions and spectrum lines hold	reasoning	
+2022	Phy-Chem	image	40	Physics	Category-3	2	0	MCQM	P11-3	Circular motion kinematics	Which statements about energy, path and acceleration hold for position given as cosine and sine	conceptual	
+2022	Phy-Chem	image	41	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Monobromination products of butane	Count of monobromo products including stereoisomers from radical bromination of n-butane	reasoning	
+2022	Phy-Chem	image	42	Chemistry	Category-1	1	0.25	MCQ1	C12-8	Acidity of hydroxybenzoic acids	Order of acidity of salicylic, 4-hydroxy and 2,6-dihydroxy benzoic acids	conceptual	
+2022	Phy-Chem	image	43	Chemistry	Category-1	1	0.25	MCQ1	C11-8	Enol form of ketoester	Pick the enol tautomer of ethyl 3-oxobutanoate	reasoning	
+2022	Phy-Chem	image	44	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Stability of butane conformers	Order of stability of three Newman projections of n-butane	conceptual	
+2022	Phy-Chem	image	45	Chemistry	Category-1	1	0.25	MCQ1	C11-1	Oxygen for burning benzene	Volume of oxygen at STP for complete combustion of a given mass of benzene	numerical	
+2022	Phy-Chem	image	46	Chemistry	Category-1	1	0.25	MCQ1	C11-1	Weighing oxalic acid for solution	Mass of oxalic acid for 100 mL of a given normality	numerical	
+2022	Phy-Chem	image	47	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Addition of HBr to trifluoropropene	Major product when HBr adds to a trifluoromethyl alkene	reasoning	
+2022	Phy-Chem	image	48	Chemistry	Category-1	1	0.25	MCQ1	C11-2	Bohr radius of hydrogen and helium ion	Ratio of ground state radii of hydrogen and helium ion	numerical	
+2022	Phy-Chem	image	49	Chemistry	Category-1	1	0.25	MCQ1	C11-2	Valid quantum number set	Choose the allowed set of four quantum numbers	recall	
+2022	Phy-Chem	image	50	Chemistry	Category-1	1	0.25	MCQ1	X:States of Matter	Validity of Avogadro law	Type of gas for which Avogadro law applies	recall	
+2022	Phy-Chem	image	51	Chemistry	Category-1	1	0.25	MCQ1	C11-1	Minimum atomic mass from two oxides	Least atomic mass of metal from metal to oxygen ratios in two oxides	numerical	
+2022	Phy-Chem	image	52	Chemistry	Category-1	1	0.25	MCQ1	C11-2	de Broglie wavelength order at equal speed	Order of wavelengths of electron, proton and alpha particle at equal speed	reasoning	
+2022	Phy-Chem	image	53	Chemistry	Category-1	1	0.25	MCQ1	C11-1	Molecules in a water drop	Number of water molecules in one drop given drops per millilitre	numerical	
+2022	Phy-Chem	image	54	Chemistry	Category-1	1	0.25	MCQ1	C12-4	Unpaired electrons in manganese ion	Number of unpaired electrons in divalent manganese	recall	
+2022	Phy-Chem	image	55	Chemistry	Category-1	1	0.25	MCQ1	X:States of Matter	Average speed equal for two gases	Temperature ratio when average speeds of hydrogen and oxygen match	numerical	
+2022	Phy-Chem	image	56	Chemistry	Category-1	1	0.25	MCQ1	X:Qualitative Inorganic Analysis	Magnesium phosphate precipitate	Formula of white precipitate from magnesium solution with phosphate reagent in ammonia buffer	recall	
+2022	Phy-Chem	image	57	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Non-linear molecule pair	Pick the pair of non-linear molecules from a list of five	reasoning	
+2022	Phy-Chem	image	58	Chemistry	Category-1	1	0.25	MCQ1	X:Solid State	Atoms per cubic unit cell	Number of atoms in body-centred and face-centred cubic cells	recall	
+2022	Phy-Chem	image	59	Chemistry	Category-1	1	0.25	MCQ1	X:Hydrogen	Metals giving nascent hydrogen in alkali	Metal pair that releases hydrogen in alkaline medium	recall	
+2022	Phy-Chem	image	60	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Bond order in boron trifluoride	Bond order of B-F bond in BF3	recall	
+2022	Phy-Chem	image	61	Chemistry	Category-1	1	0.25	MCQ1	C12-5	Formula of sodium nitroprusside	Correct formula of sodium nitroprusside	recall	
+2022	Phy-Chem	image	62	Chemistry	Category-1	1	0.25	MCQ1	C12-5	Nickel cyanide complex geometry	Shape and magnetism of the tetracyanonickelate ion	reasoning	
+2022	Phy-Chem	image	63	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Boiling point of water versus HF	Reason water boils higher than hydrogen fluoride	conceptual	
+2022	Phy-Chem	image	64	Chemistry	Category-1	1	0.25	MCQ1	X:Qualitative Inorganic Analysis	Lead salt precipitate dissolving on heating	Identify acid radical from white lead precipitate soluble in warm water	reasoning	
+2022	Phy-Chem	image	65	Chemistry	Category-1	1	0.25	MCQ1	C11-7	Oxidation state of chromium	Oxidation states of chromium in dichromate and in chromium pentoxide	numerical	
+2022	Phy-Chem	image	66	Chemistry	Category-1	1	0.25	MCQ1	X:Hydrogen	Radioactive hydrogen isotope	Which hydrogen isotope is radioactive	recall	
+2022	Phy-Chem	image	67	Chemistry	Category-1	1	0.25	MCQ1	X:p-Block Elements	Acidity of halogen hydracids	Correct order of acid strength of hydrogen halides	conceptual	
+2022	Phy-Chem	image	68	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Hybridisation of carbanions	Hybridisation of the negative carbon in two carbanions	reasoning	
+2022	Phy-Chem	image	69	Chemistry	Category-1	1	0.25	MCQ1	C11-8	Relationship between two stereoisomers	Identify whether two drawn alkenols are enantiomers, diastereomers or identical	reasoning	
+2022	Phy-Chem	image	70	Chemistry	Category-1	1	0.25	MCQ1	C11-8	Stability of free radicals	Order of stability of three substituted radicals	conceptual	
+2022	Phy-Chem	image	71	Chemistry	Category-2	2	0.5	MCQ1	C11-9	Partial hydrogenation of benzene	Product when benzene reacts with one equivalent of hydrogen	reasoning	
+2022	Phy-Chem	image	72	Chemistry	Category-2	2	0.5	MCQ1	C12-1	Colligative property statement	Pick the correct statement among vapour pressure, osmotic, boiling and freezing effects	conceptual	
+2022	Phy-Chem	image	73	Chemistry	Category-2	2	0.5	MCQ1	X:States of Matter	Temperature for given molecular speeds	Temperature at which helium most probable speed is half rms speed of hydrogen	numerical	
+2022	Phy-Chem	image	74	Chemistry	Category-2	2	0.5	MCQ1	C11-3	Electron affinity order	Correct pair of electron affinity orders among O, S, F and Cl	recall	
+2022	Phy-Chem	image	75	Chemistry	Category-2	2	0.5	MCQ1	C12-8	Grignard with chlorobenzaldehyde	Product of Grignard from bromochlorobenzene with a chlorobenzaldehyde	reasoning	
+2022	Phy-Chem	image	76	Chemistry	Category-3	2	0	MCQM	C12-8	Reduction of ketone to alkane	Which reagents convert a substituted cyclohexanone to the alkane	reasoning	
+2022	Phy-Chem	image	77	Chemistry	Category-3	2	0	MCQM	C11-6	Incorrect statements on pH	Which statements about salt pH, very dilute acid and conjugate acid are wrong	conceptual	
+2022	Phy-Chem	image	78	Chemistry	Category-3	2	0	MCQM	X:p-Block Elements	Promoters in ammonia synthesis	Which substances act as promoters in the Haber process	recall	
+2022	Phy-Chem	image	79	Chemistry	Category-3	2	0	MCQM	X:p-Block Elements	Statements about diborane	Which statements about hybridisation, magnetism and bonding of diborane are correct	conceptual	
+2022	Phy-Chem	image	80	Chemistry	Category-3	2	0	MCQM	C12-8	Grignard giving enantiomers	Which carbonyl compounds give enantiomeric products with methylmagnesium iodide	reasoning	
+2023	Maths	text	1	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Determinant of 2x2 family	Sum of determinants of a family of 2x2 matrices indexed by r	numerical	
+2023	Maths	text	2	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Determinant of power sums	3x3 determinant of power sums of quadratic roots expressed via discriminant	numerical	
+2023	Maths	text	3	Mathematics	Category-1	1	0.25	MCQ1	M12-3	Properties of a numeric 3x3 matrix	Decide a property of a given matrix: determinant divisibility, zero, or orthogonality	reasoning	
+2023	Maths	text	4	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Transitive relations composition	Whether composition of two transitive relations is transitive or equivalence	conceptual	
+2023	Maths	text	5	Mathematics	Category-1	1	0.25	MCQ1	M12-13	Independent events probabilities	Find individual probabilities from joint and neither-event probabilities of independent events	numerical	
+2023	Maths	text	6	Mathematics	Category-1	1	0.25	MCQ1	M11-1	Set identities	Judge which set-theoretic identity is valid	reasoning	
+2023	Maths	text	7	Mathematics	Category-1	1	0.25	MCQ1	M11-3	Trigonometric equation with G.P.	Solve for angle when sine, cosine and tangent form a G.P.	numerical	
+2023	Maths	text	8	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Polar equation of a conic	Identify the curve given by a polar equation with shifted cosine	conceptual	
+2023	Maths	text	9	Mathematics	Category-1	1	0.25	MCQ1	M11-14	Dice product probabilities	Order probabilities of product values from two dice	numerical	
+2023	Maths	text	10	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Family of concurrent lines	Find fixed point through which lines with a coefficient relation pass	numerical	
+2023	Maths	text	11	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Concurrent lines condition	Locate a point on a line from concurrency of three lines	reasoning	
+2023	Maths	text	12	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Locus of midpoint construction	Identify the locus of a derived midpoint in a coordinate construction	reasoning	
+2023	Maths	text	13	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Parabola section locus	Locus of a point dividing a line from the vertex to a parabola point	numerical	
+2023	Maths	text	14	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Ellipse tangent intercepts	Minimum product of intercepts of an ellipse tangent on the axes	numerical	
+2023	Maths	text	15	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Isosceles triangle incircle	Distance from incentre to midpoint of base in a given isosceles triangle	numerical	chapter unsure (plane geometry)
+2023	Maths	text	16	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Ellipse eccentricity	Eccentricity of ellipse when line joining focus to minor-axis end has given inclination	numerical	
+2023	Maths	text	17	Mathematics	Category-1	1	0.25	MCQ1	M12-11	Distance between parallel planes	Plane through two lines and its distance from another plane, find parameter	numerical	
+2023	Maths	text	18	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Hyperbola normals intersection	Coordinate of intersection of normals at two hyperbola points with angle condition	numerical	
+2023	Maths	text	19	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Continuity with greatest integer	Continuity of floor(x^2) times sine function	conceptual	
+2023	Maths	text	20	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Iterated log derivative	Product with iterated logarithms times derivative of the n-fold log	numerical	
+2023	Maths	text	21	Mathematics	Category-1	1	0.25	MCQ1	M12-11	Angle between plane normal and axis	Angle of a plane normal with the x-axis	numerical	
+2023	Maths	text	22	Mathematics	Category-1	1	0.25	MCQ1	M11-12	Limit of root of product	Limit of x minus nth root of a polynomial product as x tends to infinity	numerical	
+2023	Maths	text	23	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Differentiability at a point	Whether and what the derivative exists for a piecewise oscillating function at 1	conceptual	
+2023	Maths	text	24	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Limit via derivatives	Limit of ratio of function differences using given derivative values	numerical	
+2023	Maths	text	25	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Differential relation from inverse trig	Coefficients of second-order relation satisfied by a function defined with inverse cosine and log	derivation	
+2023	Maths	text	26	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Mean value theorem bound	Estimate change of a function whose derivative is square-plus-constant	reasoning	
+2023	Maths	text	27	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integration by partial fractions	Find constant in the antiderivative of a rational function with three linear factors	numerical	
+2023	Maths	text	28	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral of floor over fractional part	Ratio of integrals of integer part and fractional part over [0, n]	numerical	
+2023	Maths	text	29	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral with trigonometric ratio	Find the function in the closed form of an integral of x squared over trig expression squared	derivation	
+2023	Maths	text	30	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Reduction type integral sequence	Nature of sequence of integrals of cos^n x cos nx	reasoning	
+2023	Maths	text	31	Mathematics	Category-1	1	0.25	MCQ1	M12-9	Homogeneous differential equation	Ratio x/y from the solution of a first-order homogeneous ODE	derivation	
+2023	Maths	text	32	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Bounding a definite integral	Estimate range of a definite integral with n-th power in denominator	reasoning	
+2023	Maths	text	33	Mathematics	Category-1	1	0.25	MCQ1	M12-9	Exponential solution of an ODE	Number of values of k for which exponential satisfies a nonlinear ODE	numerical	
+2023	Maths	text	34	Mathematics	Category-1	1	0.25	MCQ1	M12-9	Change of variable in ODE	Transform a second-order ODE using a trig-log substitution	derivation	
+2023	Maths	text	35	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Maximum height of projectile	Maximum of a quadratic displacement-time expression	numerical	
+2023	Maths	text	36	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Hyperbola tangent equation	Equation of tangent at a point of a hyperbola with given foci and point	numerical	
+2023	Maths	text	37	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Extrema of a piecewise function	Existence of max and min for a discontinuous piecewise function on a closed interval	conceptual	
+2023	Maths	text	38	Mathematics	Category-1	1	0.25	MCQ1	M12-8	Average length of hyperbola chords	Average vertical chord length of hyperbola over a range of x	numerical	
+2023	Maths	text	39	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Scalar triple product maximum	Value of parameter that maximises a scalar triple product	numerical	
+2023	Maths	text	40	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Maximising an angle subtended	Position on x-axis maximising the angle subtended by two fixed points	numerical	
+2023	Maths	text	41	Mathematics	Category-1	1	0.25	MCQ1	M11-8	Logarithms in A.P.	Solve for x when terms with exponentials and logs are in A.P.	numerical	
+2023	Maths	text	42	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Reflection of line in complex plane	Equation of reflection of a line given in complex form in the real axis	reasoning	
+2023	Maths	text	43	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Square vertices as complex numbers	Express fourth vertex of a square in terms of two other vertices	numerical	
+2023	Maths	text	44	Mathematics	Category-1	1	0.25	MCQ1	M11-13	Variance of an A.P.	Difference between mean of squares and square of mean for an arithmetic progression	derivation	
+2023	Maths	text	45	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Arrangements with vowel order fixed	Count arrangements of an 8-letter word keeping vowel order	numerical	
+2023	Maths	text	46	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Distribution of objects among persons	Ways where at least one person gets nothing	numerical	
+2023	Maths	text	47	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Root location of quadratic	Condition from roots lying on either side of 2	reasoning	
+2023	Maths	text	48	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Subset choice counting	Count pairs of subsets where second has one more element than first	numerical	
+2023	Maths	text	49	Mathematics	Category-1	1	0.25	MCQ1	M12-3	Orthogonal matrices sum	Nature of sum of two orthogonal matrices with opposite determinants	reasoning	
+2023	Maths	text	50	Mathematics	Category-1	1	0.25	MCQ1	X:Mathematical Induction	Divisibility of expression	Divisibility of an exponential expression for all natural numbers	reasoning	
+2023	Maths	text	51	Mathematics	Category-2	2	0.5	MCQ1	M11-2	Domain and range of relation	Domain and range of a linear relation on natural numbers	numerical	
+2023	Maths	text	52	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Parabola reflection property	Line along which a ray from focus reflects off a parabola	numerical	
+2023	Maths	text	53	Mathematics	Category-2	2	0.5	MCQ1	M12-3	Orthogonal matrix similarity	Find entries of an orthogonal matrix that conjugates one matrix to another	numerical	
+2023	Maths	text	54	Mathematics	Category-2	2	0.5	MCQ1	M11-12	Limit of a telescoping sum	Evaluate limit of sum with 2^k 3^k denominators	numerical	
+2023	Maths	text	55	Mathematics	Category-2	2	0.5	MCQ1	M12-9	Forming differential equation	ODE for family y equals exponent of a times sine	derivation	
+2023	Maths	text	56	Mathematics	Category-2	2	0.5	MCQ1	M11-3	Locus from trigonometric identity	Shape of the locus given by sum of sine squares equal one	conceptual	
+2023	Maths	text	57	Mathematics	Category-2	2	0.5	MCQ1	M12-5	Second derivative relation	Identify parameter value in second-order equation for sin(k theta)	derivation	
+2023	Maths	text	58	Mathematics	Category-2	2	0.5	MCQ1	M12-5	Sign changes of oscillating function	How often sin(1/x^3)-type function changes sign in an interval	conceptual	
+2023	Maths	text	59	Mathematics	Category-2	2	0.5	MCQ1	M12-7	Definite integral of trig powers	Integral of sin^6 cos over zero to half-pi	numerical	
+2023	Maths	text	60	Mathematics	Category-2	2	0.5	MCQ1	M12-7	Mean value of sine	Average ordinate of the sine curve over [0, pi]	numerical	
+2023	Maths	text	61	Mathematics	Category-2	2	0.5	MCQ1	M12-6	Tangent intercept on astroid	Behaviour of tangent segment between axes for astroid curve	conceptual	
+2023	Maths	text	62	Mathematics	Category-2	2	0.5	MCQ1	M12-10	Parallelepiped volume from cross products	Volume of parallelepiped from cross-product edges given original volume	numerical	
+2023	Maths	text	63	Mathematics	Category-2	2	0.5	MCQ1	M12-6	Global maximum of exponential sum	Where e^sin plus e^cos attains global max	reasoning	
+2023	Maths	text	64	Mathematics	Category-2	2	0.5	MCQ1	M11-8	AP, GP, HP and discriminant	Which progression types are impossible for coefficients of a quadratic with no real roots	reasoning	
+2023	Maths	text	65	Mathematics	Category-2	2	0.5	MCQ1	M11-8	AM-GM minimum of cyclic sum	Minimum value of a cyclic sum of ratios of positive reals	reasoning	
+2023	Maths	text	66	Mathematics	Category-3	2	0	MCQM	M11-10	Ellipse with major axis on y-axis	Range of parameter from ellipse condition with decreasing function denominators	reasoning	
+2023	Maths	text	67	Mathematics	Category-3	2	0	MCQM	M11-9	Rectangle vertices on lines	Possible coordinates of fourth vertex of rectangle with sides parallel to given line	numerical	
+2023	Maths	text	68	Mathematics	Category-3	2	0	MCQM	M12-1	Equivalence relation operations	Which operations on equivalence relations again give equivalence relations	conceptual	
+2023	Maths	text	69	Mathematics	Category-3	2	0	MCQM	M12-5	Derivative functional equation	Exponent making derivative additive for all positive arguments	reasoning	
+2023	Maths	text	70	Mathematics	Category-3	2	0	MCQM	M12-7	Periodic functions and integrals	True statements on integral over a period and periodicity of a rational-indicator function	conceptual	
+2023	Maths	text	71	Mathematics	Category-3	2	0	MCQM	X:Applied Kinematics	Rising balloon and dropped stone	Time and height for a stone dropped from a uniformly accelerating balloon	numerical	
+2023	Maths	text	72	Mathematics	Category-3	2	0	MCQM	M12-6	Extrema of cube-root expression	Locations of maxima and minima for a function with fractional power	numerical	
+2023	Maths	text	73	Mathematics	Category-3	2	0	MCQM	M12-7	Integral equation for a function	Value of integral of function defined through an integral equation	numerical	
+2023	Maths	text	74	Mathematics	Category-3	2	0	MCQM	M11-4	Complex number condition	Nature of ratio of two complex numbers satisfying a relation	reasoning	
+2023	Maths	text	75	Mathematics	Category-3	2	0	MCQM	M11-6	Combination lock counting	Count failed attempts in a ring lock and properties of the count	numerical	
+2023	Phy-Chem	text	1	Physics	Category-1	1	0.25	MCQ1	P11-13	SHM acceleration-period graph	Identify the graph of product of acceleration and period against displacement in SHM	diagram/graph	
+2023	Phy-Chem	text	2	Physics	Category-1	1	0.25	MCQ1	P11-14	Travelling wave displacement	Write the displacement expression at a later time for a plane progressive wave	numerical	
+2023	Phy-Chem	text	3	Physics	Category-1	1	0.25	MCQ1	P11-9	Liquid in accelerated U-tube	Height difference between arms of a U-tube moving with horizontal acceleration	conceptual	
+2023	Phy-Chem	text	4	Physics	Category-1	1	0.25	MCQ1	P11-12	Average versus rms speed	Compare average and rms speed for six given molecular speeds	numerical	
+2023	Phy-Chem	text	5	Physics	Category-1	1	0.25	MCQ1	P11-9	Speed from a piston pump	Efflux speed of liquid from a pump orifice under constant piston force	numerical	
+2023	Phy-Chem	text	6	Physics	Category-1	1	0.25	MCQ1	P11-10	Specific heat from heating curves	Compare specific heats of two substances from temperature-time graph at constant heating rate	diagram/graph	
+2023	Phy-Chem	text	7	Physics	Category-1	1	0.25	MCQ1	P11-11	Heat absorbed along second path	Heat absorbed along a two-step path given direct-path work and heat	numerical	
+2023	Phy-Chem	text	8	Physics	Category-1	1	0.25	MCQ1	P12-1	Field of semicircular rod	Electric field at centre of a semicircle with sine-varying linear charge	numerical	
+2023	Phy-Chem	text	9	Physics	Category-1	1	0.25	MCQ1	P12-1	Dipole near charged cylinder	Force and torque on a dipole placed near a uniformly charged infinite cylinder	conceptual	
+2023	Phy-Chem	text	10	Physics	Category-1	1	0.25	MCQ1	P12-2	Charge on plate surfaces	Charge distribution on four surfaces of two charged parallel plates	numerical	
+2023	Phy-Chem	text	11	Physics	Category-1	1	0.25	MCQ1	P12-4	Force on wire of sinusoidal shape	Magnetic force on a current-carrying wire of sine shape in uniform field	numerical	
+2023	Phy-Chem	text	12	Physics	Category-1	1	0.25	MCQ1	P12-2	Field from equipotential lines	X-component of electric field from two equipotentials on a grid	numerical	
+2023	Phy-Chem	text	13	Physics	Category-1	1	0.25	MCQ1	P12-2	Work near a dipole	Work to move a charge between two points around a point dipole	numerical	
+2023	Phy-Chem	text	14	Physics	Category-1	1	0.25	MCQ1	P12-8	Magnetic field of EM wave	Direction of magnetic field for a given electric field and propagation direction	reasoning	
+2023	Phy-Chem	text	15	Physics	Category-1	1	0.25	MCQ1	P12-4	Charged particle in magnetic field	Trajectory type and time to reach a height for a charge with oblique velocity	numerical	
+2023	Phy-Chem	text	16	Physics	Category-1	1	0.25	MCQ1	P12-3	Voltmeter resistance	Find voltmeter resistance from a circuit with given reading	numerical	
+2023	Phy-Chem	text	17	Physics	Category-1	1	0.25	MCQ1	P12-10	Fringe visibility with intensity ratio	Condition on intensity ratio to maximise ratio of max to min intensity	reasoning	
+2023	Phy-Chem	text	18	Physics	Category-1	1	0.25	MCQ1	P12-6	Direction of wire current from induced current	Nature of wire current producing clockwise induced current in nearby loop	reasoning	
+2023	Phy-Chem	text	19	Physics	Category-1	1	0.25	MCQ1	P12-9	Three-lens system	Position and magnification of final image through three identical lenses	numerical	
+2023	Phy-Chem	text	20	Physics	Category-1	1	0.25	MCQ1	P12-9	Refraction graph between media	Relation of speeds and total internal reflection from sin i versus sin r graph	diagram/graph	
+2023	Phy-Chem	text	21	Physics	Category-1	1	0.25	MCQ1	P12-12	Hydrogen energy relative to excited state	Total energy of infinite level when first excited state is taken as zero potential energy	numerical	
+2023	Phy-Chem	text	22	Physics	Category-1	1	0.25	MCQ1	P12-14	Zener circuit load voltage	Voltage across load resistance in a Zener circuit	numerical	
+2023	Phy-Chem	text	23	Physics	Category-1	1	0.25	MCQ1	P12-14	Logic circuit combinations	Number of input combinations giving output zero in a three-input logic circuit	numerical	
+2023	Phy-Chem	text	24	Physics	Category-1	1	0.25	MCQ1	P12-10	X-ray Bragg condition	Condition for constructive interference of X-rays from crystal planes	recall	
+2023	Phy-Chem	text	25	Physics	Category-1	1	0.25	MCQ1	P11-6	Angular momentum of projectile	Variation of angular momentum at top of trajectory with projection angle	diagram/graph	
+2023	Phy-Chem	text	26	Physics	Category-1	1	0.25	MCQ1	P11-3	Force in non-uniform circular motion	Net force on a body in circular path with tangential acceleration	numerical	
+2023	Phy-Chem	text	27	Physics	Category-1	1	0.25	MCQ1	P11-1	Significant figures	Number of significant figures in a length written in metres	recall	
+2023	Phy-Chem	text	28	Physics	Category-1	1	0.25	MCQ1	P11-6	Mouse on rotating fan	Fractional loss of angular velocity when a mass lands on the rim of a rotating fan	numerical	
+2023	Phy-Chem	text	29	Physics	Category-1	1	0.25	MCQ1	P11-7	Equal g at height and depth	Relation between height H and planet radius when g matches at depth H	numerical	
+2023	Phy-Chem	text	30	Physics	Category-1	1	0.25	MCQ1	P11-5	Work to pull rope onto table	Work needed to lift hanging part of a rope back onto a table	numerical	
+2023	Phy-Chem	text	31	Physics	Category-2	2	0.5	MCQ1	P11-5	Chain of elastic collisions	Velocity of last ball in a chain of elastic collisions with halving masses	numerical	
+2023	Phy-Chem	text	32	Physics	Category-2	2	0.5	MCQ1	P11-7	Satellite periods and density	Compare densities of moon and earth from equal near-surface orbit periods	reasoning	
+2023	Phy-Chem	text	33	Physics	Category-2	2	0.5	MCQ1	P12-6	Magnet falling through ring	Speed-time graph for bar magnet falling through conducting ring	diagram/graph	
+2023	Phy-Chem	text	34	Physics	Category-2	2	0.5	MCQ1	P12-3	Heat from decaying current	Heat generated when current falls linearly to zero while charge Q passes	numerical	
+2023	Phy-Chem	text	35	Physics	Category-2	2	0.5	MCQ1	P11-1	Dimensional analysis of potential	Dimensions of constant in a modified gravitational potential	derivation	
+2023	Phy-Chem	text	36	Physics	Category-3	2	0	MCQM	P11-11	Cyclic process diagrams	Identify process types and net work in a cycle shown on two diagrams	reasoning	
+2023	Phy-Chem	text	37	Physics	Category-3	2	0	MCQM	P12-2	Capacitors with dielectric after opening switch	Energy and charge statements for two capacitors when a dielectric is inserted	reasoning	
+2023	Phy-Chem	text	38	Physics	Category-3	2	0	MCQM	P12-6	Induced field of changing magnetic field	Properties of induced field and charge acceleration for a time-varying magnetic field	reasoning	
+2023	Phy-Chem	text	39	Physics	Category-3	2	0	MCQM	P12-12	Bohr quantisation in a magnetic field	Statements on radii, velocity and energy for electron orbit in magnetic field with Bohr quantisation	reasoning	
+2023	Phy-Chem	text	40	Physics	Category-3	2	0	MCQM	P11-5	Work and energy in moving frames	Which work and kinetic energy statements hold for a ball thrown from a moving train	conceptual	
+2023	Phy-Chem	text	41	Chemistry	Category-1	1	0.25	MCQ1	C12-7	Boiling point order	Order of boiling points of an amine, an ether and an alcohol	conceptual	
+2023	Phy-Chem	text	42	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Identify alkyne from reactions	Identify alkyne from hydrogenation, ozonolysis and Perkin-type route to cinnamic acid	reasoning	
+2023	Phy-Chem	text	43	Chemistry	Category-1	1	0.25	MCQ1	C12-7	Acidity of substituted phenols	Order of acidity of phenols with different para substituents	conceptual	
+2023	Phy-Chem	text	44	Chemistry	Category-1	1	0.25	MCQ1	C12-8	Halogenation of methyl ketone	Products of bromination and haloform reaction sequence on a ketone	reasoning	
+2023	Phy-Chem	text	45	Chemistry	Category-1	1	0.25	MCQ1	C12-6	SN2 stereochemistry sequence	Stereochemistry of products in a sequence of SN2 substitutions on a chiral alcohol	reasoning	
+2023	Phy-Chem	text	46	Chemistry	Category-1	1	0.25	MCQ1	C11-2	de Broglie wavelength ratio	Ratio of de Broglie wavelengths of two moving balls with given masses and speeds	numerical	
+2023	Phy-Chem	text	47	Chemistry	Category-1	1	0.25	MCQ1	X:Solid State	Edge length of bcc cell	Edge length of body-centred cubic cell from atomic radius	numerical	
+2023	Phy-Chem	text	48	Chemistry	Category-1	1	0.25	MCQ1	X:States of Matter	rms speed after dissociation	rms speed of gas after temperature doubles and molecules dissociate	numerical	
+2023	Phy-Chem	text	49	Chemistry	Category-1	1	0.25	MCQ1	C11-1	Mass ordering in moles	Order given quantities by mass using mole and molecule counts	numerical	
+2023	Phy-Chem	text	50	Chemistry	Category-1	1	0.25	MCQ1	C12-3	Arrhenius linear plot	Which plot of rate constant against temperature is linear	conceptual	
+2023	Phy-Chem	text	51	Chemistry	Category-1	1	0.25	MCQ1	C12-2	Kohlrausch law	Equivalent conductance of acetic acid from salt conductances at infinite dilution	numerical	
+2023	Phy-Chem	text	52	Chemistry	Category-1	1	0.25	MCQ1	C12-3	Order from rate data	Orders with respect to A and B from three experiments	numerical	
+2023	Phy-Chem	text	53	Chemistry	Category-1	1	0.25	MCQ1	C11-7	Equivalent weight of oxidant	Equivalent weight of KIO3 in a redox reaction	numerical	
+2023	Phy-Chem	text	54	Chemistry	Category-1	1	0.25	MCQ1	C11-6	Free energy of water dissociation	Standard free energy change for ionisation of water given pH 7	numerical	
+2023	Phy-Chem	text	55	Chemistry	Category-1	1	0.25	MCQ1	X:s-Block Elements	Solvay process for potassium	Why potassium carbonate cannot be made by the Solvay process	recall	
+2023	Phy-Chem	text	56	Chemistry	Category-1	1	0.25	MCQ1	X:Nuclear Chemistry	Half-life equals decay constant	Common numerical value when half-life and decay constant are equal	numerical	
+2023	Phy-Chem	text	57	Chemistry	Category-1	1	0.25	MCQ1	C11-3	Ionisation of noble gas mixture	Ions formed when photons ionising argon hit a mixture of noble gases	reasoning	
+2023	Phy-Chem	text	58	Chemistry	Category-1	1	0.25	MCQ1	C12-1	Molar mass from osmotic pressure	Molar mass of polymer from osmotic pressure of its solution	numerical	
+2023	Phy-Chem	text	59	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Shapes of SF4, CF4, XeF4	Compare molecular shapes and lone pairs on the central atoms	conceptual	
+2023	Phy-Chem	text	60	Chemistry	Category-1	1	0.25	MCQ1	C11-4	sp hybridised nitrogen species	Which nitrogen-containing species has sp hybridisation	recall	
+2023	Phy-Chem	text	61	Chemistry	Category-1	1	0.25	MCQ1	C12-5	Magnetism of hexacyanido and hexafluorido iron complexes	Magnetic behaviour of two octahedral iron(III) complexes	conceptual	
+2023	Phy-Chem	text	62	Chemistry	Category-1	1	0.25	MCQ1	C12-5	Spin-only magnetic moments	Spin-only moment values of two iron complexes	numerical	
+2023	Phy-Chem	text	63	Chemistry	Category-1	1	0.25	MCQ1	X:p-Block Elements	Self-ionisation of BrF3	Ions formed by self-ionisation of bromine trifluoride	recall	
+2023	Phy-Chem	text	64	Chemistry	Category-1	1	0.25	MCQ1	C12-4	f-electron configuration	Which lanthanoid species has 4f2 configuration	recall	
+2023	Phy-Chem	text	65	Chemistry	Category-1	1	0.25	MCQ1	C12-5	Incorrect complex statement	Identify wrong statement about magnetism of vanadium, copper and cobalt complexes	reasoning	
+2023	Phy-Chem	text	66	Chemistry	Category-1	1	0.25	MCQ1	C11-8	C-O bond length in esters	Order of carbonyl-adjacent C-O bond lengths in three esters using resonance	conceptual	
+2023	Phy-Chem	text	67	Chemistry	Category-1	1	0.25	MCQ1	C11-8	Planar aromatic molecule	Which substituted benzaldehyde or nitro compound can have all atoms in one plane	reasoning	
+2023	Phy-Chem	text	68	Chemistry	Category-1	1	0.25	MCQ1	C11-8	IUPAC name of an unsaturated aldehyde	Correct IUPAC name for a branched enal	recall	
+2023	Phy-Chem	text	69	Chemistry	Category-1	1	0.25	MCQ1	C11-8	Stability of allylic carbocations	Order of stability of allylic carbocations with different heteroatom substituents	conceptual	
+2023	Phy-Chem	text	70	Chemistry	Category-1	1	0.25	MCQ1	C11-8	Stereoisomer relationships	Classify pairs of structures as enantiomers, diastereomers or identical	reasoning	
+2023	Phy-Chem	text	71	Chemistry	Category-2	2	0.5	MCQ1	C12-8	Identify ester from hydrolysis	Identify ester from hydrolysis, acid and chromic oxidation sequence	reasoning	
+2023	Phy-Chem	text	72	Chemistry	Category-2	2	0.5	MCQ1	X:States of Matter	Kinetic energy and speed in two cases	Compare average kinetic energy and average speed for two gases at changed M and T	reasoning	
+2023	Phy-Chem	text	73	Chemistry	Category-2	2	0.5	MCQ1	C12-1	Molarity from density	Molarity of a solution from mass of solute, water mass and density	numerical	
+2023	Phy-Chem	text	74	Chemistry	Category-2	2	0.5	MCQ1	C12-5	Paramagnetic nickel complex	Hybridisation and unpaired electrons in a tetrahedral nickel complex	reasoning	
+2023	Phy-Chem	text	75	Chemistry	Category-2	2	0.5	MCQ1	C12-8	Starting compound in Grignard-Wittig sequence	Identify starting carbonyl compound in a Grignard, oxidation, Wittig sequence	reasoning	
+2023	Phy-Chem	text	76	Chemistry	Category-3	2	0	MCQM	C12-8	Synthesis of benzoic acid	Which reaction routes convert benzene to benzoic acid	reasoning	
+2023	Phy-Chem	text	77	Chemistry	Category-3	2	0	MCQM	X:States of Matter	Above critical temperature	Which statements apply to a fluid above critical temperature	conceptual	
+2023	Phy-Chem	text	78	Chemistry	Category-3	2	0	MCQM	C11-6	Buffer mixtures	Which mixtures of acid and base give a buffer	reasoning	
+2023	Phy-Chem	text	79	Chemistry	Category-3	2	0	MCQM	C11-2	Quantum numbers for 5d	Which sets of quantum numbers describe an electron in 5d	recall	
+2023	Phy-Chem	text	80	Chemistry	Category-3	2	0	MCQM	C11-9	Bromine in carbon tetrachloride	Which transformations can be done with bromine in CCl4	reasoning	
+2024	Maths	image	1	Mathematics	Category-1	1	0.25	MCQ1	M12-3	Power of rotation matrix	Evaluate a 100th power of a 2x2 rotation matrix for a given angle	numerical	
+2024	Maths	image	2	Mathematics	Category-1	1	0.25	MCQ1	M11-7	Sum of even-indexed coefficients	Sum of coefficients of even powers in expansion of a polynomial raised to 5	numerical	
+2024	Maths	image	3	Mathematics	Category-1	1	0.25	MCQ1	M11-7	Coefficient in multinomial expansion	Coefficient of a given monomial in a power of a sum of pairwise products	numerical	
+2024	Maths	image	4	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Permutations with adjacent items	Count arrangements where a block of consecutive numbers stays adjacent	numerical	
+2024	Maths	image	5	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Determinant with powers	Find exponent that makes a power determinant equal a product expression	numerical	
+2024	Maths	image	6	Mathematics	Category-1	1	0.25	MCQ1	M12-3	Matrix equation solve	Find unknown matrix from product of known matrices equal to identity	numerical	
+2024	Maths	image	7	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Limit of trig determinant	Limit of a determinant function divided by x squared as x tends to zero	numerical	
+2024	Maths	image	8	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Relation type from quadratic	Reflexive, symmetric or transitive nature of a relation defined by a quadratic form	conceptual	
+2024	Maths	image	9	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Injective and surjective function	Whether a rational function on reals is one-one and onto	conceptual	
+2024	Maths	image	10	Mathematics	Category-1	1	0.25	MCQ1	M11-2	Number of relations between sets	Count relations from a set of even numbers to a set of primes	numerical	
+2024	Maths	image	11	Mathematics	Category-1	1	0.25	MCQ1	M11-14	Draw two integers probability	Probability involving two numbers drawn without replacement from 1..n	numerical	
+2024	Maths	image	12	Mathematics	Category-1	1	0.25	MCQ1	M12-13	Biased coin first head	Find head probability given probability that first head is on an even toss	numerical	
+2024	Maths	image	13	Mathematics	Category-1	1	0.25	MCQ1	M11-3	Trig expression independence	Which variables a trig expression with squares and a product is independent of	reasoning	
+2024	Maths	image	14	Mathematics	Category-1	1	0.25	MCQ1	M11-14	Chess board adjacency probability	Probability that two chosen squares share a side	numerical	
+2024	Maths	image	15	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Polar equation to Cartesian curve	Cartesian form of a polar curve with cosine and sine squared	derivation	
+2024	Maths	image	16	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Line with given midpoint	Equation of line whose segment between two lines has a given midpoint	numerical	
+2024	Maths	image	17	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Triangle with medians	Midpoint of a side given a vertex and two median equations	numerical	
+2024	Maths	image	18	Mathematics	Category-1	1	0.25	MCQ1	M11-3	Tangent sum identity	Value of constant in relation among tan of multiple angles	numerical	
+2024	Maths	image	19	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Locus of dividing point of moving segment	Locus of point dividing a fixed-length segment sliding between perpendicular lines	conceptual	
+2024	Maths	image	20	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Family of ellipses with focus and directrix	Locus of the minor-axis end for ellipses with fixed focus and directrix	reasoning	
+2024	Maths	image	21	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Perpendicular chords in a circle	Radius of circle from lengths of segments of two perpendicular chords	numerical	
+2024	Maths	image	22	Mathematics	Category-1	1	0.25	MCQ1	M12-11	Rotated plane about line of intersection	Equation of a plane after rotating it by a right angle about an intersection line	numerical	
+2024	Maths	image	23	Mathematics	Category-1	1	0.25	MCQ1	M12-11	Angle between lines from direction ratio relations	Angle between two lines from two relations among direction ratios	numerical	
+2024	Maths	image	24	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Equilateral triangle in parabola	Side of an equilateral triangle inscribed in a parabola with vertex at origin	numerical	
+2024	Maths	image	25	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Higher derivative relation	Coefficients in differential relation satisfied by a rational function's derivatives	derivation	
+2024	Maths	image	26	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Iterated composition of rational function	Value of repeated composition of a fractional function at a point	numerical	
+2024	Maths	image	27	Mathematics	Category-1	1	0.25	MCQ1	X:Exponential Equations	Roots of exponential equation	Number of real solutions of an equation with exponentials of 2, 3 and 4	reasoning	
+2024	Maths	image	28	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Root in interval by continuity	Whether a function built from log and linear factor has a root in an interval	reasoning	
+2024	Maths	image	29	Mathematics	Category-1	1	0.25	MCQ1	M11-12	Limit of cosine ratio with roots	Limit involving cosines of a quadratic at its roots	numerical	
+2024	Maths	image	30	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral property relating two integrals	Relation among two integrals involving f and its reflection	reasoning	
+2024	Maths	image	31	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Limit of integral by L'Hopital	Limit of integral expression divided by power using derivative data	numerical	
+2024	Maths	image	32	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral in terms of composite	Identify functions in closed form of a root-type integral	derivation	
+2024	Maths	image	33	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral of cosine cubed over period	Value of integral of cos cubed of odd multiple over a range	numerical	
+2024	Maths	image	34	Mathematics	Category-1	1	0.25	MCQ1	M12-9	Linear ODE with derivative term	Limit behaviour of solution of a first-order ODE involving f and its derivative	reasoning	
+2024	Maths	image	35	Mathematics	Category-1	1	0.25	MCQ1	M12-9	Solve first-order linear ODE	Value of expression from solution of an ODE with exponential forcing	numerical	
+2024	Maths	image	36	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Inequality involving integral and parameter	Range of a parameter for which an inequality with integral holds	reasoning	text partly unreadable
+2024	Maths	image	37	Mathematics	Category-1	1	0.25	MCQ1	M12-8	Area bounded by parabola and axis	Area between a sideways parabola and the y-axis	numerical	
+2024	Maths	image	38	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Monotonicity of cos minus polynomial	Whether cos x minus one plus half x squared is increasing or decreasing	conceptual	
+2024	Maths	image	39	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Extremal distance to a curve	Geometric relation of the segment from a fixed point to the nearest or farthest curve point	conceptual	
+2024	Maths	image	40	Mathematics	Category-1	1	0.25	MCQ1	X:Applied Kinematics	Rest points of harmonic motion	Separation of the two rest positions of a particle in sinusoidal motion	numerical	
+2024	Maths	image	41	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Unit vector with given angles	Unit vector in a plane making given angles with two direction vectors	numerical	
+2024	Maths	image	42	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Local extrema of modulus-type function	Local maxima and minima of a function with squared quantity inside	conceptual	
+2024	Maths	image	43	Mathematics	Category-1	1	0.25	MCQ1	M11-8	Series with constant ratio	Type of progression for a sequence with constant ratio of consecutive differences	conceptual	
+2024	Maths	image	44	Mathematics	Category-1	1	0.25	MCQ1	M11-8	A.P. versus G.P. terms	Compare nth terms of A.P. and G.P. with equal first two terms	reasoning	
+2024	Maths	image	45	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Equilateral triangle with complex roots	Condition on coefficients so that origin and two roots form an equilateral triangle	numerical	
+2024	Maths	image	46	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Complex root of polynomial	Sum of coefficient-weighted sines given a unit complex root of a polynomial	derivation	
+2024	Maths	image	47	Mathematics	Category-1	1	0.25	MCQ1	X:Logarithmic Equations	Logarithmic equation	Value of x satisfying a log equation with base power	numerical	
+2024	Maths	image	48	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Real roots of paired quadratics	Number of real roots given two related quadratics	reasoning	
+2024	Maths	image	49	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Counting quadratics with zero root	Number of quadratic equations from digits having zero as a root	numerical	
+2024	Maths	image	50	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Rational roots with odd coefficients	Number of rational roots of a quadratic with distinct odd coefficients	reasoning	
+2024	Maths	image	51	Mathematics	Category-2	2	0.5	MCQ1	M12-1	Relation with irrational difference	Nature of relation defined by x minus y plus a constant being irrational	conceptual	
+2024	Maths	image	52	Mathematics	Category-2	2	0.5	MCQ1	M12-3	Properties of a 3x3 matrix	Which property holds for a given sparse 3x3 matrix	reasoning	
+2024	Maths	image	53	Mathematics	Category-2	2	0.5	MCQ1	X:Number Theory	Highest power of 3 in factorial	Exponent of 3 in 1000 factorial	numerical	
+2024	Maths	image	54	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Orthogonal circles touching a line	Condition from two orthogonal circles through two points touching a line	derivation	
+2024	Maths	image	55	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Midpoints of parallel chords of hyperbola	Locus of midpoints of parallel chords of a hyperbola	numerical	
+2024	Maths	image	56	Mathematics	Category-2	2	0.5	MCQ1	M12-11	Angle between cube diagonals	Angle between two diagonals of a cube	numerical	
+2024	Maths	image	57	Mathematics	Category-2	2	0.5	MCQ1	M11-3	Acute angle pair from trig relations	Find angle pair satisfying two relations of sine and cosine squares	numerical	
+2024	Maths	image	58	Mathematics	Category-2	2	0.5	MCQ1	M12-7	Limit of a sum as integral	Limit of normalized sum of power sums evaluated through integration	numerical	
+2024	Maths	image	59	Mathematics	Category-2	2	0.5	MCQ1	M12-5	Derivative of sum of arctangents	Derivative of a function made from arctangents of log expressions	numerical	
+2024	Maths	image	60	Mathematics	Category-2	2	0.5	MCQ1	M12-6	Extrema of a product polynomial	Count of local maxima for a degree-101 product polynomial	reasoning	
+2024	Maths	image	61	Mathematics	Category-2	2	0.5	MCQ1	M12-7	Integral of exponential sine bound	Compare an integral with exponential times sine against a bound	reasoning	
+2024	Maths	image	62	Mathematics	Category-2	2	0.5	MCQ1	M12-10	Locus from vector distance condition	Eccentricity of conic from a vector condition with two fixed points	numerical	
+2024	Maths	image	63	Mathematics	Category-2	2	0.5	MCQ1	M11-6	Balls in boxes with no empty box	Ways to place coloured balls into three different boxes with none empty	numerical	
+2024	Maths	image	64	Mathematics	Category-2	2	0.5	MCQ1	M12-3	Solve matrix equation AX=B	Find the unknown vector in a matrix equation with a given matrix	numerical	
+2024	Maths	image	65	Mathematics	Category-2	2	0.5	MCQ1	M11-3	Sum of secant products in A.P.	Constant in a telescoping identity for secants in arithmetic progression	derivation	
+2024	Maths	image	66	Mathematics	Category-3	2	0	MCQM	M12-1	One-one and onto of cosh function	Whether e^x plus e^-x is injective, surjective or bijective	conceptual	
+2024	Maths	image	67	Mathematics	Category-3	2	0	MCQM	M12-4	Determinant equal to zero	Conditions making a structured determinant vanish	reasoning	
+2024	Maths	image	68	Mathematics	Category-3	2	0	MCQM	M11-9	Isosceles triangle apex	Possible coordinates of apex given base endpoints	numerical	
+2024	Maths	image	69	Mathematics	Category-3	2	0	MCQM	M11-9	Diagonals of a square	Equation of diagonals of a square with a vertex at origin and rotated side	derivation	
+2024	Maths	image	70	Mathematics	Category-3	2	0	MCQM	M11-3	Periodic functions	Which functions among linear plus sine and trig of a root are periodic	conceptual	
+2024	Maths	image	71	Mathematics	Category-3	2	0	MCQM	M12-6	Extremum of integral function	Points of extremum of a function defined by a rational integral	numerical	
+2024	Maths	image	72	Mathematics	Category-3	2	0	MCQM	M12-6	Curve tangent to a line	Whether a line touches an exponential curve at its y-intercept	reasoning	
+2024	Maths	image	73	Mathematics	Category-3	2	0	MCQM	X:Applied Kinematics	Maximum velocity from acceleration	Maximum speed and time attained for acceleration decreasing linearly with time	numerical	
+2024	Maths	image	74	Mathematics	Category-3	2	0	MCQM	M11-4	Quadratic roots outside an interval	Sign conditions on coefficients when roots lie beyond given bounds	reasoning	
+2024	Maths	image	75	Mathematics	Category-3	2	0	MCQM	M11-7	Binomial sum via derivative	Value of a sum of binomial coefficients with linear weights	numerical	
+2024	Phy-Chem	image	1	Physics	Category-1	1	0.25	MCQ1	P11-2	Velocity graph from acceleration graph	Pick velocity-time graph from a given acceleration-time graph with zero initial velocity	diagram/graph	
+2024	Phy-Chem	image	2	Physics	Category-1	1	0.25	MCQ1	P11-6	Angular momentum of uniformly moving particle	How angular momentum about origin varies with polar angle for a particle in straight uniform motion	diagram/graph	
+2024	Phy-Chem	image	3	Physics	Category-1	1	0.25	MCQ1	P12-7	Series LCR peak inductor voltage	Peak voltage across inductor from rms resistor and capacitor voltages and source voltage	numerical	
+2024	Phy-Chem	image	4	Physics	Category-1	1	0.25	MCQ1	P11-6	Torque on conical pendulum bob	Torque about centre of the horizontal circle for a conical pendulum	conceptual	
+2024	Phy-Chem	image	5	Physics	Category-1	1	0.25	MCQ1	P11-6	Centre of mass of plate	Position of the centre of mass of a composite uniform plate	numerical	
+2024	Phy-Chem	image	6	Physics	Category-1	1	0.25	MCQ1	P12-9	Reflection law in vector form	Vector expression linking incident, reflected and normal unit vectors	derivation	
+2024	Phy-Chem	image	7	Physics	Category-1	1	0.25	MCQ1	P12-11	Photoelectron radius versus wavelength graph	Shape of B squared versus inverse wavelength graph for fastest photoelectrons bent in a field	diagram/graph	
+2024	Phy-Chem	image	8	Physics	Category-1	1	0.25	MCQ1	P12-4	Possible field from force and velocity	Which magnetic field direction is consistent with given velocity and force components	reasoning	
+2024	Phy-Chem	image	9	Physics	Category-1	1	0.25	MCQ1	P12-6	Emf in moving bar on angled rails	Induced emf of a bar sliding on two plates forming an angle	numerical	
+2024	Phy-Chem	image	10	Physics	Category-1	1	0.25	MCQ1	P11-9	Floating body released from depth	Time of rise to surface for a partially submerged body pushed down in water	numerical	
+2024	Phy-Chem	image	11	Physics	Category-1	1	0.25	MCQ1	P11-6	Sphere sliding in hemispherical bowl	Total kinetic energy of small sphere at the lowest point of a smooth bowl	numerical	
+2024	Phy-Chem	image	12	Physics	Category-1	1	0.25	MCQ1	P12-1	Field of linear quadrupole	Far field of three collinear charges forming a quadrupole in the limit of small separation	derivation	
+2024	Phy-Chem	image	13	Physics	Category-1	1	0.25	MCQ1	P12-9	Two-lens image position	Final image position for an object before two separated identical convex lenses	numerical	
+2024	Phy-Chem	image	14	Physics	Category-1	1	0.25	MCQ1	P11-1	Quantity with dimension of length	Combination of Planck constant, electron mass and light speed having dimension of length	derivation	
+2024	Phy-Chem	image	15	Physics	Category-1	1	0.25	MCQ1	P11-3	Vector component identity	Direction of a vector after subtracting its perpendicular component	reasoning	
+2024	Phy-Chem	image	16	Physics	Category-1	1	0.25	MCQ1	P11-1	Dimensional analysis of radiated power	Exponents in radiation power formula of accelerating charge from dimensions	derivation	
+2024	Phy-Chem	image	17	Physics	Category-1	1	0.25	MCQ1	P11-1	Exponent in internal energy relation	Exponent determined by dimensional consistency for internal energy in terms of entropy and volume	derivation	
+2024	Phy-Chem	image	18	Physics	Category-1	1	0.25	MCQ1	P11-13	Oscillation frequency from potential	Dependence of angular frequency on parameters for a given potential energy form	derivation	
+2024	Phy-Chem	image	19	Physics	Category-1	1	0.25	MCQ1	P11-12	Speed distribution fraction	Number of particles in a speed range from a given distribution graph	numerical	
+2024	Phy-Chem	image	20	Physics	Category-1	1	0.25	MCQ1	P12-1	Flux through one face of cube	Electric flux through the faces of a cube with a charge at the centre	conceptual	
+2024	Phy-Chem	image	21	Physics	Category-1	1	0.25	MCQ1	P11-8	Elastic potential energy of strained body	Expression for stored elastic energy in terms of stress, strain and volume	recall	
+2024	Phy-Chem	image	22	Physics	Category-1	1	0.25	MCQ1	P11-14	Property of longitudinal waves	What longitudinal waves cannot do, such as polarisation	recall	
+2024	Phy-Chem	image	23	Physics	Category-1	1	0.25	MCQ1	P12-14	Diode network current	Current supplied by a cell through a network of ideal diodes	numerical	
+2024	Phy-Chem	image	24	Physics	Category-1	1	0.25	MCQ1	P12-13	Nuclear binding energy statements	Which statements about binding energy and mass-energy are true	conceptual	
+2024	Phy-Chem	image	25	Physics	Category-1	1	0.25	MCQ1	P11-4	Force to start moving a block	Applied force at an angle needed to start a block moving against friction	numerical	
+2024	Phy-Chem	image	26	Physics	Category-1	1	0.25	MCQ1	P12-10	Thin film dark fringe thickness	Smallest film thickness giving darkness in reflected light	numerical	
+2024	Phy-Chem	image	27	Physics	Category-1	1	0.25	MCQ1	P11-7	Satellite energies from angular momentum	Kinetic and total energy of satellite given angular momentum	derivation	
+2024	Phy-Chem	image	28	Physics	Category-1	1	0.25	MCQ1	P12-2	Equivalent capacitance	Equivalent capacitance of a network between two points	numerical	
+2024	Phy-Chem	image	29	Physics	Category-1	1	0.25	MCQ1	P12-10	Single-slit minima coincidence	Wavelength ratio when minima of different orders coincide	numerical	
+2024	Phy-Chem	image	30	Physics	Category-1	1	0.25	MCQ1	P12-3	Maximum power transfer	Load resistance for maximum power from a cell with internal resistance in a given network	numerical	
+2024	Phy-Chem	image	31	Physics	Category-2	2	0.5	MCQ1	P11-9	Viscous force on plate	Force to move a plate over oil layer at uniform speed using viscosity	numerical	
+2024	Phy-Chem	image	32	Physics	Category-2	2	0.5	MCQ1	P11-5	Equilibrium points from potential curve	Count and stability of equilibrium points from a potential energy graph	diagram/graph	
+2024	Phy-Chem	image	33	Physics	Category-2	2	0.5	MCQ1	P12-9	Refractive index of liquid by lens	Refractive index of liquid from apparent image shifts with a convex lens	numerical	
+2024	Phy-Chem	image	34	Physics	Category-2	2	0.5	MCQ1	P12-14	AND-OR gate network output	Boolean output of a chain of AND and OR gates for even number of inputs	reasoning	
+2024	Phy-Chem	image	35	Physics	Category-2	2	0.5	MCQ1	P11-9	Maximum range of water jet	Height of hole giving maximum horizontal range in a filled vessel	derivation	
+2024	Phy-Chem	image	36	Physics	Category-3	2	0	MCQM	P12-7	Impedance versus frequency in LCR	Where circuit is inductive or capacitive from impedance-frequency curve	diagram/graph	
+2024	Phy-Chem	image	37	Physics	Category-3	2	0	MCQM	P12-8	Properties of EM wave in medium	Speed, refractive index and relation of constants for a plane wave given by its field	reasoning	
+2024	Phy-Chem	image	38	Physics	Category-3	2	0	MCQM	P12-11	Which metals emit photoelectrons	Metals with work function below photon energy for given wavelength	numerical	
+2024	Phy-Chem	image	39	Physics	Category-3	2	0	MCQM	P12-1	Content of Gauss law	Which ideas Gauss law in integral form contains and nature of area element	conceptual	
+2024	Phy-Chem	image	40	Physics	Category-3	2	0	MCQM	P11-6	Rod sliding on walls	Centre-of-mass velocity, rotational energy and angular velocity of a ladder sliding on walls	numerical	
+2024	Phy-Chem	image	41	Chemistry	Category-1	1	0.25	MCQ1	X:States of Matter	Viscosity and surface tension	Identify incorrect statement on temperature and impurity effects on viscosity and surface tension	conceptual	
+2024	Phy-Chem	image	42	Chemistry	Category-1	1	0.25	MCQ1	C11-6	Equilibrium and rate constants with temperature	Temperature behaviour of equilibrium constant and rate constant of single-step reaction	conceptual	
+2024	Phy-Chem	image	43	Chemistry	Category-1	1	0.25	MCQ1	C11-6	Hydrogen ion concentration after mixing	Concentration of H+ after mixing equal volumes of HCl and H2SO4 solutions	numerical	
+2024	Phy-Chem	image	44	Chemistry	Category-1	1	0.25	MCQ1	C12-1	Boiling point order of solutions	Order of boiling points of equinormal solutions of electrolytes and non-electrolyte	conceptual	
+2024	Phy-Chem	image	45	Chemistry	Category-1	1	0.25	MCQ1	C11-2	Neutrons after beta and alpha emission	Neutron count after beta then alpha emission from bismuth isotope	numerical	
+2024	Phy-Chem	image	46	Chemistry	Category-1	1	0.25	MCQ1	C11-2	Hydrogen-like species with same radius	Which hydrogen-like ion and level has the radius of first Bohr orbit of hydrogen	numerical	
+2024	Phy-Chem	image	47	Chemistry	Category-1	1	0.25	MCQ1	C12-3	Slope of first-order plot	Slope of log concentration versus time for first-order reaction	recall	
+2024	Phy-Chem	image	48	Chemistry	Category-1	1	0.25	MCQ1	C11-1	Ions from Mohr salt	Moles of ions released by one mole of Mohr salt on complete dissociation	numerical	
+2024	Phy-Chem	image	49	Chemistry	Category-1	1	0.25	MCQ1	C12-4	LMCT and paramagnetism	Which oxo-anion shows ligand-to-metal charge transfer and is paramagnetic	reasoning	
+2024	Phy-Chem	image	50	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Solubility order of silver halides	Order of solubility of silver fluoride and other silver halides in water	conceptual	
+2024	Phy-Chem	image	51	Chemistry	Category-1	1	0.25	MCQ1	C11-6	Change in acidity upon additions	Effect on acidity of adding copper sulfate to ammonium sulfate and SbF5 to HF	reasoning	
+2024	Phy-Chem	image	52	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Lone pairs on central atom	Species with the largest number of lone pairs on the central atom	conceptual	
+2024	Phy-Chem	image	53	Chemistry	Category-1	1	0.25	MCQ1	X:Solid State	Conductivity change with heating	Effect of heating on conductivity of metals and semiconductors	conceptual	
+2024	Phy-Chem	image	54	Chemistry	Category-1	1	0.25	MCQ1	C11-7	Equivalent weight of thiosulfate	Equivalent weight of sodium thiosulfate in its reaction with iodine	numerical	
+2024	Phy-Chem	image	55	Chemistry	Category-1	1	0.25	MCQ1	C12-8	Compound in reaction sequence	Identify compound M in a multistep organic sequence	reasoning	sequence partly unreadable
+2024	Phy-Chem	image	56	Chemistry	Category-1	1	0.25	MCQ1	C12-4	Ion with 4f6 configuration	Which lanthanoid ion has six 4f electrons	recall	
+2024	Phy-Chem	image	57	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Nitration of toluene	Products of nitration of toluene with mixed acid at room temperature	recall	
+2024	Phy-Chem	image	58	Chemistry	Category-1	1	0.25	MCQ1	C12-8	Perkin reaction product	Product of benzaldehyde with propanoic anhydride and its sodium salt	reasoning	
+2024	Phy-Chem	image	59	Chemistry	Category-1	1	0.25	MCQ1	C12-6	SN1 reactivity order	Order of reactivity of allyl, aryl and alkyl chlorides toward SN1	conceptual	
+2024	Phy-Chem	image	60	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Ozonolysis of o-xylene	Products obtained on ozonolysis of ortho-xylene	reasoning	
+2024	Phy-Chem	image	61	Chemistry	Category-1	1	0.25	MCQ1	C12-6	Grignard and dry ice sequence	Identify two compounds formed in a bromo-arene Grignard carboxylation sequence	reasoning	
+2024	Phy-Chem	image	62	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Reactivity of alkenes toward HBr	Decreasing reactivity of substituted alkenes toward HBr addition	conceptual	
+2024	Phy-Chem	image	63	Chemistry	Category-1	1	0.25	MCQ1	C12-7	Acidity of phenol and hydroxybenzaldehydes	Order of acidity of phenol and two hydroxybenzaldehydes	conceptual	
+2024	Phy-Chem	image	64	Chemistry	Category-1	1	0.25	MCQ1	C12-6	Major product with cyanide	Major product when a halo-nitrile reacts with sodium cyanide in DMF	reasoning	
+2024	Phy-Chem	image	65	Chemistry	Category-1	1	0.25	MCQ1	C11-8	Lassaigne nitrogen test	Which compound does not give a positive Lassaigne nitrogen test	reasoning	
+2024	Phy-Chem	image	66	Chemistry	Category-1	1	0.25	MCQ1	X:States of Matter	Compressibility factor at high pressure	Value of compressibility factor of a van der Waals gas at high pressure	conceptual	
+2024	Phy-Chem	image	67	Chemistry	Category-1	1	0.25	MCQ1	C11-5	Incorrect statement on spontaneity	Which statement about a spontaneous process is wrong in terms of entropy change	conceptual	
+2024	Phy-Chem	image	68	Chemistry	Category-1	1	0.25	MCQ1	C11-5	Spontaneous polymerisation	Signs of thermodynamic quantities for a spontaneous polymerisation	reasoning	
+2024	Phy-Chem	image	69	Chemistry	Category-1	1	0.25	MCQ1	C11-6	Free energy of water self-ionisation	Free energy change for self ionisation of water from ionic product in kcal	numerical	
+2024	Phy-Chem	image	70	Chemistry	Category-1	1	0.25	MCQ1	C11-2	Velocity ratio of electron in He+ orbits	Ratio of velocities of an electron in third and first Bohr orbits of helium ion	numerical	
+2024	Phy-Chem	image	71	Chemistry	Category-2	2	0.5	MCQ1	C12-2	Degree of dissociation from conductivity	Degree of dissociation of acetic acid from specific conductance and ionic conductances	numerical	
+2024	Phy-Chem	image	72	Chemistry	Category-2	2	0.5	MCQ1	X:p-Block Elements	OH groups in phosphorus acids	Number of OH groups in phosphorous and phosphoric acids	recall	
+2024	Phy-Chem	image	73	Chemistry	Category-2	2	0.5	MCQ1	X:p-Block Elements	P-O-P linkages in P4O10	Count of P-O-P bridges in phosphorus pentoxide	recall	
+2024	Phy-Chem	image	74	Chemistry	Category-2	2	0.5	MCQ1	C12-7	Alcohol synthesis reagents	Reagents converting an alkenyl alcohol through hydroboration and reduction steps	reasoning	
+2024	Phy-Chem	image	75	Chemistry	Category-2	2	0.5	MCQ1	C11-6	pH of very dilute acid	pH range of 1e-8 molar hydrochloric acid	numerical	
+2024	Phy-Chem	image	76	Chemistry	Category-3	2	0	MCQM	C12-4	Diamagnetic ions	Which listed ions are diamagnetic	reasoning	
+2024	Phy-Chem	image	77	Chemistry	Category-3	2	0	MCQM	X:p-Block Elements	Solubility of iodine	Which statements about solubility of solid iodine in water, KI and CCl4 are correct	recall	
+2024	Phy-Chem	image	78	Chemistry	Category-3	2	0	MCQM	C12-6	SN2 mechanism statements	Which statements describing SN2 mechanism are correct	conceptual	
+2024	Phy-Chem	image	79	Chemistry	Category-3	2	0	MCQM	C11-8	Enantiomer of a given structure	Which structures represent the enantiomer of a stereocentre compound	reasoning	
+2024	Phy-Chem	image	80	Chemistry	Category-3	2	0	MCQM	0	Mixed statements on oxidation number, enthalpy, pH, Nernst	Which statements are correct among oxidation state of chromium peroxide, enthalpy versus internal energy, pH of acids and Nernst slope	conceptual	mixed topics; chapter not assignable
+2025	Maths	image	1	Mathematics	Category-1	1	0.25	MCQ1	M11-2	Number of reflexive relations	Count reflexive relations on an n-element set	recall	
+2025	Maths	image	2	Mathematics	Category-1	1	0.25	MCQ1	M12-2	Inverse cosine sum equals 3 pi	Value of symmetric expression when three inverse cosines sum to 3 pi	numerical	
+2025	Maths	image	3	Mathematics	Category-1	1	0.25	MCQ1	M12-3	Skew-symmetric matrices with entries 0, 1, -1	Count n x n skew-symmetric matrices with entries from three values	numerical	
+2025	Maths	image	4	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Log determinant	Value of 3x3 determinant of log ratios of three bases	reasoning	
+2025	Maths	image	5	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Determinant of upper triangular	Find modulus of parameter given square of an upper triangular determinant	numerical	
+2025	Maths	image	6	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Discontinuity of x minus floor x	Set of discontinuity points of the fractional part function	conceptual	
+2025	Maths	image	7	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Differentiability of piecewise function	Constants making a piecewise polynomial-linear function differentiable everywhere	numerical	
+2025	Maths	image	8	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Functional equation and differentiability	Type of function satisfying a mean-type functional equation and differentiable at zero	reasoning	
+2025	Maths	image	9	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Definite integral of root ratio	Evaluate integral of root over sum of roots using symmetry	numerical	
+2025	Maths	image	10	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral of floor of x squared	Evaluate integral of greatest integer of x squared over [0, 1.5]	numerical	
+2025	Maths	image	11	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Local extrema of cubic	Number of local maxima and minima of a cubic	numerical	
+2025	Maths	image	12	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Minimum sum of squares of roots	Parameter value minimizing sum of squares of roots of a quadratic	numerical	
+2025	Maths	image	13	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Polynomial of least degree with extrema	Derivative at zero of least-degree polynomial with given local max and min values	numerical	
+2025	Maths	image	14	Mathematics	Category-1	1	0.25	MCQ1	M12-9	Inverse integral and second derivative	Constant relating second derivative to function when x is defined by an integral	derivation	
+2025	Maths	image	15	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral with modulus	Evaluate integral of rational expression with modulus over symmetric interval	numerical	
+2025	Maths	image	16	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Rolle theorem applicability	Which statement is incorrect for a function with fractional power on [0,2]	conceptual	
+2025	Maths	image	17	Mathematics	Category-1	1	0.25	MCQ1	M11-8	Derivative of quadratic at A.P. points	Nature of progression formed by derivative values of a quadratic at A.P. arguments	reasoning	
+2025	Maths	image	18	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Minimum of sum of cosines of angles	Minimum of sum of cosines of mutual angles of three equal-length vectors	numerical	
+2025	Maths	image	19	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Non-coplanar vector triple	Values of parameter for which three combinations of non-coplanar vectors stay non-coplanar	reasoning	
+2025	Maths	image	20	Mathematics	Category-1	1	0.25	MCQ1	M12-11	Direction of a line	Orientation of a line with zero direction ratio relative to axes	conceptual	
+2025	Maths	image	21	Mathematics	Category-1	1	0.25	MCQ1	M12-13	Independent events conditional difference	Difference of two conditional probabilities for independent events from union probability	numerical	
+2025	Maths	image	22	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Composite functions identification	Identify two functions from compositions with modulus sine and squared sine root	reasoning	
+2025	Maths	image	23	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Permutation identity	Find r from an identity linking permutations of 9 and 10 objects	numerical	
+2025	Maths	image	24	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Combination sum identity	Simplify a sum of combinations using Pascal identity	numerical	
+2025	Maths	image	25	Mathematics	Category-1	1	0.25	MCQ1	M11-8	A.P. from sums of first and last terms	Number of terms of A.P. from sums of first four and last four terms	numerical	
+2025	Maths	image	26	Mathematics	Category-1	1	0.25	MCQ1	M11-8	A.P. from sum formula	Position of a term equal to a given value from quadratic sum formula	numerical	
+2025	Maths	image	27	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Minimum sum of squares of roots	Parameter value minimizing sum of squares of roots of a quadratic	numerical	
+2025	Maths	image	28	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Adjoint and determinant	Find unknown entry of a matrix from its adjoint and determinant	numerical	
+2025	Maths	image	29	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Monotonicity of a symmetric sum	Whether sum of f(x) and f(2a-x) is increasing or decreasing given convexity	reasoning	
+2025	Maths	image	30	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Definite integral of log ratio	Evaluate integral of log of sine-to-cosine ratio using symmetry	numerical	
+2025	Maths	image	31	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Purely imaginary ratio modulus	Modulus ratio of difference and sum of complex numbers when ratio is purely imaginary	numerical	
+2025	Maths	image	32	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Line through intersection parallel to axis	Position of a horizontal line through the intersection of two parametrized lines	numerical	
+2025	Maths	image	33	Mathematics	Category-1	1	0.25	MCQ1	M11-9	Collinearity of three trig points	Relative position of three points with trigonometric coordinates	reasoning	
+2025	Maths	image	34	Mathematics	Category-1	1	0.25	MCQ1	M12-3	Orthogonal matrix parameters	Find entries making a 3x3 matrix orthogonal	numerical	
+2025	Maths	image	35	Mathematics	Category-1	1	0.25	MCQ1	M12-3	Rank of circulant matrix	Rank of a circulant matrix of roots of cubic in A.P.	reasoning	
+2025	Maths	image	36	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Adjoint of a product	Adjoint of a transformed matrix given unit determinants of P and Q	reasoning	
+2025	Maths	image	37	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Modulus function at kink	Continuity and differentiability of a linear modulus function at its kink	conceptual	
+2025	Maths	image	38	Mathematics	Category-1	1	0.25	MCQ1	M11-7	Sum of even-indexed coefficients	Sum of even-power coefficients of a trinomial expansion	numerical	
+2025	Maths	image	39	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Minimum modulus with cube roots of unity	Minimum value of squared modulus over distinct non-zero integers	numerical	
+2025	Maths	image	40	Mathematics	Category-1	1	0.25	MCQ1	M11-7	Divisibility via binomial theorem	Which number divides an exponential-minus-linear expression for all n	reasoning	
+2025	Maths	image	41	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Unit vector perpendicular to two vectors	Express a unit vector orthogonal to two others with a given angle	reasoning	
+2025	Maths	image	42	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Parallelogram area from dot product	Area of parallelogram given one vector, magnitude and dot product of the other	numerical	
+2025	Maths	image	43	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Cross and dot product identity	Constant and angle from Lagrange identity with given magnitudes	numerical	
+2025	Maths	image	44	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Derivative of inverse function	Derivative of the inverse of a function with given derivative	derivation	
+2025	Maths	image	45	Mathematics	Category-1	1	0.25	MCQ1	M11-3	Product of secant factors	Which function value equals one for a telescoping secant product	numerical	
+2025	Maths	image	46	Mathematics	Category-1	1	0.25	MCQ1	M11-12	Limit with floor inside tan	Limit involving tangent of floor of negative constant and sin squared	numerical	
+2025	Maths	image	47	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Parameters from extreme points	Find coefficients when two given points are extrema of a log-quadratic function	numerical	
+2025	Maths	image	48	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Product of focal-type distances on parabola	Product of distances from a point to the two intersections of a line with a parabola	numerical	
+2025	Maths	image	49	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Mean value theorem bound	Bound on function values given derivative bound and f(0)=0	reasoning	
+2025	Maths	image	50	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Mean value theorem lower bound	Lower bound on f(4) from derivative lower bound on an interval	reasoning	
+2025	Maths	image	51	Mathematics	Category-2	2	0.5	MCQ1	M11-7	Term independent of x limit	Limit of ratio involving constant term of a binomial expansion and permutations	numerical	
+2025	Maths	image	52	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Common normals of two parabolas	Maximum number of common normals of two parabolas with perpendicular axes	conceptual	
+2025	Maths	image	53	Mathematics	Category-2	2	0.5	MCQ1	M11-4	Triangle from unit complex numbers	Area of triangle formed by three unit complex numbers summing to zero	numerical	
+2025	Maths	image	54	Mathematics	Category-2	2	0.5	MCQ1	M12-2	Inverse trig equation solutions	Number of solutions of an equation mixing inverse sines and inverse cosine	numerical	
+2025	Maths	image	55	Mathematics	Category-2	2	0.5	MCQ1	M11-8	A.P. and common root	Relation among squares of A.P. terms when two quadratics share a root	reasoning	
+2025	Maths	image	56	Mathematics	Category-2	2	0.5	MCQ1	M11-4	Polynomial divisibility by x^2+x+1	Divisibility consequences for polynomials in x cubed given divisibility by a cyclotomic quadratic	reasoning	
+2025	Maths	image	57	Mathematics	Category-2	2	0.5	MCQ1	M12-4	Extremes of trig determinant	Maximum and minimum of a 3x3 trig determinant	numerical	
+2025	Maths	image	58	Mathematics	Category-2	2	0.5	MCQ1	M12-5	Non-differentiability of sum of moduli	Number of non-differentiable points inside an interval for sum of two modulus terms	conceptual	
+2025	Maths	image	59	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Circle with perpendicular diameters	Radius for which circle with two given perpendicular diameters passes through origin	numerical	
+2025	Maths	image	60	Mathematics	Category-2	2	0.5	MCQ1	M12-1	Triple composition of Mobius function	Value of three-fold composition of a fractional linear function	numerical	
+2025	Maths	image	61	Mathematics	Category-2	2	0.5	MCQ1	M11-3	Compound angle cotangent	Value of cotangent of double angle from two compound-angle trig values	numerical	
+2025	Maths	image	62	Mathematics	Category-2	2	0.5	MCQ1	M11-14	Probability of 53 Sundays or Saturdays	Probability a non-leap year has 53 Sundays or 53 Saturdays	numerical	
+2025	Maths	image	63	Mathematics	Category-2	2	0.5	MCQ1	M12-1	Quadratic satisfying functional equation	Find f(1) for quadratic satisfying additive functional equation with product term	numerical	
+2025	Maths	image	64	Mathematics	Category-2	2	0.5	MCQ1	M12-7	Integral of max of two functions	Evaluate integral of maximum of two floor and modulus based functions	numerical	
+2025	Maths	image	65	Mathematics	Category-2	2	0.5	MCQ1	M11-10	Common tangents to circles	Number of common tangents of two circles from their equations	numerical	
+2025	Maths	image	66	Mathematics	Category-3	2	0	MCQM	M11-3	Trig equation with tan and cot of multiples	Solution set of an equation equating tangent and cotangent of pi times trig values	reasoning	
+2025	Maths	image	67	Mathematics	Category-3	2	0	MCQM	M12-3	Row-sum property of inverse matrix	Row sum of inverse matrix when each row of matrix sums to 1	reasoning	
+2025	Maths	image	68	Mathematics	Category-3	2	0	MCQM	M11-3	Equation with cosine and quadratic	Possible value of a+b when a quadratic-plus-cosine equation has real roots	reasoning	
+2025	Maths	image	69	Mathematics	Category-3	2	0	MCQM	M11-3	Quartic sine equation parameter	Interval of p for which an equation in sin^2 has a solution	reasoning	
+2025	Maths	image	70	Mathematics	Category-3	2	0	MCQM	M12-7	Sum of integrals of inverse trig	Closed form of sum of two integrals with inverse sine and cosine of roots	numerical	
+2025	Maths	image	71	Mathematics	Category-3	2	0	MCQM	M11-14	Min or max of chosen numbers probability	Probability the minimum is a given value or the maximum is another value for three draws	numerical	
+2025	Maths	image	72	Mathematics	Category-3	2	0	MCQM	M12-9	Population differential equation	Time when population governed by linear ODE with harvesting hits zero	numerical	
+2025	Maths	image	73	Mathematics	Category-3	2	0	MCQM	M12-7	Integral of odd function	Evaluate symmetric integral of an odd rational function	numerical	
+2025	Maths	image	74	Mathematics	Category-3	2	0	MCQM	M12-6	Extrema and continuity of cube	Which statements on min, max, continuity and boundedness of x cubed on [-1,1] hold	conceptual	
+2025	Maths	image	75	Mathematics	Category-3	2	0	MCQM	M12-5	Rational/irrational indicator functions	Continuity and differentiability of indicator functions of rationals and irrationals	conceptual	
+2025	Phy-Chem	image	1	Physics	Category-1	1	0.25	MCQ1	P12-7	AC supply voltage expression	Read a quantity from the given alternating supply voltage expression	numerical	text partly unreadable; chapter guessed
+2025	Phy-Chem	image	2	Physics	Category-1	1	0.25	MCQ1	P11-2	Force from coordinates	Quantity derived from position coordinates given for a particle	numerical	text partly unreadable; chapter guessed
+2025	Phy-Chem	image	3	Physics	Category-1	1	0.25	MCQ1	P12-1	Maximum speed in field	Maximum speed of a charged particle moving in a given field	numerical	text partly unreadable; chapter guessed
+2025	Phy-Chem	image	4	Physics	Category-1	1	0.25	MCQ1	P12-13	Number versus activity graph	Choose the graph relating number of nuclei to activity	diagram/graph	
+2025	Phy-Chem	image	5	Physics	Category-1	1	0.25	MCQ1	P11-3	Escalator relative velocity	Time or speed for a person on a moving escalator using relative velocity	numerical	
+2025	Phy-Chem	image	6	Physics	Category-1	1	0.25	MCQ1	P12-10	Single slit with blue light	Effect on single slit diffraction pattern when blue light is used	conceptual	
+2025	Phy-Chem	image	7	Physics	Category-1	1	0.25	MCQ1	P11-1	Dimension of derived electrical quantity	Dimensions of a product involving permittivity, length and a rate of change of voltage	numerical	
+2025	Phy-Chem	image	8	Physics	Category-1	1	0.25	MCQ1	P11-8	Steel wire in accelerating lift	Strain in a steel wire supporting a load inside an accelerating lift	numerical	
+2025	Phy-Chem	image	9	Physics	Category-1	1	0.25	MCQ1	P12-14	Diode with parallel resistor graph	Current-voltage graph of a diode connected in parallel with a resistor	diagram/graph	
+2025	Phy-Chem	image	10	Physics	Category-1	1	0.25	MCQ1	P11-11	Cycle P-T to P-V graph	Convert a cyclic process given on a pressure-temperature graph to pressure-volume form	diagram/graph	
+2025	Phy-Chem	image	11	Physics	Category-1	1	0.25	MCQ1	P12-14	Combination of logic gates	Output of a circuit made from several logic gates	reasoning	
+2025	Phy-Chem	image	12	Physics	Category-1	1	0.25	MCQ1	P11-1	Resistance error from V and I	Percentage error in resistance from errors in voltage and current	numerical	
+2025	Phy-Chem	image	13	Physics	Category-1	1	0.25	MCQ1	P12-11	de Broglie wavelength of bus	Change in de Broglie wavelength when kinetic energy of a moving body changes	numerical	
+2025	Phy-Chem	image	14	Physics	Category-1	1	0.25	MCQ1	P12-2	Charges at distance 2L	Quantity for charges placed a given distance apart	numerical	text partly unreadable
+2025	Phy-Chem	image	15	Physics	Category-1	1	0.25	MCQ1	P12-2	Work along semicircle and line	Compare work moving a charge along a semicircle and along a straight line between points	conceptual	
+2025	Phy-Chem	image	16	Physics	Category-1	1	0.25	MCQ1	P12-9	Prism deviation graph	Find prism angle from graph of deviation against angle of incidence	diagram/graph	
+2025	Phy-Chem	image	17	Physics	Category-1	1	0.25	MCQ1	P12-11	Hydrogen transition stopping potential	Stopping potential when a hydrogen second-to-ground photon hits a given work function	numerical	
+2025	Phy-Chem	image	18	Physics	Category-1	1	0.25	MCQ1	P11-7	Pendulum at height equal to earth radius	Time period of a simple pendulum at height R above earth	numerical	
+2025	Phy-Chem	image	19	Physics	Category-1	1	0.25	MCQ1	P12-12	Lyman series wavelengths	Longest wavelength of Lyman series from the shortest wavelength	numerical	
+2025	Phy-Chem	image	20	Physics	Category-1	1	0.25	MCQ1	P12-13	Radioactive decay chain	Atomic and mass numbers after a sequence of alpha and beta decays	numerical	
+2025	Phy-Chem	image	21	Physics	Category-1	1	0.25	MCQ1	P12-4	Magnetic moment to angular momentum ratio	What the ratio depends on for a charge moving in a circular orbit	conceptual	
+2025	Phy-Chem	image	22	Physics	Category-1	1	0.25	MCQ1	P11-3	Six vectors in figure	Which relation holds among six vectors shown in a figure	reasoning	
+2025	Phy-Chem	image	23	Physics	Category-1	1	0.25	MCQ1	P11-13	Maximum acceleration in SHM	Maximum acceleration for given displacement equation of a particle	numerical	
+2025	Phy-Chem	image	24	Physics	Category-1	1	0.25	MCQ1	P11-6	Centre of mass of non-uniform rod	Centre of mass of a rod whose density varies along its length	numerical	
+2025	Phy-Chem	image	25	Physics	Category-1	1	0.25	MCQ1	P11-9	Three liquids in U-tube	Relation among densities from the liquid levels in a tube	reasoning	
+2025	Phy-Chem	image	26	Physics	Category-1	1	0.25	MCQ1	P11-5	Work from velocity-time graph	Work done on a body from a velocity-time graph over two seconds	numerical	
+2025	Phy-Chem	image	27	Physics	Category-1	1	0.25	MCQ1	P11-4	Force ratio on rough incline	Ratio of minimum force to push up and to prevent sliding on a rough incline	numerical	
+2025	Phy-Chem	image	28	Physics	Category-1	1	0.25	MCQ1	P12-2	Capacitor charges in steady state	Charges on capacitors once current becomes steady in a network	numerical	
+2025	Phy-Chem	image	29	Physics	Category-1	1	0.25	MCQ1	P11-2	Velocity graph from acceleration graph	Choose the velocity-time graph matching a given acceleration-time graph	diagram/graph	
+2025	Phy-Chem	image	30	Physics	Category-1	1	0.25	MCQ1	P11-5	Total distance of bouncing ball	Total path covered by a ball with a given coefficient of restitution before rest	numerical	
+2025	Phy-Chem	image	31	Physics	Category-2	2	0.5	MCQ1	P12-11	Photon rate and lamp wattage	Power of a lamp from the number of photons emitted per second	numerical	
+2025	Phy-Chem	image	32	Physics	Category-2	2	0.5	MCQ1	P11-10	Cooling rate graph	Shape of the graph of cooling rate against body temperature	diagram/graph	
+2025	Phy-Chem	image	33	Physics	Category-2	2	0.5	MCQ1	P11-9	Granite at mercury water interface	Ratio of granite volumes in water and in mercury from the densities	numerical	
+2025	Phy-Chem	image	34	Physics	Category-2	2	0.5	MCQ1	P11-10	Apparent expansion in two vessels	Linear expansion coefficient of silver vessel from apparent liquid expansions	numerical	
+2025	Phy-Chem	image	35	Physics	Category-2	2	0.5	MCQ1	P11-14	Node separation in stationary wave	Separation between adjacent nodes from a stationary wave equation	numerical	
+2025	Phy-Chem	image	36	Physics	Category-3	2	0	MCQM	P12-13	Binding energy and radius of nuclei	Comparing binding energy per nucleon and radius for two nuclei of given mass numbers	conceptual	
+2025	Phy-Chem	image	37	Physics	Category-3	2	0	MCQM	P11-14	Properties of a travelling wave	Which statements about wavelength, speed and antinodes hold for a given wave equation	conceptual	
+2025	Phy-Chem	image	38	Physics	Category-3	2	0	MCQM	P11-1	Dimensional analysis with G, c, h	Which combinations of G, c and Planck constant give particular dimensions	derivation	
+2025	Phy-Chem	image	39	Physics	Category-3	2	0	MCQM	P11-12	Mean, rms and most probable speed	Which statements about molecular speeds in an ideal gas are correct	conceptual	
+2025	Phy-Chem	image	40	Physics	Category-3	2	0	MCQM	P11-5	Oblique collision of two spheres	Velocity and direction of a sphere after collision that sends the other perpendicular	reasoning	
+2025	Phy-Chem	image	41	Chemistry	Category-1	1	0.25	MCQ1	C11-6	Mixing two strong acids	pH range after mixing equal volumes of two strong acid solutions	numerical	
+2025	Phy-Chem	image	42	Chemistry	Category-1	1	0.25	MCQ1	C12-1	Freezing point depression of two compounds	Atomic masses of P and Q from depressions caused by PQ2 and PQ3	numerical	
+2025	Phy-Chem	image	43	Chemistry	Category-1	1	0.25	MCQ1	C12-6	Identify product of reaction	Identify the product in a given organic reaction	reasoning	structures not readable; chapter unsure
+2025	Phy-Chem	image	44	Chemistry	Category-1	1	0.25	MCQ1	X:p-Block Elements	Hydrogens in diborane	Count of terminal and bridging hydrogens in diborane	recall	
+2025	Phy-Chem	image	45	Chemistry	Category-1	1	0.25	MCQ1	X:Solid State	Formula of cubic compound	Compound formula from atoms at corners, edges and body centre of a cube	numerical	
+2025	Phy-Chem	image	46	Chemistry	Category-1	1	0.25	MCQ1	X:States of Matter	LPG cylinder gas volume	Volume of used gas from the mass lost from a cylinder, treating butane as ideal	numerical	
+2025	Phy-Chem	image	47	Chemistry	Category-1	1	0.25	MCQ1	C12-2	Molar conductance of NH4OH	Limiting molar conductance of ammonium hydroxide from other electrolytes	numerical	
+2025	Phy-Chem	image	48	Chemistry	Category-1	1	0.25	MCQ1	C12-8	Acid strength order	Increasing order of acidity among given acids	conceptual	structures not readable
+2025	Phy-Chem	image	49	Chemistry	Category-1	1	0.25	MCQ1	C11-5	Adiabatic free expansion	Which description holds for free expansion of an ideal gas in an insulated system	conceptual	
+2025	Phy-Chem	image	50	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Weakest hydrogen bond	Pick the weakest hydrogen bond among listed pairs	conceptual	
+2025	Phy-Chem	image	51	Chemistry	Category-1	1	0.25	MCQ1	C12-6	Most reactive in SN1	Compound most reactive toward SN1 substitution	conceptual	
+2025	Phy-Chem	image	52	Chemistry	Category-1	1	0.25	MCQ1	C12-7	Easiest acid dehydration	Compound that dehydrates most readily under acid	conceptual	
+2025	Phy-Chem	image	53	Chemistry	Category-1	1	0.25	MCQ1	C12-6	Order of nucleophilic substitution	Increasing order of reactivity toward nucleophilic substitution	conceptual	
+2025	Phy-Chem	image	54	Chemistry	Category-1	1	0.25	MCQ1	X:p-Block Elements	Four electron reduced oxygen	Name the species formed by four-electron reduction of oxygen	recall	
+2025	Phy-Chem	image	55	Chemistry	Category-1	1	0.25	MCQ1	C12-4	Oxidation states of Eu and Gd	Common stable oxidation states of europium and gadolinium	recall	
+2025	Phy-Chem	image	56	Chemistry	Category-1	1	0.25	MCQ1	C11-6	Solubility of AgCl order	Order of silver chloride solubility in water and salt solutions	reasoning	
+2025	Phy-Chem	image	57	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Hydrocarbon giving methane with Grignard	Which hydrocarbon releases methane with methylmagnesium bromide	conceptual	
+2025	Phy-Chem	image	58	Chemistry	Category-1	1	0.25	MCQ1	C11-8	Kjeldahl unsuitable compound	Compound for which Kjeldahl nitrogen estimation fails	recall	
+2025	Phy-Chem	image	59	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Paramagnetic oxide	Which oxide is paramagnetic	recall	
+2025	Phy-Chem	image	60	Chemistry	Category-1	1	0.25	MCQ1	C12-6	Benzyne product in liquid ammonia	Major product of an aryl halide with amide in liquid ammonia	reasoning	
+2025	Phy-Chem	image	61	Chemistry	Category-1	1	0.25	MCQ1	C12-8	Grignard then mercury acid	Major product after Grignard addition then mercuric ion hydration	reasoning	structures partly unreadable
+2025	Phy-Chem	image	62	Chemistry	Category-1	1	0.25	MCQ1	C11-4	XeOF2 lone pairs and hybridisation	Lone pairs on xenon and its hybridisation in XeOF2	reasoning	
+2025	Phy-Chem	image	63	Chemistry	Category-1	1	0.25	MCQ1	X:Surface Chemistry	Coagulating power of ions	Order of coagulating power of sodium, aluminium and barium ions for a sol	conceptual	
+2025	Phy-Chem	image	64	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Alkene giving acetone on ozonolysis	Structure of an optically active alkene that yields acetone	reasoning	
+2025	Phy-Chem	image	65	Chemistry	Category-1	1	0.25	MCQ1	C12-2	Electrons to reduce nickel ion	Number of electrons needed for a given nickel reduction	numerical	
+2025	Phy-Chem	image	66	Chemistry	Category-1	1	0.25	MCQ1	C12-3	Half-life for orders zero, one, two	Amount left after two half-life periods for different reaction orders	numerical	
+2025	Phy-Chem	image	67	Chemistry	Category-1	1	0.25	MCQ1	X:Nuclear Chemistry	Nuclear reaction identification	Identify the missing particle in a nuclear reaction	numerical	text partly unreadable
+2025	Phy-Chem	image	68	Chemistry	Category-1	1	0.25	MCQ1	C11-1	Oxygen atoms in a water drop	Number of oxygen atoms in a given mass of water drop	numerical	
+2025	Phy-Chem	image	69	Chemistry	Category-1	1	0.25	MCQ1	0	Unreadable question	Question text not legible in scan	conceptual	text unreadable; chapter unknown
+2025	Phy-Chem	image	70	Chemistry	Category-1	1	0.25	MCQ1	X:States of Matter	Diffusion of hydrocarbon	Molecular formula of a hydrocarbon from diffusion times relative to sulphur dioxide	numerical	
+2025	Phy-Chem	image	71	Chemistry	Category-2	2	0.5	MCQ1	C11-1	Mercuric oxide iodide titration	Volume of acid needed to titrate hydroxide formed from mercuric oxide with iodide	numerical	
+2025	Phy-Chem	image	72	Chemistry	Category-2	2	0.5	MCQ1	C11-6	Dissociation of PCl5	Degree of dissociation from equilibrium constant and total pressure	derivation	
+2025	Phy-Chem	image	73	Chemistry	Category-2	2	0.5	MCQ1	C12-3	Activation energy from boiling times	Activation energy from egg cooking times at two boiling points	derivation	
+2025	Phy-Chem	image	74	Chemistry	Category-2	2	0.5	MCQ1	C12-8	Acid giving effervescence with bicarbonate	Choose the compound that reacts with sodium bicarbonate to release gas	conceptual	
+2025	Phy-Chem	image	75	Chemistry	Category-2	2	0.5	MCQ1	C11-9	Friedel-Crafts then ozonolysis	Major products after alkylation of benzene and then ozonolysis	reasoning	structures partly unreadable
+2025	Phy-Chem	image	76	Chemistry	Category-3	2	0	MCQM	X:Qualitative Inorganic Analysis	Separation of ion pairs	Which ion pairs can be separated by precipitation	conceptual	
+2025	Phy-Chem	image	77	Chemistry	Category-3	2	0	MCQM	X:Qualitative Inorganic Analysis	Cadmium complex with cyanide	Products when a cadmium ammine complex reacts with KCN and a sulphide source	reasoning	
+2025	Phy-Chem	image	78	Chemistry	Category-3	2	0	MCQM	C12-7	Statements on phenolic ether compound	Which statements hold for a given aryl ether compound such as tautomerism and tests	conceptual	structure partly unreadable
+2025	Phy-Chem	image	79	Chemistry	Category-3	2	0	MCQM	C11-5	Extensive versus intensive	Which listed quantities are extensive or intensive	conceptual	
+2025	Phy-Chem	image	80	Chemistry	Category-3	2	0	MCQM	C11-8	Optical activity of compounds	Which listed compounds are optically active	reasoning	
+2026	Maths	image	1	Mathematics	Category-1	1	0.25	MCQ1	M12-4	Determinant from given sums	Value of a 3x3 determinant derived from conditions on a related determinant	numerical	
+2026	Maths	image	2	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Invertibility of cubic on interval	Smallest left endpoint for which a cubic is one-one on a half-line	numerical	
+2026	Maths	image	3	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral equation solvability	Smallest positive parameter for which an integral equation in x has a solution	numerical	
+2026	Maths	image	4	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Gram determinant of vectors	Value of determinant of pairwise dot products of three vectors	numerical	
+2026	Maths	image	5	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Differentiability with floor	Existence of derivatives of a function defined using the greatest integer	conceptual	
+2026	Maths	image	6	Mathematics	Category-1	1	0.25	MCQ1	M11-8	G.P. term count	Number of terms of a G.P. from sum of extremes, product and total sum	numerical	
+2026	Maths	image	7	Mathematics	Category-1	1	0.25	MCQ1	M12-3	Order of a matrix power	Range of the order of a matrix given a conjugacy relation	reasoning	
+2026	Maths	image	8	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Vector function parallel to fixed vector	Behaviour of magnitude of a moving vector kept parallel to a vector function	reasoning	
+2026	Maths	image	9	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Domain of composite function	Domain of an expression involving f of log of modulus	conceptual	
+2026	Maths	image	10	Mathematics	Category-1	1	0.25	MCQ1	M12-2	Inverse trig range for solutions	Set of constants for which an inverse sine equation can have a solution	reasoning	
+2026	Maths	image	11	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Reflected circle equation	Sum of coefficients of the circle obtained by reflecting a circle in a line	numerical	
+2026	Maths	image	12	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Monotonic composite bound	Range of a composite built from monotonic functions on an interval	reasoning	
+2026	Maths	image	13	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral of rational function	Ratio of exponents in an antiderivative of a rational function	numerical	
+2026	Maths	image	14	Mathematics	Category-1	1	0.25	MCQ1	M11-12	Limits and triangle area	Area of triangle whose vertex coordinates are two cosine-power limits	numerical	
+2026	Maths	image	15	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Selecting articles from bags	Ways to select a given number of articles from bags with distinct articles	numerical	
+2026	Maths	image	16	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Complex sum with roots of unity	Closed form of a sum of complex terms with cosine and sine at fractions of 2 pi	numerical	
+2026	Maths	image	17	Mathematics	Category-1	1	0.25	MCQ1	M12-5	Limit condition on a function	Value of a function from a limit condition on its derivative	reasoning	text partly unreadable
+2026	Maths	image	18	Mathematics	Category-1	1	0.25	MCQ1	M11-8	A.P. terms and root of equation	Root of a quadratic whose coefficients involve terms of an A.P.	reasoning	
+2026	Maths	image	19	Mathematics	Category-1	1	0.25	MCQ1	X:Logarithmic Equations	Log equation with modulus	Number of solutions of an equation with modulus and logarithm	reasoning	
+2026	Maths	image	20	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Counting ordered pairs with parity	Count pairs from multiples of 3 and 7 whose sum is even	numerical	
+2026	Maths	image	21	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Roots symmetric expression	Constant in an inequality involving roots of a quadratic with positive roots	reasoning	text partly unreadable
+2026	Maths	image	22	Mathematics	Category-1	1	0.25	MCQ1	M11-8	Inequality with sum and factorial	Value of a constant in an inequality involving a power-sum and factorial	numerical	text partly unreadable
+2026	Maths	image	23	Mathematics	Category-1	1	0.25	MCQ1	M11-14	A.P. from three chosen numbers	Probability that three numbers chosen from a sequence are in A.P.	numerical	
+2026	Maths	image	24	Mathematics	Category-1	1	0.25	MCQ1	M11-14	Injective mapping probability	Size of set given probability that a random self-map is injective	numerical	
+2026	Maths	image	25	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Three-digit numbers with peak digit	Count three-digit numbers whose middle digit exceeds both neighbours	numerical	
+2026	Maths	image	26	Mathematics	Category-1	1	0.25	MCQ1	M11-4	Roots of a rational equation	Nature of roots of an equation with sines in denominators	reasoning	
+2026	Maths	image	27	Mathematics	Category-1	1	0.25	MCQ1	M11-12	Limit with double root	Limit constant for a function with exactly two roots	numerical	text partly unreadable
+2026	Maths	image	28	Mathematics	Category-1	1	0.25	MCQ1	M12-9	Solve first-order ODE	Particular solution of a differential equation with initial condition	numerical	
+2026	Maths	image	29	Mathematics	Category-1	1	0.25	MCQ1	M11-3	Eliminate an angle	Eliminating theta from two equations with trig of triple angle	derivation	
+2026	Maths	image	30	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Range of floor expression	Number of elements in range of a function with greatest integer	numerical	
+2026	Maths	image	31	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Midpoint locus of normal chords	Parameters in locus of midpoints of normal chords of a parabola	numerical	
+2026	Maths	image	32	Mathematics	Category-1	1	0.25	MCQ1	M11-3	High-power trig equation	General solution of sin^100 x minus cos^100 x equal to one	numerical	
+2026	Maths	image	33	Mathematics	Category-1	1	0.25	MCQ1	M12-1	Properties of a relation	Which of reflexive, symmetric or transitive hold for several relations on reals	conceptual	
+2026	Maths	image	34	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Extremum of polynomial on interval	Whether endpoints give min and max of a polynomial on [-1,1]	reasoning	text partly unreadable
+2026	Maths	image	35	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Chord intercepted by circle on tangent	Minimum length of tangent segment to an ellipse cut by a circle	numerical	
+2026	Maths	image	36	Mathematics	Category-1	1	0.25	MCQ1	M12-6	Monotonicity statements	Which statement on reciprocals and ratios of monotone functions is always true	conceptual	
+2026	Maths	image	37	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Angle between rectangle diagonals	Tangent of half the acute angle between diagonals using cross product magnitude	numerical	
+2026	Maths	image	38	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Indefinite integral	Antiderivative of a given expression	numerical	text unreadable, topic inferred
+2026	Maths	image	39	Mathematics	Category-1	1	0.25	MCQ1	M11-6	Counting polynomials with divisibility	Number of cubic polynomials with coefficients from 1..10 divisible by a linear factor	numerical	
+2026	Maths	image	40	Mathematics	Category-1	1	0.25	MCQ1	M11-7	Term independent of x	Constant term in expansion of a product of binomial-type expressions	numerical	
+2026	Maths	image	41	Mathematics	Category-1	1	0.25	MCQ1	M11-10	Ellipse major axis condition	Values of K making the major axis lie on x-axis given a decreasing function	reasoning	
+2026	Maths	image	42	Mathematics	Category-1	1	0.25	MCQ1	M12-11	Plane intercepts	Intercepts of a plane on coordinate axes	numerical	text partly unreadable
+2026	Maths	image	43	Mathematics	Category-1	1	0.25	MCQ1	M12-2	Inverse trig tangent relation	Value of tan of an angle defined through inverse trig relation	numerical	text partly unreadable
+2026	Maths	image	44	Mathematics	Category-1	1	0.25	MCQ1	M12-11	Shortest distance in folded square	Shortest distance between two edges after folding a square along its diagonal	numerical	
+2026	Maths	image	45	Mathematics	Category-1	1	0.25	MCQ1	M12-10	Intersection of two vector lines	Point where two lines given by cross-product equations meet	numerical	
+2026	Maths	image	46	Mathematics	Category-1	1	0.25	MCQ1	M12-7	Integral and fractional part equation	Number of solutions of an equation involving an integral and fractional part	numerical	
+2026	Maths	image	47	Mathematics	Category-1	1	0.25	MCQ1	M12-8	Area under implicit curve	Area bounded by implicitly defined cubic curve branch and the axis	numerical	
+2026	Maths	image	48	Mathematics	Category-1	1	0.25	MCQ1	M12-3	Matrix polynomial via integral	Express a polynomial in a matrix given its cube is zero	numerical	
+2026	Maths	image	49	Mathematics	Category-1	1	0.25	MCQ1	M12-2	Inverse sine sum extremes	Value from inequality-type condition on a sum of inverse sines	numerical	
+2026	Maths	image	50	Mathematics	Category-1	1	0.25	MCQ1	M12-8	Area above x-axis	Area of a region defined by a curve lying above the x-axis	numerical	text partly unreadable
+2026	Maths	image	51	Mathematics	Category-2	2	0.5	MCQ1	M11-4	Floor function and quadratic roots	Value involving greatest integer when 1 lies between roots of a quadratic	numerical	
+2026	Maths	image	52	Mathematics	Category-2	2	0.5	MCQ1	M11-4	Complex roots forming a right isosceles triangle	Evaluate expression in p and q when roots form right isosceles triangle with origin	numerical	
+2026	Maths	image	53	Mathematics	Category-2	2	0.5	MCQ1	M11-14	Unit digit of product probability	Probability that product of four numbers ends in 1, 3, 7 or 9	numerical	
+2026	Maths	image	54	Mathematics	Category-2	2	0.5	MCQ1	M12-1	Period from functional equation	Period of a function satisfying a root-type functional relation	reasoning	
+2026	Maths	image	55	Mathematics	Category-2	2	0.5	MCQ1	M12-2	Inverse trig cotangent	Value of cot of sum of inverse cos and inverse sin of modulus expressions	numerical	
+2026	Maths	image	56	Mathematics	Category-2	2	0.5	MCQ1	M11-9	Locus of foot of perpendicular	Locus of foot from a rectangle vertex to the sliding hypotenuse	derivation	
+2026	Maths	image	57	Mathematics	Category-2	2	0.5	MCQ1	M11-4	Common roots of two cubics	GCD of the third roots of two cubics sharing two roots	numerical	
+2026	Maths	image	58	Mathematics	Category-2	2	0.5	MCQ1	M12-10	Vector with equal angles	Find a vector with given magnitude and angle conditions with other vectors	numerical	
+2026	Maths	image	59	Mathematics	Category-2	2	0.5	MCQ1	M12-6	Successive tangents on cubic	Pattern of abscissae of points from repeated tangent intersections on cubic	reasoning	
+2026	Maths	image	60	Mathematics	Category-2	2	0.5	MCQ1	M11-8	Decreasing G.P. maximum	Common ratio maximizing an expression built from G.P. terms	numerical	
+2026	Maths	image	61	Mathematics	Category-2	2	0.5	MCQ1	M12-6	Tangent cutting trapezium	Tangent point to a parabola cutting the largest trapezium area	numerical	
+2026	Maths	image	62	Mathematics	Category-2	2	0.5	MCQ1	M12-6	Integral equation and roots	Root existence of a quadratic given an integral identity	reasoning	
+2026	Maths	image	63	Mathematics	Category-2	2	0.5	MCQ1	M12-7	Integral of monotone function	Relation among integrals of a monotone differentiable function	reasoning	
+2026	Maths	image	64	Mathematics	Category-2	2	0.5	MCQ1	M11-1	Counting with set memberships	Number of B-sets given membership counts of elements in A-sets and B-sets	numerical	
+2026	Maths	image	65	Mathematics	Category-2	2	0.5	MCQ1	M12-6	Bound from second derivative	Bound on function value from second derivative bound and equal endpoints	reasoning	
+2026	Maths	image	66	Mathematics	Category-3	2	0	MCQM	M12-2	Real roots with inverse trig coefficients	Values of cosine expression when quadratic with inverse-trig coefficients has real roots	reasoning	
+2026	Maths	image	67	Mathematics	Category-3	2	0	MCQM	M11-3	Cosine product with angle 2pi/n	Value of a trigonometric product-type recurrence for given angle	numerical	text partly unreadable
+2026	Maths	image	68	Mathematics	Category-3	2	0	MCQM	M12-5	Derivative from floor relation	Derivative of function defined through relation with floor and power	reasoning	
+2026	Maths	image	69	Mathematics	Category-3	2	0	MCQM	M12-6	Parametric curve tangent	Properties of curve in parameter t, symmetry and tangents at two points	reasoning	
+2026	Maths	image	70	Mathematics	Category-3	2	0	MCQM	M11-10	Translated parabola	Abscissa of intersection after sliding parabola vertex along a line	numerical	
+2026	Maths	image	71	Mathematics	Category-3	2	0	MCQM	M12-5	Functional equation for f	Determine f from a polynomial functional equation and value at one	reasoning	
+2026	Maths	image	72	Mathematics	Category-3	2	0	MCQM	M12-13	Independent events none occur	Parameter properties from probability that none of independent events occurs	reasoning	
+2026	Maths	image	73	Mathematics	Category-3	2	0	MCQM	M12-10	Vector perpendicularity condition	Possible values of x squared plus y squared from vector perpendicularity	numerical	
+2026	Maths	image	74	Mathematics	Category-3	2	0	MCQM	M12-7	Integral of cubic with constant	Value of an integral of a cubic given a constant from trig expression	numerical	text partly unreadable
+2026	Maths	image	75	Mathematics	Category-3	2	0	MCQM	M12-7	Integral symmetry property	Values of parameter a for which an integral identity with f(x) over f(x)+f(reflected) holds	reasoning	
+2026	Phy-Chem	image	1	Physics	Category-1	1	0.25	MCQ1	P12-4	Field on axis of circular coil	Axial distance at which magnetic field falls to a given fraction of its centre value	numerical	
+2026	Phy-Chem	image	2	Physics	Category-1	1	0.25	MCQ1	P11-9	Coalescing soap bubbles	Radius of bubble formed when two soap bubbles merge isothermally	derivation	
+2026	Phy-Chem	image	3	Physics	Category-1	1	0.25	MCQ1	P12-6	Magnetic flux through a square	Flux of a uniform field with three components through a square in the x-y plane	numerical	
+2026	Phy-Chem	image	4	Physics	Category-1	1	0.25	MCQ1	P12-7	Power with inductance in series	Power drawn when an inductor is added in series with a resistor on AC	derivation	
+2026	Phy-Chem	image	5	Physics	Category-1	1	0.25	MCQ1	P12-13	Nucleus after alpha, beta and positron emission	Mass number after a sequence of alpha, electron and positron emissions	numerical	
+2026	Phy-Chem	image	6	Physics	Category-1	1	0.25	MCQ1	P12-14	Device from I-V characteristic	Which diode type shows a given current-voltage curve	reasoning	
+2026	Phy-Chem	image	7	Physics	Category-1	1	0.25	MCQ1	P12-5	Magnetic moment of bent bar	Magnetic moment of a magnet bent into an arc subtending a given angle	numerical	
+2026	Phy-Chem	image	8	Physics	Category-1	1	0.25	MCQ1	P12-1	Charged pendulum near charged sheet	Deflection angle of charged bob near a vertical sheet of charge	numerical	
+2026	Phy-Chem	image	9	Physics	Category-1	1	0.25	MCQ1	P11-4	Tension between connected blocks	Tension in string joining blocks on a frictionless surface pulled by a force	numerical	
+2026	Phy-Chem	image	10	Physics	Category-1	1	0.25	MCQ1	P12-14	Output of digital circuit	Boolean expression of the output for a given logic circuit	reasoning	
+2026	Phy-Chem	image	11	Physics	Category-1	1	0.25	MCQ1	P12-3	Fuse wire heating time	Dependence of heating time on length and radius of a fuse wire	derivation	
+2026	Phy-Chem	image	12	Physics	Category-1	1	0.25	MCQ1	P11-14	Particle velocity versus wave velocity	Wavelength relation when maximum particle velocity is four times wave speed	numerical	
+2026	Phy-Chem	image	13	Physics	Category-1	1	0.25	MCQ1	P12-9	Time of light in glass slab	Total time a ray spends in a parallel slab for a given incidence angle	derivation	
+2026	Phy-Chem	image	14	Physics	Category-1	1	0.25	MCQ1	P11-6	Balancing a rod	Which pair of variables gives a straight line for balancing a suspended rod	reasoning	
+2026	Phy-Chem	image	15	Physics	Category-1	1	0.25	MCQ1	P11-1	Error propagation	Absolute error in mass from percentage errors in density and volume	numerical	
+2026	Phy-Chem	image	16	Physics	Category-1	1	0.25	MCQ1	P12-9	Plano-convex and plano-concave pair	Focal length of a combination of matched plano lenses of different material	numerical	
+2026	Phy-Chem	image	17	Physics	Category-1	1	0.25	MCQ1	P12-10	Fresnel distance	Distance up to which ray optics is valid for given aperture and wavelength	numerical	
+2026	Phy-Chem	image	18	Physics	Category-1	1	0.25	MCQ1	P12-4	Field at centre of rotating charged ring	Magnetic field at centre of a ring of linear charge density rotating uniformly	numerical	
+2026	Phy-Chem	image	19	Physics	Category-1	1	0.25	MCQ1	P11-9	Continuity in branched pipes	Flow velocity in third pipe from areas and other velocities	numerical	
+2026	Phy-Chem	image	20	Physics	Category-1	1	0.25	MCQ1	P11-2	Throw from a tower	Relation between height, speed and time ratio for particle thrown up from tower	derivation	
+2026	Phy-Chem	image	21	Physics	Category-1	1	0.25	MCQ1	P11-5	Height for vertical loop	Starting height needed to just complete a vertical circle	numerical	
+2026	Phy-Chem	image	22	Physics	Category-1	1	0.25	MCQ1	P11-3	Rotated vector components	Components of a vector after rotation in the x-z plane as seen from y axis	numerical	
+2026	Phy-Chem	image	23	Physics	Category-1	1	0.25	MCQ1	P12-9	Power of reading lens	Lens power needed to read at a distance with given near point	numerical	
+2026	Phy-Chem	image	24	Physics	Category-1	1	0.25	MCQ1	P11-1	Dimensions of constants in velocity formula	Dimensions of constants in a velocity-time expression	derivation	
+2026	Phy-Chem	image	25	Physics	Category-1	1	0.25	MCQ1	P12-6	Induced emf on chord rod	Emf induced across a rod of length 2R in a circular changing field region	numerical	
+2026	Phy-Chem	image	26	Physics	Category-1	1	0.25	MCQ1	P11-9	Time to sink in lake	Time for body of given density to reach bottom of a lake from the surface	numerical	
+2026	Phy-Chem	image	27	Physics	Category-1	1	0.25	MCQ1	P11-9	Velocity-time graph in viscous fluid	Graph of velocity of sphere falling in a viscous liquid	diagram/graph	
+2026	Phy-Chem	image	28	Physics	Category-1	1	0.25	MCQ1	P12-11	Photocell speed on changing wavelength	How fastest photoelectron speed changes when wavelength is altered	reasoning	
+2026	Phy-Chem	image	29	Physics	Category-1	1	0.25	MCQ1	P11-10	Cooling curves of bars	Cooling curves for identical bars heated to different temperatures	diagram/graph	
+2026	Phy-Chem	image	30	Physics	Category-1	1	0.25	MCQ1	P11-3	Sum of dot products	Value of pairwise dot product sum for three vectors summing to zero	numerical	
+2026	Phy-Chem	image	31	Physics	Category-2	2	0.5	MCQ1	P11-11	Gamma of gas mixture	Heat capacity ratio of a mixture of two ideal gases	numerical	
+2026	Phy-Chem	image	32	Physics	Category-2	2	0.5	MCQ1	P12-14	Anti-parallel diodes circuit	Current in circuit with oppositely connected ideal diodes in parallel	numerical	
+2026	Phy-Chem	image	33	Physics	Category-2	2	0.5	MCQ1	P11-4	Tension difference in vertical circle	Difference in tension between two points of a swinging bob with given bottom speed	numerical	
+2026	Phy-Chem	image	34	Physics	Category-2	2	0.5	MCQ1	P12-9	Speed of EM wave after refraction	Speed in liquid from deviation angle and incident angle	numerical	
+2026	Phy-Chem	image	35	Physics	Category-2	2	0.5	MCQ1	P12-12	de Broglie wavelength in Bohr orbit	de Broglie wavelength of electron in fourth Bohr orbit in terms of first radius	numerical	
+2026	Phy-Chem	image	36	Physics	Category-3	2	0	MCQM	P11-6	Moment of inertia of disc axes	Relation among moments of inertia of a disc about several axes	reasoning	
+2026	Phy-Chem	image	37	Physics	Category-3	2	0	MCQM	P11-2	Possible one-dimensional motion graphs	Which velocity-time graphs can represent real motion	reasoning	
+2026	Phy-Chem	image	38	Physics	Category-3	2	0	MCQM	P12-14	Boolean XOR identities	Which identities hold for the exclusive-OR operation	reasoning	
+2026	Phy-Chem	image	39	Physics	Category-3	2	0	MCQM	P12-8	Displacement current in capacitor	When displacement current flows through capacitor in terms of voltage change	conceptual	
+2026	Phy-Chem	image	40	Physics	Category-3	2	0	MCQM	P12-10	Two coherent sources on screen	Which statements about maxima and minima hold for two coherent sources at given spacing	reasoning	
+2026	Phy-Chem	image	41	Chemistry	Category-1	1	0.25	MCQ1	C11-5	Efficiency of heat engines	Which engine is most efficient given source and sink temperatures	numerical	
+2026	Phy-Chem	image	42	Chemistry	Category-1	1	0.25	MCQ1	C12-6	Nucleophilic aromatic substitution product	Major product when nitro-aryl halide reacts with methoxide in methanol	reasoning	
+2026	Phy-Chem	image	43	Chemistry	Category-1	1	0.25	MCQ1	X:p-Block Elements	Structure of pyrosulfuric acid	Pick the structure of pyrosulfuric acid	recall	
+2026	Phy-Chem	image	44	Chemistry	Category-1	1	0.25	MCQ1	C12-2	Conductometric titration plot	Plot of molar conductivity versus added silver nitrate to chloride solution	diagram/graph	
+2026	Phy-Chem	image	45	Chemistry	Category-1	1	0.25	MCQ1	X:States of Matter	van der Waals equation validity	Amount and type of gas for which the stated van der Waals equation holds	conceptual	
+2026	Phy-Chem	image	46	Chemistry	Category-1	1	0.25	MCQ1	C12-3	First-order rate constant	Rate constant from concentration drop over given time	numerical	
+2026	Phy-Chem	image	47	Chemistry	Category-1	1	0.25	MCQ1	C11-4	sp3d2 hybridisation exception	Species without sp3d2 hybridisation	conceptual	
+2026	Phy-Chem	image	48	Chemistry	Category-1	1	0.25	MCQ1	C12-9	Basicity order	Increasing order of basicity for given nitrogen compounds	conceptual	chapter unsure; structures not readable
+2026	Phy-Chem	image	49	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Alkyne reaction sequence product	Final product of a sequence with sodium amide and alkyl halide on an alkyne	reasoning	
+2026	Phy-Chem	image	50	Chemistry	Category-1	1	0.25	MCQ1	X:Solid State	Formula of cubic lattice compound	Simplest formula for atoms at corners and body centre	numerical	
+2026	Phy-Chem	image	51	Chemistry	Category-1	1	0.25	MCQ1	C12-6	Major product with methoxide	Major product on treating haloalkane with sodium methoxide in methanol	reasoning	
+2026	Phy-Chem	image	52	Chemistry	Category-1	1	0.25	MCQ1	C12-5	Magnetic moment of EDTA complex	Calculated moment for a low-spin complex with a hexadentate ligand	numerical	
+2026	Phy-Chem	image	53	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Sequence with dichlorocarbene	Products of reactions of alkyne with sodium in ammonia then bromoform and base	reasoning	
+2026	Phy-Chem	image	54	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Linear species	Which species among given set have linear structures	conceptual	
+2026	Phy-Chem	image	55	Chemistry	Category-1	1	0.25	MCQ1	C11-8	Nucleophilicity in protic solvent	Rank anions by nucleophilicity in a polar protic solvent	conceptual	
+2026	Phy-Chem	image	56	Chemistry	Category-1	1	0.25	MCQ1	C11-2	Radial probability plot	Value of principal quantum number from radial probability graph of p orbital	diagram/graph	
+2026	Phy-Chem	image	57	Chemistry	Category-1	1	0.25	MCQ1	C11-9	Alkyne hydroboration sequence	End product of alkylation, hydroboration and chlorination sequence	reasoning	
+2026	Phy-Chem	image	58	Chemistry	Category-1	1	0.25	MCQ1	C12-5	Conductivity of complex salts	Order of conductivity of solutions of octahedral complex salts	conceptual	
+2026	Phy-Chem	image	59	Chemistry	Category-1	1	0.25	MCQ1	C11-2	de Broglie wavelength of electron	Wavelength from electron mass and kinetic energy	numerical	
+2026	Phy-Chem	image	60	Chemistry	Category-1	1	0.25	MCQ1	C11-6	Concentration-time equilibrium regions	Which region of a concentration-time plot represents equilibrium	diagram/graph	
+2026	Phy-Chem	image	61	Chemistry	Category-1	1	0.25	MCQ1	X:Qualitative Inorganic Analysis	Chocolate brown precipitate	Which cation gives a chocolate brown precipitate with a given reagent	recall	
+2026	Phy-Chem	image	62	Chemistry	Category-1	1	0.25	MCQ1	C11-8	Isomers of C3H5Br	Number of isomers possible for a bromo-propene formula	numerical	
+2026	Phy-Chem	image	63	Chemistry	Category-1	1	0.25	MCQ1	X:p-Block Elements	Preparation of borazole	Reagents whose product on heating gives borazole	recall	
+2026	Phy-Chem	image	64	Chemistry	Category-1	1	0.25	MCQ1	C12-1	Freezing point depression of glucose	Mass of glucose to obtain a given depression in one litre of water	numerical	
+2026	Phy-Chem	image	65	Chemistry	Category-1	1	0.25	MCQ1	C11-6	Buffer pH before and after dilution	pH of acetate buffer and effect of adding water	numerical	
+2026	Phy-Chem	image	66	Chemistry	Category-1	1	0.25	MCQ1	X:Qualitative Inorganic Analysis	Brown precipitate with copper sulfate	Compound giving brown precipitate with copper sulfate turning white with hypo	reasoning	
+2026	Phy-Chem	image	67	Chemistry	Category-1	1	0.25	MCQ1	C11-4	Magnetism of peroxide ion	Magnetic nature of peroxide ion using molecular orbitals	conceptual	
+2026	Phy-Chem	image	68	Chemistry	Category-1	1	0.25	MCQ1	C12-7	Phenolic reaction products	Major products from a phenol-type reaction with base and benzene-derived reagent	reasoning	structures partly unreadable
+2026	Phy-Chem	image	69	Chemistry	Category-1	1	0.25	MCQ1	C12-1	van't Hoff factor	van't Hoff factor of dilute aqueous sodium sulfate in terms of degree of dissociation	derivation	
+2026	Phy-Chem	image	70	Chemistry	Category-1	1	0.25	MCQ1	0	Compound not losing water with conc. H2SO4	Which compound does not dehydrate even in concentrated sulfuric acid	reasoning	options not readable; chapter unsure
+2026	Phy-Chem	image	71	Chemistry	Category-2	2	0.5	MCQ1	C12-3	Ratio of fractional lives in first-order reaction	Ratio of times for decomposition to two fractions given logarithm	numerical	
+2026	Phy-Chem	image	72	Chemistry	Category-2	2	0.5	MCQ1	C11-1	Strength of hydrogen peroxide	Percentage strength from iodine liberated in acidified solution	numerical	
+2026	Phy-Chem	image	73	Chemistry	Category-2	2	0.5	MCQ1	C11-9	Alkyne chain extension	Reagents for converting a terminal alkyne through alkylation steps	reasoning	
+2026	Phy-Chem	image	74	Chemistry	Category-2	2	0.5	MCQ1	C11-8	IUPAC name of substituted benzene	Correct IUPAC name for chloro-nitro-toluene	recall	
+2026	Phy-Chem	image	75	Chemistry	Category-2	2	0.5	MCQ1	C12-5	Coordination number and d-electrons	Coordination number, d-electron count and unpaired electrons of a complex	numerical	
+2026	Phy-Chem	image	76	Chemistry	Category-3	2	0	MCQM	C11-4	Tetrahedral species	Which species have tetrahedral geometry	conceptual	
+2026	Phy-Chem	image	77	Chemistry	Category-3	2	0	MCQM	C12-10	Statements on polymers and carbohydrates	Which statements on starch, nylon, rubber monomer and bakelite are correct	conceptual	mixed biomolecules/polymers
+2026	Phy-Chem	image	78	Chemistry	Category-3	2	0	MCQM	C12-10	Properties of a sugar	Which statements on tautomerism, osazone, stereoisomer count and Tollens reaction hold for given sugar	reasoning	
+2026	Phy-Chem	image	79	Chemistry	Category-3	2	0	MCQM	X:States of Matter	Plots of Boyle law	Which graphs correctly represent Boyle law	diagram/graph	
+2026	Phy-Chem	image	80	Chemistry	Category-3	2	0	MCQM	C11-5	Isothermal versus adiabatic expansion	Compare work, temperature and internal energy for isothermal and adiabatic expansion	reasoning	

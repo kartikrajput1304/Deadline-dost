@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Dost//Exam dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IIM Kozhikode BMS Aptitude Test dates (Deadline Dost)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iimkbms-form-formopens-20261125@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:IIM Kozhikode BMS Aptitude Test: form opens (Official)
+DESCRIPTION:Applications: 25 Nov 2026 – 20 Feb 2027. Official date: conf
+ irm on the official website. https://www.iimk.ac.in/academic-programmes/B
+ MS/bms-admission-overview Via Deadline Dost.
+END:VEVENT
+BEGIN:VEVENT
+UID:iimkbms-form-formcloses-20270220@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:IIM Kozhikode BMS Aptitude Test: form closes (Official)
+DESCRIPTION:Applications: 25 Nov 2026 – 20 Feb 2027. Official date: conf
+ irm on the official website. https://www.iimk.ac.in/academic-programmes/B
+ MS/bms-admission-overview Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IIM Kozhikode BMS Aptitude Test: form closes (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IIM Kozhikode BMS Aptitude Test: form closes (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iimkbms-exam-exam-20270411@deadlinedost
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:IIM Kozhikode BMS Aptitude Test: exam (Official)
+DESCRIPTION:Test: 11 Apr 2027\; result 25 Apr\; interviews late May – ea
+ rly Jun. Official date: confirm on the official website. https://www.iimk
+ .ac.in/academic-programmes/BMS/bms-admission-overview Via Deadline Dost.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IIM Kozhikode BMS Aptitude Test: exam (Official)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IIM Kozhikode BMS Aptitude Test: exam (Official)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

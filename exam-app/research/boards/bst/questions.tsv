@@ -1,0 +1,923 @@
+year	exam	paper_code	source	q_no	section	marks	type	chapter	concept	gist	nature	choice	or_chapter	or_concept	flag
+2022	main	66/2/1	text	1	-	2	VSA	6	Importance of staffing	Justify staffing ensures optimum use of human resources, two points	conceptual	N			
+2022	main	66/2/1	text	2	-	2	VSA	10	SEBI protective functions	Securities market function by SEBI/regulator of investor protection and fair dealing; state two other functions of same category	recall	N			Hindi stem garbled; exact function category inferred
+2022	main	66/2/1	text	3	-	2	VSA	6	Internal sources of recruitment	Promotion stops fresh blood yet still used for filling vacancies; two reasons	conceptual	N			Stem partly garbled; source inferred as promotion
+2022	main	66/2/1	text	4	-	2	VSA	8	Controlling and motivation	How controlling motivates employees and improves their performance	conceptual	N			
+2022	main	66/2/1	text	5	-	3	SA	7	ESOP stock option	Tanushree offered company shares below market price; name and meaning, two other similar incentives	recall	N			
+2022	main	66/2/1	text	6	-	3	SA	7	Leadership styles	What is leadership; state two leadership styles	recall	Y	8	Steps in controlling process	OR: last two steps of controlling process
+2022	main	66/2/1	text	7	-	3	SA	10	Private placement and IPO	Explain private placement and initial public offer as methods of issue in primary market	conceptual	N			
+2022	main	66/2/1	text	8	-	3	SA	6	Employee development	Name and meaning of career-oriented process helping employees reach full potential	recall	N			
+2022	main	66/2/1	text	9	-	5	LA	12	Consumer rights and remedies	Five remedies under Consumer Protection Act 2019	recall	Y	12	Consumer rights CPA 2019	OR: explain right to safety and right to seek redressal
+2022	main	66/2/1	text	10	-	5	LA	10	Stock exchange functions	What is stock exchange (2) and any three functions (3)	recall	N			Hindi only; English line damaged; stock exchange inferred from Hindi
+2022	main	66/2/1	text	11	-	5	LA	6	Importance of training	Rahul asked for five benefits of training workforce to organisation for solar inverter plan	conceptual	N			scenario with sub-parts
+2022	main	66/2/1	text	12	-	5	LA	9	Working capital factors	Woolen clothes firm; five factors affecting working capital requirement	conceptual	Y	9	Financial planning	OR: identify financial planning and give three points of importance
+2022	main	66/4/1	text	1	-	2	VSA	10	Rights issue	Virat holds 2500 shares, offered two shares per ten held; identify and explain issue method	conceptual	N			
+2022	main	66/4/1	text	2	-	2	VSA	6	Selection process steps	Step that screens out unqualified applicants from application form; list next two steps	recall	N			
+2022	main	66/4/1	text	3	-	2	VSA	6	Importance of staffing	Two benefits of staffing as a vital managerial function	recall	N			
+2022	main	66/4/1	text	4	-	2	VSA	4	Planning process steps	Identify function from process description and list first three steps	recall	N			Stem partly garbled; function inferred as planning from steps asked
+2022	main	66/4/1	text	5	-	3	SA	7	Financial and non-financial incentives	GDFS assured no retrenchment during COVID demand fall; name category, incentive, two more of same category	conceptual	N			
+2022	main	66/4/1	text	6	-	3	SA	9	Capital budgeting factors	Three factors affecting capital budgeting decision	recall	N			
+2022	main	66/4/1	text	7	-	3	SA	7	Features of motivation	State three features of motivation	recall	Y	7	Directing meaning and features	OR: identify directing from description, two features
+2022	main	66/4/1	text	8	-	3	SA	8	Controlling importance	Air purifier firm misses weekly target of 500; identify function and two points of importance	conceptual	N			Function inferred as controlling
+2022	main	66/4/1	text	9	-	5	LA	10	Stock exchange functions	State any five functions of a stock exchange	recall	N			
+2022	main	66/4/1	text	10	-	5	LA	12	Consumer redressal agencies	Explain District Commission and National Commission under CPA 2019	recall	Y	12	Consumer rights CPA 2019	OR: explain right to consumer education and right to safety
+2022	main	66/4/1	text	11	-	5	LA	9	Fixed capital factors	Company statement on type of capital requirement; identify type and explain two more factors affecting it	conceptual	Y	9	Trading on equity	OR: explain situation where company return exceeds cost of debt with an example; Stem partly garbled so capital type and OR concept inferred
+2022	main	66/4/1	text	12	-	5	LA	6	Recruitment sources	Yash Publishing hires via agency, university, job portals; function, quote lines for external sources, two advantages	conceptual	N			scenario with sub-parts
+2022	compartment	66/6/1	text	1	-	2	VSA	6	Selection tests	Identify test type that measures potential to learn new skills; meaning	recall	N			
+2022	compartment	66/6/1	text	2	-	2	VSA	10	SEBI development functions	Identify development function of SEBI; state two other development functions	recall	N			
+2022	compartment	66/6/1	text	3	-	2	VSA	6	Internal sources of recruitment	Frequent transfers hurt productivity yet used for internal vacancies; two reasons	conceptual	N			
+2022	compartment	66/6/1	text	4	-	2	VSA	8	Controlling function	Identify function and meaning, that checks whether standards set are accurate and objective	recall	N			Function inferred as controlling
+2022	compartment	66/6/1	text	5	-	3	SA	6	Selection process steps	Hemant appoints nurses after tests, interviews, verification and final decision; name and explain remaining steps	conceptual	N			
+2022	compartment	66/6/1	text	6	-	3	SA	7	Formal and informal communication	Meaning of formal and informal communication	recall	Y	8	Controlling process steps	OR: first two steps of controlling process
+2022	compartment	66/6/1	text	7	-	3	SA	10	Offer for sale and rights issue	Explain offer for sale and rights issue as methods of new issues in primary market	conceptual	N			Hindi stem read; second method inferred
+2022	compartment	66/6/1	text	8	-	3	SA	6	Training	Name process that is job-oriented to raise employees skills for specific job; state it	recall	N			
+2022	compartment	66/6/1	text	9	-	5	LA	12	Consumer redressal agencies	How District Commission helps redress consumer complaints	conceptual	Y	12	Consumer responsibilities	OR: five consumer responsibilities under CPA 2019
+2022	compartment	66/6/1	text	10	-	5	LA	10	Money market instruments	Explain treasury bill and call money as money market instruments	conceptual	N			
+2022	compartment	66/6/1	text	11	-	5	LA	7	Directing importance	Riya restaurant owner instructs managers on guiding, communicating, motivating teams; identify function and three points of importance	conceptual	N			scenario with sub-parts
+2022	compartment	66/6/1	text	12	-	5	LA	9	Investment decision	A.M. Motors e-car project needing Rs 2000 crore; identify financial decision and two factors	conceptual	Y	9	Fixed capital factors	OR: R.K. Fertilisers urea plant; five factors affecting fixed capital requirement; scenario with sub-parts
+2023	main	66/1/1	text	1	-	1	MCQ	1	Coordination characteristics	Identify characteristic of coordination from statement on integrating efforts of departments	conceptual	N			
+2023	main	66/1/1	text	2	-	1	MCQ	3	Legal environment examples	Pick examples of legal environment from list of five statements	conceptual	N			
+2023	main	66/1/1	text	3	-	1	MCQ	5	Centralisation	Term for retaining decision-making authority at higher levels	recall	N			
+2023	main	66/1/1	text	4	-	1	MCQ	8	Controlling function	Umang misses 5000 straw target; function that identified shortfall	conceptual	N			
+2023	main	66/1/1	text	5	-	1	MCQ	1	Nature of management	Two statements: management multi-dimensional and activities common to all organisations	conceptual	N			
+2023	main	66/1/1	text	6	-	1	MCQ	8	Controlling process steps	Which option is not a step in controlling process	recall	N			
+2023	main	66/1/1	text	7	-	1	MCQ	11	Marketing mix elements	Element of marketing mix covering activities that make product available	recall	N			Stem partly cut; element inferred from option set (Place/Physical distribution)
+2023	main	66/1/1	text	8	-	1	MCQ	5	Organising	Process of defining and grouping activities and setting authority relationships	recall	N			
+2023	main	66/1/1	text	9	-	1	MCQ	2	Principle of order	Dental clinic has fixed place for everything; principle followed	conceptual	N			
+2023	main	66/1/1	text	10	-	1	MCQ	3	Features of business environment	Match dynamic, complexity, relativity with explanations	recall	N			
+2023	main	66/1/1	text	11	-	1	MCQ	1	Management as science	Common vocabulary for understanding work; nature of management science feature	conceptual	N			
+2023	main	66/1/1	text	12	-	1	MCQ	1	Objectives of management	Company wants more sales, capital, employees and products; objective served	conceptual	N			
+2023	main	66/1/1	text	13	-	1	MCQ	9	Working capital factors	Restaurant boom after Covid needs more working capital; factor involved	conceptual	N			
+2023	main	66/1/1	text	14	-	1	MCQ	10	Primary market	Company issues securities directly to investors; market through which	conceptual	N			
+2023	main	66/1/1	text	15	-	1	MCQ	10	Money market vs capital market	Capital market instruments riskier in returns and repayment; basis of difference	recall	N			
+2023	main	66/1/1	text	16	-	1	MCQ	9	Financial planning importance	Which statement does not show importance of financial planning	recall	N			
+2023	main	66/1/1	text	17	-	1	MCQ	11	Marketing functions	Analysing opportunities, threats, strengths of products; marketing function shown	conceptual	N			Option text partly cut
+2023	main	66/1/1	text	18	-	1	MCQ	11	Brand name	Part of brand that can be spoken is known as	recall	N			
+2023	main	66/1/1	text	19	-	1	MCQ	11	Physical distribution	Speedy order processing; component of physical distribution	conceptual	N			
+2023	main	66/1/1	text	20	-	1	MCQ	11	Public relations	Programmes to promote or protect company image or products; promotion element	recall	N			
+2023	main	66/1/1	text	21	-	3	SA	1	Efficiency and effectiveness	Hitesh meets extra 10,000 garment order on double shifts at higher cost; identify and define two concepts	conceptual	N			
+2023	main	66/1/1	text	22	-	3	SA	6	Training benefits	Three benefits of training to organisation	recall	N			
+2023	main	66/1/1	text	23	-	3	SA	10	Depository and money market	Name process of holding securities electronically, two money market participants, depositories	recall	Y	9	Dividend decision factors	OR: three factors affecting dividend decision
+2023	main	66/1/1	text	24	-	3	SA	8	Importance of controlling	Explain judging accuracy of standards and efficient resource use as importance of controlling	conceptual	Y	8	Planning and controlling relationship	OR: three points on relation between planning and controlling; also ch4 for OR
+2023	main	66/1/1	text	25	-	4	SA	7	Communication barriers	Nitya wrongly assumes teacher finds fault and walks out; identify barrier type and two others	conceptual	N			Barrier category inferred as psychological
+2023	main	66/1/1	text	26	-	4	SA	9	Financial leverage	14 percent debentures Rs 4,00,000 and 10,000 shares at Rs 60; net profit Rs 2,00,000 before interest and tax, tax 50 percent; compute ROI and EPS, judge leverage	numerical	N			Part (a) read from Hindi: return on investment and EPS
+2023	main	66/1/1	text	27	-	4	SA	7	ESOP incentive	Company offers shares below market price; identify incentive, type, two more of same type	conceptual	N			
+2023	main	66/1/1	text	28	-	4	SA	6	Staffing terminology	Identify recruitment, workforce planning, orientation and selection from four statements	recall	N			
+2023	main	66/1/1	text	29	-	4	SA	10	Stock exchange functions	Explain any two functions of stock exchange beyond trading existing securities	conceptual	Y	10	Primary vs secondary market	OR: distinguish primary and secondary market on four bases
+2023	main	66/1/1	text	30	-	4	SA	12	Consumer protection measures	Role of consumer organisations and NGOs in four points	recall	Y	12	Consumer relief under CPA	OR: four reliefs when consumer court accepts genuine complaint
+2023	main	66/1/1	text	31	-	6	LA	2	Principles of management	Explain discipline, unity of command, unity of direction	recall	Y	2	Scientific management techniques	OR: fatigue study, motion study, time study
+2023	main	66/1/1	text	32	-	6	LA	4	Planning process	Setting objectives is first step; identify function and state next five steps	recall	N			
+2023	main	66/1/1	text	33	-	6	LA	5	Divisional structure	Snacks and sweets firm with separate units per product; identify structure, three advantages, two disadvantages	conceptual	N			scenario with sub-parts
+2023	main	66/1/1	text	34	-	6	LA	11	Societal marketing and PR	X Ltd bio-diesel car launched with media coverage; identify philosophy, tool, two other promotional tools	conceptual	N			scenario with sub-parts
+2022	main	66/1/1	image	1	-	2	VSA	6	Induction orientation	Identify staffing step where selected employee takes charge and is introduced to superiors, subordinates, colleagues	recall	N			
+2022	main	66/1/1	image	2	-	2	VSA	10	Call money	KLM Bank borrows from another bank for two days to keep cash reserve; identify and explain instrument	conceptual	N			
+2022	main	66/1/1	image	3	-	2	VSA	7	Communication in directing	Meaning of communication as element of directing	recall	N			
+2022	main	66/1/1	image	4	-	2	VSA	8	Controlling function	Identify function ensuring resources used effectively and efficiently for goals	recall	N			
+2022	main	66/1/1	image	5	-	3	SA	6	Selection tests	Nandita HR manager of TM Infrastructure; explain two types of selection tests	conceptual	N			
+2022	main	66/1/1	image	6	-	3	SA	7	Non-monetary incentives	Meaning of non-monetary incentives and two examples	recall	Y	6	Training benefits	OR: three benefits of training to organisation
+2022	main	66/1/1	image	7	-	3	SA	9	Working capital factors	Three factors affecting working capital requirement	recall	N			
+2022	main	66/1/1	image	8	-	3	SA	8	Importance of controlling	Explain how controlling helps accomplish goals and judge accuracy of standards	conceptual	N			
+2022	main	66/1/1	image	9	-	5	LA	12	Consumer rights CPA 2019	Explain right to safety and right to be informed	recall	Y	12	Consumer responsibilities	OR: five consumer responsibilities when buying and using goods
+2022	main	66/1/1	image	10	-	5	LA	10	Stock exchange functions	State any five functions of stock exchange	recall	N			
+2022	main	66/1/1	image	11	-	5	LA	6	Importance of staffing	Gautam Natarajan coffee chain; identify function filling positions and four points of importance	conceptual	N			scenario with sub-parts
+2022	main	66/1/1	image	12	-	5	LA	9	Investment decision	Axis Media news channel; identify type of investment decision and three affecting factors	conceptual	Y	9	Financing decision	OR: Reliable Labs Rs 100 crore equity versus debt; identify decision and three factors; scenario with sub-parts
+2022	main	66/3/1	image	1	-	2	VSA	6	Recruitment	Identify staffing step that creates pool of prospective job seekers	recall	N			
+2022	main	66/3/1	image	2	-	2	VSA	10	Private placement	Gujarat Textiles Rs 80 crore, allots shares to LIC and select investors; identify and explain issue method	conceptual	N			
+2022	main	66/3/1	image	3	-	2	VSA	7	Autocratic leadership	Meaning of autocratic style of leadership	recall	N			
+2022	main	66/3/1	image	4	-	2	VSA	8	Controlling function	Function that completes management cycle and improves next cycle planning	recall	N			
+2022	main	66/3/1	image	5	-	3	SA	6	Off-the-job training methods	Oberoi Airlines trains 11 pilots on sophisticated equipment off the job; identify and explain method	conceptual	N			
+2022	main	66/3/1	image	6	-	3	SA	7	Financial incentives	Meaning of financial incentives and two examples	recall	Y	6	Training benefits	OR: three benefits of training to employees
+2022	main	66/3/1	image	7	-	3	SA	9	Dividend decision factors	Three factors affecting dividend decision	recall	N			
+2022	main	66/3/1	image	8	-	3	SA	8	Importance of controlling	Explain how controlling aids efficient use of resources and employee motivation	conceptual	N			
+2022	main	66/3/1	image	9	-	5	LA	12	Consumer relief CPA 2019	Five reliefs available when consumer court finds complaint genuine	recall	Y	12	Consumer rights CPA 2019	OR: explain right to safety and right to consumer education
+2022	main	66/3/1	image	10	-	5	LA	10	Financial market functions	Meaning of financial market and four functions	recall	N			
+2022	main	66/3/1	image	11	-	5	LA	6	External sources of recruitment	Alfa Ltd HR uses employee referrals; identify source and four advantages of external sources	conceptual	N			scenario with sub-parts
+2022	main	66/3/1	image	12	-	5	LA	9	Financing decision	NB Ltd cement doubles capacity; identify financial decision and four factors	conceptual	Y	9	Investment decision	OR: Myra Ltd Rs 250 crore project selection; identify decision and two other factors; scenario with sub-parts
+2022	main	66/5/1	image	1	-	2	VSA	6	Workforce planning	What else besides headcount is needed when estimating manpower requirements; two points	conceptual	N			
+2022	main	66/5/1	image	2	-	2	VSA	10	SEBI objectives	Identify regulator set up to protect investors and regulate securities market; one objective	recall	N			
+2022	main	66/5/1	image	3	-	2	VSA	6	External sources of recruitment	Two situations when external sources can be used without upsetting existing staff	conceptual	N			
+2022	main	66/5/1	image	4	-	2	VSA	8	Corrective action in controlling	When and why corrective action is required in controlling	conceptual	N			
+2022	main	66/5/1	image	5	-	3	SA	7	Types of incentives	MBA students want authority and prestige, organisational climate, skill development and promotion; identify incentives	conceptual	N			
+2022	main	66/5/1	image	6	-	3	SA	8	Importance of controlling	Three points of importance of controlling	recall	Y	7	Importance of directing	OR: three points of importance of directing
+2022	main	66/5/1	image	7	-	3	SA	10	Private placement and rights issue	Explain private placement and rights issue as methods of new issue in primary market	conceptual	N			
+2022	main	66/5/1	image	8	-	3	SA	6	Training and development	Name and meaning of training and development from two statements	recall	N			
+2022	main	66/5/1	image	9	-	5	LA	12	Consumer rights CPA 2019	Explain right to safety and right to be informed	recall	Y	12	Consumer responsibilities	OR: five consumer responsibilities under CPA 2019
+2022	main	66/5/1	image	10	-	5	LA	10	Financial market functions	Meaning of financial market and four functions	recall	N			
+2022	main	66/5/1	image	11	-	5	LA	6	Importance of staffing	Asha hires relatives for sweets shop and quality falls; identify function and three benefits	conceptual	N			scenario with sub-parts
+2022	main	66/5/1	image	12	-	5	LA	9	Dividend decision	Ananta Ltd retains profit rather than paying shareholders; identify decision and three factors	conceptual	Y	9	Financing decision	OR: MTA Ltd Rs one crore, public issue versus debt equity mix; identify decision and three factors; scenario with sub-parts
+2023	main	66/2/1	image	1	-	1	MCQ	1	Efficiency and effectiveness	Akash makes 100 LED lights in 5 days at Rs 220 instead of Rs 200; efficient or effective	conceptual	N			
+2023	main	66/2/1	image	2	-	1	MCQ	3	Economic environment	Pick item that is a component of economic environment	conceptual	N			
+2023	main	66/2/1	image	3	-	1	MCQ	5	Divisional structure	Org chart of MD with product divisions each having functions; identify structure	diagram/graph	N			Figure org chart; structure named from chart
+2023	main	66/2/1	image	4	-	1	MCQ	3	Technological environment	Mobile phone cameras hurt camera industry; dimension of business environment	conceptual	N			
+2023	main	66/2/1	image	5	-	1	MCQ	1	Management as an art	Feature where each manager applies knowledge in own way	recall	N			
+2023	main	66/2/1	image	6	-	1	MCQ	2	Nature of principles	Centralisation applied differently in two firms; nature of principles	conceptual	N			
+2023	main	66/2/1	image	7	-	1	MCQ	1	Importance of management	Changed management gives targets met, order and satisfied staff; characteristic highlighted	conceptual	N			
+2023	main	66/2/1	image	8	-	1	MCQ	1	Coordination characteristics	Coordination by managers at every level; characteristic of coordination	conceptual	N			
+2023	main	66/2/1	image	9	-	1	MCQ	7	Job enrichment	Making jobs interesting through variety and meaning; non-financial incentive	conceptual	N			
+2023	main	66/2/1	image	10	-	1	MCQ	6	Campus recruitment	RP Infotech approaches engineering college to recruit; source of recruitment	conceptual	N			
+2023	main	66/2/1	image	11	-	1	MCQ	5	Formal organisation features	Which is not a feature of a deliberately designed structure	recall	N			
+2023	main	66/2/1	image	12	-	1	MCQ	10	Capital market instruments	Two statements on capital market risk and return	conceptual	N			
+2023	main	66/2/1	image	13	-	1	MCQ	11	Promotion mix elements	Match advertising, personal selling, public relations with statements	recall	N			
+2023	main	66/2/1	image	14	-	1	MCQ	9	Capital structure	Debt-equity mix that raises value of equity share is called optimal	recall	N			
+2023	main	66/2/1	image	15	-	1	MCQ	11	Standardisation and grading	Marketing function that assures quality standards and reduces inspection	conceptual	N			
+2023	main	66/2/1	image	16	-	1	MCQ	10	Primary market features	Which statement is not true for primary market	recall	N			
+2023	main	66/2/1	image	17	-	1	MCQ	11	Pricing factors	Situation in which a company fixes a high price	conceptual	N			
+2023	main	66/2/1	image	18	-	1	MCQ	12	Consumer definition CPA 2019	Who is not a consumer under CPA 2019	recall	N			
+2023	main	66/2/1	image	19	-	1	MCQ	12	Right to seek redressal	Right to relief when product falls short of expectations	recall	N			
+2023	main	66/2/1	image	20	-	1	MCQ	10	SEBI functions	Which is not a function of SEBI	recall	N			
+2023	main	66/2/1	image	21	-	3	SA	2	Fayol principles	Garment factory shows division of work and order; identify and explain two principles	conceptual	N			
+2023	main	66/2/1	image	22	-	3	SA	7	Types of incentives	Das Networking gives medical, housing, gratuity benefits and skill programmes; identify three incentives	conceptual	N			
+2023	main	66/2/1	image	23	-	3	SA	6	Vestibule training	Explain vestibule training as method of training	recall	Y	6	Training benefits	OR: three benefits of training to employees
+2023	main	66/2/1	image	24	-	3	SA	9	Financial planning importance	Three points of importance of financial planning	recall	Y	9	Fixed capital factors	OR: three factors determining fixed capital requirement
+2023	main	66/2/1	image	25	-	4	SA	6	Selection process steps	First four steps in selecting best candidate for a job	recall	Y	6	Internal sources of recruitment	OR: four benefits of internal sources of recruitment
+2023	main	66/2/1	image	26	-	4	SA	8	Importance of controlling	Two points on importance of controlling	conceptual	Y	8	Planning and controlling relationship	OR: two points on relationship between planning and controlling; also ch4 for OR
+2023	main	66/2/1	image	27	-	4	SA	7	Autocratic leadership	Balvinder orders without consulting; identify style and when it is effective	conceptual	N			
+2023	main	66/2/1	image	28	-	4	SA	9	Dividend decision	Identify decision on distributing or retaining profit; three factors	recall	N			
+2023	main	66/2/1	image	29	-	4	SA	9	Investment decision	Zenith Mall opens Pune branch with huge outlay; identify decision and two factors	conceptual	N			
+2023	main	66/2/1	image	30	-	4	SA	12	Consumer redressal agencies	Rajneesh finds insect in Rs 60 juice, claims Rs 2 lakh; which agency, appeal forum and days, two reliefs	conceptual	N			Case with three sub-parts but only 4 marks so typed SA
+2023	main	66/2/1	image	31	-	6	LA	1	Importance of management	Explain three points on importance of management	conceptual	Y	2	Scientific management techniques	OR: differential piece wage, time study, method study
+2023	main	66/2/1	image	32	-	6	LA	4	Importance of planning	Planning gives direction, reduces uncertainty and eases decisions; explain	conceptual	Y	5	Delegation of authority	OR: how delegation develops, motivates employees and facilitates growth
+2023	main	66/2/1	image	33	-	6	LA	11	Marketing functions	Maharana food outlet with special containers, low prices, hoardings; identify and explain three marketing functions	conceptual	N			scenario with sub-parts
+2023	main	66/2/1	image	34	-	6	LA	4	Planning process	EV unit with ROI target 10 percent and demand forecast; identify function and remaining steps	recall	N			scenario with sub-parts
+2023	main	66/3/1	text	1	-	1	MCQ	12	Consumer redressal forums	Flat worth Rs 5 crore with poor construction; which forum to approach	recall	N			
+2023	main	66/3/1	text	2	-	1	MCQ	3	Legal environment	Supreme Court bans commercial activity near Taj Mahal; which dimension of environment	conceptual	N			
+2023	main	66/3/1	text	3	-	1	MCQ	5	Importance of organising	WFH structure change in Covid; identify importance point (adaptation to change)	conceptual	N			
+2023	main	66/3/1	text	4	-	1	MCQ	3	Social environment	Which item is not part of social environment (money supply)	recall	N			
+2023	main	66/3/1	text	5	-	1	MCQ	1	Levels of management	Which is not a function of middle level management	recall	N			
+2023	main	66/3/1	text	6	-	1	MCQ	3	Features of business environment	Consumers shifting to eco-friendly choices forcing change; feature identified	conceptual	N			
+2023	main	66/3/1	text	7	-	1	MCQ	3	Demonetisation	Meaning of demonetisation of Rs 500 and 1000 notes in 2016	recall	N			
+2023	main	66/3/1	text	8	-	1	MCQ	2	Scientific management principles	Mental revolution of Taylor; identify principle (harmony not discord)	conceptual	N			
+2023	main	66/3/1	text	9	-	1	MCQ	8	Controlling process steps	Production manager checks one in ten cartons; which step of controlling	conceptual	N			
+2023	main	66/3/1	text	10	-	1	MCQ	11	Functions of marketing	Jewellery designer gives competitive edge; marketing function (product design)	conceptual	N			
+2023	main	66/3/1	text	11	-	1	MCQ	5	Organising process	Process initiating implementation of plans by clarifying jobs; identify function	recall	N			
+2023	main	66/3/1	text	12	-	1	MCQ	11	Channels of distribution	Correct sequence of two-level channel	recall	N			
+2023	main	66/3/1	text	13	-	1	MCQ	10	Discount and Finance House of India	Institution set up to provide ready market for money market instruments	recall	N			
+2023	main	66/3/1	text	14	-	1	MCQ	10	Secondary market	Investor wants to buy shares on NSE expecting price rise; which market	conceptual	N			
+2023	main	66/3/1	text	15	-	1	AR	2	Values in management principles	Two statements about values as general behaviour rules; choose correct option	conceptual	N			
+2023	main	66/3/1	text	16	-	1	MCQ	10	SEBI development functions	Which is a development function of SEBI (training of intermediaries)	recall	N			
+2023	main	66/3/1	text	17	-	1	MCQ	11	Public relations	Promotion mix element building company image in public eyes	recall	N			
+2023	main	66/3/1	text	18	-	1	MCQ	11	Levels of packaging	Chocolate pack shown in picture; level of packaging	conceptual	N			
+2023	main	66/3/1	text	19	-	1	MCQ	10	Dematerialisation	Which statement does not relate to demat	recall	N			
+2023	main	66/3/1	text	20	-	1	MCQ	7	Barriers to communication	Match types of communication barriers with examples	recall	N			
+2023	main	66/3/1	text	21	-	3	SA	1	Management as a profession	Friend with MBA claims professional status; three reasons why manager is not a professional	conceptual	N			
+2023	main	66/3/1	text	22	-	3	SA	6	Importance of staffing	Finance specialist appointed as marketing manager; three other benefits of right person right job	conceptual	N			
+2023	main	66/3/1	text	23	-	3	SA	8	Importance of controlling	Three points of importance of controlling	recall	Y	8	Planning and controlling relationship	OR: relationship between planning and controlling, three points
+2023	main	66/3/1	text	24	-	3	SA	10	Capital market vs money market	Differentiate on participants, investment outlay, safety	conceptual	Y	10	SEBI regulatory functions	OR: three regulatory functions of SEBI
+2023	main	66/3/1	text	25	-	4	SA	6	Training and development	Identify and explain training and development from descriptions	recall	Y	6	External sources of recruitment	OR: two sources of recruitment bringing new blood
+2023	main	66/3/1	text	26	-	4	SA	7	Leadership	Identify process of influencing people; three features of leadership	recall	Y	7	Motivation assumptions	OR: four assumptions on which motivation is based
+2023	main	66/3/1	text	27	-	4	SA	7	Communication effectiveness	Communication barriers cause distrust; suggest four measures to improve effectiveness	conceptual	N			
+2023	main	66/3/1	text	28	-	4	SA	9	Dividend decision factors	Four factors affecting how much profit is distributed or retained	recall	N			
+2023	main	66/3/1	text	29	-	4	SA	9	Financial planning	Kaveri's financial blueprint; identify concept and three points of importance not given	conceptual	N			
+2023	main	66/3/1	text	30	-	4	SA	12	Consumer rights	Company runs grievance cell and consumer education; explain two consumer rights promoted	conceptual	N			
+2023	main	66/3/1	text	31	-	6	LA	5	Formal organisation	Meaning of formal organisation and four advantages	recall	Y	5	Divisional structure	OR: meaning of divisional structure and four advantages; structure type read from Hindi stem, English line truncated
+2023	main	66/3/1	text	32	-	6	LA	11	Physical distribution	Name element of mix (physical distribution) and explain three components	conceptual	Y	11	Price determinants	OR: element affecting revenue and profit (price) and three factors determining it
+2023	main	66/3/1	text	33	-	6	LA	2	Fayol principles of management	Cricket coach case; identify three principles (discipline, unity of command, esprit de corps)	conceptual	N			
+2023	main	66/3/1	text	34	-	6	LA	4	Types of plans	Diamond Logistics turnover target; identify three types of plans in the paragraph	conceptual	N			
+2023	main	66/4/1	text	1	-	1	MCQ	6	Selection process	Next step in selection after job offer (contract of employment)	recall	N			
+2023	main	66/4/1	text	2	-	1	MCQ	4	Limitations of planning	Managers must follow fixed plans and cannot change them; limitation identified (rigidity)	conceptual	N			
+2023	main	66/4/1	text	3	-	1	MCQ	6	External sources of recruitment	Picture shows source of recruitment (campus recruitment)	conceptual	N			
+2023	main	66/4/1	text	4	-	1	MCQ	5	Organising process	RWA Diwali mela fails; missing step (establishing authority and reporting relationships)	conceptual	N			
+2023	main	66/4/1	text	5	-	1	MCQ	1	Importance of management	Quality products, jobs, new technology; point identified (development of society)	conceptual	N			
+2023	main	66/4/1	text	6	-	1	MCQ	3	Importance of business environment	Anti-pollution mask first mover advantage; identify importance	conceptual	N			
+2023	main	66/4/1	text	7	-	1	MCQ	1	Characteristics of management	Two headmasters, happy vs unhappy teachers; intangible force	conceptual	N			
+2023	main	66/4/1	text	8	-	1	MCQ	3	Social environment	Shift from plastic to steel/glass utensils; dimension of environment	conceptual	N			
+2023	main	66/4/1	text	9	-	1	MCQ	8	Controlling function	Function that measures progress and keeps organisation on track	recall	N			
+2023	main	66/4/1	text	10	-	1	MCQ	8	Controlling function	Stationery production manager counts pieces and defects; function performed	conceptual	N			
+2023	main	66/4/1	text	11	-	1	MCQ	6	Vestibule training	Classroom with actual work environment and equipment; training method	recall	N			
+2023	main	66/4/1	text	12	-	1	AR	11	Exchange in marketing	Two statements on buyer and seller needed for exchange; choose correct option	conceptual	N			
+2023	main	66/4/1	text	13	-	1	MCQ	11	Marketing philosophies	Match product, production, selling, marketing concepts with meanings	recall	N			
+2023	main	66/4/1	text	14	-	1	MCQ	10	Functions of stock exchange	Function creating continuous market for securities (liquidity and marketability)	recall	N			
+2023	main	66/4/1	text	15	-	1	MCQ	11	Marketing planning	Marketing function plans production and promotion level and sets action programmes	recall	N			
+2023	main	66/4/1	text	16	-	1	MCQ	10	SEBI functions	Which statement about SEBI protective, development and regulatory functions is incorrect	recall	N			
+2023	main	66/4/1	text	17	-	1	MCQ	9	Capital structure factors	Debt raises financial risk; factor of capital structure (risk consideration)	conceptual	N			
+2023	main	66/4/1	text	18	-	1	MCQ	11	Meaning of marketing	Social process of obtaining needs by exchanging value; identify term	recall	N			
+2023	main	66/4/1	text	19	-	1	MCQ	11	Sales promotion	Which statement about sales promotion is incorrect (long-term incentives)	recall	N			
+2023	main	66/4/1	text	20	-	1	MCQ	9	Financing decision factors	Which is not a factor affecting financing decision	recall	N			
+2023	main	66/4/1	text	21	-	3	SA	1	Levels of management	MBA joins multinational, coordinates all activities; identify level and two other functions	recall	N			
+2023	main	66/4/1	text	22	-	3	SA	2	Fayol discipline	Restaurant workers work extra hours under agreement, wages raised later; identify principle	conceptual	N			
+2023	main	66/4/1	text	23	-	3	SA	7	Features of directing	Explain any two features of directing	recall	Y	7	Features of motivation	OR: two features of motivation
+2023	main	66/4/1	text	24	-	3	SA	9	Importance of financial planning	State three points of importance of financial planning	recall	Y	9	Working capital factors	OR: effect of seasonal factors, production cycle, operating efficiency on working capital
+2023	main	66/4/1	text	25	-	4	SA	6	Selection process	Identify selection, first step, two purposes of selection	recall	Y	6	Training and development	OR: identify and explain training and development from descriptions
+2023	main	66/4/1	text	26	-	4	SA	7	Features of leadership	State any four features of leadership	recall	Y	7	Autocratic and democratic leadership	OR: meaning of autocratic and democratic leadership styles
+2023	main	66/4/1	text	27	-	4	SA	7	Non-financial incentives	Job security type incentive described; identify type and state three more of same type	recall	N			
+2023	main	66/4/1	text	28	-	4	SA	10	Capital market vs money market	Meaning of capital market; differentiate on participants, investment outlay, duration	conceptual	N			
+2023	main	66/4/1	text	29	-	4	SA	10	Primary and secondary market	Cement company wants Rs 200 crore via public issue; identify markets and distinguish	conceptual	N			
+2023	main	66/4/1	text	30	-	4	SA	11	Functions of marketing	Smart watch company missing two marketing functions (customer support, promotion)	conceptual	N			
+2023	main	66/4/1	text	31	-	6	LA	1	Characteristics of management	Explain goal-oriented, continuous, all pervasive	conceptual	Y	2	Nature of principles of management	OR: universal applicability, flexible, mainly behavioural
+2023	main	66/4/1	text	32	-	6	LA	5	Importance of organising	Explain specialisation, clarity in relationships, adaptation to change	conceptual	Y	1	Importance of management	OR: effective management, employee development, better coordination
+2023	main	66/4/1	text	33	-	6	LA	4	Types of plans	Identify type of plan in two cases (strategy and policy)	conceptual	N			
+2023	main	66/4/1	text	34	-	6	LA	12	Consumer rights and definition	Defective smart TVs; who can exercise right, define consumer 2019 Act, right to seek redressal	conceptual	N			
+2023	compartment	66/C/1	text	1	-	1	MCQ	1	Objectives of management	Nanhi Kali project for girls' schooling; which objective achieved (social)	conceptual	N			
+2023	compartment	66/C/1	text	2	-	1	MCQ	3	Social environment	Rising pollution awareness raises demand for air purifiers; dimension of environment	conceptual	N			
+2023	compartment	66/C/1	text	3	-	1	MCQ	12	Consumer redressal forums	Identify incorrect statement on CPA 2019 forums and appeals	recall	N			
+2023	compartment	66/C/1	text	4	-	1	MCQ	11	Features of advertising	No face-to-face contact between advertiser and prospect; feature (impersonality)	conceptual	N			
+2023	compartment	66/C/1	text	5	-	1	MCQ	9	Capital budgeting decision	Identify correct statement on capital budgeting decisions	recall	N			
+2023	compartment	66/C/1	text	6	-	1	MCQ	5	Organising process	Step done just before establishing reporting relationships	recall	N			
+2023	compartment	66/C/1	text	7	-	1	MCQ	4	Types of plans	Statement of expected results in numerical terms (budget)	recall	N			
+2023	compartment	66/C/1	text	8	-	1	MCQ	8	Controlling function	Function completing management cycle and improving next planning	recall	N			
+2023	compartment	66/C/1	text	9	-	1	MCQ	7	Maslow need hierarchy	Job security and pension satisfy which need (safety)	recall	N			
+2023	compartment	66/C/1	text	10	-	1	AR	9	Financial planning	Two statements on financial planning; choose correct option	conceptual	N			
+2023	compartment	66/C/1	text	11	-	1	MCQ	11	Price determinants	Which is not a factor affecting price (standardisation and grading)	recall	N			
+2023	compartment	66/C/1	text	12	-	1	MCQ	1	Levels of management	Integrating departments to overall objectives; which management level	conceptual	N			
+2023	compartment	66/C/1	text	13	-	1	MCQ	4	Features of planning	Match planning features with their explanations	recall	N			
+2023	compartment	66/C/1	text	14	-	1	MCQ	5	Functional structure	Which is not a disadvantage of functional structure	recall	N			
+2023	compartment	66/C/1	text	15	-	1	MCQ	11	Labelling	Honey jar picture with dates and MRP; identify product decision (labelling)	conceptual	N			picture based; figure not seen in text
+2023	compartment	66/C/1	text	16	-	1	MCQ	10	Rolling settlement	Securities settled within two days of trade since 2003; name of system	recall	N			
+2023	compartment	66/C/1	text	17	-	1	MCQ	11	Public relations	Managing public opinion; element of marketing mix (promotion)	recall	N			
+2023	compartment	66/C/1	text	18	-	1	MCQ	12	Consumer rights	Right giving freedom to access variety at competitive prices (right to choose)	recall	N			
+2023	compartment	66/C/1	text	19	-	1	MCQ	7	Autocratic leadership	Identify incorrect statement on autocratic leadership style	recall	N			
+2023	compartment	66/C/1	text	20	-	1	MCQ	4	Standing plans	Which is a standing plan (rule)	recall	N			
+2023	compartment	66/C/1	text	21	-	3	SA	4	Importance of planning	Electronics firm manager plans ahead and forecasts; name function and two importance points	conceptual	N			
+2023	compartment	66/C/1	text	22	-	3	SA	8	Controlling process steps	Explain first two steps of controlling process	recall	Y	7	Features of directing	OR: two features of directing
+2023	compartment	66/C/1	text	23	-	3	SA	3	Importance of business environment	Restaurant chain shut down for ignoring external forces; two points of importance to managers	conceptual	N			
+2023	compartment	66/C/1	text	24	-	3	SA	6	Importance of staffing	Three benefits of staffing to the organisation	recall	Y	6	Importance of training	OR: three benefits of training to employees
+2023	compartment	66/C/1	text	25	-	4	SA	1	Features of management	Wedding planner firm; quote lines showing two features of management	conceptual	N			
+2023	compartment	66/C/1	text	26	-	4	SA	7	Motivation features	Two features of motivation as element of directing	recall	Y	7	Communication process elements	OR: explain message, encoding, media, decoding
+2023	compartment	66/C/1	text	27	-	4	SA	9	Working capital factors	Explain nature of business and credit availed as factors	conceptual	N			
+2023	compartment	66/C/1	text	28	-	4	SA	10	SEBI objectives	Four objectives of SEBI	recall	Y	10	Functions of stock exchange	OR: four functions of stock exchange
+2023	compartment	66/C/1	text	29	-	4	SA	12	Consumer rights and responsibilities	Faulty microwave; right exercised (redressal) and two responsibilities fulfilled	conceptual	N			
+2023	compartment	66/C/1	text	30	-	4	SA	9	Sources of finance	Rs 5 crore restaurant expansion, weak cash flow; choose source with two reasons and one more factor	conceptual	N			
+2023	compartment	66/C/1	text	31	-	6	LA	2	Scientific management and Fayol principles	Case of time and motion style methods and fair pay; two techniques and two Fayol principles	conceptual	N			
+2023	compartment	66/C/1	text	32	-	6	LA	5	Formal organisation	IT firm with defined authority; identify type, two advantages and two limitations	conceptual	N			
+2023	compartment	66/C/1	text	33	-	6	LA	6	Staffing process steps	Steps after placement and orientation in staffing	recall	Y	6	Selection process steps	OR: selection steps after reference and background checks
+2023	compartment	66/C/1	text	34	-	6	LA	11	Functions of marketing	Marketing planning, product design, standardisation and grading as functions	recall	Y	11	Packaging labelling branding	OR: explain packaging, labelling and branding decisions
+2024	main	66/1/1	text	1	-	1	MCQ	7	Leadership styles	Turnaround MD involves employees in decisions via open dialogue; identify leadership style (democratic)	conceptual	N			
+2024	main	66/1/1	text	2	-	1	MCQ	3	Social environment	Which item is an element of social environment	recall	N			
+2024	main	66/1/1	text	3	-	1	AR	5	Delegation	Two statements on delegation and accountability; choose correct option	conceptual	N			
+2024	main	66/1/1	text	4	-	1	MCQ	1	Efficiency and effectiveness	Term for doing task correctly at minimum cost (efficiency)	recall	N			
+2024	main	66/1/1	text	5	-	1	MCQ	9	Dividend decision factors	Reputed healthcare firm raises capital easily and pays high dividend; factor (access to capital market)	conceptual	N			
+2024	main	66/1/1	text	6	-	1	MCQ	6	Training and development	Career-oriented process helping employees reach potential; identify (development)	recall	N			
+2024	main	66/1/1	text	7	-	1	MCQ	3	Importance of business environment	Builder first to use AI in designs; point of importance (first mover advantage)	conceptual	N			
+2024	main	66/1/1	text	8	-	1	MCQ	10	Primary market	Market where company management decides prices	recall	N			
+2024	main	66/1/1	text	9	-	1	MCQ	9	Financial planning	Estimating fund needs and specifying sources; identify term	recall	N			
+2024	main	66/1/1	text	10	-	1	AR	10	Financial market role	Two statements on savings transfer and choice of investments; choose correct option	conceptual	N			
+2024	main	66/1/1	text	11	-	1	MCQ	10	Functions of stock exchange	Identify incorrect statement on stock exchange functions	recall	N			
+2024	main	66/1/1	text	12	-	1	MCQ	5	Functional structure	Online retailer with similar jobs grouped into departments; type of structure	conceptual	N			
+2024	main	66/1/1	text	13	-	1	MCQ	6	Staffing terms	Match placement, recruitment, orientation, performance appraisal with meanings	recall	N			
+2024	main	66/1/1	text	14	-	1	MCQ	4	Features of planning	Plans made for fixed period then renewed; feature (continuous)	conceptual	N			
+2024	main	66/1/1	text	15	-	1	MCQ	11	Marketing philosophies	Philosophy using availability and affordability (production concept)	recall	N			
+2024	main	66/1/1	text	16	-	1	MCQ	11	Promotion tools	Garment shop picture advertisement; tool of promotion used	conceptual	N			picture based; figure not seen in text
+2024	main	66/1/1	text	17	-	1	AR	12	Consumer grievance cells	Firms set up grievance cells; reason is consumer right to be heard	conceptual	N			
+2024	main	66/1/1	text	18	-	1	MCQ	11	Physical distribution	Which is not a component of physical distribution (standardisation and grading)	recall	N			
+2024	main	66/1/1	text	19	-	1	MCQ	11	Sales promotion	Bookstore weekend competitions and prizes to revive sales; tool used	conceptual	N			
+2024	main	66/1/1	text	20	-	1	MCQ	4	Strategy	Long-term plan defining company direction and scope made market leader; type of plan	conceptual	N			
+2024	main	66/1/1	text	21	-	3	SA	3	Features of business environment	Three features of business environment	recall	Y	3	Demonetisation	OR: three features of demonetisation
+2024	main	66/1/1	text	22	-	3	SA	9	Fixed capital factors	Solar plant needing heavy investment and expansion; identify and explain two factors	conceptual	N			
+2024	main	66/1/1	text	23	-	3	SA	6	Methods of training	Car firm creates replica Learning Floor; identify and explain training method (vestibule)	conceptual	N			
+2024	main	66/1/1	text	24	-	3	SA	10	SEBI protective functions	Three protective functions of SEBI	recall	Y	10	Capital market vs money market	OR: differentiate on three bases
+2024	main	66/1/1	text	25	-	4	SA	6	Selection process	Garment firm screening, tests, interview, reference check; explain steps till verification	conceptual	N			
+2024	main	66/1/1	text	26	-	4	SA	1	Characteristics of management	Four characteristics of management	recall	Y	1	Top level management functions	OR: four functions of top level management
+2024	main	66/1/1	text	27	-	4	SA	5	Delegation vs decentralisation	Differentiate on four bases	recall	N			
+2024	main	66/1/1	text	28	-	4	SA	9	Working capital factors	Operating efficiency and credit availed affecting working capital	conceptual	Y	9	Capital structure factors	OR: flexibility and cost of equity in capital structure choice
+2024	main	66/1/1	text	29	-	4	SA	8	Importance of controlling	Shoe order cost overrun, overmanning found; identify function and three importance points	conceptual	N			
+2024	main	66/1/1	text	30	-	4	SA	12	Consumer redressal forums	Builder fails to deliver flat despite Rs 2 crore advance; forum approached and three reliefs	conceptual	N			
+2024	main	66/1/1	text	31	-	6	LA	2	Scientific management techniques	Time study, differential piece wage, motion study explained	recall	Y	2	Nature of principles	OR: general guidelines, mainly behavioural, formed by experimentation
+2024	main	66/1/1	text	32	-	6	LA	4	Importance and limitations of planning	Footwear firm planned rigidly and lost to flexible rival; two benefits and two limitations with lines	conceptual	N			
+2024	main	66/1/1	text	33	-	6	LA	11	Functions of marketing	Organic produce start-up branding, packaging, labelling, promotion; identify three functions with lines	conceptual	N			
+2024	main	66/1/1	text	34	-	6	LA	6	Training methods	Meaning of training; apprenticeship and internship training	recall	Y	7	Importance of directing	OR: four points of importance of directing
+2024	main	66/2/1	text	1	-	1	MCQ	4	Types of plans	NO HELMET NO ENTRY sign at construction sites; type of plan (rule)	conceptual	N			picture based; sign figure not seen in text
+2024	main	66/2/1	text	2	-	1	MCQ	7	Leadership styles	Marketing manager gives orders, one-way communication; style (autocratic)	conceptual	N			
+2024	main	66/2/1	text	3	-	1	MCQ	7	Importance of directing	Identify incorrect statement on importance of directing	recall	N			
+2024	main	66/2/1	text	4	-	1	MCQ	6	Recruitment	Process of searching and stimulating prospective employees to apply	recall	N			
+2024	main	66/2/1	text	5	-	1	MCQ	10	Dematerialisation	Process of holding securities in electronic form	recall	N			
+2024	main	66/2/1	text	6	-	1	MCQ	4	Importance of planning	Twin sisters decide in advance and start cloud kitchen; point of importance of planning	conceptual	N			
+2024	main	66/2/1	text	7	-	1	MCQ	11	Marketing philosophies	Match production, product, marketing, societal concepts with their focus	recall	N			
+2024	main	66/2/1	text	8	-	1	AR	5	Decentralisation	Decentralisation optional policy decision at top management discretion; assertion-reason	conceptual	N			
+2024	main	66/2/1	text	9	-	1	MCQ	5	Delegation	Project manager splits assigned work among three subordinates; concept used	conceptual	N			
+2024	main	66/2/1	text	10	-	1	MCQ	7	Barriers to communication	Superior lacks confidence in subordinates; type of barrier (psychological)	conceptual	N			
+2024	main	66/2/1	text	11	-	1	MCQ	9	Capital structure factors	Public equity issue may dilute holding and risk takeover; factor (control)	conceptual	N			
+2024	main	66/2/1	text	12	-	1	AR	8	Controlling	Two statements on controlling ensuring plans and being pervasive; choose correct option	conceptual	N			
+2024	main	66/2/1	text	13	-	1	MCQ	11	Channels of distribution	Online eyewear firm opens own showroom; channel level	conceptual	N			
+2024	main	66/2/1	text	14	-	1	MCQ	5	Functional structure	Travel firm with separate reservation, hotel, query, payment departments; structure type	conceptual	N			
+2024	main	66/2/1	text	15	-	1	MCQ	11	Promotion tools	Salespersons contact customers in malls for jam brand; tool (personal selling)	conceptual	N			
+2024	main	66/2/1	text	16	-	1	MCQ	6	Selection tests	Tests measuring potential for learning new skills (aptitude)	recall	N			
+2024	main	66/2/1	text	17	-	1	MCQ	10	Functions of financial market	Directing funds to most productive use; function (allocative)	recall	N			
+2024	main	66/2/1	text	18	-	1	MCQ	11	Branding	Name or symbol identifying seller's products; term (brand)	recall	N			
+2024	main	66/2/1	text	19	-	1	MCQ	9	Trading on equity	Higher equity profit due to fixed financial charges like interest	recall	N			
+2024	main	66/2/1	text	20	-	1	MCQ	11	Features of marketing	Which is not a feature of marketing (storage and warehousing)	recall	N			
+2024	main	66/2/1	text	21	-	3	SA	8	Importance of controlling	Shoe order cost overrun and overmanning; identify function and two other importance points	conceptual	N			
+2024	main	66/2/1	text	22	-	3	SA	8	Importance of controlling	Three points of importance of controlling	recall	Y	4	Planning and controlling relationship	OR: relationship between planning and controlling, three points
+2024	main	66/2/1	text	23	-	3	SA	10	SEBI regulatory functions	Three regulatory functions of SEBI	recall	Y	10	SEBI objectives	OR: three objectives of SEBI
+2024	main	66/2/1	text	24	-	3	SA	4	Types of plans	Baker sets 10 percent ROI target, long-run direction and marketing plan; two types of plans with lines	conceptual	N			
+2024	main	66/2/1	text	25	-	4	SA	7	Financial and non-financial incentives	Tech firm gives allowances, provident fund, share scheme, bonus; explain four incentives	conceptual	N			
+2024	main	66/2/1	text	26	-	4	SA	6	Methods of training	Vestibule training and apprenticeship programme explained	recall	Y	6	Internal sources of recruitment	OR: four advantages of internal sources
+2024	main	66/2/1	text	27	-	4	SA	9	Fixed capital factors	Scale of operations and financing alternatives affecting fixed capital	conceptual	Y	9	Dividend decision factors	OR: cash flow position and growth opportunities
+2024	main	66/2/1	text	28	-	4	SA	10	Primary vs secondary market	Distinguish on four bases	recall	N			
+2024	main	66/2/1	text	29	-	4	SA	11	Price determinants	Online fashion brand prices to cover cost plus 10 percent margin; two factors with lines	conceptual	N			
+2024	main	66/2/1	text	30	-	4	SA	3	Business environment dimension	Cinema switches to healthy menu; one dimension and one importance point	conceptual	N			
+2024	main	66/2/1	text	31	-	6	LA	1	Features of coordination	Flower retailer coordinates from planning to controlling; four features with lines	conceptual	N			
+2024	main	66/2/1	text	32	-	6	LA	2	Scientific management principles	Science not rule of thumb, harmony not discord, development of each person	recall	Y	2	Significance of principles of management	OR: useful insights, scientific decisions, social responsibility
+2024	main	66/2/1	text	33	-	6	LA	5	Formal vs informal organisation	Differentiate formal and informal organisation	recall	Y	4	Importance of planning	OR: four points of importance of planning
+2024	main	66/2/1	text	34	-	6	LA	12	Consumer rights and responsibilities	Buyer of unmarked LCD TV with no cash memo; two rights and two responsibilities not fulfilled	conceptual	N			
+2024	main	66/3/1	text	1	-	1	MCQ	1	Objectives of management	Cement firm supports villages with housing, schools, water; objective achieved (social)	conceptual	N			
+2024	main	66/3/1	text	2	-	1	MCQ	7	Job enrichment	Designing jobs with variety, skill and autonomy; identify term	recall	N			
+2024	main	66/3/1	text	3	-	1	MCQ	3	Social environment	Discount offers to attract working women on weekends; dimension of environment	conceptual	N			
+2024	main	66/3/1	text	4	-	1	MCQ	7	Features of motivation	Rewards and punishment used to motivate; feature (positive or negative)	conceptual	N			
+2024	main	66/3/1	text	5	-	1	MCQ	9	Dividend decision factors	Temporary profit rise from short contract; dividend not raised; factor (stability of dividends)	conceptual	N			
+2024	main	66/3/1	text	6	-	1	MCQ	3	Importance of business environment	Food joint founder first to see campus need; point of importance (first mover advantage)	conceptual	N			
+2024	main	66/3/1	text	7	-	1	MCQ	7	Maslow need hierarchy	Identify incorrect assumption of Maslow's theory	recall	N			
+2024	main	66/3/1	text	8	-	1	MCQ	12	Consumer responsibilities	Teacher avoids littering and collects wrappers; responsibility (respecting environment)	conceptual	N			
+2024	main	66/3/1	text	9	-	1	MCQ	3	Demonetisation	Identify incorrect statement about demonetisation	recall	N			
+2024	main	66/3/1	text	10	-	1	AR	10	Functions of financial market	Allocative function directs funds to most productive firms; assertion-reason	conceptual	N			
+2024	main	66/3/1	text	11	-	1	MCQ	12	Consumer rights	Label gives ingredients, date, price; right satisfied (right to be informed)	conceptual	N			
+2024	main	66/3/1	text	12	-	1	MCQ	10	Functions of stock exchange	Which is not a function (no scope for speculation)	recall	N			
+2024	main	66/3/1	text	13	-	1	AR	7	Leadership	Two statements on leadership influence and personal goals; choose correct option	conceptual	N			
+2024	main	66/3/1	text	14	-	1	MCQ	11	Branding	Picture of logo with name; brand name, brand mark or trade mark	conceptual	N			picture based; figure not seen in text
+2024	main	66/3/1	text	15	-	1	MCQ	10	Depository	Place to open securities account and hold shares electronically	recall	N			
+2024	main	66/3/1	text	16	-	1	AR	9	Objective of financial management	Two statements on maximising shareholders' wealth; choose correct option	conceptual	N			
+2024	main	66/3/1	text	17	-	1	MCQ	1	Nature of management	Firms adapt with social media presence; feature (dynamic function)	conceptual	N			
+2024	main	66/3/1	text	18	-	1	MCQ	1	Levels of management	Match top, middle, operational management with their functions	recall	N			
+2024	main	66/3/1	text	19	-	1	MCQ	1	Objectives of management	Dairy using Bilona method employs rural people; objective (social)	conceptual	N			
+2024	main	66/3/1	text	20	-	1	MCQ	9	Financial planning	Which is not an importance point of financial planning	recall	N			
+2024	main	66/3/1	text	21	-	3	SA	1	Objectives of management	Software start-up covers costs, grows, hires, invests in R and D; identify objectives with lines	conceptual	N			
+2024	main	66/3/1	text	22	-	3	SA	7	Psychological barriers to communication	Three psychological barriers	recall	Y	7	Importance of directing	OR: directing helps effective and efficient functioning, three points
+2024	main	66/3/1	text	23	-	3	SA	6	Methods of training	Airline trains pilots on two of its aircraft; method (vestibule) and two advantages	conceptual	N			
+2024	main	66/3/1	text	24	-	3	SA	10	Trading procedure	Meaning of contract note and T+2 system	recall	Y	10	SEBI regulatory functions	OR: three regulatory functions of SEBI
+2024	main	66/3/1	text	25	-	4	SA	11	Functions of marketing	Customer support services and product designing and development	recall	Y	11	Promotion tools	OR: advertising and personal selling
+2024	main	66/3/1	text	26	-	4	SA	6	Staffing process steps	HR manager appraises performance and plans careers; identify two steps (appraisal, promotion and career planning)	conceptual	N			
+2024	main	66/3/1	text	27	-	4	SA	4	Limitations of planning	Four limitations of planning	recall	Y	5	Importance of organising	OR: four points of importance of organising
+2024	main	66/3/1	text	28	-	4	SA	12	Consumer organisations	Four functions of consumer organisations and NGOs	recall	N			
+2024	main	66/3/1	text	29	-	4	SA	4	Types of plans	Car maker plans 10 percent sales target, extra workers, cash budget; two plan types	conceptual	N			
+2024	main	66/3/1	text	30	-	4	SA	11	Marketing mix elements	Children's bookstore with stores, warehousing, promotion; two mix elements besides product	conceptual	N			
+2024	main	66/3/1	text	31	-	6	LA	2	Scientific management techniques	Time study and method study	recall	Y	2	Nature of principles	OR: universal applicability, formed by experimentation, flexible
+2024	main	66/3/1	text	32	-	6	LA	9	Fixed capital factors	Choice of technique, financing alternatives, growth prospects	recall	Y	9	Capital structure factors	OR: cost of equity, control, stock market conditions
+2024	main	66/3/1	text	33	-	6	LA	5	Formal and informal organisation	Strict CEO and social facilities; identify informal organisation, two advantages and two disadvantages	conceptual	N			
+2024	main	66/3/1	text	34	-	6	LA	8	Controlling process	Restaurant chain sales decline; identify function, step of finding causes and step after report	conceptual	N			
+2024	main	66/4/1	text	1	-	1	MCQ	1	Objectives of management	Sweets firm wants more sales, products and capital; organisational objective (growth)	conceptual	N			
+2024	main	66/4/1	text	2	-	1	MCQ	1	Levels of management	Identify incorrect statement on levels of management	recall	N			
+2024	main	66/4/1	text	3	-	1	MCQ	5	Organising process	Each person must know whom to report to; step (authority and reporting relationship)	conceptual	N			
+2024	main	66/4/1	text	4	-	1	MCQ	8	Controlling process steps	Step where standards may be revised if deviation cannot be corrected	recall	N			
+2024	main	66/4/1	text	5	-	1	AR	9	Dividend decision factors	Earnings as determinant of dividend; paid from current and past earnings	conceptual	N			
+2024	main	66/4/1	text	6	-	1	MCQ	10	Allocative function	Process directing funds to most productive use; identify term	recall	N			
+2024	main	66/4/1	text	7	-	1	MCQ	7	Features of directing	Which is not a feature of directing (ensures activities per plans)	recall	N			
+2024	main	66/4/1	text	8	-	1	MCQ	5	Informal organisation	Which is an advantage of informal organisation (belongingness)	recall	N			
+2024	main	66/4/1	text	9	-	1	MCQ	11	Sales promotion	Free biscuit samples in schools; tool of promotion	conceptual	N			
+2024	main	66/4/1	text	10	-	1	MCQ	1	Coordination	Process synchronising activities of departments	recall	N			
+2024	main	66/4/1	text	11	-	1	MCQ	10	SEBI functions	Match training, takeover regulation, insider trading control with SEBI function types	recall	N			
+2024	main	66/4/1	text	12	-	1	MCQ	12	Consumer rights	Shampoo label gives address, weight, dates, MRP; right to be informed	conceptual	N			
+2024	main	66/4/1	text	13	-	1	AR	3	Features of business environment	Two statements on dynamic and uncertain environment; choose correct option	conceptual	N			
+2024	main	66/4/1	text	14	-	1	MCQ	3	Demonetisation	Which is not a feature of demonetisation	recall	N			
+2024	main	66/4/1	text	15	-	1	MCQ	3	Technological environment	Online movie ticket booking; dimension of environment	conceptual	N			
+2024	main	66/4/1	text	16	-	1	MCQ	12	Consumer redressal forums	Rs 40,500 phone defective; appropriate forum (district)	conceptual	N			
+2024	main	66/4/1	text	17	-	1	MCQ	10	Dematerialisation	Process of holding securities in electronic form	recall	N			
+2024	main	66/4/1	text	18	-	1	MCQ	3	Importance of business environment	Plastic maker spots single-use plastic ban early; point of importance (early warning)	conceptual	N			
+2024	main	66/4/1	text	19	-	1	AR	11	Branding	Two statements on brand name and trade mark; choose correct option	conceptual	N			
+2024	main	66/4/1	text	20	-	1	MCQ	11	Packaging levels	Perfume bottle box in picture; level of packaging	conceptual	N			picture based; figure not seen in text
+2024	main	66/4/1	text	21	-	3	SA	1	Management as art	Slum educators use different teaching methods; identify nature and two features with lines	conceptual	N			
+2024	main	66/4/1	text	22	-	3	SA	9	Financing decision factors	Fixed operating costs and cash flow position	conceptual	Y	10	Primary vs secondary market	OR: three differences
+2024	main	66/4/1	text	23	-	3	SA	6	Training and development	Car firm upskills staff for AI; identify concept and five benefits to organisation	conceptual	N			
+2024	main	66/4/1	text	24	-	3	SA	8	Planning and controlling relationship	Planning and controlling as inseparable twins, three points	conceptual	Y	8	Critical point control and exception	OR: explain critical point control and management by exception
+2024	main	66/4/1	text	25	-	4	SA	7	Features of directing	Four features of directing	recall	Y	7	Semantic barriers	OR: technical jargon and body language decoding
+2024	main	66/4/1	text	26	-	4	SA	6	Selection process	Selection tests and employment interview explained	recall	Y	6	Importance of staffing	OR: four points of importance of staffing
+2024	main	66/4/1	text	27	-	4	SA	7	Financial incentives	Solar firm makes contract staff permanent, awards best employee; identify incentives and Maslow needs met	conceptual	N			
+2024	main	66/4/1	text	28	-	4	SA	9	Working capital factors	Level of competition and inflation affecting working capital	conceptual	N			
+2024	main	66/4/1	text	29	-	4	SA	12	Consumer responsibilities and reliefs	Chips packet underweight, gift hamper refused; two responsibilities and two reliefs	conceptual	N			
+2024	main	66/4/1	text	30	-	4	SA	9	Capital structure factors	Auto parts firm public issue; identify four factors with lines	conceptual	N			
+2024	main	66/4/1	text	31	-	6	LA	4	Types of plans	Strategy, method and budget explained	recall	Y	4	Limitations of planning	OR: dynamic environment, rigidity, time consuming
+2024	main	66/4/1	text	32	-	6	LA	2	Scientific management	Fast food chain standardises and finds one best method; explain one principle and two techniques	conceptual	N			
+2024	main	66/4/1	text	33	-	6	LA	11	Functions of marketing	Marketing planning, branding and pricing explained	recall	Y	11	Promotion mix	OR: advertising, sales promotion, public relations
+2024	main	66/4/1	text	34	-	6	LA	5	Delegation	YouTuber delegates editing and filming; identify concept and five points of importance	conceptual	N			
+2023	main	66/5/1	image	1	-	1	MCQ	6	Selection process	Step after selection decision in selection process (medical examination)	recall	N			
+2023	main	66/5/1	image	2	-	1	MCQ	4	Features of planning	Planning meets future events to organisation's advantage; feature (futuristic)	conceptual	N			
+2023	main	66/5/1	image	3	-	1	MCQ	6	Sources of recruitment	Factory gate notice board for merchandiser and guard; external source (direct recruitment)	conceptual	N			
+2023	main	66/5/1	image	4	-	1	MCQ	3	Features of business environment	Indoor playground adds rides to match new rival; feature (dynamic nature)	conceptual	N			
+2023	main	66/5/1	image	5	-	1	MCQ	5	Authority responsibility accountability	Obligation of subordinate to perform assigned duty (responsibility)	recall	N			
+2023	main	66/5/1	image	6	-	1	MCQ	3	Importance of business environment	Gardeners first to see need for indoor gardens; point (first mover advantage)	conceptual	N			
+2023	main	66/5/1	image	7	-	1	MCQ	3	Dimensions of business environment	Digilocker digital documents initiative; identify dimensions (political and technological)	conceptual	N			
+2023	main	66/5/1	image	8	-	1	MCQ	1	Features of management	Management unites efforts toward organisational goals; feature (goal-oriented)	conceptual	N			
+2023	main	66/5/1	image	9	-	1	MCQ	8	Controlling function	Confirms whether decisions turned into desired actions; function (controlling)	recall	N			
+2023	main	66/5/1	image	10	-	1	MCQ	8	Controlling function	Marketing manager spots falling sales and a weak salesman; function that helped (controlling)	conceptual	N			
+2023	main	66/5/1	image	11	-	1	MCQ	6	Training and development	Activities improving job performance and helping maturity; term (development)	recall	N			
+2023	main	66/5/1	image	12	-	1	AR	11	Concept of product	Two statements on product concept and extended product; choose correct option	conceptual	N			
+2023	main	66/5/1	image	13	-	1	MCQ	9	Fixed capital factors	Match nature of business, technology upgrading, diversification, choice of technique with explanations	recall	N			
+2023	main	66/5/1	image	14	-	1	MCQ	9	Trading on equity	Increase in equity profit due to fixed financial charges	recall	N			
+2023	main	66/5/1	image	15	-	1	MCQ	11	Advertising	Paid form of communication where sponsor bears cost; tool of promotion	recall	N			
+2023	main	66/5/1	image	16	-	1	MCQ	10	Capital market and money market	Identify incorrect statement about markets (secondary market sold by company)	recall	N			
+2023	main	66/5/1	image	17	-	1	MCQ	11	Branding	Name, sign or symbol identifying seller's products; term (brand)	recall	N			
+2023	main	66/5/1	image	18	-	1	MCQ	11	Channels of distribution	Manufacturer to retailers to users; channel level (one level)	recall	N			
+2023	main	66/5/1	image	19	-	1	MCQ	11	Personal selling	Identify incorrect statement about personal selling	recall	N			
+2023	main	66/5/1	image	20	-	1	MCQ	9	Capital structure factors	Which is not a factor affecting capital structure (interest coverage ratio)	recall	N			
+2023	main	66/5/1	image	21	-	3	SA	1	Management as a profession	Manager says she is not a full professional; three supporting points	conceptual	N			
+2023	main	66/5/1	image	22	-	3	SA	2	Scalar chain	CEO says authority chain top to bottom, emergency direct contact allowed; identify and explain principle with example	conceptual	N			
+2023	main	66/5/1	image	23	-	3	SA	8	Importance of controlling	Accomplishing goals and judging accuracy of standards	recall	Y	8	Controlling process steps	OR: setting standards and measuring actual performance
+2023	main	66/5/1	image	24	-	3	SA	10	SEBI development functions	Three development functions of SEBI	recall	Y	9	Working capital factors	OR: three factors affecting working capital
+2023	main	66/5/1	image	25	-	4	SA	6	Internal sources of recruitment	Four benefits of filling vacancies from within	recall	Y	6	Importance of staffing	OR: four benefits of staffing to organisation
+2023	main	66/5/1	image	26	-	4	SA	7	Communication process elements	Four elements of communication process	recall	Y	7	Semantic barriers	OR: four semantic barriers
+2023	main	66/5/1	image	27	-	4	SA	7	Financial incentives	Bonus and profit sharing given; state four other financial incentives	recall	N			
+2023	main	66/5/1	image	28	-	4	SA	9	Capital structure factors	Four factors affecting decision on cost of capital and financial risk	recall	N			
+2023	main	66/5/1	image	29	-	4	SA	9	Financial planning	Finance manager balances fund needs and availability; identify concept and two objectives	conceptual	N			
+2023	main	66/5/1	image	30	-	4	SA	12	Consumer responsibilities	Student buys bread maker after checking marks, label, warranty, manual; four responsibilities besides cash memo	conceptual	N			
+2023	main	66/5/1	image	31	-	6	LA	2	Scientific management	Science not rule of thumb; method study and time study	recall	Y	2	Principles of management	OR: general guidelines feature; useful insights and social responsibility significance
+2023	main	66/5/1	image	32	-	6	LA	4	Types of plans	Objectives and budget as types of plans	recall	Y	4	Limitations of planning	OR: rigidity and dynamic environment
+2023	main	66/5/1	image	33	-	6	LA	11	Physical distribution	Washing machine maker's order processing, transport, warehousing; explain three components	conceptual	N			
+2023	main	66/5/1	image	34	-	6	LA	5	Informal organisation	Remote staff form weekend cricket club; identify organisation, two advantages and two limitations	conceptual	N			
+2024	main	66/5/1	text	1	A	1	MCQ	2	Fayol Initiative principle	Employee suggestion cut shoe cost 10 and was rewarded; identify Fayol principle	conceptual	N			
+2024	main	66/5/1	text	2	A	1	MCQ	7	Employee empowerment	Staff leave for firms giving more autonomy and authority; name the incentive	conceptual	N			
+2024	main	66/5/1	text	3	A	1	MCQ	3	Features of business environment	Environment hard to grasp in totality; identify feature (complexity)	conceptual	N			
+2024	main	66/5/1	text	4	A	1	MCQ	7	Formal vs informal communication	CEO orders 5000 dinner sets over intercom to production manager; type of communication	conceptual	N			
+2024	main	66/5/1	text	5	A	1	MCQ	10	Functions of stock exchange	Two statements on continuous market and liquidity of existing securities	recall	N			
+2024	main	66/5/1	text	6	A	1	MCQ	3	Dimensions of business environment	Single-use plastic ban under 2022 rules; which environment dimension	conceptual	N			
+2024	main	66/5/1	text	7	A	1	MCQ	7	Nature of motivation	Two statements: motivation positive or negative; complex process	recall	N			
+2024	main	66/5/1	text	8	A	1	MCQ	12	Importance of consumer protection	Supermarket replaces stale flour, gains customers; identify point of importance	conceptual	N			
+2024	main	66/5/1	text	9	A	1	MCQ	3	Social environment elements	Which is not an element of social environment (saving and investment rates)	recall	N			
+2024	main	66/5/1	text	10	A	1	AR	9	Factors affecting fixed capital	Assertion-reason: leasing reduces fixed capital requirement as no huge purchase outlay	conceptual	N			
+2024	main	66/5/1	text	11	A	1	MCQ	11	Branding terms	Match trademark, brand name, brand, brand mark with meanings	recall	N			
+2024	main	66/5/1	text	12	A	1	MCQ	9	Fixed capital requirement factors	Automobile firm builds extra capacity for expected demand; growth prospects factor	conceptual	N			
+2024	main	66/5/1	text	13	A	1	MCQ	6	Sources of recruitment	Database of unsolicited applicants kept for vacancies; casual callers	conceptual	N			
+2024	main	66/5/1	text	14	A	1	MCQ	11	Branding terms	Picture of refrigerator symbol; identify as brand mark/trademark/label	recall	N			picture-based; image not in text, answer not needed
+2024	main	66/5/1	text	15	A	1	MCQ	9	Financing decision factors	Which is NOT a factor affecting financing decision	recall	N			
+2024	main	66/5/1	text	16	A	1	MCQ	10	Demat account and depository	Organisation with which demat account is opened for electronic holding	recall	N			
+2024	main	66/5/1	text	17	A	1	MCQ	1	Efficiency vs effectiveness	Fill blank: doing task correctly at minimum cost	recall	N			
+2024	main	66/5/1	text	18	A	1	MCQ	1	Levels of management	Which is a function of top level management	recall	N			
+2024	main	66/5/1	text	19	A	1	MCQ	1	Features of management	Activities common to all organisations; all-pervasive feature	conceptual	N			
+2024	main	66/5/1	text	20	A	1	MCQ	10	Money market features	Pick incorrect statement on money market (deals in medium and long term securities)	recall	N			
+2024	main	66/5/1	text	21	B	3	SA	1	Coordination	Branded cloth firm; identify concept of unity of group effort, explain one importance of it	conceptual	N			concept is coordination; chapter 1 (also 5 arguably); scenario with sub-parts
+2024	main	66/5/1	text	22	B	3	SA	6	Importance of staffing	State three points of importance of staffing function	recall	N			
+2024	main	66/5/1	text	23	B	3	SA	6	Vestibule training	Car rental firm trains drivers on two spare cars; identify method, two advantages to drivers	conceptual	N			scenario with sub-parts
+2024	main	66/5/1	text	24	B	3	SA	10	SEBI protective functions	State any three protective functions of SEBI	recall	N			
+2024	main	66/5/1	text	25	B	4	SA	12	Consumer rights	Sweet shop sells adulterated khoya; NGO member spreads awareness; identify right to consumer education and right violated (safety)	conceptual	N			scenario with sub-parts
+2024	main	66/5/1	text	26	B	4	SA	7	Communication barriers	BPO staff weak in language and technical terms; identify and explain two barriers	conceptual	N			
+2024	main	66/5/1	text	27	B	4	SA	4	Limitations of planning	State four limitations of planning	recall	Y	4	Types of plans: strategy and procedure	OR: explain strategy and procedure plans
+2024	main	66/5/1	text	28	B	4	SA	11	Marketing philosophies	Differentiate production concept and marketing concept on meaning, focus, means, ends	conceptual	N			
+2024	main	66/5/1	text	29	B	4	SA	5	Informal organisation	Research group friendships form Entertainment Through Reading group; identify type, three advantages	conceptual	N			scenario with sub-parts
+2024	main	66/5/1	text	30	B	4	SA	11	Functions of marketing	Explain product designing and development, and standardisation and grading	recall	Y	11	Marketing mix elements	OR: explain four elements of marketing mix
+2024	main	66/5/1	text	31	C	6	LA	2	Nature of principles of management	Explain principles are general guidelines, flexible, cause and effect relationship	conceptual	Y	2	Scientific management techniques	OR: method study, differential piece wage, fatigue study
+2024	main	66/5/1	text	32	C	6	LA	9	Working capital factors	Explain operating efficiency, credit availed, level of competition affecting working capital	conceptual	Y	9	Dividend decision factors	OR: stability of dividends, contractual constraints, stock market reaction
+2024	main	66/5/1	text	33	C	6	LA	5	Organising process and importance	G20 summit work grouped and duties assigned; identify function, explain four points of importance	conceptual	N			scenario with sub-parts
+2024	main	66/5/1	text	34	C	6	LA	8	Controlling process	Hotel construction delayed; quote lines to explain steps of controlling process, two points of importance	conceptual	N			scenario with sub-parts
+2024	compartment	66/S/1	text	1	A	1	MCQ	11	Levels of packaging	Picture of packaged product; which packaging levels shown	diagram/graph	N			picture-based; figure only in image
+2024	compartment	66/S/1	text	2	A	1	MCQ	1	Efficiency vs effectiveness	Two workers: one makes 10 dresses at higher cost, other 8 at lower cost; who is efficient or effective	numerical	N			
+2024	compartment	66/S/1	text	3	A	1	MCQ	5	Organising process steps	Correct sequence of steps in organising function	recall	N			
+2024	compartment	66/S/1	text	4	A	1	MCQ	1	Levels of management	Which is not a function of middle level management	recall	N			
+2024	compartment	66/S/1	text	5	A	1	MCQ	2	Fayol Order principle	Fixed place for everything and everything in its place; identify principle	conceptual	N			
+2024	compartment	66/S/1	text	6	A	1	MCQ	12	Consumer Protection Act 2019 commissions	Two statements on District Commission pecuniary limit and appeal to State Commission in 45 days	recall	N			
+2024	compartment	66/S/1	text	7	A	1	MCQ	6	Selection tests	School asks shortlisted teachers for demonstration lesson; type of test (trade test)	conceptual	N			
+2024	compartment	66/S/1	text	8	A	1	MCQ	2	Unity of command	Purpose of unity of command principle	recall	N			
+2024	compartment	66/S/1	text	9	A	1	MCQ	9	Investment decision	Which statement is correct for short term investment decisions	recall	N			
+2024	compartment	66/S/1	text	10	A	1	MCQ	2	Scientific management principles	Reward employees for cost-cutting suggestions; which principle (cooperation not individualism)	conceptual	N			
+2024	compartment	66/S/1	text	11	A	1	MCQ	9	Cost of debt vs equity	Two statements: shareholders funds commit returns; debt cheapest with tax deductible interest	recall	N			
+2024	compartment	66/S/1	text	12	A	1	MCQ	11	Factors affecting price determination	Life-saving drug price regulated by government after demand surge; choose factors	conceptual	N			
+2024	compartment	66/S/1	text	13	A	1	MCQ	3	Dimensions of business environment	B2B packaging firm shifts to biodegradable material and online payments; identify dimensions	conceptual	N			
+2024	compartment	66/S/1	text	14	A	1	AR	9	Dividend decision and financing	Assertion-reason: retained earnings extent influences financing decision as less funds needed	conceptual	N			
+2024	compartment	66/S/1	text	15	A	1	MCQ	12	Consumer rights	Right to file complaint and be heard if dissatisfied; identify right	conceptual	N			
+2024	compartment	66/S/1	text	16	A	1	MCQ	2	Techniques of scientific management	Auto parts firm: standards, motion elimination, rest intervals; which technique not discussed	conceptual	N			
+2024	compartment	66/S/1	text	17	A	1	MCQ	9	Working capital factors	Grocery retailer holds more stock due to online competition; identify factor	conceptual	N			
+2024	compartment	66/S/1	text	18	A	1	MCQ	4	Types of plans	Company decides to buy only from one supplier on 7 days credit; type of plan (policy)	conceptual	N			
+2024	compartment	66/S/1	text	19	A	1	MCQ	6	Sources of recruitment	Match web publishing, campus recruitment, casual callers, direct recruitment with descriptions	recall	N			
+2024	compartment	66/S/1	text	20	A	1	MCQ	11	Channels of distribution	Manufacturer sells to end consumer without intermediary; zero level channel	recall	N			
+2024	compartment	66/S/1	text	21	B	3	SA	7	Incentives and Maslow hierarchy	CEO emails staff assuring job security amid IT layoffs; identify incentive, Maslow need satisfied	conceptual	N			scenario with sub-parts
+2024	compartment	66/S/1	text	22	B	3	SA	7	Democratic leadership style	Explain democratic participative leadership style	recall	Y	7	Informal communication	OR: one positive and two negative aspects of informal channels
+2024	compartment	66/S/1	text	23	B	3	SA	2	Scalar chain	CEO insists on chain of authority top to bottom for communication; identify principle and explain	conceptual	N			
+2024	compartment	66/S/1	text	24	B	3	SA	9	Financing decision factors	State any three factors affecting financing decision	recall	Y	10	SEBI protective functions	OR: three protective functions of SEBI
+2024	compartment	66/S/1	text	25	B	4	SA	12	Consumer responsibilities	Ishaan compares brands, checks FSSAI mark, reads label, takes cash memo; state four responsibilities	conceptual	N			
+2024	compartment	66/S/1	text	26	B	4	SA	8	Deviation analysis in controlling	Restaurant owner compares acceptable and actual cost rise in raw material, transport, packaging; two concepts to analyse deviations	conceptual	N			table with 3 expense heads; concepts expected: critical point control and management by exception
+2024	compartment	66/S/1	text	27	B	4	SA	10	Capital market vs money market	Meaning of capital market; differentiate from money market on participants, duration, investment outlay	recall	N			
+2024	compartment	66/S/1	text	28	B	4	SA	8	Importance of controlling	Explain four points of importance of controlling	recall	Y	8	Planning and controlling relationship	OR: four points of relationship between planning and controlling
+2024	compartment	66/S/1	text	29	B	4	SA	9	Financial leverage trading on equity	Silk Ltd EPS 1 to 2 after 10 lakh loan at 10 pct; why EPS rose; would debt help if EBIT 3 lakh	numerical	N			scenario with sub-parts
+2024	compartment	66/S/1	text	30	B	4	SA	6	Methods of training	Explain vestibule training and internship training	recall	Y	7	Features of directing	OR: four features of directing function
+2024	compartment	66/S/1	text	31	C	6	LA	11	Functions of marketing	Organic shampoo firm: branding, pricing, promotion, customer care; identify and explain three marketing functions	conceptual	N			
+2024	compartment	66/S/1	text	32	C	6	LA	3	Significance of business environment	Explain four points of significance of business environment	recall	Y	1	Significance of management	OR: four points of significance of management
+2024	compartment	66/S/1	text	33	C	6	LA	4	Importance of planning	Explain four points why planning is important	recall	Y	5	Delegation of authority benefits	OR: effective delegation leads to benefits, four points
+2024	compartment	66/S/1	text	34	C	6	LA	5	Divisional organisation structure	Health care firm creates product-based units; identify structure, meaning, two advantages and two disadvantages	conceptual	N			scenario with sub-parts
+2025	main	66/1/1	image	1	A	1	MCQ	9	Financial risk	Risk of failing to meet fixed financial charges like interest and repayments; name it	recall	N			
+2025	main	66/1/1	image	2	A	1	MCQ	1	Levels of management	Manager integrates departments and analyses environment for firm survival; identify level (top)	conceptual	N			
+2025	main	66/1/1	image	3	A	1	MCQ	3	Dimensions of business environment	Organic seed business riding healthy-consumption trend; identify dimension (social)	conceptual	N			
+2025	main	66/1/1	image	4	A	1	MCQ	11	Marketing functions	Credit facilities and maintenance services for repeat sales; identify function (customer support)	conceptual	N			
+2025	main	66/1/1	image	5	A	1	MCQ	11	Features of marketing	Correct statement on exchange mechanism feature of marketing	recall	N			
+2025	main	66/1/1	image	6	A	1	MCQ	12	Quality certification marks	Picture of electric iron; which certification mark to look for (ISI)	diagram/graph	N			picture-based; figure only in image; separate jewellery/Hallmark version for visually impaired
+2025	main	66/1/1	image	7	A	1	MCQ	10	SEBI protective functions	Which option is not a protective function of SEBI	recall	N			
+2025	main	66/1/1	image	8	A	1	AR	9	Working capital factors	Assertion-reason: longer lead time needs larger stock and working capital; unreliable raw material supply needs higher stock	conceptual	N			
+2025	main	66/1/1	image	9	A	1	MCQ	11	Personal selling	Correct statement about personal selling (oral presentation to prospects)	recall	N			
+2025	main	66/1/1	image	10	A	1	AR	1	Coordination characteristics	Assertion-reason: coordination ensures unity of action; binds departments to organisational goals	conceptual	N			
+2025	main	66/1/1	image	11	A	1	MCQ	5	Informal organisation	Source of authority in informal organisation (personal qualities)	recall	N			
+2025	main	66/1/1	image	12	A	1	MCQ	8	Controlling process	AC maker lags target, revises standards; identify controlling step	conceptual	N			
+2025	main	66/1/1	image	13	A	1	MCQ	7	Nature of motivation	Two statements: motivation complex due to heterogeneity; motivation positive or negative	recall	N			
+2025	main	66/1/1	image	14	A	1	MCQ	3	Importance of business environment	Firm cuts cost and improves quality to meet entry of foreign rival; identify point of importance	conceptual	N			
+2025	main	66/1/1	image	15	A	1	MCQ	5	Importance of organising	Clear job description avoids confusion and duplication; identify importance point	conceptual	N			
+2025	main	66/1/1	image	16	A	1	MCQ	10	SEBI functions	Two statements: takeover regulation as regulatory function; training intermediaries as development function	recall	N			
+2025	main	66/1/1	image	17	A	1	MCQ	3	Economic environment	High inflation raises raw material and wage costs; identify dimension of environment	conceptual	N			
+2025	main	66/1/1	image	18	A	1	MCQ	11	Marketing philosophies	Match product, selling, marketing and societal concepts with their focus	recall	N			
+2025	main	66/1/1	image	19	A	1	MCQ	1	Management as an art	Manager applies knowledge in personalised skillful way with creativity; identify aspect (art)	conceptual	N			
+2025	main	66/1/1	image	20	A	1	MCQ	2	Nature of principles of management	Principles can be modified when situation demands; identify feature (flexible)	conceptual	N			
+2025	main	66/1/1	image	21	B	3	SA	1	Coordination	Production and sales managers clash over output rise and quality; identify and explain concept; two points of importance	conceptual	N			scenario with sub-parts
+2025	main	66/1/1	image	22	B	3	SA	7	Communication process	Meaning of communication and first two elements of the process	recall	Y	7	Communication barriers	OR: three organisational barriers to communication
+2025	main	66/1/1	image	23	B	3	SA	6	Functions of HR manager	HR manager analyses jobs, writes job descriptions, trains; state three other specialised activities	conceptual	N			
+2025	main	66/1/1	image	24	B	3	SA	9	Importance of financial planning	Three points of importance of financial planning	recall	Y	9	Fixed capital requirement factors	OR: three factors affecting fixed capital requirements
+2025	main	66/1/1	image	25	B	4	SA	7	Importance of directing	Four points of importance of directing	recall	Y	6	Internal sources of recruitment	OR: four limitations of internal sources of recruitment
+2025	main	66/1/1	image	26	B	4	SA	6	External sources of recruitment	Explain direct recruitment and casual callers	recall	Y	7	Non-financial incentives	OR: explain employee participation and organisational climate as non-financial incentives
+2025	main	66/1/1	image	27	B	4	SA	12	Consumer rights	Biryani delivered non-vegetarian without label; replaced with sweet; identify and explain two consumer rights	conceptual	N			
+2025	main	66/1/1	image	28	B	4	SA	10	Primary market features	AI startup raises Rs 100 crore via first-time equity issue; name type of capital market; three features	conceptual	N			scenario with sub-parts
+2025	main	66/1/1	image	29	B	4	SA	7	Maslow hierarchy	Manager rewards temps with permanence and pension, permanents with autonomy; identify need; two assumptions of Maslow theory	conceptual	N			scenario with sub-parts
+2025	main	66/1/1	image	30	B	4	SA	9	Dividend decision factors	Shareholders want regular income and firm has growth chances; identify two factors; state two other factors	conceptual	N			scenario with sub-parts
+2025	main	66/1/1	image	31	C	6	LA	2	Fayol principles	Explain scalar chain, equity and initiative	recall	Y	1	Objectives of management	OR: organisational, social and personal objectives of management
+2025	main	66/1/1	image	32	C	6	LA	4	Importance of planning	Explain planning provides direction, promotes innovation, reduces uncertainty risk	recall	Y	4	Types of plans	OR: objectives, rule and budget as types of plans
+2025	main	66/1/1	image	33	C	6	LA	11	Marketing mix elements	Flying car firm: quote lines to identify and explain the four marketing mix elements	conceptual	N			
+2025	main	66/1/1	image	34	C	6	LA	5	Divisional organisation structure	Consumer goods firm with Foods and Home Care divisions adding electronics; identify structure, draw chart, three advantages	diagram/graph	N			chart drawing required; scenario with sub-parts
+2025	main	66/2/1	image	1	A	1	MCQ	1	Meaning of management	Process of designing and maintaining environment for groups to accomplish aims; identify (management)	recall	N			
+2025	main	66/2/1	image	2	A	1	MCQ	4	Types of plans	Forecast of monthly school-wise stationery sales expressed in numbers; identify plan (budget)	conceptual	N			
+2025	main	66/2/1	image	3	A	1	AR	7	Importance of directing	Assertion-reason: directing facilitates needed changes; directing increases resistance to change	conceptual	N			
+2025	main	66/2/1	image	4	A	1	MCQ	9	Dividend decision factors	Firm retains earnings to enter new markets and launch products; identify factor (growth opportunities)	conceptual	N			
+2025	main	66/2/1	image	5	A	1	MCQ	6	Staffing meaning and nature	Two statements: staffing obtains and maintains satisfied workforce; staffing is continuous	recall	N			
+2025	main	66/2/1	image	6	A	1	MCQ	6	Internal sources of recruitment	Which statement states a benefit of internal sources of recruitment	recall	N			
+2025	main	66/2/1	image	7	A	1	MCQ	7	Leadership	Supervisor gets reluctant workers to perform by understanding behaviour, not formal authority; identify concept	conceptual	N			candidates could also read it as motivation
+2025	main	66/2/1	image	8	A	1	MCQ	9	Working capital factors	Sweet maker needs more funds as raw material prices rose; identify factor (inflation)	conceptual	N			
+2025	main	66/2/1	image	9	A	1	MCQ	5	Importance of organising	Organising lets enterprise accommodate environment changes via modified structure; identify point	conceptual	N			
+2025	main	66/2/1	image	10	A	1	MCQ	11	Meaning of marketing	Buyer seeks functional, social and what third type of benefit (psychological)	recall	N			
+2025	main	66/2/1	image	11	A	1	MCQ	7	Communication barriers	Rigid rules delay approval to buy discounted copper; identify barrier type (organisational)	conceptual	N			
+2025	main	66/2/1	image	12	A	1	MCQ	5	Authority	Right to command subordinates within position scope; name it	recall	N			
+2025	main	66/2/1	image	13	A	1	MCQ	12	Consumer Protection Act 2019 commissions	Which statement on appeals from District, State or National Commission is correct	recall	N			
+2025	main	66/2/1	image	14	A	1	MCQ	3	Technological environment	Picture of AI news anchor; identify dimension of business environment	diagram/graph	N			picture-based; figure only in image; separate text version for visually impaired
+2025	main	66/2/1	image	15	A	1	AR	4	Features of planning	Assertion-reason: planning looks ahead; purpose is to meet future events effectively	conceptual	N			
+2025	main	66/2/1	image	16	A	1	MCQ	2	Techniques of scientific management	Match method, motion, time and fatigue study with meanings	recall	N			
+2025	main	66/2/1	image	17	A	1	MCQ	1	Features of management	Study centre firm adapts conference halls to flood-hit students needs; identify feature (dynamic function)	conceptual	N			
+2025	main	66/2/1	image	18	A	1	MCQ	9	Trading on equity	Rise in equity holders profit due to fixed financial charges like interest; name it	recall	N			
+2025	main	66/2/1	image	19	A	1	MCQ	9	Cost of debt vs equity	Two statements: cost of debt exceeds equity; lender risk lower than equity risk	recall	N			
+2025	main	66/2/1	image	20	A	1	MCQ	9	Financial planning	Ensuring funds at right time to honour commitments and carry out plans; identify concept	recall	N			
+2025	main	66/2/1	image	21	B	3	SA	10	Functions of stock exchange	Explain liquidity and marketability, pricing of securities, safety of transactions	recall	Y	10	Primary vs secondary market	OR: differentiate primary and secondary market on three points
+2025	main	66/2/1	image	22	B	3	SA	7	Communication process	Facial kit seller loses sales as incharge cannot share facts with staff; identify concept; first five elements of process	conceptual	N			scenario with sub-parts
+2025	main	66/2/1	image	23	B	3	SA	10	Capital market vs money market	Meaning of capital market; differentiate from money market on participants and instruments	recall	Y	10	SEBI regulatory functions	OR: three regulatory functions of SEBI
+2025	main	66/2/1	image	24	B	3	SA	12	Consumer responsibilities	Aman compares brands, checks ISI mark, follows instructions; state three responsibilities he left unfulfilled	conceptual	N			
+2025	main	66/2/1	image	25	B	4	SA	2	Fayol principles	Explain division of work, and authority and responsibility	recall	Y	2	Significance of principles of management	OR: insights into reality; optimum use of resources and effective administration
+2025	main	66/2/1	image	26	B	4	SA	1	Features of coordination	Explain coordination integrates group efforts; coordination is responsibility of all managers	recall	Y	1	Features of management	OR: goal-oriented process; continuous process
+2025	main	66/2/1	image	27	B	4	SA	1	Efficiency vs effectiveness	Three groups refurbish dresses: 150 at Rs 30, 150 at Rs 35, 140 at Rs 27; identify concept per group, meanings, which matters	numerical	N			figures compared qualitatively; scenario with sub-parts
+2025	main	66/2/1	image	28	B	4	SA	4	Importance of planning	Counsellor states methods and goals in advance, coordinates teachers; identify and explain two importance points	conceptual	N			
+2025	main	66/2/1	image	29	B	4	SA	11	Promotion mix tools	Gym poster plus 50 pct discount and free extras valid 10 days; identify marketing-mix element; identify and explain tools	conceptual	N			scenario with sub-parts
+2025	main	66/2/1	image	30	B	4	SA	9	Investment decision	Take-away chain buys Rs 12 crore machines, irreversible choice; identify financial decision; explain two factors	conceptual	N			scenario with sub-parts
+2025	main	66/2/1	image	31	C	6	LA	6	Selection process steps	Explain preliminary screening, selection tests, employment interview, reference and background checks	recall	Y	7	Non-financial incentives	OR: status, organisational climate, job enrichment, employee participation
+2025	main	66/2/1	image	32	C	6	LA	8	Importance of controlling	Supervisor monitors millet product workers to ensure plans met; identify function; five points of importance	conceptual	N			scenario with sub-parts
+2025	main	66/2/1	image	33	C	6	LA	5	Formal organisation	Three advantages and three limitations of formal organisation	recall	Y	5	Functional structure	OR: six advantages of functional structure
+2025	main	66/2/1	image	34	C	6	LA	11	Price determination factors	LED maker covers cost plus margin, demand sets ceiling, competition, differentiation; quote lines, explain three pricing factors	conceptual	N			
+2025	main	66/4/1	image	1	A	1	MCQ	7	Autocratic leadership style	Subordinates follow commands with one-way communication; name leadership style	recall	N			
+2025	main	66/4/1	image	2	A	1	MCQ	4	Rules as plans	Two statements: rule is a must or must-not decision; rule allows discretion	recall	N			
+2025	main	66/4/1	image	3	A	1	MCQ	12	Consumer rights	Jago Grahak Jago campaign belongs to which consumer right (consumer education)	conceptual	N			
+2025	main	66/4/1	image	4	A	1	MCQ	2	Techniques of scientific management	Study of movements in a typical job; name it (motion study)	recall	N			
+2025	main	66/4/1	image	5	A	1	MCQ	6	Performance appraisal	Evaluating employee current or past performance against standards; name it	recall	N			
+2025	main	66/4/1	image	6	A	1	MCQ	10	Functions of stock exchange	Function letting investors disinvest and reinvest (liquidity and marketability)	recall	N			
+2025	main	66/4/1	image	7	A	1	MCQ	4	Planning process steps	Newspaper lists alternative courses of action; next planning step in board meeting	conceptual	N			
+2025	main	66/4/1	image	8	A	1	MCQ	11	Sales promotion	Chocolate wrapper picture showing 10 pct extra; identify promotional tool	diagram/graph	N			picture-based; figure only in image; separate packaging and labelling question for visually impaired
+2025	main	66/4/1	image	9	A	1	MCQ	10	SEBI regulatory functions	Calling for information, inspections and audits of exchanges; identify SEBI function	recall	N			
+2025	main	66/4/1	image	10	A	1	MCQ	12	Consumer responsibilities	Two statements: buy only ISI mark electricals; buy standardised goods for quality assurance	recall	N			
+2025	main	66/4/1	image	11	A	1	MCQ	2	Functional foremanship	Match speed boss, gang boss, repair boss, inspector with their functions	recall	N			
+2025	main	66/4/1	image	12	A	1	AR	5	Authority	Assertion-reason: authority flows downwards; authority is right to command within position	conceptual	N			
+2025	main	66/4/1	image	13	A	1	MCQ	7	Communication barriers	Firm lacks meetings, suggestion and complaint boxes; identify barrier (organisational)	conceptual	N			
+2025	main	66/4/1	image	14	A	1	MCQ	5	Accountability	Task delegated to two subordinates, one hospitalised, other fails; who answers to superior	conceptual	N			
+2025	main	66/4/1	image	15	A	1	MCQ	10	Primary vs secondary market	Selling 20000 held shares; in which market can she sell (secondary)	conceptual	N			
+2025	main	66/4/1	image	16	A	1	MCQ	6	Selection process steps	Applications rejected for lacking required experience and MBA; identify step (preliminary screening)	conceptual	N			
+2025	main	66/4/1	image	17	A	1	AR	8	Importance of controlling	Assertion-reason: good control system motivates; employees know standards in advance	conceptual	N			
+2025	main	66/4/1	image	18	A	1	MCQ	6	Sources of recruitment	Driver posts advertised on gate notice board; identify source (casual callers)	conceptual	N			
+2025	main	66/4/1	image	19	A	1	MCQ	7	Communication process elements	Poor telephone connection as element of communication process (noise)	conceptual	N			
+2025	main	66/4/1	image	20	A	1	MCQ	9	Fixed capital requirement factors	Tile maker leases trucks instead of owning; effect on capital requirements	conceptual	N			
+2025	main	66/4/1	image	21	B	3	SA	11	Marketing functions	Explain marketing planning and customer support services	recall	Y	11	Marketing philosophies	OR: differentiate marketing concept and selling concept on meaning, focus, means
+2025	main	66/4/1	image	22	B	3	SA	8	Controlling process	Kit assembly target 100 but 92-96 made due to irregular helmet supply; name function; steps discussed	conceptual	N			scenario with sub-parts
+2025	main	66/4/1	image	23	B	3	SA	9	Investment decision	Replacing machinery with costly irreversible investment; identify decision; two factors affecting it	conceptual	N			
+2025	main	66/4/1	image	24	B	3	SA	12	Importance of consumer protection	Three points of importance of consumer protection to business	recall	Y	12	Consumer redressal agencies	OR: name three tiers under CPA 2019 and their jurisdictions
+2025	main	66/4/1	image	25	B	4	SA	10	Money market vs capital market	MD prefers capital market, finance manager money market; two reasons money market better	conceptual	N			
+2025	main	66/4/1	image	26	B	4	SA	6	Training and development	Dairy firm gives learning to new staff and 10-year staff; identify and explain two staffing concepts	conceptual	N			
+2025	main	66/4/1	image	27	B	4	SA	2	Scientific management principles	Explain science not rule of thumb; development of every person to greatest efficiency	recall	Y	2	Fayol principles	OR: centralisation and decentralisation; division of work
+2025	main	66/4/1	image	28	B	4	SA	3	Dimensions of business environment	Four situations: Alexa bill payment, work-from-home values, loan interest rise, baby milk pack; identify and explain dimensions	conceptual	N			scenario with sub-parts
+2025	main	66/4/1	image	29	B	4	SA	4	Features of planning	Explain planning focuses on objectives; planning is pervasive	recall	Y	4	Importance of planning	OR: planning provides direction; promotes innovative ideas
+2025	main	66/4/1	image	30	B	4	SA	9	Financing decision factors	Construction firm raises Rs 150 crore with 40 equity 60 debt, trading on equity; state concept; three factors	conceptual	N			scenario with sub-parts
+2025	main	66/4/1	image	31	C	6	LA	1	Importance of management	Four points of importance of management	recall	Y	1	Features of coordination	OR: four features of coordination
+2025	main	66/4/1	image	32	C	6	LA	7	Non-financial incentives	IT firm cannot retain staff despite pay; explain four incentives beyond money	conceptual	N			answer expects non-financial incentives; question text does not name them
+2025	main	66/4/1	image	33	C	6	LA	11	Marketing mix elements	Millet bakery: customer need, retailers plus direct orders, free samples; explain marketing mix components	conceptual	N			
+2025	main	66/4/1	image	34	C	6	LA	5	Functional vs divisional structure	Differentiate functional and divisional structure on formation, specialisation, responsibility, cost, development, coordination	recall	Y	5	Decentralisation importance	OR: four points of importance of decentralisation
+2025	main	66/5/1	image	1	A	1	MCQ	1	Dimensions of management	Making people work to goals by making strengths effective; identify dimension (management of people)	conceptual	N			
+2025	main	66/5/1	image	2	A	1	MCQ	1	Importance of management	Quality products, jobs, technology and growth; identify importance point (development of society)	conceptual	N			
+2025	main	66/5/1	image	3	A	1	MCQ	3	Features of business environment	Which force is not a specific force of business environment (legal conditions)	recall	N			
+2025	main	66/5/1	image	4	A	1	MCQ	5	Organising process	Two statements: organising defines and groups activities; process involves series of steps	recall	N			
+2025	main	66/5/1	image	5	A	1	MCQ	4	Planning process steps	Monitoring plans to ensure objectives are met; identify planning step (follow-up action)	recall	N			
+2025	main	66/5/1	image	6	A	1	MCQ	4	Types of plans	Match policy, procedure, programme and strategy with meanings	recall	N			
+2025	main	66/5/1	image	7	A	1	AR	11	Marketing meaning and scope	Assertion-reason: marketing is only a post-production activity; marketing includes need identification, packaging, branding	conceptual	N			
+2025	main	66/5/1	image	8	A	1	MCQ	1	Coordination	Marketing wants discounts, finance refuses; concept integrating departments efforts (coordination)	conceptual	N			
+2025	main	66/5/1	image	9	A	1	AR	6	Importance of training	Assertion-reason: training raises productivity and profit; systematic learning beats hit and trial	conceptual	N			
+2025	main	66/5/1	image	10	A	1	MCQ	6	Workload and workforce analysis	Two statements defining workload analysis and workforce analysis	recall	N			
+2025	main	66/5/1	image	11	A	1	MCQ	10	Money market instruments	Fill blank: instrument traded in money market (commercial paper)	recall	N			
+2025	main	66/5/1	image	12	A	1	MCQ	10	Dematerialisation	Process of holding securities in electronic form; name it	recall	N			
+2025	main	66/5/1	image	13	A	1	MCQ	9	Dividend decision factors	Companies declare dividend if shareholders desire a minimum amount; identify factor (shareholders preference)	conceptual	N			
+2025	main	66/5/1	image	14	A	1	MCQ	12	Consumer responsibilities	Which statement is incorrect about consumer responsibility when buying	recall	N			
+2025	main	66/5/1	image	15	A	1	MCQ	6	Sources of recruitment	Picture of job search website advert; identify external source (web publishing)	diagram/graph	N			picture-based; figure only in image; separate unsolicited-applicants version for visually impaired
+2025	main	66/5/1	image	16	A	1	MCQ	5	Decentralisation	Leave approval powers pushed to all levels speeds decisions; identify concept	conceptual	N			
+2025	main	66/5/1	image	17	A	1	MCQ	8	Importance of controlling	Biometric attendance and cameras reduce dishonesty; identify importance point (order and discipline)	conceptual	N			
+2025	main	66/5/1	image	18	A	1	MCQ	10	Functions of stock exchange	Shares give returns and can be sold any time; identify exchange function (liquidity)	conceptual	N			
+2025	main	66/5/1	image	19	A	1	MCQ	9	Financial planning	CEO asks finance manager to forecast funds for machinery; identify concept	conceptual	N			
+2025	main	66/5/1	image	20	A	1	MCQ	8	Controlling process	Random check of 20 of 500 phones daily; identify controlling step	conceptual	N			
+2025	main	66/5/1	image	21	B	3	SA	10	Primary vs secondary market	Differentiate primary and secondary markets on three bases	recall	Y	10	Capital market vs money market	OR: differentiate on duration, liquidity, safety
+2025	main	66/5/1	image	22	B	3	SA	11	Product-related decisions	Millet snack name, packet, label, tagline, certification; identify and define three product decisions	conceptual	N			
+2025	main	66/5/1	image	23	B	3	SA	9	Fixed capital requirement factors	Explain nature of business, choice of technique, growth prospects	recall	Y	9	Financing decision factors	OR: fixed operating costs, control considerations, state of capital market
+2025	main	66/5/1	image	24	B	3	SA	6	Sources of recruitment	Oil firm needs reliable staff for new department; explain two sources discussed (internal)	conceptual	N			
+2025	main	66/5/1	image	25	B	4	SA	2	Scientific management principles	Spice firm with strikes; identify mental revolution principle; another Taylor principle extending it	conceptual	N			harmony not discord is the extension principle; scenario with sub-parts
+2025	main	66/5/1	image	26	B	4	SA	9	Working capital factors	Jacket maker with long conversion gap, big stocks, liberal credit; state requirement high or low; three factors	conceptual	N			scenario with sub-parts
+2025	main	66/5/1	image	27	B	4	SA	5	Divisional organisation structure	Walking stick firm adds separate smart watch unit; state suitable structure; two advantages	conceptual	N			scenario with sub-parts
+2025	main	66/5/1	image	28	B	4	SA	1	Features of management	Explain management is a dynamic function and an intangible force	recall	Y	2	Nature of principles of management	OR: general guidelines; cause and effect relationship
+2025	main	66/5/1	image	29	B	4	SA	2	Fayol principles	Explain division of work and unity of command	recall	Y	2	Significance of principles of management	OR: insights into reality; optimum use of resources and effective administration
+2025	main	66/5/1	image	30	B	4	SA	12	Consumer rights	Online vegetables short in weight, no supervisor, case in District Forum; identify two consumer rights	conceptual	N			
+2025	main	66/5/1	image	31	C	6	LA	4	Importance of planning	Four points of importance of planning	recall	Y	5	Importance of delegation	OR: four points of importance of delegation
+2025	main	66/5/1	image	32	C	6	LA	7	Communication barriers	Three cases: jargon, inattentive listening, no recognition for idea; identify barrier, explain, give broad category	conceptual	N			scenario with sub-parts
+2025	main	66/5/1	image	33	C	6	LA	7	Features of directing	Four features of directing	recall	Y	7	Features of motivation	OR: four features of motivation
+2025	main	66/5/1	image	34	C	6	LA	11	Marketing functions	Earbud startup: research, product design, pricing, digital ads and discounts; identify and explain four marketing functions	conceptual	N			
+2025	main	66/6/1	image	1	A	1	AR	2	Nature of principles of management	Assertion-reason: principles are guidelines not straitjacket solutions; business situations are not complex or dynamic	conceptual	N			
+2025	main	66/6/1	image	2	A	1	MCQ	12	Consumer rights	Right to replacement, defect removal and compensation; identify right (seek redressal)	recall	N			
+2025	main	66/6/1	image	3	A	1	MCQ	5	Organising process steps	Match identification of work, departmentalisation, assignment of duties, reporting relationships with explanations	recall	N			
+2025	main	66/6/1	image	4	A	1	MCQ	11	Marketing functions	Analysing opportunities, threats, strengths and weaknesses to decide marketing choices; identify function (marketing planning)	recall	N			
+2025	main	66/6/1	image	5	A	1	MCQ	2	Fayol Discipline principle	Obedience to organisational rules and agreements; name the principle	recall	N			
+2025	main	66/6/1	image	6	A	1	MCQ	9	Trading on equity	Increase in equity holders profit due to fixed financial charges; name it	recall	N			
+2025	main	66/6/1	image	7	A	1	MCQ	2	Functional foremanship	Which statement on functional foremanship is incorrect	recall	N			
+2025	main	66/6/1	image	8	A	1	MCQ	4	Types of plans	Two statements: single-use plan for regular activities; policies are standing plans	recall	N			
+2025	main	66/6/1	image	9	A	1	MCQ	10	Trading and settlement procedure	Arrange next four steps after broker agreement and demat account	recall	N			
+2025	main	66/6/1	image	10	A	1	MCQ	12	Consumer responsibilities	Raghu skipped receipt to avoid GST; identify unfulfilled responsibility (cash memo)	conceptual	N			
+2025	main	66/6/1	image	11	A	1	MCQ	4	Limitations of planning	Which option is not a limitation of planning (guarantees success)	recall	N			
+2025	main	66/6/1	image	12	A	1	MCQ	3	Political environment	Foreign car maker hit by import duties of host government; identify component of environment	conceptual	N			political vs legal option; candidate may see legal
+2025	main	66/6/1	image	13	A	1	MCQ	7	Importance of directing	Which statement on importance of directing is incorrect	recall	N			
+2025	main	66/6/1	image	14	A	1	AR	11	Concept of product	Assertion-reason: buyer buys benefit; product is a bundle of utilities	conceptual	N			
+2025	main	66/6/1	image	15	A	1	MCQ	1	Coordination	CEO links departments via inter-departmental meetings; identify concept	conceptual	N			
+2025	main	66/6/1	image	16	A	1	MCQ	8	Planning and controlling relationship	Two statements: both backward and forward looking; planning prescriptive, controlling evaluative	recall	N			
+2025	main	66/6/1	image	17	A	1	MCQ	7	Financial incentives	Picture of EPF contributions by employer and employee; identify incentive (retirement benefits)	diagram/graph	N			picture-based; figure only in image; separate text version for visually impaired
+2025	main	66/6/1	image	18	A	1	MCQ	12	Consumer redressal agencies	Flat worth Rs 1.25 crore not built; which commission to approach	conceptual	N			answer depends on pecuniary limits of CPA 2019
+2025	main	66/6/1	image	19	A	1	MCQ	10	SEBI regulatory functions	Which option is a regulatory function of SEBI (registration of brokers)	recall	N			
+2025	main	66/6/1	image	20	A	1	MCQ	8	Controlling process	Defect rate stays above standard; next controlling step after failure to reduce it	conceptual	N			
+2025	main	66/6/1	image	21	B	3	SA	8	Importance of controlling	Explain ensuring order and discipline; judging accuracy of standards	recall	Y	6	Importance of staffing	OR: three points of importance of staffing
+2025	main	66/6/1	image	22	B	3	SA	3	Features of business environment	Healthy food demand shift among young consumers; identify and explain two features of environment	conceptual	N			
+2025	main	66/6/1	image	23	B	3	SA	6	Internal sources of recruitment	Explain transfers and promotions	recall	Y	6	Methods of training	OR: internship training and vestibule training
+2025	main	66/6/1	image	24	B	3	SA	5	Delegation of authority	GM hands sales duties and authority to a sales manager; identify concept; two points of importance	conceptual	N			scenario with sub-parts
+2025	main	66/6/1	image	25	B	4	SA	4	Importance of planning	Explain planning provides direction and reduces risk of uncertainty	recall	Y	4	Features of planning	OR: planning is futuristic; planning is a mental exercise
+2025	main	66/6/1	image	26	B	4	SA	2	Fayol principles	Salon staff do mixed jobs and no fixed place for materials; identify two principles not followed	conceptual	N			division of work and order
+2025	main	66/6/1	image	27	B	4	SA	11	Marketing philosophies	Cheap mass production vs quality-led R&D firm; identify philosophies; differentiate on focus and ends	conceptual	N			scenario with sub-parts
+2025	main	66/6/1	image	28	B	4	SA	1	Levels of management	Founders as CEO and COO of cab startup; identify level; three functions at that level	conceptual	N			scenario with sub-parts
+2025	main	66/6/1	image	29	B	4	SA	7	Features of motivation	Four features of motivation as element of directing	recall	Y	7	Non-financial incentives	OR: job enrichment; employee participation
+2025	main	66/6/1	image	30	B	4	SA	5	Divisional organisation structure	Clothing firm adds product-based units for electronics; identify structure; two advantages, one disadvantage	conceptual	N			scenario with sub-parts
+2025	main	66/6/1	image	31	C	6	LA	7	Communication process	EV business proposal to government turned to words, pictures, face-to-face; identify element; quote four elements; three others	conceptual	N			element of directing; elements of communication process; scenario with sub-parts
+2025	main	66/6/1	image	32	C	6	LA	9	Working capital factors	Explain nature of business, credit availed, operating efficiency, seasonal factors	recall	Y	10	Money market vs capital market	OR: distinguish money and capital market on six bases
+2025	main	66/6/1	image	33	C	6	LA	9	Fixed capital requirement factors	Builder weighs buying vs leasing machinery, quick obsolescence, diversification; identify and state four factors	conceptual	N			
+2025	main	66/6/1	image	34	C	6	LA	11	Physical distribution	Explain four major components of physical distribution	recall	Y	11	Promotion mix elements	OR: four communication tools to inform and persuade customers
+2025	compartment	66/S/1	text	1	A	1	MCQ	1	Effectiveness and efficiency	Housing firm finishes on time but cost rises 10%; classify as effective not efficient	conceptual	N			
+2025	compartment	66/S/1	text	2	A	1	AR	5	Informal organisation	Informal organisation has definite structure vs network of social relationships	conceptual	N			
+2025	compartment	66/S/1	text	3	A	1	MCQ	10	Functions of stock exchange	Disinvestment and reinvestment channelising savings; identify stock exchange function	conceptual	N			
+2025	compartment	66/S/1	text	4	A	1	MCQ	11	Marketing management philosophies	Toy firm uses eco-friendly materials after studying parents' wants; identify societal marketing concept	conceptual	N			
+2025	compartment	66/S/1	text	5	A	1	MCQ	3	Economic environment	Fashion brand hit by inflation and disposable income changes; identify environment component	conceptual	N			
+2025	compartment	66/S/1	text	6	A	1	MCQ	4	Types of plans: rule	Notice board picture 'no food or drink'; identify plan type (VI version asks method definition)	conceptual	N			picture-based; alternate Q for visually impaired
+2025	compartment	66/S/1	text	7	A	1	AR	9	Dividend decision	Growth companies pay smaller dividend because they retain earnings for investment	conceptual	N			
+2025	compartment	66/S/1	text	8	A	1	MCQ	5	Steps in organising process	Pick correct sequence of organising steps	recall	N			
+2025	compartment	66/S/1	text	9	A	1	MCQ	11	Product as marketing mix element	Identify incorrect statement about product	conceptual	N			
+2025	compartment	66/S/1	text	10	A	1	MCQ	8	Controlling process steps	Cost reduction target review identifies step comparing actual with standard	conceptual	N			
+2025	compartment	66/S/1	text	11	A	1	MCQ	6	Importance of staffing	Two statements on staffing importance and manpower requirements; true/false	conceptual	N			
+2025	compartment	66/S/1	text	12	A	1	MCQ	11	Marketing functions	Interactive sites to gather customer views; identify market information function	conceptual	N			
+2025	compartment	66/S/1	text	13	A	1	MCQ	10	Demat and depository	Process of holding securities in electronic form	recall	N			
+2025	compartment	66/S/1	text	14	A	1	MCQ	11	Packaging	Glass bottles broken in parcel; neglected product decision is packaging	conceptual	N			
+2025	compartment	66/S/1	text	15	A	1	MCQ	7	Directing concepts matching	Match leadership, communication, directing, motivation with meanings	recall	N			
+2025	compartment	66/S/1	text	16	A	1	MCQ	5	Delegation of authority	Identify incorrect statement about delegation	conceptual	N			
+2025	compartment	66/S/1	text	17	A	1	MCQ	10	Contract note	Legal document issued by broker within 24 hours of trade	recall	N			
+2025	compartment	66/S/1	text	18	A	1	MCQ	9	Investment decision factors	Which is not a factor affecting investment decision	recall	N			
+2025	compartment	66/S/1	text	19	A	1	MCQ	10	Financial market classification	Two statements on financial market meaning and money vs capital market basis	conceptual	N			
+2025	compartment	66/S/1	text	20	A	1	MCQ	4	Standing plans	Choose which of budgets policies programmes procedures methods rules are standing plans	recall	N			
+2025	compartment	66/S/1	text	21	B	3	SA	5	Divisional structure	Pharma firm with product-wise heads; identify structure, give one advantage and disadvantage	conceptual	N			
+2025	compartment	66/S/1	text	22	B	3	SA	10	SEBI protective functions	Three protective functions of SEBI	recall	Y	10	Capital market vs money market	OR: meaning of capital market and difference from money market on participants and instruments
+2025	compartment	66/S/1	text	23	B	3	SA	11	Marketing mix product and price	Coffee chain with low variety and high price; explain two marketing mix components	conceptual	N			
+2025	compartment	66/S/1	text	24	B	3	SA	7	Leadership styles	State three leadership styles	recall	Y	7	Financial incentives	OR: three financial incentives for motivation
+2025	compartment	66/S/1	text	25	C	4	SA	7	Non-financial incentives	Employee stays for job design, growth, promotion, recognition, job security; identify four incentives	conceptual	N			
+2025	compartment	66/S/1	text	26	C	4	SA	8	Importance of controlling	Biscuit maker's control system; explain two importance points	conceptual	N			
+2025	compartment	66/S/1	text	27	C	4	SA	1	Features of coordination	Coordination continuous and all-pervasive	conceptual	Y	1	Characteristics of management	OR: management dynamic and group activity
+2025	compartment	66/S/1	text	28	C	4	SA	3	Business environment features and importance	Food firm facing tech change, global price shifts; identify two features and two importance points	conceptual	N			
+2025	compartment	66/S/1	text	29	C	4	SA	12	Importance of consumer protection	Two importance points from business view	recall	N			
+2025	compartment	66/S/1	text	30	C	4	SA	11	Features of marketing	Needs and wants; creating market offering	conceptual	Y	11	Promotion mix	OR: sales promotion and personal selling
+2025	compartment	66/S/1	text	31	D	6	LA	9	Financial leverage	Rs30 lakh raised by equity versus Rs10 lakh equity plus Rs20 lakh 10% debt; ROI 12% tax 30%; EPS at 8%	numerical	N			
+2025	compartment	66/S/1	text	32	D	6	LA	4	Features of planning	Planning mental exercise, continuous, futuristic, decision-making	conceptual	Y	5	Importance of organising	OR: four importance points of organising
+2025	compartment	66/S/1	text	33	D	6	LA	7	Psychological barriers to communication	Four psychological barriers	conceptual	Y	6	Staffing process steps	OR: manpower estimation, recruitment, performance appraisal
+2025	compartment	66/S/1	text	34	D	6	LA	2	Fayol's principles	Washing machine firm with conflicting orders and no direct contact with CEO; three Fayol principles	conceptual	N			
+2026	main	66/1/1	text	1	A	1	MCQ	12	Consumer rights	Buyer compares brands and prices at store after salesperson explains; identify right exercised (choose)	conceptual	N			
+2026	main	66/1/1	text	2	A	1	MCQ	2	Scientific management principles	Standard method developed by work study triples productivity; identify principle (science not rule of thumb)	conceptual	N			
+2026	main	66/1/1	text	3	A	1	MCQ	12	Consumer Protection Act machinery	Two statements on consumer associations and two-tier redressal machinery	conceptual	N			
+2026	main	66/1/1	text	4	A	1	MCQ	7	Elements of communication process	Picture-based; identify element (feedback/media/noise/decoding); VI version asks element that encodes message	conceptual	N			question number and picture not legible in text; number inferred from sequence
+2026	main	66/1/1	text	5	A	1	AR	12	Consumer grievance cells	Firms set up consumer service cells; consumer's right to be heard	conceptual	N			
+2026	main	66/1/1	text	6	A	1	MCQ	11	Levels of packaging	Hair colour outer box thrown away; identify as secondary packaging	conceptual	N			
+2026	main	66/1/1	text	7	A	1	AR	10	Money market vs capital market	Money market instruments more liquid; traded on stock exchanges	conceptual	N			
+2026	main	66/1/1	text	8	A	1	MCQ	12	Consumer responsibilities	Buyer of hallmarked gold avoids bill to skip GST; which responsibility ignored	conceptual	N			
+2026	main	66/1/1	text	9	A	1	MCQ	1	Effectiveness and efficiency	Software project finished on time and budget but outsourcing added cost; classify	conceptual	N			
+2026	main	66/1/1	text	10	A	1	MCQ	1	Features of coordination	Heater launch with managers at all levels coordinating; identify feature	conceptual	N			
+2026	main	66/1/1	text	11	A	1	MCQ	3	Features of business environment	Changes in technology, preferences and competitors; dynamic nature	conceptual	N			
+2026	main	66/1/1	text	12	A	1	MCQ	9	Financial risk	Inability to meet fixed financial charges like interest	recall	N			
+2026	main	66/1/1	text	13	A	1	MCQ	4	Importance of planning	Identify incorrect statement on importance of planning	conceptual	N			
+2026	main	66/1/1	text	14	A	1	MCQ	5	Steps in organising process	Arrange steps of organising in order	recall	N			
+2026	main	66/1/1	text	15	A	1	MCQ	4	Features of planning	Feature meaning planning meets future events: futuristic	conceptual	N			
+2026	main	66/1/1	text	16	A	1	MCQ	2	Fayol's principles matching	Match discipline, unity of direction, order, unity of command with explanations	recall	N			
+2026	main	66/1/1	text	17	A	1	MCQ	8	Controlling process steps	Step revealing deviation between actual and desired results	recall	N			
+2026	main	66/1/1	text	18	A	1	MCQ	9	Dividend decision factors	Companies Act restrictions on dividend payout; legal constraints	conceptual	N			
+2026	main	66/1/1	text	19	A	1	MCQ	8	Principles of effective control	Statements on key result areas and management by exception	conceptual	N			
+2026	main	66/1/1	text	20	A	1	MCQ	7	Barriers to communication	Which is not an organisational barrier	recall	N			
+2026	main	66/1/1	text	21	B	3	SA	8	Importance of controlling	CEO uses audits, biometric attendance, standards; name function and state two importance points not in case	conceptual	N			
+2026	main	66/1/1	text	22	B	3	SA	5	Divisional structure	Footwear firm adds clothing and bags; suggest structure with reason and two advantages	conceptual	N			
+2026	main	66/1/1	text	23	B	3	SA	7	Improving communication effectiveness	Three measures to improve communication	recall	Y	7	Features of leadership	OR: three features of leadership
+2026	main	66/1/1	text	24	B	3	SA	1	Levels of management	Three functions of middle level management	recall	Y	3	Demonetisation	OR: three features of demonetisation
+2026	main	66/1/1	text	25	C	4	SA	5	Delegation of authority	Marketing manager overloaded; CEO suggests letting subordinates take routine tasks; identify concept and three importance points	conceptual	N			
+2026	main	66/1/1	text	26	C	4	SA	6	Internal source of recruitment	Four merits of internal recruitment	recall	Y	6	Benefits of training	OR: four benefits of training to employees
+2026	main	66/1/1	text	27	C	4	SA	4	Importance of planning	Planning sets standards for control; reduces overlapping and wasteful activities	conceptual	Y	4	Types of plans	OR: objective and method
+2026	main	66/1/1	text	28	C	4	SA	2	Nature of management principles	Principles apply to software firm and supermarket but not readymade solutions; identify two nature points	conceptual	N			
+2026	main	66/1/1	text	29	C	4	SA	1	Characteristics of management	Packaging firm sets goals and manages people and process; identify characteristic	conceptual	N			
+2026	main	66/1/1	text	30	C	4	SA	11	Functions of marketing	Water bottle startup does research, design, branding, packaging; state four marketing functions	conceptual	N			
+2026	main	66/1/1	text	31	D	6	LA	9	Fixed capital requirement factors	Electronics firm leases machinery due to obsolescence; identify four factors affecting fixed capital needs	conceptual	N			
+2026	main	66/1/1	text	32	D	6	LA	6	Staffing process	Manpower estimation, selection, placement and orientation	conceptual	Y	7	Non-financial incentives	OR: status, organisational climate, job security
+2026	main	66/1/1	text	33	D	6	LA	10	Functions of stock exchange	Bakery owner told of liquidity, fair dealing, controlled speculation, wider share ownership; quote lines for four functions	conceptual	N			
+2026	main	66/1/1	text	34	D	6	LA	11	Marketing mix elements	Product, price, promotion	conceptual	Y	11	Physical distribution	OR: order processing, warehousing, inventory control
+2026	main	66/2/1	text	1	A	1	MCQ	1	Levels of management	Identify function not performed by top level management; coordinating with other departments the odd one	conceptual	N			
+2026	main	66/2/1	text	2	A	1	MCQ	7	Financial incentives	Picture-based; identify financial incentive shown (VI version: authority, perquisites, prestige imply status)	conceptual	N			picture not in text; VI version asks status
+2026	main	66/2/1	text	3	A	1	MCQ	1	Coordination	Process of synchronising activities of departments named as coordination	recall	N			
+2026	main	66/2/1	text	4	A	1	MCQ	7	Non-financial incentives	Match employee participation, climate, empowerment, status with meanings	recall	N			
+2026	main	66/2/1	text	5	A	1	MCQ	9	Financial planning	Estimating fund requirements and specifying sources is financial planning	recall	N			
+2026	main	66/2/1	text	6	A	1	MCQ	3	Features of business environment	Numerous interrelated dynamic forces hard to comprehend at once; complexity	conceptual	N			
+2026	main	66/2/1	text	7	A	1	AR	6	Workforce and workload analysis	Two statements on workforce analysis versus workload analysis in staffing	conceptual	N			
+2026	main	66/2/1	text	8	A	1	MCQ	11	Functions of marketing	Electronics firm handles complaints, maintenance, credit; customer support services	conceptual	N			
+2026	main	66/2/1	text	9	A	1	MCQ	2	Scientific management techniques	Identify incorrect statement on motion study	conceptual	N			
+2026	main	66/2/1	text	10	A	1	MCQ	10	Primary market	Who determines security prices in primary market	recall	N			
+2026	main	66/2/1	text	11	A	1	MCQ	12	Consumer rights	Buyer compares heaters and price but ignores ISI mark and label; right exercised	conceptual	N			
+2026	main	66/2/1	text	12	A	1	AR	10	Capital market vs money market	Capital market instruments safer than money market; capital market deals in long-term securities	conceptual	N			
+2026	main	66/2/1	text	13	A	1	AR	8	Controlling function	Controlling is not the last function; it brings management cycle back to planning	conceptual	N			
+2026	main	66/2/1	text	14	A	1	MCQ	11	Branding terms	Registered tiger symbol of sportswear brand is brand mark and trade mark	conceptual	N			
+2026	main	66/2/1	text	15	A	1	AR	9	Dividend decision factors	Growth companies pay more dividend; they retain more earnings for investment	conceptual	N			
+2026	main	66/2/1	text	16	A	1	MCQ	9	Capital structure factors	Car maker raises equity because market is bullish; stock market conditions	conceptual	N			
+2026	main	66/2/1	text	17	A	1	MCQ	3	Social environment	Start-up runs workshops on sustainable eating with schools; element of environment	conceptual	N			
+2026	main	66/2/1	text	18	A	1	MCQ	1	Levels of management	Manager implements marketing plans and ensures personnel; identify level	conceptual	N			
+2026	main	66/2/1	text	19	A	1	MCQ	2	Scientific management principles	Selecting and training each person scientifically; development of each person to greatest efficiency	conceptual	N			
+2026	main	66/2/1	text	20	A	1	MCQ	10	Functions of stock exchange	Wider share ownership by regulating issues and educating public; spreading equity cult	conceptual	N			
+2026	main	66/2/1	text	21	B	3	SA	1	Features of coordination	Three features of coordination	recall	Y	2	Importance of management principles	OR: three points of significance of management principles
+2026	main	66/2/1	text	22	B	3	SA	6	Internal sources of recruitment	Transfers and promotions as internal sources	conceptual	Y	6	Staffing process steps	OR: placement and orientation, performance appraisal as staffing steps
+2026	main	66/2/1	text	23	B	3	SA	6	External sources of recruitment	Two cases: daily wage labourers via notice at site; consultancy firm hires managers; identify sources	conceptual	N			
+2026	main	66/2/1	text	24	B	3	SA	10	SEBI functions	Riya loses money on false tip; SEBI probes; quote lines for two functions and state one more each	conceptual	N			
+2026	main	66/2/1	text	25	C	4	SA	12	Consumer responsibilities and reliefs	Mixer-grinder fails in ten days; Meera files complaint; two responsibilities and two reliefs	conceptual	N			
+2026	main	66/2/1	text	26	C	4	SA	6	Internal sources of recruitment	Four limitations of internal sources	recall	Y	6	Importance of staffing	OR: four benefits of staffing
+2026	main	66/2/1	text	27	C	4	SA	5	Functional structure	Five departments each with own head; identify structure and three advantages not in case	conceptual	N			
+2026	main	66/2/1	text	28	C	4	SA	11	Price determinants	Herbal face cream costs 60 and rivals charge 80 to 120; two pricing factors	conceptual	N			
+2026	main	66/2/1	text	29	C	4	SA	4	Limitations of planning	Planning leads to rigidity; may not work in dynamic environment	conceptual	Y	5	Importance of decentralisation	OR: develops initiative; develops managerial talent
+2026	main	66/2/1	text	30	C	4	SA	11	Functions of marketing	Motorbike launch with styling, quality standards, differently priced versions; two marketing functions	conceptual	N			
+2026	main	66/2/1	text	31	D	6	LA	2	Scientific management and Fayol principles	Science not rule of thumb, functional foremanship, time study	conceptual	Y	2	Fayol principles of management	OR: unity of command, esprit de corps, stability of personnel
+2026	main	66/2/1	text	32	D	6	LA	9	Fixed capital factors	Juice trader sets up plant, leases machines, shares packing units; quote lines for four factors	conceptual	N			
+2026	main	66/2/1	text	33	D	6	LA	4	Types of plans	Organic fertilizer firm: sales target, entry plan, parameters, Rs 50 lakh budget; four plans	conceptual	N			
+2026	main	66/2/1	text	34	D	6	LA	7	Semantic barriers to communication	Four semantic barriers	recall	Y	7	Importance of directing	OR: four points of importance of directing
+2026	main	66/3/1	text	1	A	1	MCQ	10	Depository and depository participant	Intermediary between investor and depository maintaining demat accounts; depository participant	recall	N			
+2026	main	66/3/1	text	2	A	1	MCQ	11	Levels of packaging	Glass bottle of face cream inside decorative box; primary packaging	conceptual	N			
+2026	main	66/3/1	text	3	A	1	AR	10	Dematerialisation	Demat holding convenient like bank account; SEBI made demat settlement mandatory	conceptual	N			
+2026	main	66/3/1	text	4	A	1	AR	3	Dimensions of business environment	Specific and general forces; specific forces affect all firms	conceptual	N			
+2026	main	66/3/1	text	5	A	1	MCQ	6	Benefits of training	Pick correct statements on organisational benefits of training	conceptual	N			
+2026	main	66/3/1	text	6	A	1	MCQ	5	Divisional structure	Identify what is not an advantage of divisional structure	conceptual	N			
+2026	main	66/3/1	text	7	A	1	MCQ	12	Consumer responsibilities	Picture of ready-to-eat pasta pack; responsibility of reading labels (VI version asks right to choose)	conceptual	N			picture not in text; VI version asks about consumer right
+2026	main	66/3/1	text	8	A	1	MCQ	3	Features of business environment	Smartphone firm revises plans due to technology and competitors; dynamic nature	conceptual	N			
+2026	main	66/3/1	text	9	A	1	MCQ	9	Fixed capital factors	Two garment firms share a plant; effect on fixed capital need	conceptual	N			
+2026	main	66/3/1	text	10	A	1	MCQ	8	Controlling process steps	Target 8000 bulbs, actual 6000; training arranged; corrective action step	conceptual	N			
+2026	main	66/3/1	text	11	A	1	MCQ	6	Internal sources of recruitment	Identify what is not a limitation of internal sources	conceptual	N			
+2026	main	66/3/1	text	12	A	1	MCQ	1	Importance of management	Manager helps members achieve personal goals while meeting organisational objective	conceptual	N			
+2026	main	66/3/1	text	13	A	1	MCQ	5	Organising process steps	Match departmentalisation, authority relationships, division of work, assignment of duties	recall	N			
+2026	main	66/3/1	text	14	A	1	MCQ	10	Secondary market	Market where existing securities are traded	recall	N			
+2026	main	66/3/1	text	15	A	1	MCQ	9	Financial leverage	EBIT covering interest obligation; interest coverage ratio	recall	N			
+2026	main	66/3/1	text	16	A	1	AR	6	Workforce planning	Workload and workforce analysis show overstaffed, understaffed or optimal	conceptual	N			
+2026	main	66/3/1	text	17	A	1	AR	9	Capital structure factors	Higher fixed operating costs raise business risk; lower risk raises debt capacity	conceptual	N			
+2026	main	66/3/1	text	18	A	1	MCQ	10	SEBI protective functions	Identify which function listed is not protective; research publication is developmental	conceptual	N			
+2026	main	66/3/1	text	19	A	1	MCQ	9	Financial planning	Finance manager estimates funds and specifies sources for new product line	recall	N			
+2026	main	66/3/1	text	20	A	1	MCQ	3	Importance of business environment	Car firm foresees premium foreign entrant and responds; identify threats and early warning	conceptual	N			
+2026	main	66/3/1	text	21	B	3	SA	12	Consumer redressal reliefs	Blender defective; manufacturer ignores complaint; three reliefs from consumer court	conceptual	N			
+2026	main	66/3/1	text	22	B	3	SA	11	Promotion tools	Eco stationery brand: salespersons, publicity and discounts; identify three promotion tools	conceptual	N			
+2026	main	66/3/1	text	23	B	3	SA	11	Functions of marketing	Marketing planning and customer support services	recall	Y	11	Price determinants	OR: extent of competition and marketing methods used in pricing
+2026	main	66/3/1	text	24	B	3	SA	10	Capital market vs money market	Distinguish on investment outlay, duration, safety	recall	Y	10	Primary vs secondary market	OR: three differences between primary and secondary market
+2026	main	66/3/1	text	25	C	4	SA	7	Leadership	Factory manager interacts on shop floor to influence workers; identify element of directing and three features	conceptual	N			
+2026	main	66/3/1	text	26	C	4	SA	11	Marketing philosophies	Four friends favour mass production, quality, customer needs and social welfare; name philosophies	conceptual	N			
+2026	main	66/3/1	text	27	C	4	SA	7	Psychological barriers to communication	Four psychological barriers	recall	Y	6	Importance of staffing	OR: four points of importance of staffing
+2026	main	66/3/1	text	28	C	4	SA	6	External sources of recruitment	Packaged food firm: employee referrals, agencies, casual labour at gate, unsolicited applications	conceptual	N			
+2026	main	66/3/1	text	29	C	4	SA	8	Importance of controlling	Accomplish goals; efficient use of resources	conceptual	Y	7	Non-financial incentives	OR: status and organisational climate
+2026	main	66/3/1	text	30	C	4	SA	9	Dividend decision factors	Textile firm stable earnings, regular dividend, shareholder expectation, access to capital market; four factors	conceptual	N			
+2026	main	66/3/1	text	31	D	6	LA	1	Importance of coordination	Departments and specialists work in isolation; identify concept and three importance points quoting lines	conceptual	N			
+2026	main	66/3/1	text	32	D	6	LA	5	Formal and informal organisation	Tyre firm with defined structure and lunch-break social groups; meaning and two advantages each	conceptual	N			
+2026	main	66/3/1	text	33	D	6	LA	2	Fayol principles of management	Discipline, unity of direction, equity	conceptual	Y	2	Significance of management principles	OR: useful insights, scientific decisions, meeting changing environment
+2026	main	66/3/1	text	34	D	6	LA	4	Limitations of planning	Rigidity, dynamic environment, huge costs	conceptual	Y	4	Importance of planning	OR: decision-making, standards for controlling, innovative ideas
+2026	main	66/4/1	text	1	A	1	MCQ	12	Consumer redressal agencies	Luxury car buyer dissatisfied with order of consumer court; where to appeal next	conceptual	N			
+2026	main	66/4/1	text	2	A	1	MCQ	5	Authority responsibility accountability	Operations manager delegates to supervisor who reassigns to operator; who is accountable	conceptual	N			
+2026	main	66/4/1	text	3	A	1	AR	7	Features of motivation	Motivation can be positive or negative; individuals heterogeneous in expectations	conceptual	N			
+2026	main	66/4/1	text	4	A	1	MCQ	4	Features of planning	Planning needs foresight and judgement; mental exercise	conceptual	N			
+2026	main	66/4/1	text	5	A	1	MCQ	3	Features of business environment	Environment differs across countries and regions; relativity	conceptual	N			
+2026	main	66/4/1	text	6	A	1	MCQ	11	Levels of packaging	Picture of pouch holding chip packets; identify level (VI version: public relations tool)	conceptual	N			picture not in text; VI version asks about public relations
+2026	main	66/4/1	text	7	A	1	MCQ	3	Importance of business environment	Identify incorrect statement; increasing political instability is not a benefit	conceptual	N			
+2026	main	66/4/1	text	8	A	1	AR	9	Cost of debt vs equity	Cost of debt higher than equity; lender's risk lower	conceptual	N			
+2026	main	66/4/1	text	9	A	1	MCQ	4	Types of plans	Production manager estimates workers needed for winter peak; identify type of plan	conceptual	N			
+2026	main	66/4/1	text	10	A	1	MCQ	2	Fayol principles of management	Employees kept at same position for minimum tenure; stability of personnel	conceptual	N			
+2026	main	66/4/1	text	11	A	1	MCQ	5	Organisational structure	Framework within which managerial and operating tasks are performed	recall	N			
+2026	main	66/4/1	text	12	A	1	MCQ	1	Features of coordination	Furniture manager plans months ahead and informs marketing; coordination as deliberate function	conceptual	N			
+2026	main	66/4/1	text	13	A	1	MCQ	5	Divisional structure	Pick statement that is a divisional structure advantage; expansion without disturbing others	conceptual	N			
+2026	main	66/4/1	text	14	A	1	MCQ	7	Features of directing	Identify incorrect statement; directing at top level only is wrong	conceptual	N			
+2026	main	66/4/1	text	15	A	1	MCQ	7	Non-financial incentives	Match job security, job enrichment, career advancement, employee participation	recall	N			
+2026	main	66/4/1	text	16	A	1	MCQ	9	Working capital factors	Larger lead time needs more stored material and working capital; availability of raw material	conceptual	N			
+2026	main	66/4/1	text	17	A	1	AR	8	Planning and controlling relationship	Both forward and backward looking; planning evaluative, controlling prescriptive	conceptual	N			
+2026	main	66/4/1	text	18	A	1	MCQ	1	Importance of management	General manager cuts cost and raises productivity by better work arrangement; increases efficiency	conceptual	N			
+2026	main	66/4/1	text	19	A	1	AR	11	Marketing philosophies	Production concept and selling concept statements swapped	conceptual	N			
+2026	main	66/4/1	text	20	A	1	MCQ	8	Controlling process steps	Order of steps after setting standards	recall	N			
+2026	main	66/4/1	text	21	B	3	SA	8	Importance of controlling	Salad firm sets standards for departments to cut vegetable wastage; two importance points	conceptual	N			
+2026	main	66/4/1	text	22	B	3	SA	5	Formal vs informal organisation	Three differences between formal and informal organisation	recall	Y	5	Divisional vs functional structure	OR: three differences between divisional and functional structure
+2026	main	66/4/1	text	23	B	3	SA	3	Dimensions of business environment	Electric scooter plant: stable government and environmental licences; two dimensions	conceptual	N			
+2026	main	66/4/1	text	24	B	3	SA	10	Capital market vs money market	Differentiate on participants, liquidity, duration	recall	Y	9	Fixed capital factors	OR: nature of business, technology upgradation, collaboration
+2026	main	66/4/1	text	25	C	4	SA	2	Nature of management principles	Cause and effect relationship; contingent	conceptual	Y	2	Scientific management techniques	OR: motion study and differential piece wage
+2026	main	66/4/1	text	26	C	4	SA	12	Consumer responsibilities	Four responsibilities of consumer under Consumer Protection Act 2019	recall	N			
+2026	main	66/4/1	text	27	C	4	SA	1	Levels of management	Top-level and middle-level managers; two more functions each	conceptual	N			
+2026	main	66/4/1	text	28	C	4	SA	12	Consumer organisations functions	NGO educates and files complaint for residents; four other functions	conceptual	N			
+2026	main	66/4/1	text	29	C	4	SA	11	Physical distribution	Candle seller handles order processing and transportation; explain the other two components	conceptual	N			
+2026	main	66/4/1	text	30	C	4	SA	10	Secondary market	Shares sold years later; name market, function and safety of transactions	conceptual	N			
+2026	main	66/4/1	text	31	D	6	LA	7	Barriers to communication	Unapproachable manager and nervous technician; four barriers identified	conceptual	N			
+2026	main	66/4/1	text	32	D	6	LA	4	Limitations of planning	Reduces creativity, rigidity, no guarantee of success	conceptual	Y	5	Importance of organising	OR: adaptation to change, effective administration, expansion and growth
+2026	main	66/4/1	text	33	D	6	LA	9	Dividend decision factors	Snack firm with loan covenant, tied-up receivables, expansion plan; two factors each for board and CFO	conceptual	N			
+2026	main	66/4/1	text	34	D	6	LA	6	Staffing process steps	Selection, promotion and career planning, compensation	conceptual	Y	6	External sources of recruitment	OR: direct recruitment, casual callers, labour contractors
+2026	main	66/5/1	text	1	A	1	MCQ	3	Dimensions of business environment	New battery safety standards and import duty cut; legal and political environments	conceptual	N			
+2026	main	66/5/1	text	2	A	1	MCQ	9	Dividend decision factors	Share price rose with past dividend rises; stock market reaction	conceptual	N			
+2026	main	66/5/1	text	3	A	1	AR	3	Dimensions of business environment	General forces affect firm indirectly; general vs specific forces	conceptual	N			
+2026	main	66/5/1	text	4	A	1	MCQ	11	Price determinants	Which pricing objective gives higher price; product quality leadership	conceptual	N			
+2026	main	66/5/1	text	5	A	1	MCQ	2	Nature of management principles	Application depends on situation at a point of time; contingent	conceptual	N			
+2026	main	66/5/1	text	6	A	1	MCQ	4	Limitations of planning	Electric vehicle firm loses share as new players enter suddenly; dynamic environment	conceptual	N			
+2026	main	66/5/1	text	7	A	1	MCQ	7	Maslow need hierarchy	Identify incorrect statement on Maslow theory; only satisfied need motivates	conceptual	N			
+2026	main	66/5/1	text	8	A	1	MCQ	9	Capital structure factors	Identify what is not a factor affecting capital structure	recall	N			
+2026	main	66/5/1	text	9	A	1	MCQ	11	Marketing philosophies	Picture of mass produced TVs and TV used as monitor; shift in philosophy (VI version: branding)	conceptual	N			picture not in text; VI version asks about branding
+2026	main	66/5/1	text	10	A	1	MCQ	5	Divisional structure	Auto firm shifts from functional to divisional; benefit is autonomy of divisions	conceptual	N			
+2026	main	66/5/1	text	11	A	1	MCQ	5	Authority responsibility accountability	Subordinate's obligation to perform assigned duty; responsibility	recall	N			
+2026	main	66/5/1	text	12	A	1	MCQ	6	External sources of recruitment	Employees asked to introduce friends or relatives; recommendation of employees	conceptual	N			
+2026	main	66/5/1	text	13	A	1	AR	1	Management as a profession	No restriction on entry to profession; no restriction on becoming manager	conceptual	N			
+2026	main	66/5/1	text	14	A	1	MCQ	7	Financial incentives	Car allowance, housing and medical benefits to retain editors; perquisites	conceptual	N			
+2026	main	66/5/1	text	15	A	1	MCQ	4	Types of plans	Match policy, programme, method, strategy with meanings	recall	N			
+2026	main	66/5/1	text	16	A	1	MCQ	10	Demat account and depository	Purpose of opening demat account with depository participant	recall	N			
+2026	main	66/5/1	text	17	A	1	MCQ	6	Staffing process steps	Step evaluating employee performance against standards; performance appraisal	recall	N			
+2026	main	66/5/1	text	18	A	1	MCQ	9	Working capital factors	Which situation needs higher working capital; trading organisation	conceptual	N			
+2026	main	66/5/1	text	19	A	1	AR	7	Leadership styles	Democratic style gives independence; autocratic style is one-way communication	conceptual	N			
+2026	main	66/5/1	text	20	A	1	AR	10	Functions of stock exchange	Investing public gets safe deal; membership regulated by legal framework	conceptual	N			
+2026	main	66/5/1	text	21	B	3	SA	11	Marketing philosophies	Clothing firm focuses on customer satisfaction and sustainability; two philosophies	conceptual	N			
+2026	main	66/5/1	text	22	B	3	SA	9	Financial planning importance	Three points of importance of financial planning	recall	Y	9	Fixed capital factors	OR: three factors determining fixed capital requirement
+2026	main	66/5/1	text	23	B	3	SA	8	Controlling process steps	Phone firm targets 30000 units but makes 27000; steps to find and fix problem	conceptual	N			
+2026	main	66/5/1	text	24	B	3	SA	10	Capital market vs money market	Differentiate on investment outlay, liquidity, safety	recall	Y	10	SEBI development functions	OR: three development functions of SEBI
+2026	main	66/5/1	text	25	C	4	SA	3	Importance of business environment	Tapping useful resources; coping with rapid changes	conceptual	Y	2	Scientific management techniques	OR: method study; standardisation and simplification
+2026	main	66/5/1	text	26	C	4	SA	1	Features of coordination	Four features of coordination	recall	Y	1	Importance of management	OR: four points of importance of management
+2026	main	66/5/1	text	27	C	4	SA	9	Financial leverage trading on equity	Two firms Rs 20 lakh capital; one all equity, other 60:40 with 8 percent debentures; ROI 10 percent; tax 40 percent	numerical	N			
+2026	main	66/5/1	text	28	C	4	SA	12	Consumer rights	Stolen car claim rejected; complaint to District Commission; two consumer rights exercised	conceptual	N			
+2026	main	66/5/1	text	29	C	4	SA	2	Fayol principles of management	Orders from two bosses and promotion only to women; unity of command and equity	conceptual	N			
+2026	main	66/5/1	text	30	C	4	SA	5	Organising process steps	Class 11 farewell party divides work into activities; identify step and next three	conceptual	N			
+2026	main	66/5/1	text	31	D	6	LA	11	Marketing mix elements	Grocery chain: products, schemes and ads, delivery of goods; identify elements of marketing mix	conceptual	N			
+2026	main	66/5/1	text	32	D	6	LA	7	Importance of directing	Four points of importance of directing	recall	Y	7	Psychological barriers to communication	OR: four psychological barriers
+2026	main	66/5/1	text	33	D	6	LA	6	Selection process steps	Snack chain hiring marketing manager; identify three selection steps not mentioned	conceptual	N			
+2026	main	66/5/1	text	34	D	6	LA	5	Importance of delegation	Employee development, motivation, effective management	conceptual	Y	4	Importance of planning	OR: provides directions, reduces overlapping, establishes standards
+2026	compartment	66/7/1	text	1	A	1	MCQ	1	Levels of management	Department store manager staffs team, assigns duties and motivates; middle level	conceptual	N			
+2026	compartment	66/7/1	text	2	A	1	AR	5	Formal and informal organisation	Formal organisation emerges from informal; unity of command in informal organisation	conceptual	N			
+2026	compartment	66/7/1	text	3	A	1	MCQ	7	Maslow need hierarchy	Correct sequence of five needs from lowest to highest	recall	N			
+2026	compartment	66/7/1	text	4	A	1	MCQ	11	Levels of packaging	Immediate container of product; primary packaging	recall	N			
+2026	compartment	66/7/1	text	5	A	1	MCQ	4	Features of planning	Entrepreneur uses foresight and imagination to decide actions; mental exercise	conceptual	N			
+2026	compartment	66/7/1	text	6	A	1	AR	9	Financial planning	Financial planning prepares firm for future by forecasting business situations	conceptual	N			
+2026	compartment	66/7/1	text	7	A	1	AR	11	Physical distribution	Transportation is major element; gap between production and consumption time	conceptual	N			
+2026	compartment	66/7/1	text	8	A	1	MCQ	10	Dematerialisation	Physical share certificates converted to electronic form	recall	N			
+2026	compartment	66/7/1	text	9	A	1	MCQ	7	Communication process elements	Converting message into symbols is encoding	recall	N			
+2026	compartment	66/7/1	text	10	A	1	AR	7	Leadership styles	Laissez-faire consults subordinates; autocratic is one-way communication	conceptual	N			
+2026	compartment	66/7/1	text	11	A	1	MCQ	3	Features of business environment	Sum total of external things; totality of external forces	conceptual	N			
+2026	compartment	66/7/1	text	12	A	1	MCQ	9	Financial leverage	CEO unclear on financial leverage; increase in equity profit due to fixed charges	conceptual	N			
+2026	compartment	66/7/1	text	13	A	1	MCQ	5	Organising process steps	Cafe owner divides work into manageable activities; identification and division of work	conceptual	N			
+2026	compartment	66/7/1	text	14	A	1	MCQ	11	Functions of marketing	Picture of delivery van; transportation (VI version: warehousing component)	conceptual	N			picture not in text; VI version asks about warehousing
+2026	compartment	66/7/1	text	15	A	1	MCQ	4	Planning process steps	Entrepreneur makes assumptions on demand and price; developing premises	conceptual	N			
+2026	compartment	66/7/1	text	16	A	1	MCQ	11	Marketing philosophies	Availability and affordability key to success; production concept	recall	N			
+2026	compartment	66/7/1	text	17	A	1	MCQ	11	Promotion mix elements	Match public relations, sales promotion, advertising, personal selling	recall	N			
+2026	compartment	66/7/1	text	18	A	1	MCQ	2	Scientific management principles	Complete mental revolution by management and workers; harmony not discord	conceptual	N			
+2026	compartment	66/7/1	text	19	A	1	MCQ	4	Types of plans	Identify incorrect statement on strategy as a plan	conceptual	N			
+2026	compartment	66/7/1	text	20	A	1	MCQ	7	Improving communication effectiveness	Identify measure that is not correct; success not dependent on feedback	conceptual	N			
+2026	compartment	66/7/1	text	21	B	3	SA	4	Importance of planning	Provides directions; facilitates decision-making	conceptual	Y	4	Types of plans	OR: policy and procedure
+2026	compartment	66/7/1	text	22	B	3	SA	5	Decentralisation	Retail chain disperses authority selectively; identify concept and two importance points	conceptual	N			
+2026	compartment	66/7/1	text	23	B	3	SA	3	Dimensions of business environment	Sweet seller adds festive offers, digital billing and online orders; two dimensions	conceptual	N			
+2026	compartment	66/7/1	text	24	B	3	SA	5	Delegation vs decentralisation	Differentiate on nature, freedom of action, status	recall	Y	5	Formal vs informal organisation	OR: differences on origin, nature, meaning
+2026	compartment	66/7/1	text	25	C	4	SA	11	Features of marketing	Needs and wants; exchange mechanism	conceptual	Y	11	Functions of marketing	OR: gathering market information; customer support services
+2026	compartment	66/7/1	text	26	C	4	SA	9	Fixed capital factors	Choice of technique; growth prospects	conceptual	Y	9	Capital structure factors	OR: interest coverage ratio; cost of debt
+2026	compartment	66/7/1	text	27	C	4	SA	10	Contract note	Broker note after share trade: name it, four details, and why important	recall	N			
+2026	compartment	66/7/1	text	28	C	4	SA	2	Fayol principles of management	Employees report to two bosses and are shifted often; unity of command and stability of personnel	conceptual	N			
+2026	compartment	66/7/1	text	29	C	4	SA	9	Investment decision	Retail owner weighs new store or e-commerce; identify decision and three factors	conceptual	N			
+2026	compartment	66/7/1	text	30	C	4	SA	7	Non-financial incentives	Engineer retained by job redesign, recognition, status, career opportunity; four incentives	conceptual	N			
+2026	compartment	66/7/1	text	31	D	6	LA	12	Consumer rights	Defective refrigerator; three rights, court approached, one responsibility, two reliefs	conceptual	N			
+2026	compartment	66/7/1	text	32	D	6	LA	8	Controlling process steps	Spice firm samples 500 packets weekly; identify function, steps shown, remaining steps	conceptual	N			
+2026	compartment	66/7/1	text	33	D	6	LA	1	Features of coordination	Unity of action; responsibility of all managers; deliberate function	conceptual	Y	1	Importance of management	OR: personal objectives, development of society, dynamic organisation
+2026	compartment	66/7/1	text	34	D	6	LA	6	Staffing process steps	Estimating manpower, performance appraisal, compensation	conceptual	Y	6	External sources of recruitment	OR: casual callers, employment exchange, advertisement
+2025	main	66/7/1	image	1	A	1	MCQ	10	SEBI protective functions	Identify which listed function is not protective; training of intermediaries is developmental	conceptual	N			
+2025	main	66/7/1	image	2	A	1	MCQ	1	Features of management	Friend praises orderly firm with satisfied staff and met targets; management is a group activity	conceptual	N			
+2025	main	66/7/1	image	3	A	1	AR	8	Principles of effective control	Every deviation reported; control focuses on key result areas	conceptual	N			
+2025	main	66/7/1	image	4	A	1	AR	9	Cost of debt vs equity	Cost of debt lower than equity; lender risk lower and interest tax deductible	conceptual	N			
+2025	main	66/7/1	image	5	A	1	MCQ	5	Decentralisation	Footwear CEO selectively disperses authority to store managers for discounts and refunds	conceptual	N			
+2025	main	66/7/1	image	6	A	1	MCQ	3	Social environment	Vegan food demand from health concern; identify dimension of environment	conceptual	N			
+2025	main	66/7/1	image	7	A	1	MCQ	6	External sources of recruitment	Match unsolicited applicants, notice at gate, campus, employee referrals with sources	recall	N			
+2025	main	66/7/1	image	8	A	1	MCQ	12	Consumer rights	Toaster catches fire and burns fingers; right to safety	conceptual	N			
+2025	main	66/7/1	image	9	A	1	MCQ	11	Packaging and labelling	Picture of nutrition label on a cup; identify marketing function (VI version: description of packaging and labelling)	conceptual	N			
+2025	main	66/7/1	image	10	A	1	MCQ	8	Importance of controlling	Card punching to meet 1000 garments target; ensuring order and discipline	conceptual	N			
+2025	main	66/7/1	image	11	A	1	MCQ	6	Selection process steps	Order of steps after selection test	recall	N			
+2025	main	66/7/1	image	12	A	1	MCQ	12	Importance of consumer protection	Identify incorrect statement on importance of consumer protection for business	conceptual	N			
+2025	main	66/7/1	image	13	A	1	MCQ	10	Stock exchange	Institution assisting and regulating dealing in existing securities	recall	N			
+2025	main	66/7/1	image	14	A	1	AR	3	Features of business environment	Higher life expectancy raises health demand; elements of environment not inter-related	conceptual	N			
+2025	main	66/7/1	image	15	A	1	MCQ	12	Consumer redressal agencies	Time limit for appeal from District Commission to State Commission (fill in days)	recall	N			
+2025	main	66/7/1	image	16	A	1	MCQ	9	Financial leverage	Identify incorrect statement about financial leverage; equity proportion is wrong	conceptual	N			
+2025	main	66/7/1	image	17	A	1	MCQ	9	Capital budgeting factors	Which factor affects capital budgeting decision; investment criteria involved	recall	N			
+2025	main	66/7/1	image	18	A	1	MCQ	12	Consumer responsibilities	CEO skips patch test and ignores instructions for hair colour; responsibility to learn risks and follow instructions	conceptual	N			
+2025	main	66/7/1	image	19	A	1	MCQ	9	Fixed capital factors	Choose combination of factors affecting fixed capital from six listed	recall	N			
+2025	main	66/7/1	image	20	A	1	AR	6	Training and development	Training raises aptitudes and skills; training is job-oriented	conceptual	N			
+2025	main	66/7/1	image	21	B	3	SA	3	Importance of business environment	Three points of importance of business environment	recall	Y	3	Demonetisation	OR: three features of demonetisation
+2025	main	66/7/1	image	22	B	3	SA	4	Features of planning	Planning focuses on objectives; planning is mental exercise	conceptual	Y	4	Types of plans	OR: strategy and policy
+2025	main	66/7/1	image	23	B	3	SA	7	Communication process elements	Late technical head seated near door misses meeting points; identify element and two others	conceptual	N			
+2025	main	66/7/1	image	24	B	3	SA	9	Financial leverage trading on equity	Capital 80 lakh: one half equity half 6 percent debt, other all equity; ROI 10 percent, tax 50 percent; compare EPS	numerical	N			
+2025	main	66/7/1	image	25	C	4	SA	4	Planning process steps	Online grocer plans 10-minute delivery and makes assumptions; identify step and next three	conceptual	N			
+2025	main	66/7/1	image	26	C	4	SA	6	Staffing process steps	College placement cell and engineer's joining and appraisal; four steps of staffing	conceptual	N			
+2025	main	66/7/1	image	27	C	4	SA	7	Non-financial incentives	Organisational climate and employee recognition	conceptual	Y	7	Psychological barriers to communication	OR: two psychological barriers
+2025	main	66/7/1	image	28	C	4	SA	7	Features of motivation	Four features of motivation	recall	Y	7	Importance of directing	OR: four points of importance of directing
+2025	main	66/7/1	image	29	C	4	SA	11	Marketing philosophies	Appliance maker with mass production vs premium maker with features; identify and differentiate on focus, means, ends	conceptual	N			
+2025	main	66/7/1	image	30	C	4	SA	1	Objectives of management	Millet supplier turns profit, expands, employs women; objectives highlighted	conceptual	N			
+2025	main	66/7/1	image	31	D	6	LA	2	Scientific management principles	Science not rule of thumb, harmony not discord, development of each person	conceptual	Y	2	Nature of management principles	OR: universal applicability, cause and effect, general guidelines
+2025	main	66/7/1	image	32	D	6	LA	5	Divisional structure	Baby care firm diversifies into new product lines; choose structure with reason and two benefits each for firm and heads	conceptual	N			
+2025	main	66/7/1	image	33	D	6	LA	9	Working capital factors	Nature of business, inflation, seasonal factors, growth prospects	conceptual	Y	9	Dividend decision factors	OR: stability of dividend, shareholder preference, capital market access, legal constraints
+2025	main	66/7/1	image	34	D	6	LA	11	Marketing mix elements	Concierge service: premium price, app access, magazine ads, word of mouth; quote lines for three elements	conceptual	N			
