@@ -427,6 +427,30 @@ footer{border-top:1px solid var(--line);background:var(--paper2);color:var(--ink
 .ptop{margin:14px 0 4px;font-size:15px}
 /* Links inside module sections: at least 24 px tall to tap (WCAG 2.2 target size); padding on an inline link doesn't move the text. */
 .dd-body a{padding-block:4px}
+/* Home page, Exams page switcher, tool importance (design/SITE-STRUCTURE-PLAN.md) */
+#heroband[hidden]{display:none}
+/* Tuition centres page: three filters in a row, each select full width */
+.ctr-f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0}
+.ctr-f label{font-size:.85rem;font-weight:600}
+.ctr-f select{width:100%;min-height:44px;font-size:16px}
+.parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:16px 0 18px;padding:4px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}
+.part{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;background:none;color:var(--ink);font:600 13px system-ui,sans-serif;min-height:52px;padding:6px 2px;border-radius:10px;cursor:pointer;touch-action:manipulation;min-width:0}
+.part>span[aria-hidden]{font-size:18px;line-height:1}
+@media (min-width:640px){.part{flex-direction:row;justify-content:center;gap:6px;font-size:15px}}
+.part[aria-current=true]{background:var(--ink);color:var(--onink,var(--card))}
+.pbadge{display:inline-block;background:var(--pinkink);color:#fff;border-radius:10px;padding:0 7px;font-size:12px;margin-left:2px}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:12px 0 26px}
+.hcard{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;font:inherit;cursor:pointer;touch-action:manipulation}
+.hcard .hi{font-size:24px;line-height:1}
+.hcard b{font-size:18px}
+.ess{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin:10px 0 14px}
+.ess-card{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border:1.5px solid var(--ctl);border-left:5px solid var(--pink);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none}
+.ess-card span{color:var(--mute);font-size:14px}
+@media (hover:hover) and (pointer:fine){.hcard:hover,.ess-card:hover{border-color:var(--ink)}}
+@media (prefers-reduced-motion:no-preference){.hcard,.ess-card{transition:transform .1s ease-out}.hcard:active,.ess-card:active{transform:scale(.98)}}
+.imp{display:inline-block;font:600 12px system-ui,sans-serif;padding:2px 8px;border-radius:10px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.imp.i1{background:var(--hl);color:var(--onhl,#06222e);border-color:transparent}
+.how{padding-left:22px;line-height:1.7}
 .bgl .glh{font-size:15.5px;margin-top:12px}
 .gtop{border-top:1px solid var(--line);scroll-margin-top:calc((var(--hh,56px) + 8px) / var(--z))}
 .syl .gtop>summary{font-weight:650;padding:8px 0;align-items:center;flex-wrap:wrap;row-gap:2px}
@@ -472,6 +496,8 @@ input,select,textarea,.chip{border-color:#6b7f86;border-color:color-mix(in srgb,
 .ctools{display:flex;flex-wrap:nowrap;gap:6px;align-items:center;margin:0 0 8px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;flex-shrink:0}.ctools::-webkit-scrollbar{display:none}
 .ctools>*{flex:none;white-space:nowrap}
 .cctx{display:inline-flex;align-items:center;gap:6px;font-size:13px;min-height:36px}
+.cmod select{min-height:44px;font-size:16px;max-width:60vw}
+#vmodel-n{display:block;width:100%;font-size:12px}
 .cm .csrc .cact{margin:4px 6px 0 0;min-height:32px}
 .cm .ctag{margin:6px 0 0;font-size:12.5px;color:var(--mute)}
 .cm.care{border-color:var(--o)}.cm.guard{border-color:var(--urg);border-width:2px}
@@ -501,18 +527,16 @@ input,select,textarea,.chip{border-color:#6b7f86;border-color:color-mix(in srgb,
   <button class="tab theme" id="theme" aria-label="Theme: Auto (follows your phone). Tap to change" title="Theme">🌓</button>
   <button class="tab tsize" id="tsize" aria-label="Text size: Normal" title="Text size">Aa</button>
   <nav aria-label="Main">
-    <button class="tab" data-v="exams"><span class="ti" aria-hidden="true">📋</span>Exams</button>
-    <button class="tab" data-v="calendar"><span class="ti" aria-hidden="true">📅</span>Calendar</button>
-    <button class="tab" data-v="alerts"><span class="ti" aria-hidden="true">🔔</span>Alerts<span class="badge" id="badge" hidden></span></button>
-    <button class="tab" data-v="careers"><span class="ti" aria-hidden="true">💼</span>Careers</button>
+    <button class="tab" data-v="home"><span class="ti" aria-hidden="true">🏠</span>Home</button>
+    <button class="tab" data-v="exams"><span class="ti" aria-hidden="true">📋</span>Exams<span class="badge" id="badge" hidden></span></button>
     <button class="tab" data-v="boards"><span class="ti" aria-hidden="true">📚</span>Study</button>
-    <button class="tab" data-v="guide"><span class="ti" aria-hidden="true">🧭</span>Guide</button>
+    <button class="tab" data-v="guide"><span class="ti" aria-hidden="true">🧰</span>Tools</button>
     <button class="tab" data-v="admin" id="admintab" hidden><span class="ti" aria-hidden="true">🛠️</span>Admin</button>
   </nav>
 </div></header>
 <div class="offline" id="offline" hidden>You're offline. Showing the dates saved on this phone.</div>
 
-<section class="band"><div class="wrap hero">
+<section class="band" id="heroband"><div class="wrap hero">
   <div>
     <h1>Every exam after Class 12, and its <span class="hl">next deadline</span></h1>
     <div class="feat" id="feat">
@@ -594,7 +618,7 @@ const byId = Object.fromEntries(E.map(x => [x.id, x]));
 // A real calendar day: 2026-13-45 would roll over to another date, so it doesn't round-trip and is rejected.
 const isDate = v => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && localDate(parse(v)) === v;
 
-const S = { follows: new Set(), seen: new Set(), lastRead: 0, updates: [], view: "exams", q: "", cat: "all", stream: "all", when: "all", onlyMine: false, reminded: {}, feedAt: "", check: {} };
+const S = { follows: new Set(), seen: new Set(), lastRead: 0, updates: [], view: "home", q: "", cat: "all", stream: "all", when: "all", onlyMine: false, reminded: {}, feedAt: "", check: {} };
 const IS_ADMIN = new URLSearchParams(location.search).has("admin");
 
 /* ---------- storage (this phone only) ---------- */
@@ -605,10 +629,14 @@ const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSO
    Contract: design/MODULE-CONTRACT.md. A module registers sections; the app decides where and when they show.
    "boot" modules load after the first paint (exam-sheet and Exams-tab sections); "guide" and "study" modules load
    the first time that tab opens. Review-gated features stay hidden unless their flag is on (?flags=a,b or ea-flags). */
+/* TOOLS_N start: how many tools each tab has (without flags, and per review flag); written by tools/count_tools.mjs */
+const TOOLS_N = {"guide":{"base":60,"gated":{"f135":1,"f102":1,"f150":1,"calm":1,"f129":1,"f126":1,"quiz":1,"planb":5,"f186":1,"f187":1,"f191":1,"f190":1,"f192":1,"f199":1,"f194":1,"f198":1,"photo":1,"f154":1,"money":6,"f118":1,"f127":1,"f128":1,"f125":1,"f116":1,"f115":1,"f117":1,"f120":1,"f121":1,"f149":1,"f139":1,"f122":1,"f123":1,"f176":1,"f195":1,"f130":1,"f131":1,"f179":1,"f137":1,"f133":1,"f132":1,"f134":1,"f138":1,"f184":1,"f141":1,"f144":1,"f145":1,"f124":1,"f148":1,"f177":1,"f175":1,"f178":1}},"study":{"base":14,"gated":{"f142":1,"f113":1,"f151":1,"mock":1,"predictor":2,"f112":1,"teach":1}}};
+/* TOOLS_N end */
 const MODS = { boot: ["mods/kit.js", "mods/facts-data.js", "mods/apply.js", "mods/exam-tools.js", "mods/paths-guide.js", "mods/today.js", "mods/examday.js"],
   guide: ["mods/eligibility.js", "mods/calm.js", "mods/docs.js", "mods/paths.js", "mods/careers-extras.js", "mods/college.js", "mods/photo.js", "mods/guide-boards.js", "mods/money.js", "mods/myforms.js", "mods/scamcheck.js", "mods/fakeuni-data.js", "mods/safety.js", "mods/wellbeing.js", "mods/rights.js", "mods/access-support.js", "mods/admission.js", "mods/score.js", "mods/parents.js", "mods/school.js"],
-  study: ["mods/planner.js", "mods/practice.js", "mods/mock.js", "mods/cards.js", "mods/predictor.js", "mods/attempts.js"] };
-const DDR = { examsTop: [], study: [], guide: [], sheet: [] }, DDON = {}, DDL = {}, DDSTR = { hi: {} };
+  study: ["mods/planner.js", "mods/practice.js", "mods/mock.js", "mods/cards.js", "mods/predictor.js", "mods/attempts.js", "mods/teach.js"],
+  centres: ["mods/centres.js"] }; // the Tuition centres page (#centres), behind the "centres" review flag
+const DDR = { examsTop: [], study: [], guide: [], sheet: [], centres: [] }, DDON = {}, DDL = {}, DDSTR = { hi: {} };
 const DDQ = new URLSearchParams(location.search).get("flags");
 if (DDQ !== null) LS.set("ea-flags", DDQ.split(",").map(f => f.trim()).filter(f => /^[a-z0-9-]{1,30}$/.test(f)));
 const ddFlags = new Set(LS.get("ea-flags", []));
@@ -657,21 +685,76 @@ function ddArea(where) {
       : `<details class="dd-sec" data-dd-sec="${esc(d.id)}"${S.sub === d.id ? " open" : ""}><summary><h2 class="sec">${esc(d.title)}</h2></summary><div class="dd-body">${body}</div></details>`;
   }).join("")}</div>`;
 }
+/* ---------- Home page, the Exams page switcher, and tool importance (design/SITE-STRUCTURE-PLAN.md) ---------- */
+const EXAM_PARTS = [["exams", "📋", "All exams"], ["calendar", "📅", "Calendar"], ["alerts", "🔔", "Alerts"], ["careers", "💼", "Careers"]];
+function examParts() {
+  const n = alerts().filter(a => a.unread).length;
+  return `<nav class="parts" aria-label="Exams page${n ? `, ${n} new alerts` : ""}">${EXAM_PARTS.map(([v, i, t]) => `<button class="part" data-v="${v}" aria-current="${S.view === v}"><span aria-hidden="true">${i}</span><span>${t}${v === "alerts" && n ? ` <span class="pbadge">${n}</span>` : ""}</span></button>`).join("")}</nav>`;
+}
+// Tools every Class 12 student should use, most urgent first: shown on Home and at the top of Tools.
+// [section id, icon, title, why it matters, review flag it needs ("" = none)]
+const ESSENTIAL = [
+  ["elig", "✅", "Which exams can I take?", "Check you're eligible before you pay any form fee.", ""],
+  ["ap-mistakes", "📝", "Form mistakes to avoid", "Small slips get forms rejected. Check these before you submit.", ""],
+  ["docs-checklist", "📂", "Documents checklist", "Certificates can take weeks. Start them before forms open.", ""],
+  ["examday-kit", "🎒", "Exam-day kit", "What to carry, what's banned, and when to reach the centre.", ""],
+  ["money-finder", "💰", "Scholarship finder", "Money you may qualify for, with the official portal for each.", "money"],
+  ["adm-rounds", "⏰", "Spot and stray rounds", "Late counselling rounds are short and easy to miss.", ""],
+  ["gb-results", "📄", "Results and DigiLocker", "Get your marksheet in time for admissions.", ""],
+  ["scam-check", "🕵️", "Is this a scam?", "Check calls and messages that promise seats or leaked papers.", "f120"],
+];
+const essentialList = () => ESSENTIAL.filter(e => !e[4] || ddFlags.has(e[4]));
+const GOOD_TO_KNOW = /^(college-|parents-|school-|share-|careers-|pg-(abroad|moving|integrated|lesser|distance)|paths-(outlook|creative)|money-diary)/;
+const tierOf = id => ESSENTIAL.some(e => e[0] === id) ? 1 : GOOD_TO_KNOW.test(id) ? 3 : 2;
+const TIER_LABEL = { 1: "★ Essential", 2: "Useful", 3: "Good to know" };
+// How many tools a tab offers with the review flags that are on (TOOLS_N is counted by tools/count_tools.mjs).
+const toolCount = w => { const c = TOOLS_N[w]; return c ? c.base + Object.entries(c.gated).reduce((a, [f, n]) => a + (ddFlags.has(f) ? n : 0), 0) : 0; };
+const essCard = ([id, icon, t, why]) => `<a class="ess-card" href="#guide/${id}"><b><span aria-hidden="true">${icon}</span> ${esc(t)}</b><span>${esc(why)}</span></a>`;
+function viewHome() {
+  const n = alerts().filter(a => a.unread).length, f = S.follows.size, tools = toolCount("guide"), study = toolCount("study");
+  const card = (v, icon, title, sub) => `<button class="hcard" data-v="${v}"><span class="hi" aria-hidden="true">${icon}</span><b>${title}</b><span class="meta">${sub}</span></button>`;
+  return `<h2 class="sec">What's on Deadline Dost</h2>
+    <div class="hgrid">
+      ${card("exams", "📋", `${E.length} exams`, "Dates, forms and eligibility. Follow the ones you're taking.")}
+      ${card("guide", "🧰", `${tools} tools`, "Forms, documents, results, counselling and money.")}
+      ${card("boards", "📚", `${study} study tools`, "Planner, practice by chapter, flashcards and past papers.")}
+      ${card("calendar", "📅", "Calendar", f ? `Deadlines for your ${f} followed exam${f === 1 ? "" : "s"}, month by month.` : "Every deadline, month by month.")}
+      ${card("alerts", "🔔", n ? `Alerts · ${n} new` : "Alerts", "New dates for the exams you follow, and reminders.")}
+      ${card("careers", "💼", "Careers and pay", "What each exam leads to, with official pay figures.")}
+      ${ddFlags.has("centres") ? card("centres", "🏫", "Tuition centres", "Free videos, notes and practice questions from coaching centres.") : ""}
+    </div>
+    <h2 class="sec">Start with these tools</h2>
+    <div class="ess">${essentialList().slice(0, 6).map(essCard).join("")}</div>
+    <p><button class="btn" data-v="guide">See all ${tools} tools</button></p>
+    <h2 class="sec">How it works</h2>
+    <ol class="how"><li><b>Follow</b> the exams you're taking.</li><li><b>Get alerts</b> when new dates are out, and reminders before forms close.</li><li><b>Add deadlines</b> to your phone's calendar so you never miss one.</li></ol>`;
+}
+// Tuition centres: a page of its own. The module (mods/centres.js) draws the whole page; shown only with the "centres" flag.
+function viewCentres() {
+  ddNeed("centres");
+  const list = DDR.centres.filter(ddVisible);
+  if (!list.length) return `<h2 class="sec">🏫 Tuition centres</h2>` + (ddGroup.centres === "failed" ? `<div class="empty"><p>Couldn't load this page right now. Check your internet and open it again.</p></div>` : `<div class="empty"><p>Loading…</p></div>`);
+  return list.map(d => `<section class="dd-page" data-dd-sec="${esc(d.id)}"><h2 class="sec">${esc(d.title)}</h2><div class="dd-body">${ddSafe(d.html, { where: "centres" })}</div></section>`).join("");
+}
 function viewGuide() {
   ddNeed("guide");
   const list = DDR.guide.filter(ddVisible);
-  const head = `<h2 class="sec">🧭 ${esc(ddT("guide.title", "Guide"))}</h2>
-    <p class="meta">${esc(ddT("guide.intro", "Short guides for forms, documents, results, counselling and money. Every fact links to its official source; check the official notice before you act."))}</p>`;
-  if (!list.length) return head + (ddGroup.guide === "failed" ? `<div class="empty"><p>Couldn't load the guides right now. Check your internet and open this tab again.</p></div>` : `<div class="empty"><p>Loading…</p></div>`);
+  const head = `<h2 class="sec">🧰 ${esc(ddT("tools.title", "Tools"))} <span class="meta">· ${toolCount("guide")}</span></h2>
+    <p class="meta">${esc(ddT("tools.intro", "Every tool for forms, documents, results, counselling and money, most important first. Every fact links to its official source; check the official notice before you act."))}</p>`;
+  if (!list.length) return head + (ddGroup.guide === "failed" ? `<div class="empty"><p>Couldn't load the tools right now. Check your internet and open this tab again.</p></div>` : `<div class="empty"><p>Loading…</p></div>`);
   const groups = [...new Set(list.map(d => d.group || "More"))];
   // Same order for the index chips and the sections: group by group; a section with nothing to show gets no chip.
   const shown = groups.map(g => [g, list.filter(d => (d.group || "More") === g).map(d => [d, ddSafe(d.html, { where: "guide" })]).filter(([, b]) => b)]).filter(([, r]) => r.length);
+  const have = new Set(shown.flatMap(([, r]) => r.map(([d]) => d.id)));
+  const ess = essentialList().filter(e => have.has(e[0]));
+  const start = ess.length ? `<h3 class="dd-grp">★ Start here: the most important tools</h3><div class="ess">${ess.map(essCard).join("")}</div>
+    <p class="meta">Each tool is tagged <span class="imp i1">★ Essential</span> <span class="imp i2">Useful</span> or <span class="imp i3">Good to know</span>.</p>` : "";
   const idx = `<div class="chips2 dd-idx">${shown.flatMap(([, r]) => r).map(([d]) => `<a class="chip" href="#guide/${esc(d.id)}">${esc(d.title)}</a>`).join("")}</div>`;
-  return head + idx + shown.map(([g, r]) => `<h3 class="dd-grp">${esc(g)}</h3>` + r.map(([d, body]) =>
-    `<details class="dd-sec" data-dd-sec="${esc(d.id)}" id="g-${esc(d.id)}"${S.sub === d.id ? " open" : ""}><summary><h2 class="sec">${esc(d.title)}</h2></summary><div class="dd-body">${body}</div></details>`).join("")).join("");
+  return head + start + `<h3 class="dd-grp">All tools</h3>` + idx + shown.map(([g, r]) => `<h3 class="dd-grp">${esc(g)}</h3>` + r.map(([d, body]) => { const t = tierOf(d.id);
+    return `<details class="dd-sec" data-dd-sec="${esc(d.id)}" id="g-${esc(d.id)}"${S.sub === d.id ? " open" : ""}><summary><h2 class="sec">${esc(d.title)}</h2> <span class="imp i${t}">${TIER_LABEL[t]}</span></summary><div class="dd-body">${body}</div></details>`; }).join("")).join("");
 }
 function ddAfterView() {
-  const where = S.view === "guide" ? "guide" : S.view === "boards" ? "study" : S.view === "exams" ? "examsTop" : "";
+  const where = S.view === "guide" ? "guide" : S.view === "boards" ? "study" : S.view === "exams" ? "examsTop" : S.view === "centres" ? "centres" : "";
   if (!where) return;
   for (const d of DDR[where].filter(ddVisible)) {
     const root = document.querySelector(`#view [data-dd-sec="${d.id}"] .dd-body, #view [data-dd-id="${d.id}"]`);
@@ -1008,15 +1091,17 @@ function fillKeys() {
     .map(([k, l]) => `<option value="${esc(k)}">${esc(l)}</option>`).join("");
 }
 function render() {
-  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-current", t.dataset.v === S.view));
+  const page = EXAM_PARTS.some(([v]) => v === S.view) ? "exams" : S.view;
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-current", t.dataset.v === page));
+  $("#heroband").hidden = S.view !== "home"; // Talk to Dost and the next deadline live on Home only
   $("#admintab").hidden = !IS_ADMIN;
   if (S.view === "admin" && !ADMIN.started) { ADMIN.list = S.updates.map(u => ({...u})); ADMIN.base = ADMIN.list.length; ADMIN.started = true; }
-  $("#view").innerHTML = (S.view === "admin" ? "" : urgentBanner()) + (S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "careers" ? viewCareers() : S.view === "boards" ? viewBoards() + ddArea("study") : S.view === "guide" ? viewGuide() : S.view === "admin" && IS_ADMIN ? viewAdmin() : ddArea("examsTop") + viewExams());
+  $("#view").innerHTML = (S.view === "admin" ? "" : urgentBanner()) + (page === "exams" ? examParts() : "") + (S.view === "home" ? viewHome() : S.view === "calendar" ? viewCalendar() : S.view === "alerts" ? viewAlerts() : S.view === "careers" ? viewCareers() : S.view === "boards" ? viewBoards() + ddArea("study") : S.view === "guide" ? viewGuide() : S.view === "centres" ? viewCentres() : S.view === "admin" && IS_ADMIN ? viewAdmin() : ddArea("examsTop") + viewExams());
   ddAfterView();
   if ($("#cat")) $("#cat").value = S.cat;
   if (S.view === "admin" && IS_ADMIN) fillKeys();
   renderTicket();
-  const n = alerts().filter(a => a.unread).length, b = $("#badge"); b.hidden = !n; b.textContent = n;
+  const n = alerts().filter(a => a.unread).length, b = $("#badge"); b.hidden = !n; b.textContent = n; b.setAttribute("aria-label", n + " new alerts");
   if ("setAppBadge" in navigator) (n ? navigator.setAppBadge(n) : navigator.clearAppBadge()).catch(() => {});
   setupButtons();
   motion();
@@ -1225,7 +1310,8 @@ function viewBoards() {
       ? `<button class="chip" data-bsub="${id}" aria-pressed="${BRD.sub === id}">${esc(n)}</button>`
       : `<button class="chip" disabled aria-disabled="true" title="Coming soon">${esc(n)} <small>soon</small></button>`).join("")}</div>`;
   const head = `<h2 class="sec">📚 Class 12 board papers</h2>
-    <p class="meta">Past CBSE board papers, sorted by chapter, so you can see where the marks really come from.</p>${chips}`;
+    <p class="meta">Past CBSE board papers, sorted by chapter, so you can see where the marks really come from.</p>${chips}`
+    + (ddFlags.has("centres") ? `<p><button class="btn" data-v="centres">🏫 Tuition centres: free videos, notes and practice</button></p>` : "");
   const id = BRD.sub, B = self.BOARDS && self.BOARDS[id];
   // Topic explanations load next to the board data; after a failure, asked for again only after a minute.
   if (!gOf(id) && !gFailedNow(id) && !GD.loading[id]) loadGuide(id).then(() => gArrived(id), () => {});
@@ -1299,9 +1385,9 @@ const DISTRESS = /suicid|kill myself|killing myself|end my life|end it all|take 
 const SAFE_REPLY = "I'm really sorry you're feeling this way. You don't have to handle it alone. Please talk to someone right now: call Tele-MANAS on 14416 (free, 24×7, many Indian languages), or 112 if you are in danger. A parent, teacher or friend you trust can help too. Exams matter, but you matter much more. 💙";
 const CHAT_CHIPS = ["Which exams can I take after PCB?", "NEET or AIIMS Nursing: which is better for me?", "Government jobs after 12th", "IIT vs NIT: pay after B.Tech", "Agniveer kya hai? Salary kitni?", "कौन सा exam सबसे पहले है?"];
 const CHAT_ERR = {
-  resting: "The counsellor is resting for today (the free limit is used up). Try again tomorrow, or browse the Careers tab.",
+  resting: "The counsellor is resting for today (the free limit is used up). Try again tomorrow, or browse Careers on the Exams page.",
   limit: "You've asked a lot today. Please try again tomorrow.",
-  off: "The counsellor isn't switched on yet. Meanwhile, the Careers tab has pay and paths for every exam.",
+  off: "The counsellor isn't switched on yet. Meanwhile, Careers on the Exams page has pay and paths for every exam.",
   long: "That message is too long. Please keep it under 500 characters.",
   busy: "The counsellor is busy right now. Please try again in a minute.",
 };
@@ -1322,12 +1408,31 @@ function chatText(m) {
 }
 
 /* ---------- Talk to Dost extras D1–D20 (design/DOST-FEATURES-PLAN.md). Everything here runs on the phone. ---------- */
-const DOST = { saved: [], lang: "auto", ctx: LS.get("ea-chatctx", true) !== false, showSaved: false };
+const DOST = { saved: [], lang: "auto", ctx: LS.get("ea-chatctx", true) !== false, showSaved: false,
+  model: /^[a-z0-9-]{1,20}$/.test(String(LS.get("ea-model", "auto"))) ? LS.get("ea-model", "auto") : "auto", models: null };
+// Models the student can pick, as listed by GET /api/chat (only those switched on). Asked once per page load.
+let modelsAsked = false;
+function loadModels() {
+  if (modelsAsked || !navigator.onLine) return; modelsAsked = true;
+  fetch("/api/chat").then(r => r.ok ? r.json() : null).then(j => {
+    const ok = m => m && /^[a-z0-9-]{1,20}$/.test(m.id) && typeof m.label === "string";
+    const list = (j && Array.isArray(j.models) ? j.models : []).filter(ok).slice(0, 12).map(m => ({ id: m.id, label: m.label.slice(0, 40), note: String(m.note || "").slice(0, 90) }));
+    DOST.models = list;
+    if (list.length && !list.some(m => m.id === DOST.model)) DOST.model = list[0].id;
+    if ($("#chatov").classList.contains("show")) drawTools();
+    if (!TALK.on && $("#vbox").querySelector("[data-vstart]")) voiceOffer(); // Talk to Dost start screen: add its picker
+  }).catch(() => { modelsAsked = false; });
+}
+const modelLabel = id => ((DOST.models || []).find(m => m.id === id) || {}).label || "Default";
+// The picker: shown only when more than one model is switched on. Same choice for typed questions and Talk to Dost.
+const modelSelect = (id, cls, note) => DOST.models && DOST.models.length > 1 ? `<label class="${cls}">Model <select id="${id}"${note ? ` aria-describedby="${id}-n"` : ""}>${DOST.models.map(m =>
+  `<option value="${esc(m.id)}"${m.id === DOST.model ? " selected" : ""}>${esc(m.label)}</option>`).join("")}</select></label>${note ? `<span class="meta" id="${id}-n">${esc(((DOST.models.find(m => m.id === DOST.model)) || {}).note || "")}</span>` : ""}` : "";
 { const s = LS.get("ea-chatsaved", []); DOST.saved = (Array.isArray(s) ? s : []).filter(v => v && typeof v.a === "string" && typeof v.q === "string").slice(-20);
   const l = LS.get("ea-chatlang", "auto"); DOST.lang = ["auto", "en", "hi", "hing"].includes(l) ? l : "auto"; }
 const D_LANG = { auto: "Reply: Auto", en: "Reply: English", hi: "Reply: हिंदी", hing: "Reply: Hinglish" };
-// D20: personal details never go to the AI provider.
-const PII = [[/[\w.+-]+@[\w-]+\.[a-z]{2,}/i, "an email address"], [/(?:\+?91[\s-]?)?\b[6-9]\d{9}\b/, "a phone number"], [/\b\d{4}[\s-]?\d{4}[\s-]?\d{4}\b/, "an ID number (like Aadhaar)"]];
+// D20: personal details never go to the AI provider. Mobile numbers also when written with spaces or hyphens
+// (98765 43210, 98765-43210, 987 654 3210) or with +91 / 0 in front.
+const PII = [[/[\w.+-]+@[\w-]+\.[a-z]{2,}/i, "an email address"], [/(?:^|\D)(?:\+?91[\s-]?|0)?[6-9](?:[\s-]?\d){9}(?!\d)/, "a phone number"], [/\b\d{4}[\s-]?\d{4}[\s-]?\d{4}\b/, "an ID number (like Aadhaar)"]];
 const piiOf = t => (PII.find(([re]) => re.test(t)) || [])[1] || "";
 // D19 (flag "scam", needs fraud review): buying "leaked" papers or paid "guaranteed" seats.
 const SCAM = /(leak|leaked|लीक)[^.?!]{0,30}(paper|question|पेपर)|(paper|पेपर)[^.?!]{0,20}(leak|लीक)|\b(buy|kharid\w*|purchase)\b[^.?!]{0,25}\b(paper|seat)|\bseat\b[^.?!]{0,30}\b(guarantee\w*|pakki|confirm\w*)\b[^.?!]{0,30}\b(pay|money|lakh|paise|rupees?|₹)|management (quota|seat)[^.?!]{0,30}\b(agent|pay|lakh|money)/i;
@@ -1378,6 +1483,7 @@ function msgHtml(m, i, last) {
   const plain = !m.sys && !m.safety && !m.care && !m.guard;
   let h = chatText(m) + (plain ? chatSrc(m) : "");
   if (m.local) h += `<p class="ctag">📋 From the app's own data, no AI. This didn't use a question.</p>`;
+  if (plain && typeof m.via === "string" && m.via) h += `<p class="ctag">${esc(m.via.slice(0, 120))}</p>`;
   const acts = [];
   if (TTS && !m.sys) acts.push(`<button type="button" class="btn say" data-say="${i}" aria-pressed="${SPK.say === i}">${SPK.say === i ? "⏹ Stop" : "🔊 Read aloud"}</button>`);
   if (plain) acts.push(`<button type="button" class="btn cact" data-cshare="${i}">↗ Share</button>`,
@@ -1395,7 +1501,7 @@ function msgHtml(m, i, last) {
 }
 function drawTools() {
   const rate = { 0.8: "Slow", 1: "Normal", 1.2: "Fast" }[SPK.rate] || "Normal";
-  $("#ctools").innerHTML = `<button type="button" class="btn cact" id="clangr">${D_LANG[DOST.lang]}</button>
+  $("#ctools").innerHTML = `${modelSelect("cmodel", "cctx cmod")}<button type="button" class="btn cact" id="clangr">${D_LANG[DOST.lang]}</button>
     <label class="cctx"><input type="checkbox" id="cctx"${DOST.ctx ? " checked" : ""}> Use my followed exams</label>
     <button type="button" class="btn cact" id="csaved" aria-pressed="${DOST.showSaved}">📌 Saved (${DOST.saved.length})</button>
     <button type="button" class="btn cact" id="cnew">New chat</button>
@@ -1440,17 +1546,21 @@ async function sendChat(text, opt = {}) {
   const local = opt.ai ? "" : localAnswer(text); // D11
   if (local) { CHAT.msgs.push({ role: "user", content: text }, { role: "assistant", content: local, local: true, q: text }); saveChat(); return drawChat(); }
   if (!navigator.onLine) { chatSys("You're offline. The counsellor needs internet. Exam dates and careers info still work.", text); return drawChat(); }
-  if (chatLeft() <= 0) { chatSys("You've used today's questions on this phone. Come back tomorrow, or browse the Careers tab.", text); return drawChat(); }
+  if (chatLeft() <= 0) { chatSys("You've used today's questions on this phone. Come back tomorrow, or browse Careers on the Exams page.", text); return drawChat(); }
   CHAT.msgs.push({ role: "user", content: text }); CHAT.busy = true; drawChat();
   try {
     // Only real conversation goes to the AI: not system notes, guard or care cards. Local answers go as context.
     const history = CHAT.msgs.filter(m => !m.sys && !m.guard && !m.care).slice(-6).map(({ role, content }) => ({ role, content }));
-    const extra = {}; // D7 reply language; D12 ids of followed exams only (no personal data)
+    const extra = opt.voice ? { mode: "voice" } : {}; // spoken answers: no links; D7 reply language; D12 ids of followed exams only (no personal data)
     if (DOST.lang !== "auto") extra.lang = DOST.lang;
+    if (DOST.model !== "auto" && (DOST.models || []).some(m => m.id === DOST.model)) extra.model = DOST.model; // picked model (id only)
     if (DOST.ctx && S.follows.size) extra.mine = [...S.follows].filter(id => byId[id]).slice(0, 5);
     const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: history, exam: CHAT.exam, ...extra }) });
     const j = await r.json().catch(() => ({}));
-    if (j.reply) { if (!j.safety) chatUse(); CHAT.msgs.push({ role: "assistant", content: String(j.reply), safety: !!j.safety });
+    // Which model answered: shown when the student picked one, or when the picked one didn't answer in time.
+    const via = j.reply && !j.safety && typeof j.used === "string" && (extra.model || j.fell)
+      ? (j.fell ? `${modelLabel(extra.model)} didn't answer in time, so ${j.used.slice(0, 40)} answered.` : `Answered by ${j.used.slice(0, 40)}`) : "";
+    if (j.reply) { if (!j.safety) chatUse(); CHAT.msgs.push({ role: "assistant", content: String(j.reply), safety: !!j.safety, ...(via ? { via } : {}) });
       if (!j.safety && ddFlags.has("calm") && STRESS.test(text)) CHAT.msgs.push({ role: "assistant", content: CARE, care: true }); } // D18
     else { CHAT.msgs.pop(); chatSys(CHAT_ERR[j.error] || CHAT_ERR.busy, text); }
   } catch { CHAT.msgs.pop(); chatSys("Couldn't reach the counsellor. Check your internet and try again.", text); }
@@ -1458,6 +1568,7 @@ async function sendChat(text, opt = {}) {
 }
 function openChat(exam, fromRoute, fromSheet) {
   CHAT.exam = byId[exam] ? exam : "";
+  loadModels();
   if (!fromRoute && location.hash !== "#chat") { history.pushState(null, "", location.pathname + location.search + "#chat"); CHAT.pushed = true; }
   if (!$("#chatov").classList.contains("show")) { // remember the opener, to put focus back on close
     const o = document.activeElement;
@@ -1494,7 +1605,16 @@ addEventListener("offline", () => $("#chatov").classList.contains("show") && dra
 // D15: length counter near the 500-character limit.
 function countInput() { const n = $("#cin").value.length, c = $("#ccount"); c.hidden = n < 400; c.textContent = n >= 400 ? `${n} / 500 characters` : ""; }
 $("#cin").addEventListener("input", countInput);
-$("#chatov").addEventListener("change", ev => { if (ev.target.id === "cctx") { DOST.ctx = ev.target.checked; LS.set("ea-chatctx", DOST.ctx); } }); // D12
+$("#chatov").addEventListener("change", ev => {
+  if (ev.target.id === "cctx") { DOST.ctx = ev.target.checked; LS.set("ea-chatctx", DOST.ctx); } // D12
+  if (ev.target.id === "cmodel" || ev.target.id === "vmodel") {
+    const v = ev.target.value; if (!(DOST.models || []).some(m => m.id === v)) return;
+    DOST.model = v; LS.set("ea-model", v); const id = ev.target.id;
+    drawTools(); if (id === "vmodel" && !$("#vbox").hidden && !TALK.on) voiceOffer();
+    const el = document.getElementById(id); if (el) el.focus({ preventScroll: true });
+    toast(`Dost will answer with: ${modelLabel(v)}`);
+  }
+});
 // Chat extras: answer actions and the tools row. Focus goes back to the same control after a redraw.
 document.addEventListener("click", async ev => {
   const b = ev.target.closest && ev.target.closest("#chatov button");
@@ -1582,9 +1702,23 @@ function micStart() {
   vStat(first ? "Your browser turns your voice into text (in Chrome, Google does this). Deadline Dost doesn't record it. " + V_LISTEN : V_LISTEN);
   if (first) LS.set("ea-vnote", true);
 }
-// Plain text for speaking: exam links read as their names; no markdown, bullets or web addresses.
-const sayText = s => String(s).replace(/\[([^\]\n]{1,80})\]\(#exam\/[a-z0-9]+\)/g, "$1").replace(/https?:\/\/\S+/g, "")
-  .replace(/^\s*[-*•]\s+/gm, "").replace(/[*_`#>]/g, "").replace(/\s*\n+\s*/g, ". ").replace(/(\.\s*){2,}/g, ". ").trim();
+// Plain text for speaking, so the voice sounds like a person: exam links read as their names; no markdown, bullets,
+// web addresses or emojis; symbols and short forms said in words ("~" → "about", "B.Tech" → "B Tech", "e.g." → "for example").
+const SAY_WORDS = [[/24\s*[×x]\s*7/gi, "24 hours a day, 7 days a week"], [/\be\.g\.,?/gi, "for example"], [/\bi\.e\.,?/gi, "that is"],
+  [/\betc\./gi, "and so on"], [/(?:₹|\bRs\.?)\s*([\d,.]*\d(?:\s*(?:lakh|crore|k)\b)?)/gi, "$1 rupees"],
+  [/~\s*([\d,.]*\d[^\s,.;]*(?:\s+rupees)?)(?:\s*(?:approx\.?|approximately))?/gi, "about $1"], [/([\d,.]*\d(?:\s+rupees)?)\s*approx(?:\.|imately)?/gi, "about $1"],
+  [/\bapprox\.?/gi, "about"], [/~\s*/g, "about "], [/\s*&\s*/g, " and "], [/\s*[→⇒]\s*/g, ", then "], [/\bvs\.?(?=\s)/gi, "versus"],
+  [/(\p{L})\s*\/\s*(?=\p{L})/gu, "$1 or "], [/\b(\p{L}{1,3})\.(?=\p{L})/gu, "$1 "], [/\b(14416|112|1098|1930)\b/g, d => d.split("").join(" ")],
+  [/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}\uFE0F\u200D\u20E3]/gu, ""], [/[•…|]/g, ". "], [/\s*[—–]\s*/g, ", "], [/\s*[()]\s*/g, ", "]];
+const SAY_HI = [[/\babout\b/g, "लगभग"], [/\brupees\b/g, "रुपये"], [/\bfor example\b/g, "जैसे"], [/\band so on\b/g, "वगैरह"]];
+const sayText = s => {
+  let t = String(s).replace(/\[([^\]\n]{1,80})\]\(#exam\/[a-z0-9]+\)/g, "$1").replace(/\b(?:see|visit|on|at)?\s*https?:\/\/\S+/gi, "")
+    .replace(/^\s*[-*•]\s+/gm, "").replace(/[*_`#>]/g, "");
+  t = SAY_WORDS.reduce((x, [re, w]) => x.replace(re, w), t);
+  if (/[\u0900-\u097F]/.test(t)) t = SAY_HI.reduce((x, [re, w]) => x.replace(re, w), t);
+  return t.replace(/\s*\n+\s*/g, ". ").replace(/\s*,\s*(?=[,.!?।:]|$)/g, "").replace(/^[\s,.]+/, "")
+    .replace(/([.!?।])\s*[.,]+/g, "$1").replace(/\s+([.!?।])/g, "$1").replace(/[ \t]{2,}/g, " ").trim();
+};
 function pickVoice(lang) {
   const vs = speechSynthesis.getVoices() || [], norm = v => String(v.lang || "").replace("_", "-").toLowerCase();
   return vs.find(v => norm(v) === lang.toLowerCase()) || vs.find(v => norm(v).startsWith(lang.slice(0, 2))) || null;
@@ -1637,6 +1771,7 @@ const talkStat = (t, live) => voiceShow(`<p>${t}</p>${live ? `<p class="meta">${
 function voiceOffer() {
   voiceShow(`<p><b>🎙 Talk to Dost by voice: free</b></p>
     <p class="meta">You talk to an AI in your browser, not a human counsellor. Ask a question, Dost answers out loud, then listens for your next one. Your browser turns your voice into text (in Chrome, Google does this); Deadline Dost doesn't record it. Please don't say your name, phone number or marks. AI answers can be wrong: check the official site before deciding.</p>
+    ${modelSelect("vmodel", "cctx cmod", true)}
     <div class="vrow"><button class="btn pri" data-vstart="1">Start talking</button><button class="btn" data-vclose="1">Cancel</button></div>`);
 }
 function talkStop(msg) {
@@ -1650,7 +1785,7 @@ function talkStop(msg) {
 function talkStart() {
   if (!SR || !TTS) return;
   if (!navigator.onLine) return talkStop("Voice chat needs internet. You can type instead.");
-  if (chatLeft() <= 0) return talkStop("You've used today's questions on this phone. Come back tomorrow, or browse the Careers tab.");
+  if (chatLeft() <= 0) return talkStop("You've used today's questions on this phone. Come back tomorrow, or browse Careers on the Exams page.");
   micStop(); stopSay(); vStat("");
   // Some phones only allow speech after a tap: a silent line now, while we still have the tap.
   try { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; speechSynthesis.speak(u); } catch {}
@@ -1683,7 +1818,7 @@ function talkListen() {
     if (!text) return talkStop("Didn't hear anything, so voice chat stopped. Tap 🎙 to talk again.");
     talkStat("💭 Dost is thinking…", text);
     const n = CHAT.msgs.length;
-    await sendChat(text);
+    await sendChat(text, { voice: true });
     if (TALK.tok !== tok || !TALK.on) return;
     let i = CHAT.msgs.length - 1; if (CHAT.msgs[i]?.care && i > n) i--; // read the answer, not the care card after it
     const m = CHAT.msgs[i];
@@ -1938,6 +2073,12 @@ function openExam(id, fromRoute, car) {
     <div class="bar"><button class="btn ${f ? "on" : "pri"}" data-follow="${x.id}">${f ? "★ Following" : "☆ Follow for alerts"}</button><button class="btn" data-share="${x.id}">Share</button><button class="btn" data-ics="${x.id}">📅 Add to calendar</button><button class="btn" id="close">Close</button></div>`;
   if (keep && keep.dds) keep.dds.forEach(id => { const d = $("#sheet").querySelector(`details.dd-s[data-dd-sec="${id}"]`); if (d) d.open = true; });
   ddAfterSheet(x);
+  // "Subscribe in your calendar" is in mods/school.js (a Tools module): load just that file once, then redraw this sheet.
+  // Offline, sw.js may answer with index.html instead: then forget the load, so the Tools tab tries the real file later.
+  if (ddGroup.boot && ddGroup.boot !== "loading" && !DDL["mods/school.js"]) ddLoad("mods/school.js").then(() => {
+    if (!DDR.sheet.some(d => d.id === "school-sub")) { DDL["mods/school.js"] = null; return; }
+    if (shownExam === id && $("#ov").classList.contains("show") && !hideT) openExam(id, true);
+  }, () => {});
   if (!self.CUTOFFS) loadCutoffs().then(() => fillCut(id)).catch(() => {}); // no cut-offs offline: the section just stays hidden
   // A close animation may still be running: cancel it so the sheet stays open.
   if (hideT) { clearTimeout(hideT); hideT = 0; const ov = $("#ov"), sh = $("#sheet"); ov.classList.remove("show"); sh.style.transition = sh.style.transform = ov.style.transition = ov.style.backgroundColor = ""; }
@@ -2063,7 +2204,9 @@ function applySize(i, announce) {
   const [l, z] = SIZES[i] || SIZES[0]; document.documentElement.style.setProperty("--z", z);
   $("#tsize").setAttribute("aria-label", `Text size: ${l}`); if (announce) toast(`Text size: ${l}`);
 }
-function go(v) { const [v0, sub = ""] = String(v || "").split("/"); S.view = ["exams","calendar","alerts","careers","boards","guide"].includes(v0) || (v0 === "admin" && IS_ADMIN) ? v0 : "exams"; S.sub = S.view === v0 && /^[a-z0-9-]{1,40}$/.test(sub) ? sub : ""; const h = S.view + (S.sub ? "/" + S.sub : ""); if (location.hash.slice(1) !== h) history.replaceState(null, "", location.pathname + location.search + "#" + h); render(); }
+// Pages: Home; Exams (with its parts Calendar, Alerts, Careers); Study (route "boards"); Tools (route "guide"). #tools and #study are aliases.
+const VIEW_ALIAS = { tools: "guide", study: "boards", tuition: "centres", "": "home" };
+function go(v) { let [v0, sub = ""] = String(v || "").split("/"); v0 = VIEW_ALIAS[v0] ?? v0; S.view = ["home","exams","calendar","alerts","careers","boards","guide"].includes(v0) || (v0 === "centres" && ddFlags.has("centres")) || (v0 === "admin" && IS_ADMIN) ? v0 : "home"; S.sub = S.view === v0 && /^[a-z0-9-]{1,40}$/.test(sub) ? sub : ""; const h = S.view + (S.sub ? "/" + S.sub : ""); if (location.hash.slice(1) !== h) history.replaceState(null, "", location.pathname + location.search + "#" + h); render(); }
 
 /* ---------- install & notification buttons ---------- */
 let installEvt = null;
@@ -2139,7 +2282,7 @@ document.addEventListener("click", async ev => {
   if (b.id === "refresh") { toast("Checking for new dates…"); return loadFeed(false); }
   if (b.id === "install" && installEvt) { const ev = installEvt; installEvt = null; ev.prompt(); setupButtons(); await ev.userChoice.catch(() => null); return; } // the prompt can be shown only once per event
   if (b.id === "notif") {
-    try { const p = await Notification.requestPermission(); toast(p === "granted" ? "Notifications are on." : "Notifications are off. You can still see alerts in the Alerts tab."); if (p === "granted") showNote("Notifications are on", "You'll be alerted when dates are announced for exams you follow.", "welcome"); }
+    try { const p = await Notification.requestPermission(); toast(p === "granted" ? "Notifications are on." : "Notifications are off. You can still see alerts under Exams → Alerts."); if (p === "granted") showNote("Notifications are on", "You'll be alerted when dates are announced for exams you follow.", "welcome"); }
     catch { toast("This browser can't show notifications."); }
     return setupButtons();
   }

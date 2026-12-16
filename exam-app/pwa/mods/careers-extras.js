@@ -131,7 +131,7 @@
         return `<li><b>${E(p.root)}</b><br>${line}</li>`;
       }).join("");
       return intro + `<h3>${E(T("jl.by", "By career path"))}</h3><ul>${rows}</ul>
-        <p class="meta">${E(T("jl.foot", "Pay is in the Careers tab. For jobs in your state, see the full report on mospi.gov.in."))}</p>`;
+        <p class="meta">${E(T("jl.foot", "Pay is under Exams → Careers. For jobs in your state, see the full report on mospi.gov.in."))}</p>`;
     },
     after: lazyAfter("jl"),
   });

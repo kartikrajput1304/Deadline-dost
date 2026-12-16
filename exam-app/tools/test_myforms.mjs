@@ -89,6 +89,17 @@ ok("kit refuses a 'password' field type", S.K.mine({ id: "x", key: "ea-x", field
   }
   typeInto(r, "apps", "a2-no", ""); typeInto(r, "apps", "a2-no", "250310999999");
   ok("116 after emptying a refused box, a real number saves again", JSON.parse(S.store.get("ea-myforms-apps")).v["a2-no"] === "250310999999");
+  // A new number typed over a selected refused value (the box never becomes empty) saves; pieces of the refused text don't.
+  { const v = () => JSON.parse(S.store.get("ea-myforms-apps")).v["a5-no"];
+    for (let i = 1; i <= 10; i++) typeInto(r, "apps", "a5-no", "OTP 482913".slice(0, i));
+    typeInto(r, "apps", "a5-no", "482913");
+    ok("116 deleting the word OTP from a refused value still saves nothing", !v() && /password/.test(r.warns["a5-no"].textContent), v());
+    typeInto(r, "apps", "a5-no", "OP 482913");
+    ok("116 deleting one letter inside a refused value still saves nothing", !v(), v());
+    typeInto(r, "apps", "a6-no", "4111 1111 1111 1111"); typeInto(r, "apps", "a6-no", "4111 1111 111 1111");
+    ok("116 deleting one digit inside a refused card number still saves nothing", !JSON.parse(S.store.get("ea-myforms-apps")).v["a6-no"], JSON.parse(S.store.get("ea-myforms-apps")).v["a6-no"]);
+    for (let i = 1; i <= 12; i++) typeInto(r, "apps", "a5-no", "250310654321".slice(0, i));
+    ok("116 a real number typed over a refused value saves and the warning clears", v() === "250310654321" && r.warns["a5-no"].textContent === "", [v(), r.warns["a5-no"].textContent]); }
   typeInto(r, "apps", "a1-no", ""); typeInto(r, "apps", "a1-no", "250310123456");
   typeInto(r, "apps", "a1-exam", "notanexam", "change");
   ok("116 an unknown exam id is refused", JSON.parse(S.store.get("ea-myforms-apps")).v["a1-exam"] === "jeemain");

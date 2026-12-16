@@ -88,14 +88,17 @@
   // Save one field after screening. → "" if saved, or a reason key.
   // Inputs fire on every keystroke, so a refused value would otherwise leave its harmless-looking start saved
   // (the first 15 digits of a card, "name@" of a UPI ID). On refusal the field is erased, and the box stays
-  // refused until it is emptied, so backspacing one character can't save the start again.
-  const BLOCKED = new Map();
+  // refused while it is the refused text with characters deleted or added anywhere, so deleting one character
+  // can't save the rest. Anything else, like a new number typed over a selected value, is screened afresh.
+  const BLOCKED = new Map(); // field -> [refused text, reason]
+  const within = (a, b) => { let i = 0; for (const c of b) if (c === a[i]) i++; return i === a.length; }; // a = b with characters deleted
   function put(sid, field, value) {
     const S = store(sid); if (!S || !S.on()) return "secret";
-    const v = String(value == null ? "" : value), bk = sid + ":" + field;
+    const v = String(value == null ? "" : value), bk = sid + ":" + field, b = BLOCKED.get(bk);
     if (v.trim() === "") BLOCKED.delete(bk);
-    else if (BLOCKED.has(bk)) { S.set(field, ""); return BLOCKED.get(bk); }
-    const sc = screen(v); if (!sc.ok) { BLOCKED.set(bk, sc.why); S.set(field, ""); return sc.why; }
+    else if (b && (within(v, b[0]) || within(b[0], v))) { if (v.length > b[0].length) b[0] = v; S.set(field, ""); return b[1]; }
+    else BLOCKED.delete(bk);
+    const sc = screen(v); if (!sc.ok) { BLOCKED.set(bk, [v, sc.why]); S.set(field, ""); return sc.why; }
     if (/-exam$/.test(field) && v !== "" && !examOk(v)) return "exam";
     if (/-amt$/.test(field)) { const n = num(v); if (n === null) return "amt"; S.set(field, v.trim() === "" ? "" : String(n)); return ""; }
     S.set(field, v.trim());

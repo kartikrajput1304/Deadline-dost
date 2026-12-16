@@ -97,7 +97,8 @@
   // proposal (the plan names reviewer kinds per area, not per idea). Mirror: design/REVIEW-LOG.md.
   const REVIEWERS = { mh: "Counsellor or psychologist", law: "Lawyer or CA", safe: "Someone who knows the official reporting routes",
     tr: "Fluent translator", data: "Checks figures against official PDFs", board: "Board and exam rules check", privacy: "Privacy review",
-    career: "Career counsellor", copy: "Copyright and licence check", wording: "Wording, data accuracy and privacy" };
+    career: "Career counsellor", copy: "Copyright and licence check", wording: "Wording, data accuracy and privacy",
+    ai: "Security review of the AI endpoint, minors-safety review of the prompt, legal review of the AI provider terms" };
   const G = (name, rev, what) => [name, Object.freeze({ rev, what })];
   const GATES = Object.freeze(Object.fromEntries([
     // in use before Phase 0 (MODULE-CONTRACT.md)
@@ -134,6 +135,10 @@
     G("f190", "data", "Job difficulty line on each career"), G("f186", "data", "Apprenticeship explainer"), G("f187", "data", "Government internship schemes"),
     G("f191", "board", "Add a subject through NIOS"), G("f192", "data", "APAAR and credits explained"), G("f199", "safe", "Moving-city first week"),
     G("f194", "law", "Turning-18 admin list"), G("f198", "privacy", "Year in review"),
+    // Tuition centres (design/TUITION-CENTRES-PLAN.md, stage 1)
+    G("centres", "law", "Tuition centres directory, videos, notes, practice questions and result summaries"),
+    // Dost Teacher (design/AI-TUTOR-RESEARCH.md, Phase 1); the server side is also off until TEACH_ENABLED=1
+    G("teach", "ai", "Dost Teacher: AI tutor with explain, check me, hint ladder and notes"),
   ]));
   const gateOk = f => typeof f === "string" && Object.prototype.hasOwnProperty.call(GATES, f);
 

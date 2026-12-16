@@ -290,7 +290,7 @@
       const fol = DD.follows().filter(id => DD.byId && DD.byId[id]);
       const list = fol.length ? fol.map(id => DD.byId[id]) : (DD.exams || []).filter(x => x.c !== "brd");
       const rows = months(DD.TODAY, list, x => DD.events(x));
-      const head = `<p>${E(T("mo.lead", "What is coming up, month by month, with the Guide card that helps. Dates come from this app's exam list."))}</p>
+      const head = `<p>${E(T("mo.lead", "What is coming up, month by month, with the Tools card that helps. Dates come from this app's exam list."))}</p>
         <p class="meta">${E(fol.length ? T("mo.fol", "Showing exams you follow ({n}).", { n: fol.length }) : T("mo.all", "Showing all exams. Follow exams (☆) to see only yours."))}
         ${E(T("mo.st", "Each date shows whether it is Official, Reported or Expected. Check the official website before you act."))}</p>
         <p>${E(T("mo.start", "Not sure which exams to follow? Start with"))} ${guideLink("elig", T("mo.elig", "Which exams can I take?"))} ${E(T("mo.and", "and"))} ${guideLink("paths-course", T("mo.course", "Courses after 12th"))}.</p>`;

@@ -1,5 +1,5 @@
 /* Deadline Dost service worker: offline app shell, fresh date feed, background checks. */
-const VERSION = "ea-v32";
+const VERSION = "ea-v35";
 try { importScripts("data.js"); } catch {} // exam names for background notifications
 // The "boot" feature modules (MODS.boot in index.html) load right after first paint, so they are precached with the shell.
 // Guide/Study modules and their data files (mods/*.js) are cached by the fetch handler below the first time they load.

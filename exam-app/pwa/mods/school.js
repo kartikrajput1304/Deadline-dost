@@ -256,8 +256,8 @@
     DD.toast(T("copy.manual", "Couldn't copy. Select the text and copy it by hand."));
     return false;
   }
-  const table = rows => `<table class="cutt"><thead><tr><th scope="col">${esc(T("th.date", "Date"))}</th><th scope="col">${esc(T("th.exam", "Exam"))}</th><th scope="col">${esc(T("th.what", "What"))}</th><th scope="col">${esc(T("th.status", "Status"))}</th></tr></thead><tbody>
-    ${rows.map(({ x, e }) => `<tr><td>${esc(DD.fmt(rowDay(e)))}</td><td>${esc(x.n)}</td><td>${esc(rowWhat(e))}</td><td>${tag(e.s)}</td></tr>`).join("")}</tbody></table>`;
+  const table = rows => `<div class="cutw"><table class="cutt"><thead><tr><th scope="col">${esc(T("th.date", "Date"))}</th><th scope="col">${esc(T("th.exam", "Exam"))}</th><th scope="col">${esc(T("th.what", "What"))}</th><th scope="col">${esc(T("th.status", "Status"))}</th></tr></thead><tbody>
+    ${rows.map(({ x, e }) => `<tr><td>${esc(DD.fmt(rowDay(e)))}</td><td>${esc(x.n)}</td><td>${esc(rowWhat(e))}</td><td>${tag(e.s)}</td></tr>`).join("")}</tbody></table></div>`;
   const statusNote = () => `<p class="meta">${esc(T("st.note", "Official: from the exam body. Reported: from news sites. Expected: a guess from past years. Check the official website before you act."))}</p>`;
 
   /* ---------- 168 short text for a basic phone ---------- */
