@@ -1,0 +1,18 @@
+{
+  "name": "deadline-dost-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deadline Dost for Android: exams to follow and previous-year papers.",
+  "type": "module",
+  "dependencies": {
+    "@capacitor/android": "9.2.1",
+    "@capacitor/app": "9.0.3",
+    "@capacitor/core": "9.2.1",
+    "@capacitor/file-viewer": "3.0.0",
+    "@capacitor/filesystem": "9.0.0",
+    "@capacitor/local-notifications": "9.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1"
+  }
+}

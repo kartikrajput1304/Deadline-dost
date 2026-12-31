@@ -5,6 +5,7 @@
 Dates last updated: 2026-12-05.
 
 - [About and how dates are checked](https://deadlinedost.netlify.app/about/)
+- [Privacy policy](https://deadlinedost.netlify.app/privacy/)
 - [The app](https://deadlinedost.netlify.app/)
 
 ## Class 12 board exams

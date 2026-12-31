@@ -1,6 +1,6 @@
 // Builds the search-friendly static pages from the app's own data:
 //   exam-app/pwa/exam/<id>/index.html  (one per exam)
-//   exam-app/pwa/about/index.html
+//   exam-app/pwa/about/index.html, exam-app/pwa/privacy/index.html
 //   exam-app/pwa/sitemap.xml, exam-app/pwa/robots.txt
 // and keeps the exam count in index.html's meta tags in step with data.js.
 // Run after every change to data.js or updates.json:   node exam-app/tools/make_pages.mjs
@@ -154,7 +154,7 @@ ${ld}
 ${body}
 <footer>
 <p><b>Not an official source.</b> <span class="st o">✓ Official</span> dates come from official calendars or notices, <span class="st r">Reported</span> from education news sites, and <span class="st e">~ Expected</span> from past years' patterns. Always confirm on the official website before applying. Not affiliated with NTA, UPSC, SSC, RRB or any government body.</p>
-<p><a href="/">All exams</a> · <a href="/about/">About &amp; contact</a> · <a href="${INSTA}" rel="noopener">Instagram</a></p>
+<p><a href="/">All exams</a> · <a href="/about/">About &amp; contact</a> · <a href="/privacy/">Privacy</a> · <a href="${INSTA}" rel="noopener">Instagram</a></p>
 </footer>
 </div>${tail}</body>
 </html>
@@ -234,6 +234,69 @@ ${rel.length ? `<h2>Related exams</h2><ul class="rel">${rel.map(y => `<li><a hre
   return shell({ title, desc, canon, body, ld: pageLd({ name: title, desc, url: canon, modified: lastChecked(x), trail: [["All exams", `${SITE}/`], [x.n, canon]] }) });
 }
 
+/* ---------- privacy policy (for the website and the Android app; Google Play links here) ----------
+   Every sentence describes what the code does. Change this page and PRIVACY_DATE when any of these change:
+   netlify/functions/chat.mjs and teach.mjs (AI companies, limits), exam-app/android-app/www/phone.js (what the app sends),
+   exam-app/android-app/build.mjs (permissions). Needs a qualified person's review before it is relied on. */
+const PRIVACY_DATE = "2026-12-31";
+function privacyPage() {
+  const ext = (u, t) => `<a href="${u}" rel="noopener">${t}</a>`;
+  const body = `<h1>Privacy policy</h1>
+<p class="lede">For the Deadline Dost Android app and the website ${SITE.replace("https://", "")}. Last updated: ${fmt(PRIVACY_DATE)}.</p>
+<div class="card"><p style="margin-top:0"><b>In short</b></p><ul class="rel">
+<li>There is no account and no login. We don't ask for your name, phone number or email.</li>
+<li>There are no ads and no tracking tools.</li>
+<li>In the Android app, the exams you follow and the papers you save stay on your phone.</li>
+<li>On the website only, questions you ask the AI are sent to AI companies to get an answer, along with some of the exams you follow. The Android app has no AI.</li></ul></div>
+
+<h2>The Android app</h2>
+<p><b>Saved on your phone:</b> the exams you follow, your reminders, the question papers you download and a copy of the exam dates. We never receive any of this. Other apps can't read it, and the app turns off Android's cloud backup for it.</p>
+<p><b>Sent over the internet:</b></p><ul class="rel">
+<li>The app asks our website for newer exam dates and paper lists. It doesn't send which exams you follow.</li>
+<li>When you download a paper, your phone gets it straight from the official website, such as CBSE or UPSC.</li></ul>
+<p>As with any website visit, these sites can see your internet (IP) address, basic details about your phone and the file you asked for. Official websites may also set cookies. They follow their own privacy policies.</p>
+<p><b>Permissions:</b> internet access, notifications (only if you allow them, for exam reminders), and starting after a restart and waking the phone (so reminders still arrive). The app doesn't ask for your location, contacts, camera, microphone or photos.</p>
+<p><b>Other apps:</b> papers open in your phone's PDF app and links open in your browser. Those apps have their own privacy policies.</p>
+<p><b>Google Play:</b> Google may show us totals, such as the number of installs, and crash reports that don't name you.</p>
+
+<h2>The website</h2>
+<p><b>Saved in your browser:</b> the exams you follow, checklist ticks, settings, saved answers and anything you choose to save in our tools, such as marks or notes. It stays on your device, apart from what is sent when you use the AI (see below). Your AI chat is kept only until you close the tab, unless you save an answer. The photo tool works on your device and never uploads your photo.</p>
+<p><b>Questions to the AI (Ask Dost, Talk to Dost and Dost Teacher):</b> when you ask something, we send an AI company your question, the recent messages in that chat and the exam or topic it is about. We also send up to five exams you follow, unless you untick “Use my followed exams” in the chat. We don't pass on your IP address, and we don't keep your questions or the answers on our server.</p>
+<ul class="rel">
+<li><b>Groq</b> says it doesn't keep questions by default, but may keep some for up to 30 days to fix faults or look into misuse. ${ext("https://console.groq.com/docs/your-data", "How Groq handles data")}</li>
+<li><b>Google (Gemini)</b> may use questions sent to its free service to improve its products, and people may read them. ${ext("https://ai.google.dev/gemini-api/terms", "Gemini API terms")}</li>
+<li><b>OpenRouter</b> passes questions to the companies running the other models you can pick. These are free versions, and those companies may keep questions or use them to improve their products. ${ext("https://openrouter.ai/privacy", "OpenRouter's privacy policy")}</li></ul>
+<p><b>Please don't type or say</b> your name, phone number, address, marks, passwords or OTPs in the chat. You can use the rest of the website without the AI.</p>
+<p><b>Voice:</b> if you use the microphone, your browser turns your speech into text. In Chrome, Google does this. We get only the text, never a recording.</p>
+<p><b>Daily limits:</b> to stop misuse, our server turns your IP address into a short code and counts questions against it. The code is held in memory for about a day and is never written to a file.</p>
+<p><b>Hosting:</b> the website runs on Netlify, which handles every visit and can see your IP address. ${ext("https://www.netlify.com/privacy/", "Netlify's privacy policy")}</p>
+<p><b>Gifts:</b> if you choose to support us by UPI, your payment app handles it, and it may show us your name and UPI ID. We never see your bank details or PIN.</p>
+
+<h2>Who we share data with</h2>
+<p>We don't sell your data or give it to advertisers. Information goes only to the services named on this page, for the reasons given.</p>
+
+<h2>Security</h2>
+<p>The app and the website use encrypted (https) connections. The app won't download from a website whose security certificate can't be checked.</p>
+
+<h2>How long data is kept, and how to delete it</h2>
+<ul class="rel">
+<li><b>Android app:</b> unfollow an exam to remove it and its reminders, and tap Delete on a saved paper. Uninstalling the app removes everything it saved.</li>
+<li><b>Website:</b> clear the browser's data for this site to remove everything it saved.</li>
+<li><b>Our side:</b> we have no accounts and keep no record of you, so there is usually nothing for us to delete. If you've messaged us, you can ask us to delete that conversation.</li></ul>
+
+<h2>Students under 18</h2>
+<p>Deadline Dost is made for students finishing Class 12, and some are under 18. We don't ask for personal details. If you're under 18, please read this page with a parent or guardian, and check with them before using the AI chat.</p>
+
+<h2>Changes</h2>
+<p>If we change how data is handled, we'll update this page and the date at the top.</p>
+
+<h2>Contact</h2>
+<p>For any privacy question or request, message us on Instagram ${ext(INSTA, "@deadline__dost")}. Please don't include passwords, OTPs or ID numbers.</p>
+<p class="note">Deadline Dost isn't a government app and isn't linked to any exam body.</p>`;
+  const title = "Deadline Dost privacy policy: Android app and website", desc = "What the Deadline Dost Android app and website save on your phone, what is sent over the internet and to whom, and how to delete it.";
+  return shell({ title, desc, canon: `${SITE}/privacy/`, body, ogType: "website", ld: pageLd({ name: title, desc, url: `${SITE}/privacy/`, modified: PRIVACY_DATE, trail: [["All exams", `${SITE}/`], ["Privacy policy", `${SITE}/privacy/`]] }) });
+}
+
 function aboutPage() {
   const body = `<h1>About Deadline Dost</h1>
 <p class="lede">A free app that tracks form and exam dates for ${EXAMS.length} college entrance and government job exams after Class 12 (Science, Commerce, Arts) in India.</p>
@@ -247,7 +310,7 @@ function aboutPage() {
 <h2>Pay and careers figures</h2>
 <p>Pay, fees and placements are approximate. College figures are medians from NIRF reports where available; government pay is worked out from official pay levels. Figures not yet checked against an official source are marked in the app.</p>
 <h2>Your data</h2>
-<p>There's no account and no login. The exams you follow, your checklist ticks and your settings are saved only on your phone, in the app's own storage. Clearing your browser data removes them.</p>
+<p>There's no account and no login. The exams you follow, your checklist ticks and your settings are saved only on your phone, in the app's own storage. Clearing your browser data removes them. Questions you ask the AI are sent to AI companies to get an answer. Read the <a href="/privacy/">privacy policy</a>.</p>
 <h2>Independent</h2>
 <p>Deadline Dost isn't affiliated with NTA, UPSC, SSC, RRB, any exam body or any government department.</p>
 <h2>Contact and corrections</h2>
@@ -394,10 +457,11 @@ const ids = new Set(EXAMS.map(x => x.id));
 if (fs.existsSync(examDir)) for (const d of fs.readdirSync(examDir)) if (!ids.has(d)) fs.rmSync(path.join(examDir, d), { recursive: true, force: true });
 for (const x of EXAMS) { if (!ID.test(x.id)) throw new Error(`bad exam id: ${x.id}`); write(`exam/${x.id}/index.html`, examPage(x)); write(`exam/${x.id}/dates.ics`, examFeed(x)); }
 write("about/index.html", aboutPage());
+write("privacy/index.html", privacyPage());
 write("widget/index.html", widgetPage()); // noindex, not in the sitemap
 write("sd/index.html", sdPage());         // noindex, not in the sitemap
 // lastmod per page: an exam page changes when its own dates were last checked (Google uses lastmod only when it's honest).
-const urls = [[`${SITE}/`, UPDATED], [`${SITE}/about/`, UPDATED], ...EXAMS.map(x => [`${SITE}/exam/${x.id}/`, lastChecked(x)])];
+const urls = [[`${SITE}/`, UPDATED], [`${SITE}/about/`, UPDATED], [`${SITE}/privacy/`, PRIVACY_DATE], ...EXAMS.map(x => [`${SITE}/exam/${x.id}/`, lastChecked(x)])];
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 // llms.txt: a plain-text map of the site for AI search tools (llmstxt.org format).
 const byCat = {}; for (const x of EXAMS) (byCat[x.c] = byCat[x.c] || []).push(x);
@@ -408,6 +472,7 @@ write("llms.txt", `# Deadline Dost
 Dates last updated: ${UPDATED}.
 
 - [About and how dates are checked](${SITE}/about/)
+- [Privacy policy](${SITE}/privacy/)
 - [The app](${SITE}/)
 ${Object.entries(byCat).map(([c, xs]) => `\n## ${CATS[c] ? CATS[c][0] : c}\n\n${xs.map(x => `- [${x.n}](${SITE}/exam/${x.id}/): ${x.by}`).join("\n")}`).join("\n")}
 `);
@@ -418,4 +483,4 @@ const html = fs.readFileSync(ip, "utf8");
 const next = html.replace(/(<meta property="og:description" content="Form dates, exam dates, syllabus and free alerts for )\d+( exams)/, `$1${EXAMS.length}$2`)
                  .replace(/(<span id="count">)\d+(<\/span>)/, `$1${EXAMS.length}$2`);
 if (next !== html) fs.writeFileSync(ip, next);
-console.log(`Built ${EXAMS.length} exam pages, about page, sitemap (${urls.length} URLs), robots.txt. Dates updated ${UPDATED}.`);
+console.log(`Built ${EXAMS.length} exam pages, about and privacy pages, sitemap (${urls.length} URLs), robots.txt. Dates updated ${UPDATED}.`);

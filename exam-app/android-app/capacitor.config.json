@@ -1,0 +1,11 @@
+{
+  "appId": "app.netlify.deadlinedost",
+  "appName": "Deadline Dost",
+  "webDir": "www",
+  "loggingBehavior": "debug",
+  "android": { "backgroundColor": "#00000000", "allowMixedContent": false, "webContentsDebuggingEnabled": false },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_dost", "iconColor": "#C4004F" },
+    "SystemBars": { "insetsHandling": "css" }
+  }
+}

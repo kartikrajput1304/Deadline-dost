@@ -1,5 +1,5 @@
 /* Deadline Dost service worker: offline app shell, fresh date feed, background checks. */
-const VERSION = "ea-v35";
+const VERSION = "ea-v36";
 try { importScripts("data.js"); } catch {} // exam names for background notifications
 // The "boot" feature modules (MODS.boot in index.html) load right after first paint, so they are precached with the shell.
 // Guide/Study modules and their data files (mods/*.js) are cached by the fetch handler below the first time they load.
@@ -21,7 +21,7 @@ self.addEventListener("fetch", e => {
   if (e.request.method !== "GET" || url.origin !== location.origin || url.pathname.startsWith("/api/")) return; // live server answers, never cached
   // The static exam pages, About page, sitemap and robots.txt are for search and sharing: always fetched fresh,
   // so an old copy can never show an out-of-date exam date.
-  if (/^\/(exam|about|widget|sd)\//.test(url.pathname) || /^\/(sitemap\.xml|robots\.txt|llms\.txt)$/.test(url.pathname)) return;
+  if (/^\/(exam|about|privacy|widget|sd)\//.test(url.pathname) || /^\/(sitemap\.xml|robots\.txt|llms\.txt)$/.test(url.pathname)) return;
   if (url.pathname.endsWith("/updates.json")) {
     // Network first, so new dates show at once; fall back to the last copy offline.
     e.respondWith(fetch(e.request).then(r => {
